@@ -2382,10 +2382,10 @@ Here is a summary of these commands:
 @end tex
 
 @multitable @columnfractions .21 .28 .29 .22
-@headitem Numbered@*@i{In contents}
-@tab Lettered/numbered@*@i{In contents}
-@tab Unnumbered@*@i{In contents}
-@tab Unnumbered@*@i{Not in contents}@*@i{No new page}
+@headitem Chapter@*@i{Numbered}@*@i{In contents}
+@tab Appendix@*@i{Lettered/numbered}@*@i{In contents}
+@tab Unnumbered@*@i{Unnumbered}@*@i{In contents}
+@tab Heading@*@i{Unnumbered}@*@i{Not in contents}@*@i{No new page}
 @item @t{@@chapter}       @tab @t{@@appendix}          @tab @t{@@unnumbered}          @tab @t{@@majorheading}/@*@t{@@chapheading}
 @item @t{@@section}       @tab @t{@@appendixsec}       @tab @t{@@unnumberedsec}       @tab @t{@@heading}
 @item @t{@@subsection}    @tab @t{@@appendixsubsec}    @tab @t{@@unnumberedsubsec}    @tab @t{@@subheading}
