@@ -26,9 +26,9 @@ def skip_to_cmdname(reader, cmdname):
         if elt_cmdname is not None and elt_cmdname == cmdname:
             return element
 
-def printindex_output(element):
+def printindex_output(element, document):
     result = ''
-    misc_args = Texinfo.element_misc_args(element)
+    misc_args = Texinfo.element_attribute_string_list(element, 'misc_args')
     if misc_args and Texinfo.string_list_strings_number(misc_args) > 0:
         index_name = Texinfo.string_list_string_by_index(misc_args, 0)
         result += ' PRINTINDEX '+index_name+"\n"
@@ -37,7 +37,7 @@ def printindex_output(element):
         for i in range(sorted_index_entries_nr):
             index_entry = Texinfo.sorted_index_entries_by_index(sorted_index, i)
             main_entry_element = index_entry.entry_element
-            entry_content_element = Texinfo.index_content_element(main_entry_element)
+            entry_content_element = Texinfo.index_content_element(main_entry_element, document)
             result += '  '+Texinfo.convert_to_texinfo(entry_content_element)
     return result
 
@@ -93,7 +93,7 @@ if __name__ == '__main__':
         element = next_token.element
         cmdname = Texinfo.element_cmdname(element)
         if cmdname and cmdname == 'printindex':
-            sys.stdout.write(printindex_output(element))
+            sys.stdout.write(printindex_output(element, document))
         #print (Texinfo.element_type(element))
 
     Texinfo.destroy_document(document)

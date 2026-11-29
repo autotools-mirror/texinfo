@@ -1,5 +1,9 @@
 2026-11-29  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/swig/python/test_Texinfo.py: update for change in SWIG interface.
+
+2026-11-29  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/texi2any.pl: for DUMP_STRUCTURE, rename $printed_tree
 	as $result_structure and add a separate variable for encoded output
 	string.
