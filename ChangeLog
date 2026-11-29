@@ -1,3 +1,8 @@
+2026-11-29  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/main/tree_types.h (AI_KEYS_LIST): readd none key to have a
+	comparison to 0, corresponding to none, determine if not found.
+
 2026-12-01  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* doc/texinfo.tex (\setuptable): Save column count with

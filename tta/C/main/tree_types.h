@@ -39,8 +39,8 @@ enum directions {
 /* types without corresponding keys cannot be set, but are still used
    in code in case they would become useful again */
 enum extra_type {
- /* only for AI_key_none for deleted associated info */
-   extra_none,           /* no such type currently */
+ /* used to compare to 0 for found key */
+   extra_none,
  /* CONTAINER ASSOCIATED_INFO and lookup_* functions */
    extra_element,        /* no such type currently */
    extra_element_oot,    /* no such type currently */
@@ -87,12 +87,11 @@ enum extra_type {
    _print_element_associated_info list for ARRAY ref
    and element_oot with @extra_out_of_tree (currently none)
 */
-/* was previously used for removed associated data, currently unused
-   ai_key(none, none, 0)
- */
 /* corresponds to name, extra type and associated data.  The associated data
    is only used for interfacing with Perl */
+/* none is not used besides comparing to 0 to determine if found */
 #define AI_KEYS_LIST \
+  ai_key(none, none, 0) \
   ai_key(cell_number, integer, 0) \
   ai_key(item_number, integer, 0) \
   ai_key(global_command_number, integer, 0) \

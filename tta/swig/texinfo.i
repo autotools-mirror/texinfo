@@ -534,7 +534,7 @@ txi_ext_inline_get_attribute_type (const char *attribute)
 {
   enum ai_key_name key = find_associated_info_key (attribute);
 
-    if (key)
+  if (key)
     {
       enum extra_type k_type = associated_info_table[key].type;
 
