@@ -113,7 +113,7 @@ txi_ext_element_type_is_##name (ELEMENT *element) \
 
 
 const char *
-txi_ext_element_command_data_type (ELEMENT *element)
+txi_ext_element_command_data_name (ELEMENT *element)
 {
   if (type_data[element->type].flags & TF_text)
     return 0;
@@ -137,9 +137,7 @@ txi_ext_element_command_data_type (ELEMENT *element)
 const char *
 txi_ext_element_type (ELEMENT *element)
 {
-  if (element->type)
-    return type_data[element->type].name;
-  return "";
+  return type_data[element->type].name;
 }
 
 const char *
@@ -222,6 +220,27 @@ int
 txi_ext_string_list_strings_number (STRING_LIST *string_list)
 {
   return string_list->number;
+}
+
+int
+txi_ext_integer_list_integer_by_index (INTEGER_LIST *integer_list, int index)
+{
+  if (!integer_list || integer_list->number == 0)
+    return 0;
+
+  if (index < 0)
+    index = (int) integer_list->number + index;
+
+  if (index < 0 || (size_t) index >= integer_list->number)
+    return 0;
+
+  return integer_list->list[index];
+}
+
+int
+txi_ext_integer_list_integers_number (INTEGER_LIST *integer_list)
+{
+  return integer_list->number;
 }
 
 int
@@ -382,6 +401,39 @@ txi_ext_element_attribute_element (const ELEMENT *element,
   return 0;
 }
 
+const STRING_LIST *
+txi_ext_element_attribute_string_list (const ELEMENT *element,
+                                       const char *attribute)
+{
+  enum ai_key_name key = find_associated_info_key (attribute);
+
+  if (key)
+    {
+      enum extra_type k_type = associated_info_table[key].type;
+      if (k_type == extra_string_list)
+        {
+          return lookup_extra_string_list (element, key);
+        }
+    }
+  return 0;
+}
+
+const INTEGER_LIST *
+txi_ext_element_attribute_integer_list (const ELEMENT *element,
+                                       const char *attribute)
+{
+  enum ai_key_name key = find_associated_info_key (attribute);
+
+  if (key)
+    {
+      enum extra_type k_type = associated_info_table[key].type;
+      if (k_type == extra_integer_list)
+        {
+          return lookup_extra_integer_list (element, key);
+        }
+    }
+  return 0;
+}
 
 INDEX_ENTRY *
 txi_ext_element_index_entry (DOCUMENT *document, ELEMENT *element)
@@ -406,24 +458,73 @@ txi_ext_element_index_entry (DOCUMENT *document, ELEMENT *element)
   return 0;
 }
 
+#define store_flag(flag) \
+  if (element->flags & EF_##flag) \
+    add_string (result, #flag); \
+
+STRING_LIST *
+txi_ext_enumerate_element_attributes (const ELEMENT *element)
+{
+  STRING_LIST *result = new_string_list ();
+  if (type_data[element->type].flags & TF_text)
+    {
+      store_flag (inserted);
+      return result;
+    }
+
+  const ASSOCIATED_INFO *a = &element->e.c->extra_info;
+
+  if (a->info_number > 0)
+    {
+      size_t i;
+
+      for (i = 0; i < a->info_number; i++)
+        {
+          const KEY_PAIR *k = &a->info[i];
+          enum ai_key_name key = k->key;
+          enum extra_type k_type = associated_info_table[key].type;
+          const char *key_name;
+
+          if (k_type == extra_none)
+            continue;
+
+          key_name = associated_info_table[key].name;
+          add_string (result, key_name);
+        }
+    }
+
+  /* node */
+  store_flag(isindex)
+  store_flag(added)
+  /* node, anchor, float */
+  store_flag(is_target)
+  /* def_line for block/line for @def*x */
+  store_flag(omit_def_name_space)
+  /* @def*x */
+  store_flag(not_after_command)
+  /* @*table */
+  store_flag(command_as_argument_kbd_code)
+  store_flag(invalid_syntax)
+  /* kbd */
+  store_flag(code)
+  /* ET_paragraph */
+  store_flag(indent)
+  /* ET_paragraph */
+  store_flag(noindent)
+  /* ET_def_category */
+  store_flag(inserted)
+
+  return result;
+}
+
+#undef add_flag_key
+
 INDEX *
 txi_ext_index_entry_index_info (DOCUMENT *document, INDEX_ENTRY *index_entry)
 {
   const char *entry_index_name = index_entry->index_name;
-  return  indices_info_index_by_name (&document->indices_info,
-                                      entry_index_name);
-}
-
-const STRING_LIST *
-txi_ext_element_misc_args (ELEMENT *element)
-{
-  return lookup_extra_string_list (element, AI_key_misc_args);
-}
-
-const STRING_LIST *
-txi_ext_element_formal_args (ELEMENT *element)
-{
-  return lookup_extra_string_list (element, AI_key_formal_args);
+  return indices_info_index_by_name (&document->indices_info,
+                                     entry_index_name);
 }
 
 

@@ -154,11 +154,35 @@ const ELEMENT *txi_ext_const_element_list_element_by_index (
 %rename(const_element_list_elements_number) txi_ext_const_element_list_elements_number;
 int txi_ext_const_element_list_elements_number (CONST_ELEMENT_LIST *element_list);
 
-// strings lists
+// string list
+STRING_LIST *new_string_list (void);
+void add_to_string_list (STRING_LIST *strings_list, char *string);
+void destroy_strings_list (STRING_LIST *strings);
 %rename(string_list_string_by_index) txi_ext_string_list_string_by_index;
 char *txi_ext_string_list_string_by_index (STRING_LIST *string_list, int index);
 %rename(string_list_strings_number) txi_ext_string_list_strings_number;
 int txi_ext_string_list_strings_number (STRING_LIST *string_list);
+
+//integer list
+INTEGER_LIST *new_integer_list (void);
+void add_to_integer_list (INTEGER_LIST *integer_list, int integer);
+%rename(integer_list_integer_by_index) txi_ext_integer_list_integer_by_index;
+int txi_ext_integer_list_integer_by_index (INTEGER_LIST *integer_list, int index);
+%rename(integer_list_integers_number) txi_ext_integer_list_integers_number;
+int txi_ext_integer_list_integers_number (INTEGER_LIST *integer_list);
+
+%rename(destroy_integer_list) txi_ext_inline_destroy_integer_list;
+%inline %{
+void txi_ext_inline_destroy_integer_list (INTEGER_LIST *integer_list);
+%}
+
+%{
+void
+txi_ext_inline_destroy_integer_list (INTEGER_LIST *integer_list)
+{
+  free (integer_list->list);
+}
+%}
 
 // error messages lists
 
@@ -203,8 +227,8 @@ TXI_TY_FLAGS_LIST
 %include "swig_element_data.h"
 
 // swig_interface.h
-%rename (element_command_data_type) txi_ext_element_command_data_type;
-const char *txi_ext_element_command_data_type (ELEMENT *element);
+%rename (element_command_data_name) txi_ext_element_command_data_name;
+const char *txi_ext_element_command_data_name (ELEMENT *element);
 
 
 // Parser
@@ -277,6 +301,7 @@ FORMATTED_ERROR_MESSAGE_LIST *txi_ext_get_parser_error_messages (
 // Structuring
 
 // document.h
+// TODO OPTIONS_LIST are not set nor handled anywhere
 void set_document_options (DOCUMENT *document,
                       const OPTIONS_LIST *program_options=0,
                       const OPTIONS_LIST *cmdline_options=0,
@@ -493,6 +518,55 @@ int txi_ext_element_source_marks_number (ELEMENT *element);
 %rename(element_get_source_mark) txi_ext_element_get_source_mark;
 SOURCE_MARK *txi_ext_element_get_source_mark (ELEMENT *element, int index);
 
+%inline %{
+enum attribute_type {att_type_none, att_type_string, att_type_string_list,
+                     att_type_integer, att_type_integer_list, att_type_index_entry};
+%}
+
+%rename(get_attribute_type) txi_ext_inline_get_attribute_type;
+%inline %{
+enum attribute_type txi_ext_inline_get_attribute_type (const char *attribute);
+%}
+
+%{
+enum attribute_type
+txi_ext_inline_get_attribute_type (const char *attribute)
+{
+  enum ai_key_name key = find_associated_info_key (attribute);
+
+    if (key)
+    {
+      enum extra_type k_type = associated_info_table[key].type;
+
+      switch (k_type)
+        {
+        case extra_flag:
+        case extra_integer:
+          return att_type_integer;
+          break;
+        case extra_string:
+          return att_type_string;
+          break;
+        case extra_integer_list:
+          return att_type_integer_list;
+          break;
+        case extra_string_list:
+          return att_type_string_list;
+          break;
+        case extra_index_entry:
+          return att_type_index_entry;
+          break;
+        default:
+          break;
+        }
+     }
+  return att_type_none;
+}
+%}
+
+%rename(enumerate_element_attributes) txi_ext_enumerate_element_attributes;
+STRING_LIST *txi_ext_enumerate_element_attributes (const ELEMENT *element);
+
 // It would have been better to return None/undef/nil if not set and
 // a value otherwise, but it does not seems to be possible, likely because
 // not all languages have a value such as None.
@@ -507,6 +581,14 @@ const char *txi_ext_element_attribute_string (const ELEMENT *element,
 %rename(element_attribute_element) txi_ext_element_attribute_element;
 ELEMENT *txi_ext_element_attribute_element (const ELEMENT *element,
                                             const char *attribute);
+%rename(element_attribute_string_list) txi_ext_element_attribute_string_list;
+const STRING_LIST *txi_ext_element_attribute_string_list (
+                                       const ELEMENT *element,
+                                       const char *attribute);
+%rename(element_attribute_integer_list) txi_ext_element_attribute_integer_list;
+const INTEGER_LIST *txi_ext_element_attribute_integer_list (
+                                       const ELEMENT *element,
+                                       const char *attribute);
 
 %rename(element_index_entry) txi_ext_element_index_entry;
 INDEX_ENTRY *txi_ext_element_index_entry (DOCUMENT *document,
@@ -514,12 +596,6 @@ INDEX_ENTRY *txi_ext_element_index_entry (DOCUMENT *document,
 %rename(index_entry_index_info) txi_ext_index_entry_index_info;
 INDEX *txi_ext_index_entry_index_info (DOCUMENT *document,
                                        INDEX_ENTRY *index_entry);
-
-%rename(element_misc_args) txi_ext_element_misc_args;
-const STRING_LIST *txi_ext_element_misc_args (ELEMENT *element);
-
-%rename(element_formal_args) txi_ext_element_formal_args;
-const STRING_LIST *txi_ext_element_formal_args (ELEMENT *element);
 
 // New element and element modification
 

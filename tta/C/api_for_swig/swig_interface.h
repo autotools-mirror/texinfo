@@ -11,7 +11,7 @@
 
 struct TEXT_OPTIONS;
 
-const char *txi_ext_element_command_data_type (ELEMENT *element);
+const char *txi_ext_element_command_data_name (ELEMENT *element);
 
 const char *txi_ext_element_type (ELEMENT *element);
 const char *txi_ext_element_text (ELEMENT *element);
@@ -33,6 +33,8 @@ const ELEMENT *txi_ext_const_element_list_element_by_index (
 int txi_ext_const_element_list_elements_number (
                                      CONST_ELEMENT_LIST *element_list);
 
+STRING_LIST *txi_ext_enumerate_element_attributes (const ELEMENT *element);
+
 int txi_ext_element_attribute_integer (const ELEMENT *element,
                                        const char *attribute,
                                        int *ret);
@@ -40,13 +42,21 @@ const char *txi_ext_element_attribute_string (const ELEMENT *element,
                                               const char *attribute);
 ELEMENT *txi_ext_element_attribute_element (const ELEMENT *element,
                                             const char *attribute);
+const STRING_LIST *txi_ext_element_attribute_string_list (
+                                       const ELEMENT *element,
+                                       const char *attribute);
+const INTEGER_LIST *txi_ext_element_attribute_integer_list (
+                                       const ELEMENT *element,
+                                       const char *attribute);
 
 char *txi_ext_string_list_string_by_index (STRING_LIST *string_list,
                                            int index);
 int txi_ext_string_list_strings_number (STRING_LIST *string_list);
 
-const STRING_LIST *txi_ext_element_misc_args (ELEMENT *element);
-const STRING_LIST *txi_ext_element_formal_args (ELEMENT *element);
+int txi_ext_integer_list_integer_by_index (INTEGER_LIST *integer_list,
+                                           int index);
+int txi_ext_integer_list_integers_number (INTEGER_LIST *integer_list);
+
 
 INDEX_ENTRY *txi_ext_element_index_entry (DOCUMENT *document,
                                           ELEMENT *element);

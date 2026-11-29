@@ -1,3 +1,38 @@
+2026-11-29  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_element_command_data_name): rename
+	txi_ext_element_command_data_type as
+	txi_ext_element_command_data_name.  Udpdate callers.
+
+	* tta/C/api_for_swig/swig_interface.c (txi_ext_element_type): all
+	elements have a type now.
+
+	* tta/swig/texinfo.i (new_string_list, add_to_string_list)
+	(destroy_strings_list): string list functions geared towards list
+	creation.
+
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_integer_list_integer_by_index)
+	(txi_ext_integer_list_integers_number), tta/swig/texinfo.i
+	(new_integer_list, add_to_integer_list, integer_list_integer_by_index)
+	(integer_list_integers_number, destroy_integer_list): add integer list
+	management.
+
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_element_attribute_string_list)
+	(txi_ext_element_attribute_integer_list), tta/swig/texinfo.i
+	(element_attribute_string_list, element_attribute_integer_list): add
+	generic string and integer list attribute getters.  Remove
+	element_misc_args and element_formal_args.
+
+	* tta/swig/texinfo.i (enum attribute_type, get_attribute_type): add to
+	get the type of an attribute.
+
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_enumerate_element_attributes), tta/swig/texinfo.i
+	(enumerate_element_attributes): add enumeration of attributes.
+
 2026-11-28  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/convert/html_prepare_converter.c
@@ -53,7 +88,7 @@
 	field, set from element_types.txt third column.
 
 	* tta/data/command_data.txt: add generic commands for macro calls.
-	Remove inline from definfoenclose_command and index_entry_command.
+	Remove internal from definfoenclose_command and index_entry_command.
 
 	* tta/C/main/utils.c (new_element_from_names), tta/C/parsetexi/macro.c
 	(handle_macro): use type_data command id in new_command_type_element
