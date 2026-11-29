@@ -2089,26 +2089,38 @@ while (@input_files) {
                  get_conf('INPUT_FILE_NAME_ENCODING'),
                  get_conf('DOC_ENCODING_FOR_INPUT_FILE_NAME'),
                  get_conf('LOCALE_ENCODING'), $document);
-    my $printed_tree
+    my $result_structure
       = Texinfo::ManipulateTree::tree_print_details($tree,
                          $input_file_names_encoding, $test_level);
+    #my $float_text = Texinfo::Structuring::print_document_listoffloats($document);
+    #my nodes_list_text = Texinfo::Structuring::print_nodes_list($document);
+    #my sections_list_text = Texinfo::Structuring::print_sections_list($document);
+    #my $sectioning_root_text
+    # = Texinfo::Structuring::print_sectioning_root($document);
+    #$result_structure .= "\nSECTIONING_ROOT\n" . $sectioning_root_text;
+    #my $headings_list_text = Texinfo::Structuring::print_headings_list($document);
+
+    my $printed_structure;
     my $output_encoding = $document->get_conf('OUTPUT_ENCODING_NAME');
     if (defined($output_encoding)) {
-      $printed_tree = Encode::encode($output_encoding, $printed_tree);
+      $printed_structure = Encode::encode($output_encoding, $result_structure);
       if ($output_encoding ne 'utf-8') {
-        $printed_tree = "OUTPUT_ENCODING: $output_encoding\n" .$printed_tree;
+        $printed_structure = "OUTPUT_ENCODING: $output_encoding\n"
+                             .$printed_structure;
       }
+    } else {
+      $printed_structure = $result_structure;
     }
     my $dump_structure = get_conf('DUMP_STRUCTURE');
     if (!defined($dump_structure) or $dump_structure eq '-') {
-      print STDERR $printed_tree;
+      print STDERR $printed_structure;
     } else {
       my $dump_structure_name = _decode_input($dump_structure);
       if (!open(FH, '>', $dump_structure)) {
         document_warn(sprintf(__("could not open %s for writing: %s"),
                                  $dump_structure_name, $!));
       } else {
-        print FH $printed_tree;
+        print FH $printed_structure;
         if (!close(FH)) {
           document_warn(
            sprintf(__("error on closing structure dump file %s: %s"),

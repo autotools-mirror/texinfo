@@ -1,5 +1,11 @@
 2026-11-29  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/texi2any.pl: for DUMP_STRUCTURE, rename $printed_tree
+	as $result_structure and add a separate variable for encoded output
+	string.
+
+2026-11-29  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/api_for_swig/swig_interface.c
 	(txi_ext_element_command_data_name): rename
 	txi_ext_element_command_data_type as

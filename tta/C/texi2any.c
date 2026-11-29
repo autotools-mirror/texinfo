@@ -3311,6 +3311,7 @@ main (int argc, char *argv[], char *env[])
               && strcmp (out_encoding_option->o.string, "utf-8"))
             output_encoding = out_encoding_option->o.string;
 
+          /* TODO output_encoding is not used to encode the output */
           if (dump_structure_option && dump_structure_option->o.string
               && strcmp (dump_structure_option->o.string, "-"))
             {
