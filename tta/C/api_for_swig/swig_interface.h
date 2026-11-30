@@ -77,6 +77,12 @@ int txi_ext_set_element_attribute_string (ELEMENT *element,
 int txi_ext_set_element_attribute_element (ELEMENT *element,
                                            const char *attribute,
                                            ELEMENT *value);
+int txi_ext_set_element_attribute_integer_list (ELEMENT *element,
+                      const char *attribute, INTEGER_LIST *value);
+int txi_ext_set_element_attribute_string_list (ELEMENT *element,
+                      const char *attribute, STRING_LIST *value);
+int txi_ext_element_add_index_entry (DOCUMENT *document, ELEMENT *element,
+                                 const char *index_name, int entry_number);
 
 SECTION_RELATIONS *txi_ext_section_relation_list_section_relation_by_index (
                 SECTION_RELATIONS_LIST *section_relation_list, int index);

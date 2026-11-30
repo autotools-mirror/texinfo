@@ -88,8 +88,12 @@ enum extra_type {
    and element_oot with @extra_out_of_tree (currently none)
 */
 /* corresponds to name, extra type and associated data.  The associated data
-   is only used for interfacing with Perl */
-/* none is not used besides comparing to 0 to determine if found */
+   is only used for interfacing with Perl and in SWIG interface */
+/* none is not used besides having a name that should not be searched for
+   associated to 0 to determine if a key is found by name */
+/* In case extra keys are used as attribute names, it is better not to have
+   "type" nor "cmdname" used here, such that those two names can also be used
+   as attributes for the element type name and element command name */
 #define AI_KEYS_LIST \
   ai_key(none, none, 0) \
   ai_key(cell_number, integer, 0) \

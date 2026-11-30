@@ -38,6 +38,8 @@
 #include "document_types.h"
 #include "swig_error_messages_types.h"
 #include "text.h"
+/* for fatal */
+#include "base_utils.h"
 #include "tree.h"
 #include "extra.h"
 /* get_cmd_global_uniq_command lookup_index_entry */
@@ -650,6 +652,92 @@ txi_ext_set_element_attribute_element (ELEMENT *element, const char *attribute,
 
   return 0;
 }
+
+int
+txi_ext_set_element_attribute_integer_list (ELEMENT *element,
+                      const char *attribute, INTEGER_LIST *value)
+{
+  enum ai_key_name key = find_associated_info_key (attribute);
+
+  if (key)
+    {
+      enum extra_type k_type = associated_info_table[key].type;
+      if (k_type == extra_integer_list)
+        {
+          add_extra_integer_list (element, key, value);
+          return 1;
+        }
+    }
+  return 0;
+}
+
+int
+txi_ext_set_element_attribute_string_list (ELEMENT *element,
+                      const char *attribute, STRING_LIST *value)
+{
+  enum ai_key_name key = find_associated_info_key (attribute);
+
+  if (key)
+    {
+      enum extra_type k_type = associated_info_table[key].type;
+      if (k_type == extra_string_list)
+        {
+          add_extra_string_list (element, key, value);
+          return 1;
+        }
+    }
+  return 0;
+}
+
+/* adds the index if needed, set the element extra index entry, and add an
+   index entry in the index */
+int
+txi_ext_element_add_index_entry (DOCUMENT *document, ELEMENT *element,
+                                 const char *index_name, int entry_number)
+{
+  if (entry_number < 1)
+    return 0;
+
+  INDEX *idx = indices_info_index_by_name (&document->indices_info,
+                                           index_name);
+  if (!idx)
+    {/* add a function? */
+      idx = (INDEX *) malloc (sizeof (INDEX));
+      memset (idx, 0, sizeof (INDEX));
+      idx->name = strdup (index_name);
+      /* TODO: need to set in_code somewhere.  Here for default indices? */
+
+      add_(index) (&document->indices_info, idx);
+    }
+
+  INDEX_ENTRY_LOCATION *index_entry = (INDEX_ENTRY_LOCATION *)
+           malloc (sizeof (INDEX_ENTRY_LOCATION));
+  index_entry->index_name = strdup (index_name);
+  index_entry->number = entry_number;
+  add_extra_index_entry (element, AI_key_index_entry, index_entry);
+
+  if (idx->entries_space < (size_t)entry_number)
+    {
+      idx->entries_space = entry_number;
+      idx->index_entries = realloc (idx->index_entries,
+                       sizeof (INDEX_ENTRY) * (idx->entries_space += 20));
+      if (!idx->index_entries)
+        fatal ("realloc failed");
+      /* NOTE we do not zero the newly allocated index entries, under
+         the assumption that all the index entries that could be accessed
+         will eventually be added */
+    }
+
+  INDEX_ENTRY *entry = &idx->index_entries[entry_number -1];
+  memset (entry, 0, sizeof (INDEX_ENTRY));
+  entry->index_name = idx->name;
+  entry->number = entry_number;
+  entry->entry_element = element;
+
+  return 1;
+}
+
+
 
 SECTION_RELATIONS *
 txi_ext_section_relation_list_section_relation_by_index (

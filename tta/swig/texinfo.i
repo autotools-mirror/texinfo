@@ -400,6 +400,35 @@ ELEMENT *txi_ext_document_global_unique_command (DOCUMENT *document,
 const ELEMENT_LIST *txi_ext_document_global_command_list (DOCUMENT *document,
                                                           const char *cmdname);
 
+// New document and tree
+DOCUMENT *new_document (void);
+%rename(set_document_root) txi_ext_inline_set_document_root;
+%inline %{
+void txi_ext_inline_set_document_root (DOCUMENT *document,
+                                       ELEMENT *root_element);
+%}
+
+%{
+void
+txi_ext_inline_set_document_root (DOCUMENT *document,
+                                  ELEMENT *root_element)
+{
+  document->tree = root_element;
+}
+%}
+
+// targets.h
+
+// global commands
+//void set_document_global_command_list (DOCUMENT *document,
+//                                       const char *cmdname,
+//                                       ELEMENT_LIST *commands);
+// need to implement something similar to utils.c get_cmd_global_multi_command
+// but to set, not to get in api_for_swig.
+//void set_document_global_unique_command (DOCUMENT *document,
+//                                         const char *cmdname,
+//                                         ELEMENT *command);
+
 // node_name_normalization.h
 %newobject convert_to_identifier;
 char *convert_to_identifier (const ELEMENT *element);
@@ -604,6 +633,11 @@ INDEX *txi_ext_index_entry_index_info (DOCUMENT *document,
 ELEMENT *txi_ext_store_new_element (DOCUMENT *document, const char *type_name,
                                     const char *command_name);
 
+%rename(new_element) new_element_from_names;
+ELEMENT *new_element_from_names (const char *type_name, const char *command_name);
+
+// targets.h
+
 %rename(element_reset_text) txi_ext_element_reset_text;
 void txi_ext_element_reset_text (ELEMENT *element);
 %rename(element_append_text) txi_ext_element_append_text;
@@ -620,9 +654,21 @@ int txi_ext_set_element_attribute_string (ELEMENT *element,
 int txi_ext_set_element_attribute_element (ELEMENT *element,
                                            const char *attribute,
                                            ELEMENT *value);
+%rename(set_element_attribute_integer_list) txi_ext_set_element_attribute_integer_list;
+int txi_ext_set_element_attribute_integer_list (ELEMENT *element,
+                                                const char *attribute,
+                                                INTEGER_LIST *value);
+%rename(set_element_attribute_string_list) txi_ext_set_element_attribute_string_list;
+int txi_ext_set_element_attribute_string_list (ELEMENT *element,
+                                               const char *attribute,
+                                               STRING_LIST *value);
+
+%rename(element_add_index_entry) txi_ext_element_add_index_entry;
+int txi_ext_element_add_index_entry (DOCUMENT *document, ELEMENT *element,
+                                 const char *index_name, int entry_number);
 
 // tree.h
-void add_to_element_contents (ELEMENT *parent, ELEMENT *e);
+void add_element_to_element_contents (ELEMENT *parent, ELEMENT *e);
 
 
 // Nodes, sections and headings relations
