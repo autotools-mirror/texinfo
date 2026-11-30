@@ -1,3 +1,9 @@
+2026-11-30  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/main/document_types.h (INDEX_LIST), tta/C/main/utils.c,
+	(INDEX_LIST), tta/C/parsetexi/indices.c (add_index_internal): use list
+	macros for INDEX_LIST.
+
 2026-11-29  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/main/tree_types.h (AI_KEYS_LIST): readd none key to have a

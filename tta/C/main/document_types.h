@@ -125,10 +125,7 @@ typedef struct GLOBAL_INFO {
     OTHER_GLOBAL_INFO other_info;
 } GLOBAL_INFO;
 
-typedef struct INDEX_LIST {
-    size_t number;
-    INDEX **list;
-} INDEX_LIST;
+def_list_type(INDEX_LIST, struct INDEX *);
 
 typedef struct MERGED_INDEX {
     char *name;

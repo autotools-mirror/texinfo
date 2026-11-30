@@ -2201,6 +2201,10 @@ join_strings_list (const STRING_LIST *strings, const char *delimiter)
 
 
 
+def_list_fns(INDEX_LIST, index, INDEX *, 5);
+
+
+
 /* implementation of File::Spec->file_name_is_absolute in Perl */
 int
 file_name_is_absolute (const char *filename)
@@ -2844,7 +2848,7 @@ get_cmd_global_multi_command (const GLOBAL_COMMANDS *global_commands_ref,
 #undef GLOBAL_CASE
      default:
        return 0;
-   }
+    }
 }
 
 const ELEMENT *
@@ -2863,7 +2867,7 @@ get_cmd_global_uniq_command (const GLOBAL_COMMANDS *global_commands_ref,
 #undef GLOBAL_UNIQUE_CASE
      default:
        return 0;
-   }
+    }
 }
 
 /* ALTIMP perl/Texinfo/Common.pm */

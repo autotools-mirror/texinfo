@@ -44,8 +44,6 @@
 #include "parser.h"
 #include "indices.h"
 
-size_t space_for_indices = 0;
-
 typedef struct {
     enum command_id cmd;
     INDEX *idx;
@@ -109,15 +107,7 @@ add_index_internal (char *name, int in_code)
   idx->name = name;
   idx->in_code = in_code;
 
-  if (indices->number == space_for_indices)
-    {
-      space_for_indices += 5;
-      indices->list
-        = realloc (indices->list, space_for_indices * sizeof (INDEX *));
-    }
-
-  indices->list[indices->number] = idx;
-  indices->number++;
+  add_(index) (indices, idx);
 
   return idx;
 }
@@ -147,7 +137,6 @@ init_index_commands (void)
   INDEX *idx;
   INDEX_LIST *indices = &parsed_document->indices_info;
 
-  space_for_indices = 0;
   num_index_commands = 0;
 
   struct def { char *name; int in_code;
