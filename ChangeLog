@@ -1,3 +1,10 @@
+2026-11-30  Gavin Smith <gavinsmith0123@gmail.com>
+
+	* doc/texinfo.tex (\setuptable): Split implementation into reading
+	@multitable line with and without @columnfractions, as the code is
+	hard enough to understand anyway without the two cases on top of each
+	other.  No functional changes intended.
+
 2026-11-21  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* doc/texinfo.texi (Structuring Command Types): Change headings used

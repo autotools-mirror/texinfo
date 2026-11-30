@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-11-14.18}
+\def\texinfoversion{2026-11-30.20}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4583,42 +4583,54 @@ $$%
 \def\xcolumnfractions{\columnfractions}
 \newif\ifsetpercent
 
+\newcount\colcount
+\def\setuptable#1{%
+  \def\firstarg{#1}%
+  \ifx\firstarg\xendsetuptable
+    \let\go = \relax
+  \else\ifx\firstarg\xcolumnfractions
+    \global\setpercenttrue
+    \let\go\setuptablecolumnfractions
+  \else
+    \def\go{\setuptableprototypes{#1}}%
+  \fi\fi
+  \go
+}
+
+% parse a @multitable line with column prototypes
+\def\setuptableprototypes#1{%
+  \def\firstarg{#1}%
+  \ifx\firstarg\xendsetuptable
+    \let\go = \relax
+  \else
+    \global\advance\colcount by 1
+    \setbox0=\hbox{#1\unskip\space}% Add a normal word space as a
+              % separator; typically that is always in the input, anyway.
+    \expandafter\xdef\csname col\the\colcount\endcsname{\the\wd0}%
+    \let\go = \setuptableprototypes
+  \fi
+  \go
+}
+
+% parse a @multitable @columnfractions line
+\def\setuptablecolumnfractions#1{%
+  \def\firstarg{#1}%
+  \ifx\firstarg\xendsetuptable
+    \let\go = \relax
+  \else
+     % Put the argument back for the \pickupwholefraction call, so
+     % we'll always have a period there to be parsed.
+     \def\go{\pickupwholefraction#1}%
+  \fi
+  \go
+}
 % #1 is the @columnfraction, usually a decimal number like .5, but might
 % be just 1.  We just use it, whatever it is.
 %
 \def\pickupwholefraction#1 {%
   \global\advance\colcount by 1
   \expandafter\xdef\csname col\the\colcount\endcsname{#1\hsize}%
-  \setuptable
-}
-
-\newcount\colcount
-\def\setuptable#1{%
-  \def\firstarg{#1}%
-  \ifx\firstarg\xendsetuptable
-    \let\go = \relax
-  \else
-    \ifx\firstarg\xcolumnfractions
-      \global\setpercenttrue
-    \else
-      \ifsetpercent
-         \let\go\pickupwholefraction
-      \else
-         \global\advance\colcount by 1
-         \setbox0=\hbox{#1\unskip\space}% Add a normal word space as a
-                   % separator; typically that is always in the input, anyway.
-         \expandafter\xdef\csname col\the\colcount\endcsname{\the\wd0}%
-      \fi
-    \fi
-    \ifx\go\pickupwholefraction
-      % Put the argument back for the \pickupwholefraction call, so
-      % we'll always have a period there to be parsed.
-      \def\go{\pickupwholefraction#1}%
-    \else
-      \let\go = \setuptable
-    \fi%
-  \fi
-  \go
+  \setuptablecolumnfractions
 }
 
 % @headitem starts a heading row, which we typeset in bold.  Assignments
