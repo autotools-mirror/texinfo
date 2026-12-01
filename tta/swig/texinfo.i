@@ -53,6 +53,7 @@
 #include "document.h"
 #include "manipulate_indices.h"
 #include "transformations.h"
+#include "structure_list.h"
 #include "reader_api.h"
 #include "convert_to_text.h"
 /* expand_verbatiminclude */
@@ -806,6 +807,50 @@ txi_ext_inline_sectioning_root_children (DOCUMENT *document)
 }
 %}
 
+%rename (place_document_node_in_list) txi_ext_inline_place_document_node_in_list;
+%inline %{
+NODE_RELATIONS *txi_ext_inline_place_document_node_in_list (
+                                     DOCUMENT *document, ELEMENT *node);
+%}
+
+%{
+NODE_RELATIONS *
+txi_ext_inline_place_document_node_in_list (
+                                     DOCUMENT *document, ELEMENT *node)
+{
+  return place_node_in_node_relations (&document->nodes_list, node);
+}
+%}
+
+%rename (place_document_section_in_list) txi_ext_inline_place_document_section_in_list;
+%inline %{
+SECTION_RELATIONS *txi_ext_inline_place_document_section_in_list (
+                                     DOCUMENT *document, ELEMENT *section);
+%}
+
+%{
+SECTION_RELATIONS *
+txi_ext_inline_place_document_section_in_list (
+                                     DOCUMENT *document, ELEMENT *section)
+{
+  return place_section_in_section_relations (&document->sections_list, section);
+}
+%}
+
+%rename (place_document_heading_in_list) txi_ext_inline_place_document_heading_in_list;
+%inline %{
+HEADING_RELATIONS *txi_ext_inline_place_document_heading_in_list (
+                                     DOCUMENT *document, ELEMENT *heading);
+%}
+
+%{
+HEADING_RELATIONS *
+txi_ext_inline_place_document_heading_in_list (
+                                     DOCUMENT *document, ELEMENT *heading)
+{
+  return place_heading_in_heading_relations (&document->headings_list, heading);
+}
+%}
 
 // Reader
 
@@ -907,6 +952,14 @@ char *element_print_details (ELEMENT *element, const char *fname_encoding=0,
 // document.h
 %newobject print_document_indices_information;
 char *print_document_indices_information (DOCUMENT *document);
+
+// structure_list.h
+%newobject print_nodes_list;
+char *print_nodes_list (DOCUMENT *document);
+%newobject print_sections_list;
+char *print_sections_list (DOCUMENT *document);
+%newobject print_headings_list;
+char *print_headings_list (DOCUMENT *document);
 
 
 // Helper functions

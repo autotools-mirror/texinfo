@@ -1,5 +1,34 @@
 2026-12-01  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/structure_list.c (NODE_RELATIONS_LIST)
+	(place_node_in_node_relations)
+	(SECTION_RELATIONS_LIST, HEADING_RELATIONS_LIST)
+	(place_section_in_section_relations)
+	(place_heading_in_heading_relations): add functions that put a
+	relation at the location specified in the element extra information
+	number.  They allow to place the relation after some empty NULL slots,
+	therefore the functions accessing the locations early on should not
+	assume that the slots are not NULL.  However, the caller is supposed
+	not to wait to fill the NULL slots such that later on for structuring
+	code, no NULL slot remain.
+
+	* tta/C/main/structure_list.c (free_node_relations_list)
+	(free_section_relations_list, free_heading_relations_list)
+	(print_section_relations_info_internal)
+	(print_node_relations_info_internal)
+	(print_heading_relations_info_internal): allow NULL relations in
+	lists.
+
+	* tta/swig/texinfo.i (place_document_node_in_list)
+	(place_document_section_in_list)
+	(place_document_heading_in_list): add functions to create relations
+	associated to elements and place them in document relations lists.
+
+	* tta/swig/texinfo.i (print_nodes_list, print_sections_list)
+	(print_headings_list): add, for debugging.
+
+2026-12-01  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/api_for_swig/swig_interface.c
 	(txi_ext_element_add_index_entry), tta/C/main/document.c
 	(document_add_index), tta/C/parsetexi/indices.c (add_index)

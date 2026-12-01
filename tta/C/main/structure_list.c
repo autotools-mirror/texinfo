@@ -26,6 +26,7 @@
 #include "document_types.h"
 #include "base_utils.h"
 #include "tree.h"
+#include "extra.h"
 #include "builtin_commands.h"
 /* xasprintf */
 #include "utils.h"
@@ -116,6 +117,7 @@ new_section_directions (void)
 }
 
 def_list_fns(NODE_RELATIONS_LIST, node_relations, NODE_RELATIONS *, 10);
+def_alloc_fns(NODE_RELATIONS_LIST, node_relations, NODE_RELATIONS *, 10);
 def_list_fns(CONST_NODE_RELATIONS_LIST, const_node_relations,
               const NODE_RELATIONS *, 10);
 
@@ -129,9 +131,13 @@ add_node_to_node_relations_list (NODE_RELATIONS_LIST *list, ELEMENT *e)
 
 def_list_fns(SECTION_RELATIONS_LIST, section_relations,
              SECTION_RELATIONS *, 10);
+def_alloc_fns(SECTION_RELATIONS_LIST, section_relations,
+              SECTION_RELATIONS *, 10);
 
 def_list_fns(HEADING_RELATIONS_LIST, heading_relations,
              HEADING_RELATIONS *, 10);
+def_alloc_fns(HEADING_RELATIONS_LIST, heading_relations,
+              HEADING_RELATIONS *, 10);
 
 SECTION_RELATIONS *
 add_section_to_section_relations_list (SECTION_RELATIONS_LIST *list,
@@ -188,6 +194,103 @@ insert_section_into_section_relations_list (SECTION_RELATIONS_LIST *list,
   return section;
 }
 
+/* Used in SWIG */
+/* insert at the index specified in element, but only if there is nothing
+   there already */
+/* this function, and the following allow to place the relation after some
+   empty NULL slots, therefore the functions accessing the locations early
+   on should not assume that the slots are not NULL.  However, the caller
+   is supposed not to wait to fill the NULL slots such that later on for
+   structuring code, no NULL slot remain */
+NODE_RELATIONS *
+place_node_in_node_relations (NODE_RELATIONS_LIST *node_relations,
+                                     ELEMENT *e)
+{
+  int status;
+  size_t node_number
+   = lookup_extra_integer (e, AI_key_node_number, &status);
+  if (status < 0)
+    return NULL;
+
+  if (node_number -1 < node_relations->number)
+    { /* do not replace */
+      if (node_relations->list[node_number -1])
+        return NULL;
+    }
+  else
+    {
+      init_to_(node_relations) (node_relations, node_number);
+      node_relations->number = node_number;
+    }
+
+  NODE_RELATIONS *result = new_node_relations (e);
+  node_relations->list[node_number -1] = result;
+
+  return result;
+}
+
+/* Used in SWIG */
+/* insert at the index specified in element, but only if there is nothing
+   there already */
+SECTION_RELATIONS *
+place_section_in_section_relations (
+                    SECTION_RELATIONS_LIST *section_relations,
+                                           ELEMENT *e)
+{
+  int status;
+  size_t section_number
+   = lookup_extra_integer (e, AI_key_section_number, &status);
+  if (status < 0)
+    return NULL;
+
+  if (section_number -1 < section_relations->number)
+    { /* do not replace */
+      if (section_relations->list[section_number -1])
+        return NULL;
+    }
+  else
+    {
+      init_to_(section_relations) (section_relations, section_number);
+      section_relations->number = section_number;
+    }
+
+  SECTION_RELATIONS *result = new_section_relations (e);
+  section_relations->list[section_number -1] = result;
+
+  return result;
+}
+
+/* Used in SWIG */
+/* insert at the index specified in element, but only if there is nothing
+   there already */
+HEADING_RELATIONS *
+place_heading_in_heading_relations (
+                    HEADING_RELATIONS_LIST *heading_relations,
+                                           ELEMENT *e)
+{
+  int status;
+  size_t heading_number
+   = lookup_extra_integer (e, AI_key_heading_number, &status);
+  if (status < 0)
+    return NULL;
+
+  if (heading_number -1 < heading_relations->number)
+    { /* do not replace */
+      if (heading_relations->list[heading_number -1])
+        return NULL;
+    }
+  else
+    {
+      init_to_(heading_relations) (heading_relations, heading_number);
+      heading_relations->number = heading_number;
+    }
+
+  HEADING_RELATIONS *result = new_heading_relations (e);
+  heading_relations->list[heading_number -1] = result;
+
+  return result;
+}
+
 void
 free_node_relations_list (NODE_RELATIONS_LIST *list)
 {
@@ -195,6 +298,8 @@ free_node_relations_list (NODE_RELATIONS_LIST *list)
   for (i = 0; i < list->number; i++)
     {
       NODE_RELATIONS *node_relations = list->list[i];
+      if (!node_relations)
+        continue;
       if (node_relations->menus)
         destroy_const_element_list (node_relations->menus);
       if (node_relations->node_descriptions)
@@ -223,6 +328,8 @@ free_section_relations_list (SECTION_RELATIONS_LIST *list)
   for (i = 0; i < list->number; i++)
     {
       SECTION_RELATIONS *section_relations = list->list[i];
+      if (!section_relations)
+        continue;
       free (section_relations->section_directions);
       free (section_relations->toplevel_directions);
       if (section_relations->section_children)
@@ -244,6 +351,8 @@ free_heading_relations_list (HEADING_RELATIONS_LIST *list)
   for (i = 0; i < list->number; i++)
     {
       HEADING_RELATIONS *heading_relations = list->list[i];
+      if (!heading_relations)
+        continue;
       if (heading_relations->hv)
         unregister_perl_data (heading_relations->hv);
       free (heading_relations);
@@ -310,6 +419,13 @@ static void
 print_section_relations_info_internal (const SECTION_RELATIONS *relations,
                                        size_t i, TEXT *result)
 {
+  if (!relations)
+    {
+    /* can happen if the relations are not placed in the document order */
+      text_printf (result, "%zu[0]", i+1);
+      text_append_n (result, "\n", 1);
+      return;
+    }
   const ELEMENT *element = relations->element;
   char *root_command_texi = print_root_command (element);
   if (!root_command_texi)
@@ -495,6 +611,13 @@ static void
 print_node_relations_info_internal (const NODE_RELATIONS *relations,
                                     size_t i, TEXT *result)
 {
+  if (!relations)
+    {
+    /* can happen if the relations are not placed in the document order */
+      text_printf (result, "%zu[0]", i+1);
+      text_append_n (result, "\n", 1);
+      return;
+    }
   const ELEMENT *element = relations->element;
   char *root_command_texi = print_root_command (element);
 
@@ -627,6 +750,13 @@ static void
 print_heading_relations_info_internal (const HEADING_RELATIONS *relations,
                                        size_t i, TEXT *result)
 {
+  if (!relations)
+    {
+    /* can happen if the relations are not placed in the document order */
+      text_printf (result, "%zu[0]", i+1);
+      text_append_n (result, "\n", 1);
+      return;
+    }
   const ELEMENT *element = relations->element;
   const ELEMENT *line_arg = element->e.c->contents.list[0];
   char *root_command_texi = 0;

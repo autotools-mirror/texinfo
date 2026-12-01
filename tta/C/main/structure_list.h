@@ -38,6 +38,16 @@ SECTION_RELATIONS *insert_section_into_section_relations_list (
                                  SECTION_RELATIONS_LIST *list,
                                  ELEMENT *e, size_t where);
 
+NODE_RELATIONS *place_node_in_node_relations (
+                                     NODE_RELATIONS_LIST *node_relations,
+                                     ELEMENT *e);
+SECTION_RELATIONS *place_section_in_section_relations (
+                    SECTION_RELATIONS_LIST *section_relations,
+                                           ELEMENT *e);
+HEADING_RELATIONS *place_heading_in_heading_relations (
+                    HEADING_RELATIONS_LIST *heading_relations,
+                                           ELEMENT *e);
+
 void free_node_relations_list (NODE_RELATIONS_LIST *list);
 void destroy_node_relations_list (NODE_RELATIONS_LIST *list);
 void free_section_relations_list (SECTION_RELATIONS_LIST *list);
