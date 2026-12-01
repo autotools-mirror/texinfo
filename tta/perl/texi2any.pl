@@ -1546,6 +1546,8 @@ require Texinfo::Parser;
 require Texinfo::Translations;
 require Texinfo::Document;
 Texinfo::Document->import();
+require Texinfo::Document::Indices;
+Texinfo::Document::Indices->import();
 require Texinfo::Structuring;
 Texinfo::Structuring->import();
 require Texinfo::Transformations;
@@ -2092,6 +2094,11 @@ while (@input_files) {
     my $result_structure
       = Texinfo::ManipulateTree::tree_print_details($tree,
                          $input_file_names_encoding, $test_level);
+    my $indices_info_text
+  = Texinfo::Document::Indices::print_document_indices_information($document);
+    if (defined($indices_info_text)) {
+      $result_structure .= "\nINDICES\n" . $indices_info_text;
+    }
     #my $float_text = Texinfo::Structuring::print_document_listoffloats($document);
     #my nodes_list_text = Texinfo::Structuring::print_nodes_list($document);
     #my sections_list_text = Texinfo::Structuring::print_sections_list($document);

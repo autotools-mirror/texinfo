@@ -1,3 +1,10 @@
+2026-12-01  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/texi2any.c (main): DUMP_STRUCTURE is a string.
+
+	* tta/C/texi2any.c (main), tta/perl/texi2any.pl: show indices
+	information when dumping the structure.
+
 2026-11-30  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/api_for_swig/swig_interface.c

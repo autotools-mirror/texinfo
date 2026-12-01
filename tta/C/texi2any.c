@@ -3292,7 +3292,7 @@ main (int argc, char *argv[], char *env[])
       dump_structure_option
         = GNUT_get_conf (program_options.options->DUMP_STRUCTURE.number);
 
-      if ((dump_structure_option && dump_structure_option->o.integer > 0)
+      if ((dump_structure_option && dump_structure_option->o.string)
           || debug >= 20)
         {
           const char *input_file_names_encoding
@@ -3302,6 +3302,8 @@ main (int argc, char *argv[], char *env[])
                     locale_encoding, &document->global_info, 0);
           char *debug_tree = tree_print_details (document->tree,
                                input_file_names_encoding, test_mode_set, 0);
+          char *indices_info_text
+            = print_document_indices_information (document);
           const char *output_encoding = 0;
           OPTION *out_encoding_option
             = GNUT_get_conf (
@@ -3333,6 +3335,14 @@ main (int argc, char *argv[], char *env[])
                     }
                   write_to_file (debug_tree, file_fh, dump_structure_name);
 
+                  if (indices_info_text && strcmp (indices_info_text, ""))
+                    {
+                      write_to_file ("\nINDICES\n", file_fh,
+                                     dump_structure_name);
+                      write_to_file (indices_info_text, file_fh,
+                                     dump_structure_name);
+                    }
+
                   if (fclose (file_fh))
                     {
                       txi_config_document_warn (
@@ -3351,7 +3361,10 @@ main (int argc, char *argv[], char *env[])
               if (output_encoding)
                 fprintf (stderr, "OUTPUT_ENCODING: %s\n", output_encoding);
               fprintf (stderr, "%s", debug_tree);
+              if (indices_info_text && strcmp (indices_info_text, ""))
+                fprintf (stderr, "\nINDICES\n%s", indices_info_text);
             }
+          free (indices_info_text);
           free (debug_tree);
         }
 
