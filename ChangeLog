@@ -1,5 +1,13 @@
 2026-12-01  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/document.c (destroy_document_information_except_tree),
+	tta/C/main/document_types.h (DOCUMENT), tta/C/parsetexi/end_line.c
+	(end_line_starting_block), tta/C/parsetexi/parser.c (parse_texi),
+	tta/C/parsetexi/parser_api.c (initialize_parsing): move
+	parser_float_records to document in the float_records new field.
+
+2026-12-01  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/api_for_swig/swig_interface.c (*_by_index): fix negative index
 	addition.
 

@@ -68,8 +68,6 @@ const char *linecommand_expansion_delimiters = " \t\v\f" "{}@";
 
 DOCUMENT *parsed_document = 0;
 
-FLOAT_RECORD_LIST parser_float_records;
-
 C_HASHMAP warned_deprecated_commands;
 
 /* Check if the contents of S2 appear at S1). */
@@ -2892,7 +2890,7 @@ parse_texi (ELEMENT *current_elt)
 
   parsed_document->tree = current;
 
-  float_list_to_listoffloats_list (&parser_float_records,
+  float_list_to_listoffloats_list (&parsed_document->float_records,
                                    &parsed_document->listoffloats);
 
   parsed_document = 0;
