@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-01.21}
+\def\texinfoversion{2026-12-01.22}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4589,7 +4589,6 @@ $$%
 \def\setuptable#1{%
   \def\firstarg{#1}%
   \ifx\firstarg\xendsetuptable
-    \lastcolumn = \colcount
     \let\go = \relax
   \else\ifx\firstarg\xcolumnfractions
     \global\setpercenttrue
@@ -4620,6 +4619,7 @@ $$%
 \def\setuptablecolumnfractions#1{%
   \def\firstarg{#1}%
   \ifx\firstarg\xendsetuptable
+    \lastcolumn = \colcount
     \let\go = \relax
   \else
      % Put the argument back for the \pickupwholefraction call, so

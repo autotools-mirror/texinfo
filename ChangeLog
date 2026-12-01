@@ -1,5 +1,10 @@
 2026-12-01  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.tex (\setuptable): Save column count with
+	@columnfractions, as intended.
+
+2026-12-01  Gavin Smith <gavinsmith0123@gmail.com>
+
 	Split multitable inter-column space evenly between columns
 
 	* doc/texinfo.tex (\lastcolumn): New.
