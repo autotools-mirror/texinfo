@@ -32,6 +32,8 @@
 /* for ultimate_index xasprintf */
 #include "utils.h"
 #include "command_stack.h"
+/* document_add_index */
+#include "document.h"
 /* for global_parser_conf */
 #include "parser_conf.h"
 /*
@@ -97,21 +99,6 @@ add_index_command (char *cmdname, INDEX *idx)
   associate_command_to_index (new, idx);
 }
 
-static INDEX *
-add_index_internal (char *name, int in_code)
-{
-  INDEX_LIST *indices = &parsed_document->indices_info;
-  INDEX *idx = (INDEX *) malloc (sizeof (INDEX));
-
-  memset (idx, 0, sizeof (INDEX));
-  idx->name = name;
-  idx->in_code = in_code;
-
-  add_(index) (indices, idx);
-
-  return idx;
-}
-
 
 
 /* Add a user defined index with the name NAME */
@@ -123,7 +110,7 @@ add_index (const char *name, int in_code)
   char *cmdname;
 
   if (!idx)
-    idx = add_index_internal (strdup (name), in_code);
+    idx = document_add_index (parsed_document, name, in_code);
 
   /* For example, "rq" -> "rqindex". */
   xasprintf (&cmdname, "%s%s", name, "index");
@@ -195,7 +182,7 @@ init_index_commands (void)
 
   for (p = default_indices; p->name; p++)
     {
-      idx = add_index_internal (strdup (p->name), p->in_code);
+      idx = document_add_index (parsed_document, p->name, p->in_code);
 
       /* Both @cpindex and @cindex are associated. */
       associate_command_to_index (p->cmd2, idx);

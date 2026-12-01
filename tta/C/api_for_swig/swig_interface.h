@@ -68,6 +68,12 @@ INDEX *txi_ext_index_entry_index_info (DOCUMENT *document,
 
 
 
+void txi_ext_document_add_default_indices (DOCUMENT *document);
+void txi_ext_document_set_merged_index (DOCUMENT *document,
+                        const char *from_index, const char *to_index);
+void txi_ext_document_set_index_in_code (DOCUMENT *document,
+                         const char *index_name, int in_code);
+
 ELEMENT *txi_ext_store_new_element (DOCUMENT *document, const char *type_name,
                                     const char *command_name);
 

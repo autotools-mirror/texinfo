@@ -401,7 +401,22 @@ const ELEMENT_LIST *txi_ext_document_global_command_list (DOCUMENT *document,
                                                           const char *cmdname);
 
 // New document and document tree
-DOCUMENT *new_document (void);
+%rename(new_document) txi_ext_inline_new_document;
+%inline %{
+DOCUMENT *txi_ext_inline_new_document (void);
+%}
+
+%{
+DOCUMENT *
+txi_ext_inline_new_document (void)
+{
+  DOCUMENT *document = new_document ();
+  txi_ext_document_add_default_indices (document);
+  return document;
+}
+
+%}
+
 %rename(set_document_root) txi_ext_inline_set_document_root;
 %inline %{
 void txi_ext_inline_set_document_root (DOCUMENT *document,
@@ -416,6 +431,16 @@ txi_ext_inline_set_document_root (DOCUMENT *document,
   document->tree = root_element;
 }
 %}
+
+// set document merged indices and in_code, it is not in the
+// tree directly, but only in the indices in the document
+%rename(document_set_merged_index) txi_ext_document_set_merged_index;
+void txi_ext_document_set_merged_index (DOCUMENT *document,
+                        const char *from_index, const char *to_index);
+%rename(document_set_index_in_code) txi_ext_document_set_index_in_code;
+void txi_ext_document_set_index_in_code (DOCUMENT *document,
+                         const char *index_name, int in_code);
+
 
 // global commands
 //void set_document_global_command_list (DOCUMENT *document,

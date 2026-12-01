@@ -555,6 +555,58 @@ txi_ext_index_entry_index_info (DOCUMENT *document, INDEX_ENTRY *index_entry)
                                      entry_index_name);
 }
 
+/* new document */
+
+void
+txi_ext_document_add_default_indices (DOCUMENT *document)
+{
+  /* same data in parsetexi/indices.c init_index_commands */
+  static const struct DEFAULT_INDEX_CODE {char *name; int in_code;}
+   *p, default_indices[] = {
+    {"cp", 0},
+    {"fn", 1},
+    {"vr", 1},
+    {"ky", 1},
+    {"pg", 1},
+    {"tp", 1},
+    {0, 0},
+  };
+
+  for (p = default_indices; p->name; p++)
+    document_add_index (document, p->name, p->in_code);
+}
+
+void
+txi_ext_document_set_merged_index (DOCUMENT *document,
+                        const char *from_index, const char *to_index)
+{
+  INDEX *from_idx = indices_info_index_by_name (&document->indices_info,
+                                                from_index);
+
+  if (!from_idx)
+    from_idx = document_add_index (document, from_index, 0);
+
+  INDEX *to_idx = indices_info_index_by_name (&document->indices_info,
+                                              to_index);
+
+  if (!to_idx)
+    to_idx = document_add_index (document, to_index, 0);
+
+  from_idx->merged_in = to_idx;
+}
+
+void
+txi_ext_document_set_index_in_code (DOCUMENT *document,
+                         const char *index_name, int in_code)
+{
+  INDEX *idx = indices_info_index_by_name (&document->indices_info,
+                                           index_name);
+
+  if (!idx)
+    idx = document_add_index (document, index_name, 0);
+
+  idx->in_code = in_code;
+}
 
 /* New element and element modification */
 
@@ -770,7 +822,8 @@ txi_ext_set_element_attribute_string_list (ELEMENT *element,
   return 0;
 }
 
-/* adds the index if needed, set the element extra index entry, and add an
+/* adds the index if needed (should not if the indices are already added
+   in the document order), set the element extra index entry, and add an
    index entry in the index */
 int
 txi_ext_element_add_index_entry (DOCUMENT *document, ELEMENT *element,
@@ -781,15 +834,9 @@ txi_ext_element_add_index_entry (DOCUMENT *document, ELEMENT *element,
 
   INDEX *idx = indices_info_index_by_name (&document->indices_info,
                                            index_name);
-  if (!idx)
-    {/* add a function? */
-      idx = (INDEX *) malloc (sizeof (INDEX));
-      memset (idx, 0, sizeof (INDEX));
-      idx->name = strdup (index_name);
-      /* TODO: need to set in_code somewhere.  Here for default indices? */
 
-      add_(index) (&document->indices_info, idx);
-    }
+  if (!idx)
+    idx = document_add_index (document, index_name, 0);
 
   INDEX_ENTRY_LOCATION *index_entry = (INDEX_ENTRY_LOCATION *)
            malloc (sizeof (INDEX_ENTRY_LOCATION));

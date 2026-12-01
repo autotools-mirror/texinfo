@@ -302,6 +302,21 @@ set_document_options (DOCUMENT *document, const OPTIONS_LIST *program_options,
   register_document_options (document, options, sorted_options);
 }
 
+INDEX *
+document_add_index (DOCUMENT *document, const char *name, int in_code)
+{
+  INDEX_LIST *indices = &document->indices_info;
+  INDEX *idx = (INDEX *) malloc (sizeof (INDEX));
+
+  memset (idx, 0, sizeof (INDEX));
+  idx->name = strdup (name);
+  idx->in_code = in_code;
+
+  add_(index) (indices, idx);
+
+  return idx;
+}
+
 const MERGED_INDICES *
 document_merged_indices (DOCUMENT *document)
 {
