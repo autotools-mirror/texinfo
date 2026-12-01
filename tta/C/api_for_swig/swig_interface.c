@@ -191,7 +191,7 @@ txi_ext_const_element_list_element_by_index (CONST_ELEMENT_LIST *element_list,
     return 0;
 
   if (index < 0)
-    index = (int) element_list->number - index;
+    index = (int) element_list->number + index;
 
   if (index < 0 || (size_t) index >= element_list->number)
     return 0;
@@ -212,7 +212,7 @@ txi_ext_string_list_string_by_index (STRING_LIST *string_list, int index)
     return 0;
 
   if (index < 0)
-    index = (int) string_list->number - index;
+    index = (int) string_list->number + index;
 
   if (index < 0 || (size_t) index >= string_list->number)
     return 0;
@@ -875,7 +875,7 @@ txi_ext_section_relation_list_section_relation_by_index (
     return 0;
 
   if (index < 0)
-    index = (int) section_relation_list->number - index;
+    index = (int) section_relation_list->number + index;
 
   if (index < 0 || (size_t) index >= section_relation_list->number)
     return 0;
@@ -1114,7 +1114,7 @@ txi_ext_float_list_float_by_index (FLOAT_INFORMATION_LIST *float_list,
     return 0;
 
   if (index < 0)
-    index = (int) float_list->number - index;
+    index = (int) float_list->number + index;
 
   if (index < 0 || (size_t) index >= float_list->number)
     return 0;

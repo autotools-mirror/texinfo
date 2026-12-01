@@ -1,5 +1,10 @@
 2026-12-01  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/api_for_swig/swig_interface.c (*_by_index): fix negative index
+	addition.
+
+2026-12-01  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/structure_list.c (NODE_RELATIONS_LIST)
 	(place_node_in_node_relations)
 	(SECTION_RELATIONS_LIST, HEADING_RELATIONS_LIST)
