@@ -1,3 +1,21 @@
+2026-12-01  Gavin Smith <gavinsmith0123@gmail.com>
+
+	Split multitable inter-column space evenly between columns
+
+	* doc/texinfo.tex (\lastcolumn): New.
+	(\setuptable): Record the total number of columns in \lastcolumn.
+	(\domultitable): Instead of adding 12pt of space to the left of
+	of all columns except the leftmost, add 6pt leftward and 6pt
+	rightward of all columns (except to the left of the leftmost
+	and to the right of the rightmost).  Edit comments.
+
+	* doc/texinfo.texi (Multitable Column Widths): Update.
+	
+	This will give a place for a vertical rule between columns.
+	This also reduces the extent to which the leftmost column with
+	@columnfractions is wider than other columns, although there wasn't
+	a significant effect in the manuals I checked.
+
 2026-11-30  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* doc/texinfo.tex (\setuptable): Split implementation into reading
