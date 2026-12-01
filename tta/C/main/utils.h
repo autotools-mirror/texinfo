@@ -174,6 +174,7 @@ char *remove_extension (const char *input_string);
 char *file_separator_canonpath (const char *input_file);
 char *normalize_encoding_name (const char *text, int *possible_encoding);
 
+SOURCE_MARK *new_source_mark (enum source_mark_type type);
 /* create a new element based on type and command name */
 ELEMENT *new_element_from_names (const char *type_name,
                                  const char *command_name);

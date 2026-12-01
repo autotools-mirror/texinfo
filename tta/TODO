@@ -10,8 +10,10 @@ This is the todo list for texi2any
 Before next release
 ===================
 
-When an extra information is added, and sometime modified, the SWIG
-interface should be updated.
+Add to SWIG interface to be able to set the document information
+as usually done by the parser
+
+document what is in the DUMP_STRUCTURE output (indices info...)
 
 If svg is added for @image, for INFO_MATH_IMAGES, could be used:
 dvisvgm --page=1- -o tex_info_images/tex_info_math2img%p.svg $encoded_math2img_dvi_basefile

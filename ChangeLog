@@ -1,5 +1,27 @@
 2026-12-01  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/utils.c (new_source_mark),
+	tta/C/parsetexi/source_marks.c: move new_source_mark to utils.c.
+
+	* tta/C/api_for_swig/swig_interface.c (source_marks_names)
+	(txi_ext_source_mark_get_type, txi_ext_source_mark_get_status)
+	(txi_ext_element_add_source_mark), tta/swig/texinfo.i
+	(source_mark_get_type, source_mark_get_status)
+	(element_add_source_mark): add getting strings of source mark status
+	and type, and setting source mark of an element.
+
+	* tta/C/api_for_swig/swig_interface.c (txi_ext_register_string)
+	(txi_ext_set_source_info), tta/swig/texinfo.i (register_string)
+	(set_source_info): add to register a string and to set source_info for
+	an element.
+
+	* tta/swig/texinfo.i (add_string): use add_string instead of
+	add_to_string_list to have the string allocated.
+
+	* tta/swig/texinfo.i (print_document_indices_information): add.
+
+2026-12-01  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/texi2any.c (main): DUMP_STRUCTURE is a string.
 
 	* tta/C/texi2any.c (main), tta/perl/texi2any.pl: show indices

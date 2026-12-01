@@ -33,6 +33,9 @@ const ELEMENT *txi_ext_const_element_list_element_by_index (
 int txi_ext_const_element_list_elements_number (
                                      CONST_ELEMENT_LIST *element_list);
 
+const char *txi_ext_source_mark_get_type (SOURCE_MARK *source_mark);
+const char *txi_ext_source_mark_get_status (SOURCE_MARK *source_mark);
+
 STRING_LIST *txi_ext_enumerate_element_attributes (const ELEMENT *element);
 
 int txi_ext_element_attribute_integer (const ELEMENT *element,
@@ -63,11 +66,22 @@ INDEX_ENTRY *txi_ext_element_index_entry (DOCUMENT *document,
 INDEX *txi_ext_index_entry_index_info (DOCUMENT *document,
                                        INDEX_ENTRY *index_entry);
 
+
+
 ELEMENT *txi_ext_store_new_element (DOCUMENT *document, const char *type_name,
                                     const char *command_name);
 
 void txi_ext_element_reset_text (ELEMENT *element);
 void txi_ext_element_append_text (ELEMENT *element, const char *text);
+
+
+char *txi_ext_register_string (DOCUMENT *document, const char *string);
+void txi_ext_set_source_info (ELEMENT *element, int line_nr,
+                              char *file_name, char *macro);
+
+void txi_ext_element_add_source_mark (ELEMENT *element,
+     const char *type, const char *status, int position, int counter,
+     const char *line, ELEMENT *source_mark_element);
 
 int txi_ext_set_element_attribute_integer (ELEMENT *element,
                                            const char *attribute, int value);

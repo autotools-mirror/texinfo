@@ -41,21 +41,6 @@ static const char *source_marks_names[SM_type_expanded_conditional_command + 1] 
 
 static int source_marks_counters[SM_type_expanded_conditional_command + 1];
 
-SOURCE_MARK *
-new_source_mark (enum source_mark_type type)
-{
-  SOURCE_MARK *source_mark = malloc (sizeof (SOURCE_MARK));
-
-  /* Zero all elements */
-  memset (source_mark, 0, sizeof (*source_mark));
-
-  source_mark->type = type;
-  source_mark->counter = -1;
-  source_mark->status = SM_status_none;
-  return source_mark;
-}
-
-/* ELEMENT should be the parent container. */
 void
 place_source_mark (ELEMENT *e, SOURCE_MARK *source_mark)
 {

@@ -46,6 +46,8 @@
 #include "utils.h"
 #include "builtin_commands.h"
 #include "errors.h"
+/* add_source_mark */
+#include "manipulate_tree.h"
 #include "document.h"
 #include "convert_to_text.h"
 #include "swig_element_data.h"
@@ -308,6 +310,30 @@ txi_ext_element_source_info (ELEMENT *element)
   return &element->e.c->source_info;
 }
 
+/* same as in parsetexi/source_marks.c */
+static const char *source_marks_names[SM_type_expanded_conditional_command +1] =
+{
+    0,
+  #define sm_type(name) #name,
+    SM_TYPES_LIST
+  #undef sm_type
+};
+
+const char *
+txi_ext_source_mark_get_type (SOURCE_MARK *source_mark)
+{
+  return source_marks_names[source_mark->type];
+}
+
+/* should remain in sync with enum source_mark_status source_mark_types.h */
+static const char *source_mark_status_names[] = {"none", "start", "end"};
+
+const char *
+txi_ext_source_mark_get_status (SOURCE_MARK *source_mark)
+{
+  return source_mark_status_names[source_mark->status];
+}
+
 int
 txi_ext_element_attribute_integer (const ELEMENT *element,
                                    const char *attribute,
@@ -559,6 +585,61 @@ txi_ext_element_append_text (ELEMENT *element, const char *text)
 {
   if (type_data[element->type].flags & TF_text)
     text_append (element->e.text, text);
+}
+
+char *
+txi_ext_register_string (DOCUMENT *document, const char *string)
+{
+  return add_string (document->small_strings, string);
+}
+
+void
+txi_ext_set_source_info (ELEMENT *element, int line_nr,
+                         char *file_name, char *macro)
+{
+  if (line_nr > 0)
+    element->e.c->source_info.line_nr = line_nr;
+  if (file_name)
+    element->e.c->source_info.file_name = file_name;
+  if (macro)
+    element->e.c->source_info.macro = macro;
+}
+
+void
+txi_ext_element_add_source_mark (ELEMENT *element,
+     const char *type, const char *status, int position, int counter,
+     const char *line, ELEMENT *source_mark_element)
+{
+  int i;
+  enum source_mark_type sm_type = SM_type_none;
+
+  for (i = 1; i < SM_type_expanded_conditional_command +1; i++)
+    {
+      if (!strcmp (type, source_marks_names[i]))
+        {
+          sm_type = i;
+          break;
+        }
+    }
+  if (sm_type != SM_type_none)
+    {
+      SOURCE_MARK *source_mark = new_source_mark (sm_type);
+      source_mark->counter = counter;
+      source_mark->position = position;
+      for (i = 0; i < SM_status_end +1; i++)
+        {
+          if (!strcmp (status, source_mark_status_names[i]))
+            {
+              source_mark->status = i;
+              break;
+            }
+        }
+      if (source_mark_element)
+        source_mark->element = source_mark_element;
+      if (line)
+        source_mark->line = strdup (line);
+      add_source_mark (source_mark, element);
+    }
 }
 
 int

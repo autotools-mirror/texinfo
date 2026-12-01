@@ -21,7 +21,6 @@
 #include "source_mark_types.h"
 #include "tree_types.h"
 
-SOURCE_MARK *new_source_mark (enum source_mark_type type);
 void place_source_mark (ELEMENT *e, SOURCE_MARK *source_mark);
 void register_source_mark (ELEMENT *e, SOURCE_MARK *source_mark);
 void transfer_source_marks (ELEMENT *from_e, ELEMENT *e, size_t added_len);

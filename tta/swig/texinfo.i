@@ -156,7 +156,7 @@ int txi_ext_const_element_list_elements_number (CONST_ELEMENT_LIST *element_list
 
 // string list
 STRING_LIST *new_string_list (void);
-void add_to_string_list (STRING_LIST *strings_list, char *string);
+void add_string (STRING_LIST *strings_list, const char *string);
 void destroy_strings_list (STRING_LIST *strings);
 %rename(string_list_string_by_index) txi_ext_string_list_string_by_index;
 char *txi_ext_string_list_string_by_index (STRING_LIST *string_list, int index);
@@ -400,7 +400,7 @@ ELEMENT *txi_ext_document_global_unique_command (DOCUMENT *document,
 const ELEMENT_LIST *txi_ext_document_global_command_list (DOCUMENT *document,
                                                           const char *cmdname);
 
-// New document and tree
+// New document and document tree
 DOCUMENT *new_document (void);
 %rename(set_document_root) txi_ext_inline_set_document_root;
 %inline %{
@@ -416,8 +416,6 @@ txi_ext_inline_set_document_root (DOCUMENT *document,
   document->tree = root_element;
 }
 %}
-
-// targets.h
 
 // global commands
 //void set_document_global_command_list (DOCUMENT *document,
@@ -464,6 +462,8 @@ int txi_ext_sorted_index_entries_number (
 // FIXME remove to avoid needing translations in the interface?
 // no language tailoring available, since we use C code only and there
 // is no language tailoring for index sorting in C only.
+// TODO there is no documented language tailoring in Perl either, verify
+// function calls?
 %rename(get_index_sorted_by_index) txi_ext_inline_get_index_sorted_by_index;
 const INDEX_SORTED_BY_INDEX *txi_ext_inline_get_index_sorted_by_index (
                            DOCUMENT *document,
@@ -546,6 +546,11 @@ SOURCE_INFO *txi_ext_element_source_info (ELEMENT *element);
 int txi_ext_element_source_marks_number (ELEMENT *element);
 %rename(element_get_source_mark) txi_ext_element_get_source_mark;
 SOURCE_MARK *txi_ext_element_get_source_mark (ELEMENT *element, int index);
+
+%rename(source_mark_get_type) txi_ext_source_mark_get_type;
+const char *txi_ext_source_mark_get_type (SOURCE_MARK *source_mark);
+%rename(source_mark_get_status) txi_ext_source_mark_get_status;
+const char *txi_ext_source_mark_get_status (SOURCE_MARK *source_mark);
 
 %inline %{
 enum attribute_type {att_type_none, att_type_string, att_type_string_list,
@@ -636,12 +641,31 @@ ELEMENT *txi_ext_store_new_element (DOCUMENT *document, const char *type_name,
 %rename(new_element) new_element_from_names;
 ELEMENT *new_element_from_names (const char *type_name, const char *command_name);
 
-// targets.h
-
 %rename(element_reset_text) txi_ext_element_reset_text;
 void txi_ext_element_reset_text (ELEMENT *element);
 %rename(element_append_text) txi_ext_element_append_text;
 void txi_ext_element_append_text (ELEMENT *element, const char *text);
+
+// tree.h
+// To set both children and parent
+void add_element_to_element_contents (ELEMENT *parent, ELEMENT *e);
+
+// swig_interface.h
+// register string such that it is only deallocated when destructing
+// the document
+%rename(register_string) txi_ext_register_string;
+char *txi_ext_register_string (DOCUMENT *document, const char *string);
+
+// the file_name and macro memory should be retained somewhere else,
+// typically using register_string.
+%rename(set_source_info) txi_ext_set_source_info;
+void txi_ext_set_source_info (ELEMENT *element, int line_nr,
+                              char *file_name, char *macro);
+
+%rename(element_add_source_mark) txi_ext_element_add_source_mark;
+void txi_ext_element_add_source_mark (ELEMENT *element,
+     const char *type, const char *status, int position, int counter,
+     const char *line, ELEMENT *source_mark_element);
 
 %rename(set_element_attribute_integer) txi_ext_set_element_attribute_integer;
 int txi_ext_set_element_attribute_integer (ELEMENT *element,
@@ -666,9 +690,6 @@ int txi_ext_set_element_attribute_string_list (ELEMENT *element,
 %rename(element_add_index_entry) txi_ext_element_add_index_entry;
 int txi_ext_element_add_index_entry (DOCUMENT *document, ELEMENT *element,
                                  const char *index_name, int entry_number);
-
-// tree.h
-void add_element_to_element_contents (ELEMENT *parent, ELEMENT *e);
 
 
 // Nodes, sections and headings relations
@@ -857,6 +878,10 @@ char *tree_print_details (ELEMENT *tree, const char *fname_encoding=0,
 %newobject element_print_details;
 char *element_print_details (ELEMENT *element, const char *fname_encoding=0,
                              int use_filename=0);
+
+// document.h
+%newobject print_document_indices_information;
+char *print_document_indices_information (DOCUMENT *document);
 
 
 // Helper functions

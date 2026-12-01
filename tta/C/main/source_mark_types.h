@@ -41,6 +41,7 @@ enum source_mark_type {
   #undef sm_type
 };
 
+/* should remain in sync with source_mark_status_names in swig_interface.c */
 enum source_mark_status {
    SM_status_none,
    SM_status_start,
