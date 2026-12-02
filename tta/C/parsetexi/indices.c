@@ -334,21 +334,3 @@ set_non_ignored_space_in_index_before_command (ELEMENT *content)
     }
 }
 
-
-
-void
-resolve_indices_merged_in (const INDEX_LIST *indices_info)
-{
-  size_t i;
-  for (i = 0; i < indices_info->number; i++)
-    {
-      INDEX *idx = indices_info->list[i];
-      if (idx->merged_in)
-        {
-          /* This index is merged in another one. */
-          INDEX *ultimate = ultimate_index (idx);
-          idx->merged_in = ultimate;
-        }
-    }
-}
-

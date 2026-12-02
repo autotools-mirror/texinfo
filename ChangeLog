@@ -1,5 +1,13 @@
 2026-12-02  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/manipulate_indices.c (resolve_indices_merged_in),
+	tta/C/parsetexi/indices.c: move resolve_indices_merged_in to
+	manipulate_indices.c.
+
+	* tta/swig/texinfo.i (document_resolve_indices_merged_in): add.
+
+2026-12-02  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/swig/texinfo.i (add_to_document_float_record_list)
 	(document_float_list_to_listoffloats_list): add to register float in
 	float records and to turn float records to document list of floats.

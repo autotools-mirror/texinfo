@@ -435,6 +435,12 @@ txi_ext_inline_set_document_root (DOCUMENT *document,
 }
 %}
 
+// TODO add STTF_* flags to trigger calls to resolve_indices_merged_in,
+// float_list_to_listoffloats_list and set_labels_identifiers_target
+// instead of separate functions here?  And  do it in strcuture, not
+// at the end of parsing?
+// In perl, it would mean doing it in the main program.
+
 // set document merged indices and in_code, it is not in the
 // tree directly, but only in the indices in the document
 %rename(document_set_merged_index) txi_ext_document_set_merged_index;
@@ -443,6 +449,19 @@ void txi_ext_document_set_merged_index (DOCUMENT *document,
 %rename(document_set_index_in_code) txi_ext_document_set_index_in_code;
 void txi_ext_document_set_index_in_code (DOCUMENT *document,
                          const char *index_name, int in_code);
+
+%rename(document_resolve_indices_merged_in) txi_ext_inline_document_resolve_indices_merged_in;
+%inline %{
+void txi_ext_inline_document_resolve_indices_merged_in (DOCUMENT *document);
+%}
+
+%{
+void
+txi_ext_inline_document_resolve_indices_merged_in (DOCUMENT *document)
+{
+  resolve_indices_merged_in (&document->indices_info);
+}
+%}
 
 // set float records in document based on information in float element
 %rename(add_to_document_float_record_list) txi_ext_inline_add_to_document_float_record_list;

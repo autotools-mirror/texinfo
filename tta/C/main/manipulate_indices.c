@@ -51,6 +51,24 @@
 #include "unicode.h"
 #include "manipulate_indices.h"
 
+/* inlined in _parse_texi in Texinfo::ParserNonXS in Perl */
+/* used in SWIG too */
+void
+resolve_indices_merged_in (const INDEX_LIST *indices_info)
+{
+  size_t i;
+  for (i = 0; i < indices_info->number; i++)
+    {
+      INDEX *idx = indices_info->list[i];
+      if (idx->merged_in)
+        {
+          /* This index is merged in another one. */
+          INDEX *ultimate = ultimate_index (idx);
+          idx->merged_in = ultimate;
+        }
+    }
+}
+
 /* corresponding perl code in Texinfo::Indices */
 
 MERGED_INDICES *

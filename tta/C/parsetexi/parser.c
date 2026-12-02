@@ -55,8 +55,7 @@
 #include "labels.h"
 /* MACRO lookup_macro new_macro handle_macro fetch_value */
 #include "macro.h"
-/* for resolve_indices_merged_in */
-#include "indices.h"
+#include "manipulate_indices.h"
 /* handle_other_command handle_line_command
    handle_block_command handle_brace_command */
 #include "handle_commands.h"
