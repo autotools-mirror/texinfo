@@ -77,6 +77,11 @@ void txi_ext_document_set_index_in_code (DOCUMENT *document,
 void txi_ext_document_register_target_label (DOCUMENT *document,
                                         ELEMENT *target_element);
 
+void txi_ext_document_add_global_multi_command (DOCUMENT *document,
+                                           ELEMENT *element);
+void txi_ext_document_set_global_uniq_command (DOCUMENT *document,
+                                           ELEMENT *element);
+
 char *txi_ext_working_encoding (const char *input_encoding_name);
 
 void txi_ext_document_set_global_information (DOCUMENT *document,

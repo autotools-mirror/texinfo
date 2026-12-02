@@ -622,6 +622,67 @@ txi_ext_document_register_target_label (DOCUMENT *document,
                             normalized);
 }
 
+void
+txi_ext_document_add_global_multi_command (DOCUMENT *document,
+                                           ELEMENT *element)
+{
+  enum command_id cmd = element_builtin_data_cmd (element);
+  ELEMENT_LIST *element_list = 0;
+  GLOBAL_COMMANDS *global_commands_ref = &document->global_commands;
+
+  if (!(command_data[cmd].flags & CF_global))
+    return;
+
+  switch (cmd)
+    {
+#define GLOBAL_CASE(cmx) \
+     case CM_##cmx: \
+       element_list = &global_commands_ref->cmx; \
+       break;
+
+     case CM_footnote:
+       element_list = &global_commands_ref->footnotes;
+       break;
+
+     case CM_float:
+       element_list = &global_commands_ref->floats;
+       break;
+
+#include "global_multi_commands_case.c"
+
+#undef GLOBAL_CASE
+     default:
+       return;
+    }
+  add_(element) (element_list, element);
+  // NOTE we could check/reset AI_key_global_command_number here
+}
+
+void
+txi_ext_document_set_global_uniq_command (DOCUMENT *document,
+                                           ELEMENT *element)
+{
+  enum command_id cmd = element_builtin_data_cmd (element);
+  GLOBAL_COMMANDS *global_commands_ref = &document->global_commands;
+
+  if (!(command_data[cmd].flags & CF_global_unique))
+    return;
+
+  switch (cmd)
+    {
+#define GLOBAL_UNIQUE_CASE(cmd) \
+     case CM_##cmd: \
+       global_commands_ref->cmd = element; \
+       break;
+
+#include "global_unique_commands_case.c"
+
+#undef GLOBAL_UNIQUE_CASE
+     default:
+       return ;
+    }
+}
+
 char *
 txi_ext_working_encoding (const char *input_encoding_name)
 {

@@ -488,15 +488,15 @@ txi_ext_inline_document_resolve_indices_merged_in (DOCUMENT *document)
 }
 %}
 
-// global commands
-//void set_document_global_command_list (DOCUMENT *document,
-//                                       const char *cmdname,
-//                                       ELEMENT_LIST *commands);
-// need to implement something similar to utils.c get_cmd_global_multi_command
-// but to set, not to get in api_for_swig.
-//void set_document_global_unique_command (DOCUMENT *document,
-//                                         const char *cmdname,
-//                                         ELEMENT *command);
+// set
+%rename(document_add_global_multi_command) txi_ext_document_add_global_multi_command;
+void txi_ext_document_add_global_multi_command (DOCUMENT *document,
+                                           ELEMENT *element);
+
+%rename(document_set_global_uniq_command) txi_ext_document_set_global_uniq_command;
+void txi_ext_document_set_global_uniq_command (DOCUMENT *document,
+                                           ELEMENT *element);
+
 
 // Index and index sorting and associated data
 
