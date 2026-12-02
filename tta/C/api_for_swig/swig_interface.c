@@ -653,24 +653,17 @@ txi_ext_element_append_text (ELEMENT *element, const char *text)
     text_append (element->e.text, text);
 }
 
-char *
-txi_ext_register_string (DOCUMENT *document, const char *string)
+SOURCE_INFO *
+txi_ext_new_source_info (const char *file_name, const char *macro,
+                         DOCUMENT *document)
 {
-  char *added_string = add_string (document->small_strings, string);
-  /* fprintf (stderr, "register %p %s\n", added_string, added_string); */
-  return added_string;
-}
-
-void
-txi_ext_set_source_info (ELEMENT *element, int line_nr,
-                         char *file_name, char *macro)
-{
-  if (line_nr > 0)
-    element->e.c->source_info.line_nr = line_nr;
+  SOURCE_INFO *source_info = (SOURCE_INFO *) malloc (sizeof (SOURCE_INFO));
+  memset (source_info, 0, sizeof (SOURCE_INFO));
   if (file_name)
-    element->e.c->source_info.file_name = file_name;
+    source_info->file_name = add_string (document->small_strings, file_name);
   if (macro)
-    element->e.c->source_info.macro = macro;
+    source_info->macro = add_string (document->small_strings, macro);
+  return source_info;
 }
 
 void

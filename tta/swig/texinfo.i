@@ -776,16 +776,39 @@ void txi_ext_element_append_text (ELEMENT *element, const char *text);
 void add_element_to_element_contents (ELEMENT *parent, ELEMENT *e);
 
 // swig_interface.h
-// register string such that it is only deallocated when destructing
-// the document
-%rename(register_string) txi_ext_register_string;
-char *txi_ext_register_string (DOCUMENT *document, const char *string);
+// register strings and return a new source info that should be reused
+// for the same file_name and macro pair
+%rename(new_source_info) txi_ext_new_source_info;
+SOURCE_INFO *txi_ext_new_source_info (char *file_name, char *macro,
+                                      DOCUMENT *document);
 
-// the file_name and macro memory should be retained somewhere else,
-// typically using register_string.
-%rename(set_source_info) txi_ext_set_source_info;
-void txi_ext_set_source_info (ELEMENT *element, int line_nr,
-                              char *file_name, char *macro);
+%rename(set_element_source_info) txi_ext_inline_set_element_source_info;
+%inline %{
+void txi_ext_inline_set_element_source_info (ELEMENT *element,
+                                             SOURCE_INFO *source_info);
+%}
+
+%{
+void
+txi_ext_inline_set_element_source_info (ELEMENT *element,
+                                             SOURCE_INFO *source_info)
+{
+  element->e.c->source_info = *source_info;
+}
+%}
+
+%rename(destroy_source_info) txi_ext_inline_destroy_source_info;
+%inline %{
+void txi_ext_inline_destroy_source_info (SOURCE_INFO *source_info);
+%}
+
+%{
+void
+txi_ext_inline_destroy_source_info (SOURCE_INFO *source_info)
+{
+  free (source_info);
+}
+%}
 
 %rename(element_add_source_mark) txi_ext_element_add_source_mark;
 void txi_ext_element_add_source_mark (ELEMENT *element,

@@ -1,5 +1,15 @@
 2026-12-02  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/api_for_swig/swig_interface.c (txi_ext_new_source_info),
+	tta/swig/texinfo.i (new_source_info, set_element_source_info)
+	(destroy_source_info): change the interface for source_info, to reuse
+	a source info created from a file name string and a macro string.  Add
+	new_source_info, where strings are registered without user action,
+	remove register_string.  Add set_element_source_info to copy a source
+	info to an element and destroy_source_info to free the source info.
+
+2026-12-02  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/swig/texinfo.i (document_register_internal_reference): add.
 
 2026-12-02  Patrice Dumas  <pertusus@free.fr>

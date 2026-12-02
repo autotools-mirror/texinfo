@@ -86,9 +86,8 @@ void txi_ext_element_reset_text (ELEMENT *element);
 void txi_ext_element_append_text (ELEMENT *element, const char *text);
 
 
-char *txi_ext_register_string (DOCUMENT *document, const char *string);
-void txi_ext_set_source_info (ELEMENT *element, int line_nr,
-                              char *file_name, char *macro);
+SOURCE_INFO *txi_ext_new_source_info (const char *file_name, const char *macro,
+                                      DOCUMENT *document);
 
 void txi_ext_element_add_source_mark (ELEMENT *element,
      const char *type, const char *status, int position, int counter,
