@@ -77,6 +77,12 @@ void txi_ext_document_set_index_in_code (DOCUMENT *document,
 void txi_ext_document_register_target_label (DOCUMENT *document,
                                         ELEMENT *target_element);
 
+char *txi_ext_working_encoding (const char *input_encoding_name);
+
+void txi_ext_document_set_global_information (DOCUMENT *document,
+            const char *input_file_name, const char *input_directory,
+            const char *input_encoding_name,
+            const STRING_LIST *included_files);
 
 
 ELEMENT *txi_ext_store_new_element (DOCUMENT *document, const char *type_name,

@@ -1444,9 +1444,7 @@ end_line_misc_line (ELEMENT *current)
                   input_encoding = map_encoding_name (normalized_text);
 
                   if (!input_encoding)
-                    {
-                      input_encoding = normalized_text;
-                    }
+                    input_encoding = normalized_text;
 
                   /* set_input_encoding also sets
                      global_info->input_encoding_name */

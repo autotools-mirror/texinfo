@@ -622,6 +622,65 @@ txi_ext_document_register_target_label (DOCUMENT *document,
                             normalized);
 }
 
+char *
+txi_ext_working_encoding (const char *input_encoding_name)
+{
+  /* do similar normalization as in parser */
+  int possible_encoding = 0;
+  const char *input_encoding;
+  char *normalized_text = normalize_encoding_name (input_encoding_name,
+                                                   &possible_encoding);
+  input_encoding = map_encoding_name (normalized_text);
+  if (input_encoding)
+    {
+      free (normalized_text);
+      normalized_text = strdup (input_encoding);
+    }
+
+  /* check that the encoding is handled by iconv */
+  const ENCODING_CONVERSION *conversion
+   = get_encoding_conversion (normalized_text, &input_conversions);
+  if (conversion)
+    return normalized_text;
+  else
+    {
+      free (normalized_text);
+      return 0;
+    }
+}
+
+void
+txi_ext_document_set_global_information (DOCUMENT *document,
+            const char *input_file_name, const char *input_directory,
+            const char *input_encoding_name,
+            const STRING_LIST *included_files)
+{
+  free (document->global_info.input_file_name);
+  if (input_file_name)
+    document->global_info.input_file_name = strdup (input_file_name);
+  else
+    document->global_info.input_file_name = 0;
+  free (document->global_info.input_directory);
+  if (input_directory)
+    document->global_info.input_directory = strdup (input_directory);
+  else
+    document->global_info.input_directory = 0;
+  if (input_encoding_name)
+    {
+      char *working_encoding = txi_ext_working_encoding (input_encoding_name);
+      if (working_encoding)
+        {
+          free (document->global_info.input_encoding_name);
+          document->global_info.input_encoding_name = working_encoding;
+        }
+    }
+  if (included_files)
+    {
+      clear_strings_list (&document->global_info.included_files);
+      copy_strings (&document->global_info.included_files, included_files);
+    }
+}
+
 /* New element and element modification */
 
 ELEMENT *

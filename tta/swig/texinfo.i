@@ -636,6 +636,15 @@ typedef struct GLOBAL_INFO {
 %rename(document_global_information) txi_ext_document_global_information;
 GLOBAL_INFO *txi_ext_document_global_information (DOCUMENT *document);
 
+%rename(working_encoding) txi_ext_working_encoding;
+%newobject txi_ext_working_encoding;
+char *txi_ext_working_encoding (const char *input_encoding_name);
+
+%rename(document_set_global_information) txi_ext_document_set_global_information;
+void txi_ext_document_set_global_information (DOCUMENT *document,
+            const char *input_file_name, const char *input_directory,
+            const char *input_encoding_name,
+            const STRING_LIST *included_files);
 
 // Tree Element interface
 
