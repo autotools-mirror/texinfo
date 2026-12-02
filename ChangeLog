@@ -1,3 +1,21 @@
+2026-12-02  Gavin Smith <gavinsmith0123@gmail.com>
+
+	texinfo.tex: Optional borders for @multitable
+
+	* doc/texinfo.tex (\iftximultitableborders): Define with \newif.
+	(\multitable, \domultitable):
+	If \tximultitableborderstrue was given, add \hrule and \vrule
+	between rows and columns, and adjust spacing slightly.
+	(\multitable): Use \lineskip and \lineskiplimit to avoid adding
+	extra interline spacing between rows of the table.
+	(\domultitable): Restore interline spacing in the multitable cell
+	vbox.
+	(\multitablecolspace): Resurrect this dimen (removed 2021-03-20)
+	and use throughout.
+	
+	Suggestion from Raymond Toy.  To enable this the user needs to
+	do "\global\tximultitableborderstrue" inside a raw @tex block.
+
 2026-12-02  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/api_for_swig/swig_interface.c (txi_ext_new_source_info),

@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-01.22}
+\def\texinfoversion{2026-12-02.21}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4575,6 +4575,10 @@ $$%
 
 % @multitable macros
 
+% Horizontal space to be left between columns.
+\newdimen\multitablecolspace
+\multitablecolspace=12pt
+
 % Macros used to set up halign preamble:
 %
 \let\endsetuptable\relax
@@ -4654,6 +4658,10 @@ $$%
 %
 \def\tab{\checkenv\multitable &\the\everytab}%
 
+% Undocumented.  Provide \tximultitableborderstrue and
+% \tximultitablebordersfalse for adding borders to @multitable output.
+\newif\iftximultitableborders
+
 \newtoks\everytab  % insert after every tab.
 %
 \envdef\multitable{%
@@ -4671,6 +4679,11 @@ $$%
   \parskip=0pt
   \parindent=6pt
   \overfullrule=0pt
+  %
+  % Always add 0pt between rows of the table.  This avoids gaps when adding
+  % vertical borders.  The \halign preamble uses \strut so we should have
+  % correct spacing.
+  \lineskip=0pt \lineskiplimit=\maxdimen
   \global\colcount=0
   %
   \everycr = {%
@@ -4684,6 +4697,7 @@ $$%
       % Perhaps a \nobreak, then reset:
       \headitemcrhook
       \global\let\headitemcrhook=\relax
+      \iftximultitableborders\hrule\fi
     }%
   }%
   %
@@ -4702,8 +4716,13 @@ $$%
   % continue for many paragraphs if desired.
   \halign\bgroup &%
     \global\advance\colcount by 1
+    \iftximultitableborders
+      \vrule
+      \ifnum\colcount=1\hskip.5\multitablecolspace\fi
+    \fi
     \strut
     \vtop{%
+      \lineskiplimit=0pt \lineskip=1pt % restore usual inter-line spacing
       \advance\hsize by -1\leftskip
       % Find the correct column width
       \hsize=\expandafter\csname col\the\colcount\endcsname
@@ -4721,20 +4740,24 @@ $$%
       % inter-column spacing is included in the widths \colN of the columns
       % already.
       \ifnum\colcount=1\else
-        \leftskip=6pt
+        \leftskip=.5\multitablecolspace
         \ifsetpercent\else
           \advance\hsize by \leftskip
         \fi
       \fi
       \ifnum\colcount=\lastcolumn\else
-        \rightskip=6pt
+        \rightskip=.5\multitablecolspace
         \ifsetpercent\else
           \advance\hsize by \rightskip
         \fi
       \fi
       %
       \noindent\ignorespaces##\unskip\strut
-    }\cr
+    }%
+    \iftximultitableborders\ifnum\colcount=\lastcolumn
+       \hskip.5\multitablecolspace\vrule
+    \fi\fi
+    \cr
 }
 \def\Emultitable{%
   \crcr
