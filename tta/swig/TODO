@@ -52,3 +52,9 @@ index_entry = Texinfo.element_index_entry (document, element)
 index_info = Texinfo.index_entry_index (document, index_entry)
 
 
+Notes
+=====
+
+export TEXINFO_XS=omit
+perl -w ./texi2any.pl --ifhtml -c TEXINFO_OUTPUT_FORMAT=structure ../../doc/texinfo.texi -c DUMP_STRUCTURE=texinfo-ref.struct
+sed -e 's;\.\./\.\./doc/texinfo.texi;../../../doc/texinfo.texi;' -e 's;\.\./\.\./doc/fdl.texi;../../../doc/fdl.texi;' -e 's;\.\./\.\./doc/pod2texi.texi;../../../doc/pod2texi.texi;' ../../perl/texinfo-ref.struct > texinfo-ref-m.struct

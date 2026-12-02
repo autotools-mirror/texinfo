@@ -441,6 +441,21 @@ txi_ext_inline_set_document_root (DOCUMENT *document,
 // at the end of parsing?
 // In perl, it would mean doing it in the main program.
 
+%rename(document_register_internal_reference) txi_ext_inline_document_register_internal_reference;
+%inline %{
+void txi_ext_inline_document_register_internal_reference (DOCUMENT *document,
+                                                          ELEMENT *element);
+%}
+
+%{
+void
+txi_ext_inline_document_register_internal_reference (DOCUMENT *document,
+                                                          ELEMENT *element)
+{
+  add_to_element_list (&document->internal_references, element);
+}
+%}
+
 // swig_interface.h
 %rename(document_register_target_label) txi_ext_document_register_target_label;
 void txi_ext_document_register_target_label (DOCUMENT *document,

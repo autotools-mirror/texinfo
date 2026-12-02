@@ -1,5 +1,9 @@
 2026-12-02  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/swig/texinfo.i (document_register_internal_reference): add.
+
+2026-12-02  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/targets.c (set_labels_identifiers_target),
 	tta/C/parsetexi/labels.c, tta/C/parsetexi/parser.c (parse_texi): move
 	set_labels_identifiers_target to targets.c and add error reporting
