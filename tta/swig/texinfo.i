@@ -44,6 +44,7 @@
 #include "parser_conf.h"
 #include "set_parser_conf.h"
 #include "tree.h"
+#include "extra.h"
 #include "targets.h"
 #include "utils.h"
 #include "errors.h"
@@ -51,6 +52,7 @@
 #include "convert_to_texinfo.h"
 #include "manipulate_tree.h"
 #include "document.h"
+#include "floats.h"
 #include "manipulate_indices.h"
 #include "transformations.h"
 #include "structure_list.h"
@@ -441,6 +443,43 @@ void txi_ext_document_set_merged_index (DOCUMENT *document,
 %rename(document_set_index_in_code) txi_ext_document_set_index_in_code;
 void txi_ext_document_set_index_in_code (DOCUMENT *document,
                          const char *index_name, int in_code);
+
+// set float records in document based on information in float element
+%rename(add_to_document_float_record_list) txi_ext_inline_add_to_document_float_record_list;
+%inline %{
+void txi_ext_inline_add_to_document_float_record_list (DOCUMENT *document,
+                                           ELEMENT *element,
+                               const SECTION_RELATIONS *section_relations);
+%}
+
+%{
+void
+txi_ext_inline_add_to_document_float_record_list (DOCUMENT *document,
+                                          ELEMENT *element,
+                               const SECTION_RELATIONS *section_relations)
+{
+  const char *float_type = lookup_extra_string (element, AI_key_float_type);
+  add_to_float_record_list (&document->float_records, float_type, element,
+                            section_relations);
+}
+%}
+
+// builds listofflooats from float records
+%rename(document_float_list_to_listoffloats_list) txi_ext_inline_document_float_list_to_listoffloats_list;
+%inline %{
+void txi_ext_inline_document_float_list_to_listoffloats_list (
+                                                     DOCUMENT *document);
+%}
+
+%{
+void
+txi_ext_inline_document_float_list_to_listoffloats_list (
+                                                     DOCUMENT *document)
+{
+  float_list_to_listoffloats_list (&document->float_records,
+                                   &document->listoffloats);
+}
+%}
 
 
 // global commands
@@ -952,6 +991,10 @@ char *element_print_details (ELEMENT *element, const char *fname_encoding=0,
 // document.h
 %newobject print_document_indices_information;
 char *print_document_indices_information (DOCUMENT *document);
+
+// floats.h
+%newobject print_document_listoffloats;
+char *print_document_listoffloats (DOCUMENT *document);
 
 // structure_list.h
 %newobject print_nodes_list;

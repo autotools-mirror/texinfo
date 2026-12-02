@@ -642,7 +642,9 @@ txi_ext_element_append_text (ELEMENT *element, const char *text)
 char *
 txi_ext_register_string (DOCUMENT *document, const char *string)
 {
-  return add_string (document->small_strings, string);
+  char *added_string = add_string (document->small_strings, string);
+  /* fprintf (stderr, "register %p %s\n", added_string, added_string); */
+  return added_string;
 }
 
 void
