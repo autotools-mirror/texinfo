@@ -207,33 +207,6 @@ FORMATTED_ERROR_MESSAGE *txi_ext_messages_list_message_by_index (
 void txi_ext_destroy_error_messages_list (FORMATTED_ERROR_MESSAGE_LIST *error_messages);
 
 
-// Information on elements
-
-%include "swig_element_types.h"
-
-// swig_element_data.h
-#define cm_flag(name) \
-  %rename(element_command_is_##name) txi_ext_element_command_is_##name;
-TXI_CM_FLAGS_LIST
-#undef cm_flag
-
-#define cm_oflag(name) \
-  %rename(element_command_is_##name) txi_ext_element_command_is_##name;
-TXI_CM_OTHER_FLAGS_LIST
-#undef cm_oflag
-
-#define ty_flag(name) \
-  %rename(element_type_is_##name) txi_ext_element_type_is_##name;
-TXI_TY_FLAGS_LIST
-#undef ty_flag
-
-%include "swig_element_data.h"
-
-// swig_interface.h
-%rename (element_command_data_name) txi_ext_element_command_data_name;
-const char *txi_ext_element_command_data_name (ELEMENT *element);
-
-
 // Parser
 // swig_parser_api.h
 
@@ -301,109 +274,14 @@ FORMATTED_ERROR_MESSAGE_LIST *txi_ext_get_parser_error_messages (
                                   int *OUTPUT);
 
 
-// Structuring
+// node_name_normalization.h
+%newobject convert_to_identifier;
+char *convert_to_identifier (const ELEMENT *element);
 
-// document.h
-// TODO OPTIONS_LIST are not set nor handled anywhere
-void set_document_options (DOCUMENT *document,
-                      const OPTIONS_LIST *program_options=0,
-                      const OPTIONS_LIST *cmdline_options=0,
-                      const OPTIONS_LIST *init_files_options=0);
-
-// transformations.h
-/* document tree transformations selection flags */
-#define STTF_complete_tree_nodes_menus              0x0001
-#define STTF_complete_tree_nodes_missing_menu       0x0002
-#define STTF_fill_gaps_in_sectioning                0x0004
-#define STTF_move_index_entries_after_items         0x0008
-#define STTF_regenerate_master_menu                 0x0010
-#define STTF_relate_index_entries_to_table_items    0x0020
-
-/* document structuring selection flags */
-#define STTF_floats                                 0x0080
-#define STTF_no_warn_non_empty_parts                0x0100
-#define STTF_nodes_tree                             0x0200
-/* #define STTF_       0x0400 */
-
-/* for complete_tree_nodes_menus, complete_tree_nodes_missing_menu
-   and regenerate_master_menu */
-#define STTF_complete_menus_use_sections            0x0800
-
-/* backward compatibility */
-#define STTF_insert_nodes_for_sectioning_commands   0x8000
-
-void complete_transform_document (DOCUMENT *document, unsigned long flags,
-                                  int format_menu, int auto_section_node=0,
-                                  int warn_duplicate_section_target=0,
-                                  const char *fill_gap_heading_texi=0);
-
-// manipulate_tree.h
-ELEMENT *protect_comma_in_tree (ELEMENT *tree);
-ELEMENT *protect_colon_in_tree (ELEMENT *tree);
-ELEMENT *reference_to_arg_in_tree (ELEMENT *tree, DOCUMENT *document);
-// transformations.h
-ELEMENT *protect_hashchar_at_line_beginning (ELEMENT *tree, DOCUMENT *document);
-void protect_first_parenthesis_in_targets (ELEMENT *tree);
-
-
-// Only one of the next two function should be called as both clear the
-// document errors list.
-
-// swig_interface.h
-// Output the error messages on stderr
-%rename(output_document_error_messages) txi_ext_output_document_error_messages;
-size_t txi_ext_output_document_error_messages (DOCUMENT *document,
-                                    const char *message_encoding=0,
-                                    int no_warn=0, int use_filename=0);
-
-// Get the error messages.  The caller should call
-// destroy_error_messages_list on the return value when done.
-%rename(get_document_error_messages) txi_ext_get_document_error_messages;
-FORMATTED_ERROR_MESSAGE_LIST *txi_ext_get_document_error_messages (
-                                  DOCUMENT *document,
-                                  const char *message_encoding=0,
-                                  int no_warn=0, int use_filename=0,
-                                  int *OUTPUT);
 
 // Document interface
 
-%rename(document_tree) txi_ext_inline_document_tree;
-%inline %{
-ELEMENT *txi_ext_inline_document_tree (DOCUMENT *document);
-%}
-
-%{
-ELEMENT *txi_ext_inline_document_tree (DOCUMENT *document)
-{
-  return document->tree;
-}
-%}
-
-// targets.h
-%rename(get_element_by_identifier) txi_ext_inline_get_element_by_identifier;
-%inline %{
-ELEMENT *txi_ext_inline_get_element_by_identifier (DOCUMENT *document,
-                                    const char *identifier);
-%}
-
-%{
-ELEMENT *
-txi_ext_inline_get_element_by_identifier (DOCUMENT *document,
-                                          const char *identifier)
-{
-  return find_identifier_target (&document->identifiers_target, identifier);
-}
-%}
-
-// swig_interface.h
-%rename(document_global_unique_command) txi_ext_document_global_unique_command;
-ELEMENT *txi_ext_document_global_unique_command (DOCUMENT *document,
-                                                 const char *cmdname);
-%rename(document_global_command_list) txi_ext_document_global_command_list;
-const ELEMENT_LIST *txi_ext_document_global_command_list (DOCUMENT *document,
-                                                          const char *cmdname);
-
-// New document and document tree
+// New document
 %rename(new_document) txi_ext_inline_new_document;
 %inline %{
 DOCUMENT *txi_ext_inline_new_document (void);
@@ -420,6 +298,21 @@ txi_ext_inline_new_document (void)
 
 %}
 
+// Document tree/tree root
+// get
+%rename(document_tree) txi_ext_inline_document_tree;
+%inline %{
+ELEMENT *txi_ext_inline_document_tree (DOCUMENT *document);
+%}
+
+%{
+ELEMENT *txi_ext_inline_document_tree (DOCUMENT *document)
+{
+  return document->tree;
+}
+%}
+
+// set
 %rename(set_document_root) txi_ext_inline_set_document_root;
 %inline %{
 void txi_ext_inline_set_document_root (DOCUMENT *document,
@@ -435,27 +328,32 @@ txi_ext_inline_set_document_root (DOCUMENT *document,
 }
 %}
 
+// Labels, targets
+
+// get
+// targets.h
+%rename(get_element_by_identifier) txi_ext_inline_get_element_by_identifier;
+%inline %{
+ELEMENT *txi_ext_inline_get_element_by_identifier (DOCUMENT *document,
+                                    const char *identifier);
+%}
+
+%{
+ELEMENT *
+txi_ext_inline_get_element_by_identifier (DOCUMENT *document,
+                                          const char *identifier)
+{
+  return find_identifier_target (&document->identifiers_target, identifier);
+}
+%}
+
 // TODO add STTF_* flags to trigger calls to resolve_indices_merged_in,
 // float_list_to_listoffloats_list and set_labels_identifiers_target
 // instead of separate functions here?  And  do it in structure, not
 // at the end of parsing?
 // In perl, it would mean doing it in the main program.
 
-%rename(document_register_internal_reference) txi_ext_inline_document_register_internal_reference;
-%inline %{
-void txi_ext_inline_document_register_internal_reference (DOCUMENT *document,
-                                                          ELEMENT *element);
-%}
-
-%{
-void
-txi_ext_inline_document_register_internal_reference (DOCUMENT *document,
-                                                          ELEMENT *element)
-{
-  add_to_element_list (&document->internal_references, element);
-}
-%}
-
+// set
 // swig_interface.h
 %rename(document_register_target_label) txi_ext_document_register_target_label;
 void txi_ext_document_register_target_label (DOCUMENT *document,
@@ -482,28 +380,45 @@ txi_ext_inline_document_set_labels_identifiers_target (
 }
 %}
 
-// set document merged indices and in_code, it is not in the
-// tree directly, but only in the indices in the document
-%rename(document_set_merged_index) txi_ext_document_set_merged_index;
-void txi_ext_document_set_merged_index (DOCUMENT *document,
-                        const char *from_index, const char *to_index);
-%rename(document_set_index_in_code) txi_ext_document_set_index_in_code;
-void txi_ext_document_set_index_in_code (DOCUMENT *document,
-                         const char *index_name, int in_code);
+// Internal references registration
 
-%rename(document_resolve_indices_merged_in) txi_ext_inline_document_resolve_indices_merged_in;
+%rename(document_register_internal_reference) txi_ext_inline_document_register_internal_reference;
 %inline %{
-void txi_ext_inline_document_resolve_indices_merged_in (DOCUMENT *document);
+void txi_ext_inline_document_register_internal_reference (DOCUMENT *document,
+                                                          ELEMENT *element);
 %}
 
 %{
 void
-txi_ext_inline_document_resolve_indices_merged_in (DOCUMENT *document)
+txi_ext_inline_document_register_internal_reference (DOCUMENT *document,
+                                                          ELEMENT *element)
 {
-  resolve_indices_merged_in (&document->indices_info);
+  add_to_element_list (&document->internal_references, element);
 }
 %}
 
+// Floats
+
+// listoffloats
+// tree_types.h
+typedef struct {
+    ELEMENT *float_element;
+    const SECTION_RELATIONS *float_section;
+} FLOAT_INFORMATION;
+
+// get
+// swig_interface.h
+%rename(float_list_float_by_index) txi_ext_float_list_float_by_index;
+FLOAT_INFORMATION *txi_ext_float_list_float_by_index (
+                         FLOAT_INFORMATION_LIST *float_list, int index);
+%rename(float_list_floats_number) txi_ext_float_list_floats_number;
+int txi_ext_float_list_floats_number (FLOAT_INFORMATION_LIST *float_list);
+
+%rename(get_float_type_floats_information) txi_ext_get_float_type_floats_information;
+FLOAT_INFORMATION_LIST *txi_ext_get_float_type_floats_information (
+                            DOCUMENT *document, const char *float_type);
+
+// set
 // set float records in document based on information in float element
 %rename(add_to_document_float_record_list) txi_ext_inline_add_to_document_float_record_list;
 %inline %{
@@ -541,6 +456,37 @@ txi_ext_inline_document_float_list_to_listoffloats_list (
 }
 %}
 
+// Global commands
+
+// swig_interface.h
+%rename(document_global_unique_command) txi_ext_document_global_unique_command;
+ELEMENT *txi_ext_document_global_unique_command (DOCUMENT *document,
+                                                 const char *cmdname);
+%rename(document_global_command_list) txi_ext_document_global_command_list;
+const ELEMENT_LIST *txi_ext_document_global_command_list (DOCUMENT *document,
+                                                          const char *cmdname);
+
+// set document merged indices and in_code, it is not in the
+// tree directly, but only in the indices in the document
+%rename(document_set_merged_index) txi_ext_document_set_merged_index;
+void txi_ext_document_set_merged_index (DOCUMENT *document,
+                        const char *from_index, const char *to_index);
+%rename(document_set_index_in_code) txi_ext_document_set_index_in_code;
+void txi_ext_document_set_index_in_code (DOCUMENT *document,
+                         const char *index_name, int in_code);
+
+%rename(document_resolve_indices_merged_in) txi_ext_inline_document_resolve_indices_merged_in;
+%inline %{
+void txi_ext_inline_document_resolve_indices_merged_in (DOCUMENT *document);
+%}
+
+%{
+void
+txi_ext_inline_document_resolve_indices_merged_in (DOCUMENT *document)
+{
+  resolve_indices_merged_in (&document->indices_info);
+}
+%}
 
 // global commands
 //void set_document_global_command_list (DOCUMENT *document,
@@ -552,11 +498,7 @@ txi_ext_inline_document_float_list_to_listoffloats_list (
 //                                         const char *cmdname,
 //                                         ELEMENT *command);
 
-// node_name_normalization.h
-%newobject convert_to_identifier;
-char *convert_to_identifier (const ELEMENT *element);
-
-// index sorting and associated data
+// Index and index sorting and associated data
 
 // tree_types.h
 // without the index entries
@@ -606,26 +548,8 @@ const INDEX_SORTED_BY_INDEX *txi_ext_inline_get_index_sorted_by_index (
 }
 %}
 
-// listoffloats
-// tree_types.h
-typedef struct {
-    ELEMENT *float_element;
-    const SECTION_RELATIONS *float_section;
-} FLOAT_INFORMATION;
-
-// swig_interface.h
-%rename(float_list_float_by_index) txi_ext_float_list_float_by_index;
-FLOAT_INFORMATION *txi_ext_float_list_float_by_index (
-                         FLOAT_INFORMATION_LIST *float_list, int index);
-%rename(float_list_floats_number) txi_ext_float_list_floats_number;
-int txi_ext_float_list_floats_number (FLOAT_INFORMATION_LIST *float_list);
-
-%rename(get_float_type_floats_information) txi_ext_get_float_type_floats_information;
-FLOAT_INFORMATION_LIST *txi_ext_get_float_type_floats_information (
-                            DOCUMENT *document, const char *float_type);
-
 // Document-wide information
-/* Only document-wide interesting information */
+// Only document-wide interesting information
 typedef struct GLOBAL_INFO {
     char *input_file_name;
     char *input_directory;
@@ -636,6 +560,7 @@ typedef struct GLOBAL_INFO {
 %rename(document_global_information) txi_ext_document_global_information;
 GLOBAL_INFO *txi_ext_document_global_information (DOCUMENT *document);
 
+// TODO really useful?  Move to helper functions?
 %rename(working_encoding) txi_ext_working_encoding;
 %newobject txi_ext_working_encoding;
 char *txi_ext_working_encoding (const char *input_encoding_name);
@@ -646,7 +571,98 @@ void txi_ext_document_set_global_information (DOCUMENT *document,
             const char *input_encoding_name,
             const STRING_LIST *included_files);
 
+
+// Structuring
+
+// document.h
+// TODO OPTIONS_LIST are not set nor handled anywhere
+void set_document_options (DOCUMENT *document,
+                      const OPTIONS_LIST *program_options=0,
+                      const OPTIONS_LIST *cmdline_options=0,
+                      const OPTIONS_LIST *init_files_options=0);
+
+// transformations.h
+/* document tree transformations selection flags */
+#define STTF_complete_tree_nodes_menus              0x0001
+#define STTF_complete_tree_nodes_missing_menu       0x0002
+#define STTF_fill_gaps_in_sectioning                0x0004
+#define STTF_move_index_entries_after_items         0x0008
+#define STTF_regenerate_master_menu                 0x0010
+#define STTF_relate_index_entries_to_table_items    0x0020
+
+/* document structuring selection flags */
+#define STTF_floats                                 0x0080
+#define STTF_no_warn_non_empty_parts                0x0100
+#define STTF_nodes_tree                             0x0200
+/* #define STTF_       0x0400 */
+
+/* for complete_tree_nodes_menus, complete_tree_nodes_missing_menu
+   and regenerate_master_menu */
+#define STTF_complete_menus_use_sections            0x0800
+
+/* backward compatibility */
+#define STTF_insert_nodes_for_sectioning_commands   0x8000
+
+void complete_transform_document (DOCUMENT *document, unsigned long flags,
+                                  int format_menu, int auto_section_node=0,
+                                  int warn_duplicate_section_target=0,
+                                  const char *fill_gap_heading_texi=0);
+
+// manipulate_tree.h
+ELEMENT *protect_comma_in_tree (ELEMENT *tree);
+ELEMENT *protect_colon_in_tree (ELEMENT *tree);
+ELEMENT *reference_to_arg_in_tree (ELEMENT *tree, DOCUMENT *document);
+// transformations.h
+ELEMENT *protect_hashchar_at_line_beginning (ELEMENT *tree, DOCUMENT *document);
+void protect_first_parenthesis_in_targets (ELEMENT *tree);
+
+// Only one of the next two function should be called as both clear the
+// document errors list.
+
+// swig_interface.h
+// Output the error messages on stderr
+%rename(output_document_error_messages) txi_ext_output_document_error_messages;
+size_t txi_ext_output_document_error_messages (DOCUMENT *document,
+                                    const char *message_encoding=0,
+                                    int no_warn=0, int use_filename=0);
+
+// Get the error messages.  The caller should call
+// destroy_error_messages_list on the return value when done.
+%rename(get_document_error_messages) txi_ext_get_document_error_messages;
+FORMATTED_ERROR_MESSAGE_LIST *txi_ext_get_document_error_messages (
+                                  DOCUMENT *document,
+                                  const char *message_encoding=0,
+                                  int no_warn=0, int use_filename=0,
+                                  int *OUTPUT);
+
+
 // Tree Element interface
+
+// Information on element commands and types
+
+%include "swig_element_types.h"
+
+// swig_element_data.h
+#define cm_flag(name) \
+  %rename(element_command_is_##name) txi_ext_element_command_is_##name;
+TXI_CM_FLAGS_LIST
+#undef cm_flag
+
+#define cm_oflag(name) \
+  %rename(element_command_is_##name) txi_ext_element_command_is_##name;
+TXI_CM_OTHER_FLAGS_LIST
+#undef cm_oflag
+
+#define ty_flag(name) \
+  %rename(element_type_is_##name) txi_ext_element_type_is_##name;
+TXI_TY_FLAGS_LIST
+#undef ty_flag
+
+%include "swig_element_data.h"
+
+// swig_interface.h
+%rename (element_command_data_name) txi_ext_element_command_data_name;
+const char *txi_ext_element_command_data_name (ELEMENT *element);
 
 // Access to tree element information
 
@@ -898,7 +914,7 @@ typedef struct SECTION_RELATIONS {
     SECTION_RELATIONS_LIST *section_children;
 } SECTION_RELATIONS;
 
-// functions
+// Getting relation lists information
 
 // swig_interface.h
 %rename(get_node_relations) txi_ext_get_node_relations;
@@ -937,6 +953,8 @@ txi_ext_inline_sectioning_root_children (DOCUMENT *document)
   return &document->sectioning_root->section_children;
 }
 %}
+
+// Setting the relations lists
 
 %rename (place_document_node_in_list) txi_ext_inline_place_document_node_in_list;
 %inline %{
@@ -982,6 +1000,7 @@ txi_ext_inline_place_document_heading_in_list (
   return place_heading_in_heading_relations (&document->headings_list, heading);
 }
 %}
+
 
 // Reader
 
@@ -1030,6 +1049,7 @@ const READER_TOKEN *txi_reader_skip_children (struct READER *reader,
 // document.h
 void destroy_document (DOCUMENT *document);
 
+
 // Conversion
 
 // To Texinfo
@@ -1040,7 +1060,7 @@ char *convert_to_texinfo (const ELEMENT *e);
 %newobject convert_contents_to_texinfo;
 char *convert_contents_to_texinfo (const ELEMENT *e);
 
-// To plain text
+// To simple text
 
 %include "swig_text_options_types.h"
 

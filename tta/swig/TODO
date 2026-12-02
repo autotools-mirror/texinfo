@@ -57,4 +57,6 @@ Notes
 
 export TEXINFO_XS=omit
 perl -w ./texi2any.pl --ifhtml -c TEXINFO_OUTPUT_FORMAT=structure ../../doc/texinfo.texi -c DUMP_STRUCTURE=texinfo-ref.struct
+perl -w ./texi2any.pl --ifhtml -c TEXINFO_OUTPUT_FORMAT=plaintexinfo ../../doc/texinfo.texi > texinfo-ref-html.texi
+
 sed -e 's;\.\./\.\./doc/texinfo.texi;../../../doc/texinfo.texi;' -e 's;\.\./\.\./doc/fdl.texi;../../../doc/fdl.texi;' -e 's;\.\./\.\./doc/pod2texi.texi;../../../doc/pod2texi.texi;' ../../perl/texinfo-ref.struct > texinfo-ref-m.struct

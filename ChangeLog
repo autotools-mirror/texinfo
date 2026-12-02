@@ -1,5 +1,10 @@
 2026-12-02  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/swig/texinfo.i b/tta/swig/texinfo.i: reorganize file by moving
+	code around.
+
+2026-12-02  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/api_for_swig/swig_interface.c (txi_ext_working_encoding)
 	(txi_ext_document_set_global_information), tta/swig/texinfo.i
 	(working_encoding, document_set_global_information): add a function to
