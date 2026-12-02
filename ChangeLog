@@ -1,5 +1,18 @@
 2026-12-02  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/targets.c (set_labels_identifiers_target),
+	tta/C/parsetexi/labels.c, tta/C/parsetexi/parser.c (parse_texi): move
+	set_labels_identifiers_target to targets.c and add error reporting
+	arguments.
+
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_document_register_target_label), tta/swig/texinfo.i
+	(document_register_target_label)
+	(document_set_labels_identifiers_target): add registering labels and
+	setting targets.
+
+2026-12-02  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/manipulate_indices.c (resolve_indices_merged_in),
 	tta/C/parsetexi/indices.c: move resolve_indices_merged_in to
 	manipulate_indices.c.

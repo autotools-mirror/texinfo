@@ -437,9 +437,35 @@ txi_ext_inline_set_document_root (DOCUMENT *document,
 
 // TODO add STTF_* flags to trigger calls to resolve_indices_merged_in,
 // float_list_to_listoffloats_list and set_labels_identifiers_target
-// instead of separate functions here?  And  do it in strcuture, not
+// instead of separate functions here?  And  do it in structure, not
 // at the end of parsing?
 // In perl, it would mean doing it in the main program.
+
+// swig_interface.h
+%rename(document_register_target_label) txi_ext_document_register_target_label;
+void txi_ext_document_register_target_label (DOCUMENT *document,
+                                        ELEMENT *target_element);
+
+// targets.h
+%rename(document_set_labels_identifiers_target) txi_ext_inline_document_set_labels_identifiers_target;
+%inline %{
+void txi_ext_inline_document_set_labels_identifiers_target (
+                                                DOCUMENT *document);
+%}
+
+%{
+void
+txi_ext_inline_document_set_labels_identifiers_target (
+                                                DOCUMENT *document)
+{
+  set_labels_identifiers_target (&document->labels_list,
+                                 &document->identifiers_target,
+                                 document->sections_list.number,
+                  /* document->parser_error_messages in Parser */
+                                 &document->error_messages,
+          (document->options && document->options->DEBUG.o.integer > 0));
+}
+%}
 
 // set document merged indices and in_code, it is not in the
 // tree directly, but only in the indices in the document

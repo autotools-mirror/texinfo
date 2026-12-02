@@ -7,6 +7,10 @@
 #include "tree_types.h"
 #include "document_types.h"
 
+void set_labels_identifiers_target (const LABEL_LIST *labels,
+                               C_HASHMAP *hashmap, size_t sections_number,
+                               ERROR_MESSAGE_LIST *error_messages,
+                               int debug_level);
 void register_label_in_list (LABEL_LIST *labels_list, ELEMENT *element,
                              const char *normalized);
 int register_label_element (DOCUMENT *document, ELEMENT *element,

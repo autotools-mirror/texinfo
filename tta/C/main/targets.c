@@ -35,6 +35,62 @@
 #include "convert_to_texinfo.h"
 #include "targets.h"
 
+/* called from parser and SWIG interface */
+/* sections numbers are taken into account to preemptively add
+   buckets in case there are no nodes associated to sections and
+   they are associated afterwards. */
+void
+set_labels_identifiers_target (const LABEL_LIST *labels, C_HASHMAP *hashmap,
+                               size_t sections_number,
+                               ERROR_MESSAGE_LIST *error_messages,
+                               int debug_level)
+{
+  size_t i;
+  size_t labels_number = labels->number;
+
+  if (labels_number + sections_number > 0)
+    init_c_hashmap (hashmap, labels_number + sections_number);
+
+  /* process labels */
+  for (i = 0; i < labels_number; i++)
+    {
+      LABEL *l = &labels->list[i];
+      const ELEMENT *found_element;
+      int found;
+
+      if (l->identifier == 0)
+        continue;
+
+      found_element = c_hashmap_value (hashmap, l->identifier, &found);
+
+      if (found)
+        {
+          const ELEMENT *label_element = get_label_element (l->element);
+          char *texi_str = convert_contents_to_texinfo (label_element);
+          l->reference = found_element;
+
+          message_list_line_error_ext (error_messages, debug_level,
+                          MSG_error, 0,
+                          &l->element->e.c->source_info,
+                          "@%s `%s' previously defined",
+                          element_command_name (l->element),
+                          texi_str);
+          free (texi_str);
+          message_list_line_error_ext (error_messages, debug_level,
+                          MSG_error, 1,
+                          &found_element->e.c->source_info,
+                          "here is the previous definition as @%s",
+                          element_command_name (found_element));
+        }
+      else
+        {
+          l->element->flags |= EF_is_target;
+
+          c_hashmap_register (hashmap, l->identifier, l->element);
+        }
+    }
+}
+
 size_t
 identifiers_target_number (const struct C_HASHMAP *identifiers_target)
 {

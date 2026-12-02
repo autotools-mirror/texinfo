@@ -48,6 +48,8 @@
 #include "errors.h"
 /* add_source_mark */
 #include "manipulate_tree.h"
+/* register_label_in_list */
+#include "targets.h"
 #include "document.h"
 #include "convert_to_text.h"
 #include "swig_element_data.h"
@@ -606,6 +608,18 @@ txi_ext_document_set_index_in_code (DOCUMENT *document,
     idx = document_add_index (document, index_name, 0);
 
   idx->in_code = in_code;
+}
+
+void
+txi_ext_document_register_target_label (DOCUMENT *document,
+                                        ELEMENT *target_element)
+{
+  const char *normalized
+    = lookup_extra_string (target_element, AI_key_identifier);
+
+  if (normalized)
+    register_label_in_list (&document->labels_list, target_element,
+                            normalized);
 }
 
 /* New element and element modification */

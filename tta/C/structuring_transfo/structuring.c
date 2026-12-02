@@ -1123,7 +1123,7 @@ insert_nodes_for_sectioning_commands (DOCUMENT *document,
                       if (!section_texinfo)
                         section_texinfo = strdup ("");
                       fprintf (stderr,
-          "BUG? unexpected anchor_command without associated node for %s\n",
+        "BUG? unexpected anchor_command without associated node for `%s'\n",
                                section_texinfo);
                       free (section_texinfo);
                     }

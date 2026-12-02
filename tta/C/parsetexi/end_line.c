@@ -1893,7 +1893,6 @@ end_line_misc_line (ELEMENT *current)
           add_extra_integer (current, AI_key_section_number,
                              parsed_document->sections_list.number);
 
-      /* Set 'associated_section' extra key for a node. */
           if (cmd != CM_part)
             {
              /* associate section with the current node as its title. */
@@ -1903,6 +1902,7 @@ end_line_misc_line (ELEMENT *current)
                                                   section_relations, 0);
                   if (!current_node->associated_section)
                     {
+                      /* Set 'associated_section' key for a node relations. */
                       current_node->associated_section = section_relations;
                       section_relations->associated_node = current_node;
                     }
