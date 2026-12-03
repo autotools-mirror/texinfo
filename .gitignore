@@ -471,6 +471,8 @@ contrib/nontests/logs
 contrib/nontests/testSubDir
 contrib/nontests/tmpdir_txitextest
 
+contrib/read_dump_tree/check_manual
+
 js/build-aux/install-sh
 js/build-aux/missing
 js/examples/hello-html

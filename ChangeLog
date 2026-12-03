@@ -1,5 +1,15 @@
 2026-12-02  Patrice Dumas  <pertusus@free.fr>
 
+	add Python scripts in contrib to dump/read the Texinfo tree as XML
+
+	* contrib/read_dump_tree/README,
+	contrib/read_dump_tree/dump_texinfo_tree_xml.py,
+	contrib/read_dump_tree/read_texinfo_tree_xml.py: add two scripts, that
+	dump/read an XML representation of the Texinfo tree used in texi2any.
+	Based on a proposal of Arsen Arsenović.
+
+2026-12-02  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/api_for_swig/swig_interface.c
 	(txi_ext_document_add_global_multi_command)
 	(txi_ext_document_set_global_uniq_command), tta/swig/texinfo.i
