@@ -184,6 +184,7 @@ void
 txi_ext_inline_destroy_integer_list (INTEGER_LIST *integer_list)
 {
   free (integer_list->list);
+  free (integer_list);
 }
 %}
 
@@ -662,7 +663,7 @@ TXI_TY_FLAGS_LIST
 
 // swig_interface.h
 %rename (element_command_data_name) txi_ext_element_command_data_name;
-const char *txi_ext_element_command_data_name (ELEMENT *element);
+const char *txi_ext_element_command_data_name (const ELEMENT *element);
 
 // Access to tree element information
 
@@ -678,29 +679,29 @@ typedef struct SOURCE_INFO {
 
 // swig_interface.h
 %rename(element_type) txi_ext_element_type;
-const char *txi_ext_element_type (ELEMENT *element);
+const char *txi_ext_element_type (const ELEMENT *element);
 %rename(element_text) txi_ext_element_text;
-const char *txi_ext_element_text (ELEMENT *element);
+const char *txi_ext_element_text (const ELEMENT *element);
 // returns the macro name for user-defined macro calls too
 %rename(element_cmdname) txi_ext_element_cmdname;
-const char *txi_ext_element_cmdname (ELEMENT *element);
+const char *txi_ext_element_cmdname (const ELEMENT *element);
 %rename(element_children_number) txi_ext_element_children_number;
-int txi_ext_element_children_number (ELEMENT *element);
+int txi_ext_element_children_number (const ELEMENT *element);
 %rename(element_get_child) txi_ext_element_get_child;
-ELEMENT *txi_ext_element_get_child (ELEMENT *element, int index);
+ELEMENT *txi_ext_element_get_child (const ELEMENT *element, int index);
 %rename(element_parent) txi_ext_element_parent;
-ELEMENT *txi_ext_element_parent (ELEMENT *element);
+ELEMENT *txi_ext_element_parent (const ELEMENT *element);
 %rename(element_source_info) txi_ext_element_source_info;
-SOURCE_INFO *txi_ext_element_source_info (ELEMENT *element);
+const SOURCE_INFO *txi_ext_element_source_info (const ELEMENT *element);
 %rename(element_source_marks_number) txi_ext_element_source_marks_number;
-int txi_ext_element_source_marks_number (ELEMENT *element);
+int txi_ext_element_source_marks_number (const ELEMENT *element);
 %rename(element_get_source_mark) txi_ext_element_get_source_mark;
-SOURCE_MARK *txi_ext_element_get_source_mark (ELEMENT *element, int index);
+const SOURCE_MARK *txi_ext_element_get_source_mark (ELEMENT *element, int index);
 
 %rename(source_mark_get_type) txi_ext_source_mark_get_type;
-const char *txi_ext_source_mark_get_type (SOURCE_MARK *source_mark);
+const char *txi_ext_source_mark_get_type (const SOURCE_MARK *source_mark);
 %rename(source_mark_get_status) txi_ext_source_mark_get_status;
-const char *txi_ext_source_mark_get_status (SOURCE_MARK *source_mark);
+const char *txi_ext_source_mark_get_status (const SOURCE_MARK *source_mark);
 
 %inline %{
 enum attribute_type {att_type_none, att_type_string, att_type_string_list,
@@ -761,9 +762,9 @@ int txi_ext_element_attribute_integer (const ELEMENT *element,
                                        int *OUTPUT);
 %rename(element_attribute_string) txi_ext_element_attribute_string;
 const char *txi_ext_element_attribute_string (const ELEMENT *element,
-                                             const char *attribute);
+                                              const char *attribute);
 %rename(element_attribute_element) txi_ext_element_attribute_element;
-ELEMENT *txi_ext_element_attribute_element (const ELEMENT *element,
+const ELEMENT *txi_ext_element_attribute_element (const ELEMENT *element,
                                             const char *attribute);
 %rename(element_attribute_string_list) txi_ext_element_attribute_string_list;
 const STRING_LIST *txi_ext_element_attribute_string_list (
@@ -775,21 +776,26 @@ const INTEGER_LIST *txi_ext_element_attribute_integer_list (
                                        const char *attribute);
 
 %rename(element_index_entry) txi_ext_element_index_entry;
-INDEX_ENTRY *txi_ext_element_index_entry (DOCUMENT *document,
-                                          ELEMENT *element);
+const INDEX_ENTRY *txi_ext_element_index_entry (DOCUMENT *document,
+                                                ELEMENT *element);
 %rename(index_entry_index_info) txi_ext_index_entry_index_info;
-INDEX *txi_ext_index_entry_index_info (DOCUMENT *document,
-                                       INDEX_ENTRY *index_entry);
+const INDEX *txi_ext_index_entry_index_info (DOCUMENT *document,
+                                             INDEX_ENTRY *index_entry);
 
 // New element and element modification
 
 // swig_interface.h
+// an element created that way will be destroyed when the document is
+// destroyed
 %rename(store_new_element) txi_ext_store_new_element;
 ELEMENT *txi_ext_store_new_element (DOCUMENT *document, const char *type_name,
                                     const char *command_name);
 
 %rename(new_element) new_element_from_names;
 ELEMENT *new_element_from_names (const char *type_name, const char *command_name);
+
+%rename(destroy_element) destroy_element_and_children;
+void destroy_element_and_children (ELEMENT *e);
 
 %rename(element_reset_text) txi_ext_element_reset_text;
 void txi_ext_element_reset_text (ELEMENT *element);
@@ -810,13 +816,13 @@ SOURCE_INFO *txi_ext_new_source_info (char *file_name, char *macro,
 %rename(set_element_source_info) txi_ext_inline_set_element_source_info;
 %inline %{
 void txi_ext_inline_set_element_source_info (ELEMENT *element,
-                                             SOURCE_INFO *source_info);
+                                             const SOURCE_INFO *source_info);
 %}
 
 %{
 void
 txi_ext_inline_set_element_source_info (ELEMENT *element,
-                                             SOURCE_INFO *source_info)
+                                        const SOURCE_INFO *source_info)
 {
   element->e.c->source_info = *source_info;
 }
@@ -918,25 +924,25 @@ typedef struct SECTION_RELATIONS {
 
 // swig_interface.h
 %rename(get_node_relations) txi_ext_get_node_relations;
-NODE_RELATIONS *txi_ext_get_node_relations (ELEMENT *element,
+NODE_RELATIONS *txi_ext_get_node_relations (const ELEMENT *element,
                                             DOCUMENT *document);
 %rename(get_section_relations) txi_ext_get_section_relations;
-SECTION_RELATIONS *txi_ext_get_section_relations (ELEMENT *element,
+SECTION_RELATIONS *txi_ext_get_section_relations (const ELEMENT *element,
                                                   DOCUMENT *document);
 %rename(get_heading_relations) txi_ext_get_heading_relations;
-HEADING_RELATIONS *txi_ext_get_heading_relations (ELEMENT *element,
+HEADING_RELATIONS *txi_ext_get_heading_relations (const ELEMENT *element,
                                                   DOCUMENT *document);
 
 %rename(node_relation_node_direction) txi_ext_node_relation_node_direction;
-const ELEMENT *txi_ext_node_relation_node_direction (NODE_RELATIONS *node,
+const ELEMENT *txi_ext_node_relation_node_direction (const NODE_RELATIONS *node,
                                                      const char *direction);
 %rename(section_relation_section_direction) txi_ext_section_relation_section_direction;
 const SECTION_RELATIONS *txi_ext_section_relation_section_direction (
-                                              SECTION_RELATIONS *section,
+                                              const SECTION_RELATIONS *section,
                                               const char *direction);
 %rename(section_relation_toplevel_direction) txi_ext_section_relation_toplevel_direction;
 const SECTION_RELATIONS *txi_ext_section_relation_toplevel_direction (
-                                     SECTION_RELATIONS *section,
+                                     const SECTION_RELATIONS *section,
                                      const char *direction);
 
 %rename(sectioning_root_children) txi_ext_inline_sectioning_root_children;
@@ -1140,7 +1146,7 @@ ELEMENT *txi_ext_inline_index_content_element (const ELEMENT *element,
                                 int debug_level=0);
 
 %inline %{
-ELEMENT * txi_ext_inline_index_content_element (const ELEMENT *element,
+ELEMENT *txi_ext_inline_index_content_element (const ELEMENT *element,
                                 DOCUMENT *document,
                                 int prefer_reference_element,
                                 int debug_level);
@@ -1259,7 +1265,7 @@ txi_ext_inline_destroy_element_formatted_errors(
   if (element_formatted_error)
     {
       if (element_formatted_error->element)
-        destroy_element_and_children(element_formatted_error->element);
+        destroy_element_and_children (element_formatted_error->element);
       free (element_formatted_error);
     }
 }

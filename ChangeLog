@@ -1,5 +1,15 @@
 2026-12-03  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/api_for_swig/swig_interface.c: add const to the functions used
+	to get element information.
+
+	* tta/swig/texinfo.i (txi_ext_inline_destroy_integer_list): free
+	integer list structure too.
+
+	* tta/swig/texinfo.i (destroy_element): add.
+
+2026-12-03  Patrice Dumas  <pertusus@free.fr>
+
 	* contrib/read_dump_tree/dump_texinfo_tree_xml.py
 	(attributes_strings): destroy Texinfo string list.
 

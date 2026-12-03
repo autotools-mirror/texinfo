@@ -207,6 +207,8 @@ unexpected_def_name_class_message (enum command_id def_command)
 /* return index content element if there is no need for translation,
    otherwise return information for translation in DEF_COMMAND_OUT,
    NAME_COPY_OUT and CLASS_COPY_OUT.
+
+   returned element and children should be destroyed by the caller.
  */
 ELEMENT *
 get_index_content_info_element (const ELEMENT *element,
@@ -310,6 +312,8 @@ get_index_content_info_element (const ELEMENT *element,
    with the default translations, which do not include any @-command
    requiring small strings. It is better to keep it, though to avoid
    surprises.
+
+   returned element and children should be destroyed by the caller.
  */
 ELEMENT *
 element_index_content_element (const ELEMENT *element,

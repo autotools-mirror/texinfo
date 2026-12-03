@@ -119,7 +119,7 @@ txi_ext_element_type_is_##name (ELEMENT *element) \
 
 
 const char *
-txi_ext_element_command_data_name (ELEMENT *element)
+txi_ext_element_command_data_name (const ELEMENT *element)
 {
   if (type_data[element->type].flags & TF_text)
     return 0;
@@ -141,13 +141,13 @@ txi_ext_element_command_data_name (ELEMENT *element)
 }
 
 const char *
-txi_ext_element_type (ELEMENT *element)
+txi_ext_element_type (const ELEMENT *element)
 {
   return type_data[element->type].name;
 }
 
 const char *
-txi_ext_element_text (ELEMENT *element)
+txi_ext_element_text (const ELEMENT *element)
 {
   if (type_data[element->type].flags & TF_text)
     return element->e.text->text;
@@ -156,7 +156,7 @@ txi_ext_element_text (ELEMENT *element)
 }
 
 const char *
-txi_ext_element_cmdname (ELEMENT *element)
+txi_ext_element_cmdname (const ELEMENT *element)
 {
   if (!(type_data[element->type].flags & TF_text))
     return element_command_name (element);
@@ -165,7 +165,8 @@ txi_ext_element_cmdname (ELEMENT *element)
 }
 
 ELEMENT *
-txi_ext_element_list_element_by_index (ELEMENT_LIST *element_list, int index)
+txi_ext_element_list_element_by_index (ELEMENT_LIST *element_list,
+                                       int index)
 {
   if (!element_list || element_list->number == 0)
     return 0;
@@ -250,7 +251,7 @@ txi_ext_integer_list_integers_number (INTEGER_LIST *integer_list)
 }
 
 int
-txi_ext_element_children_number (ELEMENT *element)
+txi_ext_element_children_number (const ELEMENT *element)
 {
   if (type_data[element->type].flags & TF_text)
     return 0;
@@ -259,7 +260,7 @@ txi_ext_element_children_number (ELEMENT *element)
 }
 
 ELEMENT *
-txi_ext_element_get_child (ELEMENT *element, int index)
+txi_ext_element_get_child (const ELEMENT *element, int index)
 {
   if (type_data[element->type].flags & TF_text)
     return 0;
@@ -269,7 +270,7 @@ txi_ext_element_get_child (ELEMENT *element, int index)
 }
 
 int
-txi_ext_element_source_marks_number (ELEMENT *element)
+txi_ext_element_source_marks_number (const ELEMENT *element)
 {
   if (element->source_mark_list)
     return element->source_mark_list->number;
@@ -277,8 +278,8 @@ txi_ext_element_source_marks_number (ELEMENT *element)
   return 0;
 }
 
-SOURCE_MARK *
-txi_ext_element_get_source_mark (ELEMENT *element, int index)
+const SOURCE_MARK *
+txi_ext_element_get_source_mark (const ELEMENT *element, int index)
 {
   SOURCE_MARK_LIST *source_mark_list = element->source_mark_list;
 
@@ -295,7 +296,7 @@ txi_ext_element_get_source_mark (ELEMENT *element, int index)
 }
 
 ELEMENT *
-txi_ext_element_parent (ELEMENT *element)
+txi_ext_element_parent (const ELEMENT *element)
 {
   if (type_data[element->type].flags & TF_text)
     return 0;
@@ -303,8 +304,8 @@ txi_ext_element_parent (ELEMENT *element)
   return element->e.c->parent;
 }
 
-SOURCE_INFO *
-txi_ext_element_source_info (ELEMENT *element)
+const SOURCE_INFO *
+txi_ext_element_source_info (const ELEMENT *element)
 {
   if (type_data[element->type].flags & TF_text)
     return 0;
@@ -322,7 +323,7 @@ static const char *source_marks_names[SM_type_expanded_conditional_command +1] =
 };
 
 const char *
-txi_ext_source_mark_get_type (SOURCE_MARK *source_mark)
+txi_ext_source_mark_get_type (const SOURCE_MARK *source_mark)
 {
   return source_marks_names[source_mark->type];
 }
@@ -331,7 +332,7 @@ txi_ext_source_mark_get_type (SOURCE_MARK *source_mark)
 static const char *source_mark_status_names[] = {"none", "start", "end"};
 
 const char *
-txi_ext_source_mark_get_status (SOURCE_MARK *source_mark)
+txi_ext_source_mark_get_status (const SOURCE_MARK *source_mark)
 {
   return source_mark_status_names[source_mark->status];
 }
@@ -465,7 +466,7 @@ txi_ext_element_attribute_integer_list (const ELEMENT *element,
   return 0;
 }
 
-INDEX_ENTRY *
+const INDEX_ENTRY *
 txi_ext_element_index_entry (DOCUMENT *document, ELEMENT *element)
 {
   const INDEX_ENTRY_LOCATION *index_entry_info
@@ -474,7 +475,7 @@ txi_ext_element_index_entry (DOCUMENT *document, ELEMENT *element)
 
   if (index_entry_info)
     {
-      INDEX_ENTRY *result = 0;
+      const INDEX_ENTRY *result = 0;
       INDEX_ENTRY_AND_INDEX *idx_info
           = lookup_index_entry (index_entry_info,
                                 &document->indices_info);
@@ -549,7 +550,7 @@ txi_ext_enumerate_element_attributes (const ELEMENT *element)
 
 #undef add_flag_key
 
-INDEX *
+const INDEX *
 txi_ext_index_entry_index_info (DOCUMENT *document, INDEX_ENTRY *index_entry)
 {
   const char *entry_index_name = index_entry->index_name;
@@ -1019,7 +1020,7 @@ int txi_ext_section_relation_list_section_relations_number (
 }
 
 NODE_RELATIONS *
-txi_ext_get_node_relations (ELEMENT *element, DOCUMENT *document)
+txi_ext_get_node_relations (const ELEMENT *element, DOCUMENT *document)
 {
   int status;
   int node_number;
@@ -1039,7 +1040,7 @@ txi_ext_get_node_relations (ELEMENT *element, DOCUMENT *document)
 }
 
 SECTION_RELATIONS *
-txi_ext_get_section_relations (ELEMENT *element, DOCUMENT *document)
+txi_ext_get_section_relations (const ELEMENT *element, DOCUMENT *document)
 {
   int status;
   int section_number;
@@ -1062,7 +1063,7 @@ txi_ext_get_section_relations (ELEMENT *element, DOCUMENT *document)
 }
 
 HEADING_RELATIONS *
-txi_ext_get_heading_relations (ELEMENT *element, DOCUMENT *document)
+txi_ext_get_heading_relations (const ELEMENT *element, DOCUMENT *document)
 {
   int status;
   int heading_number;
@@ -1099,7 +1100,7 @@ txi_ext_direction_name_number (const char *direction)
 }
 
 const ELEMENT *
-txi_ext_node_relation_node_direction (NODE_RELATIONS *node,
+txi_ext_node_relation_node_direction (const NODE_RELATIONS *node,
                                       const char *direction)
 {
   size_t d_number;
@@ -1116,7 +1117,7 @@ txi_ext_node_relation_node_direction (NODE_RELATIONS *node,
 }
 
 const SECTION_RELATIONS *
-txi_ext_section_relation_section_direction (SECTION_RELATIONS *section,
+txi_ext_section_relation_section_direction (const SECTION_RELATIONS *section,
                                             const char *direction)
 {
   size_t d_number;
@@ -1133,7 +1134,7 @@ txi_ext_section_relation_section_direction (SECTION_RELATIONS *section,
 }
 
 const SECTION_RELATIONS *
-txi_ext_section_relation_toplevel_direction (SECTION_RELATIONS *section,
+txi_ext_section_relation_toplevel_direction (const SECTION_RELATIONS *section,
                                              const char *direction)
 {
   size_t d_number;
