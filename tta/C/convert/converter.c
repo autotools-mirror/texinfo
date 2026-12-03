@@ -515,7 +515,7 @@ clear_converter_initialization_info (CONVERTER_INITIALIZATION_INFO *init_info)
 
   clear_deprecated_dirs_list (&init_info->deprecated_config_directories);
 
-  clear_strings_list (&init_info->non_valid_customization);
+  clear_string_list (&init_info->non_valid_customization);
 }
 
 void
@@ -527,7 +527,7 @@ destroy_converter_initialization_info (CONVERTER_INITIALIZATION_INFO *init_info)
 
   free_deprecated_dirs_list (&init_info->deprecated_config_directories);
 
-  free_strings_list (&init_info->non_valid_customization);
+  free_string_list (&init_info->non_valid_customization);
   free (init_info);
 }
 
@@ -2732,7 +2732,7 @@ free_generic_converter (CONVERTER *self)
 
   wipe_error_message_list (&self->error_messages);
 
-  free_strings_list (&self->small_strings);
+  free_string_list (&self->small_strings);
 
   if (self->sv)
     {

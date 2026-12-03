@@ -1444,7 +1444,7 @@ print_element_extra (ELEMENT *element, int level,
           }
         case extra_string_list:
           {
-            char *values_string = join_strings_list (k_pair->k.strings_list, 0);
+            char *values_string = join_string_list (k_pair->k.strings_list, 0);
             xasprintf (&value, "A{%s}", values_string);
             free (values_string);
             break;
@@ -1499,8 +1499,8 @@ print_element_extra (ELEMENT *element, int level,
                 add_string (&elements_values_list, element_value);
                 free (element_value);
               }
-            joined_values = join_strings_list (&elements_values_list, 0);
-            clear_strings_list (&elements_values_list);
+            joined_values = join_string_list (&elements_values_list, 0);
+            clear_string_list (&elements_values_list);
             xasprintf (&value, "EC[%s]", joined_values);
             free (joined_values);
             break;
@@ -1525,8 +1525,8 @@ print_element_extra (ELEMENT *element, int level,
                     free (direction_value);
                   }
               }
-            joined_values = join_strings_list (&elements_values_list, 0);
-            clear_strings_list (&elements_values_list);
+            joined_values = join_string_list (&elements_values_list, 0);
+            clear_string_list (&elements_values_list);
             xasprintf (&value, "D[%s]", joined_values);
             free (joined_values);
             break;

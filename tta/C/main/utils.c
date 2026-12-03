@@ -1039,7 +1039,7 @@ free_output_files_information (OUTPUT_FILES_INFORMATION *self)
   free_unclosed_files (&self->unclosed_files);
   free (self->unclosed_files.list);
 
-  free_strings_list (&self->opened_files);
+  free_string_list (&self->opened_files);
 }
 
 void
@@ -1048,7 +1048,7 @@ clear_output_files_information (OUTPUT_FILES_INFORMATION *self)
   free_unclosed_files (&self->unclosed_files);
   self->unclosed_files.number = 0;
 
-  clear_strings_list (&self->opened_files);
+  clear_string_list (&self->opened_files);
 }
 
 FILE_STREAM *
@@ -2060,42 +2060,42 @@ add_include_directory (const char *input_filename,
 def_list_fns(STRING_LIST, string, char *, 5)
 
 char *
-add_string (STRING_LIST *strings_list, const char *string)
+add_string (STRING_LIST *string_list, const char *string)
 {
   char *new_string = strdup (string);
-  add_(string) (strings_list, new_string);
+  add_(string) (string_list, new_string);
   return new_string;
 }
 
 void
-remove_from_strings_list (STRING_LIST *strings_list, size_t where)
+remove_from_string_list (STRING_LIST *string_list, size_t where)
 {
-  if (where > strings_list->number -1)
+  if (where > string_list->number -1)
     fatal ("string list index out of bounds");
 
-  free (strings_list->list[where]);
+  free (string_list->list[where]);
 
-  if (where < strings_list->number - 1)
-    memmove (&strings_list->list[where], &strings_list->list[where + 1],
-             (strings_list->number - (where+1)) * sizeof (char *));
-  strings_list->number--;
+  if (where < string_list->number - 1)
+    memmove (&string_list->list[where], &string_list->list[where + 1],
+             (string_list->number - (where+1)) * sizeof (char *));
+  string_list->number--;
 }
 
 void
-merge_strings (STRING_LIST *strings_list, const STRING_LIST *merged_strings)
+merge_strings (STRING_LIST *string_list, const STRING_LIST *merged_strings)
 {
   size_t i;
-  if (strings_list->number + merged_strings->number > strings_list->space)
+  if (string_list->number + merged_strings->number > string_list->space)
     {
-      strings_list->space = strings_list->number + merged_strings->number +5;
-      strings_list->list = realloc (strings_list->list,
-                                  sizeof (char *) * strings_list->space);
+      string_list->space = string_list->number + merged_strings->number +5;
+      string_list->list = realloc (string_list->list,
+                                  sizeof (char *) * string_list->space);
     }
   for (i = 0; i < merged_strings->number; i++)
     {
-      strings_list->list[strings_list->number +i] = merged_strings->list[i];
+      string_list->list[string_list->number +i] = merged_strings->list[i];
     }
-  strings_list->number += merged_strings->number;
+  string_list->number += merged_strings->number;
 }
 
 void
@@ -2116,12 +2116,12 @@ copy_strings (STRING_LIST *dest_list, const STRING_LIST *source_list)
 
 /* return the index +1, to return 0 if not found */
 size_t
-find_string (const STRING_LIST *strings_list, const char *target)
+find_string (const STRING_LIST *string_list, const char *target)
 {
   size_t j;
-  for (j = 0; j < strings_list->number; j++)
+  for (j = 0; j < string_list->number; j++)
     {
-      if (!strcmp (target, strings_list->list[j]))
+      if (!strcmp (target, string_list->list[j]))
         {
           return j+1;
         }
@@ -2130,32 +2130,32 @@ find_string (const STRING_LIST *strings_list, const char *target)
 }
 
 void
-clear_strings_list (STRING_LIST *strings)
+clear_string_list (STRING_LIST *string_list)
 {
   size_t i;
-  for (i = 0; i < strings->number; i++)
+  for (i = 0; i < string_list->number; i++)
     {
-      free (strings->list[i]);
+      free (string_list->list[i]);
     }
-  strings->number = 0;
+  string_list->number = 0;
 }
 
 void
-free_strings_list (STRING_LIST *strings)
+free_string_list (STRING_LIST *string_list)
 {
   size_t i;
-  for (i = 0; i < strings->number; i++)
+  for (i = 0; i < string_list->number; i++)
     {
-      free (strings->list[i]);
+      free (string_list->list[i]);
     }
-  free (strings->list);
+  free (string_list->list);
 }
 
 void
-destroy_strings_list (STRING_LIST *strings)
+destroy_string_list (STRING_LIST *string_list)
 {
-  free_strings_list (strings);
-  free (strings);
+  free_string_list (string_list);
+  free (string_list);
 }
 
 static int
@@ -2168,16 +2168,16 @@ compare_strings (const void *a, const void *b)
 }
 
 void
-sort_strings_list (STRING_LIST *strings)
+sort_string_list (STRING_LIST *string_list)
 {
-  qsort (strings->list, strings->number,
+  qsort (string_list->list, string_list->number,
          sizeof (char **), compare_strings);
 }
 
 int
-string_exists_in_sorted_strings_list (STRING_LIST *strings, const char *target)
+string_exists_in_sorted_string_list (STRING_LIST *string_list, const char *target)
 {
-  char **result = (char **) bsearch (&target, strings->list, strings->number,
+  char **result = (char **) bsearch (&target, string_list->list, string_list->number,
                                      sizeof (char **), compare_strings);
 
   if (result)
@@ -2187,7 +2187,7 @@ string_exists_in_sorted_strings_list (STRING_LIST *strings, const char *target)
 }
 
 char *
-join_strings_list (const STRING_LIST *strings, const char *delimiter)
+join_string_list (const STRING_LIST *string_list, const char *delimiter)
 {
   size_t i;
   const char *used_delimiter;
@@ -2201,11 +2201,11 @@ join_strings_list (const STRING_LIST *strings, const char *delimiter)
   text_init (&text);
   text_append (&text, "");
 
-  for (i = 0; i < strings->number; i++)
+  for (i = 0; i < string_list->number; i++)
     {
       if (i != 0)
         text_append_n (&text, used_delimiter, 1);
-      text_append (&text, strings->list[i]);
+      text_append (&text, string_list->list[i]);
     }
 
   /*
@@ -2371,7 +2371,7 @@ locate_include_file (const char *filename, const STRING_LIST *include_dirs_list,
                   break;
                 }
             }
-          destroy_strings_list (directories);
+          destroy_string_list (directories);
         }
     }
 
@@ -2453,7 +2453,7 @@ locate_file_in_dirs (const char *filename,
           if (file_directories->number)
             file_with_directories = 1;
 
-          destroy_strings_list (file_directories);
+          destroy_string_list (file_directories);
         }
 
       if (file_with_directories)
@@ -2795,8 +2795,8 @@ void
 delete_global_info (GLOBAL_INFO *global_info)
 {
   size_t i;
-  free_strings_list (&global_info->included_files);
-  free_strings_list (&global_info->documentlanguagevariant);
+  free_string_list (&global_info->included_files);
+  free_string_list (&global_info->documentlanguagevariant);
 
   free (global_info->input_encoding_name);
   free (global_info->input_file_name);
@@ -2807,7 +2807,7 @@ delete_global_info (GLOBAL_INFO *global_info)
       PREAMBLE_LANG_CMD *preamble_lang
         = &global_info->preamble_lang_cmd.list[i];
       if (preamble_lang->cmd == CM_documentlanguagevariant)
-        destroy_strings_list (preamble_lang->plc.lang_variants);
+        destroy_string_list (preamble_lang->plc.lang_variants);
       else
         free (preamble_lang->plc.lang_string);
     }

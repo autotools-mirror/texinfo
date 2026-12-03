@@ -39,7 +39,7 @@
 #include "base_utils.h"
 /* html_conversion_context_type_names html_stage_handler_stage_type_names */
 #include "convert_html.h"
-/* clear_strings_list html_button_direction_names index_number_index_by_name
+/* clear_string_list html_button_direction_names index_number_index_by_name
    ... */
 #include "utils.h"
 #include "builtin_commands.h"
@@ -172,7 +172,7 @@ html_converter_init_special_unit_sv (SV *converter_sv,
 
       STRING_LIST *customized_special_unit_varieties
         = &self_html->customized_special_unit_varieties;
-      clear_strings_list (customized_special_unit_varieties);
+      clear_string_list (customized_special_unit_varieties);
 
       special_unit_info_hv = (HV *) SvRV(customized_special_unit_info);
 

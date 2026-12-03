@@ -23,7 +23,7 @@
 #include "converter_types.h"
 #include "html_converter_state.h"
 #include "tree.h"
-/* clear_strings_list free_strings_list destroy_strings_list */
+/* free_string_list */
 #include "utils.h"
 #include "errors.h"
 #include "api_to_perl.h"
@@ -113,7 +113,7 @@ html_free_converter (CONVERTER *self)
   int nr_string_directions = html_nr_string_directions (self);
   int nr_dir_str_contexts = TDS_context_string + 1;
 
-  free_strings_list (&self_html->customized_special_unit_varieties);
+  free_string_list (&self_html->customized_special_unit_varieties);
 
   free (self_html->special_unit_body);
   free (self_html->special_unit_body_formatting);
@@ -164,7 +164,7 @@ html_free_converter (CONVERTER *self)
   reset_html_page_css (self);
   free (self_html->page_css.list);
 
-  free_strings_list (&self_html->check_htmlxref_already_warned);
+  free_string_list (&self_html->check_htmlxref_already_warned);
 
   free_name_number_list (&self->page_name_number);
 
@@ -200,9 +200,9 @@ html_free_converter (CONVERTER *self)
   clear_css_selector_style_list (&self_html->css_element_class_styles);
   free (self_html->css_element_class_styles.list);
 
-  free_strings_list (&self_html->css_element_class_list);
-  free_strings_list (&self_html->css_rule_lines);
-  free_strings_list (&self_html->css_import_lines);
+  free_string_list (&self_html->css_element_class_list);
+  free_string_list (&self_html->css_rule_lines);
+  free_string_list (&self_html->css_import_lines);
 
   for (j = 0; j < no_arg_formatted_cmd.number; j++)
     {
@@ -374,14 +374,14 @@ html_free_converter (CONVERTER *self)
       free (self_html->special_unit_info[i]);
     }
 
-  free_strings_list (&self_html->added_global_units_directions);
+  free_string_list (&self_html->added_global_units_directions);
 
   html_free_customized_global_units_directions (
                     &self_html->customized_global_units_directions);
 
-  free_strings_list (&self_html->customized_global_text_directions);
+  free_string_list (&self_html->customized_global_text_directions);
 
-  free_strings_list (&self_html->global_texts_direction_names);
+  free_string_list (&self_html->global_texts_direction_names);
 
   free (self_html->special_units_direction_names);
 
@@ -486,12 +486,12 @@ html_free_converter (CONVERTER *self)
 
   free (self_html->shared_conversion_state.explained_commands.list);
 
-  free_strings_list (&self_html->special_unit_varieties);
+  free_string_list (&self_html->special_unit_varieties);
 
   free (self_html->tree_to_build.list);
 
-  free_strings_list (&self_html->files_css_import_lines);
-  free_strings_list (&self_html->files_css_rule_lines);
+  free_string_list (&self_html->files_css_import_lines);
+  free_string_list (&self_html->files_css_rule_lines);
 
   free_special_unit_info_list (&self_html->customized_special_unit_info);
 

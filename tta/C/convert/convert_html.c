@@ -1779,7 +1779,7 @@ html_convert_tree_append (CONVERTER *self, const ELEMENT *element,
                               TXI_CONVERT_STRINGS_NR);
 
               html_translate_names (self);
-              destroy_strings_list (language_variants);
+              destroy_string_list (language_variants);
             }
 
           free (content_formatted.text);
@@ -2430,7 +2430,7 @@ html_conversion_finalization (CONVERTER *self)
           message_list_document_warn (&self->error_messages, self->conf, 0,
              "%s: %zu registered opened sections not closed",
               page_name, file_pending_closes->number);
-          clear_strings_list (file_pending_closes);
+          clear_string_list (file_pending_closes);
         }
     }
 
@@ -3201,9 +3201,9 @@ html_node_redirections (CONVERTER *self,
               else if (status >= 0)
                 redirection_files_done++;
             }
-          clear_strings_list (&redirection_files);
+          clear_string_list (&redirection_files);
         }
-      free_strings_list (&redirection_files);
+      free_string_list (&redirection_files);
     }
 
   return redirection_files_done;

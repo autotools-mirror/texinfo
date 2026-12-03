@@ -2779,7 +2779,7 @@ html_default_format_separate_anchor (CONVERTER *self, const char *id,
   text_append (result, attribute_class);
   text_printf (result, " id=\"%s\"></a>", id);
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 void
@@ -3115,7 +3115,7 @@ html_default_format_contents (CONVERTER *self, const enum command_id cmd,
       attribute_class = html_attribute_class (self, "div", classes);
       text_append (&result, attribute_class);
       free (attribute_class);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
       text_append_n (&result, ">\n", 2);
     }
   else if (is_contents)
@@ -3537,7 +3537,7 @@ default_format_footnotes_segment (CONVERTER *self, TEXT *result)
   add_string (classes, class);
   free (class);
   attribute_class = html_attribute_class (self, "div", classes);
-  clear_strings_list (classes);
+  clear_string_list (classes);
 
   text_append (result, attribute_class);
   free (attribute_class);
@@ -3563,7 +3563,7 @@ default_format_footnotes_segment (CONVERTER *self, TEXT *result)
 
   format_heading_text (self, 0, classes, footnote_heading, level, 0, 0, 0,
                        result);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   text_append_n (result, "\n", 1);
 
   free (footnote_heading);
@@ -3832,7 +3832,7 @@ html_default_format_css_lines (CONVERTER *self, const char *filename,
       && (!css_refs || css_refs->number <= 0))
     {
       if (css_element_classes)
-        destroy_strings_list (css_element_classes);
+        destroy_string_list (css_element_classes);
       return;
     }
 
@@ -3860,7 +3860,7 @@ html_default_format_css_lines (CONVERTER *self, const char *filename,
                                                   selector_style->style);
             }
         }
-      destroy_strings_list (css_element_classes);
+      destroy_string_list (css_element_classes);
     }
 
   if (css_rule_lines->number > 0)
@@ -5652,7 +5652,7 @@ format_simpletitle (CONVERTER *self, TEXT *result)
   free (context_str);
   format_heading_text (self, cmd, classes, title_text,
                                     0, 0, 0, 0, result);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   free (title_text);
 }
 
@@ -5705,7 +5705,7 @@ contents_inline_element (CONVERTER *self, const enum command_id cmd,
               add_string (classes, class);
               free (class);
               attribute_class = html_attribute_class (self, "div", classes);
-              clear_strings_list (classes);
+              clear_string_list (classes);
 
               text_append (&result, attribute_class);
               free (attribute_class);
@@ -5727,7 +5727,7 @@ contents_inline_element (CONVERTER *self, const enum command_id cmd,
               format_heading_text (self, 0, classes, heading,
                                    self->conf->CHAPTER_HEADER_LEVEL.o.integer,
                                    0, 0, 0, &result);
-              destroy_strings_list (classes);
+              destroy_string_list (classes);
 
               free (heading);
 
@@ -5993,7 +5993,7 @@ text_element_conversion (CONVERTER *self,
       open
         = html_attribute_class (self, specification->element, classes);
       opened = strcmp (open, "");
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
 
       if (opened)
         {
@@ -6172,7 +6172,7 @@ html_convert_style_command (CONVERTER *self, const enum command_id cmd,
       open
         = html_attribute_class (self, formatting_spec->element, classes);
       opened = strcmp (open, "");
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
 
       if (opened)
         {
@@ -6297,7 +6297,7 @@ html_convert_email_command (CONVERTER *self, const enum command_id cmd,
       add_string (classes, builtin_command_name (cmd));
 
       attribute_class = html_attribute_class (self, "a", classes);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
       text_append (result, attribute_class);
       free (attribute_class);
 
@@ -6387,7 +6387,7 @@ html_convert_explained_command (CONVERTER *self, const enum command_id cmd,
       add_string (classes, builtin_command_name (cmd));
 
       attribute_class = html_attribute_class (self, "abbr", classes);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
       text_append (text_result, attribute_class);
       free (attribute_class);
 
@@ -6591,7 +6591,7 @@ html_convert_footnote_command (CONVERTER *self, const enum command_id cmd,
   add_string (classes, builtin_command_name (cmd));
 
   attribute_class = html_attribute_class (self, "a", classes);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   text_append (result, attribute_class);
   free (attribute_class);
 
@@ -6667,7 +6667,7 @@ html_convert_uref_command (CONVERTER *self, const enum command_id cmd,
   add_string (classes, builtin_command_name (cmd));
 
   attribute_class = html_attribute_class (self, "a", classes);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   text_append (result, attribute_class);
   free (attribute_class);
   protected_url = url_protect_url_text (self, url);
@@ -6986,7 +6986,7 @@ html_convert_image_command (CONVERTER *self, const enum command_id cmd,
       add_string (classes, builtin_command_name (cmd));
 
       attribute_class = html_attribute_class (self, "img", classes);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
       text_append (result, attribute_class);
       free (attribute_class);
 
@@ -7129,7 +7129,7 @@ html_convert_math_command (CONVERTER *self, const enum command_id cmd,
   text_printf (result, ">%s</em>", arg);
 
  out:
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   free (attribute_class);
 }
 
@@ -7487,7 +7487,7 @@ html_convert_indicateurl_command (CONVERTER *self, const enum command_id cmd,
       add_string (classes, builtin_command_name (cmd));
 
       attribute_class = html_attribute_class (self, "code", classes);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
       text_append (result, attribute_class);
       free (attribute_class);
 
@@ -7518,7 +7518,7 @@ html_convert_titlefont_command (CONVERTER *self, const enum command_id cmd,
       format_heading_text (self, cmd, classes,
                    args_formatted->args[0].formatted[AFT_type_normal],
                      0, 0, 0, 0, result);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
     }
 }
 
@@ -7929,7 +7929,7 @@ html_convert_heading_command (CONVERTER *self, const enum command_id cmd,
       add_string (classes, class);
       free (class);
       attribute_class = html_attribute_class (self, "div", classes);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
 
       text_append (result, attribute_class);
       free (attribute_class);
@@ -8017,7 +8017,7 @@ html_convert_heading_command (CONVERTER *self, const enum command_id cmd,
                        + self->conf->CHAPTER_HEADER_LEVEL.o.integer -1,
                     heading_id, element, element_id, result);
         }
-      destroy_strings_list (heading_classes);
+      destroy_string_list (heading_classes);
     }
   else if (heading_id)
     {
@@ -8277,7 +8277,7 @@ html_convert_xref_command (CONVERTER *self, const enum command_id cmd,
           text_printf (reference_element->e.text, " href=\"%s\">%s</a>",
                                                 href, name);
           free (attribute_class);
-          destroy_strings_list (classes);
+          destroy_string_list (classes);
         }
       else
         {
@@ -8663,7 +8663,7 @@ indent_with_table (CONVERTER *self, const enum command_id cmd,
   text_append (result, content);
   text_append_n (result, "</td></tr></table>\n", 19);
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 void
@@ -8748,7 +8748,7 @@ html_convert_preformatted_command (CONVERTER *self, const enum command_id cmd,
       text_append (result, attribute_class);
       text_printf (result, ">\n%s</div>\n", content);
       free (attribute_class);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
     }
 
   free (additional_classes->list);
@@ -8809,7 +8809,7 @@ html_convert_indented_command (CONVERTER *self, const enum command_id cmd,
       text_append (result, attribute_class);
       text_printf (result, ">\n%s</blockquote>\n", content);
       free (attribute_class);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
     }
 
   free (additional_classes->list);
@@ -8841,7 +8841,7 @@ html_convert_verbatim_command (CONVERTER *self, const enum command_id cmd,
         text_append (result, content);
       text_append_n (result, "</pre>", 6);
       free (attribute_class);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
    }
 }
 
@@ -8901,7 +8901,7 @@ html_convert_displaymath_command (CONVERTER *self, const enum command_id cmd,
     }
   text_append_n (result, ">", 1);
 
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 
   if (use_mathjax)
     text_printf (result, "\\[%s\\]", content);
@@ -8938,7 +8938,7 @@ html_convert_simple_block_command (CONVERTER *self, const enum command_id cmd,
   text_append (result, content);
   text_append_n (result, "</div>", 6);
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 void
@@ -8984,7 +8984,7 @@ html_convert_menu_command (CONVERTER *self, const enum command_id cmd,
   text_append_n (result, "</table>\n", 9);
 
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 static char *type_number_float_array[] = {"type-number-float"};
@@ -9060,7 +9060,7 @@ html_convert_float_command (CONVERTER *self, const enum command_id cmd,
   attribute_class = html_attribute_class (self, "div", classes);
   text_append (result, attribute_class);
   free (attribute_class);
-  clear_strings_list (classes);
+  clear_string_list (classes);
 
   id = html_command_id (self, element);
   if (id && strlen (id))
@@ -9154,7 +9154,7 @@ html_convert_float_command (CONVERTER *self, const enum command_id cmd,
 
   text_append_n (result, "</div>", 6);
 
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 void
@@ -9194,7 +9194,7 @@ html_convert_quotation_command (CONVERTER *self, const enum command_id cmd,
         }
       add_string (classes, builtin_command_name (cmd));
       attribute_class = html_attribute_class (self, "blockquote", classes);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
       text_append (result, attribute_class);
       free (attribute_class);
       text_append_n (result, ">\n", 2);
@@ -9302,7 +9302,7 @@ html_convert_cartouche_command (CONVERTER *self, const enum command_id cmd,
   text_append_n (result, "</table>\n", 9);
 
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 SPECIAL_LIST_MARK_CSS_NO_ARGS_CMD
@@ -9406,7 +9406,7 @@ html_convert_itemize_command (CONVERTER *self, const enum command_id cmd,
     }
 
   attribute_class = html_attribute_class (self, "ul", classes);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   text_append (result, attribute_class);
   free (attribute_class);
 
@@ -9456,7 +9456,7 @@ html_convert_enumerate_command (CONVERTER *self, const enum command_id cmd,
   add_string (classes, builtin_command_name (cmd));
 
   attribute_class = html_attribute_class (self, "ol", classes);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   text_append (result, attribute_class);
   free (attribute_class);
 
@@ -9543,7 +9543,7 @@ html_convert_multitable_command (CONVERTER *self, const enum command_id cmd,
   add_string (classes, builtin_command_name (cmd));
 
   attribute_class = html_attribute_class (self, "table", classes);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   text_append (result, attribute_class);
   free (attribute_class);
   text_append_n (result, ">\n", 2);
@@ -9572,7 +9572,7 @@ html_convert_xtable_command (CONVERTER *self, const enum command_id cmd,
   add_string (classes, builtin_command_name (cmd));
 
   attribute_class = html_attribute_class (self, "dl", classes);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   text_append (result, attribute_class);
   free (attribute_class);
   text_append_n (result, ">\n", 2);
@@ -9690,7 +9690,7 @@ html_convert_exdent_command (CONVERTER *self, const enum command_id cmd,
     text_append_n (result, "</p>", 4);
 
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 void
@@ -9729,7 +9729,7 @@ html_convert_center_command (CONVERTER *self, const enum command_id cmd,
   text_append_n (result, "</div>", 6);
 
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 void
@@ -9781,7 +9781,7 @@ html_convert_author_command (CONVERTER *self, const enum command_id cmd,
       text_append_n (result, "\n", 1);
 
       free (attribute_class);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
     }
   else
     {/* in quotation */
@@ -9824,7 +9824,7 @@ html_convert_title_command (CONVERTER *self, const enum command_id cmd,
   text_append_n (result, "\n", 1);
 
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 void
@@ -9861,7 +9861,7 @@ html_convert_subtitle_command (CONVERTER *self, const enum command_id cmd,
   text_append_n (result, "\n", 1);
 
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 static char *table_term_preformatted_code_array[]
@@ -10237,7 +10237,7 @@ html_convert_listoffloats_command (CONVERTER *self, const enum command_id cmd,
           if (*formatted_listoffloats_nr > 1)
             free (multiple_pass_str);
           free (attribute_class);
-          destroy_strings_list (classes);
+          destroy_string_list (classes);
 
           break;
         }
@@ -10289,7 +10289,7 @@ printindex_letters_head_foot_internal (CONVERTER *self, const char *index_name,
   free (index_name_cmd_class);
   free (generic_cmd_class);
   attribute_class = html_attribute_class (self, "table", entry_classes);
-  clear_strings_list (entry_classes);
+  clear_string_list (entry_classes);
   text_append (result, attribute_class);
   free (attribute_class);
   text_append_n (result, "><tr><th>", 9);
@@ -10752,7 +10752,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
                   attribute_class = html_attribute_class (self, "td",
                                                           entry_classes);
                   text_append (&entries_text, attribute_class);
-                  clear_strings_list (entry_classes);
+                  clear_string_list (entry_classes);
                   free (attribute_class);
                   text_append_n (&entries_text, ">", 1);
 
@@ -10921,7 +10921,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
               text_append_n (&entries_text, "<tr>", 4);
               attribute_class = html_attribute_class (self, "td", entry_classes);
               text_append (&entries_text, attribute_class);
-              clear_strings_list (entry_classes);
+              clear_string_list (entry_classes);
               free (attribute_class);
               text_append_n (&entries_text, ">", 1);
 
@@ -10942,7 +10942,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
               attribute_class
                  = html_attribute_class (self, "td", section_classes);
               text_append (&entries_text, attribute_class);
-              clear_strings_list (section_classes);
+              clear_string_list (section_classes);
               free (attribute_class);
               text_append_n (&entries_text, ">", 1);
               if (reference)
@@ -11021,7 +11021,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
                   attribute_class = html_attribute_class (self, "td",
                                                           entry_classes);
                   text_append (&entries_text, attribute_class);
-                  clear_strings_list (entry_classes);
+                  clear_string_list (entry_classes);
                   free (attribute_class);
                   text_append_n (&entries_text, ">", 1);
 
@@ -11125,7 +11125,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
                      = html_attribute_class (self, "td", section_classes);
                   text_append (&entries_text, attribute_class);
                   free (attribute_class);
-                  clear_strings_list (section_classes);
+                  clear_string_list (section_classes);
                   text_append_n (&entries_text, ">", 1);
 
                   if (associated_command)
@@ -11257,7 +11257,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
           free (index_name_letter_header_class);
           attribute_class = html_attribute_class (self, "th", entry_classes);
           text_append (&result_index_entries, attribute_class);
-          clear_strings_list (entry_classes);
+          clear_string_list (entry_classes);
           free (attribute_class);
           text_printf (&result_index_entries, " colspan=\"2\" id=\"%s\">",
                                                               letter_id[i]);
@@ -11321,7 +11321,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
   free (summary_letter_cmd);
   free (generic_letter_header_class);
 
-  destroy_strings_list (section_classes);
+  destroy_string_list (section_classes);
 
   if (non_alpha_nr + alpha_nr <= 0)
     {
@@ -11329,11 +11329,11 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
       free (non_alpha);
       free (entries_text.text);
       free (result_index_entries.text);
-      destroy_strings_list (entry_classes);
+      destroy_string_list (entry_classes);
       return;
     }
 
-  clear_strings_list (entry_classes);
+  clear_string_list (entry_classes);
 
   add_string (entry_classes, builtin_command_name (cmd));
   xasprintf (&index_name_cmd_class, "%s-%s",
@@ -11341,7 +11341,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
   add_string (entry_classes, index_name_cmd_class);
   free (index_name_cmd_class);
   attribute_class = html_attribute_class (self, "div", entry_classes);
-  clear_strings_list (entry_classes);
+  clear_string_list (entry_classes);
   text_append (result, attribute_class);
   free (attribute_class);
   text_append_n (result, ">\n", 2);
@@ -11414,7 +11414,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
   free (index_name_cmd_class);
   free (generic_cmd_class);
   attribute_class = html_attribute_class (self, "table", entry_classes);
-  clear_strings_list (entry_classes);
+  clear_string_list (entry_classes);
   text_append (result, attribute_class);
   free (attribute_class);
   text_append_n (result, ">\n", 2);
@@ -11446,7 +11446,7 @@ html_convert_printindex_command (CONVERTER *self, const enum command_id cmd,
   free (entries_text.text);
   free (result_index_entries.text);
 
-  destroy_strings_list (entry_classes);
+  destroy_string_list (entry_classes);
 }
 
 void
@@ -11587,7 +11587,7 @@ html_convert_def_command (CONVERTER *self, const enum command_id cmd,
       text_append_n (result, "</table>\n", 9);
     }
 
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 }
 
 
@@ -11925,7 +11925,7 @@ html_convert_paragraph_type (CONVERTER *self, const enum element_type type,
       text_append (result, attribute_class);
       text_append_n (result, ">", 1);
       free (attribute_class);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
     }
   else
     text_append_n (result, "<p>", 3);
@@ -12064,7 +12064,7 @@ html_convert_preformatted_type (CONVERTER *self, const enum element_type type,
   text_append (result, attribute_class);
   text_append_n (result, ">", 1);
   free (attribute_class);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
 
   /* a newline immediately after a <pre> is ignored. */
   if (trimmed_content[0] == '\n')
@@ -12385,7 +12385,7 @@ html_convert_menu_entry_type (CONVERTER *self, const enum element_type type,
           text_append (result, attribute_class);
           text_append_n (result, ">", 1);
           free (attribute_class);
-          destroy_strings_list (classes);
+          destroy_string_list (classes);
         }
 
       /* add leading text, replacing "*" by MENU_SYMBOL */
@@ -13001,7 +13001,7 @@ html_convert_def_line_type (CONVERTER *self, const enum element_type type,
                             &converter_cdt_tree);
 
       attribute_class = html_attribute_class (self, "tr", classes);
-      destroy_strings_list (classes);
+      destroy_string_list (classes);
       text_append (result, attribute_class);
       free (attribute_class);
       if (index_id && strlen (index_id) && !html_in_multiple_conversions (self))
@@ -13037,7 +13037,7 @@ html_convert_def_line_type (CONVERTER *self, const enum element_type type,
     }
 
   attribute_class = html_attribute_class (self, "dt", classes);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   text_append (result, attribute_class);
   free (attribute_class);
   if (index_id && strlen (index_id) && !html_in_multiple_conversions (self))
@@ -13364,7 +13364,7 @@ html_convert_special_unit_type (CONVERTER *self,
   add_string (classes, class);
   free (class);
   attribute_class = html_attribute_class (self, "div", classes);
-  clear_strings_list (classes);
+  clear_string_list (classes);
 
   text_append (result, attribute_class);
   free (attribute_class);
@@ -13400,7 +13400,7 @@ html_convert_special_unit_type (CONVERTER *self,
 
   format_heading_text (self, 0, classes, heading, level, 0, 0, 0, result);
   free (heading);
-  destroy_strings_list (classes);
+  destroy_string_list (classes);
   text_append_n (result, "\n", 1);
 
   text_append (result, special_unit_body.text);

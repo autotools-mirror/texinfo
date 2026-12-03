@@ -1220,7 +1220,7 @@ html_css_get_info (CONVERTER *self, enum css_info_type type)
     return &self_html->css_import_lines;
   else
     {
-      clear_strings_list (&self_html->css_element_class_list);
+      clear_string_list (&self_html->css_element_class_list);
       if (self_html->css_element_class_styles.number > 0)
         {
           size_t i;

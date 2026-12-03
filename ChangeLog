@@ -1,5 +1,12 @@
 2026-12-03  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/utils.c (remove_from_string_list, clear_string_list)
+	(free_string_list, destroy_string_list, sort_string_list)
+	(string_exists_in_sorted_string_list, join_string_list): use singular
+	in function names.  Update callers.  Change some variable names too.
+
+2026-12-03  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/convert_to_texinfo.c (convert_to_texinfo_internal): do
 	not use types now that command id are generic and have the needed
 	flags.  Do not treat especially empty contents for brace commands.

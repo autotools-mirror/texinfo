@@ -391,7 +391,7 @@ info_output (CONVERTER *self, DOCUMENT *document)
       if (self->current_lang_translations->info->variants.number > 0)
         {
           preamble_documentlanguagevariant
-            = join_strings_list (
+            = join_string_list (
                &self->current_lang_translations->info->variants, "-");
         }
     }
@@ -2029,7 +2029,7 @@ info_format_image_element (CONVERTER *self, const ELEMENT *element,
         free (alt.text);
       free (image_file);
 
-      destroy_strings_list (extensions);
+      destroy_string_list (extensions);
 
       return lines_count;
     }

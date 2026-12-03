@@ -73,7 +73,7 @@ initialize_parsing (enum context root_ct)
   /* currently there is no change done to include directories,
      so global_parser_conf->include_directories could be used instead
      of parser_include_directories */
-  clear_strings_list (&parser_include_directories);
+  clear_string_list (&parser_include_directories);
   copy_strings (&parser_include_directories,
                 &global_parser_conf->include_directories);
 

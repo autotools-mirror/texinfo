@@ -689,7 +689,7 @@ parse_line_command_args (ELEMENT *line_command)
     }
   if (line_args->number == 0)
     {
-      destroy_strings_list (line_args);
+      destroy_string_list (line_args);
       return 0;
     }
   else
@@ -1503,7 +1503,7 @@ end_line_misc_line (ELEMENT *current)
                           free (global_documentscript);
                           global_documentscript = 0;
                         }
-                      clear_strings_list (
+                      clear_string_list (
                        &parsed_document->global_info.documentlanguagevariant);
 
                       add_to_element_list (
@@ -1656,7 +1656,7 @@ end_line_misc_line (ELEMENT *current)
               STRING_LIST *documentlanguagevariant
                 = &parsed_document->global_info.documentlanguagevariant;
 
-              clear_strings_list (documentlanguagevariant);
+              clear_string_list (documentlanguagevariant);
 
               for (i = 0; i < current->e.c->contents.number; i++)
                 {

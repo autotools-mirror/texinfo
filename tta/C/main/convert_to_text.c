@@ -72,7 +72,7 @@ destroy_text_options (TEXT_OPTIONS *text_options)
   free (text_options->LOCALE_ENCODING);
   free (text_options->COMMAND_LINE_ENCODING);
   free (text_options->INPUT_FILE_NAME_ENCODING);
-  free_strings_list (&text_options->include_directories);
+  free_string_list (&text_options->include_directories);
   free_translated_commands (&text_options->translated_commands);
   if (text_options->error_messages.number)
     fprintf (stderr,

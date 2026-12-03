@@ -540,17 +540,17 @@ get_sv_option (OPTION *option, SV *value, int force,
         break;
 
       case GOT_bytes_string_list:
-        clear_strings_list (option->o.strlist);
+        clear_string_list (option->o.strlist);
         add_svav_to_string_list (value, option->o.strlist, svt_byte);
         break;
 
       case GOT_file_string_list:
-        clear_strings_list (option->o.strlist);
+        clear_string_list (option->o.strlist);
         add_svav_to_string_list (value, option->o.strlist, svt_dir);
         break;
 
       case GOT_char_string_list:
-        clear_strings_list (option->o.strlist);
+        clear_string_list (option->o.strlist);
         add_svav_to_string_list (value, option->o.strlist, svt_char);
         break;
 

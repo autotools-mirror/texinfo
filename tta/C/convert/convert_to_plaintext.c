@@ -6027,7 +6027,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                               self->current_lang_translations,
                               TXI_CONVERT_STRINGS_NR);
 
-          destroy_strings_list (language_variants);
+          destroy_string_list (language_variants);
           return;
         }
       else

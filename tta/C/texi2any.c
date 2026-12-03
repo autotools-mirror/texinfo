@@ -493,7 +493,7 @@ set_expansion (OPTIONS_LIST *options_list, STRING_LIST *ignored_formats,
   txi_config_add_to_option_list (option, format_name, 0);
 
   if (ignored_idx)
-    remove_from_strings_list (ignored_formats, ignored_idx -1);
+    remove_from_string_list (ignored_formats, ignored_idx -1);
 }
 
 static void
@@ -650,7 +650,7 @@ exit_if_errors (size_t error_count, STRING_LIST *opened_files)
           size_t index = i - 1;
           char *opened_file = strdup (opened_files->list[index]);
           unlink (opened_file);
-          remove_from_strings_list (opened_files, index);
+          remove_from_string_list (opened_files, index);
           free (opened_file);
         }
     }
@@ -1536,7 +1536,7 @@ main (int argc, char *argv[], char *env[])
   add_string (&converter_config_dirs, curdir);
   copy_strings (&converter_config_dirs, converter_config_dirs_array_ref);
 
-  destroy_strings_list (converter_config_dirs_array_ref);
+  destroy_string_list (converter_config_dirs_array_ref);
 
   memset (&converter_init_dirs, 0, sizeof (STRING_LIST));
   copy_strings (&converter_init_dirs, &converter_config_dirs);
@@ -1614,7 +1614,7 @@ main (int argc, char *argv[], char *env[])
                        &config_init_files,
                        &deprecated_directories, &deprecated_dirs_used);
 
-  free_strings_list (&reversed_converter_config_dirs);
+  free_string_list (&reversed_converter_config_dirs);
 
   for (i = 0; i < config_init_files.number; i++)
     {
@@ -1625,7 +1625,7 @@ main (int argc, char *argv[], char *env[])
     }
 
   warn_deprecated_dirs (&deprecated_dirs_used);
-  free_strings_list (&config_init_files);
+  free_string_list (&config_init_files);
 
   /* Parse command line */
 
@@ -1876,7 +1876,7 @@ main (int argc, char *argv[], char *env[])
                 locate_and_load_init_file (optarg, &init_file_dirs,
                                            &deprecated_directories,
                                            &loading_info);
-                clear_strings_list (&init_file_dirs);
+                clear_string_list (&init_file_dirs);
               }
           }
           break;
@@ -2121,7 +2121,7 @@ main (int argc, char *argv[], char *env[])
         }
     }
 
-  free_strings_list (&init_file_dirs);
+  free_string_list (&init_file_dirs);
 
   if (print_help_p)
     {
@@ -2599,7 +2599,7 @@ main (int argc, char *argv[], char *env[])
       size_t ignored_fmt_nr
          = find_string (&default_expanded_formats, ignored_formats.list[i]);
       if (ignored_fmt_nr)
-        remove_from_strings_list (&default_expanded_formats, ignored_fmt_nr-1);
+        remove_from_string_list (&default_expanded_formats, ignored_fmt_nr-1);
     }
   for (i = 0; i < default_expanded_formats.number; i++)
     {
@@ -2607,7 +2607,7 @@ main (int argc, char *argv[], char *env[])
                                      default_expanded_formats.list[i], 0);
     }
 
-  free_strings_list (&default_expanded_formats);
+  free_string_list (&default_expanded_formats);
 
   if (call_texi2dvi)
     {
@@ -3041,7 +3041,7 @@ main (int argc, char *argv[], char *env[])
       /* tune for the input file include directory and prepend to
          INCLUDE_DIRECTORIES by merging prepended directories and command
          line include directories */
-      clear_strings_list (parser_include_dirs);
+      clear_string_list (parser_include_dirs);
       copy_strings (parser_include_dirs, &prepended_include_directories);
       copy_strings (parser_include_dirs, cmdline_include_dirs);
 
@@ -3422,7 +3422,7 @@ main (int argc, char *argv[], char *env[])
       converter_include_dirs_option
         = &convert_options.options->INCLUDE_DIRECTORIES;
       converter_include_dirs = converter_include_dirs_option->o.strlist;
-      clear_strings_list (converter_include_dirs);
+      clear_string_list (converter_include_dirs);
       copy_strings (converter_include_dirs, &prepended_include_directories);
       copy_strings (converter_include_dirs, cmdline_include_dirs);
 
@@ -3432,7 +3432,7 @@ main (int argc, char *argv[], char *env[])
         = &convert_options.options->TEXINFO_LANGUAGE_DIRECTORIES;
       converter_texinfo_language_config_dirs
         = converter_texinfo_language_directories_option->o.strlist;
-      clear_strings_list (converter_texinfo_language_config_dirs);
+      clear_string_list (converter_texinfo_language_config_dirs);
 
       add_string (converter_texinfo_language_config_dirs, curdir);
       if (canon_input_dir && strcmp (curdir, canon_input_dir))
@@ -3730,7 +3730,7 @@ main (int argc, char *argv[], char *env[])
               converter_include_dirs_option
                 = &convert_options.options->INCLUDE_DIRECTORIES;
               converter_include_dirs = converter_include_dirs_option->o.strlist;
-              clear_strings_list (converter_include_dirs);
+              clear_string_list (converter_include_dirs);
               copy_strings (converter_include_dirs, &prepended_include_directories);
               copy_strings (converter_include_dirs, cmdline_include_dirs);
 
@@ -3891,7 +3891,7 @@ main (int argc, char *argv[], char *env[])
       if (file_index != 0)
         clear_options_list (&non_first_file_cmdline_options);
 
-      clear_strings_list (&prepended_include_directories);
+      clear_string_list (&prepended_include_directories);
       clear_options_list (&convert_options);
     }
 
@@ -3908,7 +3908,7 @@ main (int argc, char *argv[], char *env[])
   if (non_first_file_cmdline_initialized)
     free_options_list (&non_first_file_cmdline_options);
 
-  free_strings_list (&prepended_include_directories);
+  free_string_list (&prepended_include_directories);
   free_options_list (&convert_options);
 
   if (call_texi2dvi)
@@ -3937,18 +3937,18 @@ main (int argc, char *argv[], char *env[])
 
           /* prepend texi2dvi to texi2dvi_args */
           copy_strings (&tmp_strings, &texi2dvi_args);
-          clear_strings_list (&texi2dvi_args);
+          clear_string_list (&texi2dvi_args);
           add_string (&texi2dvi_args, texi2dvi);
           merge_strings (&texi2dvi_args, &tmp_strings);
           tmp_strings.number = 0;
-          free_strings_list (&tmp_strings);
+          free_string_list (&tmp_strings);
 
           merge_strings (&texi2dvi_args, &input_files);
           input_files.number = 0;
         }
     }
 
-  free_strings_list (&input_files);
+  free_string_list (&input_files);
 
   free_options_list (&parser_options);
 
@@ -3959,25 +3959,25 @@ main (int argc, char *argv[], char *env[])
   free_options_list (init_files_options);
   free_options_list (&program_options);
 
-  free_strings_list (&conf_dirs);
-  free_strings_list (&prepend_dirs);
+  free_string_list (&conf_dirs);
+  free_string_list (&prepend_dirs);
 
-  free_strings_list (&converter_init_dirs);
-  free_strings_list (&converter_config_dirs);
+  free_string_list (&converter_init_dirs);
+  free_string_list (&converter_config_dirs);
 
   free_deprecated_dirs_list (&deprecated_dirs_used);
   free_deprecated_dirs_list (&deprecated_directories);
 
-  destroy_strings_list (texinfo_language_config_dirs);
+  destroy_string_list (texinfo_language_config_dirs);
   wipe_values (&values);
 
-  free_strings_list (&internal_extension_dirs);
+  free_string_list (&internal_extension_dirs);
   free (extensions_dir);
 
   if (loading_info.embedded_interpreter == txi_interpreter_use_embedded)
     call_finish_perl ();
 
-  free_strings_list (&opened_files);
+  free_string_list (&opened_files);
 
   if (call_texi2dvi && texi2dvi)
     {
@@ -3986,7 +3986,7 @@ main (int argc, char *argv[], char *env[])
 
       if (debug)
         {
-          char *texi2dvi_call = join_strings_list (&texi2dvi_args, 0);
+          char *texi2dvi_call = join_string_list (&texi2dvi_args, 0);
           fprintf (stderr, "EXEC %s\n", texi2dvi_call);
           free (texi2dvi_call);
         }
@@ -3997,10 +3997,10 @@ main (int argc, char *argv[], char *env[])
         argv[i] = strdup (texi2dvi_args.list[i]);
       argv[texi2dvi_args.number] = NULL;
 
-      free_strings_list (&texi2dvi_args);
+      free_string_list (&texi2dvi_args);
 
       execvp (texi2dvi, argv);
     }
 
-  free_strings_list (&texi2dvi_args);
+  free_string_list (&texi2dvi_args);
 }

@@ -1259,12 +1259,12 @@ print_output_units_details (OUTPUT_UNIT_LIST *output_units,
 
       if (ou_directions.number)
         {
-          char *joined_string = join_strings_list (&ou_directions, 0);
+          char *joined_string = join_string_list (&ou_directions, 0);
           text_printf (result, "unit_directions:D[%s]\n",
                        joined_string);
           free (joined_string);
         }
-      clear_strings_list (&ou_directions);
+      clear_string_list (&ou_directions);
 
       for (j = 0; j < RUD_type_FirstInFileNodeBack+1; j++)
         {
@@ -1297,7 +1297,7 @@ print_output_units_details (OUTPUT_UNIT_LIST *output_units,
         }
     }
 
-  free_strings_list (&ou_directions);
+  free_string_list (&ou_directions);
   free (directions_text.text);
 
   return current_nr;

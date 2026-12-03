@@ -1390,7 +1390,7 @@ output_files_rename_opened (OUTPUT_FILES_INFORMATION *self,
 {
   size_t number = find_string (&self->opened_files, file_path);
   if (number)
-    remove_from_strings_list (&self->opened_files, number -1);
+    remove_from_string_list (&self->opened_files, number -1);
 
   if (!find_string (&self->opened_files, new_file_path))
     add_string (&self->opened_files, new_file_path);

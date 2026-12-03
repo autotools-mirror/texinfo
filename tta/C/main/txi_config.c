@@ -387,7 +387,7 @@ txi_config_add_to_option_list (OPTION *option, const char *value,
       static STRING_LIST tmp_strlist;
       add_string (&tmp_strlist, value);
       copy_strings (&tmp_strlist, str_list);
-      clear_strings_list (str_list);
+      clear_string_list (str_list);
       merge_strings (str_list, &tmp_strlist);
       tmp_strlist.number = 0;
     }
@@ -416,7 +416,7 @@ txi_config_remove_from_option_list (const OPTION *option, const char *value)
   idx_option = find_string (str_list, value);
 
   if (idx_option)
-    remove_from_strings_list (str_list, idx_option -1);
+    remove_from_string_list (str_list, idx_option -1);
   return 1;
 }
 

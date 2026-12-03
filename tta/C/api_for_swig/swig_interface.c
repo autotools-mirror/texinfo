@@ -737,7 +737,7 @@ txi_ext_document_set_global_information (DOCUMENT *document,
     }
   if (included_files)
     {
-      clear_strings_list (&document->global_info.included_files);
+      clear_string_list (&document->global_info.included_files);
       copy_strings (&document->global_info.included_files, included_files);
     }
 }

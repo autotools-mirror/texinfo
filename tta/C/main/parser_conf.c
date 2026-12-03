@@ -22,7 +22,7 @@
 
 /* fatal */
 #include "base_utils.h"
-/* clear_strings_list wipe_values ... */
+/* clear_string_list wipe_values ... */
 #include "utils.h"
 #include "parser_conf.h"
 
@@ -100,7 +100,7 @@ void
 clear_parser_conf (PARSER_CONF *parser_conf)
 {
   wipe_values (&parser_conf->values);
-  clear_strings_list (&parser_conf->include_directories);
+  clear_string_list (&parser_conf->include_directories);
   free (parser_conf->documentlanguage);
   free (parser_conf->input_file_name_encoding);
   free (parser_conf->locale_encoding);
@@ -111,7 +111,7 @@ static void
 free_parser_conf (PARSER_CONF *parser_conf)
 {
   clear_parser_conf (parser_conf);
-  free_strings_list (&parser_conf->include_directories);
+  free_string_list (&parser_conf->include_directories);
   free (parser_conf->values.list);
 }
 

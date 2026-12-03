@@ -483,7 +483,7 @@ lang_info_bcp47_locale (const DOCUMENT_LANG_INFO *lang_info)
     }
   if (lang_info->variants.number > 0)
     {
-      char *variants = join_strings_list (&lang_info->variants, "-");
+      char *variants = join_string_list (&lang_info->variants, "-");
       text_append_n (&bcp47_text, "-", 1);
       text_append (&bcp47_text, variants);
       free (variants);
@@ -497,7 +497,7 @@ destroy_document_lang_info (DOCUMENT_LANG_INFO *lang_info)
   free (lang_info->lang);
   free (lang_info->region);
   free (lang_info->script);
-  free_strings_list (&lang_info->variants);
+  free_string_list (&lang_info->variants);
   free (lang_info->bcp47_locale);
   free (lang_info);
 }

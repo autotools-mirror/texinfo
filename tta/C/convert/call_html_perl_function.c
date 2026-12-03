@@ -628,7 +628,7 @@ call_file_id_setting_redirection_file_names (CONVERTER *self,
       FREETMPS;
       LEAVE;
 
-      clear_strings_list (reference_redirection_files);
+      clear_string_list (reference_redirection_files);
 
       /* fill reference_redirection_files with returned values,
          in reverse order to end up with first being first */

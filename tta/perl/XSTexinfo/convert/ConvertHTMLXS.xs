@@ -1640,7 +1640,7 @@ global_direction_text (SV *converter_in, direction_name)
             HTML_CONVERTER_STATE *self_html = self->html_converter;
             if (self_html->global_texts_direction_names.number == 0)
               html_setup_global_texts_direction_names (self);
-            if (string_exists_in_sorted_strings_list
+            if (string_exists_in_sorted_string_list
                   (&self_html->global_texts_direction_names,
                    direction_name))
               found = 1;
@@ -1769,7 +1769,7 @@ close_registered_sections_level (SV *converter_in, filename, int level)
                     av_push (closed_elements_av, close_string_sv);
                   }
               }
-            destroy_strings_list (closed_elements);
+            destroy_string_list (closed_elements);
           }
         RETVAL = newRV_noinc ((SV *) closed_elements_av);
     OUTPUT:
@@ -1819,7 +1819,7 @@ html_attribute_class (SV *converter_in, element, ...)
               }
             result = html_attribute_class (self, element, classes);
             if (classes)
-              destroy_strings_list (classes);
+              destroy_string_list (classes);
             RETVAL = newSVpv_utf8 (result, 0);
             non_perl_free (result);
           }
@@ -1862,7 +1862,7 @@ html_get_css_elements_classes (SV *converter_in, ...)
                         av_push (css_selector_av, selector_sv);
                       }
                   }
-                destroy_strings_list (result);
+                destroy_string_list (result);
               }
           }
         RETVAL = newRV_noinc ((SV *) css_selector_av);

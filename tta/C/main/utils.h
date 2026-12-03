@@ -229,19 +229,19 @@ INTEGER_LIST *new_integer_list (void);
 
 decl_list_fns(STRING_LIST, string, char *);
 STRING_LIST *new_string_list (void);
-void clear_strings_list (STRING_LIST *strings);
-void free_strings_list (STRING_LIST *strings);
-void destroy_strings_list (STRING_LIST *strings);
-char *add_string (STRING_LIST *strings_list, const char *string);
-void remove_from_strings_list (STRING_LIST *strings_list, size_t where);
-void merge_strings (STRING_LIST *strings_list,
+void clear_string_list (STRING_LIST *strings);
+void free_string_list (STRING_LIST *strings);
+void destroy_string_list (STRING_LIST *strings);
+char *add_string (STRING_LIST *string_list, const char *string);
+void remove_from_string_list (STRING_LIST *string_list, size_t where);
+void merge_strings (STRING_LIST *string_list,
                     const STRING_LIST *merged_strings);
 void copy_strings (STRING_LIST *dest_list, const STRING_LIST *source_list);
-size_t find_string (const STRING_LIST *strings_list, const char *string);
-void sort_strings_list (STRING_LIST *strings);
-int string_exists_in_sorted_strings_list (STRING_LIST *strings,
+size_t find_string (const STRING_LIST *string_list, const char *string);
+void sort_string_list (STRING_LIST *strings);
+int string_exists_in_sorted_string_list (STRING_LIST *strings,
                                           const char *target);
-char *join_strings_list (const STRING_LIST *strings, const char *delimiter);
+char *join_string_list (const STRING_LIST *strings, const char *delimiter);
 
 decl_list_fns(INDEX_LIST, index, INDEX *);
 

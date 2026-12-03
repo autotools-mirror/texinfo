@@ -72,7 +72,7 @@ parser_conf_set_DEBUG (int i)
 void
 parser_conf_clear_INCLUDE_DIRECTORIES (void)
 {
-  clear_strings_list (&global_parser_conf->include_directories);
+  clear_string_list (&global_parser_conf->include_directories);
 }
 
 void
@@ -167,7 +167,7 @@ reset_parser_conf (void)
           because we reach here if called for strings translations
           and similar
       wipe_values (&global_parser_conf->values);
-      clear_strings_list (&global_parser_conf->include_directories);
+      clear_string_list (&global_parser_conf->include_directories);
         */
     }
   else

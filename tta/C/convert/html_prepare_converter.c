@@ -1368,7 +1368,7 @@ load_htmlxref_files (CONVERTER *self)
                   if (file_directories->number)
                     file_with_directories = 1;
 
-                  destroy_strings_list (file_directories);
+                  destroy_string_list (file_directories);
                 }
 
               if (file_with_directories)
@@ -1533,13 +1533,13 @@ load_htmlxref_files (CONVERTER *self)
           if (htmlxref_file_name)
             free (encoded_htmlxref_file_name);
         }
-      free_strings_list (&htmlxref_dirs);
+      free_string_list (&htmlxref_dirs);
     }
 
   if (htmlxref_files.number > 0)
     {
       parse_htmlxref_files (self, &self_html->htmlxref, &htmlxref_files);
-      free_strings_list (&htmlxref_files);
+      free_string_list (&htmlxref_files);
     }
 }
 
@@ -1959,13 +1959,13 @@ html_prepare_css (CONVERTER *self)
         }
     }
 
-  clear_strings_list (&self_html->files_css_import_lines);
-  clear_strings_list (&self_html->files_css_rule_lines);
+  clear_string_list (&self_html->files_css_import_lines);
+  clear_string_list (&self_html->files_css_rule_lines);
   copy_strings (&self_html->files_css_import_lines, css_import_lines);
   copy_strings (&self_html->files_css_rule_lines, css_rule_lines);
 
-  destroy_strings_list (css_import_lines);
-  destroy_strings_list (css_rule_lines);
+  destroy_string_list (css_import_lines);
+  destroy_string_list (css_rule_lines);
 }
 
 /* this code corresponds to the Perl converter_initialize code, only for
@@ -2683,7 +2683,7 @@ html_set_main_units_direction_names (CONVERTER *self)
           int main_directions_idx = html_get_direction_index (self, direction);
           if (main_directions_idx >= 0)
             {
-              remove_from_strings_list (
+              remove_from_string_list (
                 &self_html->customized_global_text_directions, i-1);
             }
         }
@@ -3640,7 +3640,7 @@ reset_html_page_css (CONVERTER *self)
     {
       CSS_LIST *page_css_list = &self_html->page_css.list[i];
 
-      free_strings_list (&page_css_list->selectors);
+      free_string_list (&page_css_list->selectors);
       free (page_css_list->page_name);
     }
   self_html->page_css.number = 0;
@@ -3724,8 +3724,8 @@ html_conversion_initialization (CONVERTER *self, const char *context,
   set_global_document_commands (self, CL_before, informative_global_commands);
   set_global_document_commands (self, CL_before, contents_elements_options);
 
-  clear_strings_list (&self_html->css_import_lines);
-  clear_strings_list (&self_html->css_rule_lines);
+  clear_string_list (&self_html->css_import_lines);
+  clear_string_list (&self_html->css_rule_lines);
   copy_strings (&self_html->css_import_lines, &self_html->files_css_import_lines);
   copy_strings (&self_html->css_rule_lines, &self_html->files_css_rule_lines);
 
@@ -4035,7 +4035,7 @@ html_conversion_initialization (CONVERTER *self, const char *context,
   self_html->global_units_direction_names.list = 0;
   self_html->global_units_direction_names.number = 0;
 
-  clear_strings_list (&self_html->check_htmlxref_already_warned);
+  clear_string_list (&self_html->check_htmlxref_already_warned);
 
   if (self->conf->NODE_NAME_IN_INDEX.o.integer < 0)
     option_set_conf (&self->conf->NODE_NAME_IN_INDEX,
@@ -4576,7 +4576,7 @@ prepare_special_units (CONVERTER *self, size_t output_units_descriptor)
     }
 
   free (special_units_order);
-  destroy_strings_list (do_special);
+  destroy_string_list (do_special);
 }
 
 void
@@ -5952,7 +5952,7 @@ html_setup_global_texts_direction_names (CONVERTER *self)
                   self_html->customized_global_text_directions.list[i]);
     }
 
-  sort_strings_list (&self_html->global_texts_direction_names);
+  sort_string_list (&self_html->global_texts_direction_names);
 }
 
 void

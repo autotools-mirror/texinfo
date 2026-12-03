@@ -26,7 +26,7 @@
 #include "converter_types.h"
 #include "options_defaults.h"
 #include "api_to_perl.h"
-/* *_strings_list
+/* *_string_list
  */
 #include "utils.h"
 #include "builtin_commands.h"
@@ -226,7 +226,7 @@ clear_option (OPTION *option)
       case GOT_bytes_string_list:
       case GOT_file_string_list:
       case GOT_char_string_list:
-        clear_strings_list (option->o.strlist);
+        clear_string_list (option->o.strlist);
         break;
 
       case GOT_buttons:
@@ -270,7 +270,7 @@ free_option (OPTION *option)
       case GOT_bytes_string_list:
       case GOT_file_string_list:
       case GOT_char_string_list:
-        destroy_strings_list (option->o.strlist);
+        destroy_string_list (option->o.strlist);
         break;
 
       case GOT_buttons:
@@ -390,7 +390,7 @@ copy_option (OPTION *destination, const OPTION *source)
       case GOT_bytes_string_list:
       case GOT_file_string_list:
       case GOT_char_string_list:
-        clear_strings_list (destination->o.strlist);
+        clear_string_list (destination->o.strlist);
         copy_strings (destination->o.strlist, source->o.strlist);
         break;
 
@@ -758,10 +758,10 @@ show_options_list_options_set (OPTIONS_LIST *options_list)
       add_string (&options_names, option->name);
     }
 
-  sort_strings_list (&options_names);
-  result = join_strings_list (&options_names, 0);
+  sort_string_list (&options_names);
+  result = join_string_list (&options_names, 0);
 
-  clear_strings_list (&options_names);
+  clear_string_list (&options_names);
 
   return result;
 }

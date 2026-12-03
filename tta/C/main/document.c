@@ -511,7 +511,7 @@ destroy_document (DOCUMENT *document)
     }
 
   if (document->small_strings)
-    destroy_strings_list (document->small_strings);
+    destroy_string_list (document->small_strings);
 
   if (document->hv)
     {
