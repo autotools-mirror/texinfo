@@ -214,7 +214,7 @@ add_extra_integer_list (ELEMENT *e, enum ai_key_name key, INTEGER_LIST *value)
   if (check_key_type_or_abort (key, extra_integer_list, "add_extra_integer_list"))
     {
       KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
-      k->k.integers_list = value;
+      k->k.integer_list = value;
     }
 }
 
@@ -396,7 +396,7 @@ lookup_extra_integer_list (const ELEMENT *e, enum ai_key_name key)
     {
       const KEY_PAIR *k = lookup_extra (e, key);
       if (k)
-        return k->k.integers_list;
+        return k->k.integer_list;
     }
   return 0;
 }

@@ -197,7 +197,7 @@ typedef struct KEY_PAIR {
       /* for extra_string_list */
       STRING_LIST *string_list;
       /* for extra_integer_list */
-      INTEGER_LIST *integers_list;
+      INTEGER_LIST *integer_list;
       const struct ELEMENT **directions;
     } k;
 } KEY_PAIR;

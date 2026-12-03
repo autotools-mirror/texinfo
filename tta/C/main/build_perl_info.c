@@ -576,7 +576,7 @@ build_key_pair_info (const KEY_PAIR *k, int avoid_recursion)
       }
     case extra_integer_list:
       {
-      AV *av = build_integer_list (k->k.integers_list);
+      AV *av = build_integer_list (k->k.integer_list);
       return newRV_noinc ((SV *)av);
       break;
       }

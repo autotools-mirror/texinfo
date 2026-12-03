@@ -181,9 +181,9 @@ copy_associated_info (ASSOCIATED_INFO *info, ASSOCIATED_INFO *new_info,
         case extra_integer_list:
           {
           KEY_PAIR *k = get_associated_info_key (new_info, key);
-          k->k.integers_list = new_integer_list();
-          for (j = 0; j < k_ref->k.integers_list->number; j++)
-            add_(integer) (k->k.integers_list, k_ref->k.integers_list->list[j]);
+          k->k.integer_list = new_integer_list();
+          for (j = 0; j < k_ref->k.integer_list->number; j++)
+            add_(integer) (k->k.integer_list, k_ref->k.integer_list->list[j]);
           break;
           }
         case extra_index_entry:
@@ -1453,7 +1453,7 @@ print_element_extra (ELEMENT *element, int level,
           {
             TEXT text;
             size_t i;
-            const INTEGER_LIST *integers = k_pair->k.integers_list;
+            const INTEGER_LIST *integers = k_pair->k.integer_list;
 
             text_init (&text);
             text_append_n (&text, "A{", 2);

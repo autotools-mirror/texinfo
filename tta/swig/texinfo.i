@@ -159,7 +159,7 @@ int txi_ext_const_element_list_elements_number (CONST_ELEMENT_LIST *element_list
 
 // string list
 STRING_LIST *new_string_list (void);
-void add_string (STRING_LIST *strings_list, const char *string);
+void add_string (STRING_LIST *string_list, const char *string);
 void destroy_string_list (STRING_LIST *strings);
 %rename(string_list_string_by_index) txi_ext_string_list_string_by_index;
 char *txi_ext_string_list_string_by_index (STRING_LIST *string_list, int index);

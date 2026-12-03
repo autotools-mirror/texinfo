@@ -178,8 +178,8 @@ destroy_key_pair_value (KEY_PAIR *k_pair)
       destroy_string_list (k_pair->k.string_list);
       break;
     case extra_integer_list:
-      free (k_pair->k.integers_list->list);
-      free (k_pair->k.integers_list);
+      free (k_pair->k.integer_list->list);
+      free (k_pair->k.integer_list);
       break;
     case extra_index_entry:
       free (k_pair->k.index_entry->index_name);
