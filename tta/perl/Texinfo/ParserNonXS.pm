@@ -1357,7 +1357,7 @@ sub _place_source_mark($$$) {
       $source_mark->{'position'} = length($mark_element->{'text'});
     }
   } elsif (exists($element->{'cmdname'})
-           and defined($self->{'brace_commands'}->{$element->{'cmdname'}})) {
+           and exists($self->{'brace_commands'}->{$element->{'cmdname'}})) {
     # can only be before the opening brace
     if (!exists($element->{'contents'})) {
       push @{$element->{'contents'}},
@@ -2357,7 +2357,7 @@ sub _close_commands($$$;$$) {
   # should correspond to a bogus brace @-commands without argument
   # followed by spaces only, and not by newline, at the end of the document
   if (exists($current->{'cmdname'})
-      and defined($self->{'brace_commands'}->{$current->{'cmdname'}})) {
+      and exists($self->{'brace_commands'}->{$current->{'cmdname'}})) {
     _line_error($self, sprintf(__("\@%s expected braces"),
                        $current->{'cmdname'}), $source_info);
     $current = $current->{'parent'};
@@ -2948,7 +2948,7 @@ sub _expand_linemacro_arguments($$$$$) {
           $argument_content->{'text'} .= '@';
           $argument_content->{'text'} .= $cmdname;
           substr($line, 0, length($cmdname)) = '';
-          if ((defined($self->{'brace_commands'}->{$cmdname})
+          if ((exists($self->{'brace_commands'}->{$cmdname})
                and $self->{'conf'}->{'IGNORE_SPACE_AFTER_BRACED_COMMAND_NAME'})
               or (exists($brace_commands{$cmdname})
                   and $brace_commands{$cmdname} eq 'accent')) {
@@ -4996,7 +4996,7 @@ sub _end_line($$$) {
     # followed by spaces only, and not by newline, at the end of the document
     # on a line/def command
     if (exists($current->{'cmdname'})
-      and defined($self->{'brace_commands'}->{$current->{'cmdname'}})) {
+      and exists($self->{'brace_commands'}->{$current->{'cmdname'}})) {
       _line_error($self, sprintf(__("\@%s expected braces"),
                          $current->{'cmdname'}), $source_info);
       $current = $current->{'parent'};
@@ -6599,7 +6599,7 @@ sub _handle_open_brace($$$$) {
   my ($self, $current, $line, $source_info) = @_;
 
   if (exists($current->{'cmdname'})
-       and defined($self->{'brace_commands'}->{$current->{'cmdname'}})) {
+       and exists($self->{'brace_commands'}->{$current->{'cmdname'}})) {
     my $command = $current->{'cmdname'};
 
     if (defined($commands_args_number{$command})
@@ -6842,19 +6842,21 @@ sub _handle_close_brace($$$) {
            "command \@%s missing a node or external manual argument"),
                               $closed_cmdname), $source_info);
       } else {
-        my $arg_label = $args->[0];
-        my ($first_idx, $end_idx)
-         = Texinfo::Common::non_leading_trailing_indices($arg_label);
+        if (defined($args->[0])) {
+          my $arg_label = $args->[0];
+          my ($first_idx, $end_idx)
+           = Texinfo::Common::non_leading_trailing_indices($arg_label);
 
-        if (defined($first_idx)) {
-          $arg_label->{'extra'} = {} if (!exists($arg_label->{'extra'}));
-          $arg_label->{'extra'}->{'node_content'} = [$first_idx, $end_idx];
-          if (!$link_or_inforef
-                and !defined($args->[3]) and !defined($args->[4])
-              or $link_or_inforef and !defined($args->[2])) {
-            # we use the @*ref command here and not the label command
-            # to have more information for messages
-            push @{$self->{'document'}->{'internal_references'}}, $ref;
+          if (defined($first_idx)) {
+            $arg_label->{'extra'} = {} if (!exists($arg_label->{'extra'}));
+            $arg_label->{'extra'}->{'node_content'} = [$first_idx, $end_idx];
+            if (!$link_or_inforef
+                 and !defined($args->[3]) and !defined($args->[4])
+                or $link_or_inforef and !defined($args->[2])) {
+              # we use the @*ref command here and not the label command
+              # to have more information for messages
+              push @{$self->{'document'}->{'internal_references'}}, $ref;
+            }
           }
         }
       }
@@ -7544,7 +7546,7 @@ sub _process_remaining_on_line($$$$) {
   # Need to be done as early as possible such that no other condition
   # prevail and lead to a missed command
   if (exists($current->{'cmdname'})
-      and defined($self->{'brace_commands'}->{$current->{'cmdname'}})
+      and exists($self->{'brace_commands'}->{$current->{'cmdname'}})
       and not $self->{'brace_commands'}->{$current->{'cmdname'}} eq 'accent'
       and !$open_brace
       and _parent_of_command_as_argument($current->{'parent'})) {
@@ -7557,9 +7559,9 @@ sub _process_remaining_on_line($$$$) {
   # @-command was found.  This means that the $current->{'cmdname'}
   # argument (an opening brace, or a character after spaces for
   # accent commands) was not found and there is already a new command.
-  if ($command
+  if (defined($command)
       and exists($current->{'cmdname'})
-      and defined($self->{'brace_commands'}->{$current->{'cmdname'}})) {
+      and exists($self->{'brace_commands'}->{$current->{'cmdname'}})) {
     _line_error($self, sprintf(__("\@%s expected braces"),
                        $current->{'cmdname'}), $source_info);
     $current = $current->{'parent'};
@@ -7863,7 +7865,7 @@ sub _process_remaining_on_line($$$$) {
           = _handle_block_command($self, $current, $command, $line, $source_info);
       }
 
-    } elsif (defined($self->{'brace_commands'}->{$data_cmdname})) {
+    } elsif (exists($self->{'brace_commands'}->{$data_cmdname})) {
       ($current, $command_element)
         = _handle_brace_command($self, $current, $command, $source_info);
     }

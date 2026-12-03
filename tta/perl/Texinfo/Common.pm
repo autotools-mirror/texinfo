@@ -737,6 +737,10 @@ sub _count_opened_tree_braces($$) {
 sub non_leading_trailing_indices($) {
   my $tree = shift;
 
+  #if (!defined($tree)) {
+  #  confess("non_leading_trailing_indices");
+  #}
+
   if (exists($tree->{'contents'})) {
     my $start_idx = 0;
     foreach my $content (@{$tree->{'contents'}}) {

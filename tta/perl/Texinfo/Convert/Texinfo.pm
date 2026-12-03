@@ -252,9 +252,7 @@ sub _convert_to_texinfo($) {
                or $element->{'type'} eq 'definfoenclose_command'
                or $element->{'type'} eq 'macro_call'
                or $element->{'type'} eq 'rmacro_call') {
-        # contents may not be set for a command without braces.  In that
-        # case it is better if the command is considered as a command without
-        # argument.
+        # contents may not be set for a command without braces.
         return $result if (!exists($element->{'contents'}));
         my $arg_nr = 0;
         my $braces = 0;

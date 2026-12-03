@@ -104,16 +104,8 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
               only argument, there is no separation by commas */
               convert_args (arguments, result);
             }
-          else if (command_data[cmd].flags & CF_brace
-                   || command_data[cmd].flags & CF_INFOENCLOSE
-                   || e->type == ET_macro_call || e->type == ET_rmacro_call)
+          else if (command_data[cmd].flags & CF_brace)
             {
-       /* contents may not be set for a command without braces.  In that
-          case it is better if the command is considered as a command without
-          argument. */
-              if (e->e.c->contents.number == 0)
-                return;
-
               size_t i;
               int braces = 0;
 
@@ -150,9 +142,8 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
             { /* @def* commands (that are also block commands) */
             }
           else if (command_data[cmd].flags & CF_line
-                   || e->type == ET_index_entry_command
-                   || e->type == ET_macro_call_line
-                   || e->type == ET_rmacro_call_line)
+                 /* only needed temporarily during parsing */
+                   || e->type == ET_index_entry_command)
             {
           /* line commands that are not root commands */
               convert_args (e, result);
@@ -170,6 +161,7 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
           if (e->type == ET_bracketed_arg)
             ADD("{");
         }
+
       if (e->e.c->contents.number > 0)
         {
           size_t i;

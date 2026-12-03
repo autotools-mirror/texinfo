@@ -1,3 +1,15 @@
+2026-12-03  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/main/convert_to_texinfo.c (convert_to_texinfo_internal): do
+	not use types now that command id are generic and have the needed
+	flags.  Do not treat especially empty contents for brace commands.
+
+	* tta/perl/Texinfo/ParserNonXS.pm (_handle_close_brace): avoid
+	spurious autovivification.
+
+	* tta/perl/Texinfo/ParserNonXS.pm: use exists instead of defined when
+	relevant and defined instead of checking the value.
+
 2026-12-02  Patrice Dumas  <pertusus@free.fr>
 
 	add Python scripts in contrib to dump/read the Texinfo tree as XML
