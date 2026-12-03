@@ -174,8 +174,8 @@ copy_associated_info (ASSOCIATED_INFO *info, ASSOCIATED_INFO *new_info,
         case extra_string_list:
           {
           KEY_PAIR *k = get_associated_info_key (new_info, key);
-          k->k.strings_list = new_string_list();
-          copy_strings (k->k.strings_list, k_ref->k.strings_list);
+          k->k.string_list = new_string_list();
+          copy_strings (k->k.string_list, k_ref->k.string_list);
           break;
           }
         case extra_integer_list:
@@ -1444,7 +1444,7 @@ print_element_extra (ELEMENT *element, int level,
           }
         case extra_string_list:
           {
-            char *values_string = join_string_list (k_pair->k.strings_list, 0);
+            char *values_string = join_string_list (k_pair->k.string_list, 0);
             xasprintf (&value, "A{%s}", values_string);
             free (values_string);
             break;

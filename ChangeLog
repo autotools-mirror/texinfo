@@ -1,5 +1,12 @@
 2026-12-03  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/tree_types.h (KEY_PAIR): rename strings_list field as
+	string_list.
+
+	* tta/C/main/build_perl_info.c (build_string_list): rename variable.
+
+2026-12-03  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/utils.c (remove_from_string_list, clear_string_list)
 	(free_string_list, destroy_string_list, sort_string_list)
 	(string_exists_in_sorted_string_list, join_string_list): use singular

@@ -195,7 +195,7 @@ typedef struct KEY_PAIR {
       int integer;
       INDEX_ENTRY_LOCATION *index_entry;
       /* for extra_string_list */
-      STRING_LIST *strings_list;
+      STRING_LIST *string_list;
       /* for extra_integer_list */
       INTEGER_LIST *integers_list;
       const struct ELEMENT **directions;

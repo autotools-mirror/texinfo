@@ -175,7 +175,7 @@ destroy_key_pair_value (KEY_PAIR *k_pair)
         destroy_element (k_pair->k.element);
       break;
     case extra_string_list:
-      destroy_string_list (k_pair->k.strings_list);
+      destroy_string_list (k_pair->k.string_list);
       break;
     case extra_integer_list:
       free (k_pair->k.integers_list->list);

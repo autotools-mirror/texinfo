@@ -28,7 +28,7 @@ SV *SvREFHVCNT_inc (SV *sv);
 SV *newSVpv_utf8 (const char *str, STRLEN len);
 SV *newSVpv_byte (const char *str, STRLEN len);
 
-AV *build_string_list (const STRING_LIST *strings_list, enum sv_string_type);
+AV *build_string_list (const STRING_LIST *string_list, enum sv_string_type);
 
 void element_to_perl_hash (ELEMENT *e, int avoid_recursion);
 SV *build_texinfo_tree (ELEMENT *root, int avoid_recursion);

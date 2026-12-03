@@ -185,7 +185,7 @@ perl_only_strndup (const char *s, size_t n)
 /* build generic C data to Perl used in tree and elsewhere */
 
 AV *
-build_string_list (const STRING_LIST *strings_list, enum sv_string_type type)
+build_string_list (const STRING_LIST *string_list, enum sv_string_type type)
 {
   AV *av;
   size_t i;
@@ -194,9 +194,9 @@ build_string_list (const STRING_LIST *strings_list, enum sv_string_type type)
 
   av = newAV ();
 
-  for (i = 0; i < strings_list->number; i++)
+  for (i = 0; i < string_list->number; i++)
     {
-      const char *value = strings_list->list[i];
+      const char *value = string_list->list[i];
       if (!value)
         av_push (av, newSV (0));
       else if (type == svt_char)
@@ -570,7 +570,7 @@ build_key_pair_info (const KEY_PAIR *k, int avoid_recursion)
       }
     case extra_string_list:
       {
-      AV *av = build_string_list (k->k.strings_list, svt_char);
+      AV *av = build_string_list (k->k.string_list, svt_char);
       return newRV_noinc ((SV *)av);
       break;
       }

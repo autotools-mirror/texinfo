@@ -202,7 +202,7 @@ add_extra_string_list (ELEMENT *e, enum ai_key_name key, STRING_LIST *value)
   if (check_key_type_or_abort (key, extra_string_list, "add_extra_string_list"))
     {
       KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
-      k->k.strings_list = value;
+      k->k.string_list = value;
     }
 }
 
@@ -383,7 +383,7 @@ lookup_extra_string_list (const ELEMENT *e, enum ai_key_name key)
     {
       const KEY_PAIR *k = lookup_extra (e, key);
       if (k)
-        return k->k.strings_list;
+        return k->k.string_list;
     }
   return 0;
 }
