@@ -51,7 +51,8 @@ def integer_list_to_list(list_input):
        for i in range(0, Texinfo.integer_list_integers_number(list_input))]
 
 def attributes_strings(element, document):
-    attributes = string_list_to_list(Texinfo.enumerate_element_attributes(element))
+    attributes_string_list = Texinfo.enumerate_element_attributes(element)
+    attributes = string_list_to_list(attributes_string_list)
     result = ''
     for attribute in attributes:
         attribute_type = Texinfo.get_attribute_type(attribute)
@@ -79,6 +80,8 @@ def attributes_strings(element, document):
                 sys.exit(1)
             value = ','.join(values)
         result += " "+attribute+'="'+value+'"'
+
+    Texinfo.destroy_string_list(attributes_string_list)
     return result
 
 def element_open(element, document):
