@@ -344,6 +344,10 @@ tree = Texinfo.document_tree(document)
 result = Texinfo.tree_print_details(tree)
 #result = ''
 
+float_text = Texinfo.print_document_listoffloats(document)
+if float_text is not None and float_text != '':
+    result += "\nLISTOFFLOATS\n" + float_text
+
 indices_info_text = Texinfo.print_document_indices_information(document)
 if indices_info_text is not None and indices_info_text != '':
     result += "\nINDICES\n" + indices_info_text
@@ -359,10 +363,6 @@ if sections_list_text is not None and sections_list_text != '':
 headings_list_text = Texinfo.print_headings_list(document)
 if headings_list_text is not None and headings_list_text != '':
     result += "\nHEADINGS_LIST\n" + headings_list_text
-
-float_text = Texinfo.print_document_listoffloats(document)
-if float_text is not None and float_text != '':
-    result += "\nLISTOFFLOATS\n" + float_text
 
 sys.stderr.write(result)
 

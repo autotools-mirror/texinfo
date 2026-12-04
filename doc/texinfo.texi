@@ -16332,8 +16332,9 @@ above.  (@xref{Setting the language}.)
 
 @item DUMP_STRUCTURE
 For debugging.  If set, the tree constructed upon parsing a Texinfo
-document and determining the document structure is output to the file;
-if set to @samp{-} output to standard error.  Default false.
+document and determining the document structure, list of floats, information on
+indices and nodes, sections and heading lists representation are output to the
+file; if set to @samp{-} output to standard error.  Default false.
 
 @item DUMP_TEXI
 For debugging.  If set, no conversion is done, only parsing and macro

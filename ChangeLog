@@ -1,5 +1,19 @@
 2026-12-04  Patrice Dumas  <pertusus@free.fr>
 
+	DUMP_STRUCTURE shows floats and nodes, sections and heading lists
+
+	* tta/C/texi2any.c (main), tta/perl/texi2any.pl: output list of floats
+	information with DUMP_STRUCTURE.  Output nodes, sections and headings
+	lists with DUMP_STRUCTURE.
+
+	* doc/texinfo.texi (Global Customization Variables): update
+	DUMP_STRUCTURE explanation.
+
+	* contrib/read_dump_tree/read_texinfo_tree_xml.py: change order of
+	output.
+
+2026-12-04  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/swig/python/test_Texinfo.py (printindex_output): destroy
 	entry_content_element after use.
 

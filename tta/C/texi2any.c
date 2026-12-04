@@ -74,6 +74,8 @@
 #include "parser_api.h"
 /* setup_texinfo_main set_document_options */
 #include "document.h"
+/* print_nodes_list print_sections_list print_headings_list */
+#include "structure_list.h"
 #include "transformations.h"
 #include "convert_to_texinfo.h"
 /* needed because commands are used to determine expanded regions names */
@@ -3302,8 +3304,13 @@ main (int argc, char *argv[], char *env[])
                     locale_encoding, &document->global_info, 0);
           char *debug_tree = tree_print_details (document->tree,
                                input_file_names_encoding, test_mode_set, 0);
+          char *float_text
+            = print_document_listoffloats (document);
           char *indices_info_text
             = print_document_indices_information (document);
+          char *nodes_list_text = print_nodes_list (document);
+          char *sections_list_text = print_sections_list (document);
+          char *headings_list_text = print_headings_list (document);
           const char *output_encoding = 0;
           OPTION *out_encoding_option
             = GNUT_get_conf (
@@ -3335,6 +3342,13 @@ main (int argc, char *argv[], char *env[])
                     }
                   write_to_file (debug_tree, file_fh, dump_structure_name);
 
+                  if (float_text)
+                    {
+                      write_to_file ("\nLISTOFFLOATS\n", file_fh,
+                                     dump_structure_name);
+                      write_to_file (float_text, file_fh,
+                                     dump_structure_name);
+                    }
                   if (indices_info_text && strcmp (indices_info_text, ""))
                     {
                       write_to_file ("\nINDICES\n", file_fh,
@@ -3342,6 +3356,28 @@ main (int argc, char *argv[], char *env[])
                       write_to_file (indices_info_text, file_fh,
                                      dump_structure_name);
                     }
+                  if (strcmp (nodes_list_text, ""))
+                    {
+                      write_to_file ("\nNODES_LIST\n", file_fh,
+                                     dump_structure_name);
+                      write_to_file (nodes_list_text, file_fh,
+                                     dump_structure_name);
+                    }
+                  if (strcmp (sections_list_text, ""))
+                    {
+                      write_to_file ("\nSECTIONS_LIST\n", file_fh,
+                                     dump_structure_name);
+                      write_to_file (sections_list_text, file_fh,
+                                     dump_structure_name);
+                    }
+                  if (strcmp (headings_list_text, ""))
+                    {
+                      write_to_file ("\nHEADINGS_LIST\n", file_fh,
+                                     dump_structure_name);
+                      write_to_file (headings_list_text, file_fh,
+                                     dump_structure_name);
+                    }
+
 
                   if (fclose (file_fh))
                     {
@@ -3361,10 +3397,22 @@ main (int argc, char *argv[], char *env[])
               if (output_encoding)
                 fprintf (stderr, "OUTPUT_ENCODING: %s\n", output_encoding);
               fprintf (stderr, "%s", debug_tree);
+              if (float_text)
+                fprintf (stderr, "\nLISTOFFLOATS\n%s", float_text);
               if (indices_info_text && strcmp (indices_info_text, ""))
                 fprintf (stderr, "\nINDICES\n%s", indices_info_text);
+              if (strcmp (nodes_list_text, ""))
+                fprintf (stderr, "\nNODES_LIST\n%s", nodes_list_text);
+              if (strcmp (sections_list_text, ""))
+                fprintf (stderr, "\nSECTIONS_LIST\n%s", sections_list_text);
+              if (strcmp (headings_list_text, ""))
+                fprintf (stderr, "\nHEADINGS_LIST\n%s", headings_list_text);
             }
+          free (headings_list_text);
+          free (sections_list_text);
+          free (nodes_list_text);
           free (indices_info_text);
+          free (float_text);
           free (debug_tree);
         }
 

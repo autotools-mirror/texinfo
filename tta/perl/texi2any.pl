@@ -2094,18 +2094,32 @@ while (@input_files) {
     my $result_structure
       = Texinfo::ManipulateTree::tree_print_details($tree,
                          $input_file_names_encoding, $test_level);
+    my $float_text = Texinfo::Structuring::print_document_listoffloats($document);
+    if (defined($float_text)) {
+      $result_structure .= "\nLISTOFFLOATS\n" . $float_text;
+    }
     my $indices_info_text
   = Texinfo::Document::Indices::print_document_indices_information($document);
     if (defined($indices_info_text)) {
       $result_structure .= "\nINDICES\n" . $indices_info_text;
     }
-    #my $float_text = Texinfo::Structuring::print_document_listoffloats($document);
-    #my nodes_list_text = Texinfo::Structuring::print_nodes_list($document);
-    #my sections_list_text = Texinfo::Structuring::print_sections_list($document);
+    my $nodes_list_text = Texinfo::Structuring::print_nodes_list($document);
+    if ($nodes_list_text ne '') {
+      $result_structure .= "\nNODES_LIST\n" . $nodes_list_text;
+    }
+    my $sections_list_text
+      = Texinfo::Structuring::print_sections_list($document);
+    if ($sections_list_text ne '') {
+      $result_structure .= "\nSECTIONS_LIST\n" . $sections_list_text;
+    }
+    my $headings_list_text
+      = Texinfo::Structuring::print_headings_list($document);
+    if ($headings_list_text ne '') {
+      $result_structure .= "\nHEADINGS_LIST\n" . $headings_list_text;
+    }
     #my $sectioning_root_text
     # = Texinfo::Structuring::print_sectioning_root($document);
     #$result_structure .= "\nSECTIONING_ROOT\n" . $sectioning_root_text;
-    #my $headings_list_text = Texinfo::Structuring::print_headings_list($document);
 
     my $printed_structure;
     my $output_encoding = $document->get_conf('OUTPUT_ENCODING_NAME');
