@@ -157,6 +157,10 @@ const ELEMENT *txi_ext_const_element_list_element_by_index (
 %rename(const_element_list_elements_number) txi_ext_const_element_list_elements_number;
 int txi_ext_const_element_list_elements_number (CONST_ELEMENT_LIST *element_list);
 
+CONST_ELEMENT_LIST *new_const_element_list (void);
+void add_to_const_element_list (CONST_ELEMENT_LIST *element_list,
+                                const ELEMENT *element);
+
 // string list
 STRING_LIST *new_string_list (void);
 void add_string (STRING_LIST *string_list, const char *string);
