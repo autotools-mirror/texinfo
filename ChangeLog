@@ -1,5 +1,10 @@
 2026-12-04  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/swig/python/test_Texinfo.py (printindex_output): destroy
+	entry_content_element after use.
+
+2026-12-04  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/translations.c (no_locale_found_error_output): rename
 	no_local_found_error_output as no_locale_found_error_output.
 

@@ -39,6 +39,7 @@ def printindex_output(element, document):
             main_entry_element = index_entry.entry_element
             entry_content_element = Texinfo.index_content_element(main_entry_element, document)
             result += '  '+Texinfo.convert_to_texinfo(entry_content_element)
+            Texinfo.destroy_element(entry_content_element)
     return result
 
 def sectioning_command_output(element):
