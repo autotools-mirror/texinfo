@@ -1,5 +1,17 @@
 2026-12-04  Patrice Dumas  <pertusus@free.fr>
 
+	* contrib/read_dump_tree/read_texinfo_tree_xml.py
+	(start_element_set_document_info, end_element_set_document_info):
+	split element_set_document_info in two, with
+	start_element_set_document_info called at the start of elements and
+	end_element_set_document_info at the end.
+
+	* contrib/read_dump_tree/read_texinfo_tree_xml.py
+	(start_element_set_document_info): set menus, node_descriptions and
+	node_long_descriptions in current_node.
+
+2026-12-04  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/swig/texinfo.i (new_const_element_list): add.
 
 2026-12-04  Patrice Dumas  <pertusus@free.fr>

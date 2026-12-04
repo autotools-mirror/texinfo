@@ -123,7 +123,7 @@ def empty_spaces_argument(txi_element):
 
 # add information not already in the tree, in indices, global info,
 # global commands, structuring commands lists...
-def element_set_document_info(document, txi_element, current_node,
+def start_element_set_document_info(document, txi_element, current_node,
                              current_section, current_part, current_encoding):
     cmdname = Texinfo.element_cmdname(txi_element)
     # code in end_line_misc_line
@@ -170,33 +170,28 @@ def element_set_document_info(document, txi_element, current_node,
                                                      txi_element, current_section)
     elif cmdname == "anchor" or cmdname == "namedanchor":
         Texinfo.document_register_target_label(document, txi_element)
-    elif Texinfo.element_command_is_ref(txi_element):
-        # code in handle_close_brace
-        contents_nr = Texinfo.element_children_number(txi_element)
-        if contents_nr > 0:
-            arg_nr = 0
-            link_or_inforef = (cmdname == "link" or cmdname == "inforef")
-            do_register = None
-            for i in range(0, contents_nr):
-                content = Texinfo.element_get_child(txi_element, i)
-                if Texinfo.element_type(content) == "brace_arg":
-                    arg_nr += 1
-                    if arg_nr == 1:
-                        do_register = Texinfo.element_attribute_integer_list(content,
-                                                                      'node_content')
-                        if do_register is None:
-                            break
-                    elif (link_or_inforef and arg_nr == 2
-                          and not empty_spaces_argument(content)):
-                        do_register = None
-                        break
-                    elif (not link_or_inforef and (arg_nr == 4 or arg_nr == 5)
-                          and not empty_spaces_argument(content)):
-                        do_register = None
-                        break
-            if do_register is not None:
-                Texinfo.document_register_internal_reference(document, txi_element)
-    elif cmdname is None and Texinfo.element_type(txi_element) == "menu_entry_node":
+    elif cmdname == 'menu':
+        if current_node is not None:
+            parent = Texinfo.element_parent(txi_element)
+            if (Texinfo.element_cmdname(parent) is None
+                or Texinfo.element_command_is_root(parent)):
+                if current_node.menus is None:
+                    current_node.menus = Texinfo.new_const_element_list()
+                Texinfo.add_to_const_element_list(current_node.menus, txi_element)
+    elif cmdname == 'nodedescription':
+        if current_node is not None:
+            if current_node.node_descriptions is None:
+                current_node.node_descriptions = Texinfo.new_const_element_list()
+            Texinfo.add_to_const_element_list(current_node.node_descriptions,
+                                              txi_element)
+    elif cmdname == 'nodedescriptionblock':
+        if current_node is not None:
+            if current_node.node_long_descriptions is None:
+                current_node.node_long_descriptions = Texinfo.new_const_element_list()
+            Texinfo.add_to_const_element_list(current_node.node_long_descriptions,
+                                              txi_element)
+    elif (cmdname is None
+          and Texinfo.element_type(txi_element) == "menu_entry_node"):
         do_register = Texinfo.element_attribute_integer_list(txi_element,
                                                              'node_content')
         if do_register is None:
@@ -231,6 +226,36 @@ def element_set_document_info(document, txi_element, current_node,
 
     return current_node, current_section, current_part, current_encoding
     
+# for code that requires contents elements to be set
+def end_element_set_document_info(document, txi_element, current_node,
+                             current_section, current_part, current_encoding):
+    cmdname = Texinfo.element_cmdname(txi_element)
+    if Texinfo.element_command_is_ref(txi_element):
+        # code in handle_close_brace
+        contents_nr = Texinfo.element_children_number(txi_element)
+        if contents_nr > 0:
+            arg_nr = 0
+            link_or_inforef = (cmdname == "link" or cmdname == "inforef")
+            do_register = None
+            for i in range(0, contents_nr):
+                content = Texinfo.element_get_child(txi_element, i)
+                if Texinfo.element_type(content) == "brace_arg":
+                    arg_nr += 1
+                    if arg_nr == 1:
+                        do_register = Texinfo.element_attribute_integer_list(content,
+                                                                      'node_content')
+                        if do_register is None:
+                            break
+                    elif (link_or_inforef and arg_nr == 2
+                          and not empty_spaces_argument(content)):
+                        do_register = None
+                        break
+                    elif (not link_or_inforef and (arg_nr == 4 or arg_nr == 5)
+                          and not empty_spaces_argument(content)):
+                        do_register = None
+                        break
+            if do_register is not None:
+                Texinfo.document_register_internal_reference(document, txi_element)
 
 Texinfo.setup()
 input_file_path = args.input_file
@@ -309,12 +334,15 @@ for event, element in ET.iterparse(input_file_path, ["start", "end"]):
                 sourcemarks_stack[-1][1]['element'] = txi_element
             else:
                 Texinfo.add_element_to_element_contents(parents[-1][1], txi_element)
+            current_node, current_section, current_part, current_encoding \
+             = start_element_set_document_info(document,
+                                         txi_element, current_node, current_section,
+                                         current_part, current_encoding)
             parents.append([element, txi_element])
         else:
             txi_element = parents[-1][1]
             parents.pop()
-            current_node, current_section, current_part, current_encoding \
-             = element_set_document_info(document,
+            end_element_set_document_info(document,
                                          txi_element, current_node, current_section,
                                          current_part, current_encoding)
             if len(parents) > 0:
