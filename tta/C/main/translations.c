@@ -68,7 +68,7 @@
 static char *working_locale = 0;
 static char *locale_command = 0;
 
-static int no_local_found_error_output = 0;
+static int no_locale_found_error_output = 0;
 
 static const char *strings_textdomain = "texinfo_document";
 
@@ -263,8 +263,8 @@ switch_messages_locale (void)
     {
   /* check that the locale set is not "C"/"POSIX" as we want to set
      to other locales for LANGUAGE.  The locale returned by setlocale
-     can be these one of these locales even if the locale passed
-     in argument is not */
+     can be one of these locales even if the locale passed in argument
+     is not */
       if (!locale_name_check (locale))
         {
           free (working_locale);
@@ -284,11 +284,11 @@ switch_messages_locale (void)
     }
   else
     {
-      if (!no_local_found_error_output)
+      if (!no_locale_found_error_output)
         {
           fprintf (stderr, "%s\n",
  _("Cannot find a locale compatible with document strings translations"));
-          no_local_found_error_output = 1;
+          no_locale_found_error_output = 1;
         }
     }
 }
@@ -339,30 +339,25 @@ translate_string (const char *string, const char *language_env,
         return ext_translated_string;
     }
 
-  /* with the following code valgrind reports issues in perl memory */
-
   /* if a code calls setlocale and accesses global locale while perl
      uses per thread locale, the result is unpredictable.  So we switch to
      global locales as we use setlocale */
   call_switch_to_global_locale ();
 
-  /*
-  We need to set LC_MESSAGES to a valid locale other than "C" or "POSIX"
-  for translation via LANGUAGE to work.  (The locale is "C" if the
-  tests are being run.)
+ /* In
+  https://www.gnu.org/software/gettext/manual/html_node/The-LANGUAGE-variable.html
+   Note: The variable LANGUAGE is ignored if the locale is set to ‘C’. In
+   other words, you have to first enable localization, by setting LANG (or
+   LC_ALL) to a value other than ‘C’, before you can use a language priority
+   list through the LANGUAGE variable.
+
+  We set LC_ALL and then LC_MESSAGES to a valid locale other than "C"
+  or "POSIX" in switch_messages_locale to have LANGUAGE work.
+  (The locale is "C" if the tests are being run.)
+
   LC_MESSAGES was reported not to exist for Perl on MS-Windows, however
   the locale-h gnulib module should define it (and also define setlocale).
-   */
-
-  /* In
-   https://www.gnu.org/software/gettext/manual/html_node/The-LANGUAGE-variable.html
-    Note: The variable LANGUAGE is ignored if the locale is set to ‘C’. In
-    other words, you have to first enable localization, by setting LANG (or
-    LC_ALL) to a value other than ‘C’, before you can use a language priority
-    list through the LANGUAGE variable.
-
-   We set LANG and then LC_MESSAGES to a valid locale in
-   switch_messages_locale to have LANGUAGE work in that case. */
+ */
 
   saved_LANG = getenv ("LANG");
   if (saved_LANG)

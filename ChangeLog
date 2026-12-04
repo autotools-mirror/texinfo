@@ -1,5 +1,10 @@
 2026-12-04  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/translations.c (no_locale_found_error_output): rename
+	no_local_found_error_output as no_locale_found_error_output.
+
+2026-12-04  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/parser_conf.c (unregister_parser_conf_descriptor): reset
 	global_parser_conf to NULL and then free parser_conf itself.
 
