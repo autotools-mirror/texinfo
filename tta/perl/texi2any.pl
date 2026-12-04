@@ -2058,7 +2058,8 @@ while (@input_files) {
     # However, this can only happen if
     # 1) 'nodes_tree' is set for the converted format,
     # 2) there is a 'module' setting a converter, such that the default set
-    #    in Texinfo::Common is not used,
+    #    in Texinfo::Common::default_main_program_customization_options
+    #    based on Texinfo::Options::program_cmdline_options is not used,
     # 3) FORMAT_MENU is not set in the converter defaults.
     # In practice these three conditions are never met, so the default
     # is never used.

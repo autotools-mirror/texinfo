@@ -1,5 +1,12 @@
 2026-12-04  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/swig/texinfo.i: sync STTF_* values.
+
+	* contrib/read_dump_tree/read_texinfo_tree_xml.py: set format_menu
+	argument of complete_transform_document.
+
+2026-12-04  Patrice Dumas  <pertusus@free.fr>
+
 	DUMP_STRUCTURE shows floats and nodes, sections and heading lists
 
 	* tta/C/texi2any.c (main), tta/perl/texi2any.pl: output list of floats

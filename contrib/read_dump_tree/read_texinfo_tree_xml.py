@@ -331,7 +331,7 @@ Texinfo.document_set_global_information(document, input_file_name, input_dir,
 
 # select structure information
 Texinfo.complete_transform_document(document,
-            Texinfo.STTF_nodes_tree | Texinfo.STTF_floats, 0, 0, 0);
+            Texinfo.STTF_nodes_tree | Texinfo.STTF_floats, 1, 0, 0);
 
 # select HTML transformations
 #Texinfo.complete_transform_document(document,

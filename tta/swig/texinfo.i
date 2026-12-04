@@ -583,6 +583,7 @@ void set_document_options (DOCUMENT *document,
                       const OPTIONS_LIST *init_files_options=0);
 
 // transformations.h
+// selected values that are useful for complete_transform_document argument
 /* document tree transformations selection flags */
 #define STTF_complete_tree_nodes_menus              0x0001
 #define STTF_complete_tree_nodes_missing_menu       0x0002
@@ -593,16 +594,17 @@ void set_document_options (DOCUMENT *document,
 
 /* document structuring selection flags */
 #define STTF_floats                                 0x0080
+#define STTF_floats                                 0x0080
 #define STTF_no_warn_non_empty_parts                0x0100
-#define STTF_nodes_tree                             0x0200
-/* #define STTF_       0x0400 */
+#define STTF_warn_multiple_node_descriptions        0x0200
+#define STTF_nodes_tree                             0x0400
 
 /* for complete_tree_nodes_menus, complete_tree_nodes_missing_menu
    and regenerate_master_menu */
-#define STTF_complete_menus_use_sections            0x0800
+#define STTF_complete_menus_use_sections            0x1000
 
 /* backward compatibility */
-#define STTF_insert_nodes_for_sectioning_commands   0x8000
+#define STTF_insert_nodes_for_sectioning_commands   0x00010000
 
 void complete_transform_document (DOCUMENT *document, unsigned long flags,
                                   int format_menu, int auto_section_node=0,
