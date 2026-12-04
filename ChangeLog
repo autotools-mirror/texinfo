@@ -1,3 +1,13 @@
+2026-12-04  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/main/parser_conf.c (unregister_parser_conf_descriptor): reset
+	global_parser_conf to NULL and then free parser_conf itself.
+
+	* tta/C/parsetexi/set_parser_conf.c (reset_parser_conf):
+	global_parser_conf NULL may now also happen when registered and
+	unregistered from SWIG.  So clear simple_parser_conf if
+	global_parser_conf was NULL, in case we are in this situation.
+
 2026-12-03  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/api_for_swig/swig_interface.c: add const to the functions used

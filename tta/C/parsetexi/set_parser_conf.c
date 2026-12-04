@@ -171,8 +171,18 @@ reset_parser_conf (void)
         */
     }
   else
-    /* in that case global_parser_conf has never been set, it is still NULL */
-    global_parser_conf = &simple_parser_conf;
+    /* in that case global_parser_conf has never been set, it is still NULL,
+       or it was registered and afterwards unregistered and free'd (from
+       the SWIG interface).
+     */
+    {
+      global_parser_conf = &simple_parser_conf;
+      /* needed if global_parser_conf has already been set (and
+         registered).  simple_parser_conf, that was copied over to
+         the registered configuration is cleared and reused.
+       */
+      memset (global_parser_conf, 0, sizeof (PARSER_CONF));
+    }
 
   global_parser_conf->descriptor = 0;
 

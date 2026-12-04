@@ -14,7 +14,7 @@
    along with this program.  If not, see <https://www.gnu.org/licenses/>. */
 
 /* This file is in main and not in parsetexi because get_perl_info.c depends
-   on it */
+   on it and also because it is used in the SWIG interface */
 
 #include <config.h>
 #include <stdlib.h>
@@ -26,7 +26,7 @@
 #include "utils.h"
 #include "parser_conf.h"
 
-/* Configuration values.  This global variables is used in the parser
+/* Configuration values.  This global variable is used in the parser
    code. */
 PARSER_CONF *global_parser_conf;
 
@@ -36,15 +36,26 @@ static size_t parser_conf_number;
 static size_t parser_conf_space;
 
 /* NOTE the registered parser configurations are never unallocated.
-   The conf memory use is not important.  Also, there is no parser
-   configuration allocated thought gdt (with accept_internalvalue
-   set being used as an indication that the parser is setup from gdt,
-   as seen in Perl code).  Therefore, there is only one conf allocated
-   per converted file in the main program, which means a very low need
-   of memory for the confs.  In the *.t tests there is one registered
-   conf per test, but it is not an issue as it is for tests. */
+   The conf memory use is not important.
 
+   The parser configuration is never registered nor reused when parsing
+   is called from the C main program.
 
+   When called from XS, there is no parser configuration allocated through
+   a Parser setup from gdt (with accept_internalvalue set being used as
+   an indication that the parser is setup from gdt, as seen in Perl code).
+   Therefore, there is only one conf allocated per parsed file in the main
+   Perl program, which means a very low need of memory for the confs.
+   In the *.t tests there is one registered conf per test, but it is not
+   an issue as it is for tests.
+
+   When called from the SWIG interface, there is a parser configuration
+   added when creating the parser, which should be removed when the parser
+   is destroyed by the caller.  Still no parser configuration registered
+   nor reused with gdt.
+ */
+
+/* called from XS and from the SWIG interface */
 PARSER_CONF *
 retrieve_parser_conf (size_t parser_conf_descriptor)
 {
@@ -54,6 +65,7 @@ retrieve_parser_conf (size_t parser_conf_descriptor)
   return 0;
 }
 
+/* called from XS and from the SWIG interface */
 PARSER_CONF *
 register_conf (void)
 {
@@ -115,6 +127,7 @@ free_parser_conf (PARSER_CONF *parser_conf)
   free (parser_conf->values.list);
 }
 
+/* called from the SWIG interface */
 void
 unregister_parser_conf_descriptor (size_t parser_conf_descriptor)
 {
@@ -122,10 +135,16 @@ unregister_parser_conf_descriptor (size_t parser_conf_descriptor)
   if (parser_conf)
     {
       free_parser_conf (parser_conf);
+      /* if global_parser_conf was not reset, it would be accessed while still
+         pointing to released memory after parser_conf is free'd. */
+      if (parser_conf == global_parser_conf)
+        global_parser_conf = 0;
+      free (parser_conf);
       parser_conf_list[parser_conf_descriptor -1] = 0;
     }
 }
 
+/* called from XS and from the SWIG interface */
 void
 apply_conf (PARSER_CONF *parser_conf)
 {
