@@ -833,77 +833,90 @@ my %converter_format_expanded_region_name = (
 my %format_command_line_names = (
 );
 
+# ALTIMP C/structuring_transfo/transformations.h
+# document structuring selection flags
+my $STTF_auto_section_node = 0x0040;
+my $STTF_no_warn_duplicate_section_target = 0x0800;
+
+# not strictly a structuring and transformations selection flags
+# used to mark that splitting is possible for a format
+my $STTF_split = 0x2000;
+# used to mark that internal links can be output for that format
+my $STTF_internal_links = 0x4000;
+# mark a format handled by texi2dvi
+my $STTF_texi2dvi_format = 0x8000;
+
 my %formats_table = (
  'info' => {
-             'nodes_tree' => 1,
-             'floats' => 1,
-             'auto_section_node' => 1,
-             'warn_multiple_node_descriptions' => 1,
-             'no_warn_duplicate_section_target' => 1,
+             'flags' => $Texinfo::Common::STTF_nodes_tree
+               | $Texinfo::Common::STTF_floats
+               | $STTF_auto_section_node
+               | $Texinfo::Common::STTF_warn_multiple_node_descriptions
+               | $STTF_no_warn_duplicate_section_target,
              'module' => 'Texinfo::Convert::Info'
            },
   'plaintext' => {
-             'nodes_tree' => 1,
-             'floats' => 1,
-             'auto_section_node' => 1,
-             'warn_multiple_node_descriptions' => 1,
-             'no_warn_duplicate_section_target' => 1,
-             'split' => 1,
+             'flags' => $Texinfo::Common::STTF_nodes_tree
+               | $Texinfo::Common::STTF_floats
+               | $STTF_auto_section_node
+               | $Texinfo::Common::STTF_warn_multiple_node_descriptions
+               | $STTF_no_warn_duplicate_section_target
+               | $STTF_split,
              'module' => 'Texinfo::Convert::Plaintext'
            },
   'html' => {
-             'nodes_tree' => 1,
-             'floats' => 1,
-             'split' => 1,
-             'internal_links' => 1,
-             'move_index_entries_after_items' => 1,
-             'relate_index_entries_to_table_items' => 1,
-             'no_warn_non_empty_parts' => 1,
-             'auto_section_node' => 1,
-             'warn_multiple_node_descriptions' => 1,
-             'no_warn_duplicate_section_target' => 1,
+             'flags' => $Texinfo::Common::STTF_nodes_tree
+               | $Texinfo::Common::STTF_floats
+               | $STTF_split
+               | $STTF_internal_links
+               | $Texinfo::Common::STTF_move_index_entries_after_items
+               | $Texinfo::Common::STTF_relate_index_entries_to_table_items
+               | $Texinfo::Common::STTF_no_warn_non_empty_parts
+               | $STTF_auto_section_node
+               | $Texinfo::Common::STTF_warn_multiple_node_descriptions
+               | $STTF_no_warn_duplicate_section_target,
              'module' => 'Texinfo::Convert::HTML'
            },
   'latex' => {
-             'floats' => 1,
-             'move_index_entries_after_items' => 1,
-             'no_warn_non_empty_parts' => 1,
+             'flags' => $Texinfo::Common::STTF_floats
+               | $Texinfo::Common::STTF_move_index_entries_after_items
+               | $Texinfo::Common::STTF_no_warn_non_empty_parts,
              'module' => 'Texinfo::Convert::LaTeX'
            },
   'texinfoxml' => {
-             'nodes_tree' => 1,
+             'flags' => $Texinfo::Common::STTF_nodes_tree,
              'module' => 'Texinfo::Example::TexinfoXML',
-             'floats' => 1,
            },
   'texinfosxml' => {
-             'nodes_tree' => 1,
+             'flags' => $Texinfo::Common::STTF_nodes_tree,
              'module' => 'Texinfo::Example::TexinfoSXML',
-             'floats' => 1,
            },
   'ixinsxml' => { # note that the Texinfo tree is converted to
                   # 'texinfosxml', but the conversion as a whole
                   # is 'ixinsxml', as Texinfo tree conversion is done
                   # from within Texinfo::Example::IXINSXML
-             'nodes_tree' => 1,
+             'flags' => $Texinfo::Common::STTF_nodes_tree,
              'module' => 'Texinfo::Example::IXINSXML',
-             'floats' => 1,
            },
   'docbook' => {
-             'move_index_entries_after_items' => 1,
-             'no_warn_non_empty_parts' => 1,
+             'flags' => 0
+               | $Texinfo::Common::STTF_move_index_entries_after_items
+               | $Texinfo::Common::STTF_no_warn_non_empty_parts,
              'module' => 'Texinfo::Convert::DocBook'
              #'module' => 'Texinfo::Example::ReadDocBook'
            },
   # next 2 formats are not documented since they should not be used except
   # for development/timing
   'docbooknoreader' => {
-             'move_index_entries_after_items' => 1,
-             'no_warn_non_empty_parts' => 1,
+             'flags' => 0
+               | $Texinfo::Common::STTF_move_index_entries_after_items
+               | $Texinfo::Common::STTF_no_warn_non_empty_parts,
              'module' => 'Texinfo::Convert::DocBook'
            },
   'docbookreader' => {
-             'move_index_entries_after_items' => 1,
-             'no_warn_non_empty_parts' => 1,
+             'flags' => 0
+               | $Texinfo::Common::STTF_move_index_entries_after_items
+               | $Texinfo::Common::STTF_no_warn_non_empty_parts,
              'module' => 'Texinfo::Example::ReadDocBook'
            },
   'epub3' => {
@@ -911,19 +924,19 @@ my %formats_table = (
             'init_file' => 'epub3.pm',
            },
   'pdf' => {
-             'texi2dvi_format' => 1,
+             'flags' => $STTF_texi2dvi_format,
            },
   'ps' =>  {
-             'texi2dvi_format' => 1,
+             'flags' => $STTF_texi2dvi_format,
            },
   'dvi' => {
-             'texi2dvi_format' => 1,
+             'flags' => $STTF_texi2dvi_format,
            },
   'dvipdf' => {
-             'texi2dvi_format' => 1,
+             'flags' => $STTF_texi2dvi_format,
            },
   'debugtree' => {
-          'split' => 1,
+          'flags' => $STTF_split,
           'module' => 'Texinfo::DebugTree'
          },
   'textcontent' => {
@@ -942,9 +955,9 @@ my %formats_table = (
   'parse' => {
            },
   'structure' => {
-             'nodes_tree' => 1,
-             'floats' => 1,
-             'split' => 1,
+             'flags' => $Texinfo::Common::STTF_nodes_tree
+               | $Texinfo::Common::STTF_floats
+               | $STTF_split,
            },
 );
 
@@ -976,15 +989,15 @@ sub set_format($) {
   }
 }
 
-sub _format_expanded_formats($) {
-  my $new_output_format = shift;
+sub _format_expanded_formats($$) {
+  my ($new_output_format, $flags) = @_;
 
   my $default_expanded_formats = {};
 
   my $converter_format;
   my $expanded_region;
 
-  if (exists($formats_table{$new_output_format}->{'texi2dvi_format'})) {
+  if ($flags & $STTF_texi2dvi_format) {
     $call_texi2dvi = 1;
     push @texi2dvi_args, '--'.$new_output_format;
     $converter_format = 'tex';
@@ -1575,12 +1588,14 @@ if ($Texinfo::ModulePath::texinfo_uninstalled) {
                                               $strings_textdomain);
 }
 
-my %tree_transformations;
+my $transformations_flags = 0;
 if (get_conf('TREE_TRANSFORMATIONS')) {
   my @transformations = split /,/, get_conf('TREE_TRANSFORMATIONS');
   foreach my $transformation (@transformations) {
-    if (Texinfo::Common::valid_tree_transformation($transformation)) {
-      $tree_transformations{$transformation} = 1;
+    my $transformation_flag
+      = Texinfo::Common::valid_tree_transformation($transformation);
+    if (defined($transformation_flag)) {
+      $transformations_flags |= $transformation_flag;
     } else {
       document_warn(sprintf(__('unknown tree transformation %s'),
                      $transformation));
@@ -1605,7 +1620,12 @@ if (exists($formats_table{$output_format}->{'converted_format'})) {
   $converted_format = $formats_table{$output_format}->{'converted_format'};
 }
 
-if (get_conf('SPLIT') and !$formats_table{$converted_format}->{'split'}) {
+my $flags = $transformations_flags;
+if (exists($formats_table{$converted_format}->{'flags'})) {
+  $flags |= $formats_table{$converted_format}->{'flags'};
+}
+
+if (get_conf('SPLIT') and !($flags & $STTF_split)) {
   if ($converted_format ne $output_format) {
     document_warn(sprintf(
               __('ignoring splitting for converted format %s (for %s)'),
@@ -1618,7 +1638,8 @@ if (get_conf('SPLIT') and !$formats_table{$converted_format}->{'split'}) {
   set_from_cmdline('SPLIT', '');
 }
 
-my $default_expanded_formats = _format_expanded_formats($output_format);
+my $default_expanded_formats
+  = _format_expanded_formats($output_format, $flags);
 foreach my $ignored_format (keys(%ignored_formats)) {
   delete $default_expanded_formats->{$ignored_format};
 }
@@ -1981,99 +2002,51 @@ while (@input_files) {
     }
   }
   if (get_conf('DUMP_TEXI')
-      or exists($formats_table{$output_format}->{'texi2dvi_format'})) {
+      or $flags & $STTF_texi2dvi_format) {
     $error_count = handle_errors($document->parser_errors(), $error_count,
                                  \%opened_files);
     goto NEXT;
   }
 
-  if ($tree_transformations{'fill_gaps_in_sectioning'}) {
-    Texinfo::Transformations::fill_gaps_in_sectioning_in_document($document);
-  }
-
-  if (exists($formats_table{$converted_format}->{'relate_index_entries_to_table_items'})
-      or $tree_transformations{'relate_index_entries_to_table_items'}) {
-    Texinfo::ManipulateTree::relate_index_entries_to_table_items_in_document(
-                                                                 $document);
-  }
-
-  if (exists($formats_table{$converted_format}->{'move_index_entries_after_items'})
-      or $tree_transformations{'move_index_entries_after_items'}) {
-    Texinfo::ManipulateTree::move_index_entries_after_items_in_document(
-                                                                 $document);
-  }
-
   my $warn_duplicate_section_target
     = get_conf('WARN_DUPLICATE_SECTION_TARGET');
   if (!defined($warn_duplicate_section_target)) {
-    if ($formats_table{$converted_format}->{'no_warn_duplicate_section_target'}) {
+    if ($flags & $STTF_no_warn_duplicate_section_target) {
       $warn_duplicate_section_target = 0;
     } else {
       $warn_duplicate_section_target = 1;
     }
   }
 
-  # information obtained through Texinfo::Structuring
-  # and useful in converters.
-  # every format needs the sectioning structure
-  Texinfo::Structuring::sectioning_structure($document);
-
+  my $auto_section_node;
   if (get_conf('AUTO_SECTION_NODE')
       or (not defined(get_conf('AUTO_SECTION_NODE'))
-          and $formats_table{$converted_format}->{'auto_section_node'})
-      or $tree_transformations{'insert_nodes_for_sectioning_commands'}) {
-    Texinfo::ManipulateTree::insert_nodes_for_sectioning_commands($document,
-                                             $warn_duplicate_section_target);
+          and $flags & $STTF_auto_section_node
+      or $flags & $Texinfo::Common::STTF_insert_nodes_for_sectioning_commands)) {
+    $auto_section_node = 1;
+  } else {
+    $auto_section_node = 0;
   }
 
-  if ($formats_table{$converted_format}->{'warn_multiple_node_descriptions'}) {
-    Texinfo::Structuring::warn_multiple_node_descriptions($document);
+  my $format_menu;
+  # With this condition, menu is the default for 'FORMAT_MENU'.
+  # However, this can only happen if
+  # 1) 'nodes_tree' is set for the converted format,
+  # 2) there is a 'module' setting a converter, such that the default set
+  #    in Texinfo::Common::default_main_program_customization_options
+  #    based on Texinfo::Options::program_cmdline_options is not used,
+  # 3) FORMAT_MENU is not set in the converter defaults.
+  # In practice these three conditions are never met, so the default
+  # is never used.
+  if (not defined(get_conf('FORMAT_MENU'))
+      or get_conf('FORMAT_MENU') eq 'menu') {
+    $format_menu = 1;
+  } else {
+    $format_menu = 0;
   }
 
-  # targets are always associated to sectioning commands not already associated
-  # to nodes.
-  Texinfo::Structuring::sectioning_targets($document,
-                                           $warn_duplicate_section_target);
-
-  Texinfo::Structuring::associate_internal_references($document);
-
-  if (!exists($formats_table{$converted_format}->{'no_warn_non_empty_parts'})) {
-    Texinfo::Structuring::warn_non_empty_parts($document);
-  }
-
-  if ($tree_transformations{'complete_tree_nodes_menus'}) {
-    Texinfo::Transformations::complete_tree_nodes_menus_in_document($document);
-  } elsif ($tree_transformations{'complete_tree_nodes_missing_menu'}) {
-    Texinfo::Transformations::complete_tree_nodes_missing_menu($document);
-  }
-
-  if ($tree_transformations{'regenerate_master_menu'}) {
-    Texinfo::Transformations::regenerate_master_menu($document);
-  }
-
-  if (exists($formats_table{$converted_format}->{'nodes_tree'})) {
-    Texinfo::Structuring::construct_nodes_tree($document);
-
-    # With this condition, menu is the default for 'FORMAT_MENU'.
-    # However, this can only happen if
-    # 1) 'nodes_tree' is set for the converted format,
-    # 2) there is a 'module' setting a converter, such that the default set
-    #    in Texinfo::Common::default_main_program_customization_options
-    #    based on Texinfo::Options::program_cmdline_options is not used,
-    # 3) FORMAT_MENU is not set in the converter defaults.
-    # In practice these three conditions are never met, so the default
-    # is never used.
-    if (not defined(get_conf('FORMAT_MENU'))
-        or get_conf('FORMAT_MENU') eq 'menu') {
-      Texinfo::Structuring::check_node_tree_menu_structure($document);
-      Texinfo::Structuring::complete_node_tree_with_menus($document);
-
-      Texinfo::Structuring::check_nodes_are_referenced($document);
-    }
-  }
-  if (exists($formats_table{$converted_format}->{'floats'})) {
-    Texinfo::Structuring::number_floats($document);
-  }
+  Texinfo::Transformations::complete_transform_document($document, $flags,
+       $format_menu, $auto_section_node, $warn_duplicate_section_target);
 
   # parser errors
   my $errors = $document->parser_errors();
@@ -2247,7 +2220,7 @@ while (@input_files) {
                         $converter->output_files_information());
 
   if (defined(get_conf('INTERNAL_LINKS')) and $file_index == 0
-      and exists($formats_table{$converted_format}->{'internal_links'})) {
+      and $flags & $STTF_internal_links) {
     my $internal_links_text = $converter->output_internal_links();
     # always create a file, even if empty.
     $internal_links_text = '' if (!defined($internal_links_text));
@@ -2358,10 +2331,10 @@ while (@input_files) {
                                          $sort_element_converter_options);
 
     # here could be $output_format or $converted_format.
-    # Since $converted_format is used above for ->{'nodes_tree'}, use it
-    # here again.
+    # Since $converted_format is used in complete_transform_document
+    # for 'nodes_tree', use it here again.
     my $use_sections
-        = (! exists($formats_table{$converted_format}->{'nodes_tree'})
+        = (!($flags & $Texinfo::Common::STTF_nodes_tree)
            or (defined($converter_element_count->get_conf('USE_NODES'))
                        and !$converter_element_count->get_conf('USE_NODES')));
     my ($sorted_name_counts_array, $sort_element_count_text)

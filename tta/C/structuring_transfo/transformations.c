@@ -1181,10 +1181,6 @@ protect_first_parenthesis_in_targets_in_document (DOCUMENT *document)
 /* call all the structuring/transformations typically done for a document.
    FLAGS select the structure/transformations called.  If FORMAT_MENU is set
    the structure functions related to menus are called.
-   No implementation in Perl as a function, as the modules are loaded on
-   demand, which makes it impossible to implement as a function.
-
-   Only called from C.
 */
 void
 complete_transform_document (DOCUMENT *document, unsigned long flags,

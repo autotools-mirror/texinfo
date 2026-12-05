@@ -675,7 +675,9 @@ sub test($$) {
   }
 
   my $additional_tree_transformations;
-  my %tree_transformations;
+  my $transformations_flags = $Texinfo::Common::STTF_nodes_tree
+     | $Texinfo::Common::STTF_floats
+     | $Texinfo::Common::STTF_warn_multiple_node_descriptions;
   if ($parser_options->{'TREE_TRANSFORMATIONS'}) {
     # Not valid tree transformation, but we want to test them anyway.
     # There are other specific tests for comparison to texinfo, but here
@@ -694,8 +696,10 @@ sub test($$) {
     my @option_transformations
         = split /,/, $parser_options->{'TREE_TRANSFORMATIONS'};
     foreach my $transformation (@option_transformations) {
-      if (Texinfo::Common::valid_tree_transformation($transformation)) {
-        $tree_transformations{$transformation} = 1;
+      my $transformation_flag
+        = Texinfo::Common::valid_tree_transformation($transformation);
+      if (defined($transformation_flag)) {
+        $transformations_flags |= $transformation_flag;
       } elsif ($tested_transformations{$transformation}) {
         $additional_tree_transformations = []
           if (!defined($additional_tree_transformations));
@@ -965,59 +969,12 @@ sub test($$) {
 
   print STDERR "DOING structuring and indices sorting\n" if ($debug);
 
-  if ($tree_transformations{'fill_gaps_in_sectioning'}) {
-    Texinfo::Transformations::fill_gaps_in_sectioning_in_document($document);
-  }
-
-  if ($tree_transformations{'relate_index_entries_to_table_items'}) {
-    Texinfo::ManipulateTree::relate_index_entries_to_table_items_in_document(
-                                                                   $document);
-  }
-
-  if ($tree_transformations{'move_index_entries_after_items'}) {
-    Texinfo::ManipulateTree::move_index_entries_after_items_in_document(
-                                                                   $document);
-  }
-
-  Texinfo::Structuring::sectioning_structure($document);
-
-  my $warn_duplicate_section_target
-    = $document->get_conf('WARN_DUPLICATE_SECTION_TARGET');
-  if ($document->get_conf('AUTO_SECTION_NODE')) {
-    Texinfo::ManipulateTree::insert_nodes_for_sectioning_commands(
-                           $document, $warn_duplicate_section_target);
-  }
-
-  Texinfo::Structuring::warn_multiple_node_descriptions($document);
-
-  Texinfo::Structuring::sectioning_targets($document,
-                                           $warn_duplicate_section_target);
-
-  Texinfo::Structuring::associate_internal_references($document);
-
-  Texinfo::Structuring::warn_non_empty_parts($document);
-
-  if ($tree_transformations{'complete_tree_nodes_menus'}) {
-    Texinfo::Transformations::complete_tree_nodes_menus_in_document($document);
-  } elsif ($tree_transformations{'complete_tree_nodes_missing_menu'}) {
-    Texinfo::Transformations::complete_tree_nodes_missing_menu($document);
-  }
-
-  if ($tree_transformations{'regenerate_master_menu'}) {
-    Texinfo::Transformations::regenerate_master_menu($document);
-  }
-
-  Texinfo::Structuring::construct_nodes_tree($document);
-
-  if (not defined($document->get_conf('FORMAT_MENU'))
-      or $document->get_conf('FORMAT_MENU') eq 'menu') {
-    Texinfo::Structuring::check_node_tree_menu_structure($document);
-    Texinfo::Structuring::complete_node_tree_with_menus($document);
-
-    Texinfo::Structuring::check_nodes_are_referenced($document);
-  }
-
-  Texinfo::Structuring::number_floats($document);
+  Texinfo::Transformations::complete_transform_document($document,
+    $transformations_flags,
+    (not defined($document->get_conf('FORMAT_MENU'))
+      or $document->get_conf('FORMAT_MENU') eq 'menu'),
+    $document->get_conf('AUTO_SECTION_NODE'),
+    $document->get_conf('WARN_DUPLICATE_SECTION_TARGET'));
 
   if ($additional_tree_transformations) {
     foreach my $transformation (@$additional_tree_transformations) {

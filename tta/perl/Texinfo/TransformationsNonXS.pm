@@ -522,4 +522,72 @@ sub protect_first_parenthesis_in_targets_in_document($) {
   return;
 }
 
+sub complete_transform_document($$;$$$$)
+{
+  my ($document, $flags, $format_menu, $auto_section_node,
+      $warn_duplicate_section_target, $commands_heading_texi) = @_;
+
+  my $use_sections = ($flags & $Texinfo::Common::STTF_complete_menus_use_sections);
+
+  if ($flags & $Texinfo::Common::STTF_fill_gaps_in_sectioning) {
+    fill_gaps_in_sectioning_in_document($document, $commands_heading_texi);
+  }
+
+  if ($flags & $Texinfo::Common::STTF_relate_index_entries_to_table_items) {
+    Texinfo::ManipulateTree::relate_index_entries_to_table_items_in_document(
+                                                                   $document);
+  }
+
+  if ($flags & $Texinfo::Common::STTF_move_index_entries_after_items) {
+    Texinfo::ManipulateTree::move_index_entries_after_items_in_document(
+                                                                   $document);
+  }
+
+  Texinfo::Structuring::sectioning_structure($document);
+
+  if ($auto_section_node) {
+    Texinfo::ManipulateTree::insert_nodes_for_sectioning_commands($document,
+                                             $warn_duplicate_section_target);
+  }
+
+  if ($flags & $Texinfo::Common::STTF_warn_multiple_node_descriptions) {
+    Texinfo::Structuring::warn_multiple_node_descriptions($document);
+  }
+
+  Texinfo::Structuring::sectioning_targets($document,
+                                           $warn_duplicate_section_target);
+
+  Texinfo::Structuring::associate_internal_references($document);
+
+  if (!($flags & $Texinfo::Common::STTF_no_warn_non_empty_parts)) {
+    Texinfo::Structuring::warn_non_empty_parts($document);
+  }
+
+  if ($flags & $Texinfo::Common::STTF_complete_tree_nodes_menus) {
+    complete_tree_nodes_menus_in_document($document, $use_sections);
+  }
+
+  if ($flags & $Texinfo::Common::STTF_complete_tree_nodes_missing_menu) {
+    complete_tree_nodes_missing_menu($document, $use_sections);
+  }
+
+  if ($flags & $Texinfo::Common::STTF_regenerate_master_menu) {
+    regenerate_master_menu($document, $use_sections);
+  }
+
+  if ($flags & $Texinfo::Common::STTF_nodes_tree) {
+    Texinfo::Structuring::construct_nodes_tree($document);
+
+    if ($format_menu) {
+      Texinfo::Structuring::check_node_tree_menu_structure($document);
+      Texinfo::Structuring::complete_node_tree_with_menus($document);
+      Texinfo::Structuring::check_nodes_are_referenced($document);
+    }
+  }
+
+  if ($flags & $Texinfo::Common::STTF_floats) {
+    Texinfo::Structuring::number_floats($document);
+  }
+}
+
 1;

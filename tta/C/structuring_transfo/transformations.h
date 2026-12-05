@@ -16,9 +16,11 @@
   tt_type(regenerate_master_menu) \
   tt_type(relate_index_entries_to_table_items)
 
+/* ALTIMP Texinfo/Common.pm texi2any.pl */
+
 /* sync relevant flags with swig/texinfo.i */
 /* document tree transformations selection flags, only used in
-   complete_transform_document, called from C */
+   complete_transform_document */
 #define STTF_complete_tree_nodes_menus              0x0001
 #define STTF_complete_tree_nodes_missing_menu       0x0002
 #define STTF_fill_gaps_in_sectioning                0x0004

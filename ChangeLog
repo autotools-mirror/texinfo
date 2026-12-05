@@ -1,3 +1,21 @@
+2026-12-05  Patrice Dumas  <pertusus@free.fr>
+
+	one function for structuring and transformations in Perl
+
+	* tta/perl/Texinfo/Common.pm ($STTF_*, %valid_tree_transformations)
+	(valid_tree_transformation), tta/perl/Texinfo/TransformationsNonXS.pm
+	(complete_transform_document),
+	tta/perl/XSTexinfo/parser_document/TransformationsXS.xs
+	(complete_transform_document), tta/perl/texi2any.pl ($STTF_*): add
+	complete_transform_document implementation in Perl, XS interface,
+	definition of the associated flags and association of transformation
+	and flag.
+
+	* tta/perl/t/test_utils.pl (test), tta/perl/texi2any.pl
+	(%formats_table, _format_expanded_formats): call
+	complete_transform_document.  replace hash keys by flags in
+	formats_table.  Add a flags argument to _format_expanded_formats. 
+
 2026-12-04  Patrice Dumas  <pertusus@free.fr>
 
 	* contrib/read_dump_tree/read_texinfo_tree_xml.py
