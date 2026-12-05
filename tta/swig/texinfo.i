@@ -597,7 +597,7 @@ void set_document_options (DOCUMENT *document,
 #define STTF_relate_index_entries_to_table_items    0x0020
 
 /* document structuring selection flags */
-#define STTF_floats                                 0x0080
+#define STTF_auto_section_node                      0x0040
 #define STTF_floats                                 0x0080
 #define STTF_no_warn_non_empty_parts                0x0100
 #define STTF_warn_multiple_node_descriptions        0x0200
@@ -607,11 +607,8 @@ void set_document_options (DOCUMENT *document,
    and regenerate_master_menu */
 #define STTF_complete_menus_use_sections            0x1000
 
-/* backward compatibility */
-#define STTF_insert_nodes_for_sectioning_commands   0x00010000
-
 void complete_transform_document (DOCUMENT *document, unsigned long flags,
-                                  int format_menu, int auto_section_node=0,
+                                  int format_menu,
                                   int warn_duplicate_section_target=0,
                                   const char *fill_gap_heading_texi=0);
 

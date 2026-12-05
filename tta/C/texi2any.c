@@ -1278,6 +1278,7 @@ main (int argc, char *argv[], char *env[])
   int Xopt_arg_nr = 0;
   char *texi2dvi = 0;
   unsigned long transformation_flags = 0;
+  unsigned long flags;
   const char *txi_xs_external_conversion;
   const char *txi_xs_external_formatting;
   FILE_STREAM main_program_unclosed_stdout;
@@ -2541,6 +2542,12 @@ main (int argc, char *argv[], char *env[])
         }
       free (text);
     }
+  /* backward compatibility */
+  if (transformation_flags & STTF_insert_nodes_for_sectioning_commands)
+    {
+      transformation_flags &= ~STTF_insert_nodes_for_sectioning_commands;
+      transformation_flags |= STTF_auto_section_node;
+    }
 
   /* for a format setup with an init file */
   if (format_specification->init_file)
@@ -2568,10 +2575,12 @@ main (int argc, char *argv[], char *env[])
   if (!converted_format_specification)
     converted_format_specification = format_specification;
 
+  flags = transformation_flags;
+  flags |= converted_format_specification->flags;
+
   split_option = GNUT_get_conf (program_options.options->SPLIT.number);
   if (split_option && split_option->o.string
-      && strlen (split_option->o.string)
-      && !(converted_format_specification->flags & STTF_split))
+      && strlen (split_option->o.string) && !(flags & STTF_split))
     {
       if (strcmp (converted_format, output_format))
         {
@@ -2865,6 +2874,12 @@ main (int argc, char *argv[], char *env[])
   auto_section_node_option
     = GNUT_get_conf (program_options.options->AUTO_SECTION_NODE.number);
 
+  if (auto_section_node_option && auto_section_node_option->o.integer > 0)
+    flags |= STTF_auto_section_node;
+  else if (auto_section_node_option
+           && auto_section_node_option->o.integer == 0)
+    flags &= ~STTF_auto_section_node;
+
   warn_duplicate_section_target_option
     = GNUT_get_conf (program_options.options
                                ->WARN_DUPLICATE_SECTION_TARGET.number);
@@ -2970,7 +2985,6 @@ main (int argc, char *argv[], char *env[])
       size_t file_path_len;
       size_t j;
       OPTIONS_LIST *file_cmdline_options;
-      int auto_section_node = -1;
       int warn_duplicate_section_target = 0;
 
       input_file_arg = input_files.list[file_index];
@@ -3249,7 +3263,7 @@ main (int argc, char *argv[], char *env[])
         = GNUT_get_conf (program_options.options->DUMP_TEXI.number);
 
       if ((dump_texi_option && dump_texi_option->o.integer > 0)
-          || converted_format_specification->flags & STTF_texi2dvi_format)
+          || flags & STTF_texi2dvi_format)
         {
           errors_count = handle_parser_errors (document, set_message_encoding,
                                                no_warn, test_mode_set,
@@ -3259,12 +3273,6 @@ main (int argc, char *argv[], char *env[])
 
       /* structure and transformations */
 
-      if ((auto_section_node_option && auto_section_node_option->o.integer > 0)
-          || ((!auto_section_node_option
-               || auto_section_node_option->o.integer < 0)
-              && converted_format_specification->flags & STTF_auto_section_node)
-          || transformation_flags & STTF_insert_nodes_for_sectioning_commands)
-        auto_section_node = 1;
 
       if ((warn_duplicate_section_target_option
            && warn_duplicate_section_target_option->o.integer > 0)
@@ -3275,10 +3283,7 @@ main (int argc, char *argv[], char *env[])
         warn_duplicate_section_target = 1;
 
       /* do_menu corresponds to FORMAT_MENU undef or set to menu */
-      complete_transform_document (document,
-                                   converted_format_specification->flags
-                                    | transformation_flags,
-                                   do_menu, auto_section_node,
+      complete_transform_document (document, flags, do_menu,
                                    warn_duplicate_section_target, 0);
 
       merge_error_messages_lists (&document->parser_error_messages,

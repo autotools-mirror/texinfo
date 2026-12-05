@@ -969,11 +969,14 @@ sub test($$) {
 
   print STDERR "DOING structuring and indices sorting\n" if ($debug);
 
+  if ($document->get_conf('AUTO_SECTION_NODE')) {
+    $transformations_flags |= $Texinfo::Common::STTF_auto_section_node;
+  }
+
   Texinfo::Transformations::complete_transform_document($document,
     $transformations_flags,
     (not defined($document->get_conf('FORMAT_MENU'))
       or $document->get_conf('FORMAT_MENU') eq 'menu'),
-    $document->get_conf('AUTO_SECTION_NODE'),
     $document->get_conf('WARN_DUPLICATE_SECTION_TARGET'));
 
   if ($additional_tree_transformations) {

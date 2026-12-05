@@ -1,5 +1,21 @@
 2026-12-05  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/texi2any.c (main), tta/perl/Texinfo/Common.pm
+	(%valid_tree_transformations), tta/perl/t/test_utils.pl (test),
+	tta/perl/texi2any.pl: set STTF_auto_section_node flag based on
+	AUTO_SECTION_NODE and transformations.  Modify C code to use a flags
+	variable with information from transformations and format.
+
+	* tta/C/structuring_transfo/transformations.c
+	(complete_transform_document),
+	tta/perl/Texinfo/TransformationsNonXS.pm
+	(complete_transform_document),
+	tta/perl/XSTexinfo/parser_document/TransformationsXS.xs
+	(complete_transform_document): remove auto_section_node_in argument,
+	use the STTF_auto_section_node flag instead.  Update callers.
+
+2026-12-05  Patrice Dumas  <pertusus@free.fr>
+
 	one function for structuring and transformations in Perl
 
 	* tta/perl/Texinfo/Common.pm ($STTF_*, %valid_tree_transformations)

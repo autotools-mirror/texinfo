@@ -835,7 +835,6 @@ my %format_command_line_names = (
 
 # ALTIMP C/structuring_transfo/transformations.h
 # document structuring selection flags
-my $STTF_auto_section_node = 0x0040;
 my $STTF_no_warn_duplicate_section_target = 0x0800;
 
 # not strictly a structuring and transformations selection flags
@@ -850,7 +849,7 @@ my %formats_table = (
  'info' => {
              'flags' => $Texinfo::Common::STTF_nodes_tree
                | $Texinfo::Common::STTF_floats
-               | $STTF_auto_section_node
+               | $Texinfo::Common::STTF_auto_section_node
                | $Texinfo::Common::STTF_warn_multiple_node_descriptions
                | $STTF_no_warn_duplicate_section_target,
              'module' => 'Texinfo::Convert::Info'
@@ -858,7 +857,7 @@ my %formats_table = (
   'plaintext' => {
              'flags' => $Texinfo::Common::STTF_nodes_tree
                | $Texinfo::Common::STTF_floats
-               | $STTF_auto_section_node
+               | $Texinfo::Common::STTF_auto_section_node
                | $Texinfo::Common::STTF_warn_multiple_node_descriptions
                | $STTF_no_warn_duplicate_section_target
                | $STTF_split,
@@ -872,7 +871,7 @@ my %formats_table = (
                | $Texinfo::Common::STTF_move_index_entries_after_items
                | $Texinfo::Common::STTF_relate_index_entries_to_table_items
                | $Texinfo::Common::STTF_no_warn_non_empty_parts
-               | $STTF_auto_section_node
+               | $Texinfo::Common::STTF_auto_section_node
                | $Texinfo::Common::STTF_warn_multiple_node_descriptions
                | $STTF_no_warn_duplicate_section_target,
              'module' => 'Texinfo::Convert::HTML'
@@ -2018,14 +2017,13 @@ while (@input_files) {
     }
   }
 
-  my $auto_section_node;
-  if (get_conf('AUTO_SECTION_NODE')
-      or (not defined(get_conf('AUTO_SECTION_NODE'))
-          and $flags & $STTF_auto_section_node
-      or $flags & $Texinfo::Common::STTF_insert_nodes_for_sectioning_commands)) {
-    $auto_section_node = 1;
-  } else {
-    $auto_section_node = 0;
+  my $auto_section_node = get_conf('AUTO_SECTION_NODE');
+  if (defined($auto_section_node)) {
+    if ($auto_section_node) {
+      $flags |= $Texinfo::Common::STTF_auto_section_node;
+    } else {
+      $flags &= ~$Texinfo::Common::STTF_auto_section_node;
+    }
   }
 
   my $format_menu;
@@ -2046,7 +2044,7 @@ while (@input_files) {
   }
 
   Texinfo::Transformations::complete_transform_document($document, $flags,
-       $format_menu, $auto_section_node, $warn_duplicate_section_target);
+                             $format_menu, $warn_duplicate_section_target);
 
   # parser errors
   my $errors = $document->parser_errors();

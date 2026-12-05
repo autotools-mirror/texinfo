@@ -130,6 +130,7 @@ our $STTF_regenerate_master_menu = 0x0010;
 our $STTF_relate_index_entries_to_table_items = 0x0020;
 
 # document structuring selection flags
+our $STTF_auto_section_node = 0x0040;
 our $STTF_floats = 0x0080;
 our $STTF_no_warn_non_empty_parts = 0x0100;
 our $STTF_warn_multiple_node_descriptions = 0x0200;
@@ -138,9 +139,6 @@ our $STTF_nodes_tree = 0x0400;
 # for complete_tree_nodes_menus, complete_tree_nodes_missing_menu
 # and regenerate_master_menu
 our $STTF_complete_menus_use_sections = 0x1000;
-
-# backward compatibility
-our $STTF_insert_nodes_for_sectioning_commands = 0x00010000;
 
 
 # equivalence between a @set flag and an @@-command
@@ -294,8 +292,7 @@ my %valid_tree_transformations = (
   'complete_tree_nodes_missing_menu' => $STTF_complete_tree_nodes_missing_menu,
   'fill_gaps_in_sectioning' => $STTF_fill_gaps_in_sectioning,
   # TODO remove in future release
-  'insert_nodes_for_sectioning_commands'
-    => $STTF_insert_nodes_for_sectioning_commands,
+  'insert_nodes_for_sectioning_commands' => $STTF_auto_section_node,
   'move_index_entries_after_items' => $STTF_move_index_entries_after_items,
   'regenerate_master_menu' => $STTF_regenerate_master_menu,
   'relate_index_entries_to_table_items'

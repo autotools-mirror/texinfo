@@ -133,11 +133,10 @@ protect_first_parenthesis_in_targets_in_document (SV *document_in)
           protect_first_parenthesis_in_targets_in_document (document);
 
 void
-complete_transform_document (SV *document_in, unsigned long flags, SV *format_menu_in=0, SV *auto_section_node_in=0, SV *warn_duplicate_section_target_in=0, SV *commands_heading_texi_in=0)
+complete_transform_document (SV *document_in, unsigned long flags, SV *format_menu_in=0, SV *warn_duplicate_section_target_in=0, SV *commands_heading_texi_in=0)
     PREINIT:
         DOCUMENT *document = 0;
         int format_menu = 0;
-        int auto_section_node = 0;
         int warn_duplicate_section_target = 0;
         char *commands_heading_texi = 0;
      CODE:
@@ -147,13 +146,11 @@ complete_transform_document (SV *document_in, unsigned long flags, SV *format_me
           {
             if (format_menu_in && SvOK (format_menu_in))
               format_menu = SvIV (format_menu_in);
-            if (auto_section_node_in && SvOK (auto_section_node_in))
-              auto_section_node = SvIV (auto_section_node_in);
             if (warn_duplicate_section_target_in && SvOK (warn_duplicate_section_target_in))
               warn_duplicate_section_target = SvIV (warn_duplicate_section_target_in);
             if (commands_heading_texi_in && SvOK (commands_heading_texi_in))
               commands_heading_texi = SvPVutf8_nolen (commands_heading_texi_in);
 
             complete_transform_document (document, flags, format_menu,
-              auto_section_node, warn_duplicate_section_target, commands_heading_texi);
+                           warn_duplicate_section_target, commands_heading_texi);
           }
