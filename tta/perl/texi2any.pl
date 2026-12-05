@@ -2006,11 +2006,11 @@ while (@input_files) {
 
   my $warn_duplicate_section_target
     = get_conf('WARN_DUPLICATE_SECTION_TARGET');
-  if (!defined($warn_duplicate_section_target)) {
-    if ($flags & $Texinfo::Common::STTF_no_warn_duplicate_section_target) {
-      $warn_duplicate_section_target = 0;
+  if (defined($warn_duplicate_section_target)) {
+    if ($warn_duplicate_section_target) {
+      $flags &= ~$Texinfo::Common::STTF_no_warn_duplicate_section_target;
     } else {
-      $warn_duplicate_section_target = 1;
+      $flags |= $Texinfo::Common::STTF_no_warn_duplicate_section_target;
     }
   }
 
@@ -2037,8 +2037,7 @@ while (@input_files) {
     $flags |= $Texinfo::Common::STTF_format_menu;
   }
 
-  Texinfo::Transformations::complete_transform_document($document, $flags,
-                                         $warn_duplicate_section_target);
+  Texinfo::Transformations::complete_transform_document($document, $flags);
 
   # parser errors
   my $errors = $document->parser_errors();

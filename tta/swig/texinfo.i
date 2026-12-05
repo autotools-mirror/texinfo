@@ -610,7 +610,6 @@ void set_document_options (DOCUMENT *document,
 #define STTF_complete_menus_use_sections            0x2000
 
 void complete_transform_document (DOCUMENT *document, unsigned long flags,
-                                  int warn_duplicate_section_target=0,
                                   const char *fill_gap_heading_texi=0);
 
 // manipulate_tree.h

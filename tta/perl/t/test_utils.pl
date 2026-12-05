@@ -978,9 +978,13 @@ sub test($$) {
     $transformations_flags |= $Texinfo::Common::STTF_format_menu;
   }
 
+  if (!$document->get_conf('WARN_DUPLICATE_SECTION_TARGET')) {
+    $transformations_flags
+       |= $Texinfo::Common::STTF_no_warn_duplicate_section_target;
+  }
+
   Texinfo::Transformations::complete_transform_document($document,
-    $transformations_flags,
-    $document->get_conf('WARN_DUPLICATE_SECTION_TARGET'));
+                                             $transformations_flags);
 
   if ($additional_tree_transformations) {
     foreach my $transformation (@$additional_tree_transformations) {

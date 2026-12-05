@@ -133,21 +133,17 @@ protect_first_parenthesis_in_targets_in_document (SV *document_in)
           protect_first_parenthesis_in_targets_in_document (document);
 
 void
-complete_transform_document (SV *document_in, unsigned long flags, SV *warn_duplicate_section_target_in=0, SV *commands_heading_texi_in=0)
+complete_transform_document (SV *document_in, unsigned long flags, SV *commands_heading_texi_in=0)
     PREINIT:
         DOCUMENT *document = 0;
-        int warn_duplicate_section_target = 0;
         char *commands_heading_texi = 0;
      CODE:
         document = get_sv_document_document (document_in,
                                 "complete_transform_document");
         if (document)
           {
-            if (warn_duplicate_section_target_in && SvOK (warn_duplicate_section_target_in))
-              warn_duplicate_section_target = SvIV (warn_duplicate_section_target_in);
             if (commands_heading_texi_in && SvOK (commands_heading_texi_in))
               commands_heading_texi = SvPVutf8_nolen (commands_heading_texi_in);
 
-            complete_transform_document (document, flags,
-                           warn_duplicate_section_target, commands_heading_texi);
+            complete_transform_document (document, flags, commands_heading_texi);
           }

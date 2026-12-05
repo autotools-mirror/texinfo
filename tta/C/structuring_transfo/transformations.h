@@ -68,7 +68,6 @@ void protect_first_parenthesis_in_targets (ELEMENT *tree);
 void protect_first_parenthesis_in_targets_in_document (DOCUMENT *document);
 
 void complete_transform_document (DOCUMENT *document, unsigned long flags,
-                                  int warn_duplicate_section_target,
                                   const char *commands_heading_texi);
 
 #endif

@@ -1184,10 +1184,11 @@ protect_first_parenthesis_in_targets_in_document (DOCUMENT *document)
 */
 void
 complete_transform_document (DOCUMENT *document, unsigned long flags,
-                             int warn_duplicate_section_target,
                              const char *commands_heading_texi)
 {
   int use_sections = (flags & STTF_complete_menus_use_sections);
+  int warn_duplicate_section_target
+    = !(flags & STTF_no_warn_duplicate_section_target);
 
   if (flags & STTF_fill_gaps_in_sectioning)
     fill_gaps_in_sectioning_in_document (document,

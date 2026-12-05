@@ -1,5 +1,21 @@
 2026-12-05  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/texi2any.c (main), tta/perl/t/test_utils.pl (test),
+	tta/perl/texi2any.pl: set STTF_no_warn_duplicate_section_target flag
+	if WARN_DUPLICATE_SECTION_TARGET is not set.
+
+	* tta/C/structuring_transfo/transformations.c
+	(complete_transform_document),
+	tta/perl/Texinfo/TransformationsNonXS.pm
+	(complete_transform_document),
+	tta/perl/XSTexinfo/parser_document/TransformationsXS.xs
+	(complete_transform_document): use
+	STTF_no_warn_duplicate_section_target to determine
+	warn_duplicate_section_target, remove warn_duplicate_section_target
+	argument.  Update callers.
+
+2026-12-05  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/structuring_transfo/transformations.h (STTF_format_menu),
 	tta/perl/Texinfo/Common.pm ($STTF_format_menu), tta/swig/texinfo.i
 	(STTF_format_menu): add flag.

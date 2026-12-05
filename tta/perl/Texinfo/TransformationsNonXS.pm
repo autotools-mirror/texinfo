@@ -522,12 +522,13 @@ sub protect_first_parenthesis_in_targets_in_document($) {
   return;
 }
 
-sub complete_transform_document($$;$$)
+sub complete_transform_document($$;$)
 {
-  my ($document, $flags,
-      $warn_duplicate_section_target, $commands_heading_texi) = @_;
+  my ($document, $flags, $commands_heading_texi) = @_;
 
   my $use_sections = ($flags & $Texinfo::Common::STTF_complete_menus_use_sections);
+  my $warn_duplicate_section_target
+    = !($flags & $Texinfo::Common::STTF_no_warn_duplicate_section_target);
 
   if ($flags & $Texinfo::Common::STTF_fill_gaps_in_sectioning) {
     fill_gaps_in_sectioning_in_document($document, $commands_heading_texi);

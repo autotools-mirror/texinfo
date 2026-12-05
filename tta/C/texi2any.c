@@ -2884,6 +2884,14 @@ main (int argc, char *argv[], char *env[])
     = GNUT_get_conf (program_options.options
                                ->WARN_DUPLICATE_SECTION_TARGET.number);
 
+  if (warn_duplicate_section_target_option)
+    {
+      if (warn_duplicate_section_target_option->o.integer > 0)
+        flags &= ~STTF_no_warn_duplicate_section_target;
+      else if (warn_duplicate_section_target_option->o.integer == 0)
+        flags |= STTF_no_warn_duplicate_section_target;
+    }
+
   initialize_options_list (&parser_options);
   /* Copy relevant customization variables into the parser options. */
   for (i = 0; i < TXI_OPTIONS_NR; i++)
@@ -2985,7 +2993,6 @@ main (int argc, char *argv[], char *env[])
       size_t file_path_len;
       size_t j;
       OPTIONS_LIST *file_cmdline_options;
-      int warn_duplicate_section_target = 0;
 
       input_file_arg = input_files.list[file_index];
 
@@ -3274,16 +3281,7 @@ main (int argc, char *argv[], char *env[])
       /* structure and transformations */
 
 
-      if ((warn_duplicate_section_target_option
-           && warn_duplicate_section_target_option->o.integer > 0)
-          || ((!warn_duplicate_section_target_option
-               || warn_duplicate_section_target_option->o.integer < 0)
-              && !(converted_format_specification->flags
-                   & STTF_no_warn_duplicate_section_target)))
-        warn_duplicate_section_target = 1;
-
-      complete_transform_document (document, flags,
-                                   warn_duplicate_section_target, 0);
+      complete_transform_document (document, flags, 0);
 
       merge_error_messages_lists (&document->parser_error_messages,
                                   &document->error_messages);
