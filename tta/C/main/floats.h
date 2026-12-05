@@ -20,11 +20,14 @@
 #include "tree_types.h"
 
 char *parse_float_type (ELEMENT *current, ELEMENT *element);
-void float_list_to_listoffloats_list (const FLOAT_RECORD_LIST *floats_list,
-                                 LISTOFFLOATS_TYPE_LIST *result);
-void add_to_float_record_list (FLOAT_RECORD_LIST *float_records,
-                               const char *type, ELEMENT *element,
-                               const SECTION_RELATIONS *section_relations);
+LISTOFFLOATS_TYPE *add_to_listoffloats_list (
+                          LISTOFFLOATS_TYPE_LIST *listoffloats_list,
+                          const char *type);
+FLOAT_INFORMATION *add_to_float_information_list (
+                               FLOAT_INFORMATION_LIST *float_list,
+                               ELEMENT *float_element,
+                               const SECTION_RELATIONS *float_section);
+void sort_listoffloats_list (LISTOFFLOATS_TYPE_LIST *result);
 
 void free_listoffloats_list (LISTOFFLOATS_TYPE_LIST *listoffloats_list);
 

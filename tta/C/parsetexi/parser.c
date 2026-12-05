@@ -2892,8 +2892,7 @@ parse_texi (ELEMENT *current_elt)
 
   parsed_document->tree = current;
 
-  float_list_to_listoffloats_list (&parsed_document->float_records,
-                                   &parsed_document->listoffloats);
+  sort_listoffloats_list (&parsed_document->listoffloats);
 
   parsed_document = 0;
 }

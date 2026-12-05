@@ -166,8 +166,8 @@ def start_element_set_document_info(document, txi_element, current_node,
         if float_type is not None:
             # the C char is used, not the float_type string, as the python string
             # will be reused when it goes out of scope
-            Texinfo.add_to_document_float_record_list(document,
-                                                     txi_element, current_section)
+            Texinfo.add_to_document_listoffloats(document,
+                                                 txi_element, current_section)
     elif cmdname == "anchor" or cmdname == "namedanchor":
         Texinfo.document_register_target_label(document, txi_element)
     elif cmdname == 'menu':
@@ -351,7 +351,7 @@ for event, element in ET.iterparse(input_file_path, ["start", "end"]):
         element.clear()
 
 Texinfo.document_resolve_indices_merged_in(document)
-Texinfo.document_float_list_to_listoffloats_list(document)
+Texinfo.document_sort_listoffloats_list(document)
 Texinfo.document_set_labels_identifiers_target(document)
 
 Texinfo.document_set_global_information(document, input_file_name, input_dir,

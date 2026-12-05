@@ -1,5 +1,28 @@
 2026-12-05  Patrice Dumas  <pertusus@free.fr>
 
+	remove intermediary float records list, put in listoffloats
+
+	* tta/C/parsetexi/end_line.c (end_line_starting_block),
+	tta/C/main/floats.c (sort_listoffloats_list): put float directly in
+	listoffloats, by calling add_to_listoffloats_list and
+	add_to_float_information_list.  Replace
+	float_list_to_listoffloats_list by sort_listoffloats_list, keeping
+	only the sorting of the listoffloats.
+
+	* tta/swig/texinfo.i (add_to_document_float_record_list)
+	(document_sort_listoffloats_list): add.  Remove
+	add_to_document_float_record_list and
+	document_float_list_to_listoffloats_list.
+
+	* tta/C/main/document.c b/tta/C/main/document.c
+	(destroy_document_information_except_tree),
+	tta/C/main/document_types.h (DOCUMENT): remove float_records field in
+	DOCUMENT, FLOAT_RECORD* types, add_to_float_record_list.
+
+	* contrib/read_dump_tree/read_texinfo_tree_xml.py: update for changes.
+
+2026-12-05  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/texi2any.c (main), tta/perl/t/test_utils.pl (test),
 	tta/perl/texi2any.pl: set STTF_no_warn_duplicate_section_target flag
 	if WARN_DUPLICATE_SECTION_TARGET is not set.

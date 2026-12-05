@@ -384,16 +384,6 @@ typedef struct {
 
 def_list_type(LISTOFFLOATS_TYPE_LIST, LISTOFFLOATS_TYPE);
 
-/* element is a reference to the tree, but it is not const because it is
-   used to set the listoffloats list elements list */
-typedef struct {
-    const char *type;
-    ELEMENT *element;
-    const SECTION_RELATIONS *section;
-} FLOAT_RECORD;
-
-def_list_type(FLOAT_RECORD_LIST, FLOAT_RECORD);
-
 def_list_type(COMMAND_STACK, enum command_id);
 
 enum tree_added_elements_status {

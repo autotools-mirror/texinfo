@@ -356,7 +356,6 @@ txi_ext_inline_get_element_by_identifier (DOCUMENT *document,
 // float_list_to_listoffloats_list and set_labels_identifiers_target
 // instead of separate functions here?  And  do it in structure, not
 // at the end of parsing?
-// In perl, it would mean doing it in the main program.
 
 // set
 // swig_interface.h
@@ -425,39 +424,39 @@ FLOAT_INFORMATION_LIST *txi_ext_get_float_type_floats_information (
 
 // set
 // set float records in document based on information in float element
-%rename(add_to_document_float_record_list) txi_ext_inline_add_to_document_float_record_list;
+%rename(add_to_document_listoffloats) txi_ext_inline_add_to_document_listoffloats;
 %inline %{
-void txi_ext_inline_add_to_document_float_record_list (DOCUMENT *document,
+void txi_ext_inline_add_to_document_listoffloats (DOCUMENT *document,
                                            ELEMENT *element,
                                const SECTION_RELATIONS *section_relations);
 %}
 
 %{
 void
-txi_ext_inline_add_to_document_float_record_list (DOCUMENT *document,
+txi_ext_inline_add_to_document_listoffloats (DOCUMENT *document,
                                           ELEMENT *element,
                                const SECTION_RELATIONS *section_relations)
 {
   const char *float_type = lookup_extra_string (element, AI_key_float_type);
-  add_to_float_record_list (&document->float_records, float_type, element,
-                            section_relations);
+  LISTOFFLOATS_TYPE *listoffloats_type
+    = add_to_listoffloats_list (&document->listoffloats, float_type);
+
+  add_to_float_information_list (&listoffloats_type->float_list,
+                                 element, section_relations);
 }
 %}
 
 // builds listofflooats from float records
-%rename(document_float_list_to_listoffloats_list) txi_ext_inline_document_float_list_to_listoffloats_list;
+%rename(document_sort_listoffloats_list) txi_ext_inline_document_sort_listoffloats_list;
 %inline %{
-void txi_ext_inline_document_float_list_to_listoffloats_list (
-                                                     DOCUMENT *document);
+void txi_ext_inline_document_sort_listoffloats_list (DOCUMENT *document);
 %}
 
 %{
 void
-txi_ext_inline_document_float_list_to_listoffloats_list (
-                                                     DOCUMENT *document)
+txi_ext_inline_document_sort_listoffloats_list (DOCUMENT *document)
 {
-  float_list_to_listoffloats_list (&document->float_records,
-                                   &document->listoffloats);
+  sort_listoffloats_list (&document->listoffloats);
 }
 %}
 

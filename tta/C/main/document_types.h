@@ -304,7 +304,6 @@ typedef struct OUTPUT_UNIT_LISTS {
 typedef struct DOCUMENT {
     ELEMENT *tree;
     INDEX_LIST indices_info;
-    FLOAT_RECORD_LIST float_records;
     LISTOFFLOATS_TYPE_LIST listoffloats;
     ELEMENT_LIST internal_references;
     LABEL_LIST labels_list;

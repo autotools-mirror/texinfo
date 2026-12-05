@@ -40,24 +40,6 @@ parse_float_type (ELEMENT *current, ELEMENT *element)
   return normalized;
 }
 
-void
-add_to_float_record_list (FLOAT_RECORD_LIST *float_records, const char *type,
-                          ELEMENT *element,
-                          const SECTION_RELATIONS *section_relations)
-{
-  if (float_records->number == float_records->space)
-    {
-      float_records->list
-               = realloc (float_records->list,
-                          (float_records->space += 5) * sizeof (FLOAT_RECORD));
-    }
-  /* string stored in element extra */
-  float_records->list[float_records->number].type = type;
-  float_records->list[float_records->number].element = element;
-  float_records->list[float_records->number].section = section_relations;
-  float_records->number++;
-}
-
 static LISTOFFLOATS_TYPE *
 find_float_type (LISTOFFLOATS_TYPE_LIST *listoffloats_list,
                  const char *float_type)
@@ -76,7 +58,7 @@ find_float_type (LISTOFFLOATS_TYPE_LIST *listoffloats_list,
 def_list_fns (LISTOFFLOATS_TYPE_LIST, listoffloats_,
               LISTOFFLOATS_TYPE, 5)
 
-static LISTOFFLOATS_TYPE *
+LISTOFFLOATS_TYPE *
 add_to_listoffloats_list (LISTOFFLOATS_TYPE_LIST *listoffloats_list,
                           const char *type)
 {
@@ -94,7 +76,7 @@ add_to_listoffloats_list (LISTOFFLOATS_TYPE_LIST *listoffloats_list,
 
 def_list_fns (FLOAT_INFORMATION_LIST, float_info, FLOAT_INFORMATION, 5)
 
-static FLOAT_INFORMATION *
+FLOAT_INFORMATION *
 add_to_float_information_list (FLOAT_INFORMATION_LIST *float_list,
                                ELEMENT *float_element,
                                const SECTION_RELATIONS *float_section)
@@ -117,27 +99,10 @@ compare_listoffloats_type (const void *a, const void *b)
 }
 
 void
-float_list_to_listoffloats_list (const FLOAT_RECORD_LIST *floats_list,
-                                 LISTOFFLOATS_TYPE_LIST *result)
+sort_listoffloats_list (LISTOFFLOATS_TYPE_LIST *result)
 {
-  size_t i;
-
-  for (i = 0; i < floats_list->number; i++)
-    {
-      const FLOAT_RECORD *float_record = &floats_list->list[i];
-      const char *float_type = float_record->type;
-
-      LISTOFFLOATS_TYPE *listoffloats_type
-        = add_to_listoffloats_list (result, float_type);
-
-      add_to_float_information_list (&listoffloats_type->float_list,
-                                     float_record->element,
-                                     float_record->section);
-    }
-
   qsort (result->list, result->number,
          sizeof (LISTOFFLOATS_TYPE), compare_listoffloats_type);
-
 }
 
 void
