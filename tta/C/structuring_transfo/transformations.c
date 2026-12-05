@@ -47,6 +47,8 @@
 #include "utils.h"
 /* for copy_contents normalized_menu_entry_internal_node modify_tree */
 #include "manipulate_tree.h"
+/* for sort_listoffloats_list */
+#include "floats.h"
 #include "parser_api.h"
 #include "set_parser_conf.h"
 #include "document.h"
@@ -1238,6 +1240,9 @@ complete_transform_document (DOCUMENT *document, unsigned long flags,
     }
 
   if (flags & STTF_floats)
-    number_floats (document);
+    {
+      sort_listoffloats_list (&document->listoffloats);
+      number_floats (document);
+    }
 }
 

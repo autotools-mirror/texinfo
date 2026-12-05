@@ -446,20 +446,6 @@ txi_ext_inline_add_to_document_listoffloats (DOCUMENT *document,
 }
 %}
 
-// builds listofflooats from float records
-%rename(document_sort_listoffloats_list) txi_ext_inline_document_sort_listoffloats_list;
-%inline %{
-void txi_ext_inline_document_sort_listoffloats_list (DOCUMENT *document);
-%}
-
-%{
-void
-txi_ext_inline_document_sort_listoffloats_list (DOCUMENT *document)
-{
-  sort_listoffloats_list (&document->listoffloats);
-}
-%}
-
 // Global commands
 
 // swig_interface.h

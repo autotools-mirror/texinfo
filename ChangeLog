@@ -1,5 +1,16 @@
 2026-12-05  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/parsetexi/parser.c (parse_texi),
+	tta/C/structuring_transfo/transformations.c
+	(complete_transform_document): call sort_listoffloats_list in
+	complete_transform_document, not in parse_texi, and only if
+	STTF_floats is set.
+
+	* tta/swig/texinfo.i, contrib/read_dump_tree/read_texinfo_tree_xml.py:
+	remove document_sort_listoffloats_list.
+
+2026-12-05  Patrice Dumas  <pertusus@free.fr>
+
 	remove intermediary float records list, put in listoffloats
 
 	* tta/C/parsetexi/end_line.c (end_line_starting_block),
