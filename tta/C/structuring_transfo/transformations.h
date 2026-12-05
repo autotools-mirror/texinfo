@@ -35,21 +35,22 @@
 #define STTF_warn_multiple_node_descriptions        0x0200
 #define STTF_nodes_tree                             0x0400
 #define STTF_no_warn_duplicate_section_target       0x0800
+#define STTF_format_menu                            0x1000
 
 /* for complete_tree_nodes_menus, complete_tree_nodes_missing_menu
    and regenerate_master_menu */
-#define STTF_complete_menus_use_sections            0x1000
+#define STTF_complete_menus_use_sections            0x2000
 
 /* not strictly a structuring and transformations selection flags */
 /* used to mark that splitting is possible for a format */
-#define STTF_split                                  0x2000
+#define STTF_split                                  0x4000
 /* used to mark that internal links can be output for that format */
-#define STTF_internal_links                         0x4000
+#define STTF_internal_links                         0x8000
 /* mark a format handled by texi2dvi */
-#define STTF_texi2dvi_format                        0x8000
+#define STTF_texi2dvi_format                        0x00010000
 
 /* backward compatibility */
-#define STTF_insert_nodes_for_sectioning_commands   0x00010000
+#define STTF_insert_nodes_for_sectioning_commands   0x00020000
 
 void fill_gaps_in_sectioning_in_document (DOCUMENT *document,
                                      const char *commands_heading_texi);
@@ -67,7 +68,6 @@ void protect_first_parenthesis_in_targets (ELEMENT *tree);
 void protect_first_parenthesis_in_targets_in_document (DOCUMENT *document);
 
 void complete_transform_document (DOCUMENT *document, unsigned long flags,
-                                  int format_menu,
                                   int warn_duplicate_section_target,
                                   const char *commands_heading_texi);
 

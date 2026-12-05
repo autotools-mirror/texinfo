@@ -135,10 +135,12 @@ our $STTF_floats = 0x0080;
 our $STTF_no_warn_non_empty_parts = 0x0100;
 our $STTF_warn_multiple_node_descriptions = 0x0200;
 our $STTF_nodes_tree = 0x0400;
+our $STTF_no_warn_duplicate_section_target = 0x0800;
+our $STTF_format_menu = 0x1000;
 
 # for complete_tree_nodes_menus, complete_tree_nodes_missing_menu
 # and regenerate_master_menu
-our $STTF_complete_menus_use_sections = 0x1000;
+our $STTF_complete_menus_use_sections = 0x2000;
 
 
 # equivalence between a @set flag and an @@-command

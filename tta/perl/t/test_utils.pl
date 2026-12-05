@@ -973,10 +973,13 @@ sub test($$) {
     $transformations_flags |= $Texinfo::Common::STTF_auto_section_node;
   }
 
+  if (not defined($document->get_conf('FORMAT_MENU'))
+      or $document->get_conf('FORMAT_MENU') eq 'menu') {
+    $transformations_flags |= $Texinfo::Common::STTF_format_menu;
+  }
+
   Texinfo::Transformations::complete_transform_document($document,
     $transformations_flags,
-    (not defined($document->get_conf('FORMAT_MENU'))
-      or $document->get_conf('FORMAT_MENU') eq 'menu'),
     $document->get_conf('WARN_DUPLICATE_SECTION_TARGET'));
 
   if ($additional_tree_transformations) {

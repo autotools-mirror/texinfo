@@ -1263,7 +1263,6 @@ main (int argc, char *argv[], char *env[])
   const char *converted_format;
   FORMAT_SPECIFICATION *format_specification = 0;
   FORMAT_SPECIFICATION *converted_format_specification = 0;
-  int do_menu = 0;
   size_t format_menu_option_nr;
   char *conversion_format_menu_default = 0;
   int texinfo_uninstalled = 0;
@@ -2863,10 +2862,11 @@ main (int argc, char *argv[], char *env[])
   free (conversion_format_menu_default);
 
   format_menu_option = GNUT_get_conf (format_menu_option_nr);
+  /* corresponds to FORMAT_MENU undef or set to menu */
   if (!format_menu_option || !format_menu_option->o.string
                           || !strcmp (format_menu_option->o.string,
                                          "menu"))
-    do_menu = 1;
+    flags |= STTF_format_menu;
 
   sort_element_count_option
     = GNUT_get_conf (program_options.options->SORT_ELEMENT_COUNT.number);
@@ -3282,8 +3282,7 @@ main (int argc, char *argv[], char *env[])
                    & STTF_no_warn_duplicate_section_target)))
         warn_duplicate_section_target = 1;
 
-      /* do_menu corresponds to FORMAT_MENU undef or set to menu */
-      complete_transform_document (document, flags, do_menu,
+      complete_transform_document (document, flags,
                                    warn_duplicate_section_target, 0);
 
       merge_error_messages_lists (&document->parser_error_messages,

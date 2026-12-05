@@ -359,7 +359,8 @@ Texinfo.document_set_global_information(document, input_file_name, input_dir,
 
 # select structure information
 Texinfo.complete_transform_document(document,
-            Texinfo.STTF_nodes_tree | Texinfo.STTF_floats, 1, 0);
+            Texinfo.STTF_nodes_tree | Texinfo.STTF_floats
+            | Texinfo.STTF_format_menu);
 
 # select HTML transformations
 #Texinfo.complete_transform_document(document,
@@ -367,7 +368,7 @@ Texinfo.complete_transform_document(document,
 #           | Texinfo.STTF_move_index_entries_after_items
 #           | Texinfo.STTF_no_warn_non_empty_parts
 #           | Texinfo.STTF_auto_section_node
-#           | Texinfo.STTF_nodes_tree | Texinfo.STTF_floats, 0, 0);
+#           | Texinfo.STTF_nodes_tree | Texinfo.STTF_floats);
 
 tree = Texinfo.document_tree(document)
 result = Texinfo.tree_print_details(tree)

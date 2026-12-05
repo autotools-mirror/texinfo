@@ -1,5 +1,28 @@
 2026-12-05  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/structuring_transfo/transformations.h (STTF_format_menu),
+	tta/perl/Texinfo/Common.pm ($STTF_format_menu), tta/swig/texinfo.i
+	(STTF_format_menu): add flag.
+
+	* tta/perl/Texinfo/Common.pm ($STTF_no_warn_duplicate_section_target),
+	tta/perl/texi2any.pl, tta/swig/texinfo.i
+	(STTF_no_warn_duplicate_section_target): move definition to Common.pm,
+	add to texinfo.i.
+
+	* contrib/read_dump_tree/read_texinfo_tree_xml.py,
+	tta/perl/t/test_utils.pl (test), tta/perl/texi2any.pl: set
+	STTF_format_menu in flags when menus are formatted.
+
+	* tta/C/structuring_transfo/transformations.c
+	(complete_transform_document),
+	tta/perl/Texinfo/TransformationsNonXS.pm
+	(complete_transform_document),
+	tta/perl/XSTexinfo/parser_document/TransformationsXS.xs
+	(complete_transform_document): use STTF_format_menu instead of
+	format_menu argument, remove argument.  Update callers.
+
+2026-12-05  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/texi2any.c (main), tta/perl/Texinfo/Common.pm
 	(%valid_tree_transformations), tta/perl/t/test_utils.pl (test),
 	tta/perl/texi2any.pl: set STTF_auto_section_node flag based on

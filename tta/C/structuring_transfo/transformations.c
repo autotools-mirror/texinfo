@@ -1184,7 +1184,6 @@ protect_first_parenthesis_in_targets_in_document (DOCUMENT *document)
 */
 void
 complete_transform_document (DOCUMENT *document, unsigned long flags,
-                             int format_menu,
                              int warn_duplicate_section_target,
                              const char *commands_heading_texi)
 {
@@ -1229,7 +1228,7 @@ complete_transform_document (DOCUMENT *document, unsigned long flags,
     {
       construct_nodes_tree (document);
 
-      if (format_menu)
+      if (flags & STTF_format_menu)
         {
           check_node_tree_menu_structure (document);
           complete_node_tree_with_menus (document);

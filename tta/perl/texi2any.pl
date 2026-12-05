@@ -834,9 +834,6 @@ my %format_command_line_names = (
 );
 
 # ALTIMP C/structuring_transfo/transformations.h
-# document structuring selection flags
-my $STTF_no_warn_duplicate_section_target = 0x0800;
-
 # not strictly a structuring and transformations selection flags
 # used to mark that splitting is possible for a format
 my $STTF_split = 0x2000;
@@ -851,7 +848,7 @@ my %formats_table = (
                | $Texinfo::Common::STTF_floats
                | $Texinfo::Common::STTF_auto_section_node
                | $Texinfo::Common::STTF_warn_multiple_node_descriptions
-               | $STTF_no_warn_duplicate_section_target,
+               | $Texinfo::Common::STTF_no_warn_duplicate_section_target,
              'module' => 'Texinfo::Convert::Info'
            },
   'plaintext' => {
@@ -859,7 +856,7 @@ my %formats_table = (
                | $Texinfo::Common::STTF_floats
                | $Texinfo::Common::STTF_auto_section_node
                | $Texinfo::Common::STTF_warn_multiple_node_descriptions
-               | $STTF_no_warn_duplicate_section_target
+               | $Texinfo::Common::STTF_no_warn_duplicate_section_target
                | $STTF_split,
              'module' => 'Texinfo::Convert::Plaintext'
            },
@@ -873,7 +870,7 @@ my %formats_table = (
                | $Texinfo::Common::STTF_no_warn_non_empty_parts
                | $Texinfo::Common::STTF_auto_section_node
                | $Texinfo::Common::STTF_warn_multiple_node_descriptions
-               | $STTF_no_warn_duplicate_section_target,
+               | $Texinfo::Common::STTF_no_warn_duplicate_section_target,
              'module' => 'Texinfo::Convert::HTML'
            },
   'latex' => {
@@ -2010,7 +2007,7 @@ while (@input_files) {
   my $warn_duplicate_section_target
     = get_conf('WARN_DUPLICATE_SECTION_TARGET');
   if (!defined($warn_duplicate_section_target)) {
-    if ($flags & $STTF_no_warn_duplicate_section_target) {
+    if ($flags & $Texinfo::Common::STTF_no_warn_duplicate_section_target) {
       $warn_duplicate_section_target = 0;
     } else {
       $warn_duplicate_section_target = 1;
@@ -2026,7 +2023,6 @@ while (@input_files) {
     }
   }
 
-  my $format_menu;
   # With this condition, menu is the default for 'FORMAT_MENU'.
   # However, this can only happen if
   # 1) 'nodes_tree' is set for the converted format,
@@ -2038,13 +2034,11 @@ while (@input_files) {
   # is never used.
   if (not defined(get_conf('FORMAT_MENU'))
       or get_conf('FORMAT_MENU') eq 'menu') {
-    $format_menu = 1;
-  } else {
-    $format_menu = 0;
+    $flags |= $Texinfo::Common::STTF_format_menu;
   }
 
   Texinfo::Transformations::complete_transform_document($document, $flags,
-                             $format_menu, $warn_duplicate_section_target);
+                                         $warn_duplicate_section_target);
 
   # parser errors
   my $errors = $document->parser_errors();

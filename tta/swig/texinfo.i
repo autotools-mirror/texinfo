@@ -602,13 +602,14 @@ void set_document_options (DOCUMENT *document,
 #define STTF_no_warn_non_empty_parts                0x0100
 #define STTF_warn_multiple_node_descriptions        0x0200
 #define STTF_nodes_tree                             0x0400
+#define STTF_no_warn_duplicate_section_target       0x0800
+#define STTF_format_menu                            0x1000
 
 /* for complete_tree_nodes_menus, complete_tree_nodes_missing_menu
    and regenerate_master_menu */
-#define STTF_complete_menus_use_sections            0x1000
+#define STTF_complete_menus_use_sections            0x2000
 
 void complete_transform_document (DOCUMENT *document, unsigned long flags,
-                                  int format_menu,
                                   int warn_duplicate_section_target=0,
                                   const char *fill_gap_heading_texi=0);
 

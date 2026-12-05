@@ -522,9 +522,9 @@ sub protect_first_parenthesis_in_targets_in_document($) {
   return;
 }
 
-sub complete_transform_document($$;$$$)
+sub complete_transform_document($$;$$)
 {
-  my ($document, $flags, $format_menu,
+  my ($document, $flags,
       $warn_duplicate_section_target, $commands_heading_texi) = @_;
 
   my $use_sections = ($flags & $Texinfo::Common::STTF_complete_menus_use_sections);
@@ -578,7 +578,7 @@ sub complete_transform_document($$;$$$)
   if ($flags & $Texinfo::Common::STTF_nodes_tree) {
     Texinfo::Structuring::construct_nodes_tree($document);
 
-    if ($format_menu) {
+    if ($flags & $Texinfo::Common::STTF_format_menu) {
       Texinfo::Structuring::check_node_tree_menu_structure($document);
       Texinfo::Structuring::complete_node_tree_with_menus($document);
       Texinfo::Structuring::check_nodes_are_referenced($document);
