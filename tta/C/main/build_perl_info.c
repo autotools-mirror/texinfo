@@ -3524,7 +3524,8 @@ build_sv_options_from_options_list (const OPTIONS_LIST *options_list)
 
 
 
-/* pass generic converter information to Perl */
+/* pass generic converter information to Perl for a converter that does
+   not override the converter method (HTML, remaining converters). */
 
 static HV *
 build_deprecated_directories (

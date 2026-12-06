@@ -105,8 +105,10 @@ init (SV *, SV *, SV *, SV *, SV *mandatory_xs_sv)
 # hash is returned to avoid building to Perl and then getting from Perl
 # in generic_converter_init.
 #
-# NOTE this function is generic, but should only be overriden for formats
-# setting option defaults in C.
+# NOTE this function is generic, but should only be used for formats
+# setting option defaults in C that do not already override the main
+# converter method, therefore it is unlikely to be useful for another
+# format.
 SV *
 converter_defaults (SV *converter_in, SV *conf_sv=0)
       PREINIT:

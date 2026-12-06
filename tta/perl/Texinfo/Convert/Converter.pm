@@ -164,7 +164,12 @@ sub output_internal_links($) {
 }
 
 # this function is designed so as to be used in specific Converters
-# and not redefined.
+# and not redefined for Perl.  _generic_converter_init has an XS override.
+# It cannot directly have an XS override.
+# _generic_converter_init has an XS override.
+#
+# A redefinition in a format specific converter by a function that simply
+# calls this function should be setup for an XS override.
 sub converter($;$) {
   my ($class, $conf) = @_;
 

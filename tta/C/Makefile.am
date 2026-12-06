@@ -586,6 +586,8 @@ endif
 libtexinfo_convertxs_la_SOURCES = \
                        convert/build_html_perl_info.h \
                        convert/build_html_perl_info.c \
+                       convert/build_converter_perl_info.h \
+                       convert/build_converter_perl_info.c \
                        convert/get_converter_perl_info.c \
                        convert/get_converter_perl_info.h
 
