@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-02.21}
+\def\texinfoversion{2026-12-06.11}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4590,12 +4590,22 @@ $$%
 \newcount\colcount
 \newcount\lastcolumn
 
+% Used as base for columnfractions calculation
+\newdimen\havail
+
 \def\setuptable#1{%
   \def\firstarg{#1}%
   \ifx\firstarg\xendsetuptable
     \let\go = \relax
   \else\ifx\firstarg\xcolumnfractions
     \global\setpercenttrue
+    \havail=\hsize
+    \iftximultitableborders\else
+      % Calculate column widths assuming all columns have the same
+      % space on the left and right.  We subtract this extra space from
+      % the calculated width of the first and last columns.
+      \advance\havail by \multitablecolspace
+    \fi
     \let\go\setuptablecolumnfractions
   \else
     \def\go{\setuptableprototypes{#1}}%
@@ -4624,6 +4634,17 @@ $$%
   \def\firstarg{#1}%
   \ifx\firstarg\xendsetuptable
     \lastcolumn = \colcount
+    %
+    \iftximultitableborders\else
+      \dimenA=\csname col1\endcsname
+      \advance\dimenA by -0.5\multitablecolspace
+      \expandafter\xdef\csname col1\endcsname{\the\dimenA}%
+      %
+      \dimenA=\csname col\the\colcount\endcsname
+      \advance\dimenA by -0.5\multitablecolspace
+      \expandafter\xdef\csname col\the\colcount\endcsname{\the\dimenA}%
+    \fi
+    %
     \let\go = \relax
   \else
      % Put the argument back for the \pickupwholefraction call, so
@@ -4637,7 +4658,8 @@ $$%
 %
 \def\pickupwholefraction#1 {%
   \global\advance\colcount by 1
-  \expandafter\xdef\csname col\the\colcount\endcsname{#1\hsize}%
+  \dimenA=#1\havail
+  \expandafter\xdef\csname col\the\colcount\endcsname{\the\dimenA}%
   \setuptablecolumnfractions
 }
 
@@ -4725,7 +4747,7 @@ $$%
       \lineskiplimit=0pt \lineskip=1pt % restore usual inter-line spacing
       \advance\hsize by -1\leftskip
       % Find the correct column width
-      \hsize=\expandafter\csname col\the\colcount\endcsname
+      \hsize=\csname col\the\colcount\endcsname
       %
       \advance\rightskip by -1\rightskip % Zero leaving only any stretch
       \ifnum\colcount=1

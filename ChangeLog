@@ -1,3 +1,20 @@
+2026-12-06  Gavin Smith <gavinsmith0123@gmail.com>
+
+	Equal @columnfractions mean equal text block widths
+
+	* doc/texinfo.tex (\setuptable, \setuptablecolumnfractions):
+	Calculate column widths based on width including padding before
+	first column and after last column (6pt either side).  Remove this
+	padding from the final calulated widths.
+	(\domultitable): Remove useless \expandafter.
+	* doc/texinfo.texi (Multitable Column Widths): Remove discussion of
+	the first and last columns.
+	
+	This should have the effect that text blocks with the same fractions
+	given as an argument to @columnfractions should have exactly the
+	same widths, while only slightly changing existing manuals.
+	Original report from Werner Lemberg, bug-texinfo, 2021-03-17.
+
 2026-12-06  Patrice Dumas  <pertusus@free.fr>
 
 	* Pod-Simple-Texinfo/pod2texi.pl (_parsed_manual_tree): call
