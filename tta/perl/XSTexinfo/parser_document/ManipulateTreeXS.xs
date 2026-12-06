@@ -32,10 +32,7 @@
 #include "xs_utils.h"
 /* new_document */
 #include "document.h"
-/* insert_nodes_for_sectioning_commands */
-#include "structuring.h"
-/* relate_index_entries_to_table_items_in_document
-   move_index_entries_after_items_in_document */
+/* move_index_entries_after_items_in_document */
 #include "transformations.h"
 #include "manipulate_tree.h"
 #include "get_perl_info.h"
@@ -78,16 +75,8 @@ copy_tree_root (SV *tree_in)
     OUTPUT:
         RETVAL
 
-void
-relate_index_entries_to_table_items_in_document (SV *document_in)
-    PREINIT:
-        DOCUMENT *document;
-     CODE:
-        document = get_sv_document_document (document_in,
-                   "relate_index_entries_to_table_items_in_document");
-        if (document)
-          relate_index_entries_to_table_items_in_document (document);
-
+# only used in t/z_misc *.t specific tests.  Otherwise
+# should never be called directly, only through complete_transform_document
 void
 move_index_entries_after_items_in_document (SV *document_in)
     PREINIT:

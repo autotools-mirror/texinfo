@@ -1,5 +1,18 @@
 2026-12-06  Patrice Dumas  <pertusus@free.fr>
 
+	remove structuring XS interfaces tat are not called
+
+	* tta/perl/XSTexinfo/parser_document/ManipulateTreeXS.xs: remove
+	relate_index_entries_to_table_items_in_document.
+
+	* tta/perl/XSTexinfo/parser_document/StructuringXS.xs: remove
+	sectioning_targets, warn_non_empty_parts,
+	warn_multiple_node_descriptions complete_node_tree_with_menus,
+	check_node_tree_menu_structure, check_nodes_are_referenced, number_floats
+	and construct_nodes_tree.
+
+2026-12-06  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/texi2any.c (main),
 	tta/C/structuring_transfo/transformations.h: change flag associated to
 	the insert_nodes_for_sectioning_commands tree transformation kept for

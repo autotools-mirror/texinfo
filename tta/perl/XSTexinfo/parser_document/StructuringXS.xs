@@ -42,6 +42,9 @@ MODULE = Texinfo::Structuring	PACKAGE = Texinfo::Structuring
 
 PROTOTYPES: ENABLE
 
+# interface for structuring, only used in t/z_misc *.t specific tests.  Otherwise
+# should never be called directly, only through complete_transform_document
+
 void
 associate_internal_references (SV *document_in)
     PREINIT:
@@ -76,23 +79,6 @@ label_targets (SV *document_in)
           label_targets (document);
 
 void
-sectioning_targets (SV *document_in, SV *warn_duplicate_section_target_sv=0)
-    PREINIT:
-        DOCUMENT *document = 0;
-     CODE:
-        document = get_sv_document_document (document_in,
-                                             "sectioning_targets");
-        if (document)
-          {
-            int warn_duplicate_section_target = -1;
-            if (warn_duplicate_section_target_sv
-                && SvOK (warn_duplicate_section_target_sv))
-              warn_duplicate_section_target
-                 = SvIV (warn_duplicate_section_target_sv);
-            sectioning_targets (document, warn_duplicate_section_target);
-          }
-
-void
 insert_nodes_for_sectioning_commands (SV *document_in, SV *warn_duplicate_section_target_sv=0)
     PREINIT:
         DOCUMENT *document = 0;
@@ -111,76 +97,7 @@ insert_nodes_for_sectioning_commands (SV *document_in, SV *warn_duplicate_sectio
                                       warn_duplicate_section_target);
           }
 
-void
-warn_non_empty_parts (SV *document_in)
-    PREINIT:
-        DOCUMENT *document = 0;
-    CODE:
-        document = get_sv_document_document (document_in,
-                                             "warn_non_empty_parts");
-        if (document)
-          warn_non_empty_parts (document);
-
-void
-warn_multiple_node_descriptions (SV *document_in)
-    PREINIT:
-        DOCUMENT *document = 0;
-    CODE:
-        document = get_sv_document_document (document_in,
-                                             "warn_multiple_node_descriptions");
-        if (document)
-          warn_multiple_node_descriptions (document);
-
-void
-complete_node_tree_with_menus (SV *document_in)
-    PREINIT:
-        DOCUMENT *document = 0;
-    CODE:
-        document = get_sv_document_document (document_in,
-                                      "complete_node_tree_with_menus");
-        if (document)
-          complete_node_tree_with_menus (document);
-
-void
-check_node_tree_menu_structure (SV *document_in)
-    PREINIT:
-        DOCUMENT *document = 0;
-    CODE:
-        document = get_sv_document_document (document_in,
-                                      "check_node_tree_menu_structure");
-        if (document)
-          check_node_tree_menu_structure (document);
-
-void
-check_nodes_are_referenced (SV *document_in)
-    PREINIT:
-        DOCUMENT *document = 0;
-    CODE:
-        document = get_sv_document_document (document_in,
-                                         "check_nodes_are_referenced");
-        if (document)
-          check_nodes_are_referenced (document);
-
-void
-number_floats (SV *document_in)
-    PREINIT:
-        DOCUMENT *document = 0;
-    CODE:
-        document = get_sv_document_document (document_in, "number_floats");
-        if (document)
-          number_floats (document);
-
-void
-construct_nodes_tree (SV *document_in)
-    PREINIT:
-        DOCUMENT *document = 0;
-    CODE:
-        document = get_sv_document_document (document_in, "nodes_tree");
-        if (document)
-          {
-            construct_nodes_tree (document);
-          }
-
+# next functions used for tests/debugging
 SV *
 print_sections_list (SV *document_in)
    PREINIT:

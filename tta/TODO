@@ -62,7 +62,8 @@ Documentation
 Tree documentation
 ------------------
 
-Document the tree in texi2any_api instead of ParserNonXS.pm.
+Document the tree in texi2any_api/SWIG interface/separately
+instead of ParserNonXS.pm.
 
 Document extra as 'arguments' as in the SWIG interface?
 
