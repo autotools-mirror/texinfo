@@ -385,34 +385,30 @@ sub _parsed_manual_tree($$$$$;$) {
     $document->register_document_options({'DEBUG' => $debug - 3});
   }
 
-  Texinfo::Structuring::label_targets($document);
-  my $identifier_target = $document->labels_information();
+  my $commands_heading_texi;
+  my $flags = 0;
 
   if ($fill_gaps_in_sectioning) {
-    my $commands_heading_texi;
+    $flags |= $Texinfo::Common::STTF_fill_gaps_in_sectioning;
     if ($self->texinfo_sectioning_base_level() > 0) {
       $commands_heading_texi = Pod::Simple::Texinfo::protect_text(
              $self->texinfo_short_title(), 1, 1);
     }
-    Texinfo::Transformations::fill_gaps_in_sectioning_in_document($document,
-                                                      $commands_heading_texi);
     if ($section_nodes) {
-      Texinfo::Structuring::insert_nodes_for_sectioning_commands(
-                                                               $document);
+      $flags |= $Texinfo::Common::STTF_auto_section_node;
     }
   }
-  Texinfo::Structuring::sectioning_structure($document);
-  $document->internal_references_information();
-  # this is needed to set 'normalized' for menu entries, they are
-  # used in complete_tree_nodes_menus_in_document.
-  Texinfo::Structuring::associate_internal_references($document);
-  Texinfo::Transformations::complete_tree_nodes_menus_in_document($document)
+
+  $flags |= $Texinfo::Common::STTF_complete_tree_nodes_menus
     if ($section_nodes and $do_node_menus);
 
-  if ($do_node_menus and $do_master_menu) {
-    Texinfo::Transformations::regenerate_master_menu($document,
-                                                     $texi_parser);
-  }
+  $flags |= $Texinfo::Common::STTF_regenerate_master_menu
+    if ($do_node_menus and $do_master_menu);
+
+  Texinfo::Transformations::complete_transform_document($document, $flags,
+                                                   $commands_heading_texi);
+
+  my $identifier_target = $document->labels_information();
 
   if ($debug > 1) {
     my ($error_messages, $error_count) = $document->errors();

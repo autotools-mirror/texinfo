@@ -1,5 +1,11 @@
 2026-12-06  Patrice Dumas  <pertusus@free.fr>
 
+	* Pod-Simple-Texinfo/pod2texi.pl (_parsed_manual_tree): call
+	complete_transform_document instead of each of the
+	structuring/transformation functions.
+
+2026-12-06  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/t/z_misc/same_parser_multiple_files.t (_run_test): destroy
 	converters after use.
 
