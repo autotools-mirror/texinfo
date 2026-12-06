@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-06.19}
+\def\texinfoversion{2026-12-06.20}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4745,7 +4745,6 @@ $$%
     \global\advance\colcount by 1
     \iftximultitableborders
       \vrule
-      \ifnum\colcount=1\hskip.5\multitablecolspace\fi
     \fi
     \strut
     \vtop{%
@@ -4764,17 +4763,25 @@ $$%
       % first and last columns.  This space should already be accounted for
       % in the column widths set by \setuptable.
       %
-      \ifnum\colcount=1\else
+      \ifnum\colcount=1
+        \iftximultitableborders
+          \leftskip=.5\multitablecolspace
+        \fi
+      \else
         \leftskip=.5\multitablecolspace
       \fi
-      \ifnum\colcount=\lastcolumn\else
+      \ifnum\colcount=\lastcolumn
+        \iftximultitableborders
+          \rightskip=.5\multitablecolspace
+        \fi
+      \else
         \rightskip=.5\multitablecolspace
       \fi
       %
       \noindent\ignorespaces##\unskip\strut
     }%
     \iftximultitableborders\ifnum\colcount=\lastcolumn
-       \hskip.5\multitablecolspace\vrule
+      \vrule
     \fi\fi
     \cr
 }

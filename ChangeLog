@@ -1,5 +1,11 @@
 2026-12-06  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.tex (\domultitable): If borders are on, use \leftskip
+	to add space before first column, and \rightskip for space after the
+	last column, rather than adding it separately.
+
+2026-12-06  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* doc/texinfo.tex (\setuptable, \domultitable): Always include
 	padding in calculated column widths, regardless if prototypes
 	or column fractions are used.
