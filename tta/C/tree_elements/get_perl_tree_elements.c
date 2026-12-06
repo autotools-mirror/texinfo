@@ -28,6 +28,7 @@
 #undef context
 
 #include "text.h"
+#include "types_data.h"
 #include "tree_types.h"
 #include "document_types.h"
 #include "converter_types.h"
@@ -81,8 +82,8 @@ get_sv_element_element (SV *element_sv, DOCUMENT *document)
 }
 
 #define FETCH(key) key##_sv = hv_fetch (hv_in, #key, strlen (#key), 0);
-/* TODO extra/info information not incorporated.  Could use
-   convert/swig_interface.c set_element_attribute_* functions for that.
+/* NOTE extra information not incorporated.  Could use
+   api_for_swig/swig_interface.c *set_element_attribute_* functions for that.
  */
 ELEMENT *
 new_element_from_sv (DOCUMENT *document, const SV *element_hash,
@@ -103,35 +104,32 @@ new_element_from_sv (DOCUMENT *document, const SV *element_hash,
   hv_in = (HV *)SvRV (element_hash);
 
   FETCH(type);
+  if (!type_sv)
+    fatal ("element without type");
 
-  if (type_sv)
-    type_name = SvPVutf8_nolen (*type_sv);
-
-  FETCH(text);
-  if (text_sv && SvOK (*text_sv))
-    {
-      enum element_type e_type = ET_NONE;
-      if (type_name)
-        e_type = find_element_type ((char *)type_name);
-      if (e_type == ET_NONE)
-        return 0;
-      e = new_text_element (e_type);
-      const char *text = SvPVutf8_nolen (*text_sv);
-      text_append (e->e.text, text);
-      return e;
-    }
+  type_name = SvPVutf8_nolen (*type_sv);
 
   FETCH(cmdname)
   if (cmdname_sv)
     cmdname = SvPVutf8_nolen (*cmdname_sv);
 
-  e = new_element_from_names (type_name, cmdname, 0);
+  e = new_element_from_names (type_name, cmdname);
 
   if (!e)
     {
       fprintf (stderr, "unknown type %s command %s element\n",
                        type_name, cmdname);
       fatal ("error constructing element");
+    }
+
+  if (type_data[e->type].flags & TF_text)
+    {
+      FETCH(text);
+      if (!text_sv || !SvOK (*text_sv))
+        fatal ("text element without text or with undef text");
+      const char *text = SvPVutf8_nolen (*text_sv);
+      text_append (e->e.text, text);
+      return e;
     }
 
   FETCH(contents)
@@ -154,7 +152,7 @@ new_element_from_sv (DOCUMENT *document, const SV *element_hash,
                 element
                   = get_sv_element_element (*content_sv, document);
               else if (converter)
-                /* TODO using find_element_from_sv may allow to
+                /* NOTE using find_element_from_sv may allow to
                    find the C elements in more situations, but it could
                    also hide bugs, as we would like not to need to
                    use find_element_from_sv and instead have a consistent
@@ -175,19 +173,25 @@ new_element_from_sv (DOCUMENT *document, const SV *element_hash,
   if (source_info_sv)
     {
       /* similar to get_source_info, but the memory is managed differently
-         as here the information is directly added to the element */
+         as here the information is directly added to the element.
+       */
       HV *source_info_hv = (HV *) SvRV (*source_info_sv);
       SV **macro_sv;
       SV **file_name_sv;
       SV **line_nr_sv;
 
+       /* NOTE less memory could be used both for macro and file_name
+          as they appear in a lot of elements and string stored in small
+          string could be reused, for example by using a Perl hash to put
+          strings already in small strings
+        */
       FETCHSOURCE(macro)
 
       if (macro_sv)
         {
           const char *macro = SvPVutf8_nolen (*macro_sv);
           e->e.c->source_info.macro
-            = add_string (macro, document->small_strings);
+            = add_string (document->small_strings, macro);
         }
 
       FETCHSOURCE(file_name)
@@ -196,7 +200,7 @@ new_element_from_sv (DOCUMENT *document, const SV *element_hash,
         {
           const char *file_name = SvPVbyte_nolen (*file_name_sv);
           e->e.c->source_info.file_name
-            = add_string (file_name, document->small_strings);
+            = add_string (document->small_strings, file_name);
         }
 
       FETCHSOURCE(line_nr)

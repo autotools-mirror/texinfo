@@ -1,6 +1,12 @@
 2026-12-06  Patrice Dumas  <pertusus@free.fr>
 
-	remove structuring XS interfaces tat are not called
+	* tta/C/tree_elements/build_perl_tree_elements.c,
+	tta/C/tree_elements/get_perl_tree_elements.c: update example code that
+	is not built.
+
+2026-12-06  Patrice Dumas  <pertusus@free.fr>
+
+	remove structuring XS interfaces that are not called
 
 	* tta/perl/XSTexinfo/parser_document/ManipulateTreeXS.xs: remove
 	relate_index_entries_to_table_items_in_document.

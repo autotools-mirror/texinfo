@@ -591,7 +591,8 @@ libtexinfo_convertxs_la_SOURCES = \
 
 # following files were in libtexinfo_convertxs once, but are not built
 # anymore, only kept as examples
-EXTRA_DIST +=          tree_elements/build_perl_tree_elements.h \
+EXTRA_DIST +=          \
+                       tree_elements/build_perl_tree_elements.h \
                        tree_elements/build_perl_tree_elements.c \
                        tree_elements/get_perl_tree_elements.h \
                        tree_elements/get_perl_tree_elements.c

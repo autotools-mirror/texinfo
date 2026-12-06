@@ -133,12 +133,12 @@ build_element_attribute (const ELEMENT *element, const char *attribute,
             return newSViv (1);
           break;
           }
-        case extra_misc_args:
+        case extra_string_list:
           {
           const KEY_PAIR *k = lookup_extra (element, key);
           if (k)
             {
-              AV *av = build_string_list (k->k.strings_list, svt_char);
+              AV *av = build_string_list (k->k.string_list, svt_char);
               return newRV_noinc ((SV *)av);
             }
           break;
