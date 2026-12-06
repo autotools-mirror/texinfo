@@ -1,5 +1,10 @@
 2026-12-06  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/t/z_misc/same_parser_multiple_files.t (_run_test): destroy
+	converters after use.
+
+2026-12-06  Patrice Dumas  <pertusus@free.fr>
+
 	move setting target identifier for labels out of parser to structuring
 
 	* tta/perl/Texinfo/Document.pm,

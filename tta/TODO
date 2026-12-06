@@ -10,10 +10,6 @@ This is the todo list for texi2any
 Before next release
 ===================
 
-HTML_CONVERTER_STATE self->html_converter is not released in one test:
-valgrind --leak-check=full --show-leak-kinds=all perl -w t/z_misc/same_parser_multiple_files.t 2>l.err
-Maybe check other tests?
-
 If svg is added for @image, for INFO_MATH_IMAGES, could be used:
 dvisvgm --page=1- -o tex_info_images/tex_info_math2img%p.svg $encoded_math2img_dvi_basefile
 

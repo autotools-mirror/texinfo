@@ -153,6 +153,8 @@ sub _run_test($$$) {
     _do_format_test_file($test_file_name, $format, $info_converter, $document,
                          $info_test_out_dir, $info_reference_dir);
 
+    $info_converter->destroy_converter();
+
     $format = 'html';
     my ($html_test_out_dir, $html_reference_dir)
       = prepare_format_directories($srcdir, $test_group,
@@ -163,6 +165,7 @@ sub _run_test($$$) {
     _do_format_test_file($test_file_name, $format, $html_converter, $document,
                          $html_test_out_dir, $html_reference_dir);
 
+    $html_converter->destroy_converter();
   }
 }
 
