@@ -51,8 +51,6 @@
 #include "errors_parser.h"
 #include "source_marks.h"
 #include "input.h"
-/* for set_labels_identifiers_target */
-#include "targets.h"
 /* MACRO lookup_macro new_macro handle_macro fetch_value */
 #include "macro.h"
 /* for resolve_indices_merged_in */
@@ -2883,12 +2881,6 @@ parse_texi (ELEMENT *current_elt)
   /* update merged_in.  Only needed for merging happening after first
      index merge */
   resolve_indices_merged_in (&parsed_document->indices_info);
-
-  set_labels_identifiers_target (&parsed_document->labels_list,
-                                 &parsed_document->identifiers_target,
-                                 parsed_document->sections_list.number,
-                                 &parsed_document->parser_error_messages,
-                                 global_parser_conf->debug);
 
   parsed_document->tree = current;
 

@@ -19,6 +19,7 @@ use File::Spec;
 use Texinfo::Configure;
 
 use Texinfo::Parser;
+use Texinfo::Structuring;
 use Texinfo::Convert::HTML;
 use Texinfo::Convert::Info;
 use Texinfo::Config;
@@ -56,6 +57,7 @@ my $parser = Texinfo::Parser::parser(
 
 #my $document = $parser->parse_text('aa @equiv{} bb'."\n");
 my $document = $parser->parse_file($manual_file);
+Texinfo::Structuring::label_targets($document);
 
 my $parsing_errors = '';
 my ($test_parser_errors, $test_parser_error_count) = $document->parser_errors();

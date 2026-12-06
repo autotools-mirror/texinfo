@@ -23,9 +23,10 @@ Texinfo to other formats.  There is no promise of API stability.
 @section Texinfo::ManipulateTree DESCRIPTION
 
 @code{Texinfo::ManipulateTree} contains methods for copying and modifying the
-Texinfo tree used for default conversion to output formats.
+Texinfo tree.
 
-For optional tree transformation, see @ref{Texinfo@asis{::}Transformations NAME,, Texinfo::Transformations}.
+For other tree transformation, see @ref{Texinfo@asis{::}Transformations NAME,, Texinfo::Transformations} and
+ @ref{Texinfo@asis{::}Structuring NAME,, Texinfo::Structuring}.
 
 @node Texinfo@asis{::}ManipulateTree METHODS
 @section Texinfo::ManipulateTree METHODS
@@ -37,13 +38,6 @@ expected, normally a @ref{Texinfo@asis{::}Document Getting customization
 options values registered in document} object.
 
 @table @asis
-@item insert_nodes_for_sectioning_commands($document)
-@anchor{Texinfo@asis{::}ManipulateTree insert_nodes_for_sectioning_commands($document)}
-@cindex @code{insert_nodes_for_sectioning_commands}
-
-Insert nodes for sectioning commands without node in @code{$document}
-tree.
-
 @item move_index_entries_after_items_in_document($document)
 @anchor{Texinfo@asis{::}ManipulateTree move_index_entries_after_items_in_document($document)}
 @cindex @code{move_index_entries_after_items_in_document}

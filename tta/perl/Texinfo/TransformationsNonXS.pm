@@ -530,6 +530,9 @@ sub complete_transform_document($$;$)
   my $warn_duplicate_section_target
     = !($flags & $Texinfo::Common::STTF_no_warn_duplicate_section_target);
 
+  # Setup identifier target elements based on 'labels_list'
+  Texinfo::Structuring::label_targets($document);
+
   if ($flags & $Texinfo::Common::STTF_fill_gaps_in_sectioning) {
     fill_gaps_in_sectioning_in_document($document, $commands_heading_texi);
   }
@@ -547,7 +550,7 @@ sub complete_transform_document($$;$)
   Texinfo::Structuring::sectioning_structure($document);
 
   if ($flags & $Texinfo::Common::STTF_auto_section_node) {
-    Texinfo::ManipulateTree::insert_nodes_for_sectioning_commands($document,
+    Texinfo::Structuring::insert_nodes_for_sectioning_commands($document,
                                              $warn_duplicate_section_target);
   }
 

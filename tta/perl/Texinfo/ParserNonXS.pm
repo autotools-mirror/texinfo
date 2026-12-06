@@ -89,7 +89,6 @@ use Texinfo::Report;
 use Texinfo::ManipulateTree;
 
 # To register the parsed manual and associated information
-# and also to call set_labels_identifiers_target.
 use Texinfo::Document;
 
 # in error messages, and for macro body expansion
@@ -8185,10 +8184,6 @@ sub _parse_texi($$) {
       $index_info->{'merged_in'} = $ultimate_idx->{'name'};
     }
   }
-
-  # Setup identifier target elements based on 'labels_list'
-  Texinfo::Document::set_labels_identifiers_target($document,
-           $document->{'parser_error_messages'}, $self->{'conf'}->{'DEBUG'});
 
   $document->register_tree($current);
 

@@ -119,6 +119,8 @@ sub _run_test($$$) {
  
     my $document = $test_parser->Texinfo::Parser::parse_file($test_file);
 
+    Texinfo::Structuring::label_targets($document);
+
     my $parsing_errors = '';
     my ($test_parser_errors, $test_parser_error_count) = $document->parser_errors();
     foreach my $error_message (@$test_parser_errors) {

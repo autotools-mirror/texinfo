@@ -351,7 +351,6 @@ for event, element in ET.iterparse(input_file_path, ["start", "end"]):
         element.clear()
 
 Texinfo.document_resolve_indices_merged_in(document)
-Texinfo.document_set_labels_identifiers_target(document)
 
 Texinfo.document_set_global_information(document, input_file_name, input_dir,
                                         current_encoding, None)

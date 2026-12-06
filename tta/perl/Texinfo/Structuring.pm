@@ -820,6 +820,12 @@ Find the I<$node_relations> node relations children based on the
 sectioning structure.  For the node associated with C<@top> sectioning
 command, the sections associated with parts are considered.
 
+=item insert_nodes_for_sectioning_commands($document)
+X<C<insert_nodes_for_sectioning_commands>>
+
+Insert nodes for sectioning commands without node in C<$document>
+tree.
+
 =item new_block_command($element)
 X<C<new_block_command>>
 

@@ -40,6 +40,7 @@
 /* for library initialization, not for document code.
    set_element_type_name_info */
 #include "builtin_commands.h"
+#include "targets.h"
 #include "floats.h"
 #include "manipulate_indices.h"
 #include "convert_to_text.h"

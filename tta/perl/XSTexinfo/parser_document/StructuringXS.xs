@@ -66,6 +66,16 @@ sectioning_structure (SV *document_in)
           }
 
 void
+label_targets (SV *document_in)
+    PREINIT:
+        DOCUMENT *document = 0;
+     CODE:
+        document = get_sv_document_document (document_in,
+                                             "label_targets");
+        if (document)
+          label_targets (document);
+
+void
 sectioning_targets (SV *document_in, SV *warn_duplicate_section_target_sv=0)
     PREINIT:
         DOCUMENT *document = 0;
@@ -80,6 +90,25 @@ sectioning_targets (SV *document_in, SV *warn_duplicate_section_target_sv=0)
               warn_duplicate_section_target
                  = SvIV (warn_duplicate_section_target_sv);
             sectioning_targets (document, warn_duplicate_section_target);
+          }
+
+void
+insert_nodes_for_sectioning_commands (SV *document_in, SV *warn_duplicate_section_target_sv=0)
+    PREINIT:
+        DOCUMENT *document = 0;
+    CODE:
+        document = get_sv_document_document (document_in,
+                               "insert_nodes_for_sectioning_commands");
+        if (document)
+          {
+            int warn_duplicate_section_target = -1;
+            if (warn_duplicate_section_target_sv
+                && SvOK (warn_duplicate_section_target_sv))
+              warn_duplicate_section_target
+                 = SvIV (warn_duplicate_section_target_sv);
+
+            insert_nodes_for_sectioning_commands (document,
+                                      warn_duplicate_section_target);
           }
 
 void

@@ -13,6 +13,7 @@ use Texinfo::Tests qw(compare_dirs_files unlink_dir_files
   prepare_format_directories);
 
 use Texinfo::Parser;      
+use Texinfo::Structuring;
 use Texinfo::Convert::Texinfo;
 use Texinfo::Convert::HTML;
 use Texinfo::Convert::Plaintext;
@@ -145,6 +146,8 @@ my $texi = '@contents
 my $test_parser = Texinfo::Parser::parser({'DEBUG' => $debug});
 
 my $document = $test_parser->Texinfo::Parser::parse_text($texi);
+
+Texinfo::Structuring::label_targets($document);
 
 $document->set_document_global_info('input_file_name',
                                     'test_struct');

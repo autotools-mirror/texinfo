@@ -75,7 +75,6 @@ protect_first_parenthesis
 protect_node_after_label_in_tree
 reference_to_arg_in_tree
 relate_index_entries_to_table_items_in_document
-section_direction_associated_node
 );
 
 BEGIN {
@@ -1482,9 +1481,10 @@ Texinfo to other formats.  There is no promise of API stability.
 =head1 DESCRIPTION
 
 C<Texinfo::ManipulateTree> contains methods for copying and modifying the
-Texinfo tree used for default conversion to output formats.
+Texinfo tree.
 
-For optional tree transformation, see L<Texinfo::Transformations>.
+For other tree transformation, see L<Texinfo::Transformations> and
+ L<Texinfo::Structuring>.
 
 =head1 METHODS
 
@@ -1495,12 +1495,6 @@ expected, normally a L<Texinfo::Document/Getting customization
 options values registered in document> object.
 
 =over
-
-=item insert_nodes_for_sectioning_commands($document)
-X<C<insert_nodes_for_sectioning_commands>>
-
-Insert nodes for sectioning commands without node in C<$document>
-tree.
 
 =item move_index_entries_after_items_in_document($document)
 X<C<move_index_entries_after_items_in_document>>

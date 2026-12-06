@@ -88,8 +88,9 @@ Text.
 my $parser = Texinfo::Parser::parser();
 my $document = $parser->parse_text($sections_text);
 
+Texinfo::Structuring::label_targets($document);
 Texinfo::Structuring::associate_internal_references($document);
-Texinfo::ManipulateTree::insert_nodes_for_sectioning_commands($document);
+Texinfo::Structuring::insert_nodes_for_sectioning_commands($document);
 
 my $tree = $document->tree();
 my $result = Texinfo::Convert::Texinfo::convert_to_texinfo($tree);
@@ -108,8 +109,9 @@ $document = $parser->parse_text('@node Top
 * (some_manual)::
 @end menu
 ');
+Texinfo::Structuring::label_targets($document);
 Texinfo::Structuring::associate_internal_references($document);
-Texinfo::ManipulateTree::insert_nodes_for_sectioning_commands($document);
+Texinfo::Structuring::insert_nodes_for_sectioning_commands($document);
 
 my $identifier_target = $document->labels_information();
 my $indices_information = $document->indices_information();

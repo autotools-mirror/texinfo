@@ -370,7 +370,8 @@ sub _parsed_manual_tree($$$$$;$) {
                                $error_count, '_parsed_manual_tree');
   }
 
-  my $identifier_target = $document->labels_information();
+  # FIXME the functions called hereafter should not be called directly
+  # anymore, instead complete_transform_document should be called
 
   # NOTE the document customization information is not initialized
   # if debug is not high.
@@ -384,6 +385,9 @@ sub _parsed_manual_tree($$$$$;$) {
     $document->register_document_options({'DEBUG' => $debug - 3});
   }
 
+  Texinfo::Structuring::label_targets($document);
+  my $identifier_target = $document->labels_information();
+
   if ($fill_gaps_in_sectioning) {
     my $commands_heading_texi;
     if ($self->texinfo_sectioning_base_level() > 0) {
@@ -393,7 +397,7 @@ sub _parsed_manual_tree($$$$$;$) {
     Texinfo::Transformations::fill_gaps_in_sectioning_in_document($document,
                                                       $commands_heading_texi);
     if ($section_nodes) {
-      Texinfo::ManipulateTree::insert_nodes_for_sectioning_commands(
+      Texinfo::Structuring::insert_nodes_for_sectioning_commands(
                                                                $document);
     }
   }

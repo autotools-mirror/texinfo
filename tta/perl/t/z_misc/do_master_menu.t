@@ -124,6 +124,7 @@ my $no_detailmenu = _get_in('');
 
 my $parser = Texinfo::Parser::parser();
 my $document = $parser->parse_text($in_detailmenu);
+Texinfo::Structuring::label_targets($document);
 Texinfo::Structuring::associate_internal_references($document);
 my $identifier_target = $document->labels_information();
 my $nodes_list = $document->nodes_list();
@@ -174,6 +175,7 @@ is($out, $reference, 'master menu');
 
 $parser = Texinfo::Parser::parser();
 $document = $parser->parse_text($no_detailmenu);
+Texinfo::Structuring::label_targets($document);
 Texinfo::Structuring::associate_internal_references($document);
 $identifier_target = $document->labels_information();
 $nodes_list = $document->nodes_list();
@@ -191,6 +193,7 @@ is($out, $reference, 'master menu no detailmenu');
 # There are XS interfaces for the following codes, such that C is tested
 $parser = Texinfo::Parser::parser();
 $document = $parser->parse_text($in_detailmenu);
+Texinfo::Structuring::label_targets($document);
 Texinfo::Structuring::associate_internal_references($document);
 Texinfo::Transformations::regenerate_master_menu($document);
 my $tree = $document->tree();
@@ -202,6 +205,7 @@ is($out, _get_in($reference), 'regenerate with existing detailmenu');
 
 $parser = Texinfo::Parser::parser();
 $document = $parser->parse_text($no_detailmenu);
+Texinfo::Structuring::label_targets($document);
 Texinfo::Structuring::associate_internal_references($document);
 Texinfo::Transformations::regenerate_master_menu($document);
 $tree = $document->tree();

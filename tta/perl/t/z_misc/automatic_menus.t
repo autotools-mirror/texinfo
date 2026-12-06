@@ -23,6 +23,7 @@ sub test($$$;$$) {
   my $parser = Texinfo::Parser::parser();
   my $document = $parser->parse_text($in);
   my $tree = $document->tree();
+  Texinfo::Structuring::label_targets($document);
   Texinfo::Structuring::associate_internal_references($document);
 
   Texinfo::Structuring::sectioning_structure($document);

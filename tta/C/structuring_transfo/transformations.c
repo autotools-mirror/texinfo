@@ -53,6 +53,7 @@
 #include "set_parser_conf.h"
 #include "document.h"
 #include "convert_to_texinfo.h"
+/* find_identifier_target */
 #include "targets.h"
 #include "unicode.h"
 #include "node_name_normalization.h"
@@ -1191,6 +1192,8 @@ complete_transform_document (DOCUMENT *document, unsigned long flags,
   int use_sections = (flags & STTF_complete_menus_use_sections);
   int warn_duplicate_section_target
     = !(flags & STTF_no_warn_duplicate_section_target);
+
+  label_targets (document);
 
   if (flags & STTF_fill_gaps_in_sectioning)
     fill_gaps_in_sectioning_in_document (document,

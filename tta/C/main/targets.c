@@ -35,7 +35,9 @@
 #include "convert_to_texinfo.h"
 #include "targets.h"
 
-/* called from parser and SWIG interface */
+/* ALTIMP Texinfo/StructuringNonXS.pm inlined in label_targets
+   and part in _existing_label_error */
+/* called from structuring */
 /* sections numbers are taken into account to preemptively add
    buckets in case there are no nodes associated to sections and
    they are associated afterwards. */
@@ -138,6 +140,7 @@ register_label_in_list (LABEL_LIST *labels_list, ELEMENT *element,
   labels_list->number++;
 }
 
+/* ALTIMP Texinfo/StructuringNonXS.pm */
 /* *STATUS 0 means success, 1 or 2 means error */
 static const char *
 add_element_to_identifiers_target (DOCUMENT *document, ELEMENT *element,
@@ -169,6 +172,7 @@ add_element_to_identifiers_target (DOCUMENT *document, ELEMENT *element,
   return normalized;
 }
 
+/* ALTIMP Texinfo/StructuringNonXS.pm */
 /* NOTE this function cannot currently be called as the code calling
    register_label_element makes sure that there is no preexisting
    target element with the same normalized identifier.
@@ -198,6 +202,7 @@ existing_label_error (const DOCUMENT *document, const ELEMENT *element,
     }
 }
 
+/* ALTIMP Texinfo/StructuringNonXS.pm */
 /* return value is 1 for success, 0 for failure */
 int
 register_label_element (DOCUMENT *document, ELEMENT *element,

@@ -52,6 +52,7 @@
 #include "node_name_normalization.h"
 #include "convert_to_texinfo.h"
 #include "structure_list.h"
+/* set_labels_identifiers_target find_identifier_target */
 #include "targets.h"
 #include "translations.h"
 #include "structuring.h"
@@ -427,6 +428,16 @@ sectioning_structure (DOCUMENT *document)
 }
 
 void
+label_targets (DOCUMENT *document)
+{
+  set_labels_identifiers_target (&document->labels_list,
+                                 &document->identifiers_target,
+                                 document->sections_list.number,
+                                 &document->error_messages,
+            (document->options && document->options->DEBUG.o.integer > 0));
+}
+
+void
 sectioning_targets (DOCUMENT *document, int warn_duplicate_section_target)
 {
   const C_HASHMAP *identifiers_target = &document->identifiers_target;
@@ -541,7 +552,6 @@ section_direction_associated_node (const SECTION_RELATIONS *section_relations,
   return 0;
 }
 
-/* ALTIMP Texinfo/ManipulateTreeNonXS.pm */
 /* ERROR_MESSAGES is not actually useful, as the code checks that
    the new node target label does not exist already.
    node_tree is actually used as an element list, but we use an
@@ -768,7 +778,6 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
   return node;
 }
 
-/* ALTIMP Texinfo/ManipulateTreeNonXS.pm */
 ELEMENT_LIST *
 reassociate_to_node (const char *type, ELEMENT *current, void *argument)
 {
@@ -916,8 +925,7 @@ typedef struct ELEMENT_WITH_ADDED_INFO {
     char *normalized;
 } ELEMENT_WITH_ADDED_INFO;
 
-/* ALTIMP Texinfo/ManipulateTreeNonXS.pm */
-/* This should be called after structuring.c sectioning_structure */
+/* This should be called after sectioning_structure */
 void
 insert_nodes_for_sectioning_commands (DOCUMENT *document,
                                       int warn_duplicate_section_target)

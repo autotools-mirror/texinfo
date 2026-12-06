@@ -1,3 +1,44 @@
+2026-12-06  Patrice Dumas  <pertusus@free.fr>
+
+	move setting target identifier for labels out of parser to structuring
+
+	* tta/perl/Texinfo/Document.pm,
+	tta/perl/Texinfo/ManipulateTreeNonXS.pm,
+	tta/perl/Texinfo/StructuringNonXS.pm (_existing_label_error)
+	(_add_element_to_identifiers_target, label_targets)
+	(register_label_element, _reassociate_to_node)
+	(_new_node, section_direction_associated_node),
+	tta/perl/XSTexinfo/parser_document/ManipulateTreeXS.xs,
+	tta/perl/XSTexinfo/parser_document/StructuringXS.xs
+	(insert_nodes_for_sectioning_commands): move code related to
+	setting label identifiers from Document to Structuring and code
+	related to insert_nodes_for_sectioning_commands from ManipulateTree to
+	Structuring.  Rename set_labels_identifiers_target as label_targets.
+
+	* tta/C/structuring_transfo/structuring.c (label_targets): add a
+	wrapper around set_labels_identifiers_target.
+
+	* tta/C/parsetexi/parser.c (parse_texi),
+	tta/C/structuring_transfo/transformations.c
+	(complete_transform_document), tta/perl/Texinfo/ParserNonXS.pm
+	(_parse_texi), tta/perl/Texinfo/TransformationsNonXS.pm
+	(complete_transform_document),
+	tta/perl/XSTexinfo/parser_document/StructuringXS.xs (label_targets):
+	call label_targets in complete_transform_document, not in Parser in
+	parse_texi.
+
+	* tta/perl/t/z_misc/automatic_menus.t (test),
+	tta/perl/t/z_misc/automatic_nodes.t,
+	tta/perl/t/z_misc/do_master_menu.t,
+	tta/perl/t/z_misc/no_structure_test.t,
+	tta/perl/t/z_misc/same_converter_init.t,
+	tta/perl/t/z_misc/same_parser_multiple_files.t,
+	Pod-Simple-Texinfo/pod2texi.pl (_parsed_manual_tree): add calls to
+	label_targets.
+
+	* tta/swig/texinfo.i, contrib/read_dump_tree/read_texinfo_tree_xml.py:
+	remove document_set_labels_identifiers_target.
+
 2026-12-05  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/parsetexi/parser.c (parse_texi),
@@ -103,7 +144,7 @@
 	* tta/perl/t/test_utils.pl (test), tta/perl/texi2any.pl
 	(%formats_table, _format_expanded_formats): call
 	complete_transform_document.  replace hash keys by flags in
-	formats_table.  Add a flags argument to _format_expanded_formats. 
+	formats_table.  Add a flags argument to _format_expanded_formats.
 
 2026-12-04  Patrice Dumas  <pertusus@free.fr>
 

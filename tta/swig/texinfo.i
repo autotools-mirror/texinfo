@@ -352,37 +352,11 @@ txi_ext_inline_get_element_by_identifier (DOCUMENT *document,
 }
 %}
 
-// TODO add STTF_* flags to trigger calls to resolve_indices_merged_in,
-// float_list_to_listoffloats_list and set_labels_identifiers_target
-// instead of separate functions here?  And  do it in structure, not
-// at the end of parsing?
-
-// set
+// register target element
 // swig_interface.h
 %rename(document_register_target_label) txi_ext_document_register_target_label;
 void txi_ext_document_register_target_label (DOCUMENT *document,
                                         ELEMENT *target_element);
-
-// targets.h
-%rename(document_set_labels_identifiers_target) txi_ext_inline_document_set_labels_identifiers_target;
-%inline %{
-void txi_ext_inline_document_set_labels_identifiers_target (
-                                                DOCUMENT *document);
-%}
-
-%{
-void
-txi_ext_inline_document_set_labels_identifiers_target (
-                                                DOCUMENT *document)
-{
-  set_labels_identifiers_target (&document->labels_list,
-                                 &document->identifiers_target,
-                                 document->sections_list.number,
-                  /* document->parser_error_messages in Parser */
-                                 &document->error_messages,
-          (document->options && document->options->DEBUG.o.integer > 0));
-}
-%}
 
 // Internal references registration
 
@@ -456,8 +430,8 @@ ELEMENT *txi_ext_document_global_unique_command (DOCUMENT *document,
 const ELEMENT_LIST *txi_ext_document_global_command_list (DOCUMENT *document,
                                                           const char *cmdname);
 
-// set document merged indices and in_code, it is not in the
-// tree directly, but only in the indices in the document
+// set document merged indices and in_code, it is not directly in the
+// tree, but in document indices information
 %rename(document_set_merged_index) txi_ext_document_set_merged_index;
 void txi_ext_document_set_merged_index (DOCUMENT *document,
                         const char *from_index, const char *to_index);
