@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-06.11}
+\def\texinfoversion{2026-12-06.19}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4618,15 +4618,30 @@ $$%
   \def\firstarg{#1}%
   \ifx\firstarg\xendsetuptable
     \lastcolumn = \colcount
+    \adjustedgecolumns
     \let\go = \relax
   \else
     \global\advance\colcount by 1
     \setbox0=\hbox{#1\unskip\space}% Add a normal word space as a
               % separator; typically that is always in the input, anyway.
-    \expandafter\xdef\csname col\the\colcount\endcsname{\the\wd0}%
+    \dimenA = \wd0
+    \advance\dimenA by \multitablecolspace
+    \expandafter\xdef\csname col\the\colcount\endcsname{\the\dimenA}%
     \let\go = \setuptableprototypes
   \fi
   \go
+}
+
+\def\adjustedgecolumns{%
+  \iftximultitableborders\else
+    \dimenA=\csname col1\endcsname
+    \advance\dimenA by -0.5\multitablecolspace
+    \expandafter\xdef\csname col1\endcsname{\the\dimenA}%
+    %
+    \dimenA=\csname col\the\colcount\endcsname
+    \advance\dimenA by -0.5\multitablecolspace
+    \expandafter\xdef\csname col\the\colcount\endcsname{\the\dimenA}%
+  \fi
 }
 
 % parse a @multitable @columnfractions line
@@ -4634,17 +4649,7 @@ $$%
   \def\firstarg{#1}%
   \ifx\firstarg\xendsetuptable
     \lastcolumn = \colcount
-    %
-    \iftximultitableborders\else
-      \dimenA=\csname col1\endcsname
-      \advance\dimenA by -0.5\multitablecolspace
-      \expandafter\xdef\csname col1\endcsname{\the\dimenA}%
-      %
-      \dimenA=\csname col\the\colcount\endcsname
-      \advance\dimenA by -0.5\multitablecolspace
-      \expandafter\xdef\csname col\the\colcount\endcsname{\the\dimenA}%
-    \fi
-    %
+    \adjustedgecolumns
     \let\go = \relax
   \else
      % Put the argument back for the \pickupwholefraction call, so
@@ -4756,22 +4761,14 @@ $$%
       %
       % Add space between columns in order to keep entries from bumping
       % into each other.  Add space at both left and right, except at the
-      % first and last columns.  This means the space available for text
-      % will be slightly greater in the first and last columns.
-      % Add the space to \hsize, unless @columnfractions was used, when
-      % inter-column spacing is included in the widths \colN of the columns
-      % already.
+      % first and last columns.  This space should already be accounted for
+      % in the column widths set by \setuptable.
+      %
       \ifnum\colcount=1\else
         \leftskip=.5\multitablecolspace
-        \ifsetpercent\else
-          \advance\hsize by \leftskip
-        \fi
       \fi
       \ifnum\colcount=\lastcolumn\else
         \rightskip=.5\multitablecolspace
-        \ifsetpercent\else
-          \advance\hsize by \rightskip
-        \fi
       \fi
       %
       \noindent\ignorespaces##\unskip\strut

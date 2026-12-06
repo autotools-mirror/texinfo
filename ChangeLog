@@ -1,3 +1,9 @@
+2026-12-06  Gavin Smith <gavinsmith0123@gmail.com>
+
+	* doc/texinfo.tex (\setuptable, \domultitable): Always include
+	padding in calculated column widths, regardless if prototypes
+	or column fractions are used.
+
 2026-12-06  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/tree_elements/build_perl_tree_elements.c,
