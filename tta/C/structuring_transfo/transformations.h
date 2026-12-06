@@ -7,6 +7,7 @@
 
 /* tree transformations, keep in sync with
    Texinfo::Common::valid_tree_transformations and STTF flags just below */
+/* TODO remove insert_nodes_for_sectioning_commands in the future */
 #define TT_TYPES_LIST \
   tt_type(complete_tree_nodes_menus) \
   tt_type(complete_tree_nodes_missing_menu) \
@@ -48,9 +49,6 @@
 #define STTF_internal_links                         0x8000
 /* mark a format handled by texi2dvi */
 #define STTF_texi2dvi_format                        0x00010000
-
-/* backward compatibility */
-#define STTF_insert_nodes_for_sectioning_commands   0x00020000
 
 void fill_gaps_in_sectioning_in_document (DOCUMENT *document,
                                      const char *commands_heading_texi);

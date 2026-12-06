@@ -922,8 +922,14 @@ write_to_file (char *output_text, FILE *file_fh,
     }
 }
 
+/* backward compatibility */
+/* TODO remove in the future */
+#define STTF_insert_nodes_for_sectioning_commands   0x00020000
+
 /* associate transformation name to the corresponding flag */
-static const TRANSFORMATION_NAME_FLAG txi_tree_transformation_table[] = {
+/* not const because of the replacement of
+   insert_nodes_for_sectioning_commands by auto_section_node */
+static TRANSFORMATION_NAME_FLAG txi_tree_transformation_table[] = {
 #define tt_type(name) {#name, STTF_ ## name},
    TT_TYPES_LIST
 #undef tt_type
@@ -1291,6 +1297,20 @@ main (int argc, char *argv[], char *env[])
   INTERPRETER_LOADING_INFO loading_info
     = {txi_interpreter_want_embedded, 0, 0, 0, 0};
   enum converter_format converter_format;
+
+  /* associate the insert_nodes_for_sectioning_commands tree transformation
+     kept for backward compatibility to the auto_section_node flag.
+     TODO remove in the future.
+   */
+  for (i = 0; txi_tree_transformation_table[i].name; i++)
+    {
+      if (!strcmp ("insert_nodes_for_sectioning_commands",
+          txi_tree_transformation_table[i].name))
+        {
+          txi_tree_transformation_table[i].flag = STTF_auto_section_node;
+          break;
+        }
+    }
 
   memset (&main_program_unclosed_stdout, 0, sizeof (FILE_STREAM));
 
@@ -2540,12 +2560,6 @@ main (int argc, char *argv[], char *env[])
           transformation = strtok (NULL, ",");
         }
       free (text);
-    }
-  /* backward compatibility */
-  if (transformation_flags & STTF_insert_nodes_for_sectioning_commands)
-    {
-      transformation_flags &= ~STTF_insert_nodes_for_sectioning_commands;
-      transformation_flags |= STTF_auto_section_node;
     }
 
   /* for a format setup with an init file */

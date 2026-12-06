@@ -1,3 +1,12 @@
+2026-12-06  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/texi2any.c (main),
+	tta/C/structuring_transfo/transformations.h: change flag associated to
+	the insert_nodes_for_sectioning_commands tree transformation kept for
+	backward compatibility in the table mapping name and flag at the
+	beginning of the main function.  Move
+	STTF_insert_nodes_for_sectioning_commands to texi2any.c.
+
 2026-12-06  Gavin Smith <gavinsmith0123@gmail.com>
 
 	Equal @columnfractions mean equal text block widths
