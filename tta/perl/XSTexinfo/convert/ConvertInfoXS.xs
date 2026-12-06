@@ -87,7 +87,15 @@ converter (SV *class, SV *conf_sv=0)
         converter_hv = newHV ();
         hv_store (converter_hv, key, strlen (key),
                   newSViv ((IV)self->converter_descriptor), 0);
-        /* TODO retain a reference to HV too, by calling newRV_inc instead? */
+        /* There does not seems to be a need to retain a reference to HV
+           (which would have been done by calling newRV_inc).
+           The case that could be problematic is when
+           the converter is created by a call to Perl method from C.
+           However, in that case, at the end of call_module_converter
+           (after FREETMPS/LEAVE) there is still one reference to the HV,
+           as shown by debugging prints and it is only removed when the
+           SV is released.
+         */
         converter_sv = newRV_noinc ((SV *) converter_hv);
         hv_stash = gv_stashpv (converter_perl_class_name, GV_ADD);
         sv_bless (converter_sv, hv_stash);
@@ -177,28 +185,4 @@ output (SV *converter_in, SV *document_in)
           RETVAL = newSV (0);
     OUTPUT:
         RETVAL
-
-# TODO remove?  There is not corresponding Perl implementation?
-SV *
-convert (SV *converter_in, SV *document_in)
-      PREINIT:
-        DOCUMENT *document;
-        CONVERTER *self;
-        TEXT result;
-      CODE:
-        document = get_converter_and_document_from_sv (converter_in,
-                                                     document_in, &self);
-
-        result = plaintext_convert (self, document);
-
-        if (result.text)
-          {
-            RETVAL = newSVpv_utf8 (result.text, result.end);
-            non_perl_free (result.text);
-          }
-        else
-          RETVAL = newSV (0);
-    OUTPUT:
-        RETVAL
-
 

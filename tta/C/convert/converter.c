@@ -423,8 +423,9 @@ new_converter (enum converter_format format)
   converter->converter_descriptor = converter_index +1;
 
   /*
-  fprintf (stderr, "REGISTER CONVERTER %zu %d %p %p\n", converter_index +1,
-                                   format, converter, converter->document);
+  fprintf (stderr, "REGISTER CONVERTER %zu %d:%s %p %p\n", converter_index +1,
+                                   format, converter_format_name (format),
+                                   converter, converter->document);
    */
   return converter_index +1;
 }

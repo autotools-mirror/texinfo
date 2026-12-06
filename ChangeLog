@@ -1,3 +1,10 @@
+2026-12-06  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/perl/XSTexinfo/convert/ConvertInfoXS.xs: remove TODO with
+	explaination.  Remove convert, it is not implemented in Perl.  convert
+	not used, even in tests, for Info.  And lastly, plaintext convert
+	should be used instead through inheritance.
+
 2026-12-06  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* doc/texinfo.tex (\domultitable): If borders are on, use \leftskip
