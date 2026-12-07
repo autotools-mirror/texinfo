@@ -1029,6 +1029,7 @@ sub empty_spaces_argument($) {
 
   foreach my $content (@{$element->{'contents'}}) {
     if (exists($content->{'text'})) {
+      $content = Texinfo::TreeElement::check_tree_element($content);
       if ($content->{'type'} ne 'spaces_before_argument') {
         return 0;
       }

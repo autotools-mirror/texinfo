@@ -37,13 +37,40 @@ use Carp qw(cluck confess);
 sub new($) {
   my $element = shift;
 
-  # can be uncommented from time to time to verify
   #if (!exists($element->{'type'})) {
   #  confess();
   #}
+  if (!exists($element->{'type'})) {
+    if (exists($element->{'text'})) {
+      $element->{'type'} = 'normal_text';
+    } elsif (exists($element->{'cmdname'})) {
+      $element->{'type'} = 'normal_command';
+    } else {
+      $element->{'type'} = 'generic_container';
+    }
+    cluck("WARNING: element missing type. maybe use $element->{'type'}?");
+  }
 
   bless $element;
   return $element;
+}
+
+sub check_tree_element($) {
+  my $element = shift;
+
+  if (ref($element) ne 'Texinfo::TreeElement') {
+    if (ref($element) ne 'HASH') {
+      confess('BUG: not an element (nor a HASH): '.ref($element));
+    }
+    cluck("WARNING: not a Texinfo::TreeElement: $element");
+    my $new_element = Texinfo::TreeElement::new($element);
+    # element_print_details can only be called with a good element.
+    print STDERR "Normalized: "
+       .Texinfo::ManipulateTree::element_print_details($element);
+    return $new_element;
+  } else {
+    return $element;
+  }
 }
 
 1;

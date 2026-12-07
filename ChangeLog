@@ -1,3 +1,20 @@
+2026-12-07  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/perl/Texinfo/TreeElement.pm (new): if there is not type, set it
+	and warn with a backtrace.
+
+	* tta/perl/Texinfo/TreeElement.pm (check_tree_element): add to be used
+	in codes to check that an element is well-formed.
+
+	* tta/perl/Texinfo/Common.pm (empty_spaces_argument),
+	tta/perl/Texinfo/Convert/HTML.pm (_convert),
+	tta/perl/Texinfo/Convert/NodeNameNormalization.pm (_convert): call
+	check_tree_element in _convert, and in other codes before using the
+	type value.
+
+	* tta/perl/Texinfo/ManipulateTree.pm (print_element_details): set
+	prepended to undef, not 0.
+
 2026-12-06  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/convert/build_converter_perl_info.c (build_expanded_formats)

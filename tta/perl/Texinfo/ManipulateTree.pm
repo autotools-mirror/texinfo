@@ -904,7 +904,7 @@ sub print_element_details($$$$;$$) {
 sub element_print_details($;$$) {
   my ($element, $fname_encoding, $use_filename) = @_;
 
-  return print_element_details($element, 0, 0, 0, $fname_encoding,
+  return print_element_details($element, 0, undef, 0, $fname_encoding,
                                $use_filename);
 }
 

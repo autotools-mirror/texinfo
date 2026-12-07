@@ -231,15 +231,11 @@ sub _convert($);
 sub _convert($) {
   my $element = shift;
 
-  # can be useful to uncomment from time to time to verify that all the
-  # elements are initialized properly.
-  #if (!defined($element)) {
-  #  confess('BUG: NodeNameNormalization _convert: element UNDEF');
-  #  return '';
-  #}
-  #if (ref($element) ne 'Texinfo::TreeElement') {
-  #  confess('BUG: NodeNameNormalization _convert: not an element: '.ref($element));
-  #}
+  if (!defined($element)) {
+    confess('BUG: NodeNameNormalization _convert: element UNDEF');
+    return '';
+  }
+  $element = Texinfo::TreeElement::check_tree_element($element);
 
   if (exists($element->{'text'})) {
     return '' if ($ignored_text_types{$element->{'type'}});

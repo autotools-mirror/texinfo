@@ -8658,12 +8658,10 @@ sub _convert($$;$) {
   my ($self, $element, $explanation) = @_;
 
   if (!defined($element)) {
-    cluck('BUG: HTML _convert: element UNDEF');
+    confess('BUG: HTML _convert: element UNDEF');
     return '';
   }
-  if (ref($element) ne 'Texinfo::TreeElement') {
-    cluck('BUG: HTML _convert: not an element: '.ref($element));
-  }
+  $element = Texinfo::TreeElement::check_tree_element($element);
 
   # to help debug and trace
   my $command_type = '';
@@ -8799,6 +8797,7 @@ sub _convert($$;$) {
         my $spec_nr = scalar(@args_specification);
         my $arg_idx = -1;
         foreach my $arg (@{$arguments_list}) {
+          $arg = Texinfo::TreeElement::check_tree_element($arg);
           if ($arg->{'type'} eq 'spaces_after_cmd_before_arg') {
             next;
           }
