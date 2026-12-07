@@ -1,5 +1,13 @@
 2026-12-06  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/convert/build_converter_perl_info.c (build_expanded_formats)
+	(pass_generic_converter_to_converter_sv)
+	(pass_document_sv_to_converter_sv, build_convert_text_options)
+	(pass_converter_text_options), tta/C/main/build_perl_info.c: move
+	functions to build_converter_perl_info.c.
+
+2026-12-06  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/Makefile.am (libtexinfo_convertxs_la_SOURCES),
 	tta/C/convert/build_converter_perl_info.c (build_new_converter_format)
 	(build_format_converter_default),

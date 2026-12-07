@@ -61,6 +61,8 @@
 #include "get_perl_info.h"
 #include "build_perl_info.h"
 #include "get_converter_perl_info.h"
+/* for pass_document_sv_to_converter_sv */
+#include "build_converter_perl_info.h"
 /* call_object_converter_perl_release */
 #include "call_conversion_perl.h"
 

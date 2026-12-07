@@ -3111,165 +3111,6 @@ setup_output_units_handler (const DOCUMENT *document,
 
 
 
-static HV *
-build_expanded_formats (const EXPANDED_FORMAT *expanded_formats)
-{
-  size_t i;
-  HV *expanded_hv;
-
-  dTHX;
-
-  expanded_hv = newHV ();
-  for (i = 0; i < expanded_formats_number (); i++)
-    {
-      if (expanded_formats[i].expandedp)
-        {
-          const char *format = expanded_formats[i].format;
-          hv_store (expanded_hv, format, strlen (format),
-                    newSViv (1), 0);
-        }
-    }
-  return expanded_hv;
-}
-
-static HV *
-build_translated_commands (const TRANSLATED_COMMAND_LIST *translated_commands)
-{
-  size_t i;
-  HV *translated_hv;
-
-  dTHX;
-
-  translated_hv = newHV ();
-  for (i = 0; i < translated_commands->number; i++)
-    {
-      enum command_id cmd = translated_commands->list[i].cmd;
-      const char *translation = translated_commands->list[i].translation;
-      const char *command_name = builtin_command_name (cmd);
-      hv_store (translated_hv, command_name, strlen (command_name),
-                newSVpv_utf8 (translation, 0), 0);
-    }
-  return translated_hv;
-}
-
-SV *
-build_convert_text_options (TEXT_OPTIONS *text_options)
-{
-  HV *text_options_hv;
-  HV *expanded_formats_hv;
-  HV *translated_commands_hv;
-
-  dTHX;
-
-  text_options_hv = newHV ();
-
-#define STORE(key, sv) hv_store (text_options_hv, key, strlen (key), sv, 0)
-
-  if (text_options->ASCII_GLYPH)
-    STORE("ASCII_GLYPH", newSViv (1));
-
-  if (text_options->DEBUG)
-    STORE("DEBUG", newSViv (1));
-
-  if (text_options->DOC_ENCODING_FOR_INPUT_FILE_NAME)
-    STORE("DOC_ENCODING_FOR_INPUT_FILE_NAME", newSViv (1));
-
-  if (text_options->NUMBER_SECTIONS)
-    STORE("NUMBER_SECTIONS", newSViv (1));
-
-  if (text_options->TEST)
-    STORE("TEST", newSViv (1));
-
-  if (text_options->sort_string)
-    STORE("sort_string", newSViv (1));
-
-  if (text_options->encoding)
-    STORE("enabled_encoding", newSVpv_utf8 (text_options->encoding, 0));
-
-  if (text_options->set_case)
-    STORE("set_case", newSViv (text_options->set_case));
-
-  if (text_options->code_state)
-    STORE("_code_state", newSViv (text_options->code_state));
-
-  if (text_options->INPUT_FILE_NAME_ENCODING)
-    STORE("INPUT_FILE_NAME_ENCODING",
-           newSVpv_utf8 (text_options->INPUT_FILE_NAME_ENCODING, 0));
-
-  if (text_options->LOCALE_ENCODING)
-    STORE("LOCALE_ENCODING",
-           newSVpv_utf8 (text_options->LOCALE_ENCODING, 0));
-
-  if (text_options->COMMAND_LINE_ENCODING)
-    STORE("COMMAND_LINE_ENCODING",
-           newSVpv_utf8 (text_options->COMMAND_LINE_ENCODING, 0));
-
-  expanded_formats_hv = build_expanded_formats (text_options->expanded_formats);
-  STORE("expanded_formats", newRV_noinc ((SV *)expanded_formats_hv));
-
-  if (text_options->include_directories.number > 0)
-    {
-      AV *av = build_string_list (&text_options->include_directories, svt_byte);
-      STORE("INCLUDE_DIRECTORIES", newRV_noinc ((SV *) av));
-    }
-
-  translated_commands_hv
-    = build_translated_commands (&text_options->translated_commands);
-  STORE("translated_commands", newRV_noinc ((SV *) translated_commands_hv));
-
-  if (text_options->converter && text_options->converter->sv)
-    {
-      STORE("converter", newSVsv (text_options->converter->sv));
-    }
-#undef STORE
-
-  return newRV_noinc ((SV *)text_options_hv);
-}
-
-void
-pass_document_sv_to_converter_sv (SV *converter_sv, SV *document_in)
-{
-  HV *converter_hv;
-
-  dTHX;
-
-  converter_hv = (HV *)SvRV (converter_sv);
-
-  if (document_in && SvOK (document_in))
-    {
-      hv_store (converter_hv, "document", strlen ("document"),
-                newSVsv (document_in), 0);
-    }
-
-  hv_delete (converter_hv, "sorted_indices_by_letter",
-             strlen ("sorted_indices_by_letter"), G_DISCARD);
-  hv_delete (converter_hv, "sorted_indices_by_index",
-             strlen ("sorted_indices_by_index"), G_DISCARD);
-  hv_delete (converter_hv, "index_entries_sort_strings",
-             strlen ("index_entries_sort_strings"), G_DISCARD);
-}
-
-void
-pass_converter_text_options (const CONVERTER *converter, SV *converter_sv)
-{
-  HV *converter_hv;
-
-  dTHX;
-
-  converter_hv = (HV *)SvRV (converter_sv);
-
-  if (converter && converter->convert_text_options)
-    {
-      SV *text_options_sv
-       = build_convert_text_options (converter->convert_text_options);
-      hv_store (converter_hv,
-                "convert_text_options", strlen("convert_text_options"),
-                text_options_sv, 0);
-    }
-}
-
-
-
 /* build customization options to Perl */
 
 /* build a Perl button data from pure C button structure.
@@ -3524,10 +3365,7 @@ build_sv_options_from_options_list (const OPTIONS_LIST *options_list)
 
 
 
-/* pass generic converter information to Perl for a converter that does
-   not override the converter method (HTML, remaining converters). */
-
-static HV *
+HV *
 build_deprecated_directories (
            const DEPRECATED_DIRS_LIST *deprecated_directories)
 {
@@ -3549,6 +3387,26 @@ build_deprecated_directories (
                     reference_dir_sv, 0);
     }
   return deprecated_directories_hv;
+}
+
+HV *
+build_translated_commands (const TRANSLATED_COMMAND_LIST *translated_commands)
+{
+  size_t i;
+  HV *translated_hv;
+
+  dTHX;
+
+  translated_hv = newHV ();
+  for (i = 0; i < translated_commands->number; i++)
+    {
+      enum command_id cmd = translated_commands->list[i].cmd;
+      const char *translation = translated_commands->list[i].translation;
+      const char *command_name = builtin_command_name (cmd);
+      hv_store (translated_hv, command_name, strlen (command_name),
+                newSVpv_utf8 (translation, 0), 0);
+    }
+  return translated_hv;
 }
 
 /* Build a converter info hash reference based on CONF */
@@ -3578,56 +3436,6 @@ build_sv_converter_info_from_converter_initialization_info (
 #undef STORE
 
   return result;
-}
-
-void
-pass_generic_converter_to_converter_sv (SV *converter_sv,
-                                        const CONVERTER *converter)
-{
-  HV *converter_hv;
-  HV *expanded_formats_hv;
-  HV *translated_commands_hv;
-  HV *deprecated_directories_hv;
-  HV *output_files_hv;
-  HV *unclosed_files_hv;
-  HV *opened_files_hv;
-
-  dTHX;
-
-  converter_hv = (HV *)SvRV (converter_sv);
-
-#define STORE(key, sv) hv_store (converter_hv, key, strlen (key), sv, 0);
-  /* $converter->{'output_files'}
-        = Texinfo::Convert::Utils::output_files_initialize(); */
-  output_files_hv = newHV ();
-  STORE("output_files", newRV_noinc ((SV *) output_files_hv));
-
-  unclosed_files_hv = newHV ();
-  opened_files_hv = newHV ();
-  hv_store (output_files_hv, "unclosed_files", strlen ("unclosed_files"),
-            newRV_noinc ((SV *) unclosed_files_hv), 0);
-  hv_store (output_files_hv, "opened_files",
-            strlen ("opened_files"),
-            newRV_noinc ((SV *) opened_files_hv), 0);
-
-  expanded_formats_hv
-    = build_expanded_formats (converter->expanded_formats);
-  STORE("expanded_formats", newRV_noinc ((SV *) expanded_formats_hv));
-
-  translated_commands_hv
-    = build_translated_commands (&converter->translated_commands);
-  STORE("translated_commands", newRV_noinc ((SV *) translated_commands_hv));
-
-  deprecated_directories_hv
-    = build_deprecated_directories (&converter->deprecated_config_directories);
-  STORE("deprecated_config_directories",
-        newRV_noinc ((SV *) deprecated_directories_hv));
-
-  /* store converter_descriptor in perl converter */
-  /* NOTE unlikely IV overflow if PERL_QUAD_MAX < SIZE_MAX */
-  STORE("converter_descriptor", newSViv ((IV)converter->converter_descriptor));
-
-#undef STORE
 }
 
 

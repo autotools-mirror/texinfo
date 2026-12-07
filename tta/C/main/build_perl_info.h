@@ -92,23 +92,19 @@ int pass_output_units_list (const DOCUMENT *document, SV **output_units_sv,
 SV *build_output_units_list (const DOCUMENT *document,
                              size_t output_units_descriptor);
 
-SV *build_convert_text_options (struct TEXT_OPTIONS *text_options);
-
-void pass_document_sv_to_converter_sv (SV *converter_sv, SV *document_in);
-void pass_converter_text_options (const CONVERTER *converter,
-                                  SV *converter_sv);
-
 SV *html_build_direction_icons (const DIRECTION_ICON_LIST *direction_icons);
 void html_build_buttons_specification (CONVERTER *converter,
                                        BUTTON_SPECIFICATION_LIST *buttons);
 SV *build_sv_option (const OPTION *option, CONVERTER *converter);
 SV *build_sv_options_from_options_list (const OPTIONS_LIST *options_list);
 
+HV *build_deprecated_directories (
+           const DEPRECATED_DIRS_LIST *deprecated_directories);
+HV *build_translated_commands (
+                   const TRANSLATED_COMMAND_LIST *translated_commands);
+
 SV *build_sv_converter_info_from_converter_initialization_info (
                              const CONVERTER_INITIALIZATION_INFO *conf);
-
-void pass_generic_converter_to_converter_sv (SV *converter_sv,
-                                             const CONVERTER *converter);
 
 void build_output_files_information (SV *converter_sv,
                 const OUTPUT_FILES_INFORMATION *output_files_information);
