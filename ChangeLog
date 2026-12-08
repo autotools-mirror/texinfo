@@ -1,5 +1,9 @@
 2026-12-08  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/TODO: update
+
+2026-12-08  Patrice Dumas  <pertusus@free.fr>
+
 	remove extra elements
 
 	* tta/C/main/manipulate_tree.c (tree_remove_parents): remove code for
