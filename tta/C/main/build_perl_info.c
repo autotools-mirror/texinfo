@@ -265,7 +265,8 @@ void element_to_perl_hash (ELEMENT *e, int avoid_recursion);
    as the contents children are processed before the extra
    information where build_perl_array is called.
  */
-static AV *
+/* Unused */
+AV *
 build_perl_array (const ELEMENT_LIST *e_l, int avoid_recursion)
 {
   AV *av;
@@ -309,7 +310,7 @@ build_perl_array (const ELEMENT_LIST *e_l, int avoid_recursion)
 }
 
 static SV *
-build_perl_const_element_array (const CONST_ELEMENT_LIST *e_l, int avoid_recursion)
+build_perl_const_element_array (const CONST_ELEMENT_LIST *e_l)
 {
   SV *sv;
   AV *av;
@@ -331,8 +332,8 @@ build_perl_const_element_array (const CONST_ELEMENT_LIST *e_l, int avoid_recursi
             }
           else
             {
-              /* NOTE should not be possible, all the elements in
-                 extra_contents should be in-tree.  Checked in 2023.
+              /* NOTE should not be possible, all the elements should be
+                 in-tree.
                */
               static TEXT message;
               char *debug_str = print_element_debug (f, 1);
@@ -340,11 +341,8 @@ build_perl_const_element_array (const CONST_ELEMENT_LIST *e_l, int avoid_recursi
               text_printf (&message,
                 "BUG: build_perl_const_element_array oot %d: %s\n", i, debug_str);
               non_perl_free (debug_str);
-              fprintf (stderr, "%s", message.text);
+              fatal (message.text);
               non_perl_free (message.text);
-              /* Out-of-tree element */
-              /* WARNING: This is possibly recursive. */
-              element_to_perl_hash (f, avoid_recursion);
             }
         }
       av_store (av, (SSize_t) i, newSVsv ((SV *) e_l->list[i]->sv));
@@ -365,80 +363,6 @@ static U32 HSH_source_info = 0;
 static U32 HSH_file_name = 0;
 static U32 HSH_line_nr = 0;
 static U32 HSH_macro = 0;
-
-/* contents appears in other parts of the tree */
-static void
-build_perl_container (ELEMENT *e, int avoid_recursion)
-{
-  HV *element_hv;
-  AV *contents_av;
-
-  dTHX;
-
-  if (!e->sv)
-    {
-      element_hv = new_element_perl_data (e);
-    }
-  else
-    {
-      element_hv = (HV *) SvRV ((SV *) e->sv);
-      hv_clear (element_hv);
-    }
-
-  contents_av = build_perl_array (&e->e.c->contents, avoid_recursion);
-
-  hv_store (element_hv, "contents", strlen ("contents"),
-            newRV_noinc ((SV *) contents_av), HSH_contents);
-}
-
-static SV *
-build_perl_directions (const ELEMENT * const *e_l, int avoid_recursion)
-{
-  SV *sv;
-  HV *hv;
-  size_t d;
-
-  dTHX;
-
-  hv = newHV ();
-  sv = newRV_noinc ((SV *) hv);
-
-  for (d = 0; d < directions_length; d++)
-    {
-      if (e_l[d])
-        {
-          const char *key = direction_names[d];
-          const ELEMENT *e = e_l[d];
-          if (!e->sv)
-            {
-              /* recast to a non const element, as we need to modify it */
-              ELEMENT *f = (ELEMENT *)e;
-              if (type_data[e->type].flags & TF_text || e->e.c->parent)
-                {
-                  new_element_perl_data (f);
-                }
-              else
-                {
-                  /* NOTE This should not happen, all the elements are in-tree.
-                   */
-                  static TEXT message;
-                  char *debug_str = print_element_debug (e, 1);
-                  text_init (&message);
-                  text_printf (&message,
-                    "BUG: build_perl_directions oot %s: %s\n", key, debug_str);
-                  non_perl_free (debug_str);
-                  fprintf (stderr, "%s", message.text);
-                  non_perl_free (message.text);
-                  /* Out-of-tree element */
-                  /* WARNING: This is possibly recursive. */
-                  element_to_perl_hash (f, avoid_recursion);
-                }
-            }
-          hv_store (hv, key, strlen (key), newSVsv ((SV *) e->sv), 0);
-        }
-    }
-  return sv;
-}
 
 AV *
 build_integer_list (const INTEGER_LIST *integer_list)
@@ -481,7 +405,7 @@ build_extra_index_entry (const INDEX_ENTRY_LOCATION *entry_loc)
 /* The SV returned holds one reference in addition to the reference kept in C
    for object that have a reference kept in C */
 SV *
-build_key_pair_info (const KEY_PAIR *k, int avoid_recursion)
+build_key_pair_info (const KEY_PAIR *k)
 {
   enum ai_key_name key;
   enum extra_type k_type;
@@ -492,72 +416,6 @@ build_key_pair_info (const KEY_PAIR *k, int avoid_recursion)
   k_type = associated_info_table[key].type;
   switch (k_type)
     {
-    case extra_element:
-      {
-      /* For references to other parts of the tree, create the hash so
-         we can point to it. */
-      /* Note that this does not happen much, as the contents
-         are often processed before the extra information. */
-      const ELEMENT *f = k->k.const_element;
-      if (!f->sv)
-        {
-      /* need to cast to remove const to add the Perl object reference */
-          ELEMENT *e = (ELEMENT *)f;
-          new_element_perl_data (e);
-        }
-
-      return newSVsv ((SV *)f->sv);
-      break;
-      }
-    case extra_element_oot:
-      {
-      /*
-         Can be used for complex subtrees or special
-         out of tree elements, but must always be associated to only one
-         element and must not refer to the tree through contents.
-       */
-          /* f->sv should not already exist the first time the tree
-             is built, but can already exist if the tree is rebuilt
-      if (f->sv)
-        {
-          static TEXT message;
-          char *debug_str = print_element_debug (e, 1);
-          text_init (&message);
-          text_printf (&message,
-                "element_to_perl_hash oot %s double in %s %p\n",
-                       key, debug_str, f->sv);
-          non_perl_free (debug_str);
-          fatal (message.text);
-          fprintf (stderr, message.text);
-        }
-           */
-      ELEMENT *f = k->k.element;
-      if (!f->sv || !avoid_recursion)
-        element_to_perl_hash (f, avoid_recursion);
-
-      return newSVsv ((SV *)f->sv);
-      break;
-      }
-    case extra_container:
-      {
-      ELEMENT *f = k->k.element;
-      build_perl_container (f, avoid_recursion);
-
-      return newSVsv ((SV *)f->sv);
-      break;
-      }
-    case extra_contents:
-      {
-      const CONST_ELEMENT_LIST *l = k->k.const_list;
-      if (l && l->number)
-        return build_perl_const_element_array (l, avoid_recursion);
-      break;
-      }
-    case extra_directions:
-      {
-      return build_perl_directions (k->k.directions, avoid_recursion);
-      break;
-      }
     case extra_string:
       { /* A simple string. */
       return newSVpv_utf8 (k->k.string, 0);
@@ -593,8 +451,7 @@ build_key_pair_info (const KEY_PAIR *k, int avoid_recursion)
 }
 
 static int
-build_associated_info (HV *extra, const ASSOCIATED_INFO *a,
-                       int avoid_recursion)
+build_associated_info (HV *extra, const ASSOCIATED_INFO *a)
 {
   int nr_info = 0;
 
@@ -619,7 +476,7 @@ build_associated_info (HV *extra, const ASSOCIATED_INFO *a,
 
           nr_info++;
 
-          sv = build_key_pair_info (k, avoid_recursion);
+          sv = build_key_pair_info (k);
            /*
           if (sv && SvROK((SV*) sv))
             fprintf (stderr, "EXTRA %s %p %d\n", key_name, (HV *)SvRV ((SV *) sv), SvREFCNT ((SV *) (HV *)SvRV ((SV *) sv)));
@@ -633,7 +490,7 @@ build_associated_info (HV *extra, const ASSOCIATED_INFO *a,
 
 static void
 store_extra_additional_info (const ELEMENT *e, const ASSOCIATED_INFO *a,
-                             int avoid_recursion, HV **extra_hv)
+                             HV **extra_hv)
 {
   HV *hv;
   int nr_info;
@@ -645,7 +502,7 @@ store_extra_additional_info (const ELEMENT *e, const ASSOCIATED_INFO *a,
   else
     hv = *extra_hv;
 
-  nr_info = build_associated_info (hv, a, avoid_recursion);
+  nr_info = build_associated_info (hv, a);
 
   if (*extra_hv == 0)
     {
@@ -977,7 +834,7 @@ element_to_perl_hash (ELEMENT *e, int avoid_recursion)
     }
 
   store_extra_additional_info (e, &e->e.c->extra_info,
-                               avoid_recursion, &extra_hv);
+                               &extra_hv);
 
   if (e->e.c->associated_unit)
     {
@@ -1102,6 +959,52 @@ build_lang_info (const DOCUMENT_LANG_INFO *lang_info)
                     strlen (#keyname), sv, 0); \
         }
 
+static SV *
+build_perl_directions (const ELEMENT * const *e_l)
+{
+  SV *sv;
+  HV *hv;
+  size_t d;
+
+  dTHX;
+
+  hv = newHV ();
+  sv = newRV_noinc ((SV *) hv);
+
+  for (d = 0; d < directions_length; d++)
+    {
+      if (e_l[d])
+        {
+          const char *key = direction_names[d];
+          const ELEMENT *e = e_l[d];
+          if (!e->sv)
+            {
+              /* recast to a non const element, as we need to modify it */
+              ELEMENT *f = (ELEMENT *)e;
+              if (type_data[e->type].flags & TF_text || e->e.c->parent)
+                {
+                  new_element_perl_data (f);
+               }
+              else
+                {
+                  /* NOTE This should not happen, all the elements are in-tree.
+                   */
+                  static TEXT message;
+                  char *debug_str = print_element_debug (e, 1);
+                  text_init (&message);
+                  text_printf (&message,
+                    "BUG: build_perl_directions oot %s: %s\n", key, debug_str);
+                  non_perl_free (debug_str);
+                  fatal (message.text);
+                  non_perl_free (message.text);
+                }
+            }
+          hv_store (hv, key, strlen (key), newSVsv ((SV *) e->sv), 0);
+        }
+    }
+  return sv;
+}
+
 static void
 build_node_relations (NODE_RELATIONS *relations)
 {
@@ -1124,24 +1027,24 @@ build_node_relations (NODE_RELATIONS *relations)
   STORE_RELS_INFO_SECTION_RELATIONS(node_preceding_part)
   if (relations->menus)
     {
-      sv = build_perl_const_element_array (relations->menus, 0);
+      sv = build_perl_const_element_array (relations->menus);
       hv_store (relations_hv, "menus", strlen ("menus"), sv, 0);
     }
   if (relations->node_descriptions)
     {
-      sv = build_perl_const_element_array (relations->node_descriptions, 0);
+      sv = build_perl_const_element_array (relations->node_descriptions);
       hv_store (relations_hv, "node_descriptions",
                 strlen ("node_descriptions"), sv, 0);
     }
   if (relations->node_long_descriptions)
     {
-      sv = build_perl_const_element_array (relations->node_long_descriptions, 0);
+      sv = build_perl_const_element_array (relations->node_long_descriptions);
       hv_store (relations_hv, "node_long_descriptions",
                 strlen ("node_long_descriptions"), sv, 0);
     }
   if (relations->node_directions)
     {
-      sv = build_perl_directions (relations->node_directions, 0);
+      sv = build_perl_directions (relations->node_directions);
       hv_store (relations_hv, "node_directions",
                 strlen ("node_directions"), sv, 0);
     }

@@ -46,7 +46,7 @@ SV *build_extra_index_entry (const INDEX_ENTRY_LOCATION *entry_loc);
 
 void pass_source_info_hash (const SOURCE_INFO *source_info, HV *hv);
 
-SV *build_key_pair_info (const KEY_PAIR *k, int avoid_recursion);
+SV *build_key_pair_info (const KEY_PAIR *k);
 
 void pass_errors (const ERROR_MESSAGE_LIST *error_list, AV *av);
 SV *pass_errors_to_hv (const ERROR_MESSAGE_LIST *error_messages,

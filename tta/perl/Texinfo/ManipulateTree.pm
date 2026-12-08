@@ -657,9 +657,8 @@ sub modify_tree($$;$) {
 
   #print STDERR "modify_tree tree: $tree\n";
 
-  if (!defined($tree)
-      or ref($tree) ne 'Texinfo::TreeElement') {
-    cluck "tree ".(!defined($tree) ? 'UNDEF' : "not a hash: $tree");
+  if (!defined($tree) or ref($tree) ne 'Texinfo::TreeElement') {
+    confess("modify_tree: ".(!defined($tree) ? 'UNDEF' : "not a hash: $tree"));
     return undef;
   }
 
@@ -827,7 +826,7 @@ sub protect_first_parenthesis($) {
 
   confess("BUG: protect_first_parenthesis element undef")
     if (!defined($element));
-  confess("BUG: protect_first_parenthesis not a hash")
+  confess("BUG: protect_first_parenthesis not an element")
     if (ref($element) ne 'Texinfo::TreeElement');
   #print STDERR "protect_first_parenthesis: $element->{'contents'}\n";
 

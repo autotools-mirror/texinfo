@@ -544,16 +544,6 @@ sub _convert($$$;$) {
     }
     if ($category == $Texinfo::TXI_READ_EMPTY
         or $category == $Texinfo::TXI_READ_ELEMENT_END) {
-      if ($type eq 'line_arg' or $type eq 'block_line_arg') {
-        my $comment_e = Texinfo::element_attribute_element($element,
-                                           'comment_at_end');
-        if ($comment_e) {
-          my $comment;
-          ($result, $current_smark)
-             = _convert($comment_e, $document, $inputs, $current_smark);
-        }
-      }
-
       if (!defined($current_smark)) {
         if ($type eq 'bracketed_arg') {
           $$result .= '}';

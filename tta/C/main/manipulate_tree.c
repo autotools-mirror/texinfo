@@ -217,23 +217,6 @@ tree_remove_parents (ELEMENT *element)
       for (i = 0; i < element->e.c->contents.number; i++)
         tree_remove_parents (element->e.c->contents.list[i]);
     }
-
-  for (i = 0; i < element->e.c->extra_info.info_number; i++)
-    {
-      const KEY_PAIR *k_ref = &element->e.c->extra_info.info[i];
-      enum extra_type k_type = associated_info_table[k_ref->key].type;
-
-      switch (k_type)
-        {
-        case extra_element_oot:
-          {
-            tree_remove_parents (k_ref->k.element);
-            break;
-          }
-        default:
-          break;
-        }
-    }
 }
 
 

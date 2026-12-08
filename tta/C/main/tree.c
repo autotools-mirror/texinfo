@@ -161,19 +161,6 @@ destroy_key_pair_value (KEY_PAIR *k_pair)
     case extra_string:
       free (k_pair->k.string);
       break;
-    case extra_element_oot:
-      destroy_element_and_children (k_pair->k.element);
-      break;
-    case extra_contents:
-      destroy_const_element_list (k_pair->k.const_list);
-      break;
-    case extra_directions:
-      free (k_pair->k.directions);
-      break;
-    case extra_container:
-      if (k_pair->k.element)
-        destroy_element (k_pair->k.element);
-      break;
     case extra_string_list:
       destroy_string_list (k_pair->k.string_list);
       break;

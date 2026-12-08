@@ -19,13 +19,6 @@
 
 #include "tree_types.h"
 
-void add_extra_element (ELEMENT *e, enum ai_key_name key, const ELEMENT *value);
-void add_extra_element_oot (ELEMENT *e, enum ai_key_name key, ELEMENT *value);
-CONST_ELEMENT_LIST *add_extra_contents (ELEMENT *e, enum ai_key_name key,
-                                        int no_lookup);
-void add_extra_container (ELEMENT *e, enum ai_key_name key, ELEMENT *value);
-const ELEMENT **add_extra_directions (ELEMENT *e,
-                                                enum ai_key_name key);
 void add_extra_string_list (ELEMENT *e, enum ai_key_name key, STRING_LIST *value);
 void add_extra_integer_list (ELEMENT *e, enum ai_key_name key,
                              INTEGER_LIST *value);
@@ -35,18 +28,12 @@ void add_extra_string (ELEMENT *e, enum ai_key_name key, char *value);
 void add_extra_string_dup (ELEMENT *e, enum ai_key_name key, const char *value);
 void add_extra_integer (ELEMENT *e, enum ai_key_name key, int value);
 KEY_PAIR *lookup_extra (const ELEMENT *e, enum ai_key_name key);
-const ELEMENT *lookup_extra_element (const ELEMENT *e, enum ai_key_name key);
-ELEMENT *lookup_extra_element_oot (const ELEMENT *e, enum ai_key_name key);
-ELEMENT *lookup_extra_container (const ELEMENT *e, enum ai_key_name key);
-CONST_ELEMENT_LIST * lookup_extra_contents (const ELEMENT *e, enum ai_key_name key);
 const STRING_LIST *lookup_extra_string_list (const ELEMENT *e,
                                            enum ai_key_name key);
 const INTEGER_LIST *lookup_extra_integer_list (const ELEMENT *e,
                                              enum ai_key_name key);
 const INDEX_ENTRY_LOCATION *lookup_extra_index_entry (const ELEMENT *e,
                                                       enum ai_key_name key);
-const ELEMENT **lookup_extra_directions (const ELEMENT *e,
-                                             enum ai_key_name key);
 int lookup_extra_integer (const ELEMENT *e, enum ai_key_name key, int *ret);
 char *lookup_extra_string (const ELEMENT *e, enum ai_key_name key);
 

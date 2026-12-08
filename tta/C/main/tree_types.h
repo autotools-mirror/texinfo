@@ -42,11 +42,6 @@ enum extra_type {
  /* used to compare to 0 for found key */
    extra_none,
  /* CONTAINER ASSOCIATED_INFO and lookup_* functions */
-   extra_element,        /* no such type currently */
-   extra_element_oot,    /* no such type currently */
-   extra_contents,       /* no such type currently */
-   extra_container,      /* no such type currently */
-   extra_directions,     /* no such type currently */
    extra_string,
    extra_string_list,
    /* index name and position in index */
@@ -176,15 +171,6 @@ def_list_type(INTEGER_LIST, int);
 typedef struct KEY_PAIR {
     enum ai_key_name key;
     union {
-      /* for extra_element_oot and extra_container */
-      struct ELEMENT *element;
-      /* for extra_element */
-      const struct ELEMENT *const_element;
-    /*
-      ELEMENT_LIST *list;
-     */
-      /* for extra_contents */
-      CONST_ELEMENT_LIST *const_list;
       char *string;
       int integer;
       INDEX_ENTRY_LOCATION *index_entry;
@@ -192,7 +178,6 @@ typedef struct KEY_PAIR {
       STRING_LIST *string_list;
       /* for extra_integer_list */
       INTEGER_LIST *integer_list;
-      const struct ELEMENT **directions;
     } k;
 } KEY_PAIR;
 

@@ -725,9 +725,6 @@ int txi_ext_element_attribute_integer (const ELEMENT *element,
 %rename(element_attribute_string) txi_ext_element_attribute_string;
 const char *txi_ext_element_attribute_string (const ELEMENT *element,
                                               const char *attribute);
-%rename(element_attribute_element) txi_ext_element_attribute_element;
-const ELEMENT *txi_ext_element_attribute_element (const ELEMENT *element,
-                                            const char *attribute);
 %rename(element_attribute_string_list) txi_ext_element_attribute_string_list;
 const STRING_LIST *txi_ext_element_attribute_string_list (
                                        const ELEMENT *element,
@@ -815,10 +812,6 @@ int txi_ext_set_element_attribute_integer (ELEMENT *element,
 int txi_ext_set_element_attribute_string (ELEMENT *element,
                                           const char *attribute,
                                           const char *value);
-%rename(set_element_attribute_element) txi_ext_set_element_attribute_element;
-int txi_ext_set_element_attribute_element (ELEMENT *element,
-                                           const char *attribute,
-                                           ELEMENT *value);
 %rename(set_element_attribute_integer_list) txi_ext_set_element_attribute_integer_list;
 int txi_ext_set_element_attribute_integer_list (ELEMENT *element,
                                                 const char *attribute,

@@ -1,5 +1,37 @@
 2026-12-08  Patrice Dumas  <pertusus@free.fr>
 
+	remove extra elements
+
+	* tta/C/main/manipulate_tree.c (tree_remove_parents): remove code for
+	element_oot.
+
+	* tta/C/main/tree.c (destroy_key_pair_value),
+	tta/C/main/build_perl_info.c (build_key_pair_info): remove code
+	related to elements and containers, as there are none in the tree.
+	Remove build_perl_container.
+
+	* tta/C/main/extra.c, tta/C/main/tree_types.h (enum extra_type)
+	(KEY_PAIR): remove add_extra_element, add_extra_element_oot,
+	add_extra_container, add_extra_contents, add_extra_directions,
+	lookup_extra_element, lookup_extra_element_oot,
+	lookup_extra_container, lookup_extra_contents,
+	lookup_extra_directions, enum extra_type and fields in KEY_PAIR
+	related to to elements.
+
+	* tta/C/main/build_perl_info.c (build_perl_const_element_array)
+	(build_key_pair_info): call fatal if element has not been seen
+	already.  remove avoid_recursion argument.  Update callers.
+
+	* tta/C/api_for_swig/swig_interface.c, tta/swig/texinfo.i: remove
+	txi_ext_element_attribute_element,
+	txi_ext_set_element_attribute_element, element_attribute_element and
+	set_element_attribute_element.
+
+	* tta/swig/perl/parse_refold.pl (_convert): remove call to
+	Texinfo::element_attribute_element.
+
+2026-12-08  Patrice Dumas  <pertusus@free.fr>
+
 	remove reference to copied element in tree copy
 
 	* tta/C/main/manipulate_tree.c (copy_associated_info),

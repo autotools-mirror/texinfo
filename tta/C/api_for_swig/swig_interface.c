@@ -404,34 +404,6 @@ txi_ext_element_attribute_string (const ELEMENT *element,
   return 0;
 }
 
-ELEMENT *
-txi_ext_element_attribute_element (const ELEMENT *element,
-                                   const char *attribute)
-{
-  enum ai_key_name key = find_associated_info_key (attribute);
-
-  if (key)
-    {
-      enum extra_type k_type = associated_info_table[key].type;
-
-      switch (k_type)
-        {
-        case extra_element_oot:
-        case extra_container:
-          {
-          const KEY_PAIR *k = lookup_extra (element, key);
-          if (k)
-            return k->k.element;
-          break;
-          }
-        default:
-          break;
-        }
-    }
-
-  return 0;
-}
-
 const STRING_LIST *
 txi_ext_element_attribute_string_list (const ELEMENT *element,
                                        const char *attribute)
@@ -873,38 +845,6 @@ txi_ext_set_element_attribute_string (ELEMENT *element, const char *attribute,
       case extra_string:
           {
           add_extra_string_dup (element, key, value);
-          return 1;
-          break;
-          }
-        default:
-          break;
-        }
-    }
-
-  return 0;
-}
-
-int
-txi_ext_set_element_attribute_element (ELEMENT *element, const char *attribute,
-                                       ELEMENT *value)
-{
-  enum ai_key_name key = find_associated_info_key (attribute);
-
-  if (key)
-    {
-      enum extra_type k_type = associated_info_table[key].type;
-
-      switch (k_type)
-        {
-        case extra_element_oot:
-          {
-          add_extra_element_oot (element, key, value);
-          return 1;
-          break;
-          }
-        case extra_container:
-          {
-          add_extra_container (element, key, value);
           return 1;
           break;
           }

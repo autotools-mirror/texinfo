@@ -76,124 +76,6 @@ check_key_type_or_abort (enum ai_key_name key, enum extra_type type,
     return 1;
 }
 
-/* Add an extra key that is a reference to another element (for example,
-   'associated_section' on a node command element. */
-/* The extra element is marked as const because, as a general rule, an
-   extra element should not be modified when accessed through
-   lookup_extra_element as it refers to another part of the tree.
-   In addition, tree elements should not be modified in converters.
-   Having the element registered here as const and lookup_extra_element
-   return const helps guarding against errors.
-
-   However, during the structuring/tree transformation phase, an element
-   obtained through lookup_extra_element could need to be modified (addition
-   of menus, for example).  The element could also be modified when a
-   reference to Perl is needed when building to Perl.  When the tree is
-   copied, the source tree elements are temporarily modified.  For those
-   cases, a cast should be (and is) used to remove the const.
- */
-void
-add_extra_element (ELEMENT *e, enum ai_key_name key, const ELEMENT *value)
-{
-  if (check_key_type_or_abort (key, extra_element, "add_extra_element"))
-    {
-      KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
-      k->k.const_element = value;
-    }
-}
-
-/* Add an extra key that is a reference to another element that is
-   out-of-tree, i.e., not referenced anywhere in the tree.
-*/
-void
-add_extra_element_oot (ELEMENT *e, enum ai_key_name key, ELEMENT *value)
-{
-  if (check_key_type_or_abort (key, extra_element_oot,
-                               "add_extra_element_oot"))
-    {
-      KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
-      k->k.element = value;
-    }
-}
-
-/* Add an extra key that is a reference to elements elsewhere in the tree,
-   in general in the contents array of another element (for example,
-   'node_content' on a node direction element contents).
-   Similar to extra_contents, but passed to Perl as an element with
-   contents.
- */
-void
-add_extra_container (ELEMENT *e, enum ai_key_name key, ELEMENT *value)
-{
-  if (check_key_type_or_abort (key, extra_container, "add_extra_container"))
-    {
-      KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
-      k->k.element = value;
-    }
-}
-
-/* Add an extra key that is a reference to an array of other
-   elements (for example, 'section_children').
-   Check if it already exists, unless NO_LOOKUP is set
-   if the caller knows that the array has not been set
-   already.
-
-   A list of const elements is used as the extra contents
-   contain elements from elsewhere in the tree.  See the comment
-   before add_extra_element for more on that subject and on casting
-   the elements from the list to remove const if needed.
-*/
-CONST_ELEMENT_LIST *
-add_extra_contents (ELEMENT *e, enum ai_key_name key, int no_lookup)
-{
-  if (check_key_type_or_abort (key, extra_contents, "add_extra_contents"))
-    {
-      CONST_ELEMENT_LIST *n_list;
-      if (!no_lookup)
-        {
-          CONST_ELEMENT_LIST *e_list = lookup_extra_contents (e, key);
-          if (e_list)
-            return e_list;
-        }
-
-      n_list = new_const_element_list ();
-      KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
-      k->k.const_list = n_list;
-      return n_list;
-    }
-
-  return 0;
-}
-
-/* Holds 3 elements corresponding to directions in enum directions.
-
-  The elements are set const because directions are set after the tree is
-  done and, as a rule, the elements should not be modified when accessed
-  from directions.  When the element need to be modified, the const is removed
-  with a cast.  This happens when associating to a reference on a Perl
-  object when building the Perl tree, and when copying the tree, as the
-  element is temporarily modified in that case.
-*/
-const ELEMENT **
-add_extra_directions (ELEMENT *e, enum ai_key_name key)
-{
-  if (check_key_type_or_abort (key, extra_directions, "add_extra_directions"))
-    {
-      const ELEMENT **e_list = lookup_extra_directions (e, key);
-      if (e_list)
-        return e_list;
-      else
-        {
-          const ELEMENT **n_list = new_directions ();
-          KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
-          k->k.directions = n_list;
-          return n_list;
-        }
-    }
-
-  return 0;
-}
-
 void
 add_extra_string_list (ELEMENT *e, enum ai_key_name key, STRING_LIST *value)
 {
@@ -279,43 +161,6 @@ lookup_extra (const ELEMENT *e, enum ai_key_name key)
   return lookup_associated_info (&e->e.c->extra_info, key);
 }
 
-const ELEMENT *
-lookup_extra_element (const ELEMENT *e, enum ai_key_name key)
-{
-  if (check_key_type_or_abort (key, extra_element, "lookup_extra_element"))
-    {
-      const KEY_PAIR *k = lookup_extra (e, key);
-      if (k)
-        return k->k.element;
-    }
-  return 0;
-}
-
-ELEMENT *
-lookup_extra_element_oot (const ELEMENT *e, enum ai_key_name key)
-{
-  if (check_key_type_or_abort (key, extra_element_oot,
-                               "lookup_extra_element_oot"))
-    {
-      const KEY_PAIR *k = lookup_extra (e, key);
-      if (k)
-        return k->k.element;
-    }
-  return 0;
-}
-
-ELEMENT *
-lookup_extra_container (const ELEMENT *e, enum ai_key_name key)
-{
-  if (check_key_type_or_abort (key, extra_container, "lookup_extra_container"))
-    {
-      const KEY_PAIR *k = lookup_extra (e, key);
-      if (k)
-        return k->k.element;
-    }
-  return 0;
-}
-
 char *
 lookup_extra_string (const ELEMENT *e, enum ai_key_name key)
 {
@@ -346,32 +191,6 @@ lookup_extra_integer (const ELEMENT *e, enum ai_key_name key, int *ret)
   else
     *ret = -2;
 
-  return 0;
-}
-
-CONST_ELEMENT_LIST *
-lookup_extra_contents (const ELEMENT *e, enum ai_key_name key)
-{
-  if (check_key_type_or_abort (key, extra_contents, "lookup_extra_contents"))
-    {
-      const KEY_PAIR *k = lookup_extra (e, key);
-      if (k)
-        return k->k.const_list;
-    }
-
-  return 0;
-}
-
-const ELEMENT **
-lookup_extra_directions (const ELEMENT *e, enum ai_key_name key)
-{
-  if (check_key_type_or_abort (key, extra_directions,
-                               "lookup_extra_directions"))
-    {
-      const KEY_PAIR *k = lookup_extra (e, key);
-      if (k)
-        return k->k.directions;
-    }
   return 0;
 }
 
