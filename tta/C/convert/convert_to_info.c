@@ -995,7 +995,7 @@ info_format_footnotes (CONVERTER *self, const OUTPUT_UNIT *output_unit)
           footnotes_node = new_command_element (CM_node);
           ELEMENT *footnote_arguments_line
             = new_element (ET_arguments_line);
-          ELEMENT *label_element_copy = copy_contents (label_element, 0,
+          ELEMENT *label_element_copy = copy_contents (label_element,
                                                        ET_generic_container);
           char *footnote_node_id;
           NODE_RELATIONS footnotes_node_relations = { 0 };
@@ -1043,7 +1043,7 @@ info_format_footnotes (CONVERTER *self, const OUTPUT_UNIT *output_unit)
 
               ELEMENT *footnote_anchor_arg = new_element (ET_brace_arg);
               ELEMENT *footnote_anchor = new_command_element (CM_anchor);
-              ELEMENT *label_element_copy = copy_contents (label_element, 0,
+              ELEMENT *label_element_copy = copy_contents (label_element,
                                                        ET_generic_container);
               ELEMENT *footnote_anchor_postfix_e
                 = new_text_element (ET_normal_text);

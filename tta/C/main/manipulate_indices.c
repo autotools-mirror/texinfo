@@ -229,7 +229,7 @@ get_index_content_info_element (const ELEMENT *element,
   if (!def_cmdname)
     {
       ELEMENT *element_copy
-        = copy_element_tree (element->e.c->contents.list[0], 0);
+        = copy_element_tree (element->e.c->contents.list[0]);
       return element_copy;
     }
 
@@ -255,7 +255,7 @@ get_index_content_info_element (const ELEMENT *element,
     {
       enum command_id def_command
         = lookup_builtin_command (def_cmdname);
-      ELEMENT *name_copy = copy_element_tree (name, 0);
+      ELEMENT *name_copy = copy_element_tree (name);
       remove_def_types (name_copy);
       if (!(command_data[def_command].flags & CF_def_class_method)
           && !(command_data[def_command].flags
@@ -265,7 +265,7 @@ get_index_content_info_element (const ELEMENT *element,
         }
       else
         {
-          ELEMENT *class_copy = copy_element_tree (class, 0);
+          ELEMENT *class_copy = copy_element_tree (class);
           remove_def_types (class_copy);
 
           if (prefer_reference_element)

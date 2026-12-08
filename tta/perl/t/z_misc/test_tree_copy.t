@@ -5,12 +5,10 @@ use Texinfo::ModulePath (undef, undef, undef, 'updirs' => 3);
 
 use Test::More;
 
-BEGIN { plan tests => 7; }
+BEGIN { plan tests => 6; }
 
 #use Data::Dumper;
 use File::Spec;
-
-use Texinfo::TreeElement;
 
 use Texinfo::Parser;
 use Texinfo::Convert::Texinfo;
@@ -34,45 +32,6 @@ my $debug = 0;
 #my $debug = 1;
 
 ok(1, 'modules loading');
-
-# a tree with a reference seen after one within the extra tree.
-# Not sure that it exists in real trees, so check it here
-# NOTE does not test the XS code.  This is not a real issue, as right now
-# extra information pointing to elements elsewhere in the tree does not
-# happen.
-my $tref = Texinfo::TreeElement::new({'type' => 'document_root',
-            'contents' => [Texinfo::TreeElement::new({'text' => 'x',
-                                                       'type' => 'normal_text'}),
-                           Texinfo::TreeElement::new({'type' => 'paragraph',
-                            'extra' => {'thing' =>
-                              Texinfo::TreeElement::new({'type' => 'container',
-                               'contents' => [Texinfo::TreeElement::new({'type' => 'e1',
-                                              'extra' => {}})
-                                             ]
-                              })
-                             }
-                            }),
-                            Texinfo::TreeElement::new({'text' => "\n",
-                                                       'type' => 'normal_text'}),
-                           ]
-            });
-
-$tref->{'contents'}->[1]->{'extra'}->{'thing'}->{'contents'}->[0]->{'extra'}->{'ref'}
-  = $tref->{'contents'}->[0];
-
-my $tref_texi = Texinfo::Convert::Texinfo::convert_to_texinfo($tref);
-
-my $tadded_root_elements = [];
-my $tref_copy
-  = Texinfo::ManipulateTree::copy_element_tree($tref, $tadded_root_elements);
-
-my $tref_copy_texi = Texinfo::Convert::Texinfo::convert_to_texinfo($tref_copy);
-
-# Does not test much as the reference in extra does not appear in the
-# output.  Not a big deal, what is important it so see if there are error
-# messages.
-
-is($tref_texi, $tref_copy_texi, 'ref within extra tree');
 
 my $text = '@setfilename some@@file.ext
 

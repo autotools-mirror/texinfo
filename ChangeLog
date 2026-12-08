@@ -1,3 +1,28 @@
+2026-12-08  Patrice Dumas  <pertusus@free.fr>
+
+	remove reference to copied element in tree copy
+
+	* tta/C/main/manipulate_tree.c (copy_associated_info),
+	tta/perl/Texinfo/ManipulateTree.pm (_copy_tree): remove code related
+	to elements and containers, as there are none in the tree.
+
+	* tta/C/main/manipulate_tree.c (copy_tree_internal),
+	tta/C/main/tree_types.h (ELEMENT), tta/perl/Texinfo/ManipulateTree.pm
+	(_copy_tree): do not keep a reference to the copied element, it is not
+	useful anymore.  Remove remove_element_copy_info and
+	remove_associated_copy_info.  Remove EF_copy and elt_copy ELEMENT
+	field.
+
+	* tta/C/main/manipulate_tree.c (copy_associated_info)
+	(copy_element_tree), tta/perl/Texinfo/ManipulateTree.pm (_copy_tree)
+	(copy_element_tree): remove other_trees argument.  Update callers.
+
+	* tta/C/main/manipulate_tree.c: remove copy_tree_root.  Keep it in
+	Perl to be used as an XS interface.
+
+	* tta/perl/t/z_misc/test_tree_copy.t: remove test with element in
+	extra.
+
 2026-12-07  Patrice Dumas  <pertusus@free.fr>
 
 	remove extra element number setting for prints

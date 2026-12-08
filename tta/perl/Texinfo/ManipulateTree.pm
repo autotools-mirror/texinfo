@@ -109,49 +109,11 @@ if (Texinfo::XSLoader::XS_modules_enabled()
 
 # copy a Texinfo tree.
 
-# The design was setup when there could be reference to other elements
-# of the tree.  This is not the case anymore, it could be possible to
-# do one pass only.
-
-# To do the copy, we do two pass.  First with _copy_tree, the tree is
-# copied and a reference to the copy is put in all the elements,
-# taking care that each element is processed once only.
-# Then, remove_element_copy_info goes through the tree again and remove
-# the references to the copies.
-
-# the *_directions extra items are not elements, they contain
-# up, next and prev that point to elements.
-# it could also have been possible to determine that it is
-# an extra_directions if the keys are only up, next and prev
-# NOTE these are not in tree but in relations information.  The code is kept
-# nevertheless in case some directions are put back in extra in the tree.
-my %extra_directions;
-foreach my $type ('node', 'section', 'toplevel') {
-  $extra_directions{$type.'_directions'} = 1;
-}
-
-# $OTHER_TREES sould be used to put subtree roots, for instance to make sure
-# that all the references are within one tree.  For now, if undef, the extra
-# references to elements are not followed, except for elements that are not
-# in other parts of the tree.
-sub _copy_tree($;$);
-sub _copy_tree($;$) {
-  my ($current, $other_trees) = @_;
-
-  # Previously could have been either a duplicate
-  # in a tree (although this was rare/avoided) or an
-  # element referred to in extra/info, either directly or
-  # (probably rare) in the extra element tree that had already
-  # been seen in the tree
-  if (exists($current->{'_copy'})) {
-    #print STDERR "RCT $current ".debug_print_element($current)
-    # .": $current->{'_counter'}\n";
-    return $current->{'_copy'};
-  }
+sub _copy_tree($);
+sub _copy_tree($) {
+  my $current = shift;
 
   my $new = Texinfo::TreeElement::new({'type' => $current->{'type'}});
-
-  $current->{'_copy'} = $new;
 
   if (exists($current->{'text'})) {
     $new->{'text'} = $current->{'text'};
@@ -182,7 +144,7 @@ sub _copy_tree($;$) {
     }
     $new->{'contents'} = [];
     foreach my $child (@{$current->{'contents'}}) {
-      my $added = _copy_tree($child, $other_trees);
+      my $added = _copy_tree($child);
       if (exists($child->{'parent'})) {
         $added->{'parent'} = $new;
         weaken($added->{'parent'});
@@ -199,50 +161,12 @@ sub _copy_tree($;$) {
       if (ref($value) eq '') {
         $new->{$info_type}->{$key} = $value;
       } elsif (ref($value) eq 'ARRAY') {
-        # formerly menus, now in node relations
-        if (ref($value->[0]) eq 'Texinfo::TreeElement') {
-          #print STDERR "II ARRAY $key $value\n";
-          if ($other_trees) {
-            $new->{$info_type}->{$key} = [];
-            foreach my $target (@{$value}) {
-              push @{$new->{$info_type}->{$key}},
-                   _copy_tree($target, $other_trees);
-            }
-          }
-        } elsif (ref($value->[0]) eq '') {
+        if (ref($value->[0]) eq '') {
         # misc_args index_entry node_content node_manual
           $new->{$info_type}->{$key} = [@$value];
         } else {
           print STDERR "Unexpected array $info_type [$command_or_type]{$key}: "
                                                      .ref($value->[0])."\n";
-        }
-      } elsif (ref($value) eq 'Texinfo::TreeElement') {
-        # currently no key associated to a hash reference
-        #print STDERR "II HASH $key $value\n";
-        if (not $other_trees
-            and ($info_type eq 'extra'
-                 # elements that point locally of the tree,
-                 # for instance that would point to the associated element
-                 # or to element only in extra, not in the document tree
-                 #and $key ne 'key_pointing_locally'
-           )) {
-          next;
-        }
-        if ($extra_directions{$key}) {
-          $new->{$info_type}->{$key} = {};
-          foreach my $direction (sort(keys(%$value))) {
-            my $target = $value->{$direction};
-            $new->{$info_type}->{$key}->{$direction}
-              = _copy_tree($target, $other_trees);
-          }
-        } else {
-          if (not exists($value->{'cmdname'}) and not exists($value->{'type'})
-              and not exists($value->{'text'}) and not exists($value->{'extra'})
-              and not exists($value->{'contents'})
-              and scalar(keys(%$value))) {
-            print STDERR "HASH NOT ELEMENT $info_type [$command_or_type]{$key}\n";
-          }
-          $new->{$info_type}->{$key} = _copy_tree($value, $other_trees);
         }
       } else {
         print STDERR "Unexpected $info_type [$command_or_type]{$key}: "
@@ -253,106 +177,14 @@ sub _copy_tree($;$) {
   return $new;
 }
 
-sub _remove_element_copy_info($;$$);
-sub _remove_element_copy_info($;$$) {
-  my ($current, $level, $added_root_elements) = @_;
-
-  my $command_or_type = '';
-  if (exists($current->{'cmdname'})) {
-    $command_or_type = '@'.$current->{'cmdname'};
-  } else {
-    $command_or_type = $current->{'type'};
-  }
-
-  $level = 0 if (!defined($level));
-
-  if (!exists($current->{'_copy'})) {
-    #print STDERR "DONE $current ".debug_print_element($current)."\n";
-    return;
-  }
-
-  if (!exists($current->{'text'})
-      and !exists($current->{'_copy'}->{'parent'})) {
-    if ($added_root_elements) {
-      push @$added_root_elements, $current->{'_copy'};
-    }
-  }
-
-  delete $current->{'_copy'};
-
-  $level++;
-  #print STDERR (' ' x $level)
-  #   .Texinfo::Common::debug_print_element($current).": $current\n";
-
-  if (exists($current->{'contents'})) {
-    my $index = 0;
-    foreach my $child (@{$current->{'contents'}}) {
-      _remove_element_copy_info($child, $level, $added_root_elements);
-      $index++;
-    }
-  }
-
-  foreach my $info_type ('extra') {
-    next if (!exists($current->{$info_type}));
-    foreach my $key (sort(keys(%{$current->{$info_type}}))) {
-      my $value = $current->{$info_type}->{$key};
-      #print STDERR (' ' x $level) . "K $info_type $key |$value\n";
-      if (ref($value) eq 'ARRAY') {
-        if (ref($value->[0]) eq 'Texinfo::TreeElement') {
-        #print STDERR (' ' x $level) .
-        #           "Array $command_or_type $info_type -> $key\n";
-          # formerly menus now in node relations
-          for (my $index = 0; $index < scalar(@{$value}); $index++) {
-            #my $context = "$info_type [$command_or_type]{$key} [$index]";
-            _remove_element_copy_info($value->[$index], $level,
-                                      $added_root_elements);
-          }
-        }
-      } elsif (ref($value) eq 'Texinfo::TreeElement') {
-        #print STDERR (' ' x $level)
-        #         . "Hash $command_or_type $info_type -> $key\n";
-        if ($extra_directions{$key}) {
-          foreach my $direction (sort(keys(%$value))) {
-            #my $context = "$info_type [$command_or_type]{$key} {$direction}";
-            _remove_element_copy_info($value->{$direction}, $level,
-                                      $added_root_elements);
-          }
-        } else {
-          if (not exists($value->{'cmdname'}) and not exists($value->{'type'})
-              and not exists($value->{'text'}) and not exists($value->{'extra'})
-              and not exists($value->{'contents'})
-              and scalar(keys(%$value))) {
-            print STDERR "HASH NOT ELEMENT $info_type [$command_or_type]{$key}\n";
-          }
-          _remove_element_copy_info($value, $level, $added_root_elements);
-        }
-      }
-    }
-  }
-}
-
 # TODO document?
-# If $ADDED_ROOT_ELEMENTS is set, links in extra to other subtrees are
-# followed and subtree roots should be put in there.
-# NOTE right now there are no extra types that points to other parts
-# of the tree used in any code.  See comment in C code for more information.
-# No XS override, as the C elements cannot be found in general.  There
+# NOTE No XS override, as the C elements cannot be found in general.  There
 # is an XS interface for copy_tree_root, as the tree root C element can
 # always be found.
-sub copy_element_tree($;$) {
-  my ($current, $added_root_elements) = @_;
+sub copy_element_tree($) {
+  my $current = shift;
 
-  my $other_trees;
-  if (defined($added_root_elements)) {
-    $other_trees = {};
-  }
-
-  my $copy = _copy_tree($current, $other_trees);
-  _remove_element_copy_info($current, $copy, $added_root_elements);
-
-  if (defined($added_root_elements)) {
-    $added_root_elements = [ grep {$_ ne $current} @$added_root_elements ];
-  }
+  my $copy = _copy_tree($current);
 
   return $copy;
 }

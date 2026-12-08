@@ -46,29 +46,11 @@
 #include "list_macros.h"
 #include "manipulate_tree.h"
 
-/* The design was setup when there could be reference to other elements
-   of the tree.  This is not the case anymore, it could be possible to
-   do one pass only and remove elt_copy.
-
-   To do the copy, we do two pass.  First with copy_tree_internal, the tree is
-   copied and a flag and reference to the copy is put in all the elements,
-   taking care that each element is processed once only.
-   Then, remove_element_copy_info goes through the tree again and remove
-   the references to the copies.
- */
-
 static ELEMENT *
-copy_tree_internal (ELEMENT* current, ELEMENT_LIST *other_trees);
+copy_tree_internal (ELEMENT* current);
 
-/* OTHER_TREES is currently only used as an indicator.  If NULL,
-   the extra_types that point to other parts of the tree are not
-   copied.
-
-   See more on that subject in the comment before copy_element_tree.
- */
 static void
-copy_associated_info (ASSOCIATED_INFO *info, ASSOCIATED_INFO *new_info,
-                      ELEMENT_LIST *other_trees)
+copy_associated_info (ASSOCIATED_INFO *info, ASSOCIATED_INFO *new_info)
 {
   size_t i;
 
@@ -81,82 +63,6 @@ copy_associated_info (ASSOCIATED_INFO *info, ASSOCIATED_INFO *new_info,
 
       switch (k_type)
         {
-        case extra_element:
-          {
-            if (other_trees)
-              {
-                /* cast const off */
-                ELEMENT *f = (ELEMENT *)k_ref->k.const_element;
-                ELEMENT *copy = copy_tree_internal (f, other_trees);
-                KEY_PAIR *k = get_associated_info_key (new_info, key);
-                k->k.const_element = copy;
-              }
-          }
-          break;
-        case extra_element_oot:
-          {
-            ELEMENT *f = k_ref->k.element;
-            ELEMENT *copy = copy_tree_internal (f, other_trees);
-            KEY_PAIR *k = get_associated_info_key (new_info, key);
-            k->k.element = copy;
-          }
-          break;
-        case extra_contents:
-          {
-          if (other_trees)
-            {
-              KEY_PAIR *k = get_associated_info_key (new_info, key);
-              CONST_ELEMENT_LIST *new_extra_contents
-                = new_const_element_list ();
-              k->k.const_list = new_extra_contents;
-              for (j = 0; j < k_ref->k.const_list->number; j++)
-                {
-              /* cast to discard const, as the element needs to be modified
-                 transiently for copy */
-                  ELEMENT *e = (ELEMENT *)k_ref->k.const_list->list[j];
-                  ELEMENT *copy = copy_tree_internal (e, other_trees);
-                  add_to_const_element_list (new_extra_contents, copy);
-                }
-            }
-          break;
-          }
-        case extra_directions:
-          {
-          if (other_trees)
-            {
-              KEY_PAIR *k = get_associated_info_key (new_info, key);
-              const ELEMENT **new_d = new_directions ();
-              k->k.directions = new_d;
-              for (j = 0; j < directions_length; j++)
-                {
-                  /* cast const off */
-                  ELEMENT *e = (ELEMENT *)k_ref->k.directions[j];
-                  if (e)
-                    {
-                      const ELEMENT *copy
-                        = copy_tree_internal (e, other_trees);
-                      new_d[j] = copy;
-                    }
-                }
-            }
-          break;
-          }
-        case extra_container:
-          { /* meant for elements with contents pointing to elements
-               in the tree in the same part of the tree.
-             */
-            ELEMENT *f = k_ref->k.element;
-            KEY_PAIR *k = get_associated_info_key (new_info, key);
-            ELEMENT *new_extra_element = new_element (ET_generic_container);
-            k->k.element = new_extra_element;
-            for (j = 0; j < f->e.c->contents.number; j++)
-              {
-                ELEMENT *e = f->e.c->contents.list[j];
-                ELEMENT *copy = copy_tree_internal (e, other_trees);
-                add_to_contents_as_array (new_extra_element, copy);
-              }
-            break;
-          }
         case extra_string:
           { /* A simple string. */
             char *value = k_ref->k.string;
@@ -205,24 +111,12 @@ copy_associated_info (ASSOCIATED_INFO *info, ASSOCIATED_INFO *new_info,
     }
 }
 
-/* OTHER_TREES is currently only used as an indicator.  If NULL,
-   the extra_types that point to other parts of the tree are not
-   copied.
-
-   See more on that subject in the comment before copy_element_tree.
- */
 static ELEMENT *
-copy_tree_internal (ELEMENT* current, ELEMENT_LIST *other_trees)
+copy_tree_internal (ELEMENT* current)
 {
   ELEMENT *new;
   size_t i;
-  if (current->flags & EF_copy)
-    {
-    /* the reference to the copy element */
-      return current->elt_copy;
-    }
 
-  /* not already copied, do the copy */
   if (type_data[current->type].flags & TF_text)
     new = new_text_element (current->type);
   else if (current->e.c->cmd || current->e.c->command_name)
@@ -232,11 +126,6 @@ copy_tree_internal (ELEMENT* current, ELEMENT_LIST *other_trees)
     new = new_element (current->type);
 
   new->flags = current->flags;
-
-  /* set that flag to mark that a copy of the element exists */
-  current->flags |= EF_copy;
-
-  current->elt_copy = new;
 
   /*
   fprintf (stderr, "CTNEW %p %s %p\n", current,
@@ -252,7 +141,7 @@ copy_tree_internal (ELEMENT* current, ELEMENT_LIST *other_trees)
   for (i = 0; i < current->e.c->contents.number; i++)
     {
       ELEMENT *child = current->e.c->contents.list[i];
-      ELEMENT *added = copy_tree_internal (child, other_trees);
+      ELEMENT *added = copy_tree_internal (child);
       if (child->e.c->parent)
         /* the parent of new is set in add_to_element* */
         add_element_to_element_contents (new, added);
@@ -260,216 +149,20 @@ copy_tree_internal (ELEMENT* current, ELEMENT_LIST *other_trees)
         add_to_contents_as_array (new, added);
     }
 
-  copy_associated_info (&current->e.c->extra_info, &new->e.c->extra_info,
-                        other_trees);
+  copy_associated_info (&current->e.c->extra_info, &new->e.c->extra_info);
   return new;
 }
 
-static void
-remove_element_copy_info (ELEMENT *current, ELEMENT_LIST *added_root_elements);
-
-static void
-remove_associated_copy_info (ASSOCIATED_INFO *info,
-                             ELEMENT_LIST *added_root_elements)
-{
-  size_t i;
-
-  for (i = 0; i < info->info_number; i++)
-    {
-      const KEY_PAIR *k_ref = &info->info[i];
-      enum extra_type k_type = associated_info_table[k_ref->key].type;
-
-      size_t j;
-
-      switch (k_type)
-        {
-        case extra_element:
-          {
-            /* cast to discard const, as the element needs to be modified
-               transiently for copy */
-            ELEMENT *f = (ELEMENT *)k_ref->k.element;
-            remove_element_copy_info (f, added_root_elements);
-            break;
-          }
-        case extra_element_oot:
-          {
-            ELEMENT *f = k_ref->k.element;
-            remove_element_copy_info (f, added_root_elements);
-            break;
-          }
-        case extra_contents:
-          {
-            for (j = 0; j < k_ref->k.const_list->number; j++)
-              {
-              /* cast to discard const, as the element needs to be modified
-                 transiently for copy */
-                ELEMENT *e = (ELEMENT *)k_ref->k.const_list->list[j];
-                remove_element_copy_info (e, added_root_elements);
-              }
-            break;
-          }
-        case extra_directions:
-          {
-            for (j = 0; j < directions_length; j++)
-              {
-                /* cast const off */
-                ELEMENT *e = (ELEMENT *) k_ref->k.directions[j];
-                if (e)
-                  {
-                    remove_element_copy_info (e, added_root_elements);
-                  }
-              }
-            break;
-          }
-        case extra_container:
-          {
-            const ELEMENT *f = k_ref->k.element;
-            for (j = 0; j < f->e.c->contents.number; j++)
-              {
-                ELEMENT *e = f->e.c->contents.list[j];
-                remove_element_copy_info (e, added_root_elements);
-              }
-            break;
-          }
-        default:
-          break;
-        }
-    }
-}
-
-/*
-   If ADDED_ROOT_ELEMENT is set, new element without parent is registered
-   there, to try to get a reference to the elements copied not in the main
-   tree.
-
-   This does not work, but it is not needed right now either, as explained
-   in the comment above copy_element_tree.
- */
-static void
-remove_element_copy_info (ELEMENT *current, ELEMENT_LIST *added_root_elements)
-{
-  size_t i;
-  ELEMENT *new_elt;
-
-  if (! (current->flags & EF_copy))
-    /* already done or extra element not copied */
-    return;
-
-  new_elt = current->elt_copy;
-  /* new element without parent is recorded as an added root element */
-  if (!(type_data[new_elt->type].flags & TF_text) && !new_elt->e.c->parent)
-    {
-      if (added_root_elements)
-        {
-           /*
-          fprintf (stderr, "CCADDED %p %s\n", new_elt,
-                   print_element_debug (new_elt, 0));
-            */
-          add_to_element_list (added_root_elements, new_elt);
-        }
-     /*
-      else
-        {
-          fprintf (stderr, "CCNOP %p %p %s\n", current, new_elt,
-                           print_element_debug (current, 0));
-           abort ();
-         }
-      */
-    }
-
-  /* mark as copied by unsetting the flag and removing pointer to the copy */
-  current->flags &= ~EF_copy;
-  current->elt_copy = 0;
-
-  if (! (type_data[current->type].flags & TF_text))
-    {
-      for (i = 0; i < current->e.c->contents.number; i++)
-        remove_element_copy_info (current->e.c->contents.list[i],
-                                  added_root_elements);
-
-      remove_associated_copy_info (&current->e.c->extra_info,
-                                   added_root_elements);
-    }
-}
-
-/*
-   NOTE extra_types that could point outside of the tree being copied
-   may appear in the tree only if there is extra information
-   with this type.  Code could still exist for extra_types that
-   are not actually used in any code.  See AI_KEYS_LIST in tree_types.h
-   for the list of possible extra information.  In 2025 there are no
-   extra_types that can point to another part of the tree in extra information
-   (no extra_element, extra_contents nor extra_directions).
-
-   The following notes apply to extra information that can point to another
-   part of the tree, therefore these notes are not relevant for now.  They
-   are kept, as they may become relevant again if the extra_types that point
-   to another part of the tree are used again in the future.
-
-   The extra elements references can be out of the children of
-   the copied tree if the copied tree is not a tree root.  In that case,
-   destroying the copied tree won't destroy the extra elements copied
-   that are not among the children of the copied element.
-   ADDED_ROOT_ELEMENTS argument is supposed to help with this, but
-   it does not allow to solve the issue as currently the added trees
-   returned can still refer to other trees.
-   The other_trees argument to copy_tree_internal intended use was
-   to force a larger tree to be copied to handle that situation.
-   However, other_trees is not used for that purpose for now, as
-   it is passed but nothing is ever put in the list.  It is merely
-   used as an indicator; if NULL, elements in extra information
-   that could point outside of the tree are not copied.
-
-   This setup works with any kind of extra information as long as the
-   function is only called on complete trees when ADDED_ROOT_ELEMENTS is
-   set and thus other_trees is set.  It is the caller responsibility to call
-   copy_element_tree with ADDED_ROOT_ELEMENTS set only for complete
-   self-contained trees.
- */
-
- /*
-   ADDED_ROOT_ELEMENTS is used to register copies outside of the main
-   copied tree that are also tree roots, ie without parent.  See the
-   comment above explaining why it does not work, and also why it is
-   not needed for now.
-  */
 ELEMENT *
-copy_element_tree (ELEMENT *element, ELEMENT_LIST *added_root_elements)
+copy_element_tree (ELEMENT *element)
 {
-  size_t i;
-  ELEMENT_LIST *other_trees = 0;
-  if (added_root_elements)
-    other_trees = new_list ();
-
-  ELEMENT *tree_copy = copy_tree_internal (element, other_trees);
-  remove_element_copy_info (element, added_root_elements);
-
-  /* remove the main tree copy from added_root_elements in case it
-     was recorded there as an additional root element */
-  if (added_root_elements)
-    {
-      for (i = added_root_elements->number; i > 0; i--)
-        {
-          if (added_root_elements->list[i-1] == tree_copy)
-            remove_from_element_list (added_root_elements, i-1);
-        }
-    }
-
-  if (other_trees)
-    destroy_list (other_trees);
+  ELEMENT *tree_copy = copy_tree_internal (element);
 
   return tree_copy;
 }
 
 ELEMENT *
-copy_tree_root (ELEMENT *root)
-{
-  return copy_element_tree (root, 0);
-}
-
-ELEMENT *
-copy_contents (const ELEMENT *element, ELEMENT_LIST *added_root_elements,
-               enum element_type type)
+copy_contents (const ELEMENT *element, enum element_type type)
 {
   int non_empty;
   ARG_INDICES arg_indices;
@@ -489,34 +182,12 @@ copy_contents (const ELEMENT *element, ELEMENT_LIST *added_root_elements,
       insert_slice_into_contents (copied, 0, element,
                                   arg_indices.start,
                                   arg_indices.end +1);
-      result = copy_element_tree (copied, added_root_elements);
+      result = copy_element_tree (copied);
       destroy_element (copied);
       return result;
     }
 
   return copied;
-}
-
-
-
-/* This function is designed to create a new element passed in
-   argument of add_extra_container to be registered as extra_container,
-   with CONTAINER contents.  The new element (but not the contents) will
-   be destroyed when the element it is registered in with
-   add_extra_container is destroyed.
- */
-ELEMENT *
-copy_container_contents (const ELEMENT *container)
-{
-  ELEMENT *result;
-  if (container->e.c->cmd)
-    result = new_command_element (container->e.c->cmd);
-  else
-    result = new_element (container->type);
-
-  insert_slice_into_contents (result, 0, container,
-                              0, container->e.c->contents.number);
-  return result;
 }
 
 

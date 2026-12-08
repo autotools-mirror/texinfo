@@ -205,7 +205,7 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
               if (commands_heading_content)
                 {
                   line_content
-                    = copy_contents (commands_heading_content, 0,
+                    = copy_contents (commands_heading_content,
                                      ET_generic_container);
                 }
               else

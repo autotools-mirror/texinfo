@@ -854,21 +854,21 @@ definition_category_tree (const ELEMENT *element,
     {
       if (arg_category)
         {
-          ELEMENT *category_copy = copy_element_tree (arg_category, 0);
+          ELEMENT *category_copy = copy_element_tree (arg_category);
           return category_copy;
         }
       else
        return 0;
     }
 
-  class_copy = copy_element_tree (arg_class, 0);
+  class_copy = copy_element_tree (arg_class);
 
   def_cmdname = lookup_extra_string (element, AI_key_def_command);
   def_command = lookup_builtin_command (def_cmdname);
 
   if (command_data[def_command].flags & CF_def_class_method)
     {
-      ELEMENT *category_copy = copy_element_tree (arg_category, 0);
+      ELEMENT *category_copy = copy_element_tree (arg_category);
       NAMED_STRING_ELEMENT_LIST *substrings
                                    = new_named_string_element_list ();
       add_element_to_named_string_element_list (substrings,
@@ -903,7 +903,7 @@ definition_category_tree (const ELEMENT *element,
     }
   else if (command_data[def_command].flags & CF_def_class_variable)
     {
-      ELEMENT *category_copy = copy_element_tree (arg_category, 0);
+      ELEMENT *category_copy = copy_element_tree (arg_category);
       NAMED_STRING_ELEMENT_LIST *substrings
                                    = new_named_string_element_list ();
       add_element_to_named_string_element_list (substrings,

@@ -1323,7 +1323,7 @@ gdt_tree (const char *string, DOCUMENT *document,
   else if (debug_level >= 2)
     fprintf (stderr, "C|TreeT reuse '%s'\n", string);
 
-  result_tree = copy_element_tree (translated_string_tree->tree, 0);
+  result_tree = copy_element_tree (translated_string_tree->tree);
 
   /* the caller should have made sure that the
      inserted elements do not appear elsewhere in the tree as

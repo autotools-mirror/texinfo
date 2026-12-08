@@ -61,8 +61,6 @@ enum extra_type {
 /* tree element flags */
 /* for text is inserted_text in Perl */
 #define EF_inserted                      0x0001
-/* transiently needed for tree element copy */
-#define EF_copy                          0x0002
 /* in extra in Perl */
 #define EF_code                          0x0004
 #define EF_is_target                     0x0008
@@ -82,7 +80,6 @@ enum extra_type {
 
 /* sync string_list with Texinfo/ManipulateTree.pm
    _print_element_associated_info list for ARRAY ref
-   and element_oot with @extra_out_of_tree (currently none)
 */
 /* corresponds to name, extra type and associated data.  The associated data
    is only used for interfacing with Perl and in SWIG interface */
@@ -240,12 +237,6 @@ typedef struct ELEMENT {
     } e;
 
     uint16_t flags; /* can hold up to 16 flags, could use uint32_t for more */
-    /* used transiently during a copy, although
-       this is not currently useful, as it is only needed if there are
-       references to other elements (in extra information), this is not the
-       case as can be seen in AI_KEYS_LIST.
-     */
-    struct ELEMENT *elt_copy;
     /* Used when building Perl tree only. This should be SV *sv,
        but we don't want to include the Perl headers everywhere; */
     void *sv;

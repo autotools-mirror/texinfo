@@ -162,7 +162,7 @@ idx_leading_text_or_command (ELEMENT *tree, const char *ignore_chars)
               if (ignore_chars && data_cmd == CM_AT_SIGN
                   && strchr (ignore_chars, '@'))
                 continue;
-              ELEMENT *copy = copy_element_tree (content, 0);
+              ELEMENT *copy = copy_element_tree (content);
               return new_index_entry_text_or_command (0, copy);
             }
           else
@@ -183,7 +183,7 @@ idx_leading_text_or_command (ELEMENT *tree, const char *ignore_chars)
                            || brace_command_type == BRACE_noarg
                            || data_cmd == CM_U)
                     {
-                      ELEMENT *copy = copy_element_tree (content, 0);
+                      ELEMENT *copy = copy_element_tree (content);
                       return new_index_entry_text_or_command (0, copy);
                     }
                   else if (brace_command_type != BRACE_inline)

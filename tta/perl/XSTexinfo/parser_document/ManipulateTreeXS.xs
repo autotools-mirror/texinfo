@@ -55,7 +55,7 @@ copy_tree_root (SV *tree_in)
         document = get_sv_tree_document (tree_in, "copy_tree_root");
         if (document)
           {
-            ELEMENT *result = copy_tree_root (document->tree);
+            ELEMENT *result = copy_element_tree (document->tree);
             DOCUMENT *copy_document = new_document ();
           /* document additional information, global info, labels, indices...
              is not setup with the copy, we only have the tree to store.

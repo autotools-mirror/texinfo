@@ -1461,7 +1461,7 @@ plaintext_convert_node_name (CONVERTER *self, const ELEMENT *element,
     as targets, but in case they are, we remove the @ref for the label
     to be consistent with @node and similar.
      */
-      heading_copy = copy_contents (label_element, 0, ET_generic_container);
+      heading_copy = copy_contents (label_element, ET_generic_container);
       ELEMENT *target_e = reference_to_arg_in_tree (heading_copy,
                                                     self->document);
       add_to_contents_as_array (node_text, target_e);
@@ -2660,7 +2660,7 @@ plaintext_process_printindex (CONVERTER *self,
              = new_named_string_element_list ();
 
           ELEMENT *referred_copy
-           = copy_element_tree (referred_entry->e.c->contents.list[0], 0);
+           = copy_element_tree (referred_entry->e.c->contents.list[0]);
 
           if (in_code)
             referred_tree = new_element (ET__code);
@@ -2677,7 +2677,7 @@ plaintext_process_printindex (CONVERTER *self,
           if (seeentry)
             {
               ELEMENT *entry_tree_copy
-                = copy_element_tree (entry_tree_element, 0);
+                = copy_element_tree (entry_tree_element);
               add_element_to_named_string_element_list (substrings,
                                                 "main_index_entry",
                                                 entry_tree_copy);
@@ -3105,12 +3105,12 @@ plaintext_format_ref (CONVERTER *self, enum command_id cmd,
                                                 "node", node);
       if (file)
         {
-          ELEMENT *file_copy = copy_element_tree (file, 0);
+          ELEMENT *file_copy = copy_element_tree (file);
           add_element_to_named_string_element_list (substrings,
                                                     "file", file_copy);
           if (name)
             {
-              ELEMENT *name_copy = copy_element_tree (name, 0);
+              ELEMENT *name_copy = copy_element_tree (name);
               add_element_to_named_string_element_list (substrings,
                                                      "name", name_copy);
               if (cmd == CM_xref || cmd == CM_inforef)
@@ -3138,12 +3138,12 @@ plaintext_format_ref (CONVERTER *self, enum command_id cmd,
        }
      else if (book)
        {
-          ELEMENT *book_copy = copy_element_tree (book, 0);
+          ELEMENT *book_copy = copy_element_tree (book);
           add_element_to_named_string_element_list (substrings,
                                                "book", book_copy);
           if (name)
             {
-              ELEMENT *name_copy = copy_element_tree (name, 0);
+              ELEMENT *name_copy = copy_element_tree (name);
               add_element_to_named_string_element_list (substrings,
                                                      "name", name_copy);
               if (cmd == CM_xref || cmd == CM_inforef)
@@ -3173,7 +3173,7 @@ plaintext_format_ref (CONVERTER *self, enum command_id cmd,
        {
           if (name)
             {
-              ELEMENT *name_copy = copy_element_tree (name, 0);
+              ELEMENT *name_copy = copy_element_tree (name);
               add_element_to_named_string_element_list (substrings,
                                                      "name", name_copy);
               if (cmd == CM_xref || cmd == CM_inforef)
@@ -3204,12 +3204,12 @@ plaintext_format_ref (CONVERTER *self, enum command_id cmd,
     {
       if (file)
         {
-          ELEMENT *file_copy = copy_element_tree (file, 0);
+          ELEMENT *file_copy = copy_element_tree (file);
           add_element_to_named_string_element_list (substrings,
                                                     "file", file_copy);
           if (name)
             {
-              ELEMENT *name_copy = copy_element_tree (name, 0);
+              ELEMENT *name_copy = copy_element_tree (name);
               add_element_to_named_string_element_list (substrings,
                                                      "name", name_copy);
               if (cmd == CM_xref || cmd == CM_inforef)
@@ -3237,12 +3237,12 @@ plaintext_format_ref (CONVERTER *self, enum command_id cmd,
        }
      else if (book)
        {
-          ELEMENT *book_copy = copy_element_tree (book, 0);
+          ELEMENT *book_copy = copy_element_tree (book);
           add_element_to_named_string_element_list (substrings,
                                                "book", book_copy);
           if (name)
             {
-              ELEMENT *name_copy = copy_element_tree (name, 0);
+              ELEMENT *name_copy = copy_element_tree (name);
               add_element_to_named_string_element_list (substrings,
                                                      "name", name_copy);
               if (cmd == CM_xref || cmd == CM_inforef)
@@ -3272,7 +3272,7 @@ plaintext_format_ref (CONVERTER *self, enum command_id cmd,
        {
           if (name)
             {
-              ELEMENT *name_copy = copy_element_tree (name, 0);
+              ELEMENT *name_copy = copy_element_tree (name);
               add_element_to_named_string_element_list (substrings,
                                                      "name", name_copy);
               if (cmd == CM_xref || cmd == CM_inforef)
@@ -3727,7 +3727,7 @@ convert_def_line (CONVERTER *self, const ELEMENT *element)
       if (parsed_def->name)
         {
           formatted_name = new_element (ET__code);
-          ELEMENT *name_copy = copy_element_tree (parsed_def->name, 0);
+          ELEMENT *name_copy = copy_element_tree (parsed_def->name);
           add_to_element_contents (formatted_name, name_copy);
         }
       else
@@ -3735,12 +3735,12 @@ convert_def_line (CONVERTER *self, const ELEMENT *element)
 
       if (parsed_def->args)
         {
-          ELEMENT *arguments_copy = copy_element_tree (parsed_def->args, 0);
+          ELEMENT *arguments_copy = copy_element_tree (parsed_def->args);
           formatted_arguments = new_element (ET__code);
           add_to_element_contents (formatted_arguments, arguments_copy);
         }
 
-      ELEMENT *category_copy = copy_element_tree (parsed_def->category, 0);
+      ELEMENT *category_copy = copy_element_tree (parsed_def->category);
       add_element_to_named_string_element_list (substrings, "category",
                                                 category_copy);
       add_element_to_named_string_element_list (substrings, "name",
@@ -3772,7 +3772,7 @@ convert_def_line (CONVERTER *self, const ELEMENT *element)
                || base_cmd == CM_deftypefn
                || base_cmd == CM_deftypevr)
         {
-          ELEMENT *type_copy = copy_element_tree (parsed_def->type, 0);
+          ELEMENT *type_copy = copy_element_tree (parsed_def->type);
           ELEMENT *formatted_type = new_element (ET__code);
           add_to_element_contents (formatted_type, type_copy);
           add_element_to_named_string_element_list (substrings, "type",
@@ -3823,7 +3823,7 @@ convert_def_line (CONVERTER *self, const ELEMENT *element)
                || (base_cmd == CM_deftypecv
                    && !parsed_def->type))
         {
-          ELEMENT *class_copy = copy_element_tree (parsed_def->class, 0);
+          ELEMENT *class_copy = copy_element_tree (parsed_def->class);
           ELEMENT *formatted_class = new_element (ET__code);
           add_to_element_contents (formatted_class, class_copy);
           add_element_to_named_string_element_list (substrings, "class",
@@ -3849,7 +3849,7 @@ convert_def_line (CONVERTER *self, const ELEMENT *element)
                || (base_cmd == CM_deftypeop
                    && !parsed_def->type))
         {
-          ELEMENT *class_copy = copy_element_tree (parsed_def->class, 0);
+          ELEMENT *class_copy = copy_element_tree (parsed_def->class);
           ELEMENT *formatted_class = new_element (ET__code);
           add_to_element_contents (formatted_class, class_copy);
           add_element_to_named_string_element_list (substrings, "class",
@@ -3873,12 +3873,12 @@ convert_def_line (CONVERTER *self, const ELEMENT *element)
         }
       else if (base_cmd == CM_deftypeop)
         {
-          ELEMENT *class_copy = copy_element_tree (parsed_def->class, 0);
+          ELEMENT *class_copy = copy_element_tree (parsed_def->class);
           ELEMENT *formatted_class = new_element (ET__code);
           add_to_element_contents (formatted_class, class_copy);
           add_element_to_named_string_element_list (substrings, "class",
                                                     formatted_class);
-          ELEMENT *type_copy = copy_element_tree (parsed_def->type, 0);
+          ELEMENT *type_copy = copy_element_tree (parsed_def->type);
           ELEMENT *formatted_type = new_element (ET__code);
           add_to_element_contents (formatted_type, type_copy);
           add_element_to_named_string_element_list (substrings, "type",
@@ -3926,12 +3926,12 @@ convert_def_line (CONVERTER *self, const ELEMENT *element)
         }
       else if (base_cmd == CM_deftypecv)
         {
-          ELEMENT *class_copy = copy_element_tree (parsed_def->class, 0);
+          ELEMENT *class_copy = copy_element_tree (parsed_def->class);
           ELEMENT *formatted_class = new_element (ET__code);
           add_to_element_contents (formatted_class, class_copy);
           add_element_to_named_string_element_list (substrings, "class",
                                                     formatted_class);
-          ELEMENT *type_copy = copy_element_tree (parsed_def->type, 0);
+          ELEMENT *type_copy = copy_element_tree (parsed_def->type);
           ELEMENT *formatted_type = new_element (ET__code);
           add_to_element_contents (formatted_type, type_copy);
           add_element_to_named_string_element_list (substrings, "type",
@@ -4760,14 +4760,14 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                       NAMED_STRING_ELEMENT_LIST *substrings
                                  = new_named_string_element_list ();
                       ELEMENT *email_copy
-                        = copy_element_tree ((ELEMENT *)email, 0);
+                        = copy_element_tree ((ELEMENT *)email);
                       add_element_to_named_string_element_list (substrings,
                                                          "email", email_copy);
 
                       if (name)
                         {
                            ELEMENT *name_copy
-                              = copy_element_tree ((ELEMENT *)name, 0);
+                              = copy_element_tree ((ELEMENT *)name);
                            add_element_to_named_string_element_list (substrings,
                                                             "name", name_copy);
                            email_tree = cdt_tree ("{name} @url{{email}}", self,
@@ -4811,7 +4811,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                       ELEMENT *url_code = new_element (ET__code);
                       add_to_element_contents (url, url_code);
                       ELEMENT *url_arg_copy
-                        = copy_element_tree ((ELEMENT *)args->list[0], 0);
+                        = copy_element_tree ((ELEMENT *)args->list[0]);
                       add_to_element_contents (url_code, url_arg_copy);
 
                       add_element_to_named_string_element_list (substrings,
@@ -4820,7 +4820,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                       if (args->number == 2 && args->list[1])
                         {
                           ELEMENT *text_copy
-                            = copy_element_tree ((ELEMENT *)args->list[1], 0);
+                            = copy_element_tree ((ELEMENT *)args->list[1]);
                           add_element_to_named_string_element_list (substrings,
                                                             "text", text_copy);
                           inserted = cdt_tree ("{text} ({url})", self,
@@ -4898,9 +4898,9 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                                  = new_named_string_element_list ();
 
                       ELEMENT *explanation_copy
-                        = copy_element_tree ((ELEMENT *)args->list[1], 0);
+                        = copy_element_tree ((ELEMENT *)args->list[1]);
                       ELEMENT *first_arg_copy
-                        = copy_element_tree ((ELEMENT *)args->list[0], 0);
+                        = copy_element_tree ((ELEMENT *)args->list[0]);
                       if (abbr_frenchspacing)
                         {
                           add_to_element_contents (abbr_frenchspacing,
@@ -5120,7 +5120,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                = top_(formatter) (&self_plaintext->formatters);
               ELEMENT *expansion;
               ELEMENT *value_arg_copy
-                = copy_element_tree ((ELEMENT *)args->list[0], 0);
+                = copy_element_tree ((ELEMENT *)args->list[0]);
               NAMED_STRING_ELEMENT_LIST *substrings
                                  = new_named_string_element_list ();
               add_element_to_named_string_element_list (substrings,
@@ -5301,7 +5301,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                   NAMED_STRING_ELEMENT_LIST *replaced_substrings
                     = new_named_string_element_list ();
                   ELEMENT *quotation_arg_copy
-                               = copy_element_tree (block_line_arg, 0);
+                               = copy_element_tree (block_line_arg);
                   int width;
 
                   add_element_to_named_string_element_list (
@@ -5426,7 +5426,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                 {
                   NAMED_STRING_ELEMENT_LIST *replaced_substrings
                     = new_named_string_element_list ();
-                  ELEMENT *arg_copy = copy_element_tree (block_line_arg, 0);
+                  ELEMENT *arg_copy = copy_element_tree (block_line_arg);
 
                   add_element_to_named_string_element_list (
                                    replaced_substrings, "cartouche_arg",
@@ -6965,7 +6965,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                 {
                   NAMED_STRING_ELEMENT_LIST *replaced_substrings
                     = new_named_string_element_list ();
-                  ELEMENT *author_copy = copy_element_tree (line_arg, 0);
+                  ELEMENT *author_copy = copy_element_tree (line_arg);
 
                   add_element_to_named_string_element_list (
                                    replaced_substrings, "author",
