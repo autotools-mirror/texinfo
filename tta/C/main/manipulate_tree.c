@@ -721,17 +721,13 @@ print_text_element (ELEMENT *element, int level, const char *prepended,
                     TEXT *result, const char *fname_encoding,
                     int use_filename)
 {
-  const char *type = 0;
   char *element_text = debug_protect_eol (element->e.text->text);
 
   if (element->flags & EF_inserted)
     text_append_n (result, "(i)", 3);
 
-  type = type_data[element->type].name;
-  if (type)
-    text_printf (result, "{%s:%s}\n", type, element_text);
-  else
-    text_printf (result, "{%s}\n", element_text);
+  text_printf (result, "{%s:%s}\n", type_data[element->type].name,
+                                    element_text);
   free (element_text);
 
   print_source_marks (element, level, prepended, result,
@@ -743,33 +739,8 @@ typedef struct ADDITIONAL_INFO_NAME_VAL {
     char *value;
 } ADDITIONAL_INFO_NAME_VAL;
 
-typedef struct ADDITIONAL_INFO_NAME_VAL_LIST {
-    size_t number;
-    size_t space;
-    ADDITIONAL_INFO_NAME_VAL *list;
-} ADDITIONAL_INFO_NAME_VAL_LIST;
-
-static void
-add_info_name_value (ADDITIONAL_INFO_NAME_VAL_LIST *info_strings,
-                           const char *name, const char *value)
-{
-  ADDITIONAL_INFO_NAME_VAL *name_value;
-  if (info_strings->number + 1 >= info_strings->space)
-    {
-      info_strings->space += 5;
-      info_strings->list = (ADDITIONAL_INFO_NAME_VAL *)
-        realloc (info_strings->list, info_strings->space
-                                     * sizeof (ADDITIONAL_INFO_NAME_VAL));
-      if (!info_strings->list)
-        fatal ("realloc failed");
-    }
-
-  name_value = &info_strings->list[info_strings->number];
-  name_value->name = name;
-  name_value->value = strdup (value);
-
-  info_strings->number++;
-}
+def_list_type(ADDITIONAL_INFO_NAME_VAL_LIST, ADDITIONAL_INFO_NAME_VAL);
+def_list_fns(ADDITIONAL_INFO_NAME_VAL_LIST, info_name_val, ADDITIONAL_INFO_NAME_VAL, 5);
 
 static int
 compare_name_value (const void *a, const void *b)
@@ -778,53 +749,6 @@ compare_name_value (const void *a, const void *b)
   const ADDITIONAL_INFO_NAME_VAL *anv_b = (const ADDITIONAL_INFO_NAME_VAL *) b;
 
   return strcmp (anv_a->name, anv_b->name);
-}
-
-#define ADDITIONAL_INFO_PREPEND "|"
-
-/* INFO_STRING is a list of key values (plus "need end of line" hint).
-   The function sorts the list and append to RESULT taking into account
-   LEVEL indentation level and PREPENDED text.
- */
-static void
-print_info_strings (ADDITIONAL_INFO_NAME_VAL_LIST *info_strings, int level,
-                    const char *prepended, TEXT *result)
-{
-  size_t i;
-  int j;
-  char *info_prepended;
-
-  if (info_strings->number == 0)
-    return;
-
-  if (prepended)
-    xasprintf (&info_prepended, "%s%s", prepended,
-               ADDITIONAL_INFO_PREPEND);
-  else
-    info_prepended = ADDITIONAL_INFO_PREPEND;
-
-  qsort (info_strings->list, info_strings->number,
-         sizeof (ADDITIONAL_INFO_NAME_VAL), compare_name_value);
-
-  for (i = 0; i < info_strings->number; i++)
-    {
-      ADDITIONAL_INFO_NAME_VAL *name_value = &info_strings->list[i];
-
-      for (j = 0; j < level; j++)
-        text_append_n (result, " ", 1);
-      text_append (result, info_prepended);
-      text_append (result, name_value->name);
-      text_append_n (result, ":", 1);
-      text_append (result, name_value->value);
-      text_append_n (result, "\n", 1);
-
-      free (name_value->value);
-    }
-
-  free (info_strings->list);
-
-  if (prepended)
-    free (info_prepended);
 }
 
 static char *
@@ -870,27 +794,29 @@ root_command_element_string (const ELEMENT *element)
   return root_command_texi;
 }
 
+#define ADDITIONAL_INFO_PREPEND "|"
+
+/*
+   The function gather the extra attributes as a list of key value pairs,
+   sorts the list and append to RESULT taking into account
+   LEVEL indentation level and PREPENDED text.
+ */
 static void
 print_element_extra (ELEMENT *element, int level,
-                    const char *prepended, TEXT *result,
-                    const char *fname_encoding,
-                    int use_filename, int show_element_pointer)
+                    const char *prepended, TEXT *result)
 {
   size_t i;
+  int j;
+  char *info_prepended;
 
-  TEXT info_e_text;
-  ADDITIONAL_INFO_NAME_VAL_LIST info_strings;
+  static ADDITIONAL_INFO_NAME_VAL_LIST info_strings;
   ASSOCIATED_INFO *a = &element->e.c->extra_info;
-  STRING_LIST elements_values_list;
-
-  memset (&info_strings, 0, sizeof (ADDITIONAL_INFO_NAME_VAL_LIST));
-  memset (&elements_values_list, 0, sizeof (STRING_LIST));
-
-  text_init (&info_e_text);
 
   #define store_flag(flag) \
-  if (element->flags & EF_##flag) \
-    add_info_name_value (&info_strings, #flag, "{1}");
+  if (element->flags & EF_##flag) { \
+    ADDITIONAL_INFO_NAME_VAL name_value = {#flag, strdup ("{1}")}; \
+    add_(info_name_val) (&info_strings, name_value); \
+  }
 
   /* node */
   store_flag(isindex)
@@ -976,13 +902,41 @@ print_element_extra (ELEMENT *element, int level,
           break;
         }
 
-      add_info_name_value (&info_strings, key_name, value);
-
-      free (value);
+      ADDITIONAL_INFO_NAME_VAL name_value = {key_name, value};
+      add_(info_name_val) (&info_strings, name_value);
     }
-  free (elements_values_list.list);
 
-  print_info_strings (&info_strings, level, prepended, result);
+  if (info_strings.number == 0)
+    return;
+
+  if (prepended)
+    xasprintf (&info_prepended, "%s%s", prepended,
+               ADDITIONAL_INFO_PREPEND);
+  else
+    info_prepended = ADDITIONAL_INFO_PREPEND;
+
+  qsort (info_strings.list, info_strings.number,
+         sizeof (ADDITIONAL_INFO_NAME_VAL), compare_name_value);
+
+  for (i = 0; i < info_strings.number; i++)
+    {
+      ADDITIONAL_INFO_NAME_VAL *name_value = &info_strings.list[i];
+
+      for (j = 0; j < level; j++)
+        text_append_n (result, " ", 1);
+      text_append (result, info_prepended);
+      text_append (result, name_value->name);
+      text_append_n (result, ":", 1);
+      text_append (result, name_value->value);
+      text_append_n (result, "\n", 1);
+
+      free (name_value->value);
+    }
+
+  info_strings.number = 0;
+
+  if (prepended)
+    free (info_prepended);
 }
 
 #undef ADDITIONAL_INFO_PREPEND
@@ -1012,12 +966,11 @@ print_element_details (ELEMENT *element, int level, const char *prepended,
 
   text_append_n (result, "*", 1);
 
-  if (element->type)
-    text_append (result, type_data[element->type].name);
+  text_append (result, type_data[element->type].name);
 
   cmdname = debug_element_command_name (element);
   if (cmdname)
-    text_printf (result, "@%s", debug_element_command_name (element));
+    text_printf (result, "@%s", cmdname);
 
   if (element->e.c->contents.number > 0)
     text_printf (result, " C%zu", element->e.c->contents.number);
@@ -1035,8 +988,7 @@ print_element_details (ELEMENT *element, int level, const char *prepended,
   if (element->e.c->cmd)
     data_cmd = element_builtin_data_cmd (element);
 
-  if (data_cmd
-      && command_data[data_cmd].flags & CF_root)
+  if (data_cmd && command_data[data_cmd].flags & CF_root)
     {
       const ELEMENT *argument_line = element->e.c->contents.list[0];
       if (argument_line->e.c->contents.number > 0)
@@ -1057,8 +1009,7 @@ print_element_details (ELEMENT *element, int level, const char *prepended,
 
   text_append_n (result, "\n", 1);
 
-  print_element_extra (element, level, prepended, result, fname_encoding,
-                       use_filename, show_element_pointer);
+  print_element_extra (element, level, prepended, result);
 
   print_source_marks (element, level, prepended, result, fname_encoding,
                       use_filename, show_element_pointer);

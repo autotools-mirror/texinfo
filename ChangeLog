@@ -1,5 +1,19 @@
 2026-12-08  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/manipulate_tree.c (print_text_element)
+	(print_element_details): simplify knowing that element type cannot be
+	ET_NONE/0.
+
+	* tta/C/main/manipulate_tree.c (ADDITIONAL_INFO_NAME_VAL_LIST)
+	(print_element_extra): use def_list_type and def_list_fns with
+	ADDITIONAL_INFO_NAME_VAL_LIST.  Inline and remove add_info_name_value.
+
+	* tta/C/main/manipulate_tree.c (print_element_extra): remove unused
+	arguments and unused variables.  Make info_strings static.  Inline
+	and remove print_info_strings.
+
+2026-12-08  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/manipulate_tree.c (print_element_extra): inline and
 	remove add_info_name_string_value.  Simplify code.
 
