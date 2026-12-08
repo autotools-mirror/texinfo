@@ -989,6 +989,7 @@ print_element_extra (ELEMENT *element, int level,
           continue;
           break;
         default:
+          fatal ("Unknown extra type");
           need_free = 0;
           value = "UNKNOWN";
           break;

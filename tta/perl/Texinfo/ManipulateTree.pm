@@ -162,6 +162,7 @@ sub _copy_tree($) {
         $new->{$info_type}->{$key} = $value;
       } elsif (ref($value) eq 'ARRAY') {
         if (ref($value->[0]) eq '') {
+        # lists of strings and integers such as:
         # misc_args index_entry node_content node_manual
           $new->{$info_type}->{$key} = [@$value];
         } else {
@@ -465,20 +466,23 @@ sub _print_element_associated_info($$$;$$) {
       } else {
         $result .= "{${value}}";
       }
-    # sync with main/tree_types.h AI_KEYS_LIST extra_string_list
-    # and extra_integer_list
-    } elsif ($ref eq 'ARRAY'
-             and ($key eq 'misc_args'
-                  or $key eq 'node_content'
-                  or $key eq 'manual_content'
-                  or $key eq 'formal_args'
-                  or $key eq 'documentlanguagevariant'
-                  )) {
-      $result .= 'A{'.join('|', @{$value}).'}';
     # sync with main/tree_types.h AI_KEYS_LIST extra_index_entry
     } elsif ($key eq 'index_entry' or $key eq 'associated_index_entry') {
       my ($index_name, $number) = @{$value};
       $result .= "I{${index_name},${number}}";
+    } elsif ($ref eq 'ARRAY') {
+      # string and integer lists: misc_args node_content manual_content
+      # formal_args documentlanguagevariant
+      # formal_args array only is allowed to be empty
+      if ($key ne 'formal_args' and scalar(@{$value}) == 0) {
+        die("BUG: extra $key: unexpected empty array");
+      }
+      if (ref($value->[0]) ne '') {
+        die("BUG: extra $key: unexpected non-scalar first element: $value->[0]");
+      }
+      $result .= 'A{'.join('|', @{$value}).'}';
+    } else {
+      die("BUG: extra $key: unexpected ref: $value");
     }
     $result .= "\n";
   }
