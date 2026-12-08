@@ -691,7 +691,7 @@ sub _new_node($$;$$) {
     $appended_number++;
   }
   $node->{'extra'}->{'identifier'} = $normalized;
-  $node->{'extra'}->{'added'} = 1;
+  $node->{'extra'}->{'added_element'} = 1;
 
   if (defined($associated_command)
       and exists($associated_command->{'source_info'})) {
@@ -704,7 +704,7 @@ sub _new_node($$;$$) {
       and defined($identifier_target)) {
     my $existing_target = $identifier_target->{$normalized_reference};
     if (defined($existing_target)
-        and $existing_target->{'extra'}->{'added'}) {
+        and $existing_target->{'extra'}->{'added_element'}) {
       my $nodes_list = $document->nodes_list();
       my $existing_node_relations
          = $nodes_list->[$existing_target->{'extra'}->{'node_number'} -1];

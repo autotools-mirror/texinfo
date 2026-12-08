@@ -62,7 +62,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
     *block_line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd l25:@codekbdmacro
-     |code:{1}
+     |kbd_code:{1}
      {spaces_after_argument:\\n}
    *table_entry C1
     *table_term C1
@@ -84,7 +84,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
     *block_line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd C1 l25:@codekbdmacro
-     |code:{1}
+     |kbd_code:{1}
       *brace_container
      {spaces_after_argument:\\n}
    *table_entry C1
@@ -113,7 +113,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *block_line_arg C3
       {spaces_before_argument: }
       *normal_command@kbd l25:@codekbdmacro
-      |code:{1}
+      |kbd_code:{1}
       {spaces_after_argument:\\n}
     *table_entry C1
      *table_term C1
@@ -134,7 +134,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *block_line_arg C3
       {spaces_before_argument: }
       *normal_command@kbd C1 l25:@codekbdmacro
-      |code:{1}
+      |kbd_code:{1}
        *brace_container
       {spaces_after_argument:\\n}
     *table_entry C1
@@ -181,7 +181,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
     *block_line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd l31:@codekbdmacro
-     |code:{1}
+     |kbd_code:{1}
      {spaces_after_argument:\\n}
    *table_entry C1
     *table_term C1
@@ -203,7 +203,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
     *block_line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd C1 l31:@codekbdmacro
-     |code:{1}
+     |kbd_code:{1}
       *brace_container
      {spaces_after_argument:\\n}
    *table_entry C1

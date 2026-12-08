@@ -60,7 +60,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
        {normal_text:in nested code}
    {normal_text:.\\n}
    *normal_command@kbd C1 l20:@codekbdmacro
-   |code:{1}
+   |kbd_code:{1}
     *brace_container C1
      {normal_text:kbd out of example}
    {normal_text:.\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
     *brace_container C2
      {normal_text:kbd }
      *normal_command@kbd C1 l20:@codekbdmacro
-     |code:{1}
+     |kbd_code:{1}
       *brace_container C1
        {normal_text:in code}
    {normal_text:.\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
       *brace_container C2
        {normal_text:r in code }
        *normal_command@kbd C1 l20:@codekbdmacro
-       |code:{1}
+       |kbd_code:{1}
         *brace_container C1
          {normal_text:in r in code}
    {normal_text:\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
         {normal_text:in nested code}
     {normal_text:.\\n}
     *normal_command@kbd C1 l20:@codekbdmacro
-    |code:{1}
+    |kbd_code:{1}
      *brace_container C1
       {normal_text:kbd in example}
     {normal_text:.\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
      *brace_container C3
       {normal_text:kbd }
       *normal_command@kbd C1 l20:@codekbdmacro
-      |code:{1}
+      |kbd_code:{1}
        *brace_container C1
         {normal_text:in code}
       {normal_text: in example}
@@ -119,7 +119,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
        *brace_container C2
         {normal_text:r in code in example }
         *normal_command@kbd C1 l20:@codekbdmacro
-        |code:{1}
+        |kbd_code:{1}
          *brace_container C1
           {normal_text:in r in code in example}
     {normal_text:\\n}
@@ -157,7 +157,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
        {normal_text:in nested code}
    {normal_text:.\\n}
    *normal_command@kbd C1 l26:@codekbdmacro
-   |code:{1}
+   |kbd_code:{1}
     *brace_container C1
      {normal_text:kbd out of example}
    {normal_text:.\\n}
@@ -165,7 +165,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
     *brace_container C2
      {normal_text:kbd }
      *normal_command@kbd C1 l26:@codekbdmacro
-     |code:{1}
+     |kbd_code:{1}
       *brace_container C1
        {normal_text:in code}
    {normal_text:.\\n}
@@ -176,7 +176,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
       *brace_container C2
        {normal_text:r in code }
        *normal_command@kbd C1 l26:@codekbdmacro
-       |code:{1}
+       |kbd_code:{1}
         *brace_container C1
          {normal_text:in r in code}
    {normal_text:\\n}

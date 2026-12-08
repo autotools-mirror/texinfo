@@ -117,8 +117,8 @@ sub _copy_tree($) {
 
   if (exists($current->{'text'})) {
     $new->{'text'} = $current->{'text'};
-    if (exists($current->{'inserted_text'})) {
-      $new->{'inserted_text'} = 1;
+    if (exists($current->{'text_not_in_source'})) {
+      $new->{'text_not_in_source'} = 1;
     }
     return $new;
   }
@@ -373,7 +373,7 @@ sub _print_text_element($$$;$$) {
   my ($element, $level, $prepended, $fname_encoding, $use_filename) = @_;
 
   my $result = '';
-  if (exists($element->{'inserted_text'})) {
+  if (exists($element->{'text_not_in_source'})) {
     $result .= '(i)';
   }
 

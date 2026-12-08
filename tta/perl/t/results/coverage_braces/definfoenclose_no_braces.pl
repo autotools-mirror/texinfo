@@ -19,8 +19,8 @@ $result_tree_text{'definfoenclose_no_braces'} = '*document_root C1
      {spaces_after_argument:\\n}
   *paragraph C1
    *definfoenclose_command@phoo l2
-   |begin:{;}
-   |end:{:}
+   |infoenclose_begin:{;}
+   |infoenclose_end:{:}
 ';
 
 

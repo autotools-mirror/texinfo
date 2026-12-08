@@ -12,7 +12,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |added:{1}
+ |added_element:{1}
  |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {aa  g}
- |added:{1}
+ |added_element:{1}
  |identifier:{aa-g}
  |is_target:{1}
  |node_number:{2}
@@ -62,7 +62,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {b}
- |added:{1}
+ |added_element:{1}
  |identifier:{b}
  |is_target:{1}
  |node_number:{3}
@@ -84,7 +84,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 { [+1+]}
- |added:{1}
+ |added_element:{1}
  |identifier:{-_005b_002b1_002b_005d}
  |is_target:{1}
  |node_number:{4}

@@ -49,7 +49,7 @@ $result_tree_text{'reassociation_of_def_index_entries'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {no node}
- |added:{1}
+ |added_element:{1}
  |identifier:{no-node}
  |is_target:{1}
  |node_number:{3}
@@ -77,7 +77,7 @@ $result_tree_text{'reassociation_of_def_index_entries'} = '*document_root C9
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }
@@ -101,7 +101,7 @@ $result_tree_text{'reassociation_of_def_index_entries'} = '*document_root C9
     *line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }

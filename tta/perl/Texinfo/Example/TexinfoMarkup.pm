@@ -388,10 +388,10 @@ sub _infoenclose_attribute($$) {
 
   my @attribute = ();
   return @attribute if (!$element->{'extra'});
-  push @attribute, ['begin', $element->{'extra'}->{'begin'}]
-    if (defined($element->{'extra'}->{'begin'}));
-  push @attribute, ['end', $element->{'extra'}->{'end'}]
-    if (defined($element->{'extra'}->{'end'}));
+  push @attribute, ['begin', $element->{'extra'}->{'infoenclose_begin'}]
+    if (defined($element->{'extra'}->{'infoenclose_begin'}));
+  push @attribute, ['end', $element->{'extra'}->{'infoenclose_end'}]
+    if (defined($element->{'extra'}->{'infoenclose_end'}));
   return @attribute;
 }
 

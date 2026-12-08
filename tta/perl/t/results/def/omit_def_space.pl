@@ -48,7 +48,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
     *block_line_arg C12
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }
@@ -76,7 +76,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
     *line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }

@@ -3419,7 +3419,7 @@ sub _split_element_def_args($$$$) {
 
   if (($element->{'type'} eq 'spaces'
        or $element->{'type'} eq 'spaces_before_argument')
-      and exists($element->{'inserted_text'})) {
+      and exists($element->{'text_not_in_source'})) {
     return $element;
   } elsif (exists($element->{'text'})) {
     my @elements;
@@ -3578,7 +3578,7 @@ sub _parse_def($$$$) {
     unshift @$contents,
      Texinfo::TreeElement::new({ 'text' => ' ',
                                  'type' => 'spaces_before_argument',
-                                 'inserted_text' => 1,
+                                 'text_not_in_source' => 1,
                                }),
             $def_line_arg;
 
@@ -3622,7 +3622,7 @@ sub _parse_def($$$$) {
     }
   }
   if ($inserted_category) {
-    $current->{'contents'}->[1]->{'extra'} = {'inserted' => 1};
+    $current->{'contents'}->[1]->{'extra'} = {'not_in_source' => 1};
   }
 
   my @args_results = map (_split_element_delimiters($self, $_, $current,
@@ -6580,14 +6580,14 @@ sub _handle_brace_command($$$$) {
   } else {
     if ($self->{'definfoenclose'}->{$command}) {
       $command_e->{'extra'} = {} if (!exists($command_e->{'extra'}));
-      $command_e->{'extra'}->{'begin'}
+      $command_e->{'extra'}->{'infoenclose_begin'}
         = $self->{'definfoenclose'}->{$command}->[0];
-      $command_e->{'extra'}->{'end'}
+      $command_e->{'extra'}->{'infoenclose_end'}
         = $self->{'definfoenclose'}->{$command}->[1];
     } elsif ($command eq 'kbd'
              and _kbd_formatted_as_code($self)) {
       $command_e->{'extra'} = {} if (!exists($command_e->{'extra'}));
-      $command_e->{'extra'}->{'code'} = 1;
+      $command_e->{'extra'}->{'kbd_code'} = 1;
     }
   }
   $current = $command_e;

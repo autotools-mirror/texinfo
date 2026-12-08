@@ -67,7 +67,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }

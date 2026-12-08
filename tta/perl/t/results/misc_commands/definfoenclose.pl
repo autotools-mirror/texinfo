@@ -24,8 +24,8 @@ $result_tree_text{'definfoenclose'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l4
-   |begin:{//}
-   |end:{\\}
+   |infoenclose_begin:{//}
+   |infoenclose_end:{\\}
     *brace_container C1
      {normal_text:bar}
    {normal_text:\\n}
@@ -41,8 +41,8 @@ $result_tree_text{'definfoenclose'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phi C1 l8
-   |begin:{:}
-   |end:{:}
+   |infoenclose_begin:{:}
+   |infoenclose_end:{:}
     *brace_container C1
      {normal_text:bar}
    {normal_text:\\n}
@@ -62,8 +62,8 @@ $result_tree_text{'definfoenclose'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@strong C1 l14
-   |begin:{(strong:}
-   |end:{:)}
+   |infoenclose_begin:{(strong:}
+   |infoenclose_end:{:)}
     *brace_container C1
      {normal_text: is it really strong? }
    {normal_text:\\n}

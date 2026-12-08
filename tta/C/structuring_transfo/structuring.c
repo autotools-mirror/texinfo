@@ -726,7 +726,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
     }
 
   add_extra_string (node, AI_key_identifier, normalized);
-  node->flags |= EF_added;
+  node->flags |= EF_added_element;
 
   if (associated_command)
     node->e.c->source_info = associated_command->e.c->source_info;
@@ -737,7 +737,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
     {
       const ELEMENT *existing_target
         = find_identifier_target (identifiers_target, normalized_reference);
-      if (existing_target && (existing_target->flags & EF_added))
+      if (existing_target && (existing_target->flags & EF_added_element))
         {
           int status;
           const NODE_RELATIONS_LIST *nodes_list = &document->nodes_list;

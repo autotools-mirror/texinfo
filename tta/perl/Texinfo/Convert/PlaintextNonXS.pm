@@ -3054,12 +3054,14 @@ sub _convert($$) {
         if ($accented_text ne '');
       return;
     } elsif ($type eq 'definfoenclose_command') {
-      _stream_output_add_next($self, $element->{'extra'}->{'begin'}, 1);
+      _stream_output_add_next($self,
+                              $element->{'extra'}->{'infoenclose_begin'}, 1);
       my $args = Texinfo::Common::get_non_empty_brace_args($element);
       if (defined($args) and defined($args->[0])) {
         _convert($self, $args->[0]);
       }
-      _stream_output_add_next($self, $element->{'extra'}->{'end'}, 1);
+      _stream_output_add_next($self,
+                              $element->{'extra'}->{'infoenclose_end'}, 1);
       return;
     } elsif (exists($brace_commands{$cmdname})) {
       my $args = Texinfo::Common::get_non_empty_brace_args($element);

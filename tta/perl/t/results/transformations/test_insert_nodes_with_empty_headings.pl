@@ -12,7 +12,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |added:{1}
+ |added_element:{1}
  |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {Chap}
- |added:{1}
+ |added_element:{1}
  |identifier:{Chap}
  |is_target:{1}
  |node_number:{2}
@@ -51,7 +51,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 { [+1+]}
- |added:{1}
+ |added_element:{1}
  |identifier:{-_005b_002b1_002b_005d}
  |is_target:{1}
  |node_number:{3}
@@ -70,7 +70,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 { [+2+]}
- |added:{1}
+ |added_element:{1}
  |identifier:{-_005b_002b2_002b_005d}
  |is_target:{1}
  |node_number:{4}
@@ -96,7 +96,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
      *brace_container
     {spaces_after_argument:\\n}
  *normal_command@node C1 l10 {@strong{} [+3+]}
- |added:{1}
+ |added_element:{1}
  |identifier:{-_005b_002b3_002b_005d}
  |is_target:{1}
  |node_number:{5}

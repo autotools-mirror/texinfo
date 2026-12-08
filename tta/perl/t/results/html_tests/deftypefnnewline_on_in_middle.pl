@@ -57,7 +57,7 @@ $result_tree_text{'deftypefnnewline_on_in_middle'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }
@@ -100,7 +100,7 @@ $result_tree_text{'deftypefnnewline_on_in_middle'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }

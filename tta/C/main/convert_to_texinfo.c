@@ -65,7 +65,7 @@ convert_args (const ELEMENT *element, TEXT *result)
 static void
 convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
 {
-  if (e->flags & EF_inserted || e->type == ET_arguments_line)
+  if (e->flags & EF_not_in_source || e->type == ET_arguments_line)
     {}
   else if (type_data[e->type].flags & TF_text)
     {

@@ -1386,15 +1386,17 @@ handle_brace_command (ELEMENT *current, const char **line_inout,
           INFO_ENCLOSE *ie = lookup_infoenclose (cmd);
           if (ie)
             {
-              add_extra_string_dup (command_e, AI_key_begin, ie->begin);
-              add_extra_string_dup (command_e, AI_key_end, ie->end);
+              add_extra_string_dup (command_e, AI_key_infoenclose_begin,
+                                    ie->begin);
+              add_extra_string_dup (command_e, AI_key_infoenclose_end,
+                                    ie->end);
             }
         }
       else if (cmd == CM_kbd)
         {
           if (kbd_formatted_as_code ())
             {
-              command_e->flags |= EF_code;
+              command_e->flags |= EF_kbd_code;
             }
         }
     }

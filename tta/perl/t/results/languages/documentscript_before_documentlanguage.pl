@@ -76,7 +76,7 @@ $result_tree_text{'documentscript_before_documentlanguage'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{sr}
       |translation_context:{category of instance variables in object-oriented programming for @defivar}

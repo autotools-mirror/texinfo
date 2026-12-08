@@ -105,7 +105,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {s @atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e}
- |added:{1}
+ |added_element:{1}
  |identifier:{s-_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
  |is_target:{1}
  |node_number:{3}
@@ -258,7 +258,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {s @acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8@asis{.}27@dmn {in}}
- |added:{1}
+ |added_element:{1}
  |identifier:{s-AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
  |is_target:{1}
  |node_number:{5}
@@ -495,7 +495,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {s @atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e @acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8@asis{.}27@dmn {in}}
- |added:{1}
+ |added_element:{1}
  |identifier:{s-_0040-TeX-_00a1-_00c6-_1ebd-e_030a-AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
  |is_target:{1}
  |node_number:{7}
@@ -724,7 +724,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l22 {s external This lman}
- |added:{1}
+ |added_element:{1}
  |identifier:{s-external-This-lman}
  |is_target:{1}
  |node_number:{9}
@@ -794,8 +794,8 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     *definfoenclose_command@phoo C2 l25
-    |begin:{;}
-    |end:{:}
+    |infoenclose_begin:{;}
+    |infoenclose_end:{:}
      {spaces_after_cmd_before_arg: }
      *brace_container C1
       {normal_text:aphb}
@@ -808,15 +808,15 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     *definfoenclose_command@phoo C2 l26
-    |begin:{;}
-    |end:{:}
+    |infoenclose_begin:{;}
+    |infoenclose_end:{:}
      {spaces_after_cmd_before_arg: }
      *brace_container C1
       {normal_text:aphb}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l28 {s @phoo {aphb}}
- |added:{1}
+ |added_element:{1}
  |identifier:{s-aphb}
  |is_target:{1}
  |node_number:{11}
@@ -825,8 +825,8 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_before_argument: }
     {normal_text:s }
     *definfoenclose_command@phoo C2
-    |begin:{;}
-    |end:{:}
+    |infoenclose_begin:{;}
+    |infoenclose_end:{:}
      {spaces_after_cmd_before_arg: }
      *brace_container C1
       {normal_text:aphb}
@@ -840,8 +840,8 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_before_argument: }
     {normal_text:s }
     *definfoenclose_command@phoo C2 l28
-    |begin:{;}
-    |end:{:}
+    |infoenclose_begin:{;}
+    |infoenclose_end:{:}
      {spaces_after_cmd_before_arg: }
      *brace_container C1
       {normal_text:aphb}

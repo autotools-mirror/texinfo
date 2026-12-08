@@ -44,7 +44,8 @@ const ASSOCIATED_INFO_DATA associated_info_table[] = {
   #undef ai_key
 };
 
-static ELEMENT *alloc_element (void)
+static ELEMENT *
+alloc_element (void)
 {
   ELEMENT *e;
   e = (ELEMENT *) malloc (sizeof (ELEMENT));
@@ -636,6 +637,12 @@ new_directions (void)
   return result;
 }
 
+
+
+/* prepare sorted additional info keys string associated to the index
+   in the associated_info_table array, to be able to retrieve the
+   index in associated_info_table based on a key name.
+ */
 
 typedef struct ASSOCIATED_INFO_KEY_INDEX {
     enum ai_key_name key;

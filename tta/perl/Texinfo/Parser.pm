@@ -476,7 +476,7 @@ A hash reference holding information associated to the element.
 Not present for text elements.
 See L</Information available in the C<extra> key>.
 
-=item inserted_text
+=item text_not_in_source
 
 Only for text elements.  Exists if the text is not in the Texinfo input code,
 but is inserted as a default for @-command argument or as part of having a
@@ -499,8 +499,8 @@ elements for @-commands and user-defined macro call elements.
 =item definfoenclose_command
 
 This type is set for an @-command that is redefined by C<@definfoenclose>.
-The beginning is in C<< {'extra'}->{'begin'} >> and the end in
-C<< {'extra'}->{'end'} >>.
+The beginning is in C<< {'extra'}->{'infoenclose_begin'} >> and the end in
+C<< {'extra'}->{'infoenclose_end'} >>.
 
 =item index_entry_command
 
@@ -952,7 +952,7 @@ Normalized argument of C<@documentencoding>.  For C<@documentencoding>
 itself, and also for @-command arguments that name a file, which could make
 use of the document encoding at the location they are defined.
 
-=item inserted
+=item not_in_source
 
 Set if the element is not in the Texinfo input code, but is inserted
 as a default for @-command argument or as a definition command automatically
@@ -1059,8 +1059,8 @@ definition name and arguments should be omitted.
 
 =item C<@definfoenclose> defined commands
 
-I<begin> holds the string beginning the C<@definfoenclose>,
-I<end> holds the string ending the C<@definfoenclose>.
+I<infoenclose_begin> holds the string beginning the C<@definfoenclose>,
+I<infoenclose_end> holds the string ending the C<@definfoenclose>.
 
 =item C<@float>
 
@@ -1115,7 +1115,7 @@ C<extra> key is set to 1.
 
 =item C<@kbd>
 
-I<code> is set depending on the context and C<@kbdinputstyle>.
+I<kbd_code> is set depending on the context and C<@kbdinputstyle>.
 
 =item C<@macro>
 

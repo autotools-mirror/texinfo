@@ -30,7 +30,7 @@ $result_tree_text{'no_node_with_section_split'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {one}
- |added:{1}
+ |added_element:{1}
  |identifier:{one}
  |is_target:{1}
  |node_number:{2}
@@ -50,7 +50,7 @@ $result_tree_text{'no_node_with_section_split'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {two}
- |added:{1}
+ |added_element:{1}
  |identifier:{two}
  |is_target:{1}
  |node_number:{3}

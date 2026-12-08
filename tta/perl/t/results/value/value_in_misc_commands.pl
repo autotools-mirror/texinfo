@@ -253,8 +253,8 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l39
-   |begin:{//}
-   |end:{\\\\}
+   |infoenclose_begin:{//}
+   |infoenclose_end:{\\\\}
     *brace_container C1
      {normal_text:bar}
    {normal_text:\\n}
@@ -289,8 +289,8 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phi C1 l45
-   |begin:{:}
-   |end:{:}
+   |infoenclose_begin:{:}
+   |infoenclose_end:{:}
     *brace_container C1
      {normal_text:bar}
    {normal_text:\\n}
@@ -348,8 +348,8 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      >{normal_text:strong_macro}
   *paragraph C2
    *definfoenclose_command@strong C2 l54
-   |begin:{(strong:}
-   |end:{:)}
+   |infoenclose_begin:{(strong:}
+   |infoenclose_end:{:)}
     {spaces_after_cmd_before_arg:}
     >SOURCEMARKS
     >value_expansion<end;15>
@@ -386,7 +386,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@kbd C1 l61
-   |code:{1}
+   |kbd_code:{1}
     *brace_container C1
      {normal_text:truc}
    {normal_text:\\n}
@@ -397,7 +397,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      {spaces_before_argument:\\n}
    *preformatted C2
     *normal_command@kbd C1 l64
-    |code:{1}
+    |kbd_code:{1}
      *brace_container C1
       {normal_text:example}
     {normal_text:\\n}

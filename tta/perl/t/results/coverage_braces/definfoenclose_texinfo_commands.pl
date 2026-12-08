@@ -49,8 +49,8 @@ $result_tree_text{'definfoenclose_texinfo_commands'} = '*document_root C1
     *brace_container
    {normal_text:. }
    *definfoenclose_command@strong C1 l8
-   |begin:{(}
-   |end:{)}
+   |infoenclose_begin:{(}
+   |infoenclose_end:{)}
     *brace_container C1
      {normal_text:in strong}
    {normal_text:.\\n}

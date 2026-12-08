@@ -28,8 +28,8 @@ $result_tree_text{'alias_of_definfoenclose_before_definfoenclose'} = '*document_
   *paragraph C2
    *definfoenclose_command@phoo C1 l5
    |alias_of:{new}
-   |begin:{;}
-   |end:{:}
+   |infoenclose_begin:{;}
+   |infoenclose_end:{:}
     *brace_container C1
      {normal_text:aa}
    {normal_text:\\n}

@@ -427,7 +427,7 @@ parse_def (enum command_id command, ELEMENT *current)
 
       spaces_before = new_text_element (ET_spaces_before_argument);
       text_append_n (spaces_before->e.text, " ", 1);
-      spaces_before->flags |= EF_inserted;
+      spaces_before->flags |= EF_not_in_source;
       insert_into_contents_as_array (current, spaces_before, contents_idx);
       contents_idx++;
     }
@@ -479,7 +479,7 @@ parse_def (enum command_id command, ELEMENT *current)
 
   if (inserted_category)
     {
-      current->e.c->contents.list[1]->flags |= EF_inserted;
+      current->e.c->contents.list[1]->flags |= EF_not_in_source;
     }
 
   /* Process args */

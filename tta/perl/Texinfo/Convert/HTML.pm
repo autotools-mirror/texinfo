@@ -2005,7 +2005,7 @@ sub _convert_style_command($$$$) {
   my $style_cmdname;
   # effect of kbdinputstyle
   if ($cmdname eq 'kbd' and exists($command->{'extra'})
-      and $command->{'extra'}->{'code'}) {
+      and $command->{'extra'}->{'kbd_code'}) {
     $style_cmdname = 'code';
   } else {
     $style_cmdname = $cmdname;
@@ -5874,10 +5874,10 @@ sub _convert_definfoenclose_type($$$$) {
   # TODO add a span to mark the original command as a class?
   # Not to be done as long as definfoenclose is deprecated.
   return &{$self->formatting_function('format_protect_text')}($self,
-                                      $element->{'extra'}->{'begin'})
+                               $element->{'extra'}->{'infoenclose_begin'})
      . $content .
     &{$self->formatting_function('format_protect_text')}($self,
-                                      $element->{'extra'}->{'end'});
+                                $element->{'extra'}->{'infoenclose_end'});
 }
 
 $default_types_conversion{'definfoenclose_command'}

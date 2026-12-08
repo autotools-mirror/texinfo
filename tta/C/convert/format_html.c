@@ -6136,7 +6136,7 @@ html_convert_style_command (CONVERTER *self, const enum command_id cmd,
 
   if (cmd == CM_kbd)
     {
-      int code = (element->flags & EF_code);
+      int code = (element->flags & EF_kbd_code);
       if (code > 0)
         style_cmd = CM_code;
     }
@@ -12112,8 +12112,8 @@ html_convert_definfoenclose_type (CONVERTER *self, const enum element_type type,
                                   const ELEMENT *element, const char *content,
                                   TEXT *result)
 {
-  const char *begin = lookup_extra_string (element, AI_key_begin);
-  const char *end = lookup_extra_string (element, AI_key_end);
+  const char *begin = lookup_extra_string (element, AI_key_infoenclose_begin);
+  const char *end = lookup_extra_string (element, AI_key_infoenclose_end);
 
   if (begin)
     format_protect_text (self, begin, result);

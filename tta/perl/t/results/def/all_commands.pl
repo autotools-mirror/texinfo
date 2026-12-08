@@ -482,7 +482,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C7
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }
@@ -512,7 +512,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C7
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Macro}
      {spaces: }
@@ -542,7 +542,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C7
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Special Form}
      {spaces: }
@@ -572,7 +572,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C5
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Variable}
      {spaces: }
@@ -598,7 +598,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Variable}
      {spaces: }
@@ -632,7 +632,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C5
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:User Option}
      {spaces: }
@@ -658,7 +658,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }
@@ -692,7 +692,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C7
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Variable}
      {spaces: }
@@ -722,7 +722,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C7
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Instance Variable}
      {spaces: }
@@ -752,7 +752,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Instance Variable}
      {spaces: }
@@ -786,7 +786,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Method}
      {spaces: }
@@ -820,7 +820,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
     *block_line_arg C11
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *def_line_arg C1
        {normal_text:Method}
      {spaces: }

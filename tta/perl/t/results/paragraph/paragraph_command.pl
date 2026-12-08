@@ -47,8 +47,8 @@ $result_tree_text{'paragraph_command'} = '*document_root C1
     {spaces_after_argument:\\n}
   *paragraph C2
    *definfoenclose_command@foo C1 l12
-   |begin:{\\}
-   |end:{//}
+   |infoenclose_begin:{\\}
+   |infoenclose_end:{//}
     *brace_container C2
      *normal_command@@
      {normal_text:definfoenclose}

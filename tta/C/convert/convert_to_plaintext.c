@@ -4363,8 +4363,10 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
         }
       else if (type == ET_definfoenclose_command)
         {
-          const char *begin = lookup_extra_string (element, AI_key_begin);
-          const char *end = lookup_extra_string (element, AI_key_end);
+          const char *begin = lookup_extra_string (element,
+                                                  AI_key_infoenclose_begin);
+          const char *end = lookup_extra_string (element,
+                                                 AI_key_infoenclose_end);
           CONST_ELEMENT_LIST *args = get_non_empty_brace_args (element);
           stream_output_add_next (self, begin, strlen (begin), 1);
           if (args->number > 0 && args->list[0])

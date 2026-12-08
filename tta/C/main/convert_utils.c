@@ -1131,18 +1131,18 @@ table_item_content_tree (CONVERTER *self, const ELEMENT *element)
       command_as_argument_kbd_code
         = (table_command->flags & EF_command_as_argument_kbd_code);
       if (command_as_argument_kbd_code > 0)
-        command->flags |= EF_code;
+        command->flags |= EF_kbd_code;
 
       if (command_as_argument->type == ET_definfoenclose_command)
         {
           const char *begin = lookup_extra_string (command_as_argument,
-                                                   AI_key_begin);
+                                             AI_key_infoenclose_begin);
           const char *end = lookup_extra_string (command_as_argument,
-                                                 AI_key_end);
+                                               AI_key_infoenclose_end);
           if (begin)
-            add_extra_string_dup (command, AI_key_begin, begin);
+            add_extra_string_dup (command, AI_key_infoenclose_begin, begin);
           if (end)
-            add_extra_string_dup (command, AI_key_end, end);
+            add_extra_string_dup (command, AI_key_infoenclose_end, end);
         }
       if (command_data[data_cmd].data == BRACE_context)
         {

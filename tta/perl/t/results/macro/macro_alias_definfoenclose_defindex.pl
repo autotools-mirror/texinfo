@@ -78,8 +78,8 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
     {spaces_after_argument:\\n}
   *paragraph C2
    *definfoenclose_command@phooindex C1 l13
-   |begin:{;}
-   |end:{:}
+   |infoenclose_begin:{;}
+   |infoenclose_end:{:}
     *brace_container C1
      {normal_text:dbb}
    {normal_text:\\n}
@@ -119,8 +119,8 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
     {spaces_after_argument:\\n}
   *paragraph C2
    *definfoenclose_command@phooindex C1 l22
-   |begin:{;}
-   |end:{:}
+   |infoenclose_begin:{;}
+   |infoenclose_end:{:}
     *brace_container C1
      {normal_text:dee}
    {normal_text:\\n}
@@ -204,8 +204,8 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
     {spaces_after_argument:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l41
-   |begin:{;}
-   |end:{:}
+   |infoenclose_begin:{;}
+   |infoenclose_end:{:}
     *brace_container C1
      {normal_text:djj}
    {normal_text:\\n}

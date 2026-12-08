@@ -1,5 +1,33 @@
 2026-12-08  Patrice Dumas  <pertusus@free.fr>
 
+	rename some extra information keys that are not specific enough
+
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_enumerate_element_attributes),
+	tta/C/convert/convert_to_plaintext.c (convert_to_plaintext_internal),
+	tta/C/convert/format_html.c (html_convert_style_command)
+	(html_convert_definfoenclose_type), tta/C/main/build_perl_info.c
+	(build_base_element, element_to_perl_hash),
+	tta/C/main/convert_to_texinfo.c (convert_to_texinfo_internal),
+	tta/C/main/convert_utils.c (table_item_content_tree),
+	tta/C/main/manipulate_tree.c (print_text_element)
+	(print_element_extra), tta/C/main/tree_types.h (AI_KEYS_LIST),
+	tta/C/parsetexi/def.c (parse_def), tta/C/parsetexi/handle_commands.c
+	(handle_brace_command), tta/C/structuring_transfo/structuring.c
+	(new_node), tta/perl/Texinfo/Convert/Converter.pm
+	(table_item_content_tree), tta/perl/Texinfo/Convert/HTML.pm
+	(_convert_style_command, _convert_definfoenclose_type),
+	tta/perl/Texinfo/Convert/PlaintextNonXS.pm (_convert),
+	tta/perl/Texinfo/Convert/Texinfo.pm (_convert_to_texinfo),
+	tta/perl/Texinfo/ManipulateTree.pm (_copy_tree, _print_text_element),
+	tta/perl/Texinfo/ParserNonXS.pm (_split_element_def_args, _parse_def)
+	(_handle_brace_command), tta/perl/Texinfo/StructuringNonXS.pm
+	(_new_node): rename extra information keys that are not specific:
+	rename added as added_element, begin as infoenclose_begin, end as
+	infoenclose_end, inserted as not_in_source and code as kbd_code. 
+
+2026-12-08  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/manipulate_tree.c (copy_associated_info)
 	(print_element_extra): consider extra_none or extra_flag to ne
 	incorrect types to handle in these functions.  Set KEY_PAIR earlier in

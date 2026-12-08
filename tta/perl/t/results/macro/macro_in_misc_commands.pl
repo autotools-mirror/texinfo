@@ -308,8 +308,8 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l60
-   |begin:{//}
-   |end:{\\\\}
+   |infoenclose_begin:{//}
+   |infoenclose_end:{\\\\}
     *brace_container C1
      {normal_text:bar}
    {normal_text:\\n}
@@ -341,8 +341,8 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phi C1 l67
-   |begin:{:}
-   |end:{:}
+   |infoenclose_begin:{:}
+   |infoenclose_end:{:}
     *brace_container C1
      {normal_text:bar}
    {normal_text:\\n}
@@ -408,8 +408,8 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >*brace_arg
   *paragraph C2
    *definfoenclose_command@strong C2 l80:@strongmacro
-   |begin:{(strong:}
-   |end:{:)}
+   |infoenclose_begin:{(strong:}
+   |infoenclose_end:{:)}
     {spaces_after_cmd_before_arg:}
     >SOURCEMARKS
     >macro_expansion<end;18>
@@ -451,7 +451,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C2
    *normal_command@kbd C1 l89
-   |code:{1}
+   |kbd_code:{1}
     *brace_container C1
      {normal_text:truc}
    {normal_text:\\n}
@@ -462,7 +462,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      {spaces_before_argument:\\n}
    *preformatted C2
     *normal_command@kbd C1 l92
-    |code:{1}
+    |kbd_code:{1}
      *brace_container C1
       {normal_text:example}
     {normal_text:\\n}

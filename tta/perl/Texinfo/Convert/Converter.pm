@@ -1744,15 +1744,16 @@ sub table_item_content_tree($$) {
                    'source_info' => $element->{'source_info'},});
     if (exists($table_command->{'extra'})
         and $table_command->{'extra'}->{'command_as_argument_kbd_code'}) {
-      $command->{'extra'} = {'code' => 1};
+      $command->{'extra'} = {'kbd_code' => 1};
     }
     # command name for the Texinfo::Commands hashes tests
     my $builtin_cmdname;
     if ($command_as_argument->{'type'} eq 'definfoenclose_command') {
       $command->{'extra'} = {} if (!exists($command->{'extra'}));
-      $command->{'extra'}->{'begin'}
-        = $command_as_argument->{'extra'}->{'begin'};
-      $command->{'extra'}->{'end'} = $command_as_argument->{'extra'}->{'end'};
+      $command->{'extra'}->{'infoenclose_begin'}
+        = $command_as_argument->{'extra'}->{'infoenclose_begin'};
+      $command->{'extra'}->{'infoenclose_end'}
+        = $command_as_argument->{'extra'}->{'infoenclose_end'};
       $builtin_cmdname = 'definfoenclose_command';
     } else {
       $builtin_cmdname = $command_as_argument_cmdname;

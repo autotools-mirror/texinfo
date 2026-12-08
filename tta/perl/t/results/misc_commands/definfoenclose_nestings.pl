@@ -22,16 +22,16 @@ $result_tree_text{'definfoenclose_nestings'} = '*document_root C1
    *normal_command@code C1 l3
     *brace_container C1
      *definfoenclose_command@phoo C1 l3
-     |begin:{//}
-     |end:{\\}
+     |infoenclose_begin:{//}
+     |infoenclose_end:{\\}
       *brace_container C1
        {normal_text:in phoo in code}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l5
-   |begin:{//}
-   |end:{\\}
+   |infoenclose_begin:{//}
+   |infoenclose_end:{\\}
     *brace_container C1
      *normal_command@code C1 l5
       *brace_container C1
@@ -40,8 +40,8 @@ $result_tree_text{'definfoenclose_nestings'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C1
    *definfoenclose_command@phoo C1 l7
-   |begin:{//}
-   |end:{\\}
+   |infoenclose_begin:{//}
+   |infoenclose_end:{\\}
     *brace_container C1
      {normal_text:\\n}
   *normal_command@center C1 l8

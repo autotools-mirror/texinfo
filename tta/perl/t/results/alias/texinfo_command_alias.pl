@@ -51,8 +51,8 @@ $result_tree_text{'texinfo_command_alias'} = '*document_root C1
   *paragraph C2
    *definfoenclose_command@mystrong C1 l11
    |alias_of:{strong}
-   |begin:{;}
-   |end:{:}
+   |infoenclose_begin:{;}
+   |infoenclose_end:{:}
     *brace_container C1
      {normal_text:bb}
    {normal_text:\\n}

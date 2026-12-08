@@ -49,7 +49,7 @@ $result_tree_text{'test_insert_nodes_reallocated_nodedescriptionblock'} = '*docu
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {Sec}
- |added:{1}
+ |added_element:{1}
  |identifier:{Sec}
  |is_target:{1}
  |node_number:{3}
@@ -94,7 +94,7 @@ $result_tree_text{'test_insert_nodes_reallocated_nodedescriptionblock'} = '*docu
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {Subsec}
- |added:{1}
+ |added_element:{1}
  |identifier:{Subsec}
  |is_target:{1}
  |node_number:{4}

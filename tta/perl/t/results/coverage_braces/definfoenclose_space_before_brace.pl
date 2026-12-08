@@ -20,8 +20,8 @@ $result_tree_text{'definfoenclose_space_before_brace'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C2 l3
-   |begin:{;}
-   |end:{!}
+   |infoenclose_begin:{;}
+   |infoenclose_end:{!}
     {spaces_after_cmd_before_arg: }
     *brace_container C1
      {normal_text:h}

@@ -470,8 +470,8 @@ A hash reference holding information associated to the element.
 Not present for text elements.
 See @ref{Texinfo@asis{::}Parser Information available in the @code{extra} key,, Information available in the @code{extra} key}.
 
-@item inserted_text
-@anchor{Texinfo@asis{::}Parser inserted_text}
+@item text_not_in_source
+@anchor{Texinfo@asis{::}Parser text_not_in_source}
 
 Only for text elements.  Exists if the text is not in the Texinfo input code,
 but is inserted as a default for @@-command argument or as part of having a
@@ -496,8 +496,8 @@ elements for @@-commands and user-defined macro call elements.
 @anchor{Texinfo@asis{::}Parser definfoenclose_command}
 
 This type is set for an @@-command that is redefined by @code{@@definfoenclose}.
-The beginning is in @code{@{'extra'@}->@{'begin'@}} and the end in
-@code{@{'extra'@}->@{'end'@}}.
+The beginning is in @code{@{'extra'@}->@{'infoenclose_begin'@}} and the end in
+@code{@{'extra'@}->@{'infoenclose_end'@}}.
 
 @item index_entry_command
 @anchor{Texinfo@asis{::}Parser index_entry_command}
@@ -1039,8 +1039,8 @@ Normalized argument of @code{@@documentencoding}.  For @code{@@documentencoding}
 itself, and also for @@-command arguments that name a file, which could make
 use of the document encoding at the location they are defined.
 
-@item inserted
-@anchor{Texinfo@asis{::}Parser inserted}
+@item not_in_source
+@anchor{Texinfo@asis{::}Parser not_in_source}
 
 Set if the element is not in the Texinfo input code, but is inserted
 as a default for @@-command argument or as a definition command automatically
@@ -1162,8 +1162,8 @@ definition name and arguments should be omitted.
 @item @code{@@definfoenclose} defined commands
 @anchor{Texinfo@asis{::}Parser @code{@@definfoenclose} defined commands}
 
-@emph{begin} holds the string beginning the @code{@@definfoenclose},
-@emph{end} holds the string ending the @code{@@definfoenclose}.
+@emph{infoenclose_begin} holds the string beginning the @code{@@definfoenclose},
+@emph{infoenclose_end} holds the string ending the @code{@@definfoenclose}.
 
 @item @code{@@float}
 @anchor{Texinfo@asis{::}Parser @code{@@float} 1}
@@ -1233,7 +1233,7 @@ should be formatted as code, the @emph{command_as_argument_kbd_code}
 @item @code{@@kbd}
 @anchor{Texinfo@asis{::}Parser @code{@@kbd}}
 
-@emph{code} is set depending on the context and @code{@@kbdinputstyle}.
+@emph{kbd_code} is set depending on the context and @code{@@kbdinputstyle}.
 
 @item @code{@@macro}
 @anchor{Texinfo@asis{::}Parser @code{@@macro}}

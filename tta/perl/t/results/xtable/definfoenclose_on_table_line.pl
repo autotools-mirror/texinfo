@@ -23,8 +23,8 @@ $result_tree_text{'definfoenclose_on_table_line'} = '*document_root C1
     *block_line_arg C3
      {spaces_before_argument: }
      *definfoenclose_command@phi l3
-     |begin:{:}
-     |end:{:}
+     |infoenclose_begin:{:}
+     |infoenclose_end:{:}
      {spaces_after_argument:\\n}
    *table_entry C2
     *table_term C2

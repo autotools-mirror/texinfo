@@ -54,10 +54,10 @@ enum extra_type {
 };
 
 /* tree element flags */
-/* for text is inserted_text in Perl */
-#define EF_inserted                      0x0001
+/* for text is text_not_in_source in Perl */
+#define EF_not_in_source                 0x0001
 /* in extra in Perl */
-#define EF_code                          0x0004
+#define EF_kbd_code                      0x0004
 #define EF_is_target                     0x0008
 #define EF_omit_def_name_space           0x0010
 #define EF_not_after_command             0x0020
@@ -71,7 +71,7 @@ enum extra_type {
 #define EF_def_line                      0x0800
 /* an added element, not in the initial tree.  Not systematically set,
    only when useful */
-#define EF_added                         0x2000
+#define EF_added_element                 0x2000
 
 /* sync string_list with Texinfo/ManipulateTree.pm
    _print_element_associated_info list for ARRAY ref
@@ -98,13 +98,13 @@ enum extra_type {
   ai_key(section_number, integer, 0) \
   \
   ai_key(alias_of, string, 0) \
-  ai_key(begin, string, 0) \
+  ai_key(infoenclose_begin, string, 0) \
   ai_key(def_command, string, 0) \
   ai_key(documentlanguage, string, 0) \
   ai_key(documentscript, string, 0) \
   ai_key(element_node, string, 0) \
   ai_key(element_region, string, 0) \
-  ai_key(end, string, 0) \
+  ai_key(infoenclose_end, string, 0) \
   ai_key(float_number, string, 0) \
   ai_key(float_type, string, 0) \
   ai_key(format, string, 0) \
@@ -129,8 +129,8 @@ enum extra_type {
   ai_key(index_entry, index_entry, 0) \
   ai_key(associated_index_entry, index_entry, 0) \
   \
-  ai_key(inserted, flag, EF_inserted) \
-  ai_key(code, flag, EF_code) \
+  ai_key(not_in_source, flag, EF_not_in_source) \
+  ai_key(kbd_code, flag, EF_kbd_code) \
   ai_key(is_target, flag, EF_is_target) \
   ai_key(omit_def_name_space, flag, EF_omit_def_name_space) \
   ai_key(not_after_command, flag, EF_not_after_command) \

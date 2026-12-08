@@ -471,7 +471,7 @@ txi_ext_enumerate_element_attributes (const ELEMENT *element)
   STRING_LIST *result = new_string_list ();
   if (type_data[element->type].flags & TF_text)
     {
-      store_flag (inserted);
+      store_flag (not_in_source);
       return result;
     }
 
@@ -498,7 +498,7 @@ txi_ext_enumerate_element_attributes (const ELEMENT *element)
 
   /* node */
   store_flag(isindex)
-  store_flag(added)
+  store_flag(added_element)
   /* node, anchor, float */
   store_flag(is_target)
   /* def_line for block/line for @def*x */
@@ -509,13 +509,13 @@ txi_ext_enumerate_element_attributes (const ELEMENT *element)
   store_flag(command_as_argument_kbd_code)
   store_flag(invalid_syntax)
   /* kbd */
-  store_flag(code)
+  store_flag(kbd_code)
   /* ET_paragraph */
   store_flag(indent)
   /* ET_paragraph */
   store_flag(noindent)
   /* ET_def_category */
-  store_flag(inserted)
+  store_flag(not_in_source)
 
   return result;
 }

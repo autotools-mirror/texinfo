@@ -104,7 +104,7 @@ $result_tree_text{'parenthesis_in_node_name_explicit_refs'} = '*document_root C7
    {normal_text:AA.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {@asis{(}Two)}
- |added:{1}
+ |added_element:{1}
  |identifier:{_0028Two_0029}
  |is_target:{1}
  |node_number:{3}

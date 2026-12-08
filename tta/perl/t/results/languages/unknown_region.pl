@@ -48,7 +48,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{fr_NOWHERE}
       |translation_context:{category of instance variables in object-oriented programming for @defivar}

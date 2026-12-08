@@ -169,7 +169,7 @@ $result_tree_text{'documentlanguage'} = '*document_root C6
     *block_line_arg C11
      (i){spaces_before_argument: }
      *def_category C1
-     |inserted:{1}
+     |not_in_source:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{pt}
       |translation_context:{category of methods with data type in object-oriented programming for @deftypemethod}

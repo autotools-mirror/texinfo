@@ -2420,7 +2420,7 @@ sub debug_hash {
 use Data::Dumper;
 
 my @kept_keys = ('contents', 'cmdname', 'type', 'text',
-  'extra', 'index_entry', 'inserted_text',
+  'extra', 'index_entry', 'text_not_in_source',
 );
 my %kept_keys;
 foreach my $key (@kept_keys) {

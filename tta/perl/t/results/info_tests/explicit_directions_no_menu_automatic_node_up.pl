@@ -33,7 +33,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    {normal_text:This is the documentation.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {Introduction}
- |added:{1}
+ |added_element:{1}
  |identifier:{Introduction}
  |is_target:{1}
  |node_number:{2}

@@ -468,7 +468,7 @@ sub _convert($$$;$) {
         if ($type eq 'spaces' or $type eq 'spaces_before_argument') {
           my ($inserted, $status)
                   = Texinfo::element_attribute_integer($element,
-                                                       'inserted');
+                                                       'not_in_source');
           next if ($inserted);
         }
         my $text = _decode(Texinfo::element_text($element));
@@ -514,7 +514,7 @@ sub _convert($$$;$) {
       if ($category == $Texinfo::TXI_READ_ELEMENT_START) {
         my ($inserted, $status)
                   = Texinfo::element_attribute_integer($element,
-                                                       'inserted');
+                                                       'not_in_source');
         if ($inserted) {
           Texinfo::reader_skip_children($reader, $element);
           next;

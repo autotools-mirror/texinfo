@@ -40,7 +40,7 @@ $result_tree_text{'auto_with_part_up_explicit'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
- |added:{1}
+ |added_element:{1}
  |identifier:{chap}
  |is_target:{1}
  |node_number:{2}

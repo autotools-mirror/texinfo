@@ -12,7 +12,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |added:{1}
+ |added_element:{1}
  |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
@@ -41,7 +41,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {chap@comma{} @code{a chap}}
- |added:{1}
+ |added_element:{1}
  |identifier:{chap_002c-a-chap}
  |is_target:{1}
  |node_number:{2}
@@ -89,7 +89,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {truc}
- |added:{1}
+ |added_element:{1}
  |identifier:{truc}
  |is_target:{1}
  |node_number:{4}
@@ -108,7 +108,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {normal_text:truc}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l11 {sub1}
- |added:{1}
+ |added_element:{1}
  |identifier:{sub1}
  |is_target:{1}
  |node_number:{5}
@@ -131,7 +131,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
    {normal_text:Text.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {sub2}
- |added:{1}
+ |added_element:{1}
  |identifier:{sub2}
  |is_target:{1}
  |node_number:{6}
@@ -156,7 +156,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
       {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {section [+1+]}
- |added:{1}
+ |added_element:{1}
  |identifier:{section-_005b_002b1_002b_005d}
  |is_target:{1}
  |node_number:{7}
@@ -177,7 +177,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l19 {section [+2+]}
- |added:{1}
+ |added_element:{1}
  |identifier:{section-_005b_002b2_002b_005d}
  |is_target:{1}
  |node_number:{8}
@@ -198,7 +198,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l21 { [+1+]}
- |added:{1}
+ |added_element:{1}
  |identifier:{-_005b_002b1_002b_005d}
  |is_target:{1}
  |node_number:{9}
@@ -216,7 +216,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l23 {@asis{} [+2+]}
- |added:{1}
+ |added_element:{1}
  |identifier:{-_005b_002b2_002b_005d}
  |is_target:{1}
  |node_number:{10}

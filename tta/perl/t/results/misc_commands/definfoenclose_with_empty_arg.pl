@@ -23,8 +23,8 @@ $result_tree_text{'definfoenclose_with_empty_arg'} = '*document_root C1
   *paragraph C3
    {normal_text:My }
    *definfoenclose_command@headword C1 l4
-   |begin:{}
-   |end:{:}
+   |infoenclose_begin:{}
+   |infoenclose_end:{:}
     *brace_container C1
      {normal_text:something}
    {normal_text:.\\n}
