@@ -59,33 +59,29 @@ copy_associated_info (ASSOCIATED_INFO *info, ASSOCIATED_INFO *new_info)
       const KEY_PAIR *k_ref = &info->info[i];
       enum ai_key_name key = k_ref->key;
       enum extra_type k_type = associated_info_table[key].type;
+      KEY_PAIR *k = get_associated_info_key (new_info, key);
       size_t j;
 
       switch (k_type)
         {
         case extra_string:
           { /* A simple string. */
-            char *value = k_ref->k.string;
-            KEY_PAIR *k = get_associated_info_key (new_info, key);
-            k->k.string = strdup (value);
+            k->k.string = strdup (k_ref->k.string);
             break;
           }
         case extra_integer:
           { /* A simple integer. */
-            KEY_PAIR *k = get_associated_info_key (new_info, key);
             k->k.integer = k_ref->k.integer;
             break;
           }
         case extra_string_list:
           {
-          KEY_PAIR *k = get_associated_info_key (new_info, key);
           k->k.string_list = new_string_list();
           copy_strings (k->k.string_list, k_ref->k.string_list);
           break;
           }
         case extra_integer_list:
           {
-          KEY_PAIR *k = get_associated_info_key (new_info, key);
           k->k.integer_list = new_integer_list();
           for (j = 0; j < k_ref->k.integer_list->number; j++)
             add_(integer) (k->k.integer_list, k_ref->k.integer_list->list[j]);
@@ -93,7 +89,6 @@ copy_associated_info (ASSOCIATED_INFO *info, ASSOCIATED_INFO *new_info)
           }
         case extra_index_entry:
           {
-            KEY_PAIR *k = get_associated_info_key (new_info, key);
             k->k.index_entry = (INDEX_ENTRY_LOCATION *)
                              malloc (sizeof (INDEX_ENTRY_LOCATION));
             k->k.index_entry->index_name
@@ -101,10 +96,7 @@ copy_associated_info (ASSOCIATED_INFO *info, ASSOCIATED_INFO *new_info)
             k->k.index_entry->number = k_ref->k.index_entry->number;
             break;
           }
-        case extra_none:
-        case extra_flag:
-          break;
-        default:
+        default: /* could incorrectly be extra_none or extra_flag */
           fatal ("copy_associated_info: unknown extra type");
           break;
         }
@@ -143,7 +135,7 @@ copy_tree_internal (ELEMENT* current)
       ELEMENT *child = current->e.c->contents.list[i];
       ELEMENT *added = copy_tree_internal (child);
       if (child->e.c->parent)
-        /* the parent of new is set in add_to_element* */
+        /* the parent of new is set in add_*to_element* */
         add_element_to_element_contents (new, added);
       else
         add_to_contents_as_array (new, added);
@@ -808,7 +800,6 @@ print_element_extra (ELEMENT *element, int level,
   size_t i;
   int j;
   char *info_prepended;
-
   static ADDITIONAL_INFO_NAME_VAL_LIST info_strings;
   ASSOCIATED_INFO *a = &element->e.c->extra_info;
 
@@ -893,10 +884,7 @@ print_element_extra (ELEMENT *element, int level,
                        entry_loc->index_name, entry_loc->number);
             break;
           }
-        case extra_none:
-          continue;
-          break;
-        default:
+        default: /* could incorrectly be extra_none or extra_flag */
           fatal ("Unknown extra type");
           return;
           break;
