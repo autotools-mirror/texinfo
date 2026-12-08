@@ -827,27 +827,6 @@ print_info_strings (ADDITIONAL_INFO_NAME_VAL_LIST *info_strings, int level,
     free (info_prepended);
 }
 
-static void
-add_info_name_string_value (ADDITIONAL_INFO_NAME_VAL_LIST *info_strings,
-                            const char *name, const char *value)
-{
-  char *string;
-  if (!value)
-    /*
-    xasprintf (&string, "%s", " UNDEF");
-     */
-    {
-      char *message;
-      xasprintf (&message, "FATAL: extra string NULL: %s", name);
-      fatal (message);
-      free (message);
-    }
-  else
-    xasprintf (&string, "{%s}", value);
-  add_info_name_value (info_strings, name, string);
-  free (string);
-}
-
 static char *
 print_root_command (const ELEMENT *element)
 {
@@ -911,7 +890,7 @@ print_element_extra (ELEMENT *element, int level,
 
   #define store_flag(flag) \
   if (element->flags & EF_##flag) \
-    add_info_name_string_value (&info_strings, #flag, "1");
+    add_info_name_value (&info_strings, #flag, "{1}");
 
   /* node */
   store_flag(isindex)
@@ -939,19 +918,22 @@ print_element_extra (ELEMENT *element, int level,
   for (i = 0; i < a->info_number; i++)
     {
       const KEY_PAIR *k_pair = &a->info[i];
-      int need_free = 1;
-      int is_string = 0;
       char *value;
+      const char *key_name = associated_info_table[k_pair->key].name;
       switch (associated_info_table[k_pair->key].type)
         {
         case extra_string:
-          value = k_pair->k.string;
-          is_string = 1;
-          need_free = 0;
+          if (!k_pair->k.string)
+            {
+              char *message;
+              xasprintf (&message, "FATAL: extra string NULL: %s", key_name);
+              fatal (message);
+              free (message);
+            }
+          xasprintf (&value, "{%s}", k_pair->k.string);
           break;
         case extra_integer:
-          xasprintf (&value, "%d", k_pair->k.integer);
-          is_string = 1;
+          xasprintf (&value, "{%d}", k_pair->k.integer);
           break;
         case extra_string_list:
           {
@@ -990,22 +972,13 @@ print_element_extra (ELEMENT *element, int level,
           break;
         default:
           fatal ("Unknown extra type");
-          need_free = 0;
-          value = "UNKNOWN";
+          return;
           break;
         }
 
-      if (!is_string)
-        add_info_name_value (&info_strings,
-                             associated_info_table[k_pair->key].name,
-                             value);
-      else
-        add_info_name_string_value (&info_strings,
-                                    associated_info_table[k_pair->key].name,
-                                    value);
+      add_info_name_value (&info_strings, key_name, value);
 
-      if (need_free)
-        free (value);
+      free (value);
     }
   free (elements_values_list.list);
 
