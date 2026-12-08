@@ -267,7 +267,7 @@ enter_index_entry (enum command_id index_type_cmd,
       free (ignored_chars.text);
     }
 
-  /* put in extra "misc_args" as an array with two elements in Perl */
+  /* put in extra "index_entry" as an array with two elements in Perl */
   {
     INDEX_ENTRY_LOCATION *index_entry = (INDEX_ENTRY_LOCATION *)
            malloc (sizeof (INDEX_ENTRY_LOCATION));

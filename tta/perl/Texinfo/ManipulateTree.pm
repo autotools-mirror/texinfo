@@ -460,7 +460,8 @@ sub _print_element_associated_info($$$;$$) {
     $result .= (' ' x $level) . $info_prepended . "$key:";
     if ($ref eq '') {
       if (!defined(${value})) {
-        $result .= ' UNDEF';
+        die("FATAL: extra string undef: $key");
+        #$result .= ' UNDEF';
       } else {
         $result .= "{${value}}";
       }

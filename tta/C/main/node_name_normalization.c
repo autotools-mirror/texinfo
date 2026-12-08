@@ -217,7 +217,7 @@ convert_to_normalized_internal (const ELEMENT *e, TEXT *result)
 }
 #undef ADD
 
-/* Return value to be freed by caller. */
+/* Return value to be freed by caller.  Never returns NULL. */
 char *
 convert_to_normalized (const ELEMENT *e)
 {

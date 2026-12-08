@@ -619,7 +619,6 @@ handle_comma (ELEMENT *current, const char **line_inout)
             {
               /* Condition is missing */
               debug ("C|INLINE COND MISSING");
-              /* add_extra_string (command_element, AI_key_format, 0); */
             }
           else
             {

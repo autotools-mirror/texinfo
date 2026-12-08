@@ -2838,16 +2838,14 @@ associate_internal_references (DOCUMENT *document)
 
           char *normalized
             = convert_to_node_identifier (tmp);
-          if (normalized)
+          if (strcmp (normalized, ""))
             {
-              if (strlen (normalized))
-                {
-                  add_extra_string (label_element, AI_key_normalized,
-                                    normalized);
-                }
-              else
-                free (normalized);
+              add_extra_string (label_element, AI_key_normalized,
+                                normalized);
             }
+          else
+            free (normalized);
+
           destroy_element (tmp);
         }
 
@@ -3103,16 +3101,13 @@ new_node_menu_entry (const NODE_RELATIONS *node_relations, int use_sections)
       normalized = convert_to_node_identifier (tmp);
       destroy_element (tmp);
 
-      if (normalized)
+      if (strcmp (normalized, ""))
         {
-          if (strlen (normalized))
-            {
-              add_extra_string (menu_entry_node, AI_key_normalized,
-                                normalized);
-            }
-          else
-            free (normalized);
-         }
+          add_extra_string (menu_entry_node, AI_key_normalized,
+                            normalized);
+        }
+      else
+        free (normalized);
     }
   /* seems that it may happen, if there is leading parenthesised text? */
   if (parsed_entry_node.manual_content)

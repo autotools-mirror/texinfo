@@ -833,7 +833,15 @@ add_info_name_string_value (ADDITIONAL_INFO_NAME_VAL_LIST *info_strings,
 {
   char *string;
   if (!value)
+    /*
     xasprintf (&string, "%s", " UNDEF");
+     */
+    {
+      char *message;
+      xasprintf (&message, "FATAL: extra string NULL: %s", name);
+      fatal (message);
+      free (message);
+    }
   else
     xasprintf (&string, "{%s}", value);
   add_info_name_value (info_strings, name, string);

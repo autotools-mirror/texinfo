@@ -862,6 +862,9 @@ txi_ext_set_element_attribute_integer_list (ELEMENT *element,
 {
   enum ai_key_name key = find_associated_info_key (attribute);
 
+  if (!value)
+    return 0;
+
   if (key)
     {
       enum extra_type k_type = associated_info_table[key].type;
@@ -879,6 +882,9 @@ txi_ext_set_element_attribute_string_list (ELEMENT *element,
                       const char *attribute, STRING_LIST *value)
 {
   enum ai_key_name key = find_associated_info_key (attribute);
+
+  if (!value)
+    return 0;
 
   if (key)
     {

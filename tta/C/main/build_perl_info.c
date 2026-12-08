@@ -261,9 +261,6 @@ void element_to_perl_hash (ELEMENT *e, int avoid_recursion);
    the elements in E don't have 'sv' set, set it to an empty
    hash table, or create it if there is no parent element, indicating the
    element is not in the tree.
-   Note that not having 'sv' set should be rare (actually never happen),
-   as the contents children are processed before the extra
-   information where build_perl_array is called.
  */
 /* Unused */
 AV *
@@ -288,8 +285,8 @@ build_perl_array (const ELEMENT_LIST *e_l, int avoid_recursion)
             }
           else
             {
-              /* NOTE should not be possible, all the elements in
-                 extra_contents should be in-tree.  Checked in 2023.
+              /* NOTE was not possible, all the elements in
+                 extra_contents were in-tree.
                */
               static TEXT message;
               char *debug_str = print_element_debug (element, 1);
@@ -333,7 +330,8 @@ build_perl_const_element_array (const CONST_ELEMENT_LIST *e_l)
           else
             {
               /* NOTE should not be possible, all the elements should be
-                 in-tree.
+                 in-tree, and the tree should have been built before the
+                 relations built by calling the current function.
                */
               static TEXT message;
               char *debug_str = print_element_debug (f, 1);
@@ -364,7 +362,7 @@ static U32 HSH_file_name = 0;
 static U32 HSH_line_nr = 0;
 static U32 HSH_macro = 0;
 
-AV *
+static AV *
 build_integer_list (const INTEGER_LIST *integer_list)
 {
   AV *av;
@@ -382,7 +380,7 @@ build_integer_list (const INTEGER_LIST *integer_list)
   return av;
 }
 
-SV *
+static SV *
 build_extra_index_entry (const INDEX_ENTRY_LOCATION *entry_loc)
 {
   AV *av;
@@ -402,9 +400,7 @@ build_extra_index_entry (const INDEX_ENTRY_LOCATION *entry_loc)
   return newRV_noinc ((SV *) av);
 }
 
-/* The SV returned holds one reference in addition to the reference kept in C
-   for object that have a reference kept in C */
-SV *
+static SV *
 build_key_pair_info (const KEY_PAIR *k)
 {
   enum ai_key_name key;
@@ -448,75 +444,6 @@ build_key_pair_info (const KEY_PAIR *k)
       break;
     }
   return 0;
-}
-
-static int
-build_associated_info (HV *extra, const ASSOCIATED_INFO *a)
-{
-  int nr_info = 0;
-
-  dTHX;
-
-  if (a->info_number > 0)
-    {
-      size_t i;
-
-      for (i = 0; i < a->info_number; i++)
-        {
-          const KEY_PAIR *k = &a->info[i];
-          enum ai_key_name key = k->key;
-          enum extra_type k_type = associated_info_table[key].type;
-          const char *key_name;
-          SV *sv;
-
-          if (k_type == extra_none)
-            continue;
-
-          key_name = associated_info_table[key].name;
-
-          nr_info++;
-
-          sv = build_key_pair_info (k);
-           /*
-          if (sv && SvROK((SV*) sv))
-            fprintf (stderr, "EXTRA %s %p %d\n", key_name, (HV *)SvRV ((SV *) sv), SvREFCNT ((SV *) (HV *)SvRV ((SV *) sv)));
-            */
-          if (sv)
-            hv_store (extra, key_name, strlen (key_name), sv, 0);
-        }
-    }
-  return nr_info;
-}
-
-static void
-store_extra_additional_info (const ELEMENT *e, const ASSOCIATED_INFO *a,
-                             HV **extra_hv)
-{
-  HV *hv;
-  int nr_info;
-
-  dTHX;
-
-  if (*extra_hv == 0)
-    hv = newHV ();
-  else
-    hv = *extra_hv;
-
-  nr_info = build_associated_info (hv, a);
-
-  if (*extra_hv == 0)
-    {
-      if (nr_info > 0)
-        {
-          HV *element_hv = (HV *) SvRV ((SV*) e->sv);
-          *extra_hv = hv;
-          hv_store (element_hv, "extra", strlen ("extra"),
-                    newRV_noinc ((SV *)hv), 0);
-        }
-      else
-      /* release the hash reference, nothing was store inside */
-        SvREFCNT_dec (hv);
-    }
 }
 
 static void
@@ -618,13 +545,12 @@ store_source_mark_list (const ELEMENT *e)
 
 
 static void
-store_extra_flag (ELEMENT *e, const char *key, HV **extra_hv)
+store_extra_flag (HV *element_hv, const char *key, HV **extra_hv)
 {
   dTHX;
 
   if (*extra_hv == 0)
     {
-      HV *element_hv = (HV *) SvRV ((SV*) e->sv);
       *extra_hv = (HV *) newHV ();
       hv_store (element_hv, "extra", strlen ("extra"),
                 newRV_noinc ((SV *)*extra_hv), HSH_extra);
@@ -789,7 +715,7 @@ element_to_perl_hash (ELEMENT *e, int avoid_recursion)
 
 #define store_flag(flag) \
   if (e->flags & EF_##flag) \
-    store_extra_flag (e, #flag, &extra_hv); \
+    store_extra_flag (element_hv, #flag, &extra_hv); \
 
   /* node */
   store_flag(isindex)
@@ -833,8 +759,60 @@ element_to_perl_hash (ELEMENT *e, int avoid_recursion)
         }
     }
 
-  store_extra_additional_info (e, &e->e.c->extra_info,
-                               &extra_hv);
+  if (e->e.c->extra_info.info_number > 0)
+    {
+  /* number of actually stored extra data (ie not extra_none).  In practice,
+     the extra_none type is never set; it is there to have 0 be different
+     from used extra types, so we should have (nr_info == a->info_number).
+
+     We still keep open the possibility to have extra_none set for a removed
+     extra information with the code below.
+   */
+      int nr_info = 0;
+      const ASSOCIATED_INFO *a = &e->e.c->extra_info;
+      size_t i;
+      HV *extra_info_hv = 0;
+
+      if (!extra_hv)
+        {
+          extra_info_hv = newHV ();
+          extra_hv = extra_info_hv;
+        }
+
+      for (i = 0; i < a->info_number; i++)
+        {
+          const KEY_PAIR *k = &a->info[i];
+          enum ai_key_name key = k->key;
+          enum extra_type k_type = associated_info_table[key].type;
+          const char *key_name;
+          SV *sv;
+
+          if (k_type == extra_none)
+            continue;
+
+          key_name = associated_info_table[key].name;
+
+          nr_info++;
+
+          sv = build_key_pair_info (k);
+           /*
+          if (sv && SvROK((SV*) sv))
+            fprintf (stderr, "EXTRA %s %p %d\n", key_name, (HV *)SvRV ((SV *) sv), SvREFCNT ((SV *) (HV *)SvRV ((SV *) sv)));
+            */
+          if (sv)
+            hv_store (extra_hv, key_name, strlen (key_name), sv, 0);
+        }
+
+      if (extra_info_hv) /* newly allocated HV */
+        {
+          if (nr_info == 0)
+            /* release the hash, nothing was stored inside */
+            hv_undef (extra_hv);
+          else
+            hv_store (element_hv, "extra", strlen ("extra"),
+                      newRV_noinc ((SV *)extra_hv), 0);
+        }
+    }
 
   if (e->e.c->associated_unit)
     {

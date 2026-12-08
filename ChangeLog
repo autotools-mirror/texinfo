@@ -1,5 +1,37 @@
 2026-12-08  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_set_element_attribute_integer_list)
+	(txi_ext_set_element_attribute_string_list), tta/C/main/extra.c
+	(add_extra_string_list, add_extra_integer_list, add_extra_index_entry)
+	(add_extra_string, add_extra_string_dup): document in comment that
+	caller should make sure that add_extra_* argument should not be NULL
+	and remove check that argument is not NUll.  Check in swig interface
+	functions that argument value is not NULL.  Call add_extra_string in
+	add_extra_string_dup.
+
+	* tta/C/main/extra.c (get_associated_info_key): minor code
+	modifications to remove some conditions, no functional change
+	intended.
+
+	* tta/C/main/manipulate_tree.c (add_info_name_string_value),
+	tta/perl/Texinfo/ManipulateTree.pm (_print_element_associated_info):
+	abort if string in extra is undef/NULL.
+
+	* tta/C/main/build_perl_info.c (store_extra_flag)
+	(element_to_perl_hash): pass HV to store_extra_flag instead of
+	element.
+
+	* tta/C/main/build_perl_info.c (element_to_perl_hash): inline
+	build_associated_info and store_extra_additional_info in
+	element_to_perl_hash.
+
+	* tta/C/structuring_transfo/structuring.c
+	(associate_internal_references, new_node_menu_entry): remove a
+	condition, as convert_to_node_identifier never returns NULL.
+
+2026-12-08  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/TODO: update
 
 2026-12-08  Patrice Dumas  <pertusus@free.fr>

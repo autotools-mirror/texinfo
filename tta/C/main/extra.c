@@ -37,22 +37,21 @@ get_associated_info_key (ASSOCIATED_INFO *a, enum ai_key_name key)
       if (a->info[i].key == key)
         {
           destroy_key_pair_value (&a->info[i]);
-          break;
+          return &a->info[i];
         }
     }
-  if (i == a->info_number)
-    {
-      if (a->info_number == a->info_space)
-        {
-          a->info = realloc (a->info,
-                              (a->info_space += 5) * sizeof (KEY_PAIR));
-          if (!a->info)
-            fatal ("realloc failed");
-        }
-      a->info_number++;
 
-      a->info[i].key = key;
+  /* if here, i == a->info_number */
+  if (a->info_number == a->info_space)
+    {
+      a->info = realloc (a->info,
+                         (a->info_space += 5) * sizeof (KEY_PAIR));
+      if (!a->info)
+        fatal ("realloc failed");
     }
+  a->info_number++;
+
+  a->info[i].key = key;
 
   return &a->info[i];
 }
@@ -76,11 +75,10 @@ check_key_type_or_abort (enum ai_key_name key, enum extra_type type,
     return 1;
 }
 
+/* the caller should make sure that VALUE is not NULL */
 void
 add_extra_string_list (ELEMENT *e, enum ai_key_name key, STRING_LIST *value)
 {
-  if (!value) return;
-
   if (check_key_type_or_abort (key, extra_string_list, "add_extra_string_list"))
     {
       KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
@@ -88,11 +86,10 @@ add_extra_string_list (ELEMENT *e, enum ai_key_name key, STRING_LIST *value)
     }
 }
 
+/* the caller should make sure that VALUE is not NULL */
 void
 add_extra_integer_list (ELEMENT *e, enum ai_key_name key, INTEGER_LIST *value)
 {
-  if (!value) return;
-
   if (check_key_type_or_abort (key, extra_integer_list, "add_extra_integer_list"))
     {
       KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
@@ -100,12 +97,11 @@ add_extra_integer_list (ELEMENT *e, enum ai_key_name key, INTEGER_LIST *value)
     }
 }
 
+/* the caller should make sure that VALUE is not NULL */
 void
 add_extra_index_entry (ELEMENT *e, enum ai_key_name key,
                        INDEX_ENTRY_LOCATION *value)
 {
-  if (!value) return;
-
   if (check_key_type_or_abort (key, extra_index_entry, "add_extra_index_entry"))
     {
       KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
@@ -113,6 +109,7 @@ add_extra_index_entry (ELEMENT *e, enum ai_key_name key,
     }
 }
 
+/* the caller should make sure that the string VALUE is not NULL */
 void
 add_extra_string (ELEMENT *e, enum ai_key_name key, char *value)
 {
@@ -126,11 +123,7 @@ add_extra_string (ELEMENT *e, enum ai_key_name key, char *value)
 void
 add_extra_string_dup (ELEMENT *e, enum ai_key_name key, const char *value)
 {
-  if (check_key_type_or_abort (key, extra_string, "add_extra_string"))
-    {
-      KEY_PAIR *k = get_associated_info_key (&e->e.c->extra_info, key);
-      k->k.string = strdup (value);
-    }
+  add_extra_string (e, key, strdup (value));
 }
 
 void

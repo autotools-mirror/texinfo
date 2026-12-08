@@ -42,11 +42,7 @@ AV *build_section_relations_list (const SECTION_RELATIONS_LIST *list);
 AV *build_node_relations_list (const NODE_RELATIONS_LIST *list);
 AV *build_heading_relations_list (const HEADING_RELATIONS_LIST *list);
 
-SV *build_extra_index_entry (const INDEX_ENTRY_LOCATION *entry_loc);
-
 void pass_source_info_hash (const SOURCE_INFO *source_info, HV *hv);
-
-SV *build_key_pair_info (const KEY_PAIR *k);
 
 void pass_errors (const ERROR_MESSAGE_LIST *error_list, AV *av);
 SV *pass_errors_to_hv (const ERROR_MESSAGE_LIST *error_messages,
