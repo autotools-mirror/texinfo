@@ -21,7 +21,6 @@
 #include <string.h>
 #include <stdlib.h>
 #include <stdio.h>
-#include <inttypes.h>
 #include "unistr.h"
 
 #include "source_mark_types.h"
@@ -987,89 +986,19 @@ parse_node_manual (ELEMENT *node, NODE_SPEC_EXTRA *content_indices)
    Tree detailed print code.  Used in *.t tests and for debugging.
  */
 
-/* set_element_tree_numbers does nothing as there are no reference
-   to tree elements in the tree extra information currently, consistently
-   no command is selected, so this function has no effect.
-  */
-
-/* since it has no effect set to a noop and rename the function
-   implementing the code that would have been useful otherwise */
-uintptr_t
-set_element_tree_numbers (ELEMENT *element, uintptr_t current_nr)
-{
-  return 0;
-}
-
-/* implementaiton to reuse if references to tree elements in the tree
-   extra information is readded */
-uintptr_t
-unused_set_element_tree_numbers (ELEMENT *element, uintptr_t current_nr)
-{
-  size_t i;
-  if (type_data[element->type].flags & TF_text)
-    return current_nr;
-
-  enum command_id data_cmd = element_builtin_data_cmd (element);
-
-  /* no reference to other commands in tree for now.  The useless
-     condition on data_cmd is there to silence compiler warnings */
-  if (0 && data_cmd == CM_node)
-     /*
-      (data_cmd == CM_node
-       || (command_data[data_cmd].flags & CF_sectioning_heading))
-       */
-    {
-
-      if (element->flags & EF_copy || element->flags & EF_numbered)
-        {
-          char *debug_str = print_element_debug (element, 1);
-          if (element->flags & EF_copy)
-            fprintf (stderr, "WARNING: can't number, copy is set: %p '%s'\n",
-                             element, debug_str);
-          /* NOTE not possible for now, but this has happened in tests in
-             the past.  It may have been because of a bug.
-             If/when this code can be tested again, it should be checked
-             if this bug is still there and if yes, it should be fixed.
-          else
-            fprintf (stderr, "WARNING: already numbered: %p E%"
-                                 PRIuPTR " '%s'\n", element,
-                   (uintptr_t) element->elt_copy, debug_str);
-           */
-          free (debug_str);
-        }
-      else
-        {
-      /* set that flag to mark that a number is stored */
-        element->flags |= EF_numbered;
-
-      /* put number in elt_copy */
-        element->elt_copy = (ELEMENT *)current_nr;
-
-        current_nr++;
-      }
-    }
-
-  for (i = 0; i < element->e.c->contents.number; i++)
-    current_nr
-      = set_element_tree_numbers (element->e.c->contents.list[i], current_nr);
-
-  return current_nr;
-}
-
 #define SOURCE_MARK_PREPEND ">"
 
-static uintptr_t
+static void
 print_source_marks (ELEMENT *element, int level, const char *prepended,
-                    uintptr_t current_nr, TEXT *result,
-                    const char *fname_encoding, int use_filename,
-                    int show_element_pointer)
+                    TEXT *result, const char *fname_encoding,
+                    int use_filename, int show_element_pointer)
 {
   char *s_mark_prepended;
   size_t i;
   int j;
 
   if (!element->source_mark_list || element->source_mark_list->number == 0)
-    return current_nr;
+    return;
 
   if (prepended)
     xasprintf (&s_mark_prepended, "%s%s", prepended,
@@ -1121,24 +1050,22 @@ print_source_marks (ELEMENT *element, int level, const char *prepended,
 
       if (s_mark->element)
         {
-          current_nr = print_tree_details (s_mark->element, level+1,
-                        s_mark_prepended, current_nr, result,
+          print_tree_details (s_mark->element, level+1,
+                              s_mark_prepended, result,
                         fname_encoding, use_filename, show_element_pointer);
         }
     }
 
   if (prepended)
     free (s_mark_prepended);
-
-  return current_nr;
 }
 
 #undef SOURCE_MARK_PREPEND
 
-static uintptr_t
+static void
 print_text_element (ELEMENT *element, int level, const char *prepended,
-                    uintptr_t current_nr, TEXT *result,
-                    const char *fname_encoding, int use_filename)
+                    TEXT *result, const char *fname_encoding,
+                    int use_filename)
 {
   const char *type = 0;
   char *element_text = debug_protect_eol (element->e.text->text);
@@ -1153,17 +1080,13 @@ print_text_element (ELEMENT *element, int level, const char *prepended,
     text_printf (result, "{%s}\n", element_text);
   free (element_text);
 
-  current_nr = print_source_marks (element, level, prepended,
-                                   current_nr, result, fname_encoding,
-                                   use_filename, 0);
-
-  return current_nr;
+  print_source_marks (element, level, prepended, result,
+                     fname_encoding, use_filename, 0);
 }
 
 typedef struct ADDITIONAL_INFO_NAME_VAL {
     const char *name;
     char *value;
-    int need_eol;
 } ADDITIONAL_INFO_NAME_VAL;
 
 typedef struct ADDITIONAL_INFO_NAME_VAL_LIST {
@@ -1174,7 +1097,7 @@ typedef struct ADDITIONAL_INFO_NAME_VAL_LIST {
 
 static void
 add_info_name_value (ADDITIONAL_INFO_NAME_VAL_LIST *info_strings,
-                           const char *name, const char *value, int need_eol)
+                           const char *name, const char *value)
 {
   ADDITIONAL_INFO_NAME_VAL *name_value;
   if (info_strings->number + 1 >= info_strings->space)
@@ -1190,7 +1113,6 @@ add_info_name_value (ADDITIONAL_INFO_NAME_VAL_LIST *info_strings,
   name_value = &info_strings->list[info_strings->number];
   name_value->name = name;
   name_value->value = strdup (value);
-  name_value->need_eol = need_eol;
 
   info_strings->number++;
 }
@@ -1239,11 +1161,8 @@ print_info_strings (ADDITIONAL_INFO_NAME_VAL_LIST *info_strings, int level,
       text_append (result, info_prepended);
       text_append (result, name_value->name);
       text_append_n (result, ":", 1);
-      if (name_value->need_eol)
-        text_append_n (result, "\n", 1);
       text_append (result, name_value->value);
-      if (!name_value->need_eol)
-        text_append_n (result, "\n", 1);
+      text_append_n (result, "\n", 1);
 
       free (name_value->value);
     }
@@ -1263,51 +1182,8 @@ add_info_name_string_value (ADDITIONAL_INFO_NAME_VAL_LIST *info_strings,
     xasprintf (&string, "%s", " UNDEF");
   else
     xasprintf (&string, "{%s}", value);
-  add_info_name_value (info_strings, name, string, 0);
+  add_info_name_value (info_strings, name, string);
   free (string);
-}
-
-static uintptr_t
-print_element_add_prepend_info (ELEMENT *element, int level,
-                                const char *prepended, uintptr_t current_nr,
-                                TEXT *result, const char *fname_encoding,
-                                int use_filename, int show_element_pointer)
-{
-  char *info_prepended;
-  if (prepended)
-    xasprintf (&info_prepended, "%s%s", prepended,
-               ADDITIONAL_INFO_PREPEND);
-  else
-    info_prepended = ADDITIONAL_INFO_PREPEND;
-
-  current_nr = print_tree_details (element, level, info_prepended,
-                          current_nr, result, fname_encoding, use_filename,
-                          show_element_pointer);
-
-  if (prepended)
-    free (info_prepended);
-
-  return current_nr;
-}
-
-
-/* not called for now as there are no extra element, content, direction
- */
-char *
-element_number_or_error (const ELEMENT *element)
-{
-  char *result;
-  if (element->flags & EF_numbered)
-    {
-      xasprintf (&result, "E%" PRIuPTR, element->elt_copy);
-    }
-  else
-    {
-      char *element_debug = print_element_debug (element, 0);
-      xasprintf (&result, "MISSING: %s", element_debug);
-      free (element_debug);
-    }
-  return result;
 }
 
 static char *
@@ -1353,12 +1229,10 @@ root_command_element_string (const ELEMENT *element)
   return root_command_texi;
 }
 
-/* NOTE there are currently no extra element, content, direction
- */
-static uintptr_t
+static void
 print_element_extra (ELEMENT *element, int level,
-                    const char *prepended, uintptr_t current_nr,
-                    TEXT *result, const char *fname_encoding,
+                    const char *prepended, TEXT *result,
+                    const char *fname_encoding,
                     int use_filename, int show_element_pointer)
 {
   size_t i;
@@ -1403,7 +1277,6 @@ print_element_extra (ELEMENT *element, int level,
   for (i = 0; i < a->info_number; i++)
     {
       const KEY_PAIR *k_pair = &a->info[i];
-      int need_eol = 0;
       int need_free = 1;
       int is_string = 0;
       char *value;
@@ -1418,30 +1291,6 @@ print_element_extra (ELEMENT *element, int level,
           xasprintf (&value, "%d", k_pair->k.integer);
           is_string = 1;
           break;
-        case extra_element:
-          {
-            const ELEMENT *element = k_pair->k.const_element;
-            char *element_value = element_number_or_error (element);
-            xasprintf (&value, "[%s]", element_value);
-            free (element_value);
-            break;
-          }
-        case extra_element_oot:
-          {
-            TEXT info_e_text;
-            text_init (&info_e_text);
-            text_append (&info_e_text, "");
-            current_nr
-              = set_element_tree_numbers (k_pair->k.element, current_nr);
-            current_nr
-              = print_element_add_prepend_info (k_pair->k.element, level+1,
-                                       prepended, current_nr, &info_e_text,
-                                       fname_encoding, use_filename,
-                                       show_element_pointer);
-            value = info_e_text.text;
-            need_eol = 1;
-            break;
-          }
         case extra_string_list:
           {
             char *values_string = join_string_list (k_pair->k.string_list, 0);
@@ -1474,63 +1323,6 @@ print_element_extra (ELEMENT *element, int level,
                        entry_loc->index_name, entry_loc->number);
             break;
           }
-        case extra_container:
-          { /* node_content and node_manual */
-            /* Contains references to elements in tree, including
-               text elements that we do not want to number, so instead we
-               present the Texinfo code */
-            char *container_value = convert_to_texinfo (k_pair->k.element);
-            /* can contain end of line if it corresponds to a @ref first
-               argument */
-            value = debug_protect_eol (container_value);
-            free (container_value);
-            is_string = 1;
-            break;
-          }
-        case extra_contents:
-          {
-            size_t j;
-            const CONST_ELEMENT_LIST *l = k_pair->k.const_list;
-            char *joined_values;
-            for (j = 0; j < l->number; j++)
-              {
-                const ELEMENT *e = l->list[j];
-                char *element_value = element_number_or_error (e);
-                add_string (&elements_values_list, element_value);
-                free (element_value);
-              }
-            joined_values = join_string_list (&elements_values_list, 0);
-            clear_string_list (&elements_values_list);
-            xasprintf (&value, "EC[%s]", joined_values);
-            free (joined_values);
-            break;
-          }
-        case extra_directions:
-          {
-            size_t d;
-            const ELEMENT * const *l = k_pair->k.directions;
-            char *joined_values;
-
-            for (d = 0; d < directions_length; d++)
-              {
-                if (l[d])
-                  {
-                    const char *d_key = direction_names[d];
-                    const ELEMENT *e = l[d];
-                    char *element_str = element_number_or_error (e);
-                    char *direction_value;
-                    xasprintf (&direction_value, "%s->%s", d_key, element_str);
-                    free (element_str);
-                    add_string (&elements_values_list, direction_value);
-                    free (direction_value);
-                  }
-              }
-            joined_values = join_string_list (&elements_values_list, 0);
-            clear_string_list (&elements_values_list);
-            xasprintf (&value, "D[%s]", joined_values);
-            free (joined_values);
-            break;
-          }
         case extra_none:
           continue;
           break;
@@ -1543,7 +1335,7 @@ print_element_extra (ELEMENT *element, int level,
       if (!is_string)
         add_info_name_value (&info_strings,
                              associated_info_table[k_pair->key].name,
-                             value, need_eol);
+                             value);
       else
         add_info_name_string_value (&info_strings,
                                     associated_info_table[k_pair->key].name,
@@ -1555,18 +1347,14 @@ print_element_extra (ELEMENT *element, int level,
   free (elements_values_list.list);
 
   print_info_strings (&info_strings, level, prepended, result);
-  return current_nr;
 }
 
 #undef ADDITIONAL_INFO_PREPEND
 
-/* a number is given in argument as out of tree elements may need to be
-   numbered too */
-uintptr_t
+void
 print_element_details (ELEMENT *element, int level, const char *prepended,
-                              uintptr_t current_nr, TEXT *result,
-                              const char *fname_encoding, int use_filename,
-                              int show_element_pointer)
+                       TEXT *result, const char *fname_encoding,
+                       int use_filename, int show_element_pointer)
 {
   int j;
   enum command_id data_cmd = 0;
@@ -1581,18 +1369,12 @@ print_element_details (ELEMENT *element, int level, const char *prepended,
 
   if (type_data[element->type].flags & TF_text)
     {
-      current_nr = print_text_element (element, level, prepended,
-                                       current_nr, result, fname_encoding,
-                                       use_filename);
-      return current_nr;
+      print_text_element (element, level, prepended, result, fname_encoding,
+                          use_filename);
+      return;
     }
 
   text_append_n (result, "*", 1);
-
-  if (element->flags & EF_numbered)
-    {
-      text_printf (result, "%" PRIuPTR " ", element->elt_copy);
-    }
 
   if (element->type)
     text_append (result, type_data[element->type].name);
@@ -1639,84 +1421,38 @@ print_element_details (ELEMENT *element, int level, const char *prepended,
 
   text_append_n (result, "\n", 1);
 
-  current_nr = print_element_extra (element, level, prepended,
-                                    current_nr, result, fname_encoding,
-                                    use_filename, show_element_pointer);
+  print_element_extra (element, level, prepended, result, fname_encoding,
+                       use_filename, show_element_pointer);
 
-  current_nr = print_source_marks (element, level, prepended,
-                                   current_nr, result, fname_encoding,
-                                   use_filename, show_element_pointer);
-  return current_nr;
+  print_source_marks (element, level, prepended, result, fname_encoding,
+                      use_filename, show_element_pointer);
 }
 
 /* if SHOW_ELEMENT_POINTER is set, show the element pointer address too.
    Should only be set for debugging when called from tree_print_details */
-uintptr_t
+void
 print_tree_details (ELEMENT *element, int level, const char *prepended,
-                              uintptr_t current_nr, TEXT *result,
-                              const char *fname_encoding, int use_filename,
-                              int show_element_pointer)
+                    TEXT *result, const char *fname_encoding,
+                    int use_filename, int show_element_pointer)
 {
   if (show_element_pointer)
     text_printf (result, "EE %p\n", element);
-  current_nr = print_element_details (element, level, prepended,
-                      current_nr, result, fname_encoding, use_filename,
-                      show_element_pointer);
+  print_element_details (element, level, prepended, result,
+                         fname_encoding, use_filename, show_element_pointer);
 
   if (!(type_data[element->type].flags & TF_text))
     {
       size_t i;
 
       for (i = 0; i < element->e.c->contents.number; i++)
-        current_nr
-          = print_tree_details (element->e.c->contents.list[i], level +1,
-                                prepended, current_nr, result,
-                                fname_encoding, use_filename,
-                                show_element_pointer);
+        print_tree_details (element->e.c->contents.list[i], level +1,
+                            prepended, result, fname_encoding,
+                            use_filename, show_element_pointer);
     }
-
-  return current_nr;
 }
 
-void
-remove_element_tree_numbers (ELEMENT *element)
-{
-  size_t i;
-  ASSOCIATED_INFO *a;
 
-  if (type_data[element->type].flags & TF_text)
-    return;
-
-  a = &element->e.c->extra_info;
-
-  if (element->flags & EF_numbered)
-    {
-      element->elt_copy = 0;
-      element->flags &= ~EF_numbered;
-    }
-
-  for (i = 0; i < a->info_number; i++)
-    {
-      const KEY_PAIR *k_pair = &a->info[i];
-      switch (associated_info_table[k_pair->key].type)
-        {
-        case extra_element_oot:
-          remove_element_tree_numbers (k_pair->k.element);
-          break;
-        default:
-          break;
-        }
-    }
-
-  for (i = 0; i < element->e.c->contents.number; i++)
-    remove_element_tree_numbers (element->e.c->contents.list[i]);
-}
-
-/* no reference to other elements in extra information currently
-   (no extra element, content, direction), therefore no need for
-   element numbers to refer to.
-   The calls to set_element_tree_numbers and remove_element_tree_numbers
-   are thus commented out.
+/*
    If SHOW_ELEMENT_POINTER is set, show the element pointer address too.
    Should only be set manually for debugging.
  */
@@ -1725,21 +1461,12 @@ tree_print_details (ELEMENT *tree, const char *fname_encoding,
                     int use_filename, int show_element_pointer)
 {
   TEXT result;
-  uintptr_t current_nr = 0;
 
   text_init (&result);
   text_append (&result, "");
 
-  /*
-  current_nr = set_element_tree_numbers (tree, 0);
-   */
-
-  print_tree_details (tree, 0, 0, current_nr, &result, fname_encoding,
-                         use_filename, show_element_pointer);
-
-  /*
-  remove_element_tree_numbers (tree);
-   */
+  print_tree_details (tree, 0, 0, &result, fname_encoding,
+                      use_filename, show_element_pointer);
 
   return result.text;
 }
@@ -1754,7 +1481,7 @@ element_print_details (ELEMENT *element, const char *fname_encoding,
   text_init (&result);
   text_append (&result, "");
 
-  print_element_details (element, 0, 0, 0, &result, fname_encoding,
+  print_element_details (element, 0, 0, &result, fname_encoding,
                          use_filename, 1);
 
   return result.text;

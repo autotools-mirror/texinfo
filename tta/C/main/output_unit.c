@@ -1208,10 +1208,10 @@ print_output_unit (const OUTPUT_UNIT *output_unit, int use_filename)
    to number elements.  The argument CURRENT_NR should be the numbering
    function return value.
  */
-static uintptr_t
+static void
 print_output_units_details (OUTPUT_UNIT_LIST *output_units,
-                         uintptr_t current_nr, TEXT *result,
-                         const char *fname_encoding, int use_filename)
+                            TEXT *result, const char *fname_encoding,
+                            int use_filename)
 {
   TEXT directions_text;
   /* those not in the directions field */
@@ -1290,17 +1290,14 @@ print_output_units_details (OUTPUT_UNIT_LIST *output_units,
           for (j = 0; j < output_unit->unit_contents.number; j++)
             {
               ELEMENT *element = output_unit->unit_contents.list[j];
-              current_nr = print_tree_details (element, 1, 0, current_nr,
-                                                  result, fname_encoding,
-                                                  use_filename, 0);
+              print_tree_details (element, 1, 0,result, fname_encoding,
+                                  use_filename, 0);
             }
         }
     }
 
   free_string_list (&ou_directions);
   free (directions_text.text);
-
-  return current_nr;
 }
 
 /* for debugging */
@@ -1309,13 +1306,12 @@ output_units_print_details (OUTPUT_UNIT_LIST *output_units,
                             const char *fname_encoding, int use_filename)
 {
   TEXT result;
-  uintptr_t current_nr = 0;
 
   text_init (&result);
   text_append (&result, "");
 
-  print_output_units_details (output_units, current_nr, &result,
-                              fname_encoding, use_filename);
+  print_output_units_details (output_units, &result, fname_encoding,
+                              use_filename);
 
   return result.text;
 }
@@ -1324,23 +1320,13 @@ char *
 print_output_units_tree_details (OUTPUT_UNIT_LIST *output_units, ELEMENT *tree,
                                  const char *fname_encoding, int use_filename)
 {
-  uintptr_t current_nr = 0;
-
   TEXT result;
 
   text_init (&result);
   text_append (&result, "");
 
- /*
-  current_nr = set_element_tree_numbers (tree, 0);
-  */
-
-  current_nr = print_output_units_details (output_units,
-                        current_nr, &result, fname_encoding, use_filename);
-
- /*
-  remove_element_tree_numbers (tree);
-  */
+  print_output_units_details (output_units, &result, fname_encoding,
+                              use_filename);
 
   return result.text;
 }

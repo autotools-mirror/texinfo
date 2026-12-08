@@ -96,16 +96,9 @@ sub do_units_directions_pages($$;$$) {
 sub print_output_units_tree_details($$;$$) {
   my ($output_units, $tree, $fname_encoding, $use_filename) = @_;
 
-  my $current_nr = 0;
-  #$current_nr
-  #  = Texinfo::ManipulateTree::set_element_tree_numbers($tree, $current_nr);
-
-  my $output_unit_result;
-  ($current_nr, $output_unit_result)
-    = print_output_units_details($output_units, $current_nr,
-                                 $fname_encoding, $use_filename);
-
-  #Texinfo::ManipulateTree::remove_element_tree_numbers($tree);
+  my $output_unit_result
+    = print_output_units_details($output_units, $fname_encoding,
+                                 $use_filename);
 
   return $output_unit_result;
 }

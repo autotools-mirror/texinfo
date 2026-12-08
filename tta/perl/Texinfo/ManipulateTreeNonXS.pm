@@ -78,23 +78,11 @@ sub SvREFCNT($;$) {
 
 
 
-# No reference to other elements in extra information currently
-# (no extra element, content, direction), therefore no need for
-# element numbers to refer to.
-# The calls to set_element_tree_numbers and remove_element_tree_numbers
-# are thus commented out.
 sub tree_print_details($;$$) {
   my ($tree, $fname_encoding, $use_filename) = @_;
 
-  my $result;
-
-  my $current_nr = 0;
-  #$current_nr = set_element_tree_numbers($tree, 0);
-
-  ($current_nr, $result) = print_tree_details($tree, 0, undef, $current_nr,
-                                             $fname_encoding, $use_filename);
-
-  #remove_element_tree_numbers($tree);
+  my $result = print_tree_details($tree, 0, undef, $fname_encoding,
+                                  $use_filename);
 
   return $result;
 }

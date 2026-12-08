@@ -76,9 +76,6 @@ enum extra_type {
 /* either a @def* line command or a def_line type
    Not in Perl */
 #define EF_def_line                      0x0800
-/* transiently used for numbering of the elements for the representation
-   of the tree.  Not currently used. */
-#define EF_numbered                      0x1000
 /* an added element, not in the initial tree.  Not systematically set,
    only when useful */
 #define EF_added                         0x2000

@@ -791,8 +791,8 @@ sub print_output_unit($;$) {
 }
 
 
-sub print_output_units_details($$;$$) {
-  my ($output_units, $current_nr, $fname_encoding, $use_filename) = @_;
+sub print_output_units_details($;$$) {
+  my ($output_units, $fname_encoding, $use_filename) = @_;
 
   my $result = '';
 
@@ -846,10 +846,9 @@ sub print_output_units_details($$;$$) {
 
     if (exists($output_unit->{'unit_contents'})) {
       foreach my $element (@{$output_unit->{'unit_contents'}}) {
-        my $element_result;
-        ($current_nr, $element_result)
+        my $element_result
           = Texinfo::ManipulateTree::print_tree_details($element,
-                 1, undef, $current_nr, $fname_encoding, $use_filename);
+                          1, undef, $fname_encoding, $use_filename);
         $result .= $element_result;
       }
     }
@@ -859,7 +858,7 @@ sub print_output_units_details($$;$$) {
     delete $output_unit->{'_index'};
   }
 
-  return ($current_nr, $result);
+  return $result;
 }
 
 sub debug_print_output_unit($) {

@@ -491,57 +491,14 @@ sub tree_remove_references($;$$) {
 
 
 
-sub set_element_tree_numbers($$);
-
-# does nothing as there are no reference to tree elements
-# in the tree extra information currently, consistently no command
-# is selected, so this function has no effect.
-sub set_element_tree_numbers($$) {
-  my ($element, $current_nr) = @_;
-
-  if (exists($element->{'text'})) {
-    return $current_nr;
-  }
-
-  my $type = $element->{'type'};
-  my $cmdname = $element->{'cmdname'};
-
-  my $builtin_cmdname;
-
-  if ($type eq 'definfoenclose_command') {
-    $builtin_cmdname = 'definfoenclose_command';
-  } elsif (defined($cmdname)) {
-    $builtin_cmdname = $cmdname;
-  }
-
-  if ($builtin_cmdname
-      # no reference to other commands in tree for now
-      and (0)
-      #and ($builtin_cmdname eq 'node'
-      #  or $Texinfo::Commands::sectioning_heading_commands{$builtin_cmdname})
-    # no reason for this to happen, but if it does, avoid clobbering
-      and not exists($element->{'_number'})) {
-    $element->{'_number'} = $current_nr;
-    $current_nr++;
-  }
-
-  if (exists($element->{'contents'})) {
-    foreach my $content (@{$element->{'contents'}}) {
-      $current_nr = set_element_tree_numbers($content, $current_nr);
-    }
-  }
-  return $current_nr;
-}
-
 my $SOURCE_MARK_PREPEND = '>';
 
-sub print_tree_details($$$$;$$);
+sub print_tree_details($$$;$$);
 
-sub _print_source_marks($$$$;$$) {
-  my ($element, $level, $prepended, $current_nr, $fname_encoding,
-      $use_filename) = @_;
+sub _print_source_marks($$$;$$) {
+  my ($element, $level, $prepended, $fname_encoding, $use_filename) = @_;
 
-  return ($current_nr, '') if (!exists($element->{'source_marks'}));
+  return '' if (!exists($element->{'source_marks'}));
 
   my $s_mark_prepended;
   if (defined($prepended)) {
@@ -568,16 +525,15 @@ sub _print_source_marks($$$$;$$) {
     $result .= "\n";
 
     if (exists($s_mark->{'element'})) {
-      my $element_result;
-      ($current_nr, $element_result)
+      my $element_result
        = print_tree_details($s_mark->{'element'}, $level+1,
-                         $s_mark_prepended, $current_nr, $fname_encoding,
+                         $s_mark_prepended, $fname_encoding,
                          $use_filename);
       $result .= $element_result;
     }
   }
 
-  return ($current_nr, $result);
+  return $result;
 }
 
 sub _print_text_element($$$;$$) {
@@ -599,51 +555,6 @@ sub _print_text_element($$$;$$) {
   $result .= "\n";
 
   return $result;
-}
-
-my $ADDITIONAL_INFO_PREPEND = '|';
-
-sub _print_element_add_prepend_info($$$$;$$) {
-  my ($element, $level, $prepended, $current_nr, $fname_encoding,
-      $use_filename) = @_;
-
-  my $info_prepended;
-  if (defined($prepended)) {
-    $info_prepended = $prepended . $ADDITIONAL_INFO_PREPEND;
-  } else {
-    $info_prepended = $ADDITIONAL_INFO_PREPEND;
-  }
-
-  return print_tree_details($element, $level, $info_prepended, $current_nr,
-                               $fname_encoding, $use_filename);
-}
-
-# extra elements out of tree.  Corresponds to C AI_KEYS_LIST element_oot
-#my @extra_out_of_tree = ('def_index_element', 'def_index_ref_element');
-my @extra_out_of_tree = ();
-
-my %out_of_tree_element_name;
-foreach my $name (@extra_out_of_tree) {
-  $out_of_tree_element_name{$name} = 1;
-}
-
-# from Texinfo::Structuring
-my @node_directions_names = ('next', 'prev', 'up');
-
-# not called for now, see _print_element_associated_info
-sub element_number_or_error($) {
-  my $element = shift;
-
-  if (ref($element) eq ''
-      or ref($element) ne 'Texinfo::TreeElement') {
-    cluck("element_number_or_error: not an hash: $element\n");
-  }
-
-  if (exists($element->{'_number'})) {
-    return "E$element->{'_number'}";
-  } else {
-    return "MISSING: ".Texinfo::Common::debug_print_element($element);
-  }
 }
 
 sub _print_root_command($) {
@@ -692,15 +603,15 @@ sub _debug_protect_eol($) {
   return $line;
 }
 
-# currently no element ARRAY
-# therefore no call to element_number_or_error
-sub _print_element_associated_info($$$$;$$) {
-  my ($associated_info, $level, $prepended, $current_nr,
-      $fname_encoding, $use_filename) = @_;
+my $ADDITIONAL_INFO_PREPEND = '|';
+
+sub _print_element_associated_info($$$;$$) {
+  my ($associated_info, $level, $prepended, $fname_encoding,
+      $use_filename) = @_;
 
   my @keys = sort(keys(%$associated_info));
 
-  return ($current_nr, '') if (!scalar(@keys));
+  return '' if (!scalar(@keys));
 
   my $info_prepended;
   if (defined($prepended)) {
@@ -712,7 +623,6 @@ sub _print_element_associated_info($$$$;$$) {
   my $result = '';
 
   foreach my $key (@keys) {
-    my $had_eol = 0;
     my $value = $associated_info->{$key};
     my $ref = ref($value);
     $result .= (' ' x $level) . $info_prepended . "$key:";
@@ -721,41 +631,6 @@ sub _print_element_associated_info($$$$;$$) {
         $result .= ' UNDEF';
       } else {
         $result .= "{${value}}";
-      }
-    } elsif ($ref eq 'Texinfo::TreeElement'
-             and $out_of_tree_element_name{$key}) {
-      # currently no extra_element_oot, only extra_element_info
-      my $info_e_text;
-      ($current_nr, $info_e_text)
-        = _print_element_add_prepend_info($value, $level+1, $prepended,
-                                          $current_nr,
-                                          $fname_encoding, $use_filename);
-      $result .= "\n$info_e_text";
-      $had_eol = 1;
-    } elsif ($ref eq 'Texinfo::TreeElement') {
-      if ($extra_directions{$key}) {
-        # no corresponding key currently (would have been extra_directions)
-        my @directions_strings;
-        foreach my $d_key (@node_directions_names) {
-          if (exists($value->{$d_key})) {
-            my $e = $value->{$d_key};
-            my $element_str = element_number_or_error($e);
-            push @directions_strings, "${d_key}->$element_str";
-          }
-        }
-        $result .= 'D['.join('|', @directions_strings).']';
-      # sync with main/tree_types.h AI_KEYS_LIST extra_container
-      # no corresponding key currently.
-      #} elsif ($key eq 'a_container_type') {
-      } elsif (0) {
-        my $container_value
-          = Texinfo::Convert::Texinfo::convert_to_texinfo($value);
-        $container_value = _debug_protect_eol($container_value);
-        $result .= "{$container_value}";
-      } else {
-        # no corresponding key currently (would have been extra_element)
-        my $element_value = element_number_or_error($value);
-        $result .= "[$element_value]";
       }
     # sync with main/tree_types.h AI_KEYS_LIST extra_string_list
     # and extra_integer_list
@@ -771,20 +646,11 @@ sub _print_element_associated_info($$$$;$$) {
     } elsif ($key eq 'index_entry' or $key eq 'associated_index_entry') {
       my ($index_name, $number) = @{$value};
       $result .= "I{${index_name},${number}}";
-    } elsif ($ref eq 'ARRAY') {
-      # no corresponding key currently (would have been extra_contents)
-      my @elts_list;
-      foreach my $e (@$value) {
-        push @elts_list, element_number_or_error($e);
-      }
-      $result .= 'EC['.join('|', @elts_list).']';
     }
-    if (!$had_eol) {
-      $result .= "\n";
-    }
+    $result .= "\n";
   }
 
-  return ($current_nr, $result);
+  return $result;
 }
 
 sub print_element_base($$$;$$) {
@@ -810,10 +676,6 @@ sub print_element_base($$$;$$) {
 
   $result .= '*';
   #$result .= "$element:".refcount($element).": ";
-
-  if (exists($element->{'_number'})) {
-    $result .= "$element->{'_number'} ";
-  }
 
   $result .= $element->{'type'};
 
@@ -855,103 +717,60 @@ sub print_element_base($$$;$$) {
   return $result;
 }
 
-sub print_element_details($$$$;$$) {
-  my ($element, $level, $prepended, $current_nr, $fname_encoding,
-      $use_filename) = @_;
+sub print_element_details($$$;$$) {
+  my ($element, $level, $prepended, $fname_encoding, $use_filename) = @_;
 
   my $result
-      = print_element_base($element, $level, $prepended,
-                           $fname_encoding, $use_filename);
+      = print_element_base($element, $level, $prepended, $fname_encoding,
+                           $use_filename);
 
   if (exists($element->{'text'})) {
-    my $source_marks_result;
-    ($current_nr, $source_marks_result)
-      = _print_source_marks($element, $level, $prepended, $current_nr,
-                            $fname_encoding, $use_filename);
+    my $source_marks_result
+      = _print_source_marks($element, $level, $prepended, $fname_encoding,
+                            $use_filename);
 
     $result .= $source_marks_result;
-    return ($current_nr, $result);
+    return $result;
   }
 
   if (exists($element->{'extra'})) {
-    my $result_info;
-    my $extra = $element->{'extra'};
-
-    foreach my $extra_oot (@extra_out_of_tree) {
-      if (exists($extra->{$extra_oot})) {
-        $current_nr = set_element_tree_numbers($extra->{$extra_oot},
-                                               $current_nr);
-      }
-    }
-
-    ($current_nr, $result_info)
-      = _print_element_associated_info($extra, $level, $prepended,
-                                       $current_nr,
+    my $result_info
+      = _print_element_associated_info($element->{'extra'}, $level, $prepended,
                                        $fname_encoding, $use_filename);
     $result .= $result_info;
   }
 
-  my $source_marks_result;
-  ($current_nr, $source_marks_result)
-    = _print_source_marks($element, $level, $prepended, $current_nr,
-                          $fname_encoding, $use_filename);
+  my $source_marks_result
+    = _print_source_marks($element, $level, $prepended, $fname_encoding,
+                          $use_filename);
   $result .= $source_marks_result;
 
-  return ($current_nr, $result);
+  return $result;
 }
 
 # only used for debugging
 sub element_print_details($;$$) {
   my ($element, $fname_encoding, $use_filename) = @_;
 
-  return print_element_details($element, 0, undef, 0, $fname_encoding,
+  return print_element_details($element, 0, undef, $fname_encoding,
                                $use_filename);
 }
 
-sub print_tree_details($$$$;$$) {
-  my ($element, $level, $prepended, $current_nr, $fname_encoding,
-      $use_filename) = @_;
+sub print_tree_details($$$;$$) {
+  my ($element, $level, $prepended, $fname_encoding, $use_filename) = @_;
 
-  my $result;
-  ($current_nr, $result) = print_element_details($element, $level, $prepended,
-                                  $current_nr, $fname_encoding, $use_filename);
+  my $result = print_element_details($element, $level, $prepended,
+                                     $fname_encoding, $use_filename);
 
   if (exists($element->{'contents'})) {
     foreach my $content (@{$element->{'contents'}}) {
-      my $content_result;
-      ($current_nr, $content_result)
+      my $content_result
         = print_tree_details($content, $level+1, $prepended,
-                                $current_nr, $fname_encoding, $use_filename);
+                             $fname_encoding, $use_filename);
       $result .= $content_result;
     }
   }
-  return ($current_nr, $result);
-}
-
-sub remove_element_tree_numbers($);
-
-sub remove_element_tree_numbers($) {
-  my $element = shift;
-
-  if (exists($element->{'text'})) {
-    return;
-  }
-
-  delete $element->{'_number'};
-
-  if (exists($element->{'extra'})) {
-    foreach my $extra_oot (@extra_out_of_tree) {
-      if (exists($element->{'extra'}->{$extra_oot})) {
-        remove_element_tree_numbers($element->{'extra'}->{$extra_oot});
-      }
-    }
-  }
-
-  if (exists($element->{'contents'})) {
-    foreach my $content (@{$element->{'contents'}}) {
-      remove_element_tree_numbers($content);
-    }
-  }
+  return $result;
 }
 
 
