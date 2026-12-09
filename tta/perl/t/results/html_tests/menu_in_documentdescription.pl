@@ -42,7 +42,7 @@ $result_tree_text{'menu_in_documentdescription'} = '*document_root C3
      *menu_entry_node C4
      |manual_content:A{1|1}
      |node_content:A{3|3}
-     |normalized:{b}
+     |normalized_target:{b}
       {normal_text:(}
       {normal_text:f}
       {normal_text:)}

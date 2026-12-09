@@ -133,13 +133,13 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@xref C1 l22
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-chap-no-name}
+    |normalized_target:{in-chap-no-name}
      {normal_text:in chap no name}
    {normal_text:\\n}
    *normal_command@xref C2 l23
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-chap-no-name}
+    |normalized_target:{in-chap-no-name}
      {normal_text:in chap no name}
     *brace_arg C2
      {spaces_before_argument: }
@@ -148,7 +148,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@xref C3 l24
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-chap-no-name}
+    |normalized_target:{in-chap-no-name}
      {normal_text:in chap no name}
     *brace_arg C2
      {spaces_before_argument: }
@@ -162,13 +162,13 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@xref C1 l26
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{normal}
+    |normalized_target:{normal}
      {normal_text:normal}
    {normal_text:\\n}
    *normal_command@xref C2 l27
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{normal}
+    |normalized_target:{normal}
      {normal_text:normal}
     *brace_arg C2
      {spaces_before_argument: }
@@ -177,7 +177,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@xref C3 l28
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{normal}
+    |normalized_target:{normal}
      {normal_text:normal}
     *brace_arg C2
      {spaces_before_argument: }
@@ -199,13 +199,13 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@xref C1 l32
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-chap-empty-name}
+    |normalized_target:{in-chap-empty-name}
      {normal_text:in chap empty name}
    {normal_text:\\n}
    *normal_command@xref C2 l33
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-chap-empty-name}
+    |normalized_target:{in-chap-empty-name}
      {normal_text:in chap empty name}
     *brace_arg C2
      {spaces_before_argument: }
@@ -214,7 +214,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@xref C3 l34
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-chap-empty-name}
+    |normalized_target:{in-chap-empty-name}
      {normal_text:in chap empty name}
     *brace_arg C2
      {spaces_before_argument: }
@@ -228,13 +228,13 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@xref C1 l36
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{normal}
+    |normalized_target:{normal}
      {normal_text:normal}
    {normal_text:\\n}
    *normal_command@xref C2 l37
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{normal}
+    |normalized_target:{normal}
      {normal_text:normal}
     *brace_arg C2
      {spaces_before_argument: }
@@ -243,7 +243,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@xref C3 l38
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{normal}
+    |normalized_target:{normal}
      {normal_text:normal}
     *brace_arg C2
      {spaces_before_argument: }
@@ -257,13 +257,13 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@xref C1 l40
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-Top}
+    |normalized_target:{in-Top}
      {normal_text:in Top}
    {normal_text:\\n}
    *normal_command@xref C1 l41
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Not-here_0021}
+    |normalized_target:{Not-here_0021}
      {normal_text:Not here!}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -294,7 +294,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{secc2}
+    |normalized_target:{secc2}
      {normal_text:secc2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -304,7 +304,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{in-Top}
+    |normalized_target:{in-Top}
      {normal_text:in Top}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -314,7 +314,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Not-here_0021}
+    |normalized_target:{Not-here_0021}
      {normal_text:Not here!}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -324,7 +324,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{in-chap-no-name}
+    |normalized_target:{in-chap-no-name}
      {normal_text:in chap no name}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -334,7 +334,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{normal}
+    |normalized_target:{normal}
      {normal_text:normal}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -344,7 +344,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{in-chap-empty-name}
+    |normalized_target:{in-chap-empty-name}
      {normal_text:in chap empty name}
     {menu_entry_separator:::}
     *menu_entry_description C1

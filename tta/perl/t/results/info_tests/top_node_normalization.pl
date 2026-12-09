@@ -25,13 +25,13 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
    *normal_command@xref C1 l3
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:TOP}
    {normal_text:. }
    *normal_command@xref C1 l3
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:tOP}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:tOP}
     {menu_entry_separator:::}
     *menu_entry_description C1

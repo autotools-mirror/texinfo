@@ -1514,8 +1514,8 @@ sub _convert($$)
               my $linkend = '';
               my $node_arg = $element->{'contents'}->[0];
               if ($node_arg and $node_arg->{'extra'}
-                  and defined($node_arg->{'extra'}->{'normalized'})) {
-                $linkend = " linkend=\"$node_arg->{'extra'}->{'normalized'}\"";
+                  and defined($node_arg->{'extra'}->{'normalized_target'})) {
+                $linkend = " linkend=\"$node_arg->{'extra'}->{'normalized_target'}\"";
               }
               my $link_text = $section_name;
               $link_text = $node_name if (! defined($link_text));

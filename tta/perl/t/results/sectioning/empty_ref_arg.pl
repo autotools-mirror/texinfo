@@ -25,7 +25,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
    *normal_command@ref C2 l3
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{first}
+    |normalized_target:{first}
      {normal_text:first}
     *brace_arg C2
      {spaces_before_argument: }
@@ -34,7 +34,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
    *normal_command@ref C3 l4
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{first}
+    |normalized_target:{first}
      {normal_text:first}
     *brace_arg C1
      {spaces_before_argument: }
@@ -45,7 +45,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
    *normal_command@ref C3 l5
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{first}
+    |normalized_target:{first}
      {normal_text:first}
     *brace_arg C2
      {spaces_before_argument: }
@@ -57,7 +57,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
    *normal_command@ref C3 l6
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{first}
+    |normalized_target:{first}
      {normal_text:first}
     *brace_arg C6
      {spaces_before_argument: }

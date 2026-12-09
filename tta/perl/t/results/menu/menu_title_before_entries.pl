@@ -32,7 +32,7 @@ $result_tree_text{'menu_title_before_entries'} = '*document_root C3
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-subnode}
+    |normalized_target:{chap-subnode}
      {normal_text:chap subnode}
     {menu_entry_separator:::}
     *menu_entry_description C1

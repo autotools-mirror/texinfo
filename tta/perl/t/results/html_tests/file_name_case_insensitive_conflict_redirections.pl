@@ -102,7 +102,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
    *normal_command@xref C1 l18
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{foo}
+    |normalized_target:{foo}
      {normal_text:foo}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -110,7 +110,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
    *normal_command@xref C1 l20
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Foo}
+    |normalized_target:{Foo}
      {normal_text:Foo}
    {normal_text:\\n}
 ';

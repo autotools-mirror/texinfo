@@ -37,7 +37,7 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1

@@ -44,7 +44,7 @@ NodeForward: [U1]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{second-node}
+    |normalized_target:{second-node}
      {normal_text:second node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -76,11 +76,11 @@ NodeBack: [U0]
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{first}
+   |normalized_target:{first}
     {normal_text:first}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{first}
+   |normalized_target:{first}
     {normal_text:first}
     {spaces_after_argument:\\n}
   *paragraph C1

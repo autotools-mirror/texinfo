@@ -72,7 +72,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_chap'} = '*document_root C5
    *normal_command@pxref C1 l11
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-copying}
+    |normalized_target:{a-in-copying}
      {normal_text:a in copying}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_chap'} = '*document_root C5
    *normal_command@pxref C1 l15
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-copying}
+    |normalized_target:{a-in-copying}
      {normal_text:a in copying}
    {normal_text:\\n}
 ';

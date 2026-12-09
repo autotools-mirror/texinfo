@@ -25,7 +25,7 @@ $result_tree_text{'unknown_node_direction_novalidate'} = '*document_root C2
     {normal_text:one arg2}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{two-arg}
+   |normalized_target:{two-arg}
     {spaces_before_argument: }
     {normal_text:two arg}
     {spaces_after_argument:\\n}

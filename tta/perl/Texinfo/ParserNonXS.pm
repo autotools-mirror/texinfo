@@ -4154,7 +4154,7 @@ sub _end_line_misc_line($$$) {
           my $normalized
        = Texinfo::Convert::NodeNameNormalization::convert_to_node_identifier(
                                       $node_content);
-          $node_line_arg->{'extra'}->{'normalized'} = $normalized;
+          $node_line_arg->{'extra'}->{'normalized_target'} = $normalized;
         }
       }
     }

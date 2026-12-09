@@ -32,7 +32,7 @@ $result_tree_text{'macro_in_menu_description'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Copying-Conditions}
+    |normalized_target:{Copying-Conditions}
      {normal_text:Copying Conditions}
     {menu_entry_separator:::          }
     *menu_entry_description C1

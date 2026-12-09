@@ -119,7 +119,7 @@ sub get_node_node_childs_from_sectioning($) {
   return @node_childs;
 }
 
-# For each internal reference command, set the 'normalized' key, in the
+# For each internal reference command, set the 'normalized_target' key, in the
 # @*ref first argument or in 'menu_entry_node' extra.
 # The implementation is here and not in StructuringNonXS.pm because it
 # is used in a test of the Perl implementation.
@@ -154,7 +154,7 @@ sub _associate_internal_references($) {
       my $normalized =
         Texinfo::Convert::NodeNameNormalization::convert_to_node_identifier(
                               $tmp);
-      $label_element->{'extra'}->{'normalized'} = $normalized
+      $label_element->{'extra'}->{'normalized_target'} = $normalized
         if (defined($normalized) and $normalized ne '');
     }
 
@@ -162,7 +162,7 @@ sub _associate_internal_references($) {
       # similar messages are output in _check_menu_entry
       next;
     } elsif (exists($label_element->{'extra'})) {
-      my $normalized = $label_element->{'extra'}->{'normalized'};
+      my $normalized = $label_element->{'extra'}->{'normalized_target'};
       if (!defined($normalized)
           or !defined($identifier_target->{$normalized})) {
         if (!$customization_information->get_conf('novalidate')) {
@@ -324,7 +324,7 @@ sub new_node_menu_entry($;$) {
       my $tmp
        = Texinfo::TreeElement::new({'type' => 'generic_container',
         'contents' => [@{$menu_entry_node->{'contents'}}[$begin .. $end]]});
-      $menu_entry_node->{'extra'}->{'normalized'}
+      $menu_entry_node->{'extra'}->{'normalized_target'}
       = Texinfo::Convert::NodeNameNormalization::convert_to_node_identifier(
              $tmp);
     }

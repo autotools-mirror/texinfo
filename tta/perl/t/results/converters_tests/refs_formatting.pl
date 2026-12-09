@@ -42,7 +42,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *normal_command@ref C2 l4
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -58,7 +58,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *normal_command@ref C3 l5
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     *brace_arg
     *brace_arg C1
@@ -110,7 +110,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *normal_command@ref C4 l8
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -308,7 +308,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *normal_command@ref C2 l19
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028pman_0029anode}
+    |normalized_target:{_0028pman_0029anode}
      {normal_text:(pman)anode}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -324,7 +324,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *normal_command@ref C3 l20
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028pman_0029anode}
+    |normalized_target:{_0028pman_0029anode}
      {normal_text:(pman)anode}
     *brace_arg
     *brace_arg C1
@@ -376,7 +376,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *normal_command@ref C4 l23
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028pman_0029anode}
+    |normalized_target:{_0028pman_0029anode}
      {normal_text:(pman)anode}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -593,7 +593,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *normal_command@inforef C1 l35
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
    {normal_text:\\n}
    *normal_command@code C1 l36
@@ -607,7 +607,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *normal_command@inforef C2 l36
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     *brace_arg C2
      {spaces_before_argument: }

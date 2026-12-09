@@ -61,7 +61,7 @@ $result_tree_text{'anchor_before_top'} = '*document_root C5
    *normal_command@pxref C1 l10
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-before-Top}
+    |normalized_target:{a-before-Top}
      {normal_text:a before Top}
    {normal_text:\\n}
 ';

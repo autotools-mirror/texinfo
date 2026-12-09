@@ -120,7 +120,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
       *normal_command@ref C2 l19
        *brace_arg C3
        |node_content:A{0|2}
-       |normalized:{a-new-node}
+       |normalized_target:{a-new-node}
         {normal_text:a }
         *normal_command@*
         {normal_text: new node}
@@ -182,7 +182,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     *normal_command@xref C1 l33
      *brace_arg C3
      |node_content:A{0|2}
-     |normalized:{a-new-node}
+     |normalized_target:{a-new-node}
       {normal_text:a }
       *normal_command@*
       {normal_text: new node}

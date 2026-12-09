@@ -1016,12 +1016,6 @@ C<@end> or C<@documentencoding>.
 
 =over
 
-=item C<@abbr>
-
-=item C<@acronym>
-
-The first argument normalized is in I<normalized>.
-
 =item C<@anchor>
 
 =item C<@float>
@@ -1145,7 +1139,7 @@ corresponding to the node name.  The node name argument has a I<target_identifie
 key for the node identifier.  Node directions arguments also have a
 I<manual_content> key if there is an associated external manual name holding
 the indices of the beginning and end of the contents corresponding to the
-manual name, excluding the parentheses, and a I<normalized> key for the
+manual name, excluding the parentheses, and a I<normalized_target> key for the
 normalized label, built as specified in the I<HTML Xref> Texinfo documentation
 node.
 

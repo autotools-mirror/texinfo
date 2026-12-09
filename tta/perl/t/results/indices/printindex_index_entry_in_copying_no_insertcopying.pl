@@ -148,7 +148,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1

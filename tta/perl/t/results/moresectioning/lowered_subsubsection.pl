@@ -35,7 +35,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Chapter}
+    |normalized_target:{Chapter}
      {normal_text:Chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -75,7 +75,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Section}
+    |normalized_target:{Section}
      {normal_text:Section}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -115,7 +115,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Subsection}
+    |normalized_target:{Subsection}
      {normal_text:Subsection}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -155,7 +155,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Subsubsection}
+    |normalized_target:{Subsubsection}
      {normal_text:Subsubsection}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -165,7 +165,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Lowered-subsec}
+    |normalized_target:{Lowered-subsec}
      {normal_text:Lowered subsec}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -228,7 +228,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Lowered-subsubsection}
+    |normalized_target:{Lowered-subsubsection}
      {normal_text:Lowered subsubsection}
     {menu_entry_separator:::}
     *menu_entry_description C1

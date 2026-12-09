@@ -145,7 +145,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Section}
+    |normalized_target:{Section}
      {normal_text:Section}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -185,7 +185,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Subsection}
+    |normalized_target:{Subsection}
      {normal_text:Subsection}
     {menu_entry_separator:::}
     *menu_entry_description C1

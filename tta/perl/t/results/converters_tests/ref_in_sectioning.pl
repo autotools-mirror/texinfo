@@ -35,13 +35,13 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *normal_command@ref C1 l4
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{node}
+     |normalized_target:{node}
       {normal_text:node}
     {normal_text: (}
     *normal_command@pxref C1 l4
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{node}
+     |normalized_target:{node}
       {normal_text:node}
     {normal_text:) (}
     *normal_command@pxref C5 l4
@@ -67,7 +67,7 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -77,7 +77,7 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap}
+    |normalized_target:{chap}
      {normal_text:chap}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -141,7 +141,7 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *normal_command@ref C1 l15
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{node}
+     |normalized_target:{node}
       {normal_text:node}
     {normal_text: just node}
     {spaces_after_argument:\\n}
@@ -159,13 +159,13 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *normal_command@ref C1 l17
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{node}
+     |normalized_target:{node}
       {normal_text:node}
     {normal_text: (}
     *normal_command@pxref C1 l17
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{node}
+     |normalized_target:{node}
       {normal_text:node}
     {normal_text:) (}
     *normal_command@pxref C5 l17
@@ -195,7 +195,7 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *normal_command@ref C2 l19
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{node}
+     |normalized_target:{node}
       {normal_text:node}
      *brace_arg C2
       {spaces_before_argument: }
@@ -215,7 +215,7 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *normal_command@ref C3 l21
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{node}
+     |normalized_target:{node}
       *normal_command@code C1 l21
        *brace_container C1
         {normal_text:node}

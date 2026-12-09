@@ -2193,14 +2193,15 @@ sub format_ref($$$$) {
 
   if (exists($node_arg->{'extra'})
       # excludes external nodes, as only internal refs get an extra normalized
-      and defined($node_arg->{'extra'}->{'normalized'})
+      and defined($node_arg->{'extra'}->{'normalized_target'})
       # exclude external nodes again, in case internal refs get normalized
       and !defined($args->[3])
       and !defined($args->[4])
       and defined($identifiers_target)
-      and exists($identifiers_target->{$node_arg->{'extra'}->{'normalized'}})) {
+      and exists($identifiers_target->{
+                      $node_arg->{'extra'}->{'normalized_target'}})) {
     $target_element
-      = $identifiers_target->{$node_arg->{'extra'}->{'normalized'}};
+      = $identifiers_target->{$node_arg->{'extra'}->{'normalized_target'}};
     $label_element
       = Texinfo::Common::get_label_element($target_element);
     # cannot happen, target of references must have contents
@@ -4232,11 +4233,11 @@ sub _convert($$) {
         my $node_description;
         my $long_description = 0;
         if (defined($menu_entry_node) and exists($menu_entry_node->{'extra'})
-            and defined($menu_entry_node->{'extra'}->{'normalized'})
+            and defined($menu_entry_node->{'extra'}->{'normalized_target'})
             and $identifiers_target
-              ->{$menu_entry_node->{'extra'}->{'normalized'}}) {
+              ->{$menu_entry_node->{'extra'}->{'normalized_target'}}) {
           my $node_element = $identifiers_target
-              ->{$menu_entry_node->{'extra'}->{'normalized'}};
+              ->{$menu_entry_node->{'extra'}->{'normalized_target'}};
           if ($node_element->{'cmdname'} eq 'node'
               and exists($self->{'document'})) {
             my $nodes_list = $self->{'document'}->nodes_list();

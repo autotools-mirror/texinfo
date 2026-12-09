@@ -35,7 +35,7 @@ $result_tree_text{'ref_to_top'} = '*document_root C3
    *normal_command@xref C1 l5
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:TOP}
    {normal_text:.\\n}
 ';

@@ -35,7 +35,7 @@ NodeForward: [U1]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_00e3}
+    |normalized_target:{_00e3}
      *normal_command@~ C1 l4
       *following_arg C1
        {normal_text:a}
@@ -47,7 +47,7 @@ NodeForward: [U1]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{n}
+    |normalized_target:{n}
      {normal_text:n}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -57,7 +57,7 @@ NodeForward: [U1]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_00e2}
+    |normalized_target:{_00e2}
      *normal_command@^ C1 l6
       *following_arg C1
        {normal_text:a}

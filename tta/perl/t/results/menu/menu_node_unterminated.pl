@@ -32,7 +32,7 @@ $result_tree_text{'menu_node_unterminated'} = '*document_root C2
     {menu_entry_separator:: }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{Examples-of-Login-Verification-Functions}
+    |normalized_target:{Examples-of-Login-Verification-Functions}
      {normal_text:Examples of Login Verification Functions}
      {space_at_end_menu_node:\\n}
    *normal_command@end C1 l5

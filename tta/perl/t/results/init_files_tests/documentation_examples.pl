@@ -94,7 +94,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
    *normal_command@xref C1 l13
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{my-node}
+    |normalized_target:{my-node}
      {normal_text:my node}
    *normal_command@footnote C1 l13
    |global_command_number:{1}

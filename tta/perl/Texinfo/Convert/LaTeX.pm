@@ -3701,12 +3701,13 @@ sub _convert($$) {
 
           if ($cmdname ne 'inforef' and $book eq '' and $filename eq ''
               and defined($node_arg) and $node_arg->{'extra'}
-              and defined($node_arg->{'extra'}->{'normalized'})
+              and defined($node_arg->{'extra'}->{'normalized_target'})
               and $identifiers_target
-              and $identifiers_target->{$node_arg->{'extra'}->{'normalized'}}) {
+              and exists($identifiers_target->{
+                       $node_arg->{'extra'}->{'normalized_target'}})) {
             # internal reference
             my $reference
-             = $identifiers_target->{$node_arg->{'extra'}->{'normalized'}};
+             = $identifiers_target->{$node_arg->{'extra'}->{'normalized_target'}};
             my $label_element = Texinfo::Common::get_label_element($reference);
 
             my $section_command;
@@ -3726,7 +3727,7 @@ sub _convert($$) {
               $section_command = $associated_title_command;
             } elsif ($reference->{'cmdname'} ne 'float') {
               my $normalized_name
-                = $node_arg->{'extra'}->{'normalized'};
+                = $node_arg->{'extra'}->{'normalized_target'};
               if ($self->{'normalized_nodes_associated_section'}
                   and $self->{'normalized_nodes_associated_section'}
                                                        ->{$normalized_name}) {

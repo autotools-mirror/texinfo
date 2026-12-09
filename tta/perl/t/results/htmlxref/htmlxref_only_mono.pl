@@ -40,7 +40,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{other-nodes}
+    |normalized_target:{other-nodes}
      {normal_text:other nodes}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -217,7 +217,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *normal_command@ref C1 test_refs.texi:l40
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+    |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
      {normal_text:!_"#$%&\'()*+-.}
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l41
@@ -243,7 +243,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *normal_command@ref C1 test_refs.texi:l45
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+    |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
      {normal_text:/;<=>?[\\]^_`|~}
    *normal_command@*
    {normal_text:\\n}
@@ -270,7 +270,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *normal_command@ref C1 test_refs.texi:l50
     *brace_arg C2
     |node_content:A{1|1}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {spaces_before_argument: }
      {normal_text:Top}
    {normal_text:\\n}
@@ -297,7 +297,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *normal_command@ref C1 test_refs.texi:l55
     *brace_arg C2
     |node_content:A{1|1}
-    |normalized:{local-node}
+    |normalized_target:{local-node}
      {spaces_before_argument:  }
      {normal_text:local   node}
    {normal_text:\\n}
@@ -329,7 +329,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *normal_command@ref C1 test_refs.texi:l61
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028mtexinfo_0029Cross-References}
+    |normalized_target:{_0028mtexinfo_0029Cross-References}
      {normal_text:(mtexinfo)Cross References}
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l62
@@ -362,17 +362,17 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {normal_text:other nodes}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+   |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
     {spaces_before_argument: }
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
@@ -409,7 +409,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *normal_command@ref C1 test_refs.texi:l75
     *brace_arg C2
     |node_content:A{1|1}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {spaces_before_argument: }
      {normal_text:Top}
    {normal_text:\\n}
@@ -434,7 +434,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+    |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
      {normal_text:!_"#$%&\'()*+-.}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -444,7 +444,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+    |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
      {normal_text:/;<=>?[\\]^_`|~}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -454,7 +454,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{local-node}
+    |normalized_target:{local-node}
      {normal_text:local node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -477,17 +477,17 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+   |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
     {spaces_before_argument: }
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{other-nodes}
+   |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{other-nodes}
+   |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
     {spaces_after_argument:\\n}
@@ -514,15 +514,15 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{local-node}
+   |normalized_target:{local-node}
     {normal_text:local   node}
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+   |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{other-nodes}
+   |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
     {spaces_after_argument:\\n}
@@ -550,11 +550,11 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+   |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{other-nodes}
+   |normalized_target:{other-nodes}
     {normal_text:other nodes}
     {spaces_after_argument:\\n}
   *normal_command@example C3 test_refs.texi:l97

@@ -37,7 +37,7 @@ $result_tree_text{'text_before_node'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-node}
+    |normalized_target:{chapter-node}
      {normal_text:chapter node}
     {menu_entry_separator:::}
     *menu_entry_description C1

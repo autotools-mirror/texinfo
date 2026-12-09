@@ -20,7 +20,7 @@ $result_tree_text{'empty_refs'} = '*document_root C1
    *normal_command@xref C1 l2
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{-}
+    |normalized_target:{-}
      *normal_command@asis C1 l2
       *brace_container C1
        {normal_text: }

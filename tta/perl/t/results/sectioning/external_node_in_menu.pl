@@ -37,7 +37,7 @@ $result_tree_text{'external_node_in_menu'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{nchapter1}
+    |normalized_target:{nchapter1}
      {normal_text:nchapter1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -48,7 +48,7 @@ $result_tree_text{'external_node_in_menu'} = '*document_root C7
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{other}
+    |normalized_target:{other}
      {normal_text:(}
      {normal_text:aaa}
      {normal_text:)}
@@ -61,7 +61,7 @@ $result_tree_text{'external_node_in_menu'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{nchapter2}
+    |normalized_target:{nchapter2}
      {normal_text:nchapter2}
     {menu_entry_separator:::}
     *menu_entry_description C1

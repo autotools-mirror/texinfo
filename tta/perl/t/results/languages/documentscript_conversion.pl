@@ -111,7 +111,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    *normal_command@xref C2 l16
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
     *brace_arg C2
      {spaces_before_argument: }
@@ -207,7 +207,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    *normal_command@xref C2 l27
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
     *brace_arg C2
      {spaces_before_argument: }
@@ -240,7 +240,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    *normal_command@xref C2 l33
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
     *brace_arg C2
      {spaces_before_argument: }

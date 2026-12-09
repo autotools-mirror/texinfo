@@ -59,7 +59,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{C1-Sec1}
+    |normalized_target:{C1-Sec1}
      {normal_text:C1 Sec1}
     {menu_entry_separator:::   }
     *menu_entry_description C1
@@ -69,7 +69,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{C1-Sec2}
+    |normalized_target:{C1-Sec2}
      {normal_text:C1 Sec2}
     {menu_entry_separator:::   }
     *menu_entry_description C1
@@ -153,7 +153,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
     {menu_entry_separator:: }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{C2-Sec1}
+    |normalized_target:{C2-Sec1}
      {normal_text:C2 Sec1}
     {menu_entry_separator:.   }
     *menu_entry_description C1
@@ -163,7 +163,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{C2-Sec2}
+    |normalized_target:{C2-Sec2}
      {normal_text:C2 Sec2}
     {menu_entry_separator:::}
     *menu_entry_description C1

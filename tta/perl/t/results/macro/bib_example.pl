@@ -1040,7 +1040,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Introduction}
+    |normalized_target:{Introduction}
      {normal_text:Introduction}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -1050,7 +1050,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{References}
+    |normalized_target:{References}
      {normal_text:References}
      >SOURCEMARKS
      >macro_expansion<start;3>
@@ -1142,7 +1142,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@ref C2 bib-example.texi:l43:@mybibmakeref
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{References}
+    |normalized_target:{References}
      {normal_text:References}
      >SOURCEMARKS
      >macro_expansion<start;6>

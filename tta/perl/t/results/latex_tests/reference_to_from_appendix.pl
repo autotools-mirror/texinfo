@@ -52,7 +52,7 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
    *normal_command@xref C1 l7
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{appendix}
+    |normalized_target:{appendix}
      {normal_text:appendix}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
    *normal_command@xref C1 l12
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chap}
+    |normalized_target:{chap}
      {normal_text:chap}
    {normal_text:.\\n}
 ';

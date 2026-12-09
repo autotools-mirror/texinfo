@@ -37,7 +37,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-2}
+    |normalized_target:{chapter-2}
      {normal_text:chapter 2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -65,7 +65,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
      {menu_entry_leading_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
-     |normalized:{section}
+     |normalized_target:{section}
       {normal_text:section}
      {menu_entry_separator:::}
      *menu_entry_description C1
@@ -93,7 +93,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
      {menu_entry_leading_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
-     |normalized:{section-chap-2}
+     |normalized_target:{section-chap-2}
       {normal_text:section chap 2}
      {menu_entry_separator:::}
      *menu_entry_description C1
@@ -103,7 +103,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
      {menu_entry_leading_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
-     |normalized:{unnumberedsec}
+     |normalized_target:{unnumberedsec}
       {normal_text:unnumberedsec}
      {menu_entry_separator:::}
      *menu_entry_description C1
@@ -149,7 +149,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section}
+    |normalized_target:{section}
      {normal_text:section}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -208,7 +208,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section-chap-2}
+    |normalized_target:{section-chap-2}
      {normal_text:section chap 2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -218,7 +218,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumberedsec}
+    |normalized_target:{unnumberedsec}
      {normal_text:unnumberedsec}
     {menu_entry_separator:::}
     *menu_entry_description C1

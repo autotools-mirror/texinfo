@@ -19,7 +19,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
    *normal_command@ref C1 l3
     *brace_arg C2
     |node_content:A{0|1}
-    |normalized:{XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX}
+    |normalized_target:{XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX}
      {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XX XXX XXX XXX XXX \\n}
      {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XX}
    {normal_text:.\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
        *normal_command@ref C1 l8
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{RRR-RRR-RRR-RRR-RRR-RRR-RRR-RRR-RRR-RRRR}
+        |normalized_target:{RRR-RRR-RRR-RRR-RRR-RRR-RRR-RRR-RRR-RRRR}
          {normal_text:RRR RRR RRR RRR RRR RRR RRR RRR RRR RRRR}
        {normal_text:.\\n}
     *row C2
@@ -69,7 +69,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
        *normal_command@ref C1 l10
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSSSS}
+        |normalized_target:{SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSSSS}
          {normal_text:SSS SSS SSS SSS SSS SSS SSS SSS SSS SSS SSS SSS SSSSS}
        {normal_text:.\\n}
     *row C2
@@ -86,7 +86,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
           *normal_command@ref C1 l11
            *brace_arg C2
            |node_content:A{0|1}
-           |normalized:{XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX}
+           |normalized_target:{XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX}
             {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XX \\n}
             {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XX}
        {normal_text: }
@@ -106,7 +106,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
    *normal_command@ref C1 l16
     *brace_arg C2
     |node_content:A{0|1}
-    |normalized:{XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX}
+    |normalized_target:{XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX}
      {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XX XXX XXX XXX XXX \\n}
      {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XX}
    {normal_text:.\\n}

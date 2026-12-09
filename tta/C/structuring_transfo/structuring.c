@@ -1315,7 +1315,7 @@ check_menu_entry (DOCUMENT *document, enum command_id cmd,
   int warn_debug = (options && options->DEBUG.o.integer > 0);
 
   const char *normalized_menu_node = lookup_extra_string (menu_entry_node,
-                                                    AI_key_normalized);
+                                                  AI_key_normalized_target);
   if (normalized_menu_node)
     {
       const ELEMENT *menu_node = find_identifier_target (identifiers_target,
@@ -1638,7 +1638,7 @@ check_nodes_are_referenced (DOCUMENT *document)
                 continue;
 
               ref_normalized = lookup_extra_string (label_arg,
-                                                    AI_key_normalized);
+                                                    AI_key_normalized_target);
               if (ref_normalized)
                 {
                   const ELEMENT *target
@@ -1864,7 +1864,7 @@ complete_node_tree_with_menus (DOCUMENT *document)
                                                   menu_content, content);
                               const char *normalized
                                 = lookup_extra_string (content,
-                                                       AI_key_normalized);
+                                                   AI_key_normalized_target);
                               if (normalized)
                                 {
                                   menu_node
@@ -2042,7 +2042,7 @@ check_node_tree_menu_structure (DOCUMENT *document)
                       {
                         const char *normalized
                           = lookup_extra_string (content,
-                                                 AI_key_normalized);
+                                                 AI_key_normalized_target);
                         if (normalized)
                           {
                             const ELEMENT *menu_node
@@ -2730,7 +2730,8 @@ construct_nodes_tree (DOCUMENT *document)
               else
                 {
                   char *direction_normalized
-                    = lookup_extra_string (direction_element, AI_key_normalized);
+                    = lookup_extra_string (direction_element,
+                                           AI_key_normalized_target);
                   if (direction_normalized)
                     {
                       const ELEMENT *node_target
@@ -2842,7 +2843,7 @@ associate_internal_references (DOCUMENT *document)
             = convert_to_node_identifier (tmp);
           if (strcmp (normalized, ""))
             {
-              add_extra_string (label_element, AI_key_normalized,
+              add_extra_string (label_element, AI_key_normalized_target,
                                 normalized);
             }
           else
@@ -2858,7 +2859,7 @@ associate_internal_references (DOCUMENT *document)
         {
           const ELEMENT *node_target = 0;
           const char *normalized = lookup_extra_string (label_element,
-                                                  AI_key_normalized);
+                                              AI_key_normalized_target);
           if (normalized)
             {
               node_target
@@ -3105,7 +3106,7 @@ new_node_menu_entry (const NODE_RELATIONS *node_relations, int use_sections)
 
       if (strcmp (normalized, ""))
         {
-          add_extra_string (menu_entry_node, AI_key_normalized,
+          add_extra_string (menu_entry_node, AI_key_normalized_target,
                             normalized);
         }
       else

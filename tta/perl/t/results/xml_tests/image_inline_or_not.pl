@@ -155,7 +155,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node_005fimage}
+    |normalized_target:{node_005fimage}
      *normal_command@image C1 l35
      |input_encoding_name:{utf-8}
       *brace_arg C1
@@ -179,7 +179,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{extnode}
+    |normalized_target:{extnode}
      {normal_text:(}
      {normal_text:somewhere}
      {normal_text:)}

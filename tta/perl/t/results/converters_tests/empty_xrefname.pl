@@ -56,7 +56,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{entiti}
+    |normalized_target:{entiti}
      {normal_text:entiti}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -123,7 +123,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *normal_command@xref C1 l21
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{entiti}
+    |normalized_target:{entiti}
      {normal_text:entiti}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -140,7 +140,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *normal_command@ref C1 l25
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{entiti}
+    |normalized_target:{entiti}
      {normal_text:entiti}
    {normal_text:.\\n}
 ';

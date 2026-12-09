@@ -28,7 +28,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     {normal_text:Top}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{bar}
+   |normalized_target:{bar}
     {spaces_before_argument: }
     >SOURCEMARKS
     >value_expansion<start;1><p:1>{bar}
@@ -91,12 +91,12 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     >value_expansion<end;4><p:3>
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{BarFoo}
+   |normalized_target:{BarFoo}
     {spaces_before_argument: }
     {normal_text:BarFoo}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C5
@@ -128,7 +128,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     {spaces_before_argument: }
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{bar}
+   |normalized_target:{bar}
     {spaces_before_argument: }
     >SOURCEMARKS
     >value_expansion<start;5><p:1>{bar}

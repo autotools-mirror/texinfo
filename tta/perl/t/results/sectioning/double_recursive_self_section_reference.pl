@@ -30,7 +30,7 @@ $result_tree_text{'double_recursive_self_section_reference'} = '*document_root C
     *normal_command@ref C1 l2
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{n2}
+     |normalized_target:{n2}
       {normal_text:n2}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'double_recursive_self_section_reference'} = '*document_root C
     *normal_command@ref C1 l5
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{n1}
+     |normalized_target:{n1}
       {normal_text:n1}
     {spaces_after_argument:\\n}
 ';

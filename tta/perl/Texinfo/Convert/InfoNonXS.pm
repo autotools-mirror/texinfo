@@ -827,14 +827,15 @@ sub format_ref($$$$) {
 
   if (exists($node_arg->{'extra'})
       # exclude external nodes, as only internal refs get an extra normalized
-      and defined($node_arg->{'extra'}->{'normalized'})
+      and defined($node_arg->{'extra'}->{'normalized_target'})
       # exclude external nodes again, in case internal refs get normalized
       and !defined($args->[3])
       and !defined($args->[4])
       and defined($identifiers_target)
-      and exists($identifiers_target->{$node_arg->{'extra'}->{'normalized'}})) {
+      and exists($identifiers_target->{
+                         $node_arg->{'extra'}->{'normalized_target'}})) {
     $target_element
-      = $identifiers_target->{$node_arg->{'extra'}->{'normalized'}};
+      = $identifiers_target->{$node_arg->{'extra'}->{'normalized_target'}};
     $label_element
       = Texinfo::Common::get_label_element($target_element);
     # cannot happen, target of references must have contents
@@ -1188,7 +1189,7 @@ sub format_node($$;$) {
       }
 
       if (exists($node_direction->{'extra'}->{'target_identifier'})
-          or exists($node_direction->{'extra'}->{'normalized'})) {
+          or exists($node_direction->{'extra'}->{'normalized_target'})) {
         my $pre_quote = '';
         my $post_quote = '';
         my ($node_text, undef) = $self->node_name($node_direction);

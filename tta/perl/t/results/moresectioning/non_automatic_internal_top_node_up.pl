@@ -27,12 +27,12 @@ NodeForward: [U1]
     {normal_text:Top}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{chap}
+   |normalized_target:{chap}
     {spaces_before_argument: }
     {normal_text:chap}
    *line_arg C3
    |node_content:A{1|2}
-   |normalized:{GNU-manuals}
+   |normalized_target:{GNU-manuals}
     {spaces_before_argument: }
     *normal_command@acronym C2 l1
      *brace_arg C1
@@ -46,7 +46,7 @@ NodeForward: [U1]
     {normal_text: manuals}
    *line_arg C4
    |node_content:A{1|2}
-   |normalized:{GNU-manuals}
+   |normalized_target:{GNU-manuals}
     {spaces_before_argument: }
     *normal_command@acronym C2 l1
      *brace_arg C1
@@ -76,7 +76,7 @@ NodeForward: [U1]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap}
+    |normalized_target:{chap}
      {normal_text:chap}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -109,12 +109,12 @@ NodeBack: [U0]
     {spaces_before_argument: }
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C4
    |node_content:A{1|2}
-   |normalized:{GNU-manuals}
+   |normalized_target:{GNU-manuals}
     {spaces_before_argument: }
     *normal_command@acronym C2 l8
      *brace_arg C1

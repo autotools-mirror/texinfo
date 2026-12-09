@@ -58,7 +58,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
+    |normalized_target:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
      {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -68,7 +68,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_00e9}
+    |normalized_target:{_00e9}
      {normal_text:é}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -78,7 +78,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_00e0-_00e8-_00f9}
+    |normalized_target:{_00e0-_00e8-_00f9}
      {normal_text:à è ù}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -88,7 +88,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_00e2-_00ea-_00ee-_00f4-_00fb-_00c2-_00ca-_00ce-_00d4-_00db}
+    |normalized_target:{_00e2-_00ea-_00ee-_00f4-_00fb-_00c2-_00ca-_00ce-_00d4-_00db}
      {normal_text:â ê î ô û Â Ê Î Ô Û}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -98,7 +98,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_00e7}
+    |normalized_target:{_00e7}
      {normal_text:ç}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -210,31 +210,31 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l33
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
+    |normalized_target:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
      {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
    {normal_text:\\n}
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l34
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_00e9}
+    |normalized_target:{_00e9}
      {normal_text:é}
    {normal_text:\\n}
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l35
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_00e0-_00e8-_00f9}
+    |normalized_target:{_00e0-_00e8-_00f9}
      {normal_text:à è ù}
    {normal_text:\\n}
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l36
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_00e2-_00ea-_00ee-_00f4-_00fb-_00c2-_00ca-_00ce-_00d4-_00db}
+    |normalized_target:{_00e2-_00ea-_00ee-_00f4-_00fb-_00c2-_00ca-_00ce-_00d4-_00db}
      {normal_text:â ê î ô û Â Ê Î Ô Û}
    {normal_text:\\n}
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l37
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_00e7}
+    |normalized_target:{_00e7}
      {normal_text:ç}
    {normal_text:\\n}
   {empty_line:\\n}

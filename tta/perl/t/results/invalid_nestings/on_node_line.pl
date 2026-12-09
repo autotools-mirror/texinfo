@@ -34,7 +34,7 @@ $result_tree_text{'on_node_line'} = '*document_root C2
    *line_arg C9
    |manual_content:A{2|2}
    |node_content:A{5|8}
-   |normalized:{-}
+   |normalized_target:{-}
     {spaces_before_argument: }
     {normal_text:(}
     *normal_command@pxref C4 l1

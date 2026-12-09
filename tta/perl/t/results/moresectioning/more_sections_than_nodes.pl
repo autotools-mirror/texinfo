@@ -37,7 +37,7 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{n-c2}
+    |normalized_target:{n-c2}
      {normal_text:n c2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{n-c3}
+    |normalized_target:{n-c3}
      {normal_text:n c3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -57,7 +57,7 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{n-c3-s1-s2}
+    |normalized_target:{n-c3-s1-s2}
      {normal_text:n c3 s1 s2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -123,17 +123,17 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {normal_text:n c3}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{n-c3-s1-s2}
+   |normalized_target:{n-c3-s1-s2}
     {spaces_before_argument: }
     {normal_text:n c3 s1 s2}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{n-c2}
+   |normalized_target:{n-c2}
     {spaces_before_argument: }
     {normal_text:n c2}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
@@ -155,7 +155,7 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{n-c3-s-2}
+    |normalized_target:{n-c3-s-2}
      {normal_text:n c3 s 2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -258,11 +258,11 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{n-c3}
+   |normalized_target:{n-c3}
     {normal_text:n c3}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@subsection C2 l38 {c3 s1 s2}

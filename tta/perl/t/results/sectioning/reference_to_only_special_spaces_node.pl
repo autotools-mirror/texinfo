@@ -54,7 +54,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
    *normal_command@ref C2 reference_to_only_special_spaces_node.texi:l8
     *brace_arg C2
     |node_content:A{1|1}
-    |normalized:{_2002_2003_2002}
+    |normalized_target:{_2002_2003_2002}
      {spaces_before_argument: }
      {normal_text:   }
     *brace_arg C2
@@ -88,7 +88,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
    *normal_command@ref C2 reference_to_only_special_spaces_node.texi:l13
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_2002_2003_2002}
+    |normalized_target:{_2002_2003_2002}
      *normal_command@code C1 reference_to_only_special_spaces_node.texi:l13
       *brace_container C1
        {normal_text:   }

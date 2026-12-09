@@ -19,7 +19,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{foo}
+    |normalized_target:{foo}
      {normal_text:foo}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -29,7 +29,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{bar}
+    |normalized_target:{bar}
      {normal_text:bar}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -69,7 +69,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{onesub2}
+    |normalized_target:{onesub2}
      {normal_text:onesub2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -148,7 +148,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{sub1}
+    |normalized_target:{sub1}
      {normal_text:sub1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -158,7 +158,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{sub3}
+    |normalized_target:{sub3}
      {normal_text:sub3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -168,7 +168,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{sub2}
+    |normalized_target:{sub2}
      {normal_text:sub2}
     {menu_entry_separator:::}
     *menu_entry_description C1

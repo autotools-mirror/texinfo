@@ -41,7 +41,7 @@ $result_tree_text{'automatic_menu_with_heading'} = '*document_root C5
    *normal_command@xref C1 l6
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{heading-or-chapter}
+    |normalized_target:{heading-or-chapter}
      {normal_text:heading or chapter}
    {normal_text:.\\n}
   {empty_line:\\n}

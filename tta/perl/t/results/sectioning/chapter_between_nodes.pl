@@ -39,7 +39,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section-node}
+    |normalized_target:{section-node}
      {normal_text:section node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -79,7 +79,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@section C5 l14 {section}

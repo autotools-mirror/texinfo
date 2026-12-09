@@ -21,12 +21,12 @@ $result_tree_text{'a_comma_after_node'} = '*document_root C2
     {normal_text:Commands}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Requirements}
+   |normalized_target:{Requirements}
     {spaces_before_argument: }
     {normal_text:Requirements}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Nodes-and-Menus}
+   |normalized_target:{Nodes-and-Menus}
     {spaces_before_argument: }
     {normal_text:Nodes and Menus}
     {spaces_after_argument:\\n}

@@ -764,7 +764,8 @@ external_node_href (CONVERTER *self, const ELEMENT *external_node,
   char *directory = 0;
   const char *extension;
   int target_split = 0;
-  char *normalized = lookup_extra_string (external_node, AI_key_normalized);
+  char *normalized = lookup_extra_string (external_node,
+                                          AI_key_normalized_target);
   const INTEGER_LIST *node_content
     = lookup_extra_integer_list (external_node, AI_key_node_content);
   const INTEGER_LIST *manual_content
@@ -8143,7 +8144,8 @@ html_convert_xref_command (CONVERTER *self, const enum command_id cmd,
   /* check for internal reference */
   if (cmd != CM_inforef && !book && !file && arg_node)
     {
-      const char *normalized = lookup_extra_string (arg_node, AI_key_normalized);
+      const char *normalized
+        = lookup_extra_string (arg_node, AI_key_normalized_target);
       if (normalized)
         {
           target_node = find_identifier_target (
@@ -12291,7 +12293,7 @@ html_convert_menu_entry_type (CONVERTER *self, const enum element_type type,
     {
   /* may not be defined in case of menu entry node consisting only of spaces */
       const char *normalized = lookup_extra_string (menu_entry_node,
-                                                    AI_key_normalized);
+                                                    AI_key_normalized_target);
       if (normalized)
         {
           const ELEMENT *node

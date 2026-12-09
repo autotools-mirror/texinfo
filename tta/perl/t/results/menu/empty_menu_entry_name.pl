@@ -44,7 +44,7 @@ $result_tree_text{'empty_menu_entry_name'} = '*document_root C3
     {menu_entry_separator::}
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{aaa}
+    |normalized_target:{aaa}
      {normal_text:aaa}
     {menu_entry_separator:,}
     *menu_entry_description C1

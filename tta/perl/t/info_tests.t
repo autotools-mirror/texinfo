@@ -256,7 +256,7 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx @xref{no:de,,, manual,Manual}
 {'INFO_SPECIAL_CHARS_WARNING' => 0,}
 ],
 # the external node direction is there to be able to check the tree to
-# see that it gets a 'normalized' extra information, while the external
+# see that it gets a 'normalized_target' extra information, while the external
 # xref do not.
 ['similar_external_and_internal_node',
 '@node aa, (toto)bb

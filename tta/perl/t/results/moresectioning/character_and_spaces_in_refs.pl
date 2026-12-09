@@ -37,7 +37,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-to-avoid-DocBook-or-LaTeX-ignored}
+    |normalized_target:{node-to-avoid-DocBook-or-LaTeX-ignored}
      {normal_text:node to avoid DocBook or LaTeX ignored}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{other-nodes}
+    |normalized_target:{other-nodes}
      {normal_text:other nodes}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -144,33 +144,33 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
    *normal_command@ref C1 character_and_spaces_in_refs_text.texi:l21
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+    |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
      {normal_text:!_"#$%&\'()*+-.}
    {normal_text:\\n}
    *normal_command@ref C1 character_and_spaces_in_refs_text.texi:l22
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+    |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
      {normal_text:/;<=>?[\\]^_`|~}
    {normal_text:\\n}
    *normal_command@ref C1 character_and_spaces_in_refs_text.texi:l23
     *brace_arg C2
     |node_content:A{1|1}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {spaces_before_argument: }
      {normal_text:Top}
    {normal_text:\\n}
    *normal_command@ref C1 character_and_spaces_in_refs_text.texi:l24
     *brace_arg C2
     |node_content:A{1|1}
-    |normalized:{local-node}
+    |normalized_target:{local-node}
      {spaces_before_argument:  }
      {normal_text:local   node}
    {normal_text:\\n}
    *normal_command@ref C1 character_and_spaces_in_refs_text.texi:l25
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028texinfo_0029Cross-References}
+    |normalized_target:{_0028texinfo_0029Cross-References}
      {normal_text:(texinfo)Cross References}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -191,17 +191,17 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     {normal_text:other nodes}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+   |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
     {spaces_before_argument: }
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{node-to-avoid-DocBook-or-LaTeX-ignored}
+   |normalized_target:{node-to-avoid-DocBook-or-LaTeX-ignored}
     {spaces_before_argument: }
     {normal_text:node to avoid DocBook or LaTeX ignored}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
@@ -223,7 +223,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+    |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
      {normal_text:!_"#$%&\'()*+-.}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -233,7 +233,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+    |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
      {normal_text:/;<=>?[\\]^_`|~}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -243,7 +243,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{local-node}
+    |normalized_target:{local-node}
      {normal_text:local node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -266,17 +266,17 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+   |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
     {spaces_before_argument: }
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{other-nodes}
+   |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{other-nodes}
+   |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
     {spaces_after_argument:\\n}
@@ -291,15 +291,15 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{local-node}
+   |normalized_target:{local-node}
     {normal_text:local   node}
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+   |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{other-nodes}
+   |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
     {spaces_after_argument:\\n}
@@ -315,11 +315,11 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+   |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{other-nodes}
+   |normalized_target:{other-nodes}
     {normal_text:other nodes}
     {spaces_after_argument:\\n}
   {empty_line:\\n}

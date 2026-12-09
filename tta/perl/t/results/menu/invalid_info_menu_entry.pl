@@ -30,7 +30,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{a_003a}
+    |normalized_target:{a_003a}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -51,7 +51,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -68,7 +68,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{node_002e-}
+    |normalized_target:{node_002e-}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -87,7 +87,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{node_002cn}
+    |normalized_target:{node_002cn}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -106,7 +106,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{node-n}
+    |normalized_target:{node-n}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}

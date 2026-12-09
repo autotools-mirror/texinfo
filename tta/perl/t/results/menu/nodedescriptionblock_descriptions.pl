@@ -37,7 +37,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{toto}
+    |normalized_target:{toto}
      {normal_text:toto}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{titi}
+    |normalized_target:{titi}
      {normal_text:titi}
     {menu_entry_separator:::  }
     *menu_entry_description C1
@@ -60,7 +60,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     {menu_entry_separator:: }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{other}
+    |normalized_target:{other}
      {normal_text:other}
     {menu_entry_separator:.}
     *menu_entry_description C1
@@ -73,7 +73,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{a-somewhat-long-node-without-description-nor-following-space}
+    |normalized_target:{a-somewhat-long-node-without-description-nor-following-space}
      {normal_text:a somewhat long node without description nor following space}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -83,7 +83,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-double-nodedescriptionblock}
+    |normalized_target:{node-double-nodedescriptionblock}
      {normal_text:node double nodedescriptionblock}
     {menu_entry_separator:::}
     *menu_entry_description C1

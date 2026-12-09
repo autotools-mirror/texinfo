@@ -37,7 +37,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node1}
+    |normalized_target:{node1}
      {normal_text:node1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node2}
+    |normalized_target:{node2}
      {normal_text:node2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -64,13 +64,13 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *normal_command@ref C1 l9
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-nodescription}
+    |normalized_target:{in-nodescription}
      {normal_text:in nodescription}
    {normal_text:, }
    *normal_command@ref C1 l9
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{f1}
+    |normalized_target:{f1}
      {normal_text:f1}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -108,7 +108,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     *normal_command@ref C1 l17
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{node2}
+     |normalized_target:{node2}
       {normal_text:node2}
     {normal_text:. Footnote}
     *normal_command@footnote C1 l17
@@ -193,13 +193,13 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *normal_command@ref C1 l32
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-nodescription}
+    |normalized_target:{in-nodescription}
      {normal_text:in nodescription}
    {normal_text:, }
    *normal_command@ref C1 l32
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{f1}
+    |normalized_target:{f1}
      {normal_text:f1}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -216,7 +216,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node1}
+    |normalized_target:{node1}
      {normal_text:node1}
     {menu_entry_separator:::}
     *menu_entry_description C1

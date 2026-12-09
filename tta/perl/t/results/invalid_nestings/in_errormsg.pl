@@ -32,7 +32,7 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
      *normal_command@ref C1 l3
       *brace_arg C1
       |node_content:A{0|0}
-      |normalized:{in-ref}
+      |normalized_target:{in-ref}
        {normal_text:in ref}
    {normal_text:\\n}
   {empty_line:\\n}

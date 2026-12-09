@@ -74,7 +74,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
      *menu_entry_node C5
      |manual_content:A{1|1}
      |node_content:A{4|4}
-     |normalized:{menu}
+     |normalized_target:{menu}
       {normal_text:(}
       {normal_text:node}
       {normal_text:)}
@@ -92,7 +92,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
      *menu_entry_node C5
      |manual_content:A{1|1}
      |node_content:A{4|4}
-     |normalized:{node}
+     |normalized_target:{node}
       {normal_text:(}
       {normal_text:other}
       {normal_text:)}

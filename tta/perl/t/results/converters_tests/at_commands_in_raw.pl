@@ -170,7 +170,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *normal_command@xref C1 l69
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anchor-in-html}
+    |normalized_target:{anchor-in-html}
      {normal_text:anchor in html}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -178,7 +178,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *normal_command@ref C1 l71
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anchor-in-tex}
+    |normalized_target:{anchor-in-tex}
      {normal_text:anchor in tex}
    {normal_text:.\\n}
    *index_entry_command@findex C1 l72

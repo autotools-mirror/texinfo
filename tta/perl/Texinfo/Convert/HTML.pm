@@ -600,7 +600,7 @@ sub _external_node_href($$$) {
   # for messages only
      $source_command) = @_;
 
-  my $normalized = $external_node->{'extra'}->{'normalized'};
+  my $normalized = $external_node->{'extra'}->{'normalized_target'};
   my $node_content;
   if (exists($external_node->{'extra'}->{'node_content'})) {
     my ($begin, $end) = @{$external_node->{'extra'}->{'node_content'}};
@@ -4571,12 +4571,12 @@ sub _convert_xref_command($$$$) {
   # internal reference
   if ($cmdname ne 'inforef' and !defined($book) and !defined($file)
       and defined($arg_node) and exists($arg_node->{'extra'})
-      and exists($arg_node->{'extra'}->{'normalized'})
+      and exists($arg_node->{'extra'}->{'normalized_target'})
       and $self->converter_find_identifier_target(
-                             $arg_node->{'extra'}->{'normalized'})) {
+                             $arg_node->{'extra'}->{'normalized_target'})) {
     my $target_node
      = $self->converter_find_identifier_target(
-                                    $arg_node->{'extra'}->{'normalized'});
+                                $arg_node->{'extra'}->{'normalized_target'});
     # This is the node if USE_NODES, otherwise this may be the sectioning
     # command (if the sectioning command is really associated to the node)
     my $target_root = $self->command_root_element_command($target_node);
@@ -4655,7 +4655,7 @@ sub _convert_xref_command($$$$) {
         } else {
           $name = $self->command_text($target_root, 'text_nonumber');
         }
-        #die "$target_root $target_root->{'normalized'}" if (!defined($name));
+        #die "$target_root $target_root->{'normalized_target'}" if (!defined($name));
       } elsif (defined($args->[0]->{'monospace'})) {
         $name = $args->[0]->{'monospace'};
       } else {
@@ -6121,9 +6121,9 @@ sub _convert_menu_entry_type($$$) {
     $href = $self->command_href($menu_entry_node, undef, $element);
   # may not exist in case of menu entry node consisting only of spaces
   } elsif (exists($menu_entry_node->{'extra'})
-           and exists($menu_entry_node->{'extra'}->{'normalized'})) {
+           and exists($menu_entry_node->{'extra'}->{'normalized_target'})) {
     my $node = $self->converter_find_identifier_target(
-                           $menu_entry_node->{'extra'}->{'normalized'});
+                           $menu_entry_node->{'extra'}->{'normalized_target'});
     if ($node) {
       my $node_relations;
       if ($node->{'cmdname'} eq 'node') {

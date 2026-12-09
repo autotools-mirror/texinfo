@@ -145,7 +145,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_7b2c_4e00_7ae0_ff08First-Chapter_ff09}
+    |normalized_target:{_7b2c_4e00_7ae0_ff08First-Chapter_ff09}
      {normal_text:第一章（First Chapter）}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -156,7 +156,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Second-Chapter-AE-_0104_0118-ae-_0105_0119}
+    |normalized_target:{Second-Chapter-AE-_0104_0118-ae-_0105_0119}
      {normal_text:Second Chapter AE ĄĘ ae ąę}
     {menu_entry_separator:::  }
     *menu_entry_description C1
@@ -166,7 +166,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Index-node}
+    |normalized_target:{Index-node}
      {normal_text:Index node}
     {menu_entry_separator:::    }
     *menu_entry_description C1

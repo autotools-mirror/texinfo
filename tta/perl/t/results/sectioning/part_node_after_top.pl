@@ -46,7 +46,7 @@ NodeBack: [U0]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-part-node-after-top}
+    |normalized_target:{chap-part-node-after-top}
      {normal_text:chap part node after top}
     {menu_entry_separator:::}
     *menu_entry_description C1

@@ -34,7 +34,7 @@ NodeUp: [U0]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{second-node}
+    |normalized_target:{second-node}
      {normal_text:second node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -44,7 +44,7 @@ NodeUp: [U0]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{third-node}
+    |normalized_target:{third-node}
      {normal_text:third node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -67,16 +67,16 @@ NodeUp: [U0]
     {normal_text:second node}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{third-node}
+   |normalized_target:{third-node}
     {spaces_before_argument: }
     {normal_text:third node}
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -94,11 +94,11 @@ NodeUp: [U0]
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{second-node}
+   |normalized_target:{second-node}
     {normal_text:second node}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@chapter C1 l13 {chapter}

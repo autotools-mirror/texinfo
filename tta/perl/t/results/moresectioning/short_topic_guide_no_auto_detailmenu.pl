@@ -59,7 +59,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{topic1}
+    |normalized_target:{topic1}
      {normal_text:topic1}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -69,7 +69,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{topic3}
+    |normalized_target:{topic3}
      {normal_text:topic3}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -92,7 +92,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {normal_text:topic1}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{topic3}
+   |normalized_target:{topic3}
     {spaces_before_argument: }
     {normal_text:topic3}
     {spaces_after_argument:\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{guide1}
+    |normalized_target:{guide1}
      {normal_text:guide1}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -141,7 +141,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {spaces_before_argument: }
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{topic1}
+   |normalized_target:{topic1}
     {spaces_before_argument: }
     {normal_text:topic1}
     {spaces_after_argument:\\n}
@@ -165,7 +165,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{guide1}
+    |normalized_target:{guide1}
      {normal_text:guide1}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -175,7 +175,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{guide2}
+    |normalized_target:{guide2}
      {normal_text:guide2}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -220,7 +220,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{guide2}
+    |normalized_target:{guide2}
      {normal_text:guide2}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -260,7 +260,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{topic3}
+    |normalized_target:{topic3}
      {normal_text:topic3}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -270,7 +270,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{topic4}
+    |normalized_target:{topic4}
      {normal_text:topic4}
     {menu_entry_separator::: }
     *menu_entry_description C1

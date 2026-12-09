@@ -22,7 +22,7 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
    *line_arg C6
    |manual_content:A{2|2}
    |node_content:A{4|4}
-   |normalized:{bb}
+   |normalized_target:{bb}
     {spaces_before_argument: }
     {normal_text:(}
     {normal_text:toto}
@@ -57,7 +57,7 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
    *normal_command@xref C1 l5
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{aa}
+    |normalized_target:{aa}
      *normal_command@emph C1 l5
       *brace_container C1
        {normal_text:aa}
@@ -65,7 +65,7 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
    *normal_command@xref C1 l6
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{aa}
+    |normalized_target:{aa}
      *normal_command@var C1 l6
       *brace_container C1
        {normal_text:aa}

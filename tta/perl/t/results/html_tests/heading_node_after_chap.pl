@@ -44,7 +44,7 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
    *normal_command@xref C1 l6
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Node-1}
+    |normalized_target:{Node-1}
      {normal_text:Node 1}
    {normal_text:\\n}
   {empty_line:\\n}

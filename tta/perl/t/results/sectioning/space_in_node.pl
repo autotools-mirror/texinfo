@@ -31,7 +31,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Chap-first-here}
+    |normalized_target:{Chap-first-here}
      {normal_text:Chap    first here}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -44,7 +44,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
     {menu_entry_separator::}
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Test-title}
+    |normalized_target:{Test-title}
      {normal_text:Test   title}
     {menu_entry_separator:.}
     *menu_entry_description C1
@@ -54,7 +54,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
     {menu_entry_leading_text:*   }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{Last-with-spaces}
+    |normalized_target:{Last-with-spaces}
      {normal_text:Last with spaces}
      {space_at_end_menu_node:    }
     {menu_entry_separator:::}

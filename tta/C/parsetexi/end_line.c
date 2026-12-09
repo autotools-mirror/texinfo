@@ -1597,7 +1597,8 @@ end_line_misc_line (ELEMENT *current)
               normalized = convert_to_node_identifier (tmp);
               destroy_element (tmp);
 
-              add_extra_string (node_line_arg, AI_key_normalized, normalized);
+              add_extra_string (node_line_arg, AI_key_normalized_target,
+                                normalized);
             }
           if (direction_label_info.manual_content)
             add_extra_integer_list (node_line_arg, AI_key_manual_content,

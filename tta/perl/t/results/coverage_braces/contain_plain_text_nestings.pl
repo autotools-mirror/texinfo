@@ -101,7 +101,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
      *normal_command@ref C2 l13
       *brace_arg C1
       |node_content:A{0|0}
-      |normalized:{Top}
+      |normalized_target:{Top}
        {normal_text:Top}
       *brace_arg C2
        {spaces_before_argument: }
@@ -114,7 +114,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
      *normal_command@ref C2 l14
       *brace_arg C1
       |node_content:A{0|0}
-      |normalized:{Top}
+      |normalized_target:{Top}
        {normal_text:Top}
       *brace_arg C2
        {spaces_before_argument: }
@@ -126,7 +126,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
      *normal_command@ref C2 l15
       *brace_arg C1
       |node_content:A{0|0}
-      |normalized:{Top}
+      |normalized_target:{Top}
        {normal_text:Top}
       *brace_arg C2
        {spaces_before_argument: }
@@ -146,7 +146,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
        *normal_command@ref C2 l16
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{Top}
+        |normalized_target:{Top}
          {normal_text:Top}
         *brace_arg C2
          {spaces_before_argument: }

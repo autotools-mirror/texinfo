@@ -3036,7 +3036,7 @@ plaintext_format_ref (CONVERTER *self, enum command_id cmd,
   if (!args[3] && !args[4] && arg_node)
     {
       const char *normalized
-       = lookup_extra_string (arg_node, AI_key_normalized);
+       = lookup_extra_string (arg_node, AI_key_normalized_target);
   /* excludes external nodes, as only internal refs get an extra normalized */
       if (normalized)
         {
@@ -6325,7 +6325,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                {
                  normalized
                   = lookup_extra_string (menu_entry_node,
-                                         AI_key_normalized);
+                                         AI_key_normalized_target);
                  if (normalized)
                    {
                      const ELEMENT *node_element

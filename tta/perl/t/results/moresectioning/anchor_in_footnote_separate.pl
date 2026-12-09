@@ -58,7 +58,7 @@ $result_tree_text{'anchor_in_footnote_separate'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -94,7 +94,7 @@ $result_tree_text{'anchor_in_footnote_separate'} = '*document_root C5
    *normal_command@ref C1 l16
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Anchor-in-footnote}
+    |normalized_target:{Anchor-in-footnote}
      {normal_text:Anchor in footnote}
    {normal_text:.\\n}
 ';

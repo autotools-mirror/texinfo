@@ -85,25 +85,25 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
    *normal_command@xref C1 l14
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Up-and-Down}
+    |normalized_target:{Up-and-Down}
      {normal_text:Up and Down}
    {normal_text:.\\n}
    *normal_command@xref C1 l15
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Chap}
+    |normalized_target:{Chap}
      {normal_text:Chap}
    {normal_text:.\\n}
    *normal_command@xref C1 l16
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{4-section}
+    |normalized_target:{4-section}
      {normal_text:4 section}
    {normal_text:.\\n}
    *normal_command@xref C1 l17
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{12-lowerc}
+    |normalized_target:{12-lowerc}
      {normal_text:12 lowerc}
    {normal_text:.\\n}
 ';

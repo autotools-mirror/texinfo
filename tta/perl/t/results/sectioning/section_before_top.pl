@@ -23,7 +23,7 @@ $result_tree_text{'section_before_top'} = '*document_root C5
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@section C2 l2 {section}
@@ -62,7 +62,7 @@ $result_tree_text{'section_before_top'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section-node}
+    |normalized_target:{section-node}
      {normal_text:section node}
     {menu_entry_separator:::}
     *menu_entry_description C1

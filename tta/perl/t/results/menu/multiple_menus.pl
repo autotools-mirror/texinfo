@@ -30,7 +30,7 @@ $result_tree_text{'multiple_menus'} = '*document_root C2
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{a}
+    |normalized_target:{a}
      {normal_text:(}
      {normal_text:a}
      {normal_text:)}
@@ -55,7 +55,7 @@ $result_tree_text{'multiple_menus'} = '*document_root C2
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b}
+    |normalized_target:{b}
      {normal_text:(}
      {normal_text:b}
      {normal_text:)}

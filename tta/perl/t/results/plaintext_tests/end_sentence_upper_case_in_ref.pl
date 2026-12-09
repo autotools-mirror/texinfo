@@ -41,7 +41,7 @@ $result_tree_text{'end_sentence_upper_case_in_ref'} = '*document_root C3
    *normal_command@ref C1 l6
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{LINKS}
+    |normalized_target:{LINKS}
      {normal_text:LINKS}
    {normal_text:.  Something more.\\n}
 ';

@@ -22,17 +22,17 @@ $result_tree_text{'empty_node'} = '*document_root C3
     {spaces_before_argument: }
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{next}
+   |normalized_target:{next}
     {spaces_before_argument: }
     {normal_text:next}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{prev}
+   |normalized_target:{prev}
     {spaces_before_argument: }
     {normal_text:prev}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{up}
+   |normalized_target:{up}
     {spaces_before_argument: }
     {normal_text:up}
     {spaces_after_argument:\\n}

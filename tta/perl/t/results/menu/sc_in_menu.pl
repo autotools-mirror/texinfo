@@ -36,7 +36,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
     {menu_entry_separator::}
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      *normal_command@sc C1 l5
       *brace_container C1
        {normal_text:node}
@@ -121,7 +121,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
      *menu_entry_node C4
      |manual_content:A{1|1}
      |node_content:A{3|3}
-     |normalized:{example-node}
+     |normalized_target:{example-node}
       {normal_text:(}
       {normal_text:dir}
       {normal_text:)}

@@ -71,7 +71,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
    *normal_command@xref C3 l7
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-ref-followed-by-symbol}
+    |normalized_target:{in-ref-followed-by-symbol}
      {normal_text:in ref followed by symbol}
     *brace_arg
     *brace_arg C2

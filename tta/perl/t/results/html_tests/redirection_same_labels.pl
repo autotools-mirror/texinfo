@@ -61,7 +61,7 @@ NodeForward: [U1]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{umlaut}
+    |normalized_target:{umlaut}
      {normal_text:umlaut}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -71,7 +71,7 @@ NodeForward: [U1]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{circumflex}
+    |normalized_target:{circumflex}
      {normal_text:circumflex}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -126,7 +126,7 @@ NodeBack: [U0]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_00ef}
+    |normalized_target:{_00ef}
      *normal_command@" C1 l16
       *following_arg C1
        {normal_text:i}
@@ -138,7 +138,7 @@ NodeBack: [U0]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_0129}
+    |normalized_target:{_0129}
      *normal_command@~ C1 l17
       *brace_container C1
        *normal_command@dotless C1 l17
@@ -220,7 +220,7 @@ NodeBack: [U2]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_00ee}
+    |normalized_target:{_00ee}
      *normal_command@^ C1 l28
       *following_arg C1
        {normal_text:i}

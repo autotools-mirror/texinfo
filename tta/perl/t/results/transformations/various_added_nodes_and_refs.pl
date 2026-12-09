@@ -172,7 +172,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     *normal_command@ref C1 l11
      *brace_arg C2
      |node_content:A{1|1}
-     |normalized:{node}
+     |normalized_target:{node}
       {spaces_before_argument: }
       *normal_command@code C1 l11
        *brace_container C1
@@ -269,13 +269,13 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *normal_command@ref C1 l20
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-node}
+    |normalized_target:{a-node}
      {normal_text:a node}
    {normal_text:\\n}
    *normal_command@ref C1 l21
     *brace_arg C4
     |node_content:A{0|1}
-    |normalized:{a-node-in-code}
+    |normalized_target:{a-node-in-code}
      {normal_text:a node }
      *normal_command@code C1 l21
       *brace_container C1
@@ -290,7 +290,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *normal_command@ref C3 l23
     *brace_arg C2
     |node_content:A{0|0}
-    |normalized:{a}
+    |normalized_target:{a}
      {normal_text:a}
      {spaces_after_argument: }
     *brace_arg
@@ -304,18 +304,18 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *normal_command@ref C1 l24
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028in-paren_0028too-aaa}
+    |normalized_target:{_0028in-paren_0028too-aaa}
      {normal_text:(in paren(too  aaa}
    {normal_text:\\n}
    *normal_command@ref C1 l25
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{changed-node-and-_0028file_0029}
+    |normalized_target:{changed-node-and-_0028file_0029}
      {normal_text:changed }
      *normal_command@ref C1 l25
       *brace_arg C2
       |node_content:A{1|1}
-      |normalized:{node}
+      |normalized_target:{node}
        {spaces_before_argument: }
        *normal_command@code C1 l25
         *brace_container C1
@@ -343,7 +343,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *normal_command@ref C1 l27
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a_003a_003ab-c}
+    |normalized_target:{a_003a_003ab-c}
      {normal_text:a::b\\t c}
    {normal_text:\\n}
   {empty_line:\\n}

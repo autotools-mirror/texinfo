@@ -25,7 +25,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
    *normal_command@ref C1 l2
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
    *normal_command@ref C2 l8
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -115,7 +115,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
    *normal_command@ref C3 l9
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
     *brace_arg
     *brace_arg C1
@@ -167,7 +167,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
    *normal_command@ref C4 l12
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -615,7 +615,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
    *normal_command@inforef C1 l39
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
    {normal_text:\\n}
    *normal_command@code C1 l40
@@ -629,7 +629,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
    *normal_command@inforef C2 l40
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
     *brace_arg C2
      {spaces_before_argument: }

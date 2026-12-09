@@ -23,7 +23,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{3|4}
-    |normalized:{b}
+    |normalized_target:{b}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -37,7 +37,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b1_002ec}
+    |normalized_target:{b1_002ec}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -54,7 +54,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b2_002ec}
+    |normalized_target:{b2_002ec}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -71,7 +71,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b3_002ec}
+    |normalized_target:{b3_002ec}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -88,7 +88,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b1_002e}
+    |normalized_target:{b1_002e}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -105,7 +105,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{4|4}
-    |normalized:{b2-_002e}
+    |normalized_target:{b2-_002e}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -123,7 +123,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b3_002e}
+    |normalized_target:{b3_002e}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -140,7 +140,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b1_002ec}
+    |normalized_target:{b1_002ec}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -157,7 +157,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b2_002ec}
+    |normalized_target:{b2_002ec}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -174,7 +174,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b3_002ec}
+    |normalized_target:{b3_002ec}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}

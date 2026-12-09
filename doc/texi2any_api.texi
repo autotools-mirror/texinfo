@@ -3575,18 +3575,18 @@ my $node_element
 
 Identifiers are available for target @@-commands and for @@-command referring
 to target elements such as @code{@@xref} or @code{@@menu} entry node argument
-as the @code{extra} @samp{normalized} element key.
+as the @code{extra} @samp{normalized_target} element key.
 
-For example, the first @code{@@xref} argument @samp{normalized} element key
-may be used to get the node or anchor element it points to:
+For example, the first @code{@@xref} argument @samp{normalized_target} element
+key may usually be used to get the node or anchor element it points to:
 @example
 @group
 my $arg_node = $xref_tree_element->@{'contents'@}->[0];
 if (defined($arg_node) and exists($arg_node->@{'extra'@})
-    and defined($arg_node->@{'extra'@}->@{'normalized'@})) @{
+    and defined($arg_node->@{'extra'@}->@{'normalized_target'@})) @{
   my $target_node
     = $converter->converter_find_identifier_target(
-                      $arg_node->@{'extra'@}->@{'normalized'@});
+                  $arg_node->@{'extra'@}->@{'normalized_target'@});
 @}
 @end group
 @end example

@@ -96,7 +96,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage_chap'} = '*document
    *normal_command@pxref C1 l18
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-copying}
+    |normalized_target:{a-in-copying}
      {normal_text:a in copying}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -109,7 +109,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage_chap'} = '*document
    *normal_command@pxref C1 l22
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-copying}
+    |normalized_target:{a-in-copying}
      {normal_text:a in copying}
    {normal_text:\\n}
 ';

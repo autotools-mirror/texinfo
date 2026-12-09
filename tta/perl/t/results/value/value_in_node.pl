@@ -62,7 +62,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{Node-1}
+    |normalized_target:{Node-1}
      {normal_text:Node 1}
      >SOURCEMARKS
      >value_expansion<start;1>{Node 1}
@@ -100,12 +100,12 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *line_arg
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
@@ -134,7 +134,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Section-1_002e1}
+    |normalized_target:{Section-1_002e1}
      {normal_text:Section 1.1}
      >SOURCEMARKS
      >value_expansion<start;3>{Section 1.1}
@@ -165,12 +165,12 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     {spaces_before_argument: }
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Node-1}
+   |normalized_target:{Node-1}
     {spaces_before_argument: }
     {normal_text:Node 1}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Node-1}
+   |normalized_target:{Node-1}
     {spaces_before_argument: }
     {normal_text:Node 1}
     {spaces_after_argument:\\n}
@@ -179,7 +179,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *normal_command@xref C1 l21
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Node-1}
+    |normalized_target:{Node-1}
      {normal_text:Node 1}
      >SOURCEMARKS
      >value_expansion<start;4>{Node 1}

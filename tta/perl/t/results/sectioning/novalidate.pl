@@ -27,7 +27,7 @@ $result_tree_text{'novalidate'} = '*document_root C2
     {normal_text:first}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{unknown-node}
+   |normalized_target:{unknown-node}
     {spaces_before_argument: }
     {normal_text:unknown node}
     {spaces_after_argument:\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'novalidate'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{not-a-node}
+    |normalized_target:{not-a-node}
      {normal_text:not a node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -57,7 +57,7 @@ $result_tree_text{'novalidate'} = '*document_root C2
    *normal_command@xref C1 l10
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{unknown-ref}
+    |normalized_target:{unknown-ref}
      {normal_text:unknown ref}
    {normal_text:.\\n}
 ';

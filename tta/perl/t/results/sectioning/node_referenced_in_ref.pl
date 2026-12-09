@@ -29,7 +29,7 @@ $result_tree_text{'node_referenced_in_ref'} = '*document_root C4
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-first-level-node}
+    |normalized_target:{chap-first-level-node}
      {normal_text:chap first level node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -46,7 +46,7 @@ $result_tree_text{'node_referenced_in_ref'} = '*document_root C4
    *normal_command@ref C1 l7
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{second-level-node}
+    |normalized_target:{second-level-node}
      {normal_text:second level node}
    {normal_text:.\\n}
   {empty_line:\\n}

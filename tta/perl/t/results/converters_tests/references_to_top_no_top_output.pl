@@ -169,37 +169,37 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
    *normal_command@pxref C1 l35
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-copying}
+    |normalized_target:{a-in-copying}
      {normal_text:a in copying}
    {normal_text:.\\n}
    *normal_command@pxref C1 l36
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-top}
+    |normalized_target:{a-in-top}
      {normal_text:a in top}
    {normal_text:\\n}
    *normal_command@pxref C1 l37
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-footnote}
+    |normalized_target:{a-in-footnote}
      {normal_text:a in footnote}
    {normal_text:\\n}
    *normal_command@pxref C1 l38
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-float}
+    |normalized_target:{a-in-float}
      {normal_text:a in float}
    {normal_text:\\n}
    *normal_command@pxref C1 l39
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-caption}
+    |normalized_target:{a-in-caption}
      {normal_text:a in caption}
    {normal_text:\\n}
    *normal_command@pxref C1 l40
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-in-paragraph-in-top}
+    |normalized_target:{a-in-paragraph-in-top}
      {normal_text:a in paragraph in top}
    {normal_text:\\n}
   {empty_line:\\n}

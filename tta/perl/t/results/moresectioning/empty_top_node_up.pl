@@ -37,7 +37,7 @@ $result_tree_text{'empty_top_node_up'} = '*document_root C4
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap}
+    |normalized_target:{chap}
      {normal_text:chap}
     {menu_entry_separator:::}
     *menu_entry_description C1

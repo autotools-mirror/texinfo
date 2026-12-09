@@ -37,7 +37,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap}
+    |normalized_target:{chap}
      {normal_text:chap}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -81,7 +81,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle'} = '*document_root C5
    *normal_command@xref C1 l13
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chap}
+    |normalized_target:{chap}
      {normal_text:chap}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle'} = '*document_root C5
    *normal_command@xref C1 l17
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chap}
+    |normalized_target:{chap}
      {normal_text:chap}
    {normal_text:.\\n}
 ';

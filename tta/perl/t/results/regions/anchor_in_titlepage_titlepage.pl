@@ -71,7 +71,7 @@ $result_tree_text{'anchor_in_titlepage_titlepage'} = '*document_root C5
    *normal_command@xref C1 l12
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{in-titlepage}
+    |normalized_target:{in-titlepage}
      {normal_text:in titlepage}
    {normal_text:.\\n}
 ';

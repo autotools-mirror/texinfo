@@ -25,7 +25,7 @@ $result_tree_text{'dash_in_menu'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{n_002d_002d_002dode}
+    |normalized_target:{n_002d_002d_002dode}
      {normal_text:(}
      {normal_text:manual}
      {normal_text:)}

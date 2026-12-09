@@ -32,7 +32,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {normal_text:first before top}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C1
@@ -67,7 +67,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-in-menu-before-top}
+    |normalized_target:{node-in-menu-before-top}
      {normal_text:node in menu before top}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -93,7 +93,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{first-before-top}
+   |normalized_target:{first-before-top}
     {normal_text:first before top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {spaces_before_argument: }
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{first-before-top}
+   |normalized_target:{first-before-top}
     {normal_text:first before top}
     {spaces_after_argument:\\n}
   *index_entry_command@cindex C1 nodes_before_top.texi:l24
@@ -182,7 +182,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-first}
+    |normalized_target:{chap-first}
      {normal_text:chap first}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -207,11 +207,11 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
@@ -255,7 +255,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{second}
+    |normalized_target:{second}
      {normal_text:second}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -281,7 +281,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{chap-first}
+   |normalized_target:{chap-first}
     {normal_text:chap first}
     {spaces_after_argument:\\n}
   *normal_command@menu C4 nodes_before_top.texi:l51
@@ -292,7 +292,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{a-node}
+    |normalized_target:{a-node}
      {normal_text:a node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -302,7 +302,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{another}
+    |normalized_target:{another}
      {normal_text:another}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -335,12 +335,12 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {spaces_before_argument: }
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{a-node}
+   |normalized_target:{a-node}
     {spaces_before_argument: }
     {normal_text:a node}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{second}
+   |normalized_target:{second}
     {spaces_before_argument: }
     {normal_text:second}
     {spaces_after_argument:\\n}
@@ -378,14 +378,14 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {normal_text:a node}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{another}
+   |normalized_target:{another}
     {spaces_before_argument: }
     {normal_text:another}
    *line_arg C1
     {spaces_before_argument: }
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{second}
+   |normalized_target:{second}
     {normal_text:second}
     {spaces_after_argument:\\n}
   *index_entry_command@cindex C1 nodes_before_top.texi:l65

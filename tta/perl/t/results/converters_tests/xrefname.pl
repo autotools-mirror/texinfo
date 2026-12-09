@@ -88,7 +88,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *normal_command@xref C1 l15
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{ntiti}
+    |normalized_target:{ntiti}
      {normal_text:ntiti}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *normal_command@ref C1 l19
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{ntiti}
+    |normalized_target:{ntiti}
      {normal_text:ntiti}
    {normal_text:.\\n}
 ';

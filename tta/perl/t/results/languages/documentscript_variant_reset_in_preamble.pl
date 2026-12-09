@@ -120,7 +120,7 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
    *normal_command@xref C2 l16
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
     *brace_arg C2
      {spaces_before_argument: }

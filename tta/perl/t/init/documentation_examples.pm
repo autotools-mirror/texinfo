@@ -491,10 +491,10 @@ sub my_test_documentation_convert_xref_commands($$$$) {
 
   my $arg_node = $xref_tree_element->{'contents'}->[0];
   if ($arg_node and $arg_node->{'extra'}
-      and defined($arg_node->{'extra'}->{'normalized'})) {
+      and defined($arg_node->{'extra'}->{'normalized_target'})) {
     my $target_node
      = $converter->converter_find_identifier_target(
-                             $arg_node->{'extra'}->{'normalized'});
+                       $arg_node->{'extra'}->{'normalized_target'});
     my $identifier = $converter->command_id($target_node);
     $prepended = "<samp>$identifier</samp>";
   }

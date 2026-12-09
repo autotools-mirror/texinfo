@@ -29,7 +29,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     {normal_text:)}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{first}
+   |normalized_target:{first}
     {spaces_before_argument: }
     {normal_text:first}
    *line_arg C5
@@ -86,7 +86,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{first}
+    |normalized_target:{first}
      {normal_text:first}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -107,7 +107,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -153,7 +153,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
    *line_arg C6
    |manual_content:A{2|2}
    |node_content:A{4|4}
-   |normalized:{node-in-dir}
+   |normalized_target:{node-in-dir}
     {spaces_before_argument: }
     {normal_text:(}
     {normal_text:dir}

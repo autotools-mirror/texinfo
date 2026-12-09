@@ -49,7 +49,7 @@ $result_tree_text{'split_test_before_first_node_no_empty_line'} = '*document_roo
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap1}
+    |normalized_target:{chap1}
      {normal_text:chap1}
     {menu_entry_separator:::}
     *menu_entry_description C1

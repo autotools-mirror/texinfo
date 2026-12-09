@@ -22,7 +22,7 @@ $result_tree_text{'verb_in_xref'} = '*document_root C1
    *normal_command@xref C2 l3
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{point}
+    |normalized_target:{point}
      {normal_text:point}
     *brace_arg C2
      {spaces_before_argument: }

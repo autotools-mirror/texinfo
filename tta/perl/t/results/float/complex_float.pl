@@ -49,7 +49,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -173,7 +173,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     *normal_command@xref C2 l45
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{Top}
+     |normalized_target:{Top}
       {normal_text:Top}
      *brace_arg C1
       {normal_text:xref Text with features}
@@ -362,7 +362,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@xref C2 l80
        *brace_arg C1
        |node_content:A{0|0}
-       |normalized:{Top}
+       |normalized_target:{Top}
         {normal_text:Top}
        *brace_arg C1
         {normal_text:xref Text with features caption}
@@ -641,7 +641,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@xref C2 l127
        *brace_arg C1
        |node_content:A{0|0}
-       |normalized:{Top}
+       |normalized_target:{Top}
         {normal_text:Top}
        *brace_arg C1
         {normal_text:xref Text with features caption}
@@ -708,7 +708,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
    *normal_command@xref C1 l136
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{text-with-a-lot-of-features}
+    |normalized_target:{text-with-a-lot-of-features}
      {normal_text:text with a lot of features}
    {normal_text:.\\n}
   {empty_line:\\n}

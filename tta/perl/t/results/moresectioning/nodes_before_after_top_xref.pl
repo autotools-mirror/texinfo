@@ -98,13 +98,13 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *normal_command@xref C1 l22
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{node-before}
+    |normalized_target:{node-before}
      {normal_text:node before}
    {normal_text:.\\n}
    *normal_command@xref C1 l23
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{after}
+    |normalized_target:{after}
      {normal_text:after}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -119,13 +119,13 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *normal_command@xref C1 l26
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{node-before}
+    |normalized_target:{node-before}
      {normal_text:node before}
    {normal_text:.\\n}
    *normal_command@xref C1 l27
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{after}
+    |normalized_target:{after}
      {normal_text:after}
    {normal_text:.\\n}
   {empty_line:\\n}

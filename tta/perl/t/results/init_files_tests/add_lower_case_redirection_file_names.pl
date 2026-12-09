@@ -85,25 +85,25 @@ $result_tree_text{'add_lower_case_redirection_file_names'} = '*document_root C7
    *normal_command@xref C1 l14
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Up-and-Down}
+    |normalized_target:{Up-and-Down}
      {normal_text:Up and Down}
    {normal_text:.\\n}
    *normal_command@xref C1 l15
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Chap}
+    |normalized_target:{Chap}
      {normal_text:Chap}
    {normal_text:.\\n}
    *normal_command@xref C1 l16
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{section}
+    |normalized_target:{section}
      {normal_text:section}
    {normal_text:.\\n}
    *normal_command@xref C1 l17
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{lowerc}
+    |normalized_target:{lowerc}
      {normal_text:lowerc}
    {normal_text:.\\n}
 ';

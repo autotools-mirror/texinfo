@@ -79,7 +79,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-ja}
+    |normalized_target:{chapter-ja}
      {normal_text:chapter ja}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -89,7 +89,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-en}
+    |normalized_target:{chapter-en}
      {normal_text:chapter en}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -99,7 +99,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-fr_005fFR}
+    |normalized_target:{chapter-fr_005fFR}
      {normal_text:chapter fr_FR}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -109,7 +109,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-de}
+    |normalized_target:{chapter-de}
      {normal_text:chapter de}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -119,7 +119,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-pt_005fBR}
+    |normalized_target:{chapter-pt_005fBR}
      {normal_text:chapter pt_BR}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -163,7 +163,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *normal_command@xref C1 l27
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chapter-ja}
+    |normalized_target:{chapter-ja}
      {normal_text:chapter ja}
    {normal_text:.\\n}
   *normal_command@defivar C2 l28
@@ -232,7 +232,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *normal_command@xref C1 l35
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chapter-ja}
+    |normalized_target:{chapter-ja}
      {normal_text:chapter ja}
    {normal_text:.\\n}
   *normal_command@defivar C2 l36
@@ -388,7 +388,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *normal_command@xref C1 l54
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chapter-ja}
+    |normalized_target:{chapter-ja}
      {normal_text:chapter ja}
    {normal_text:.\\n}
 ';

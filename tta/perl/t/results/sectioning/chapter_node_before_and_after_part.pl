@@ -40,7 +40,7 @@ $result_tree_text{'chapter_node_before_and_after_part'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{after}
+    |normalized_target:{after}
      {normal_text:after}
     {menu_entry_separator:::}
     *menu_entry_description C1

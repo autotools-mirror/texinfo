@@ -75,7 +75,7 @@ $result_tree_text{'node_heading_between'} = '*document_root C6
    *normal_command@xref C1 l11
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Topic}
+    |normalized_target:{Topic}
      {normal_text:Topic}
    {normal_text:\\n}
 ';

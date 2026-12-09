@@ -350,7 +350,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {spaces_after_cmd_before_arg: }
      *brace_arg C13
      |node_content:A{0|12}
-     |normalized:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
+     |normalized_target:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
       *normal_command@atchar C2 l14
        {spaces_after_cmd_before_arg: }
        *brace_container
@@ -385,7 +385,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {spaces_after_cmd_before_arg: }
      *brace_arg C9
      |node_content:A{0|8}
-     |normalized:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
+     |normalized_target:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
       *normal_command@acronym C3 l14
        {spaces_after_cmd_before_arg: }
        *brace_arg C1
@@ -427,7 +427,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {spaces_after_cmd_before_arg: }
      *brace_arg C13
      |node_content:A{0|12}
-     |normalized:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
+     |normalized_target:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
       *normal_command@atchar C2 l15
        {spaces_after_cmd_before_arg: }
        *brace_container
@@ -462,7 +462,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {spaces_after_cmd_before_arg: }
      *brace_arg C9
      |node_content:A{0|8}
-     |normalized:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
+     |normalized_target:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
       *normal_command@acronym C3 l15
        {spaces_after_cmd_before_arg: }
        *brace_arg C1
@@ -581,7 +581,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {spaces_after_cmd_before_arg: }
      *brace_arg C13
      |node_content:A{0|12}
-     |normalized:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
+     |normalized_target:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
       *normal_command@atchar C2 l17
        {spaces_after_cmd_before_arg: }
        *brace_container
@@ -616,7 +616,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {spaces_after_cmd_before_arg: }
      *brace_arg C9
      |node_content:A{0|8}
-     |normalized:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
+     |normalized_target:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
       *normal_command@acronym C3 l17
        {spaces_after_cmd_before_arg: }
        *brace_arg C1

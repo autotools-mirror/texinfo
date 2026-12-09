@@ -28,7 +28,7 @@ $result_tree_text{'ref_to_top_in_anchor'} = '*document_root C2
     *normal_command@ref C1 l2
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{Top}
+     |normalized_target:{Top}
       {normal_text:Top}
 ';
 

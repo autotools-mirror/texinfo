@@ -23,7 +23,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b}
+    |normalized_target:{b}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -43,7 +43,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{3|4}
-    |normalized:{b}
+    |normalized_target:{b}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -64,7 +64,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b1c_002ec}
+    |normalized_target:{b1c_002ec}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -85,7 +85,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b2c_002ec}
+    |normalized_target:{b2c_002ec}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
@@ -106,7 +106,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{b3c_002ec}
+    |normalized_target:{b3c_002ec}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}

@@ -37,7 +37,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Node-_0028with-parentheses_0029}
+    |normalized_target:{Node-_0028with-parentheses_0029}
      {normal_text:Node (with parentheses)}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Other-node}
+    |normalized_target:{Other-node}
      {normal_text:Other node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -58,7 +58,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:(}
      {normal_text:manual}
      {normal_text:)}
@@ -120,7 +120,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *normal_command@ref C1 l18
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Node-_0028with-parentheses_0029}
+    |normalized_target:{Node-_0028with-parentheses_0029}
      {normal_text:Node (with parentheses)}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -129,7 +129,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *normal_command@ref C1 l20
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028manual_0029node}
+    |normalized_target:{_0028manual_0029node}
      {normal_text:(manual)node}
    {normal_text:.\\n}
   {empty_line:\\n}

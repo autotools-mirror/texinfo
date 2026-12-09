@@ -1046,7 +1046,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-atext}
+    |normalized_target:{node-atext}
      {normal_text:node atext}
      >SOURCEMARKS
      >macro_expansion<start;47><p:5>

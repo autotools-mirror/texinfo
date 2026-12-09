@@ -29,7 +29,7 @@ $result_tree_text{'ref_in_preformatted'} = '*document_root C3
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-nnn-the-node-name}
+    |normalized_target:{chap-nnn-the-node-name}
      {normal_text:chap nnn the node name}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -51,7 +51,7 @@ $result_tree_text{'ref_in_preformatted'} = '*document_root C3
     *normal_command@ref C1 l8
      *brace_arg C2
      |node_content:A{0|1}
-     |normalized:{chap-nnn-the-node-name}
+     |normalized_target:{chap-nnn-the-node-name}
       {normal_text:chap nnn the\\n}
       {normal_text:node name}
     {normal_text:\\n}

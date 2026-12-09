@@ -1507,7 +1507,7 @@ normalized_menu_entry_internal_node (const ELEMENT *entry)
         {
           if (!lookup_extra_integer_list (content, AI_key_manual_content))
             {
-              return lookup_extra_string (content, AI_key_normalized);
+              return lookup_extra_string (content, AI_key_normalized_target);
             }
           return 0;
         }

@@ -76,7 +76,7 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
    *normal_command@xref C1 l9
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{iln}
+    |normalized_target:{iln}
      {normal_text:iln}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
    *normal_command@xref C1 l11
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{cnl}
+    |normalized_target:{cnl}
      {normal_text:cnl}
    {normal_text:\\n}
   {empty_line:\\n}

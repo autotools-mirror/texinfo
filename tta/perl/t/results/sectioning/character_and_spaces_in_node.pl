@@ -32,17 +32,17 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {normal_text:chap nodes}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+   |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
     {spaces_before_argument: }
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
@@ -56,17 +56,17 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+   |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
     {spaces_before_argument: }
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{chap-nodes}
+   |normalized_target:{chap-nodes}
     {spaces_before_argument: }
     {normal_text:chap nodes}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{chap-nodes}
+   |normalized_target:{chap-nodes}
     {spaces_before_argument: }
     {normal_text:chap nodes}
     {spaces_after_argument:\\n}
@@ -80,15 +80,15 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{local-node}
+   |normalized_target:{local-node}
     {normal_text:local   node}
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+   |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{chap-nodes}
+   |normalized_target:{chap-nodes}
     {spaces_before_argument: }
     {normal_text:chap nodes}
     {spaces_after_argument:\\n}
@@ -103,11 +103,11 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+   |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{chap-nodes}
+   |normalized_target:{chap-nodes}
     {normal_text:chap nodes}
     {spaces_after_argument:\\n}
 ';

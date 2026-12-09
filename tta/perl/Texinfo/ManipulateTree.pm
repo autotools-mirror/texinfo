@@ -956,8 +956,8 @@ sub reference_to_arg_in_tree($;$) {
 # used by all the structuring and transformation modules.
 # Not documented in POD because they are considered to be internal functions.
 
-# return $NORMALIZED_ENTRY_NODE, the identifier corresponding to
-# the internal node referred to by menu entry $ENTRY
+# return the identifier corresponding to the internal node referred to by
+# menu entry $ENTRY
 sub normalized_menu_entry_internal_node($) {
   my $entry = shift;
 
@@ -965,7 +965,7 @@ sub normalized_menu_entry_internal_node($) {
     if ($content->{'type'} eq 'menu_entry_node') {
       if (exists($content->{'extra'})) {
         if (! exists($content->{'extra'}->{'manual_content'})) {
-          return $content->{'extra'}->{'normalized'};
+          return $content->{'extra'}->{'normalized_target'};
         }
       }
       return undef;

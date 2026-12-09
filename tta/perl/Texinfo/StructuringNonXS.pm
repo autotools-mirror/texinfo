@@ -1026,8 +1026,9 @@ sub _check_menu_entry($$$$$) {
   my ($document, $identifier_target, $command, $menu_content,
       $menu_entry_node) = @_;
 
-  if (defined($menu_entry_node->{'extra'}->{'normalized'})) {
-    my $normalized_menu_node = $menu_entry_node->{'extra'}->{'normalized'};
+  if (defined($menu_entry_node->{'extra'}->{'normalized_target'})) {
+    my $normalized_menu_node
+      = $menu_entry_node->{'extra'}->{'normalized_target'};
 
     my $menu_node = $identifier_target->{$normalized_menu_node};
 
@@ -1138,7 +1139,7 @@ sub check_nodes_are_referenced($) {
       if (exists($ref->{'contents'})
           and exists($ref->{'contents'}->[0]->{'extra'})) {
         my $label_arg = $ref->{'contents'}->[0];
-        my $label_normalized = $label_arg->{'extra'}->{'normalized'};
+        my $label_normalized = $label_arg->{'extra'}->{'normalized_target'};
         if ($label_normalized) {
           my $node_target = $identifier_target->{$label_normalized};
           if (defined($node_target) and $node_target->{'cmdname'} eq 'node') {
@@ -1224,9 +1225,10 @@ sub complete_node_tree_with_menus($) {
                                         $identifier_target, 'menu',
                                         $menu_content, $content);
                     }
-                    if (defined($content->{'extra'}->{'normalized'})) {
+                    if (defined($content->{'extra'}->{'normalized_target'})) {
                       $menu_node
-                        = $identifier_target->{$content->{'extra'}->{'normalized'}};
+                        = $identifier_target->{
+                                    $content->{'extra'}->{'normalized_target'}};
                       if (defined($menu_node)
                           and $menu_node->{'cmdname'} eq 'node') {
                         $menu_node_relations
@@ -1802,9 +1804,11 @@ sub construct_nodes_tree($) {
           $node_relations->{'node_directions'}->{$direction}
              = $direction_element;
         } elsif (exists($direction_element->{'extra'})
-                 and defined($direction_element->{'extra'}->{'normalized'})) {
-          my $direction_normalized = $direction_element->{'extra'}->{'normalized'};
-          if ($identifier_target->{$direction_normalized}) {
+                 and defined(
+                   $direction_element->{'extra'}->{'normalized_target'})) {
+          my $direction_normalized
+            = $direction_element->{'extra'}->{'normalized_target'};
+          if (exists($identifier_target->{$direction_normalized})) {
             my $node_target
                = $identifier_target->{$direction_normalized};
             $node_relations->{'node_directions'} = {}

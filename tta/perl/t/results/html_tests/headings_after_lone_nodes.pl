@@ -283,7 +283,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{subnode}
+    |normalized_target:{subnode}
      {normal_text:subnode}
     {menu_entry_separator:::}
     *menu_entry_description C1

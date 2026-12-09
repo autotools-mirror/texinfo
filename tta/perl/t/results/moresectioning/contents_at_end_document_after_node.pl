@@ -37,7 +37,7 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{a-node}
+    |normalized_target:{a-node}
      {normal_text:a node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -74,7 +74,7 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}

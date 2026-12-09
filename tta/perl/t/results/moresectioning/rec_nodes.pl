@@ -31,7 +31,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-node}
+    |normalized_target:{chap-node}
      {normal_text:chap node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -41,7 +41,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-following-second}
+    |normalized_target:{node-following-second}
      {normal_text:node following second}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -65,11 +65,11 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{other-node}
+    |normalized_target:{other-node}
      {normal_text:other node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -91,7 +91,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-node}
+    |normalized_target:{chap-node}
      {normal_text:chap node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -116,7 +116,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{chap-node}
+   |normalized_target:{chap-node}
     {normal_text:chap node}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -128,7 +128,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{other-node}
+    |normalized_target:{other-node}
      {normal_text:other node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -153,7 +153,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{node-following-second}
+   |normalized_target:{node-following-second}
     {normal_text:node following second}
     {spaces_after_argument:\\n}
   *normal_command@menu C3 l23
@@ -164,7 +164,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-following-second}
+    |normalized_target:{node-following-second}
      {normal_text:node following second}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -192,7 +192,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{node-up-node-following-second}
+   |normalized_target:{node-up-node-following-second}
     {normal_text:node up node following second}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -206,7 +206,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-up-node-following-second}
+    |normalized_target:{node-up-node-following-second}
      {normal_text:node up node following second}
     {menu_entry_separator:::}
     *menu_entry_description C1

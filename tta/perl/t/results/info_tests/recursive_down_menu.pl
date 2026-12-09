@@ -56,7 +56,7 @@ $result_tree_text{'recursive_down_menu'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapN}
+    |normalized_target:{chapN}
      {normal_text:chapN}
     {menu_entry_separator:::}
     *menu_entry_description C1

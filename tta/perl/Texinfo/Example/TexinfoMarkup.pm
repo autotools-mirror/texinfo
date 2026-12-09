@@ -876,7 +876,7 @@ sub _convert($$;$) {
                   or !(defined($arguments_line->{'contents'}->[$direction_index]
                                                     ->{'extra'}->{'manual_node'}
                        or defined($arguments_line->{'contents'}->[$direction_index]
-                                                     ->{'extra'}->{'normalized'})))) {
+                                                     ->{'extra'}->{'normalized_target'})))) {
                 push @$attributes, ['automatic', 'on'];
 
                 # TODO since we call get_label_element, we only use internal
@@ -1218,8 +1218,8 @@ sub _convert($$;$) {
           if ($node_arg and $node_arg->{'extra'}
               and exists($node_arg->{'extra'}->{'node_content'})) {
             my $normalized;
-            if (defined($node_arg->{'extra'}->{'normalized'})) {
-              $normalized = $node_arg->{'extra'}->{'normalized'};
+            if (defined($node_arg->{'extra'}->{'normalized_target'})) {
+              $normalized = $node_arg->{'extra'}->{'normalized_target'};
             } else {
               my ($begin, $end) = @{$node_arg->{'extra'}->{'node_content'}};
               my $node_content = {'type' => 'generic_container',

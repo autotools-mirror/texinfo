@@ -29,7 +29,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{chap-}
+    |normalized_target:{chap-}
      {normal_text:chap}
      *normal_command@ 
      *normal_command@ 
@@ -41,7 +41,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{b-}
+    |normalized_target:{b-}
      {normal_text:b}
      *normal_command@verb C1 l5
       *brace_container C3
@@ -56,7 +56,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{c-}
+    |normalized_target:{c-}
      {normal_text:c}
      *normal_command@ 
     {menu_entry_separator:::}
@@ -114,7 +114,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
    *normal_command@ref C1 l15
     *brace_arg C3
     |node_content:A{0|2}
-    |normalized:{chap-}
+    |normalized_target:{chap-}
      {normal_text:chap}
      *normal_command@ 
      *normal_command@ 
@@ -124,7 +124,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
    *normal_command@ref C1 l17
     *brace_arg C2
     |node_content:A{0|1}
-    |normalized:{b-}
+    |normalized_target:{b-}
      {normal_text:b}
      *normal_command@verb C1 l17
       *brace_container C3
@@ -137,7 +137,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
    *normal_command@ref C1 l19
     *brace_arg C2
     |node_content:A{0|1}
-    |normalized:{c-}
+    |normalized_target:{c-}
      {normal_text:c}
      *normal_command@w C1 l19
       *brace_container C1

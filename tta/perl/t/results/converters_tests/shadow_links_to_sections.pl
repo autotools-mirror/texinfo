@@ -52,7 +52,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *normal_command@xref C1 l7
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{two}
+    |normalized_target:{two}
      {normal_text:two}
    {normal_text:. --- goes to one of the section named two\\n}
   {empty_line:\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *normal_command@xref C1 l11
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{bar}
+    |normalized_target:{bar}
      {normal_text:bar}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *normal_command@xref C1 l15
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{foo}
+    |normalized_target:{foo}
      {normal_text:foo}
    {normal_text:. -- goes to baz chapter.\\n}
   {empty_line:\\n}
@@ -115,7 +115,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *normal_command@xref C1 l21
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{baz}
+    |normalized_target:{baz}
      {normal_text:baz}
    {normal_text:. --- fails\\n}
   {empty_line:\\n}
@@ -167,7 +167,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
     *normal_command@ref C2 l32
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{foo}
+     |normalized_target:{foo}
       {normal_text:foo}
      *brace_arg C2
       {spaces_before_argument: }
@@ -179,7 +179,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *normal_command@xref C1 l34
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{with-foo-after}
+    |normalized_target:{with-foo-after}
      {normal_text:with foo after}
    {normal_text:. --- link to section with }
    *normal_command@@
@@ -189,7 +189,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *normal_command@xref C1 l36
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{two}
+    |normalized_target:{two}
      {normal_text:two}
    {normal_text:. --- another link to a section named two.\\n}
 ';

@@ -162,13 +162,13 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *normal_command@xref C1 l27
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{no-type}
+    |normalized_target:{no-type}
      {normal_text:no type}
    {normal_text:.\\n}
    *normal_command@xref C2 l28
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{no-type}
+    |normalized_target:{no-type}
      {normal_text:no type}
     *brace_arg C2
      {spaces_before_argument: }
@@ -177,7 +177,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *normal_command@xref C3 l29
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{no-type}
+    |normalized_target:{no-type}
      {normal_text:no type}
     *brace_arg C2
      {spaces_before_argument: }
@@ -222,13 +222,13 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *normal_command@xref C1 l33
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{with-type}
+    |normalized_target:{with-type}
      {normal_text:with type}
    {normal_text:.\\n}
    *normal_command@xref C2 l34
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{with-type}
+    |normalized_target:{with-type}
      {normal_text:with type}
     *brace_arg C2
      {spaces_before_argument: }
@@ -237,7 +237,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *normal_command@xref C3 l35
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{with-type}
+    |normalized_target:{with-type}
      {normal_text:with type}
     *brace_arg C2
      {spaces_before_argument: }
@@ -282,13 +282,13 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *normal_command@xref C1 l39
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{my-figure}
+    |normalized_target:{my-figure}
      {normal_text:my figure}
    {normal_text:.\\n}
    *normal_command@xref C2 l40
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{my-figure}
+    |normalized_target:{my-figure}
      {normal_text:my figure}
     *brace_arg C2
      {spaces_before_argument: }
@@ -297,7 +297,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *normal_command@xref C3 l41
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{my-figure}
+    |normalized_target:{my-figure}
      {normal_text:my figure}
     *brace_arg C2
      {spaces_before_argument: }

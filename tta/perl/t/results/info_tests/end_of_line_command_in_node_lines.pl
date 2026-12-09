@@ -37,7 +37,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{chap-f-nl-Something_003f-After-punct}
+    |normalized_target:{chap-f-nl-Something_003f-After-punct}
      {normal_text:chap }
      *normal_command@*
      {normal_text: f     nl Something? }
@@ -51,7 +51,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{new-n}
+    |normalized_target:{new-n}
      {normal_text:new n}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -145,7 +145,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *normal_command@xref C1 l23
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{chap-f-nl-Something_003f-After-punct}
+    |normalized_target:{chap-f-nl-Something_003f-After-punct}
      {normal_text:chap }
      *normal_command@*
      {normal_text: f     nl Something? }
@@ -157,7 +157,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *normal_command@xref C1 l25
     *brace_arg C3
     |node_content:A{0|2}
-    |normalized:{ankh-p}
+    |normalized_target:{ankh-p}
      {normal_text:ankh }
      *normal_command@*
      {normal_text: p}
@@ -167,7 +167,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *normal_command@xref C2 l27
     *brace_arg C3
     |node_content:A{0|2}
-    |normalized:{ankh-p}
+    |normalized_target:{ankh-p}
      {normal_text:ankh }
      *normal_command@*
      {normal_text: p}
@@ -186,7 +186,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{ankh-p}
+    |normalized_target:{ankh-p}
      {normal_text:ankh }
      *normal_command@*
      {normal_text: p}
@@ -203,7 +203,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {menu_entry_separator:: }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{ankh-p}
+    |normalized_target:{ankh-p}
      {normal_text:ankh }
      *normal_command@*
      {normal_text: p}
@@ -220,7 +220,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {menu_entry_separator:: }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{ankh-p}
+    |normalized_target:{ankh-p}
      {normal_text:ankh p}
     {menu_entry_separator:.}
     *menu_entry_description C1

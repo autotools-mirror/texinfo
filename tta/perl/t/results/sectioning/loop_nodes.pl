@@ -37,7 +37,7 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-node-up}
+    |normalized_target:{chap-node-up}
      {normal_text:chap node up}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -62,7 +62,7 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{node-down}
+   |normalized_target:{node-down}
     {normal_text:node down}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-middle}
+    |normalized_target:{node-middle}
      {normal_text:node middle}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -99,7 +99,7 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{chap-node-up}
+   |normalized_target:{chap-node-up}
     {normal_text:chap node up}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -111,7 +111,7 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-down}
+    |normalized_target:{node-down}
      {normal_text:node down}
     {menu_entry_separator:::}
     *menu_entry_description C1

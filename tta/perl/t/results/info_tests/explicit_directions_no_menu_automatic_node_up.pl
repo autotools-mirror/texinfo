@@ -61,7 +61,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Location}
+    |normalized_target:{Location}
      {normal_text:Location}
     {menu_entry_separator:::          }
     *menu_entry_description C1
@@ -86,12 +86,12 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *line_arg
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}

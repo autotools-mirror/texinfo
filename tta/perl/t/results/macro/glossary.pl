@@ -104,7 +104,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{glossary}
+    |normalized_target:{glossary}
      {normal_text:glossary}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -140,7 +140,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    *normal_command@ref C2 glossary.texi:l42:@gentry
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{id1}
+    |normalized_target:{id1}
      {normal_text:id1}
     *brace_arg C1
      {normal_text:name1}
@@ -238,7 +238,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    *normal_command@ref C2 glossary.texi:l43:@gentry
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{id2}
+    |normalized_target:{id2}
      {normal_text:id2}
     *brace_arg C1
      {normal_text:name2}

@@ -38,7 +38,7 @@ $result_tree_text{'no_element'} = '*document_root C1
    *normal_command@ref C1 l8
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{An-anchor}
+    |normalized_target:{An-anchor}
      {normal_text:An anchor}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'no_element'} = '*document_root C1
    *normal_command@ref C1 l11
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Anchor-in-footnote}
+    |normalized_target:{Anchor-in-footnote}
      {normal_text:Anchor in footnote}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'no_element'} = '*document_root C1
       *normal_command@ref C1 l18
        *brace_arg C1
        |node_content:A{0|0}
-       |normalized:{An-anchor}
+       |normalized_target:{An-anchor}
         {normal_text:An anchor}
       {normal_text:\\n}
    {normal_text:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'no_element'} = '*document_root C1
    *normal_command@ref C1 l26
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{float-anchor}
+    |normalized_target:{float-anchor}
      {normal_text:float anchor}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -114,7 +114,7 @@ $result_tree_text{'no_element'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{An-anchor}
+    |normalized_target:{An-anchor}
      {normal_text:An anchor}
     {menu_entry_separator:::                }
     *menu_entry_description C1

@@ -62,7 +62,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
      {menu_entry_leading_text:* }
      *menu_entry_node C2
      |node_content:A{0|1}
-     |normalized:{aaa}
+     |normalized_target:{aaa}
       {normal_text:aaa}
       {space_at_end_menu_node: }
      {menu_entry_separator:::               }

@@ -29,7 +29,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-first-node}
+    |normalized_target:{chap-first-node}
      {normal_text:chap first node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -39,7 +39,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{no-return}
+    |normalized_target:{no-return}
      {normal_text:no return}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -62,13 +62,13 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
     {normal_text:chap first node}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{no-return}
+   |normalized_target:{no-return}
     {spaces_before_argument: }
     {normal_text:no return}
    *line_arg
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
    *line_arg
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument: \\n}

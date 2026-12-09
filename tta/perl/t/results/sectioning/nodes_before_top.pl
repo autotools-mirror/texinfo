@@ -21,7 +21,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
     {normal_text:first}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C1
@@ -41,7 +41,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-in-menu-before-top}
+    |normalized_target:{node-in-menu-before-top}
      {normal_text:node in menu before top}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -66,7 +66,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{first}
+   |normalized_target:{first}
     {normal_text:first}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{first}
+   |normalized_target:{first}
     {normal_text:first}
     {spaces_after_argument:\\n}
  *normal_command@top C4 l10 {top section}
@@ -101,7 +101,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{second-node}
+    |normalized_target:{second-node}
      {normal_text:second node}
     {menu_entry_separator:::}
     *menu_entry_description C1

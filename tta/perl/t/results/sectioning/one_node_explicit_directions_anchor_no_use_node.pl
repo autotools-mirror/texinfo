@@ -44,7 +44,7 @@ $result_tree_text{'one_node_explicit_directions_anchor_no_use_node'} = '*documen
    *normal_command@ref C1 l6
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{ref}
+    |normalized_target:{ref}
      {normal_text:ref}
    {normal_text:.\\n}
 ';

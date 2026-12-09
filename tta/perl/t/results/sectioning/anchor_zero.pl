@@ -33,7 +33,7 @@ $result_tree_text{'anchor_zero'} = '*document_root C2
    *normal_command@xref C1 l5
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{0}
+    |normalized_target:{0}
      {normal_text:0}
    {normal_text:.\\n}
 ';

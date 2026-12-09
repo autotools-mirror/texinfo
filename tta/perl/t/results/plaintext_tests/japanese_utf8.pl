@@ -102,7 +102,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Preface}
+    |normalized_target:{Preface}
      {normal_text:Preface}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -112,7 +112,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Introduction}
+    |normalized_target:{Introduction}
      {normal_text:Introduction}
     {menu_entry_separator:::                   }
     *menu_entry_description C1

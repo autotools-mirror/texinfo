@@ -36,7 +36,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     {menu_entry_separator:: }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{nodename_002e-a}
+    |normalized_target:{nodename_002e-a}
      *normal_command@asis C1 l5
       *brace_container C1
        {normal_text:nodename. a}
@@ -48,7 +48,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     {menu_entry_separator:: }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{node_002ccomma}
+    |normalized_target:{node_002ccomma}
      {normal_text:node}
      *normal_command@comma C1 l6
       *brace_container
@@ -61,7 +61,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{bidule_003a}
+    |normalized_target:{bidule_003a}
      *normal_command@asis C1 l7
       *brace_container C1
        {normal_text:bidule:}
@@ -117,7 +117,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
    *normal_command@ref C2 l16
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{nodename_002e-a}
+    |normalized_target:{nodename_002e-a}
      *normal_command@asis C1 l16
       *brace_container C1
        {normal_text:nodename. a}
@@ -130,7 +130,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
    *normal_command@ref C2 l16
     *brace_arg C3
     |node_content:A{0|2}
-    |normalized:{node_002ccomma}
+    |normalized_target:{node_002ccomma}
      {normal_text:node}
      *normal_command@comma C1 l16
       *brace_container
@@ -142,7 +142,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
    *normal_command@ref C1 l17
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{bidule_003a}
+    |normalized_target:{bidule_003a}
      *normal_command@asis C1 l17
       *brace_container C1
        {normal_text:bidule:}

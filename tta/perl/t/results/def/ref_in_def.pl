@@ -36,7 +36,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@ref C1 l4
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces: }
      *def_name C1
@@ -44,7 +44,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@ref C1 l4
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces: }
      *def_arg C1
@@ -52,7 +52,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@pxref C1 l4
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces: }
      *def_arg C1
@@ -60,7 +60,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@pxref C1 l4
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces: }
      *def_arg C1
@@ -68,7 +68,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@pxref C1 l4
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces_after_argument:\\n}
    *normal_command@deffnx C1 l5
@@ -83,7 +83,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@ref C1 l5
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces: }
      *def_name C1
@@ -91,7 +91,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@ref C1 l5
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces: }
      *def_arg C1
@@ -99,7 +99,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@pxref C1 l5
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces: }
      *def_arg C1
@@ -107,7 +107,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@pxref C1 l5
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces: }
      *def_arg C1
@@ -115,7 +115,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
        *normal_command@pxref C1 l5
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{myanchor}
+        |normalized_target:{myanchor}
          {normal_text:myanchor}
      {spaces_after_argument:\\n}
    *def_item C1

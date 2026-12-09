@@ -19,7 +19,7 @@ $result_tree_text{'ref_in_copying_insert_in_chapter'} = '*document_root C7
      *normal_command@ref C1 l2
       *brace_arg C1
       |node_content:A{0|0}
-      |normalized:{GFDL}
+      |normalized_target:{GFDL}
        {normal_text:GFDL}
      {normal_text:\\n}
     *normal_command@end C1 l3
@@ -79,7 +79,7 @@ $result_tree_text{'ref_in_copying_insert_in_chapter'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{GFDL}
+    |normalized_target:{GFDL}
      {normal_text:GFDL}
     {menu_entry_separator:::}
     *menu_entry_description C1

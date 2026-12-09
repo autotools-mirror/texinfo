@@ -32,7 +32,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text:one arg2}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{two-arg}
+   |normalized_target:{two-arg}
     {spaces_before_argument: }
     {normal_text:two arg}
     {spaces_after_argument:\\n}
@@ -46,12 +46,12 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text:one arg3}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{two-arg}
+   |normalized_target:{two-arg}
     {spaces_before_argument: }
     {normal_text:two arg}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{three-arg}
+   |normalized_target:{three-arg}
     {spaces_before_argument: }
     {normal_text:three arg}
     {spaces_after_argument:\\n}
@@ -65,17 +65,17 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text:one arg4}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{two-arg}
+   |normalized_target:{two-arg}
     {spaces_before_argument: }
     {normal_text:two arg}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{three-arg}
+   |normalized_target:{three-arg}
     {spaces_before_argument: }
     {normal_text:three arg}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{four-arg}
+   |normalized_target:{four-arg}
     {spaces_before_argument: }
     {normal_text:four arg}
     {spaces_after_argument:\\n}
@@ -89,17 +89,17 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text:one arg5}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{two-arg}
+   |normalized_target:{two-arg}
     {spaces_before_argument: }
     {normal_text:two arg}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{three-arg}
+   |normalized_target:{three-arg}
     {spaces_before_argument: }
     {normal_text:three arg}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{four-arg-five-arg}
+   |normalized_target:{four-arg-five-arg}
     {spaces_before_argument: }
     {normal_text:four arg five arg}
     {spaces_after_argument:\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text: arg2}
    *line_arg C3
    |node_content:A{1|2}
-   |normalized:{_00e7edilla}
+   |normalized_target:{_00e7edilla}
     {spaces_before_argument: }
     *normal_command@, C1 l10
      *following_arg C1
@@ -139,7 +139,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text:edilla}
    *line_arg C4
    |node_content:A{1|1}
-   |normalized:{comma-in-strong_002c}
+   |normalized_target:{comma-in-strong_002c}
     {spaces_before_argument: }
     *normal_command@strong C1 l10
      *brace_container C1

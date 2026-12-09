@@ -70,13 +70,13 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
      *normal_command@ref C1 l7
       *brace_arg C1
       |node_content:A{0|0}
-      |normalized:{chap}
+      |normalized_target:{chap}
        {normal_text:chap}
      {normal_text: }
      *normal_command@xref C1 l7
       *brace_arg C1
       |node_content:A{0|0}
-      |normalized:{_0028f_0029node}
+      |normalized_target:{_0028f_0029node}
        {normal_text:(f)node}
      {normal_text:\\n}
      *normal_command@ref C4 l8

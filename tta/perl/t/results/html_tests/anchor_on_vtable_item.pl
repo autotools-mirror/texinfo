@@ -143,7 +143,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
    *normal_command@xref C1 l24
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{label1}
+    |normalized_target:{label1}
      {normal_text:label1}
    {normal_text:.\\n}
 ';

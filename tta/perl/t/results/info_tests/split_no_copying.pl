@@ -49,7 +49,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Ch1}
+    |normalized_target:{Ch1}
      {normal_text:Ch1}
     {menu_entry_separator:::}
     *menu_entry_description C1

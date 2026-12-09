@@ -30,7 +30,7 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
    *line_arg C5
    |manual_content:A{2|2}
    |node_content:A{4|4}
-   |normalized:{b}
+   |normalized_target:{b}
     {spaces_before_argument: }
     {normal_text:(}
     {normal_text:m}
@@ -39,7 +39,7 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
    *line_arg C5
    |manual_content:A{2|2}
    |node_content:A{4|4}
-   |normalized:{c}
+   |normalized_target:{c}
     {spaces_before_argument: }
     {normal_text:(}
     {normal_text:m}
@@ -48,7 +48,7 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
    *line_arg C6
    |manual_content:A{2|2}
    |node_content:A{4|4}
-   |normalized:{d}
+   |normalized_target:{d}
     {spaces_before_argument: }
     {normal_text:(}
     {normal_text:h}

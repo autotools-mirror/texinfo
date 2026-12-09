@@ -43,7 +43,7 @@ $result_tree_text{'macro_in_menu_comment_closed_by_detailmenu'} = '*document_roo
      {menu_entry_leading_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
-     |normalized:{second}
+     |normalized_target:{second}
       {normal_text:second}
      {menu_entry_separator:::}
      *menu_entry_description C1

@@ -39,7 +39,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
     {menu_entry_leading_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{_0028manual_0029-name}
+    |normalized_target:{_0028manual_0029-name}
      *normal_command@asis C1 l6
       *brace_container C1
        {normal_text:(}
@@ -82,7 +82,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
    *normal_command@ref C1 l13
     *brace_arg C2
     |node_content:A{0|1}
-    |normalized:{_0028manual2_0029-name2}
+    |normalized_target:{_0028manual2_0029-name2}
      *normal_command@asis C1 l13
       *brace_container C1
        {normal_text:(}
@@ -93,7 +93,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
    *normal_command@ref C1 l15
     *brace_arg C2
     |node_content:A{0|1}
-    |normalized:{_0028manual_0029-name}
+    |normalized_target:{_0028manual_0029-name}
      *normal_command@asis C1 l15
       *brace_container C1
        {normal_text:(}

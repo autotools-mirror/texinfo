@@ -39,7 +39,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-with-ftable-and-vtable}
+    |normalized_target:{node-with-ftable-and-vtable}
      {normal_text:node with ftable and vtable}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -49,7 +49,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-with-printindex}
+    |normalized_target:{node-with-printindex}
      {normal_text:node with printindex}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -59,7 +59,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{indices-refs}
+    |normalized_target:{indices-refs}
      {normal_text:indices refs}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -258,7 +258,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
     {menu_entry_separator:::       }
     *menu_entry_description C1

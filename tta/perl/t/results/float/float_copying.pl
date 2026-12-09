@@ -73,7 +73,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
            *normal_command@ref C1 l15
             *brace_arg C1
             |node_content:A{0|0}
-            |normalized:{Copying-and-floats}
+            |normalized_target:{Copying-and-floats}
              {normal_text:Copying and floats}
            {normal_text:.\\n}
           {empty_line:\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Copying-and-floats}
+    |normalized_target:{Copying-and-floats}
      {normal_text:Copying and floats}
     {menu_entry_separator:::}
     *menu_entry_description C1

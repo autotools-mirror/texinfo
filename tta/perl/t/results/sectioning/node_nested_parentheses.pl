@@ -41,7 +41,7 @@ $result_tree_text{'node_nested_parentheses'} = '*document_root C2
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{node-name}
+    |normalized_target:{node-name}
      {normal_text:(}
      {normal_text:other (file)}
      {normal_text:)}
@@ -55,7 +55,7 @@ $result_tree_text{'node_nested_parentheses'} = '*document_root C2
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{4|4}
-    |normalized:{close_0029}
+    |normalized_target:{close_0029}
      {normal_text:(}
      *normal_command@code C1 l6
       *brace_container C1
@@ -71,7 +71,7 @@ $result_tree_text{'node_nested_parentheses'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{_0028_0029_0029_0029-error}
+    |normalized_target:{_0028_0029_0029_0029-error}
      {normal_text:(}
      *normal_command@code C1 l7
       *brace_container C1

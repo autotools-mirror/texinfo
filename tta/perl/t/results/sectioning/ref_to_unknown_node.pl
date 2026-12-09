@@ -15,7 +15,7 @@ $result_tree_text{'ref_to_unknown_node'} = '*document_root C1
    *normal_command@xref C1 l1
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{unknown-node}
+    |normalized_target:{unknown-node}
      {normal_text:unknown node}
    {normal_text:.}
 ';

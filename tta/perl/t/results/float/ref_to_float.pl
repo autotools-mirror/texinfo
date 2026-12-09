@@ -60,7 +60,7 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
    *normal_command@ref C1 l9
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Label1}
+    |normalized_target:{Label1}
      {normal_text:Label1}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
    *normal_command@ref C1 l11
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Label2}
+    |normalized_target:{Label2}
      {normal_text:Label2}
    {normal_text:\\n}
 ';

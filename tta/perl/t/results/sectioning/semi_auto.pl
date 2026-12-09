@@ -37,7 +37,7 @@ $result_tree_text{'semi_auto'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Chap1}
+    |normalized_target:{Chap1}
      {normal_text:Chap1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'semi_auto'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Section-non-auto}
+    |normalized_target:{Section-non-auto}
      {normal_text:Section non auto}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -87,7 +87,7 @@ $result_tree_text{'semi_auto'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Sec-in-chapter}
+    |normalized_target:{Sec-in-chapter}
      {normal_text:Sec in chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -130,12 +130,12 @@ $result_tree_text{'semi_auto'} = '*document_root C9
    *line_arg
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Chap1}
+   |normalized_target:{Chap1}
     {spaces_before_argument: }
     {normal_text:Chap1}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}

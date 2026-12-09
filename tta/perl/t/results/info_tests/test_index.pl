@@ -33,7 +33,7 @@ $result_tree_text{'test_index'} = '*document_root C13
    *normal_command@xref C1 l4
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{a-counting-anchor}
+    |normalized_target:{a-counting-anchor}
      {normal_text:a counting anchor}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -179,7 +179,7 @@ $result_tree_text{'test_index'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{name}
+    |normalized_target:{name}
      {normal_text:name}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -189,7 +189,7 @@ $result_tree_text{'test_index'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
+    |normalized_target:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
      {normal_text:name1 looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
     {menu_entry_separator:::}
     *menu_entry_description C1

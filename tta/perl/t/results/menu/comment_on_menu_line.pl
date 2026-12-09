@@ -33,7 +33,7 @@ $result_tree_text{'comment_on_menu_line'} = '*document_root C4
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{first}
+    |normalized_target:{first}
      {normal_text:first}
     {menu_entry_separator:::}
     *menu_entry_description C1

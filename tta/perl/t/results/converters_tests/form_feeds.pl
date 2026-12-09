@@ -103,7 +103,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *normal_command@xref C1 l20
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chap-node}
+    |normalized_target:{chap-node}
      {normal_text:chap\\fnode}
    {normal_text:\\n}
   {empty_line:\\n}

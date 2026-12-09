@@ -69,7 +69,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
    *normal_command@xref C1 l17
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Copying-information}
+    |normalized_target:{Copying-information}
      {normal_text:Copying information}
    {normal_text:.\\n}
   {empty_line:\\n}

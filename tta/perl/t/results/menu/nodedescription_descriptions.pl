@@ -37,7 +37,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{toto}
+    |normalized_target:{toto}
      {normal_text:toto}
     {menu_entry_separator:::   }
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{titi}
+    |normalized_target:{titi}
      {normal_text:titi}
     {menu_entry_separator:::  }
     *menu_entry_description C1
@@ -60,7 +60,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {menu_entry_separator:: }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{other}
+    |normalized_target:{other}
      {normal_text:other}
     {menu_entry_separator:.}
     *menu_entry_description C1
@@ -76,7 +76,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {menu_entry_separator:: }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{last}
+    |normalized_target:{last}
      {normal_text:last}
     {menu_entry_separator:. }
     *menu_entry_description C1
@@ -86,7 +86,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{a-somewhat-long-node-without-description-nor-following-space}
+    |normalized_target:{a-somewhat-long-node-without-description-nor-following-space}
      {normal_text:a somewhat long node without description nor following space}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -96,7 +96,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{a-very-long-node-without-description-with-very-little-space-left-for}
+    |normalized_target:{a-very-long-node-without-description-with-very-little-space-left-for}
      {normal_text:a very long node without description with very little space left for}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -106,7 +106,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{very-very-long-node-extending-past-the-max-columns-and-without-description}
+    |normalized_target:{very-very-long-node-extending-past-the-max-columns-and-without-description}
      {normal_text:very very long node extending past the max columns and without description}
     {menu_entry_separator:::}
     *menu_entry_description C1

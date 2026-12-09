@@ -25,7 +25,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
     *normal_command@ref C1 things_before_setfilename.texi:l6
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{An-anchor}
+     |normalized_target:{An-anchor}
       {normal_text:An anchor}
     {normal_text:\\n}
    {empty_line:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
     *normal_command@ref C1 things_before_setfilename.texi:l9
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{Anchor-in-footnote}
+     |normalized_target:{Anchor-in-footnote}
       {normal_text:Anchor in footnote}
     {normal_text:.\\n}
    {empty_line:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
        *normal_command@ref C1 things_before_setfilename.texi:l16
         *brace_arg C1
         |node_content:A{0|0}
-        |normalized:{An-anchor}
+        |normalized_target:{An-anchor}
          {normal_text:An anchor}
        {normal_text:\\n}
     {normal_text:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
     *normal_command@ref C1 things_before_setfilename.texi:l24
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{float-anchor}
+     |normalized_target:{float-anchor}
       {normal_text:float anchor}
     {normal_text:.\\n}
    {empty_line:\\n}
@@ -135,7 +135,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
      {menu_entry_leading_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
-     |normalized:{An-anchor}
+     |normalized_target:{An-anchor}
       {normal_text:An anchor}
      {menu_entry_separator:::                }
      *menu_entry_description C1
@@ -221,7 +221,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
    *normal_command@ref C1 things_before_setfilename.texi:l53
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{An-anchor}
+    |normalized_target:{An-anchor}
      {normal_text:An anchor}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -230,7 +230,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
    *normal_command@ref C1 things_before_setfilename.texi:l56
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Anchor-in-footnote}
+    |normalized_target:{Anchor-in-footnote}
      {normal_text:Anchor in footnote}
    {normal_text:\\n}
   {empty_line:\\n}

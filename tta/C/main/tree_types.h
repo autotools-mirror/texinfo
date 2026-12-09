@@ -113,7 +113,7 @@ enum extra_type {
   ai_key(index_ignore_chars, string, 0) \
   ai_key(input_encoding_name, string, 0) \
   ai_key(macro_name, string, 0) \
-  ai_key(normalized, string, 0) \
+  ai_key(normalized_target, string, 0) \
   ai_key(original_def_cmdname, string, 0) \
   ai_key(section_heading_number, string, 0) \
   ai_key(sortas, string, 0) \

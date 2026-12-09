@@ -37,7 +37,7 @@ $result_tree_text{'two_nodes_at_the_end_texi2html'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-1}
+    |normalized_target:{chapter-1}
      {normal_text:chapter 1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'two_nodes_at_the_end_texi2html'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-after-chapter-1}
+    |normalized_target:{node-after-chapter-1}
      {normal_text:node after chapter 1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -57,7 +57,7 @@ $result_tree_text{'two_nodes_at_the_end_texi2html'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{last-node-in-chapter-1}
+    |normalized_target:{last-node-in-chapter-1}
      {normal_text:last node in chapter 1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -80,17 +80,17 @@ $result_tree_text{'two_nodes_at_the_end_texi2html'} = '*document_root C7
     {normal_text:chapter 1}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{node-after-chapter-1}
+   |normalized_target:{node-after-chapter-1}
     {spaces_before_argument: }
     {normal_text:node after chapter 1}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}

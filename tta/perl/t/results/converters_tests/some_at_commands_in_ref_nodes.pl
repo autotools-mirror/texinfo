@@ -39,7 +39,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C14
     |node_content:A{0|13}
-    |normalized:{A-sc-_00f1-_00e5-TeX-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
+    |normalized_target:{A-sc-_00f1-_00e5-TeX-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
      {normal_text:A }
      *normal_command@sc C1 l6
       *brace_container C6
@@ -228,7 +228,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
    *normal_command@xref C1 l14
     *brace_arg C14
     |node_content:A{0|13}
-    |normalized:{A-sc-_00f1-_00e5-TeX-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
+    |normalized_target:{A-sc-_00f1-_00e5-TeX-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
      {normal_text:A }
      *normal_command@sc C1 l14
       *brace_container C6

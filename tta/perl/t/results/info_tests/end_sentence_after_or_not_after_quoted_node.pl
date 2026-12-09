@@ -33,7 +33,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
    *normal_command@ref C2 l4
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{aaa}
+    |normalized_target:{aaa}
      {normal_text:aaa}
     *brace_arg C2
      {spaces_before_argument: }
@@ -42,7 +42,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
    *normal_command@ref C2 l5
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{aaB}
+    |normalized_target:{aaB}
      {normal_text:aaB}
     *brace_arg C2
      {spaces_before_argument: }
@@ -53,7 +53,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
    *normal_command@ref C2 l7
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{c_002edd}
+    |normalized_target:{c_002edd}
      {normal_text:c.dd}
     *brace_arg C2
      {spaces_before_argument: }
@@ -62,7 +62,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
    *normal_command@ref C2 l8
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{c_002edD}
+    |normalized_target:{c_002edD}
      {normal_text:c.dD}
     *brace_arg C2
      {spaces_before_argument: }

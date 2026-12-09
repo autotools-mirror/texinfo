@@ -37,7 +37,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{-_007b-_007d}
+    |normalized_target:{-_007b-_007d}
      *normal_command@-
      {normal_text: }
      *normal_command@{
@@ -51,7 +51,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C17
     |node_content:A{0|16}
-    |normalized:{-_0021-_002e-_002e-_003f-_0040}
+    |normalized_target:{-_0021-_002e-_002e-_003f-_0040}
      *normal_command@ 
      {normal_text: }
      *normal_command@\\t
@@ -77,7 +77,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C9
     |node_content:A{0|8}
-    |normalized:{_0040-_007b-_007d-_005c-_0023}
+    |normalized_target:{_0040-_007b-_007d-_005c-_0023}
      *normal_command@atchar C1 l7
       *brace_container
      {normal_text: }
@@ -100,7 +100,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C9
     |node_content:A{0|8}
-    |normalized:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
+    |normalized_target:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
      *normal_command@LaTeX C1 l8
       *brace_container
      {normal_text: }
@@ -123,7 +123,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{error_002d_002d_003e-_20ac-_00a1}
+    |normalized_target:{error_002d_002d_003e-_20ac-_00a1}
      *normal_command@error C1 l9
       *brace_container
      {normal_text: }
@@ -140,7 +140,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{_00aa-_00ba-_00bf}
+    |normalized_target:{_00aa-_00ba-_00bf}
      *normal_command@ordf C1 l10
       *brace_container
      {normal_text: }
@@ -157,7 +157,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C6
     |node_content:A{0|5}
-    |normalized:{a-b-_00e5}
+    |normalized_target:{a-b-_00e5}
      {normal_text:a}
      *normal_command@tie C1 l11
       *brace_container
@@ -175,7 +175,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C25
     |node_content:A{0|24}
-    |normalized:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
+    |normalized_target:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
      *normal_command@AA C1 l12
       *brace_container
      {normal_text: }
@@ -222,7 +222,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C21
     |node_content:A{0|20}
-    |normalized:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
+    |normalized_target:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
      *normal_command@" C1 l13
       *brace_container C1
        {normal_text:a}
@@ -276,7 +276,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C13
     |node_content:A{0|12}
-    |normalized:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
+    |normalized_target:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
      *normal_command@dotaccent C1 l14
       *brace_container C1
        {normal_text:e}
@@ -312,7 +312,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{_0131-_1e14-_1e08}
+    |normalized_target:{_0131-_1e14-_1e08}
      *normal_command@dotless C1 l15
       *brace_container C1
        {normal_text:i}
@@ -336,7 +336,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C11
     |node_content:A{0|10}
-    |normalized:{_201c-_201d-_2018-_2019-_201e-_201a}
+    |normalized_target:{_201c-_201d-_2018-_2019-_201e-_201a}
      *normal_command@quotedblleft C1 l16
       *brace_container
      {normal_text: }
@@ -362,7 +362,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C11
     |node_content:A{0|10}
-    |normalized:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
+    |normalized_target:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
      *normal_command@guillemetleft C1 l17
       *brace_container
      {normal_text: }
@@ -388,7 +388,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_0060_0060-_0027_0027-_002d_002d_002d-_002d_002d-_0060-_0027}
+    |normalized_target:{_0060_0060-_0027_0027-_002d_002d_002d-_002d_002d-_0060-_0027}
      {normal_text:`` \'\' --- -- ` \'}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -398,7 +398,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{AAA-AAA-BBB}
+    |normalized_target:{AAA-AAA-BBB}
      *normal_command@acronym C2 l19
       *brace_arg C1
        {normal_text:AAA}
@@ -421,7 +421,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{CCC-CCC-DDD}
+    |normalized_target:{CCC-CCC-DDD}
      *normal_command@abbr C2 l20
       *brace_arg C1
        {normal_text:CCC}
@@ -444,7 +444,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{someone_0040somewher-no_005fexplain_0040there}
+    |normalized_target:{someone_0040somewher-no_005fexplain_0040there}
      *normal_command@email C2 l21
       *brace_arg C3
        {normal_text:someone}
@@ -467,7 +467,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{f_002d_002dile1-f_002d_002dile}
+    |normalized_target:{f_002d_002dile1-f_002d_002dile}
      *normal_command@image C1 l22
      |input_encoding_name:{utf-8}
       *brace_arg C1
@@ -493,7 +493,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{-_0040-_007b_007d-_002e-}
+    |normalized_target:{-_0040-_007b_007d-_002e-}
      *normal_command@verb C1 l23
       *brace_container C3
        {verb_delimiter:.}
@@ -507,7 +507,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C17
     |node_content:A{0|16}
-    |normalized:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
+    |normalized_target:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
      *normal_command@cite C1 l24
       *brace_container C2
        {normal_text:cite }
@@ -559,7 +559,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C13
     |node_content:A{0|12}
-    |normalized:{env-code-option-samp-command-file-C_002dx-ESC}
+    |normalized_target:{env-code-option-samp-command-file-C_002dx-ESC}
      *normal_command@env C1 l25
       *brace_container C1
        {normal_text:env}
@@ -598,7 +598,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{8_002e27in}
+    |normalized_target:{8_002e27in}
      {normal_text:8.27}
      *normal_command@dmn C1 l26
       *brace_container C1
@@ -611,7 +611,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{sansserif-slanted}
+    |normalized_target:{sansserif-slanted}
      *normal_command@sansserif C1 l27
       *brace_container C1
        {normal_text:sansserif}
@@ -627,7 +627,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{indicateurl}
+    |normalized_target:{indicateurl}
      *normal_command@indicateurl C1 l28
       *brace_container C1
        {normal_text:indicateurl}
@@ -639,7 +639,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{gH-3rd}
+    |normalized_target:{gH-3rd}
      *normal_command@sub C1 l29
       *brace_container C1
        {normal_text:g}
@@ -655,7 +655,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{http_003a_002f_002fsomewhere_005faaa-url-_002fman_002ecgi_002f1_002fls}
+    |normalized_target:{http_003a_002f_002fsomewhere_005faaa-url-_002fman_002ecgi_002f1_002fls}
      *normal_command@url C1 l30
       *brace_arg C1
        {normal_text:http://somewhere_aaa}
@@ -1992,7 +1992,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l117
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{-_007b-_007d}
+    |normalized_target:{-_007b-_007d}
      *normal_command@-
      {normal_text: }
      *normal_command@{
@@ -2004,7 +2004,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l119
     *brace_arg C17
     |node_content:A{0|16}
-    |normalized:{-_0021-_002e-_002e-_003f-_0040}
+    |normalized_target:{-_0021-_002e-_002e-_003f-_0040}
      *normal_command@ 
      {normal_text: }
      *normal_command@\\t
@@ -2028,7 +2028,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l121
     *brace_arg C9
     |node_content:A{0|8}
-    |normalized:{_0040-_007b-_007d-_005c-_0023}
+    |normalized_target:{_0040-_007b-_007d-_005c-_0023}
      *normal_command@atchar C1 l121
       *brace_container
      {normal_text: }
@@ -2049,7 +2049,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l123
     *brace_arg C9
     |node_content:A{0|8}
-    |normalized:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
+    |normalized_target:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
      *normal_command@LaTeX C1 l123
       *brace_container
      {normal_text: }
@@ -2070,7 +2070,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l125
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{error_002d_002d_003e-_20ac-_00a1}
+    |normalized_target:{error_002d_002d_003e-_20ac-_00a1}
      *normal_command@error C1 l125
       *brace_container
      {normal_text: }
@@ -2085,7 +2085,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l127
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{_00aa-_00ba-_00bf}
+    |normalized_target:{_00aa-_00ba-_00bf}
      *normal_command@ordf C1 l127
       *brace_container
      {normal_text: }
@@ -2100,7 +2100,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l129
     *brace_arg C6
     |node_content:A{0|5}
-    |normalized:{a-b-_00e5}
+    |normalized_target:{a-b-_00e5}
      {normal_text:a}
      *normal_command@tie C1 l129
       *brace_container
@@ -2116,7 +2116,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l131
     *brace_arg C25
     |node_content:A{0|24}
-    |normalized:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
+    |normalized_target:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
      *normal_command@AA C1 l131
       *brace_container
      {normal_text: }
@@ -2161,7 +2161,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l133
     *brace_arg C21
     |node_content:A{0|20}
-    |normalized:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
+    |normalized_target:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
      *normal_command@" C1 l133
       *brace_container C1
        {normal_text:a}
@@ -2213,7 +2213,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l135
     *brace_arg C13
     |node_content:A{0|12}
-    |normalized:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
+    |normalized_target:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
      *normal_command@dotaccent C1 l135
       *brace_container C1
        {normal_text:e}
@@ -2247,7 +2247,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l137
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{_0131-_1e14-_1e08}
+    |normalized_target:{_0131-_1e14-_1e08}
      *normal_command@dotless C1 l137
       *brace_container C1
        {normal_text:i}
@@ -2269,7 +2269,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l139
     *brace_arg C11
     |node_content:A{0|10}
-    |normalized:{_201c-_201d-_2018-_2019-_201e-_201a}
+    |normalized_target:{_201c-_201d-_2018-_2019-_201e-_201a}
      *normal_command@quotedblleft C1 l139
       *brace_container
      {normal_text: }
@@ -2293,7 +2293,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l141
     *brace_arg C11
     |node_content:A{0|10}
-    |normalized:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
+    |normalized_target:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
      *normal_command@guillemetleft C1 l141
       *brace_container
      {normal_text: }
@@ -2317,7 +2317,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l143
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0060_0060-_0027_0027-_002d_002d_002d-_002d_002d-_0060-_0027}
+    |normalized_target:{_0060_0060-_0027_0027-_002d_002d_002d-_002d_002d-_0060-_0027}
      {normal_text:`` \'\' --- -- ` \'}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -2325,7 +2325,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l145
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{AAA-AAA-BBB}
+    |normalized_target:{AAA-AAA-BBB}
      *normal_command@acronym C2 l145
       *brace_arg C1
        {normal_text:AAA}
@@ -2352,7 +2352,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l148
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{CCC-CCC-DDD}
+    |normalized_target:{CCC-CCC-DDD}
      *normal_command@abbr C2 l148
       *brace_arg C1
        {normal_text:CCC}
@@ -2381,7 +2381,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l151
     *brace_arg C3
     |node_content:A{0|2}
-    |normalized:{someone_0040somewher-no_005fexplain_0040there}
+    |normalized_target:{someone_0040somewher-no_005fexplain_0040there}
      *normal_command@email C2 l151
       *brace_arg C3
        {normal_text:someone}
@@ -2408,7 +2408,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l154
     *brace_arg C3
     |node_content:A{0|2}
-    |normalized:{f_002d_002dile1-f_002d_002dile}
+    |normalized_target:{f_002d_002dile1-f_002d_002dile}
      *normal_command@image C1 l154
      |input_encoding_name:{utf-8}
       *brace_arg C1
@@ -2432,7 +2432,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l156
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{-_0040-_007b_007d-_002e-}
+    |normalized_target:{-_0040-_007b_007d-_002e-}
      *normal_command@verb C1 l156
       *brace_container C3
        {verb_delimiter:.}
@@ -2452,7 +2452,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l159
     *brace_arg C17
     |node_content:A{0|16}
-    |normalized:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
+    |normalized_target:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
      *normal_command@cite C1 l159
       *brace_container C2
        {normal_text:cite }
@@ -2502,7 +2502,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l161
     *brace_arg C13
     |node_content:A{0|12}
-    |normalized:{env-code-option-samp-command-file-C_002dx-ESC}
+    |normalized_target:{env-code-option-samp-command-file-C_002dx-ESC}
      *normal_command@env C1 l161
       *brace_container C1
        {normal_text:env}
@@ -2539,7 +2539,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l163
     *brace_arg C2
     |node_content:A{0|1}
-    |normalized:{8_002e27in}
+    |normalized_target:{8_002e27in}
      {normal_text:8.27}
      *normal_command@dmn C1 l163
       *brace_container C1
@@ -2550,7 +2550,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l165
     *brace_arg C3
     |node_content:A{0|2}
-    |normalized:{sansserif-slanted}
+    |normalized_target:{sansserif-slanted}
      *normal_command@sansserif C1 l165
       *brace_container C1
        {normal_text:sansserif}
@@ -2564,7 +2564,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l167
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{indicateurl}
+    |normalized_target:{indicateurl}
      *normal_command@indicateurl C1 l167
       *brace_container C1
        {normal_text:indicateurl}
@@ -2574,7 +2574,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l169
     *brace_arg C3
     |node_content:A{0|2}
-    |normalized:{gH-3rd}
+    |normalized_target:{gH-3rd}
      *normal_command@sub C1 l169
       *brace_container C1
        {normal_text:g}
@@ -2588,7 +2588,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l171
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{http_003a_002f_002fsomewhere_005faaa-url-_002fman_002ecgi_002f1_002fls}
+    |normalized_target:{http_003a_002f_002fsomewhere_005faaa-url-_002fman_002ecgi_002f1_002fls}
      *normal_command@url C1 l171
       *brace_arg C1
        {normal_text:http://somewhere_aaa}
@@ -2612,7 +2612,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l173
     *brace_arg C5
     |node_content:A{0|4}
-    |normalized:{_2022-_00a9-_2261}
+    |normalized_target:{_2022-_00a9-_2261}
      *normal_command@bullet C1 l173
       *brace_container
      {normal_text: }
@@ -2627,7 +2627,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l175
     *brace_arg C9
     |node_content:A{0|8}
-    |normalized:{_2265-_2264-_2192-_21a6-_2212}
+    |normalized_target:{_2265-_2264-_2192-_21a6-_2212}
      *normal_command@geq C1 l175
       *brace_container
      {normal_text: }
@@ -2648,7 +2648,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l177
     *brace_arg C9
     |node_content:A{0|8}
-    |normalized:{_22c6-_00a3-_22a3-_00ae-_21d2}
+    |normalized_target:{_22c6-_00a3-_22a3-_00ae-_21d2}
      *normal_command@point C1 l177
       *brace_container
      {normal_text: }
@@ -2669,7 +2669,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *normal_command@ref C1 l179
     *brace_arg C3
     |node_content:A{0|2}
-    |normalized:{_00b0-_00de}
+    |normalized_target:{_00b0-_00de}
      *normal_command@textdegree C1 l179
       *brace_container
      {normal_text: }
@@ -2686,7 +2686,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{_2022-_00a9-_2261}
+    |normalized_target:{_2022-_00a9-_2261}
      *normal_command@bullet C1 l183
       *brace_container
      {normal_text: }
@@ -2703,7 +2703,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C9
     |node_content:A{0|8}
-    |normalized:{_2265-_2264-_2192-_21a6-_2212}
+    |normalized_target:{_2265-_2264-_2192-_21a6-_2212}
      *normal_command@geq C1 l184
       *brace_container
      {normal_text: }
@@ -2726,7 +2726,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C9
     |node_content:A{0|8}
-    |normalized:{_22c6-_00a3-_22a3-_00ae-_21d2}
+    |normalized_target:{_22c6-_00a3-_22a3-_00ae-_21d2}
      *normal_command@point C1 l185
       *brace_container
      {normal_text: }
@@ -2749,7 +2749,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {menu_entry_leading_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
-    |normalized:{_00b0-_00de}
+    |normalized_target:{_00b0-_00de}
      *normal_command@textdegree C1 l186
       *brace_container
      {normal_text: }

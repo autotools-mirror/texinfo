@@ -29,7 +29,7 @@ $result_tree_text{'top_node_no_menu_direction'} = '*document_root C3
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chap-node}
+    |normalized_target:{chap-node}
      {normal_text:chap node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -39,7 +39,7 @@ $result_tree_text{'top_node_no_menu_direction'} = '*document_root C3
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:TOP}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -63,11 +63,11 @@ $result_tree_text{'top_node_no_menu_direction'} = '*document_root C3
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:top}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:TOP}
     {spaces_after_argument:\\n}
 ';

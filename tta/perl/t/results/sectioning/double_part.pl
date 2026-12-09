@@ -45,7 +45,7 @@ NodeForward: [U2]
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-chapter}
+    |normalized_target:{node-chapter}
      {normal_text:node chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1

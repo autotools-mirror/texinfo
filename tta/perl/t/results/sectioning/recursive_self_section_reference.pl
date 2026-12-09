@@ -30,7 +30,7 @@ $result_tree_text{'recursive_self_section_reference'} = '*document_root C3
     *normal_command@ref C1 l2
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{sharp}
+     |normalized_target:{sharp}
       {normal_text:sharp}
     {normal_text: tuple}
     {spaces_after_argument:\\n}

@@ -54,7 +54,7 @@ $result_tree_text{'ref_in_center'} = '*document_root C5
     *normal_command@ref C1 l7
      *brace_arg C1
      |node_content:A{0|0}
-     |normalized:{Top}
+     |normalized_target:{Top}
       {normal_text:Top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}

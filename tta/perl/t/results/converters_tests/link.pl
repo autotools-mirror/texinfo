@@ -57,7 +57,7 @@ $result_tree_text{'link'} = '*document_root C4
    *normal_command@link C1 l11
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{One}
+    |normalized_target:{One}
      {normal_text:One}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'link'} = '*document_root C4
    *normal_command@link C2 l13
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{One}
+    |normalized_target:{One}
      {normal_text:One}
     *brace_arg C2
      {spaces_before_argument: }
@@ -86,7 +86,7 @@ $result_tree_text{'link'} = '*document_root C4
    *normal_command@link C1 l18
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{One}
+    |normalized_target:{One}
      {normal_text:One}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'link'} = '*document_root C4
    *normal_command@link C2 l20
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{One}
+    |normalized_target:{One}
      {normal_text:One}
     *brace_arg C2
      {spaces_before_argument: }

@@ -43,7 +43,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *normal_command@ref C2 l5
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -59,7 +59,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *normal_command@ref C3 l6
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
     *brace_arg
     *brace_arg C1
@@ -111,7 +111,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *normal_command@ref C4 l9
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -309,7 +309,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *normal_command@ref C2 l20
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028pman_0029Top}
+    |normalized_target:{_0028pman_0029Top}
      {normal_text:(pman)Top}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -325,7 +325,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *normal_command@ref C3 l21
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028pman_0029Top}
+    |normalized_target:{_0028pman_0029Top}
      {normal_text:(pman)Top}
     *brace_arg
     *brace_arg C1
@@ -377,7 +377,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *normal_command@ref C4 l24
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0028pman_0029Top}
+    |normalized_target:{_0028pman_0029Top}
      {normal_text:(pman)Top}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -594,7 +594,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *normal_command@inforef C1 l36
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
    {normal_text:\\n}
    *normal_command@code C1 l37
@@ -608,7 +608,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *normal_command@inforef C2 l37
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
     *brace_arg C2
      {spaces_before_argument: }

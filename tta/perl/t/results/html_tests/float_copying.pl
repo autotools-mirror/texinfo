@@ -83,7 +83,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
            *normal_command@ref C1 float_copying.texi:l19
             *brace_arg C1
             |node_content:A{0|0}
-            |normalized:{Copying-and-floats}
+            |normalized_target:{Copying-and-floats}
              {normal_text:Copying and floats}
            {normal_text:.\\n}
           {empty_line:\\n}
@@ -155,7 +155,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
    *normal_command@ref C1 float_copying.texi:l35
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{public-domain-anchor}
+    |normalized_target:{public-domain-anchor}
      {normal_text:public domain anchor}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -164,7 +164,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
    *normal_command@ref C1 float_copying.texi:l37
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{public-domain}
+    |normalized_target:{public-domain}
      {normal_text:public domain}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -181,7 +181,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Copying-and-floats}
+    |normalized_target:{Copying-and-floats}
      {normal_text:Copying and floats}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -223,7 +223,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
    *normal_command@ref C1 float_copying.texi:l51
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{public-domain-anchor}
+    |normalized_target:{public-domain-anchor}
      {normal_text:public domain anchor}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -232,7 +232,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
    *normal_command@ref C1 float_copying.texi:l53
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{public-domain}
+    |normalized_target:{public-domain}
      {normal_text:public domain}
    {normal_text:.\\n}
   {empty_line:\\n}

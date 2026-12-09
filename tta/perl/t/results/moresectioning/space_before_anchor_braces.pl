@@ -23,7 +23,7 @@ $result_tree_text{'space_before_anchor_braces'} = '*document_root C1
    *normal_command@ref C1 l3
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{point}
+    |normalized_target:{point}
      {normal_text:point}
    {normal_text:\\n}
 ';

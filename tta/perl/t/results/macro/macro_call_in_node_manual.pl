@@ -131,7 +131,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
-    |normalized:{the-node}
+    |normalized_target:{the-node}
      {normal_text:(}
      >SOURCEMARKS
      >macro_expansion<start;3>
@@ -172,7 +172,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{4|4}
-    |normalized:{distant}
+    |normalized_target:{distant}
      {normal_text:(}
      {normal_text:nomlast}
      >SOURCEMARKS
@@ -220,7 +220,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{4|4}
-    |normalized:{thenode}
+    |normalized_target:{thenode}
      {normal_text:(}
      {normal_text:nomlast}
      >SOURCEMARKS
@@ -241,7 +241,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{4|4}
-    |normalized:{mynodeand-after}
+    |normalized_target:{mynodeand-after}
      {normal_text:(}
      {normal_text:nomlast}
      >SOURCEMARKS

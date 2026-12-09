@@ -30,7 +30,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     {menu_entry_separator:: }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
     {menu_entry_separator:.    }
     *menu_entry_description C1
@@ -40,7 +40,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-name}
+    |normalized_target:{node-name}
      {normal_text:node name}
     {menu_entry_separator:::                }
     *menu_entry_description C1
@@ -53,7 +53,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     {menu_entry_separator:: }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
     {menu_entry_separator:,    }
     *menu_entry_description C1
@@ -63,7 +63,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{last}
+    |normalized_target:{last}
      {normal_text:last}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -79,7 +79,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{last-node-entry}
+    |normalized_target:{last-node-entry}
      {normal_text:last node entry}
      {space_at_end_menu_node: }
     {menu_entry_separator:::}

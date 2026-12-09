@@ -259,7 +259,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Copying-and-indices}
+    |normalized_target:{Copying-and-indices}
      {normal_text:Copying and indices}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -315,13 +315,13 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *normal_command@ref C1 index_special_region.texi:l68
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Copying-information}
+    |normalized_target:{Copying-information}
      {normal_text:Copying information}
    {normal_text: for the copying information.\\n}
    *normal_command@ref C1 index_special_region.texi:l69
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Public-domain-reference}
+    |normalized_target:{Public-domain-reference}
      {normal_text:Public domain reference}
    {normal_text: for reference on the licence.\\n}
   {empty_line:\\n}
@@ -329,13 +329,13 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *normal_command@ref C1 index_special_region.texi:l71
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Titlepage-anchor}
+    |normalized_target:{Titlepage-anchor}
      {normal_text:Titlepage anchor}
    {normal_text: for the titlepage.\\n}
    *normal_command@ref C1 index_special_region.texi:l72
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Titlepage-footnote-anchor}
+    |normalized_target:{Titlepage-footnote-anchor}
      {normal_text:Titlepage footnote anchor}
    {normal_text: for reference on the titlepage.\\n}
   {empty_line:\\n}

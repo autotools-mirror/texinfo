@@ -49,7 +49,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    *normal_command@ref C1 l7
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Top}
+    |normalized_target:{Top}
      {normal_text:Top}
    {normal_text:ref.\\n}
    {normal_text:Foornote}

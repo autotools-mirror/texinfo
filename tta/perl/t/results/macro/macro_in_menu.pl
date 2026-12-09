@@ -103,7 +103,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
       >*brace_arg
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{menu-entry}
+    |normalized_target:{menu-entry}
      {normal_text:menu entry}
      >SOURCEMARKS
      >macro_expansion<end;1>
@@ -134,7 +134,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     >macro_expansion<end;4><p:1>
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node}
+    |normalized_target:{node}
      {normal_text:node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -152,7 +152,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
       >*brace_arg
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{other-node}
+    |normalized_target:{other-node}
      {normal_text:other node}
      >SOURCEMARKS
      >macro_expansion<end;6>
@@ -164,7 +164,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{node-colon-macro}
+    |normalized_target:{node-colon-macro}
      {normal_text:node colon macro}
      >SOURCEMARKS
      >macro_expansion<start;7><p:16>
@@ -191,7 +191,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     {menu_entry_separator:: }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{entry}
+    |normalized_target:{entry}
      {normal_text:entry}
     {menu_entry_separator:. }
     >SOURCEMARKS

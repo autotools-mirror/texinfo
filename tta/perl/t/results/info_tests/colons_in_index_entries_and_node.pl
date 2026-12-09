@@ -29,7 +29,7 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
     {menu_entry_leading_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
-    |normalized:{One_003a_003anode_002c-with-entries_002e}
+    |normalized_target:{One_003a_003anode_002c-with-entries_002e}
      {normal_text:One}
      *normal_command@asis C1 l4
       *brace_container C1
@@ -46,7 +46,7 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Concept-Index}
+    |normalized_target:{Concept-Index}
      {normal_text:Concept Index}
     {menu_entry_separator:::}
     *menu_entry_description C1

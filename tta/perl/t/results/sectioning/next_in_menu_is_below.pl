@@ -37,7 +37,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -77,7 +77,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section}
+    |normalized_target:{section}
      {normal_text:section}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -87,7 +87,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{subsection}
+    |normalized_target:{subsection}
      {normal_text:subsection}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -127,7 +127,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{subsection}
+    |normalized_target:{subsection}
      {normal_text:subsection}
     {menu_entry_separator:::}
     *menu_entry_description C1

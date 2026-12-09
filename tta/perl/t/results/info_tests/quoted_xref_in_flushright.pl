@@ -64,7 +64,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
     *normal_command@ref C1 l9
      *brace_arg C3
      |node_content:A{0|2}
-     |normalized:{a_003a_002cb}
+     |normalized_target:{a_003a_002cb}
       {normal_text:a:}
       *normal_command@comma C1 l9
        *brace_container

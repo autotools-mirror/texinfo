@@ -17,7 +17,7 @@ $result_tree_text{'ref_in_style_command'} = '*document_root C1
      *normal_command@ref C3 l1
       *brace_arg C1
       |node_content:A{0|0}
-      |normalized:{other-node}
+      |normalized_target:{other-node}
        {normal_text:other node}
       *brace_arg
       *brace_arg C2

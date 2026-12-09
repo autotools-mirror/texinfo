@@ -47,7 +47,7 @@ $result_tree_text{'menu_pointing_to_anchor'} = '*document_root C3
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{An-anchor}
+    |normalized_target:{An-anchor}
      {normal_text:An anchor}
     {menu_entry_separator:::                }
     *menu_entry_description C1

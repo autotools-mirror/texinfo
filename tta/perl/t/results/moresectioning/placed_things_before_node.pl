@@ -23,7 +23,7 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
    *normal_command@ref C1 l4
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{An-anchor}
+    |normalized_target:{An-anchor}
      {normal_text:An anchor}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
    *normal_command@ref C1 l7
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Anchor-in-footnote}
+    |normalized_target:{Anchor-in-footnote}
      {normal_text:Anchor in footnote}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
       *normal_command@ref C1 l14
        *brace_arg C1
        |node_content:A{0|0}
-       |normalized:{An-anchor}
+       |normalized_target:{An-anchor}
         {normal_text:An anchor}
       {normal_text:\\n}
    {normal_text:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
    *normal_command@ref C1 l22
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{float-anchor}
+    |normalized_target:{float-anchor}
      {normal_text:float anchor}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{An-anchor}
+    |normalized_target:{An-anchor}
      {normal_text:An anchor}
     {menu_entry_separator:::                }
     *menu_entry_description C1
@@ -161,7 +161,7 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
    *normal_command@ref C1 l37
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{An-anchor}
+    |normalized_target:{An-anchor}
      {normal_text:An anchor}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -170,7 +170,7 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
    *normal_command@ref C1 l40
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{Anchor-in-footnote}
+    |normalized_target:{Anchor-in-footnote}
      {normal_text:Anchor in footnote}
    {normal_text:\\n}
 ';

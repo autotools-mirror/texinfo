@@ -155,7 +155,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
    *normal_command@xref C1 documentlanguage.texi:l30
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
    {normal_text:.\\n}
   {empty_line:\\n}

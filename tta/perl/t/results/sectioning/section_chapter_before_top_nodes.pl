@@ -57,7 +57,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section-node}
+    |normalized_target:{section-node}
      {normal_text:section node}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -96,7 +96,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-node}
+    |normalized_target:{chapter-node}
      {normal_text:chapter node}
     {menu_entry_separator:::}
     *menu_entry_description C1

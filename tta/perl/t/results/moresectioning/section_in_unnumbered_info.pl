@@ -47,7 +47,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -57,7 +57,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered}
+    |normalized_target:{unnumbered}
      {normal_text:unnumbered}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -67,7 +67,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-2}
+    |normalized_target:{chapter-2}
      {normal_text:chapter 2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -77,7 +77,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter-3}
+    |normalized_target:{chapter-3}
      {normal_text:chapter 3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -87,7 +87,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-4}
+    |normalized_target:{unnumbered-4}
      {normal_text:unnumbered 4}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -127,7 +127,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section-in-chapter}
+    |normalized_target:{section-in-chapter}
      {normal_text:section in chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -185,7 +185,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section-in-unnumbered}
+    |normalized_target:{section-in-unnumbered}
      {normal_text:section in unnumbered}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -243,7 +243,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumberedsec-2}
+    |normalized_target:{unnumberedsec-2}
      {normal_text:unnumberedsec 2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -253,7 +253,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumberedsec-2_002d1}
+    |normalized_target:{unnumberedsec-2_002d1}
      {normal_text:unnumberedsec 2-1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -292,7 +292,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-sub-2}
+    |normalized_target:{unnumbered-sub-2}
      {normal_text:unnumbered sub 2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -302,7 +302,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub-2}
+    |normalized_target:{numbered-sub-2}
      {normal_text:numbered sub 2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -312,7 +312,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-sub2-2}
+    |normalized_target:{unnumbered-sub2-2}
      {normal_text:unnumbered sub2 2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -322,7 +322,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub2-2}
+    |normalized_target:{numbered-sub2-2}
      {normal_text:numbered sub2 2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -433,7 +433,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub-2_002d1}
+    |normalized_target:{numbered-sub-2_002d1}
      {normal_text:numbered sub 2-1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -492,7 +492,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumberedsec-3}
+    |normalized_target:{unnumberedsec-3}
      {normal_text:unnumberedsec 3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -502,7 +502,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section-3_002d1}
+    |normalized_target:{section-3_002d1}
      {normal_text:section 3-1}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -512,7 +512,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumberedsec-3_002d2}
+    |normalized_target:{unnumberedsec-3_002d2}
      {normal_text:unnumberedsec 3-2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -522,7 +522,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section-3_002d3}
+    |normalized_target:{section-3_002d3}
      {normal_text:section 3-3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -532,7 +532,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumberedsec-3_002d4}
+    |normalized_target:{unnumberedsec-3_002d4}
      {normal_text:unnumberedsec 3-4}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -571,7 +571,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-sub-3}
+    |normalized_target:{unnumbered-sub-3}
      {normal_text:unnumbered sub 3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -581,7 +581,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub-3}
+    |normalized_target:{numbered-sub-3}
      {normal_text:numbered sub 3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -591,7 +591,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-sub2-3}
+    |normalized_target:{unnumbered-sub2-3}
      {normal_text:unnumbered sub2 3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -601,7 +601,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub2-3}
+    |normalized_target:{numbered-sub2-3}
      {normal_text:numbered sub2 3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -731,7 +731,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub-3_002d2}
+    |normalized_target:{numbered-sub-3_002d2}
      {normal_text:numbered sub 3-2}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -789,7 +789,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{subsection-3_002d3}
+    |normalized_target:{subsection-3_002d3}
      {normal_text:subsection 3-3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -847,7 +847,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub-3_002d4}
+    |normalized_target:{numbered-sub-3_002d4}
      {normal_text:numbered sub 3-4}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -904,7 +904,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumberedsec-4}
+    |normalized_target:{unnumberedsec-4}
      {normal_text:unnumberedsec 4}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -943,7 +943,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-sub-4}
+    |normalized_target:{unnumbered-sub-4}
      {normal_text:unnumbered sub 4}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -953,7 +953,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub-4}
+    |normalized_target:{numbered-sub-4}
      {normal_text:numbered sub 4}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -963,7 +963,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-sub2-4}
+    |normalized_target:{unnumbered-sub2-4}
      {normal_text:unnumbered sub2 4}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -973,7 +973,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub2-4}
+    |normalized_target:{numbered-sub2-4}
      {normal_text:numbered sub2 4}
     {menu_entry_separator:::}
     *menu_entry_description C1

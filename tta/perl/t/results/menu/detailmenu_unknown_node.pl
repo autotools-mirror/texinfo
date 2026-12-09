@@ -34,7 +34,7 @@ $result_tree_text{'detailmenu_unknown_node'} = '*document_root C2
      {menu_entry_leading_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
-     |normalized:{unknown}
+     |normalized_target:{unknown}
       {normal_text:unknown}
      {menu_entry_separator:::}
      *menu_entry_description C1

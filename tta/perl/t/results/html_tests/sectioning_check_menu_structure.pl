@@ -24,7 +24,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {normal_text:Top}
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{First-node}
+   |normalized_target:{First-node}
     {normal_text:First node}
    *line_arg C4
    |manual_content:A{1|1}
@@ -46,7 +46,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{First-node}
+    |normalized_target:{First-node}
      {normal_text:First node}
     {menu_entry_separator:::    }
     *menu_entry_description C1
@@ -74,7 +74,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{between-node}
+    |normalized_target:{between-node}
      {normal_text:between node}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -90,7 +90,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Second-node}
+    |normalized_target:{Second-node}
      {normal_text:Second node}
     {menu_entry_separator:::   }
     *menu_entry_description C1
@@ -105,7 +105,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Third-node-unnumbered}
+    |normalized_target:{Third-node-unnumbered}
      {normal_text:Third node unnumbered}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -115,7 +115,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Last-node-no-description}
+    |normalized_target:{Last-node-no-description}
      {normal_text:Last node no description}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -144,11 +144,11 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@chapter C5 sectioning.texi:l30 {first node chapter}
@@ -171,7 +171,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered}
+    |normalized_target:{unnumbered}
      {normal_text:unnumbered}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -181,7 +181,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered2}
+    |normalized_target:{unnumbered2}
      {normal_text:unnumbered2}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -191,7 +191,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered}
+    |normalized_target:{numbered}
      {normal_text:numbered}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -233,7 +233,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-sub}
+    |normalized_target:{unnumbered-sub}
      {normal_text:unnumbered sub}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -243,7 +243,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub}
+    |normalized_target:{numbered-sub}
      {normal_text:numbered sub}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -253,7 +253,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-sub2}
+    |normalized_target:{unnumbered-sub2}
      {normal_text:unnumbered sub2}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -263,7 +263,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub2}
+    |normalized_target:{numbered-sub2}
      {normal_text:numbered sub2}
     {menu_entry_separator::: }
     *menu_entry_description C1
@@ -374,7 +374,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {menu_entry_leading_text:*  }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{numbered-sub3}
+    |normalized_target:{numbered-sub3}
      {normal_text:numbered sub3}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -437,7 +437,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -454,12 +454,12 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {normal_text:Second node}
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{Third-node-unnumbered}
+   |normalized_target:{Third-node-unnumbered}
     {normal_text:Third node unnumbered}
    *line_arg
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -512,11 +512,11 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    *line_arg
    *line_arg C1
    |node_content:A{0|0}
-   |normalized:{Third-node-unnumbered}
+   |normalized_target:{Third-node-unnumbered}
     {normal_text:Third node unnumbered}
    *line_arg C2
    |node_content:A{0|0}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {normal_text:Top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}

@@ -29,7 +29,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
-    |normalized:{-}
+    |normalized_target:{-}
      *normal_command@ 
      *normal_command@ 
     {menu_entry_separator:::}
@@ -40,7 +40,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{-}
+    |normalized_target:{-}
      *normal_command@verb C1 l5
       *brace_container C3
        {verb_delimiter::}
@@ -54,7 +54,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{-}
+    |normalized_target:{-}
      *normal_command@ 
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -99,7 +99,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
    *normal_command@ref C1 l15
     *brace_arg C2
     |node_content:A{0|1}
-    |normalized:{-}
+    |normalized_target:{-}
      *normal_command@ 
      *normal_command@ 
    {normal_text:\\n}
@@ -108,7 +108,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
    *normal_command@ref C1 l17
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{-}
+    |normalized_target:{-}
      *normal_command@verb C1 l17
       *brace_container C3
        {verb_delimiter::}
@@ -120,7 +120,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
    *normal_command@ref C1 l19
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{-}
+    |normalized_target:{-}
      *normal_command@w C1 l19
       *brace_container C1
        {normal_text:  }

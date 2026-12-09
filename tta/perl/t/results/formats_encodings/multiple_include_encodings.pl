@@ -243,7 +243,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *normal_command@ref C1 chapter_char_latin2_latin2_in_refs.texi:l6
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{_0104-_0105-_02db-_0118-_0119}
+    |normalized_target:{_0104-_0105-_02db-_0118-_0119}
      {normal_text:Ą ą ˛ Ę ę}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -268,7 +268,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{_0104-_0105-_02db-_0118-_0119}
+    |normalized_target:{_0104-_0105-_02db-_0118-_0119}
      {normal_text:Ą ą ˛ Ę ę}
     {menu_entry_separator:::}
     *menu_entry_description C1

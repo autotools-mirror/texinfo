@@ -62,7 +62,7 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{anch}
+    |normalized_target:{anch}
      {normal_text:anch}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -72,7 +72,7 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{floa}
+    |normalized_target:{floa}
      *normal_command@code C1 l11
       *brace_container C1
        {normal_text:floa}

@@ -1,5 +1,19 @@
 2026-12-09  Patrice Dumas  <pertusus@free.fr>
 
+	rename normalized extra as normalized_target
+
+	* tta/C/parsetexi/end_line.c (end_line_misc_line),
+	tta/C/structuring_transfo/structuring.c
+	(associate_internal_references, new_node_menu_entry),
+	tta/perl/Texinfo/ParserNonXS.pm (_end_line_misc_line),
+	tta/perl/Texinfo/Structuring.pm (_associate_internal_references)
+	(new_node_menu_entry), tta/C/main/tree_types.h (AI_KEYS_LIST):
+	rename normalized extra key as normalized_target.  Update users.
+
+	* doc/texi2any_api.texi (Target Tree Element Link): update.
+
+2026-12-09  Patrice Dumas  <pertusus@free.fr>
+
 	rename isindex extra as node_isindex
 
 	* tta/C/api_for_swig/swig_interface.c

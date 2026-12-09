@@ -115,25 +115,25 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *normal_command@xref C1 l24
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anch_003a-in-node-before}
+    |normalized_target:{anch_003a-in-node-before}
      {normal_text:anch: in node before}
    {normal_text:.\\n}
    *normal_command@xref C1 l25
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anch_003a-in-node-top}
+    |normalized_target:{anch_003a-in-node-top}
      {normal_text:anch: in node top}
    {normal_text:.\\n}
    *normal_command@xref C1 l26
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anch_003a-in-node-after}
+    |normalized_target:{anch_003a-in-node-after}
      {normal_text:anch: in node after}
    {normal_text:.\\n}
    *normal_command@xref C1 l27
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anch_003a-in-chap}
+    |normalized_target:{anch_003a-in-chap}
      {normal_text:anch: in chap}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -148,25 +148,25 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *normal_command@xref C1 l30
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anch_003a-in-node-before}
+    |normalized_target:{anch_003a-in-node-before}
      {normal_text:anch: in node before}
    {normal_text:.\\n}
    *normal_command@xref C1 l31
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anch_003a-in-node-top}
+    |normalized_target:{anch_003a-in-node-top}
      {normal_text:anch: in node top}
    {normal_text:.\\n}
    *normal_command@xref C1 l32
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anch_003a-in-node-after}
+    |normalized_target:{anch_003a-in-node-after}
      {normal_text:anch: in node after}
    {normal_text:.\\n}
    *normal_command@xref C1 l33
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{anch_003a-in-chap}
+    |normalized_target:{anch_003a-in-chap}
      {normal_text:anch: in chap}
    {normal_text:.\\n}
 ';

@@ -28,17 +28,17 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
     {normal_text:Getting Started}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Tutorial}
+   |normalized_target:{Tutorial}
     {spaces_before_argument: }
     {normal_text:Tutorial}
    *line_arg C2
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
-   |normalized:{Top}
+   |normalized_target:{Top}
    >SOURCEMARKS
    >expanded_conditional_command<end;1>
     >*normal_command@end C1 l3

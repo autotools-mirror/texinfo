@@ -265,7 +265,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{chapter}
+    |normalized_target:{chapter}
      {normal_text:chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -275,7 +275,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Unnumbered}
+    |normalized_target:{Unnumbered}
      {normal_text:Unnumbered}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -285,7 +285,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Chapter-with-unnumbsubsec}
+    |normalized_target:{Chapter-with-unnumbsubsec}
      {normal_text:Chapter with unnumbsubsec}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -295,7 +295,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Appendix-for-float}
+    |normalized_target:{Appendix-for-float}
      {normal_text:Appendix for float}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -305,7 +305,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{list-of-floats}
+    |normalized_target:{list-of-floats}
      {normal_text:list of floats}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -522,7 +522,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{section}
+    |normalized_target:{section}
      {normal_text:section}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -605,7 +605,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Section-within-unnumbered}
+    |normalized_target:{Section-within-unnumbered}
      {normal_text:Section within unnumbered}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -761,7 +761,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{unnumbered-sec}
+    |normalized_target:{unnumbered-sec}
      {normal_text:unnumbered sec}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -965,20 +965,20 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
    *normal_command@ref C1 l180
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{text-in-section}
+    |normalized_target:{text-in-section}
      {normal_text:text in section}
    {normal_text:.\\n}
    {normal_text:And (}
    *normal_command@pxref C1 l181
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{text-in-chapter}
+    |normalized_target:{text-in-chapter}
      {normal_text:text in chapter}
    {normal_text:).\\n}
    *normal_command@xref C1 l182
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{text-with-a-lot-of-features}
+    |normalized_target:{text-with-a-lot-of-features}
      {normal_text:text with a lot of features}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -987,7 +987,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
    *normal_command@ref C3 l185
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{text-with-a-lot-of-features}
+    |normalized_target:{text-with-a-lot-of-features}
      {normal_text:text with a lot of features}
     *brace_arg C2
      {spaces_before_argument: }
@@ -1037,7 +1037,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
    *normal_command@ref C1 l193
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{label-but-no-type}
+    |normalized_target:{label-but-no-type}
      {normal_text:label but no type}
    {normal_text:.\\n}
   {empty_line:\\n}

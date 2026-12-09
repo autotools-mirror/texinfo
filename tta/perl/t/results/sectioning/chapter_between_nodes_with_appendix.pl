@@ -50,7 +50,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Additional}
+    |normalized_target:{Additional}
      {normal_text:Additional}
     {menu_entry_separator:::}
     *menu_entry_description C1

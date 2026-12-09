@@ -1112,14 +1112,6 @@ that have an argument interpreted as simple text, like @code{@@setfilename},
 @subsubsection Extra keys specific of certain @@-commands or containers
 
 @table @asis
-@item @code{@@abbr}
-@anchor{Texinfo@asis{::}Parser @code{@@abbr}}
-
-@item @code{@@acronym}
-@anchor{Texinfo@asis{::}Parser @code{@@acronym}}
-
-The first argument normalized is in @emph{normalized}.
-
 @item @code{@@anchor}
 @anchor{Texinfo@asis{::}Parser @code{@@anchor}}
 
@@ -1268,7 +1260,7 @@ corresponding to the node name.  The node name argument has a @emph{target_ident
 key for the node identifier.  Node directions arguments also have a
 @emph{manual_content} key if there is an associated external manual name holding
 the indices of the beginning and end of the contents corresponding to the
-manual name, excluding the parentheses, and a @emph{normalized} key for the
+manual name, excluding the parentheses, and a @emph{normalized_target} key for the
 normalized label, built as specified in the @emph{HTML Xref} Texinfo documentation
 node.
 

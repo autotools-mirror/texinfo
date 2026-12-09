@@ -37,7 +37,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Chapter}
+    |normalized_target:{Chapter}
      {normal_text:Chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -47,7 +47,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Second-chapter}
+    |normalized_target:{Second-chapter}
      {normal_text:Second chapter}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -96,7 +96,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Chapter-in-included-file}
+    |normalized_target:{Chapter-in-included-file}
      {normal_text:Chapter in included file}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -200,7 +200,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Section}
+    |normalized_target:{Section}
      {normal_text:Section}
     {menu_entry_separator:::}
     *menu_entry_description C1
@@ -241,7 +241,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
-    |normalized:{Subsection}
+    |normalized_target:{Subsection}
      {normal_text:Subsection}
     {menu_entry_separator:::}
     *menu_entry_description C1

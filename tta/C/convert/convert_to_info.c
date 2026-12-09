@@ -1186,7 +1186,7 @@ info_format_ref (CONVERTER *self, enum command_id cmd,
   if (!args[3] && !args[4] && arg_node)
     {
       const char *normalized
-       = lookup_extra_string (arg_node, AI_key_normalized);
+       = lookup_extra_string (arg_node, AI_key_normalized_target);
   /* excludes external nodes, as only internal refs get an extra normalized */
       if (normalized)
         {
@@ -1713,7 +1713,7 @@ info_format_node (CONVERTER *self, const ELEMENT *node,
            = lookup_extra_string (node_direction, AI_key_target_identifier);
           if (!extra_identifier)
             extra_identifier
-              = lookup_extra_string (node_direction, AI_key_normalized);
+              = lookup_extra_string (node_direction, AI_key_normalized_target);
 
           if (extra_identifier)
             {

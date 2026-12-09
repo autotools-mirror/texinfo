@@ -24,11 +24,11 @@ $result_tree_text{'ref_in_ref'} = '*document_root C2
    *normal_command@ref C1 l2
     *brace_arg C1
     |node_content:A{0|0}
-    |normalized:{first}
+    |normalized_target:{first}
      *normal_command@ref C1 l2
       *brace_arg C1
       |node_content:A{0|0}
-      |normalized:{first}
+      |normalized_target:{first}
        {normal_text:first}
 ';
 
