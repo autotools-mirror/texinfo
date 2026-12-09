@@ -471,7 +471,7 @@ txi_ext_enumerate_element_attributes (const ELEMENT *element)
   STRING_LIST *result = new_string_list ();
   if (type_data[element->type].flags & TF_text)
     {
-      store_flag (not_in_source);
+      store_flag (added_for_definition);
       return result;
     }
 
@@ -515,7 +515,7 @@ txi_ext_enumerate_element_attributes (const ELEMENT *element)
   /* ET_paragraph */
   store_flag(noindent)
   /* ET_def_category */
-  store_flag(not_in_source)
+  store_flag(added_for_definition)
 
   return result;
 }

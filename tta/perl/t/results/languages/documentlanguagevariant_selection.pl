@@ -26,7 +26,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
       *block_line_arg C9
        (i){spaces_before_argument: }
        *def_category C1
-       |not_in_source:{1}
+       |added_for_definition:{1}
         *def_line_arg C1
          {normal_text:Instance Variable}
        {spaces: }
@@ -126,7 +126,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{sr}
       |documentlanguagevariant:A{1959acad|1694acad}
@@ -167,7 +167,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{sr}
       |translation_context:{category of instance variables in object-oriented programming for @defivar}
@@ -220,7 +220,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{az}
       |translation_context:{category of instance variables in object-oriented programming for @defivar}
@@ -267,7 +267,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{az}
       |documentlanguagevariant:A{aluku}

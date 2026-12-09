@@ -214,11 +214,11 @@ sub _convert_to_texinfo($) {
   }
 
   return '' if ((exists($element->{'extra'})
-                 and $element->{'extra'}->{'not_in_source'})
+                 and $element->{'extra'}->{'added_for_definition'})
                 or $element->{'type'} eq 'arguments_line');
 
   if (exists($element->{'text'})) {
-    return '' if (exists($element->{'text_not_in_source'}));
+    return '' if (exists($element->{'extra_added_for_definition'}));
     if ($element->{'type'} eq 'bracketed_linemacro_arg') {
       $result .= '{';
     }

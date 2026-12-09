@@ -354,7 +354,7 @@ static U32 HSH_type = 0;
 static U32 HSH_cmdname = 0;
 static U32 HSH_contents = 0;
 static U32 HSH_text = 0;
-static U32 HSH_text_not_in_source = 0;
+static U32 HSH_extra_added_for_definition = 0;
 static U32 HSH_extra = 0;
 static U32 HSH_info = 0;
 static U32 HSH_source_info = 0;
@@ -597,8 +597,9 @@ build_base_element (ELEMENT *e, HV *hv)
       sv = newSVpv_utf8 (e->e.text->text, e->e.text->end);
       STORE("text", sv, HSH_text);
 
-      if (e->flags & EF_not_in_source)
-        STORE("text_not_in_source", newSViv (1), HSH_text_not_in_source);
+      if (e->flags & EF_added_for_definition)
+        STORE("extra_added_for_definition", newSViv (1),
+              HSH_extra_added_for_definition);
 
       return;
     }
@@ -673,8 +674,8 @@ element_to_perl_hash (ELEMENT *e, int avoid_recursion)
       PERL_HASH(HSH_cmdname, "cmdname", strlen ("cmdname"));
       PERL_HASH(HSH_contents, "contents", strlen ("contents"));
       PERL_HASH(HSH_text, "text", strlen ("text"));
-      PERL_HASH(HSH_text_not_in_source, "text_not_in_source",
-                strlen ("text_not_in_source"));
+      PERL_HASH(HSH_extra_added_for_definition, "extra_added_for_definition",
+                strlen ("extra_added_for_definition"));
       PERL_HASH(HSH_extra, "extra", strlen ("extra"));
       PERL_HASH(HSH_info, "info", strlen ("info"));
       PERL_HASH(HSH_source_info, "source_info", strlen ("source_info"));
@@ -737,7 +738,7 @@ element_to_perl_hash (ELEMENT *e, int avoid_recursion)
   /* ET_paragraph */
   store_flag(noindent)
   /* ET_def_category */
-  store_flag(not_in_source)
+  store_flag(added_for_definition)
 
 #undef store_flag
 

@@ -19,7 +19,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
     *block_line_arg C11
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }

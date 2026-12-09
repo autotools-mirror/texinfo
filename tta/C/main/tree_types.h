@@ -54,8 +54,8 @@ enum extra_type {
 };
 
 /* tree element flags */
-/* for text is text_not_in_source in Perl */
-#define EF_not_in_source                 0x0001
+/* for text is extra_added_for_definition in Perl */
+#define EF_added_for_definition          0x0001
 /* in extra in Perl */
 #define EF_kbd_code                      0x0004
 #define EF_is_target                     0x0008
@@ -129,7 +129,7 @@ enum extra_type {
   ai_key(index_entry, index_entry, 0) \
   ai_key(associated_index_entry, index_entry, 0) \
   \
-  ai_key(not_in_source, flag, EF_not_in_source) \
+  ai_key(added_for_definition, flag, EF_added_for_definition) \
   ai_key(kbd_code, flag, EF_kbd_code) \
   ai_key(is_target, flag, EF_is_target) \
   ai_key(omit_def_name_space, flag, EF_omit_def_name_space) \

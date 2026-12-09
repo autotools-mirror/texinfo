@@ -715,7 +715,7 @@ print_text_element (ELEMENT *element, int level, const char *prepended,
 {
   char *element_text = debug_protect_eol (element->e.text->text);
 
-  if (element->flags & EF_not_in_source)
+  if (element->flags & EF_added_for_definition)
     text_append_n (result, "(i)", 3);
 
   text_printf (result, "{%s:%s}\n", type_data[element->type].name,
@@ -828,7 +828,7 @@ print_element_extra (ELEMENT *element, int level,
   /* ET_paragraph */
   store_flag(noindent)
   /* ET_def_category */
-  store_flag(not_in_source)
+  store_flag(added_for_definition)
 
   #undef store_flag
 

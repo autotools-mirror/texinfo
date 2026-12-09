@@ -476,9 +476,9 @@ A hash reference holding information associated to the element.
 Not present for text elements.
 See L</Information available in the C<extra> key>.
 
-=item text_not_in_source
+=item extra_added_for_definition
 
-Only for text elements.  Exists if the text is not in the Texinfo input code,
+For text elements.  Exists if the text is not in the Texinfo input code,
 but is inserted as a default for @-command argument or as part of having a
 definition command automatically inserted category (for example I<Function> for
 C<@defun>).

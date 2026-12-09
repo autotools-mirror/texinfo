@@ -3419,7 +3419,7 @@ sub _split_element_def_args($$$$) {
 
   if (($element->{'type'} eq 'spaces'
        or $element->{'type'} eq 'spaces_before_argument')
-      and exists($element->{'text_not_in_source'})) {
+      and exists($element->{'extra_added_for_definition'})) {
     return $element;
   } elsif (exists($element->{'text'})) {
     my @elements;
@@ -3578,7 +3578,7 @@ sub _parse_def($$$$) {
     unshift @$contents,
      Texinfo::TreeElement::new({ 'text' => ' ',
                                  'type' => 'spaces_before_argument',
-                                 'text_not_in_source' => 1,
+                                 'extra_added_for_definition' => 1,
                                }),
             $def_line_arg;
 
@@ -3622,7 +3622,7 @@ sub _parse_def($$$$) {
     }
   }
   if ($inserted_category) {
-    $current->{'contents'}->[1]->{'extra'} = {'not_in_source' => 1};
+    $current->{'contents'}->[1]->{'extra'} = {'added_for_definition' => 1};
   }
 
   my @args_results = map (_split_element_delimiters($self, $_, $current,

@@ -48,7 +48,7 @@ $result_tree_text{'documentlanguage_selection_accented_region'} = '*document_roo
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *def_line_arg C1
        {normal_text:Instance Variable}
      {spaces: }

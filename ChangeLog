@@ -1,3 +1,18 @@
+2026-12-09  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_enumerate_element_attributes)
+	(txi_ext_enumerate_element_attributes), tta/C/main/build_perl_info.c
+	(build_base_element, element_to_perl_hash),
+	tta/C/main/convert_to_texinfo.c (convert_to_texinfo_internal),
+	tta/C/main/manipulate_tree.c (print_text_element, print_element_extra),
+	tta/C/main/tree_types.h (EF_added_for_definition, AI_KEYS_LIST),
+	tta/C/parsetexi/def.c (parse_def), tta/perl/Texinfo/Convert/Texinfo.pm
+	(_convert_to_texinfo), tta/perl/Texinfo/ManipulateTree.pm (_copy_tree)
+	(_print_text_element), tta/perl/Texinfo/ParserNonXS.pm
+	(_split_element_def_args, _parse_def), tta/swig/perl/parse_refold.pl:
+	rename again not_in_source extra key to added_for_definition.
+
 2026-12-08  Patrice Dumas  <pertusus@free.fr>
 
 	rename some extra information keys that are not specific enough

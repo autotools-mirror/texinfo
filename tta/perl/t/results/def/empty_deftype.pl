@@ -19,7 +19,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *block_line_arg C15
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }
@@ -62,7 +62,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *block_line_arg C13
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *def_line_arg C1
        {normal_text:Function}
      {spaces: }
@@ -102,7 +102,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *block_line_arg C17
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *def_line_arg C1
        {normal_text:Method}
      {spaces: }
@@ -149,7 +149,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *block_line_arg C15
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *def_line_arg C1
        {normal_text:Method}
      {spaces: }

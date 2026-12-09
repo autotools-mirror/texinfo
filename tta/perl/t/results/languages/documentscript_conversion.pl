@@ -26,7 +26,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
       *block_line_arg C9
        (i){spaces_before_argument: }
        *def_category C1
-       |not_in_source:{1}
+       |added_for_definition:{1}
         *def_line_arg C1
          {normal_text:Instance Variable}
        {spaces: }
@@ -136,7 +136,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{qaa}
       |documentscript:{Latn}
@@ -178,7 +178,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{qaa}
       |translation_context:{category of instance variables in object-oriented programming for @defivar}
@@ -265,7 +265,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{qaa}
       |translation_context:{category of instance variables in object-oriented programming for @defivar}

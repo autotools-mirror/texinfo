@@ -33,7 +33,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
       *block_line_arg C9
        (i){spaces_before_argument: }
        *def_category C1
-       |not_in_source:{1}
+       |added_for_definition:{1}
         *untranslated_def_line_arg C1
         |documentlanguage:{fr}
         |translation_context:{category of instance variables in object-oriented programming for @defivar}
@@ -117,7 +117,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{fr}
       |translation_context:{category of instance variables in object-oriented programming for @defivar}
@@ -178,7 +178,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
     *block_line_arg C9
      (i){spaces_before_argument: }
      *def_category C1
-     |not_in_source:{1}
+     |added_for_definition:{1}
       *untranslated_def_line_arg C1
       |documentlanguage:{hr}
       |translation_context:{category of instance variables in object-oriented programming for @defivar}
