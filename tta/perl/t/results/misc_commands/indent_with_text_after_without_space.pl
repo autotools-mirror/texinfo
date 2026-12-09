@@ -20,7 +20,7 @@ $result_tree_text{'indent_with_text_after_without_space'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@indent l3
   *paragraph C1
-  |indent:{1}
+  |paragraph_indent:{1}
    {normal_text:a b\\n}
    >SOURCEMARKS
    >value_expansion<start;1>{a}

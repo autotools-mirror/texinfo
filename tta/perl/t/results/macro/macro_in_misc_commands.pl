@@ -881,7 +881,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   >SOURCEMARKS
   >macro_expansion<end;36>
   *paragraph C8
-  |noindent:{1}
+  |paragraph_noindent:{1}
    {normal_text:noindent at beginning of line\\n}
    >SOURCEMARKS
    >macro_expansion<start;37><p:30>

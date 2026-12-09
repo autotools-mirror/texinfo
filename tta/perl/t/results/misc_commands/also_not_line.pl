@@ -30,7 +30,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
   *normal_command@noindent l6
   {ignorable_spaces_after_command:     }
   *paragraph C8
-  |noindent:{1}
+  |paragraph_noindent:{1}
    {normal_text:noindent at beginning of line\\n}
    *normal_command@noindent l7
    {ignorable_spaces_after_command:  \\n}

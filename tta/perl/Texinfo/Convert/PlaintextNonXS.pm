@@ -4064,9 +4064,9 @@ sub _convert($$) {
     if ($self->{'format_context'}->[-1]->{'cmdname'} eq '_top_format'
         and $self->get_conf('paragraphindent') >= 0
         and ((exists($element->{'extra'})
-              and $element->{'extra'}->{'indent'})
+              and $element->{'extra'}->{'paragraph_indent'})
            or (!(exists($element->{'extra'})
-                 and $element->{'extra'}->{'noindent'})
+                 and $element->{'extra'}->{'paragraph_noindent'})
               and ($self->{'format_context'}->[-1]->{'paragraph_count'}
                 or $self->get_conf('firstparagraphindent') eq 'insert')
              and !$self->{'text_element_context'}->[-1]->{'counter'}))) {

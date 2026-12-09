@@ -796,7 +796,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<end;34>
   *paragraph C8
-  |noindent:{1}
+  |paragraph_noindent:{1}
    {normal_text:noindent at beginning of line\\n}
    >SOURCEMARKS
    >value_expansion<start;35><p:30>{@noindent}

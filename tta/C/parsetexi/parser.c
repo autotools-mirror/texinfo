@@ -688,7 +688,8 @@ begin_paragraph (ELEMENT *current)
 
   e = new_element (ET_paragraph);
   if (indent)
-    e->flags |= (indent == CM_indent ? EF_indent : EF_noindent);
+    e->flags |=
+    (indent == CM_indent ? EF_paragraph_indent : EF_paragraph_noindent);
   add_to_element_contents (current, e);
 
   push_context (ct_paragraph, 0);

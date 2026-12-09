@@ -87,7 +87,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
      {normal_text:macro}
      {spaces_after_argument:\\n}
   *paragraph C1
-  |indent:{1}
+  |paragraph_indent:{1}
    {normal_text:HHERE\\n}
 ';
 

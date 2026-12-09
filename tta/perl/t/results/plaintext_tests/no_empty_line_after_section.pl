@@ -87,7 +87,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
   *normal_command@indent l15
   {ignorable_spaces_after_command:\\n}
   *paragraph C1
-  |indent:{1}
+  |paragraph_indent:{1}
    {normal_text:Para indented.\\n}
   {empty_line:\\n}
 ';

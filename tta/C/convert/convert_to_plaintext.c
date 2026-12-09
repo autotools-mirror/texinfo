@@ -6057,8 +6057,8 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
       int para_indent_next = -1;
       if (top_format->cmd == CM_NONE /* '_top_format' in Perl */
           && paragraphindent >= 0
-          && (element->flags & EF_indent
-              || (!(element->flags & EF_noindent)
+          && (element->flags & EF_paragraph_indent
+              || (!(element->flags & EF_paragraph_noindent)
                   && (top_format->paragraph_count
                       || (self->conf->firstparagraphindent.o.string
      && !strcmp (self->conf->firstparagraphindent.o.string, "insert")))

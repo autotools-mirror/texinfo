@@ -28,7 +28,7 @@ $result_tree_text{'empty_type_float_empty_line_with_noindent'} = '*document_root
   *normal_command@noindent l4
   {ignorable_spaces_after_command:\\n}
   *paragraph C1
-  |noindent:{1}
+  |paragraph_noindent:{1}
    {normal_text:Titi\\n}
   {empty_line:\\n}
 ';

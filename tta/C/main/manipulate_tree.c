@@ -823,9 +823,9 @@ print_element_extra (ELEMENT *element, int level,
   /* kbd */
   store_flag(kbd_code)
   /* ET_paragraph */
-  store_flag(indent)
+  store_flag(paragraph_indent)
   /* ET_paragraph */
-  store_flag(noindent)
+  store_flag(paragraph_noindent)
   /* ET_def_category */
   store_flag(added_for_definition)
 

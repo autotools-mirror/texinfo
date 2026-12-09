@@ -29,7 +29,7 @@ $result_tree_text{'noindent_after_smallexample'} = '*document_root C1
   *normal_command@noindent l6
   {ignorable_spaces_after_command:\\n}
   *paragraph C1
-  |noindent:{1}
+  |paragraph_noindent:{1}
    {normal_text:Less recent versions are also present.\\n}
 ';
 

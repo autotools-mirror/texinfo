@@ -94,7 +94,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
     {rawline_text:indent (skipspace)}
     {spaces_after_argument:\\n}
   *paragraph C1
-  |indent:{1}
+  |paragraph_indent:{1}
    {normal_text:Para.\\n}
 ';
 

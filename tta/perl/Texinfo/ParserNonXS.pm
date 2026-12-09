@@ -1522,7 +1522,11 @@ sub _begin_paragraph($$) {
       my $cmdname = $current->{'contents'}->[$index]->{'cmdname'};
       if (defined($cmdname)
           and ($cmdname eq 'indent' or $cmdname eq 'noindent')) {
-        $indent = $cmdname;
+        if ($cmdname eq 'indent') {
+          $indent = 'paragraph_indent';
+        } else {
+          $indent = 'paragraph_noindent';
+        }
         last;
       }
       $index--;

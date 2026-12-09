@@ -733,9 +733,9 @@ element_to_perl_hash (ELEMENT *e, int avoid_recursion)
   /* kbd */
   store_flag(kbd_code)
   /* ET_paragraph */
-  store_flag(indent)
+  store_flag(paragraph_indent)
   /* ET_paragraph */
-  store_flag(noindent)
+  store_flag(paragraph_noindent)
   /* ET_def_category */
   store_flag(added_for_definition)
 

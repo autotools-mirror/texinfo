@@ -2039,7 +2039,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
   *normal_command@noindent l78
   {ignorable_spaces_after_command: }
   *paragraph C1
-  |noindent:{1}
+  |paragraph_noindent:{1}
    {normal_text:produces:\\n}
   *normal_command@defcv C3 l79
    *def_line C1 l79
