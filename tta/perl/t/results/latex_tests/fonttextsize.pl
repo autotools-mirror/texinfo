@@ -19,9 +19,9 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -37,9 +37,9 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -56,11 +56,11 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l9 {section}
- |identifier:{section}
  |is_target:{1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
+ |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -68,11 +68,11 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@subsection C4 l11 {Subsection 10pts}
- |identifier:{Subsection-10pts}
  |is_target:{1}
  |section_heading_number:{1.1.1}
  |section_level:{3}
  |section_number:{4}
+ |target_identifier:{Subsection-10pts}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -88,11 +88,11 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
     {normal_text:11}
     {spaces_after_argument:\\n}
  *normal_command@subsection C5 l15 {Subsection 11pts}
- |identifier:{Subsection-11pts}
  |is_target:{1}
  |section_heading_number:{1.1.2}
  |section_level:{3}
  |section_number:{5}
+ |target_identifier:{Subsection-11pts}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -108,11 +108,11 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
     {normal_text:8}
     {spaces_after_argument:\\n}
  *normal_command@subsection C5 l20 {Subsection 8pts}
- |identifier:{Subsection-8pts}
  |is_target:{1}
  |section_heading_number:{1.1.3}
  |section_level:{3}
  |section_number:{6}
+ |target_identifier:{Subsection-8pts}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -128,11 +128,11 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
     {normal_text:15}
     {spaces_after_argument:\\n}
  *normal_command@subsection C3 l25 {Subsection 15pts}
- |identifier:{Subsection-15pts}
  |is_target:{1}
  |section_heading_number:{1.1.4}
  |section_level:{3}
  |section_number:{7}
+ |target_identifier:{Subsection-15pts}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

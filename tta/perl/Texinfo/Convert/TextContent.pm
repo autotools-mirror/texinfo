@@ -221,7 +221,7 @@ sub _convert($$) {
           $start++;
         }
       } elsif (!exists($element->{'extra'})
-               or ! $element->{'extra'}->{'expand_index'}) {
+               or ! $element->{'extra'}->{'inline_index'}) {
         $start++;
       }
     }

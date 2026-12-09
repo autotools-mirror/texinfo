@@ -14,9 +14,9 @@ $result_tree_text{'space_in_node'} = '*document_root C5
    {empty_line:\\n}
   *preamble
  *normal_command@node C4 l2 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -69,9 +69,9 @@ $result_tree_text{'space_in_node'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l10 {Chap first  here}
- |identifier:{Chap-first-here}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Chap-first-here}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument:  }
@@ -79,9 +79,9 @@ $result_tree_text{'space_in_node'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l12 {Test               title}
- |identifier:{Test-title}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{Test-title}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -89,9 +89,9 @@ $result_tree_text{'space_in_node'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {Last with spaces}
- |identifier:{Last-with-spaces}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{Last-with-spaces}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument:   }

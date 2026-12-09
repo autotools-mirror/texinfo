@@ -20,9 +20,9 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
     {normal_text:entry}
     {spaces_after_argument: }
  *normal_command@node C3 l2 {a}
- |identifier:{a}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{a}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }

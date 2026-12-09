@@ -12,9 +12,9 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -81,9 +81,9 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {chapter 1 node}
- |identifier:{chapter-1-node}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chapter-1-node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -100,9 +100,9 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {chapter 2 node}
- |identifier:{chapter-2-node}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{chapter-2-node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -129,9 +129,9 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {chapter 3 node}
- |identifier:{chapter-3-node}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{chapter-3-node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

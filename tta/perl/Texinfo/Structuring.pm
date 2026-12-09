@@ -434,7 +434,7 @@ sub new_complete_node_menu($;$$$) {
   # the first appendix.
   if (defined($associated_relations)
       and $associated_relations->{'element'}->{'cmdname'} eq 'top'
-      and $node->{'extra'}->{'identifier'} eq 'Top') {
+      and $node->{'extra'}->{'target_identifier'} eq 'Top') {
     my $content_index = 0;
     my $in_appendix = 0;
     foreach my $node_child_relations (@node_childs) {
@@ -564,8 +564,8 @@ sub new_complete_menu_master_menu($$$$) {
   my $node = $node_relations->{'element'};
 
   if (defined($menu_node)
-      and exists($node->{'extra'}->{'identifier'})
-      and $node->{'extra'}->{'identifier'} eq 'Top') {
+      and exists($node->{'extra'}->{'target_identifier'})
+      and $node->{'extra'}->{'target_identifier'} eq 'Top') {
     if (exists($node_relations->{'associated_section'})
   and $node_relations->{'associated_section'}->{'element'}->{'cmdname'} eq 'top') {
       my $detailmenu = new_detailmenu($self->{'current_lang_translations'},
@@ -690,11 +690,11 @@ sub _print_down_menus($$$$$$;$) {
     if (!defined($up_nodes)) {
       $up_nodes = [];
     }
-    push @$up_nodes, [$node->{'extra'}->{'identifier'}, $node];
+    push @$up_nodes, [$node->{'extra'}->{'target_identifier'}, $node];
     # now recurse in the children
     foreach my $child (@node_children) {
       my $up_node_in_menu = 0;
-      my $normalized_child = $child->{'extra'}->{'identifier'};
+      my $normalized_child = $child->{'extra'}->{'target_identifier'};
       foreach my $up_node_normalized (@$up_nodes) {
         if ($normalized_child eq $up_node_normalized->[0]) {
           # we show only if CHECK_NORMAL_MENU_STRUCTURE is set

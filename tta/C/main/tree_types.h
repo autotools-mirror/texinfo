@@ -90,7 +90,7 @@ enum extra_type {
   ai_key(cell_number, integer, 0) \
   ai_key(item_number, integer, 0) \
   ai_key(global_command_number, integer, 0) \
-  ai_key(expand_index, integer, 0) \
+  ai_key(inline_index, integer, 0) \
   ai_key(level_modifier, integer, 0) \
   ai_key(max_columns, integer, 0) \
   ai_key(row_number, integer, 0) \
@@ -109,7 +109,7 @@ enum extra_type {
   ai_key(infoenclose_end, string, 0) \
   ai_key(float_number, string, 0) \
   ai_key(float_type, string, 0) \
-  ai_key(identifier, string, 0) \
+  ai_key(target_identifier, string, 0) \
   ai_key(index_ignore_chars, string, 0) \
   ai_key(input_encoding_name, string, 0) \
   ai_key(macro_name, string, 0) \

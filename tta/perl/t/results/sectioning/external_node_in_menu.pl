@@ -12,9 +12,9 @@ $result_tree_text{'external_node_in_menu'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -75,9 +75,9 @@ $result_tree_text{'external_node_in_menu'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {nchapter1}
- |identifier:{nchapter1}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{nchapter1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -94,9 +94,9 @@ $result_tree_text{'external_node_in_menu'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {nchapter2}
- |identifier:{nchapter2}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{nchapter2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

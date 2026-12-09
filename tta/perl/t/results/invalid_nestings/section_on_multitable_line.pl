@@ -17,11 +17,11 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
     *block_line_arg C1
      {spaces_before_argument: }
  *normal_command@section C3 l1 {first}
- |identifier:{first}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
+ |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -38,11 +38,11 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
        {normal_text:this}
      {spaces_after_argument: }
  *normal_command@section C3 l3 {second}
- |identifier:{second}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{2}
  |section_number:{2}
+ |target_identifier:{second}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -61,11 +61,11 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
       {normal_text:bbb}
      {spaces_after_argument: }
  *normal_command@section C1 l5 {third}
- |identifier:{third}
  |is_target:{1}
  |section_heading_number:{3}
  |section_level:{2}
  |section_number:{3}
+ |target_identifier:{third}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

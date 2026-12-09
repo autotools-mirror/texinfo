@@ -12,9 +12,9 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -97,9 +97,9 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {toto}
- |identifier:{toto}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{toto}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -153,9 +153,9 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l22 {titi}
- |identifier:{titi}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{titi}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -185,9 +185,9 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l29 {other}
- |identifier:{other}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{other}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -233,9 +233,9 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l42 {a somewhat long node without description nor following space}
- |identifier:{a-somewhat-long-node-without-description-nor-following-space}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{a-somewhat-long-node-without-description-nor-following-space}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -271,9 +271,9 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l51 {node double nodedescriptionblock}
- |identifier:{node-double-nodedescriptionblock}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{node-double-nodedescriptionblock}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

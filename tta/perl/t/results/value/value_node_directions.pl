@@ -19,9 +19,9 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -75,9 +75,9 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
    >value_expansion<end;3><p:3>
   {empty_line:\\n}
  *normal_command@node C1 l7 {bar}
- |identifier:{bar}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{bar}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -117,9 +117,9 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {BarFoo}
- |identifier:{BarFoo}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{BarFoo}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }

@@ -12,9 +12,9 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -75,9 +75,9 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {Node (with parentheses)}
- |identifier:{Node-_0028with-parentheses_0029}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Node-_0028with-parentheses_0029}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -97,9 +97,9 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    {normal_text:Dummy section\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {Other node}
- |identifier:{Other-node}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{Other-node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -134,9 +134,9 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l22 {(manual)node}
- |identifier:{_0028manual_0029node}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{_0028manual_0029node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -156,8 +156,8 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    {normal_text:Dummy section with (manual)node node syntax.\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l27
-  |identifier:{_0028manual_0029anchor}
   |is_target:{1}
+  |target_identifier:{_0028manual_0029anchor}
    *brace_arg C1
     {normal_text:(manual)anchor}
   *paragraph C1

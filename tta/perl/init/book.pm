@@ -337,7 +337,7 @@ sub book_convert_heading_command($$$$$) {
     if (defined($output_unit) and exists($output_unit->{'unit_node'})
         and $output_unit->{'unit_node'} eq $node_relations
         and !exists($node_relations->{'associated_title_command'})) {
-      if ($element->{'extra'}->{'identifier'} eq 'Top') {
+      if ($element->{'extra'}->{'target_identifier'} eq 'Top') {
         $heading_level = 0;
       } else {
         # use node

@@ -27,7 +27,7 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
   *paragraph C3
    {normal_text:Toto }
    *normal_command@inlinefmtifelse C3 l5
-   |expand_index:{2}
+   |inline_index:{2}
     *brace_arg C1
      {normal_text:tex}
      >SOURCEMARKS

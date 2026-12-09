@@ -146,7 +146,8 @@ static const char *
 add_element_to_identifiers_target (DOCUMENT *document, ELEMENT *element,
                                    int *status)
 {
-  const char *normalized = lookup_extra_string (element, AI_key_identifier);
+  const char *normalized
+    = lookup_extra_string (element, AI_key_target_identifier);
 
   if (normalized)
     {

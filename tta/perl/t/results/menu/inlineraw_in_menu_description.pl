@@ -12,9 +12,9 @@ $result_tree_text{'inlineraw_in_menu_description'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {first}
- |identifier:{first}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -45,7 +45,7 @@ $result_tree_text{'inlineraw_in_menu_description'} = '*document_root C3
      *preformatted C3
       {normal_text:\\n}
       *normal_command@inlineraw C2 l6
-      |expand_index:{1}
+      |inline_index:{1}
        *brace_arg C1
         {normal_text:html}
        *brace_arg C4

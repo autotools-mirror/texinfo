@@ -171,7 +171,7 @@ split_by_node (DOCUMENT *document, OUTPUT_UNIT_LIST *output_units)
       if (data_cmd == CM_node)
         {
           const char *normalized
-            = lookup_extra_string (content, AI_key_identifier);
+            = lookup_extra_string (content, AI_key_target_identifier);
 
           if (normalized)
             {

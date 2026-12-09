@@ -311,8 +311,8 @@ sub _existing_label_error($$;$$) {
   my ($document, $element, $error_messages, $debug) = @_;
 
   if (exists($element->{'extra'})
-      and defined($element->{'extra'}->{'identifier'})) {
-    my $normalized = $element->{'extra'}->{'identifier'};
+      and defined($element->{'extra'}->{'target_identifier'})) {
+    my $normalized = $element->{'extra'}->{'target_identifier'};
     if (defined($error_messages)) {
       my $existing_target = $document->{'identifiers_target'}->{$normalized};
       my $label_element = Texinfo::Common::get_label_element($element);
@@ -334,8 +334,8 @@ sub _add_element_to_identifiers_target($$) {
   my ($document, $element) = @_;
 
   if (exists($element->{'extra'})
-      and defined($element->{'extra'}->{'identifier'})) {
-    my $normalized = $element->{'extra'}->{'identifier'};
+      and defined($element->{'extra'}->{'target_identifier'})) {
+    my $normalized = $element->{'extra'}->{'target_identifier'};
     if (!exists($document->{'identifiers_target'}->{$normalized})) {
       $document->{'identifiers_target'}->{$normalized} = $element;
       $element->{'extra'}->{'is_target'} = 1;
@@ -357,7 +357,7 @@ sub label_targets($) {
     foreach my $element (@{$document->{'labels_list'}}) {
       my $retval = _add_element_to_identifiers_target($document, $element);
       if (!$retval and exists($element->{'extra'})
-          and defined($element->{'extra'}->{'identifier'})) {
+          and defined($element->{'extra'}->{'target_identifier'})) {
         push @elements_with_error, $element;
       }
     }
@@ -368,7 +368,7 @@ sub label_targets($) {
   if (scalar(@elements_with_error) > 0) {
     my @sorted
     # use document order since C code uses hashmap for identifiers.
-     = #sort {$a->{'extra'}->{'identifier'} cmp $b->{'extra'}->{'identifier'}}
+     = #sort {$a->{'extra'}->{'target_identifier'} cmp $b->{'extra'}->{'target_identifier'}}
         @elements_with_error;
     foreach my $element (@sorted) {
       _existing_label_error($document, $element,
@@ -453,7 +453,7 @@ sub sectioning_targets($;$) {
       next;
     }
 
-    $content->{'extra'}->{'identifier'} = $normalized;
+    $content->{'extra'}->{'target_identifier'} = $normalized;
 
     register_label_element($document, $content, $document->{'error_messages'},
                                               $document->get_conf('DEBUG'));
@@ -488,7 +488,7 @@ sub _reassociate_to_node($$$) {
     if (defined($previous_node_relations)) {
       my $previous_node = $previous_node_relations->{'element'};
       if ($current->{'extra'}->{'element_node'}
-          ne $previous_node->{'extra'}->{'identifier'}) {
+          ne $previous_node->{'extra'}->{'target_identifier'}) {
         print STDERR "Bug: element $current not in previous node $previous_node; "
           .Texinfo::Common::debug_print_element($current)."\n";
         print STDERR "  previous node: "
@@ -498,7 +498,7 @@ sub _reassociate_to_node($$$) {
       }
     }
     $current->{'extra'}->{'element_node'}
-      = $new_node_relations->{'element'}->{'extra'}->{'identifier'};
+      = $new_node_relations->{'element'}->{'extra'}->{'target_identifier'};
   } elsif (exists($current->{'cmdname'})
            and $current->{'cmdname'} eq 'nodedescription') {
     if (!exists($new_node_relations->{'node_descriptions'})) {
@@ -690,7 +690,7 @@ sub _new_node($$;$$) {
     }
     $appended_number++;
   }
-  $node->{'extra'}->{'identifier'} = $normalized;
+  $node->{'extra'}->{'target_identifier'} = $normalized;
   $node->{'extra'}->{'added_element'} = 1;
 
   if (defined($associated_command)
@@ -940,8 +940,8 @@ sub insert_nodes_for_sectioning_commands($;$) {
       # debug
       if ($previous_node_relations->{'element'} ne $content) {
         confess("insert_nodes_for_sectioning_commands: wrong node: '"
-        .$previous_node_relations->{'element'}->{'extra'}->{'identifier'}.
-               "' '".$content->{'extra'}->{'identifier'}."'\n");
+      .$previous_node_relations->{'element'}->{'extra'}->{'target_identifier'}.
+               "' '".$content->{'extra'}->{'target_identifier'}."'\n");
       }
       $node_idx++;
       # reset node index taking into account the added nodes
@@ -1160,7 +1160,7 @@ sub check_nodes_are_referenced($) {
       # if the node is referenced, warn if there is no menu up
       } elsif ($customization_information->get_conf(
                                              'CHECK_NORMAL_MENU_STRUCTURE')
-               and $node->{'extra'}->{'identifier'} ne 'Top'
+               and $node->{'extra'}->{'target_identifier'} ne 'Top'
                and scalar(@{$nodes_list}) > 1) {
         if (not ((exists($node_relations->{'associated_section'})
                   and _node_automatic_directions($node))
@@ -2175,7 +2175,7 @@ sub number_floats($) {
     foreach my $float_and_section (@{$listoffloats_and_sections->{$style}}) {
       my ($float, $float_section_relations) = @$float_and_section;
       next if (!exists($float->{'extra'})
-               or !defined($float->{'extra'}->{'identifier'}));
+               or !defined($float->{'extra'}->{'target_identifier'}));
       $float_index++;
       my $number;
       if (defined($float_section_relations)) {

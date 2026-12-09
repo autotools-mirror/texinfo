@@ -12,9 +12,9 @@ $result_tree_text{'menu_pointing_to_anchor'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -33,8 +33,8 @@ $result_tree_text{'menu_pointing_to_anchor'} = '*document_root C3
    {normal_text:Text\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l6
-  |identifier:{An-anchor}
   |is_target:{1}
+  |target_identifier:{An-anchor}
    *brace_arg C1
     {normal_text:An anchor}
   {spaces_after_close_brace:\\n}

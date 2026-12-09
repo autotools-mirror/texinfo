@@ -13,9 +13,9 @@ $result_tree_text{'comma_in_added_node_for_sectioning_command'} = '*document_roo
   *preamble
  *normal_command@node C1 l1 {Top}
  |added_element:{1}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -32,9 +32,9 @@ $result_tree_text{'comma_in_added_node_for_sectioning_command'} = '*document_roo
   {empty_line:\\n}
  *normal_command@node C1 l3 {Titles (headers@comma{} footers)}
  |added_element:{1}
- |identifier:{Titles-_0028headers_002c-footers_0029}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Titles-_0028headers_002c-footers_0029}
   *arguments_line C1
    *line_arg C5
     {spaces_before_argument: }

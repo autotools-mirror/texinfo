@@ -14,8 +14,8 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
    {empty_line:\\n}
   *preamble
   *normal_command@anchor C1 l2
-  |identifier:{in-ref}
   |is_target:{1}
+  |target_identifier:{in-ref}
    *brace_arg C1
     {normal_text:in ref}
   {spaces_after_close_brace:\\n}
@@ -24,8 +24,8 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
    *normal_command@errormsg C1 l3
     *brace_arg C3
      *normal_command@anchor C1 l3
-     |identifier:{in-anchor}
      |is_target:{1}
+     |target_identifier:{in-anchor}
       *brace_arg C1
        {normal_text:in anchor}
      {spaces_after_close_brace: }

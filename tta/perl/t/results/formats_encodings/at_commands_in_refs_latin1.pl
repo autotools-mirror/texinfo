@@ -27,9 +27,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -700,9 +700,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l36 {@- @{ @}}
- |identifier:{-_007b-_007d}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{-_007b-_007d}
   *arguments_line C1
    *line_arg C7
     {spaces_before_argument: }
@@ -727,9 +727,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l39 {@  @	 @! @* @. @: .@: @? @@}
- |identifier:{-_0021-_002e-_002e-_003f-_0040}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{-_0021-_002e-_002e-_003f-_0040}
   *arguments_line C1
    *line_arg C19
     {spaces_before_argument: }
@@ -778,9 +778,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l42 {@atchar{} @lbracechar{} @rbracechar{} @backslashchar{} @hashchar{}}
- |identifier:{_0040-_007b-_007d-_005c-_0023}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{_0040-_007b-_007d-_005c-_0023}
   *arguments_line C1
    *line_arg C11
     {spaces_before_argument: }
@@ -823,9 +823,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l45 {@LaTeX{} @TeX{} @comma{} @dots{} @enddots{}}
- |identifier:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
   *arguments_line C1
    *line_arg C11
     {spaces_before_argument: }
@@ -868,9 +868,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l48 {@error{} @euro{} @exclamdown{}}
- |identifier:{error_002d_002d_003e-_20ac-_00a1}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{error_002d_002d_003e-_20ac-_00a1}
   *arguments_line C1
    *line_arg C7
     {spaces_before_argument: }
@@ -901,9 +901,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l51 {@ordf{} @ordm{} @questiondown{}}
- |identifier:{_00aa-_00ba-_00bf}
  |is_target:{1}
  |node_number:{7}
+ |target_identifier:{_00aa-_00ba-_00bf}
   *arguments_line C1
    *line_arg C7
     {spaces_before_argument: }
@@ -934,9 +934,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l54 {a@tie{}b @today{} @aa{}}
- |identifier:{a-b-_00e5}
  |is_target:{1}
  |node_number:{8}
+ |target_identifier:{a-b-_00e5}
   *arguments_line C1
    *line_arg C8
     {spaces_before_argument: }
@@ -969,9 +969,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l57 {@AA{} @ae{} @oe{} @AE{} @OE{} @o{} @O{} @ss{} @l{} @L{} @DH{} @dh{} @th{}}
- |identifier:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
  |is_target:{1}
  |node_number:{9}
+ |target_identifier:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
   *arguments_line C1
    *line_arg C27
     {spaces_before_argument: }
@@ -1062,9 +1062,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l60 {@"{a} @~{e} @^{@dotless{i}} @^{a} @`{a} @\'e @,{c} @={e} @ringaccent{e} @H{e} @ogonek{e}}
- |identifier:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
  |is_target:{1}
  |node_number:{10}
+ |target_identifier:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
   *arguments_line C1
    *line_arg C23
     {spaces_before_argument: }
@@ -1169,9 +1169,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l63 {@dotaccent{e} @u{e} @ubaraccent{e} @udotaccent{e} @v{e} @dotless{j} @tieaccent{ee}}
- |identifier:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
  |is_target:{1}
  |node_number:{11}
+ |target_identifier:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
   *arguments_line C1
    *line_arg C15
     {spaces_before_argument: }
@@ -1240,9 +1240,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l66 {@dotless{i} @`{@=E} @,{@\'C}}
- |identifier:{_0131-_1e14-_1e08}
  |is_target:{1}
  |node_number:{12}
+ |target_identifier:{_0131-_1e14-_1e08}
   *arguments_line C1
    *line_arg C7
     {spaces_before_argument: }
@@ -1287,9 +1287,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l69 {@quotedblleft{} @quotedblright{} @quoteleft{} @quoteright{} @quotedblbase{} @quotesinglbase{}}
- |identifier:{_201c-_201d-_2018-_2019-_201e-_201a}
  |is_target:{1}
  |node_number:{13}
+ |target_identifier:{_201c-_201d-_2018-_2019-_201e-_201a}
   *arguments_line C1
    *line_arg C13
     {spaces_before_argument: }
@@ -1338,9 +1338,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l72 {@guillemetleft{} @guillemetright{} @guillemotleft{} @guillemotright{} @guilsinglleft{} @guilsinglright{}}
- |identifier:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
  |is_target:{1}
  |node_number:{14}
+ |target_identifier:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
   *arguments_line C1
    *line_arg C13
     {spaces_before_argument: }
@@ -1389,9 +1389,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l75 {`` \'\' --- -- ` \'}
- |identifier:{_0060_0060-_0027_0027-_002d_002d_002d-_002d_002d-_0060-_0027}
  |is_target:{1}
  |node_number:{15}
+ |target_identifier:{_0060_0060-_0027_0027-_002d_002d_002d-_002d_002d-_0060-_0027}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -1408,9 +1408,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l78 {@acronym{AAA, fff} @acronym{AAA} @acronym{BBB}}
- |identifier:{AAA-AAA-BBB}
  |is_target:{1}
  |node_number:{16}
+ |target_identifier:{AAA-AAA-BBB}
   *arguments_line C1
    *line_arg C7
     {spaces_before_argument: }
@@ -1453,9 +1453,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l81 {@abbr{CCC, rrr} @abbr{CCC} @abbr{DDD}}
- |identifier:{CCC-CCC-DDD}
  |is_target:{1}
  |node_number:{17}
+ |target_identifier:{CCC-CCC-DDD}
   *arguments_line C1
    *line_arg C7
    >SOURCEMARKS
@@ -1512,9 +1512,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l86 {@email{someone@@somewher, the someone} @email{no_explain@@there}}
- |identifier:{someone_0040somewher-no_005fexplain_0040there}
  |is_target:{1}
  |node_number:{18}
+ |target_identifier:{someone_0040somewher-no_005fexplain_0040there}
   *arguments_line C1
    *line_arg C5
     {spaces_before_argument: }
@@ -1557,9 +1557,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l89 {@image{f--ile1}  @image{f--ile,aze,az,alt,e--xt}}
- |identifier:{f_002d_002dile1-f_002d_002dile}
  |is_target:{1}
  |node_number:{19}
+ |target_identifier:{f_002d_002dile1-f_002d_002dile}
   *arguments_line C1
    *line_arg C5
    >SOURCEMARKS
@@ -1622,9 +1622,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l94 {@verb{. @ {} . .}}
- |identifier:{-_0040-_007b_007d-_002e-}
  |is_target:{1}
  |node_number:{20}
+ |target_identifier:{-_0040-_007b_007d-_002e-}
   *arguments_line C1
    *line_arg C3
    >SOURCEMARKS
@@ -1663,9 +1663,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l99 {@cite{cite @asis{asis}} @w{in @@w @b{b}} @r{in r} @sc{sc} @strong{str} @t{t} @var{var} @dfn{dfn} @i{i}}
- |identifier:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
  |is_target:{1}
  |node_number:{21}
+ |target_identifier:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
   *arguments_line C1
    *line_arg C19
     {spaces_before_argument: }
@@ -1766,9 +1766,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l102 {@env{env} @code{code} @option{option} @samp{samp} @command{command} @file{file} @kbd{C-x @key{ESC}}}
- |identifier:{env-code-option-samp-command-file-C_002dx-ESC}
  |is_target:{1}
  |node_number:{22}
+ |target_identifier:{env-code-option-samp-command-file-C_002dx-ESC}
   *arguments_line C1
    *line_arg C15
     {spaces_before_argument: }
@@ -1843,9 +1843,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l105 {8.27@dmn{in}}
- |identifier:{8_002e27in}
  |is_target:{1}
  |node_number:{23}
+ |target_identifier:{8_002e27in}
   *arguments_line C1
    *line_arg C4
     {spaces_before_argument: }
@@ -1868,9 +1868,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l108 {@sansserif{sansserif} @slanted{slanted}}
- |identifier:{sansserif-slanted}
  |is_target:{1}
  |node_number:{24}
+ |target_identifier:{sansserif-slanted}
   *arguments_line C1
    *line_arg C5
     {spaces_before_argument: }
@@ -1899,9 +1899,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l111 {@indicateurl{indicateurl}}
- |identifier:{indicateurl}
  |is_target:{1}
  |node_number:{25}
+ |target_identifier:{indicateurl}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -1922,9 +1922,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l114 {@sub{g}H 3@sup{rd}}
- |identifier:{gH-3rd}
  |is_target:{1}
  |node_number:{26}
+ |target_identifier:{gH-3rd}
   *arguments_line C1
    *line_arg C5
     {spaces_before_argument: }
@@ -1953,9 +1953,9 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l117 {@url{http://somewhere_aaa} @url{url, text} @uref{/man.cgi/1/ls,,ls}}
- |identifier:{http_003a_002f_002fsomewhere_005faaa-url-_002fman_002ecgi_002f1_002fls}
  |is_target:{1}
  |node_number:{27}
+ |target_identifier:{http_003a_002f_002fsomewhere_005faaa-url-_002fman_002ecgi_002f1_002fls}
   *arguments_line C1
    *line_arg C7
     {spaces_before_argument: }

@@ -20,11 +20,11 @@ $result_tree_text{'section_in_footnote'} = '*document_root C2
      {spaces_before_argument:\\n}
      {empty_line:\\n}
  *normal_command@section C1 l4 {a section}
- |identifier:{a-section}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
+ |target_identifier:{a-section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

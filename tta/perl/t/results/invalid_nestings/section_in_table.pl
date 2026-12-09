@@ -27,11 +27,11 @@ $result_tree_text{'section_in_table'} = '*document_root C2
     *table_definition C1
      {empty_line:\\n}
  *normal_command@section C5 l4 {Subsection}
- |identifier:{Subsection}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
+ |target_identifier:{Subsection}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

@@ -13,7 +13,7 @@ $result_tree_text{'inlineiffmtifelse_not_closed_two_arg'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@inlinefmtifelse C2 l1
-   |expand_index:{2}
+   |inline_index:{2}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1

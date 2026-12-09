@@ -1324,11 +1324,11 @@ find_element_from_sv (const CONVERTER *converter, const DOCUMENT *document_in,
       if (document
           && identifiers_target_number (&document->identifiers_target))
         {
-          SV **identifier_sv;
-          EXTRA(identifier)
-          if (identifier_sv)
+          SV **target_identifier_sv;
+          EXTRA(target_identifier)
+          if (target_identifier_sv)
             {
-              const char *identifier = SvPVutf8_nolen (*identifier_sv);
+              const char *identifier = SvPVutf8_nolen (*target_identifier_sv);
               ELEMENT *element_found
                 = find_identifier_target
                       (&document->identifiers_target, identifier);

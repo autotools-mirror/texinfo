@@ -22,11 +22,11 @@ $result_tree_text{'part_section_part'} = '*document_root C4
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l3 {section 1}
- |identifier:{section-1}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{section-1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

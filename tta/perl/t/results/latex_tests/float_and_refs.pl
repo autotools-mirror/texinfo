@@ -12,9 +12,9 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -52,8 +52,8 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |float_number:{1.1}
   |float_type:{}
   |global_command_number:{1}
-  |identifier:{no-type}
   |is_target:{1}
+  |target_identifier:{no-type}
    *arguments_line C2
     *block_line_arg C1
      {spaces_before_argument: }
@@ -84,8 +84,8 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |float_number:{1.1}
   |float_type:{Thing}
   |global_command_number:{2}
-  |identifier:{with-type}
   |is_target:{1}
+  |target_identifier:{with-type}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }
@@ -117,8 +117,8 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |float_number:{1.1}
   |float_type:{Figure}
   |global_command_number:{3}
-  |identifier:{my-figure}
   |is_target:{1}
+  |target_identifier:{my-figure}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }
@@ -147,11 +147,11 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C8 l25 {refs}
- |identifier:{refs}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
+ |target_identifier:{refs}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -339,11 +339,11 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@chapter C6 l45 {lists}
- |identifier:{lists}
  |is_target:{1}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{4}
+ |target_identifier:{lists}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

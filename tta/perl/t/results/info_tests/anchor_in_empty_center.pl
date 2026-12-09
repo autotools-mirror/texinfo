@@ -12,9 +12,9 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C7 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -27,8 +27,8 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
     *normal_command@asis C1 l3
      *brace_container
     *normal_command@anchor C1 l3
-    |identifier:{toto}
     |is_target:{1}
+    |target_identifier:{toto}
      *brace_arg C1
       {normal_text:toto}
     {spaces_after_argument:\\n}
@@ -42,8 +42,8 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
     *normal_command@asis C1 l7
      *brace_container
     *normal_command@anchor C1 l7
-    |identifier:{titi}
     |is_target:{1}
+    |target_identifier:{titi}
      *brace_arg C1
       {normal_text:titi}
     *normal_command@w C1 l7

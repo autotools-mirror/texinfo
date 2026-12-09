@@ -12,9 +12,9 @@ $result_tree_text{'double_recursive_self_section_node_reference'} = '*document_r
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'double_recursive_self_section_node_reference'} = '*document_r
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {node1}
- |identifier:{node1}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{node1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -53,9 +53,9 @@ $result_tree_text{'double_recursive_self_section_node_reference'} = '*document_r
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {to @ref{node1}}
- |identifier:{to-node1}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{to-node1}
   *arguments_line C1
    *line_arg C4
     {spaces_before_argument: }

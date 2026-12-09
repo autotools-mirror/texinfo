@@ -26,9 +26,9 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -207,9 +207,9 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l41 {@image{node_image}}
- |identifier:{node_005fimage}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{node_005fimage}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -265,8 +265,8 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   |float_number:{1.1}
   |float_type:{F}
   |global_command_number:{1}
-  |identifier:{g}
   |is_target:{1}
+  |target_identifier:{g}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }

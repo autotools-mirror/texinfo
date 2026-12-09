@@ -12,9 +12,9 @@ $result_tree_text{'test_index'} = '*document_root C13
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -203,9 +203,9 @@ $result_tree_text{'test_index'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l31 {name}
- |identifier:{name}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{name}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -504,10 +504,10 @@ $result_tree_text{'test_index'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l205 {name1 looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
- |identifier:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
  |is_target:{1}
  |isindex:{1}
  |node_number:{3}
+ |target_identifier:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -562,11 +562,11 @@ $result_tree_text{'test_index'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@appendixsec C2 l219 {appendixsec}
- |identifier:{appendixsec}
  |is_target:{1}
  |section_heading_number:{A.1}
  |section_level:{2}
  |section_number:{4}
+ |target_identifier:{appendixsec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -574,11 +574,11 @@ $result_tree_text{'test_index'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@appendixsubsec C2 l221 {appendixsubsec}
- |identifier:{appendixsubsec}
  |is_target:{1}
  |section_heading_number:{A.1.1}
  |section_level:{3}
  |section_number:{5}
+ |target_identifier:{appendixsubsec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -586,11 +586,11 @@ $result_tree_text{'test_index'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@appendixsubsubsec C4 l223 {appendixsubsubsec}
- |identifier:{appendixsubsubsec}
  |is_target:{1}
  |section_heading_number:{A.1.1.1}
  |section_level:{4}
  |section_number:{6}
+ |target_identifier:{appendixsubsubsec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -606,10 +606,10 @@ $result_tree_text{'test_index'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@centerchap C2 l227 {centerchap}
- |identifier:{centerchap}
  |is_target:{1}
  |section_level:{1}
  |section_number:{7}
+ |target_identifier:{centerchap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -617,11 +617,11 @@ $result_tree_text{'test_index'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C7 l229 {chapter end}
- |identifier:{chapter-end}
  |is_target:{1}
  |section_heading_number:{B}
  |section_level:{1}
  |section_number:{8}
+ |target_identifier:{chapter-end}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -637,8 +637,8 @@ $result_tree_text{'test_index'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l233
-  |identifier:{a-counting-anchor}
   |is_target:{1}
+  |target_identifier:{a-counting-anchor}
    *brace_arg C1
     {normal_text:a counting anchor}
   {spaces_after_close_brace:\\n}

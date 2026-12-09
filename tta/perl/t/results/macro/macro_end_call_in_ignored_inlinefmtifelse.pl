@@ -31,7 +31,7 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse'} = '*document_root
     >*macro_call@inlinefirstfmt C1
      >*brace_arg
    *normal_command@inlinefmtifelse C3 l5:@inlinefirstfmt
-   |expand_index:{2}
+   |inline_index:{2}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1

@@ -12,9 +12,9 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -55,9 +55,9 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
     *brace_container C1
      {normal_text:not closed\\n}
  *normal_command@node C1 l9 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

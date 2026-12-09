@@ -13,9 +13,9 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
   *preamble
  *normal_command@node C1 l1 {Top}
  |added_element:{1}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -37,9 +37,9 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chap}
  |added_element:{1}
- |identifier:{Chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -57,9 +57,9 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
   {empty_line:\\n}
  *normal_command@node C1 l6 {Sec}
  |added_element:{1}
- |identifier:{Sec}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{Sec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -87,9 +87,9 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
   {empty_line:\\n}
  *normal_command@node C1 l10 {Subsec}
  |added_element:{1}
- |identifier:{Subsec}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{Subsec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

@@ -34,9 +34,9 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C46 l7 {a}
- |identifier:{a}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{a}
   *arguments_line C4
    *line_arg C3
     {spaces_before_argument: }
@@ -143,8 +143,8 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   |float_number:{1}
   |float_type:{ff}
   |global_command_number:{1}
-  |identifier:{b}
   |is_target:{1}
+  |target_identifier:{b}
    *arguments_line C2
     *block_line_arg C3
      {spaces_before_argument:  }

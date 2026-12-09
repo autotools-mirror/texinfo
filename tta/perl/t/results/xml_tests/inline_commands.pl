@@ -13,7 +13,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
   *preamble
   *paragraph C4
    *normal_command@inlineraw C2 l1
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:xml}
     *brace_arg C2
@@ -29,7 +29,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C4
    *normal_command@inlinefmt C2 l4
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:xml}
     *brace_arg C3
@@ -48,7 +48,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C4
    *normal_command@inlinefmtifelse C3 l7
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:xml}
     *brace_arg C3
@@ -61,7 +61,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
      {raw: else xml}
    {normal_text:\\n}
    *normal_command@inlinefmtifelse C3 l8
-   |expand_index:{2}
+   |inline_index:{2}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1

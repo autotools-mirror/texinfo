@@ -12,9 +12,9 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 in_menu_only_special_ascii_spaces_node.texi:l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -59,11 +59,11 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node'} = '*document_root C7
    *line_arg C1
     {spaces_before_argument: '."\r".'\\n}
  *normal_command@chapter C2 in_menu_only_special_ascii_spaces_node.texi:l10 {CARRIAGE RETURN|'."\r".'|}
- |identifier:{CARRIAGE-RETURN_007c-_007c}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{CARRIAGE-RETURN_007c-_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -75,11 +75,11 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node'} = '*document_root C7
    *line_arg C1
     {spaces_before_argument: \\t\\f\\n}
  *normal_command@chapter C2 in_menu_only_special_ascii_spaces_node.texi:l13 {CHARACTER TABULATION|	| FORM FEED||}
- |identifier:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
+ |target_identifier:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

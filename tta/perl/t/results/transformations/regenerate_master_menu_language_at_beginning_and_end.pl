@@ -35,9 +35,9 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 no_detailmenu_lang_at_begin_end.texi:l7 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -105,9 +105,9 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_detailmenu_lang_at_begin_end.texi:l14 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -145,9 +145,9 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_detailmenu_lang_at_begin_end.texi:l21 {sec}
- |identifier:{sec}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{sec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

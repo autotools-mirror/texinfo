@@ -12,8 +12,8 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
  *before_node_section C18
   *preamble
   *normal_command@anchor C1 l1
-  |identifier:{An-anchor}
   |is_target:{1}
+  |target_identifier:{An-anchor}
    *brace_arg C1
     {normal_text:An anchor}
   {spaces_after_close_brace:\\n}
@@ -44,8 +44,8 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
       {normal_text:In footnote.\\n}
      {empty_line:\\n}
      *normal_command@anchor C1 l11
-     |identifier:{Anchor-in-footnote}
      |is_target:{1}
+     |target_identifier:{Anchor-in-footnote}
       *brace_arg C1
        {normal_text:Anchor in footnote}
      {spaces_after_close_brace:\\n}
@@ -64,8 +64,8 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
   |float_number:{1}
   |float_type:{}
   |global_command_number:{1}
-  |identifier:{float-anchor}
   |is_target:{1}
+  |target_identifier:{float-anchor}
    *arguments_line C2
     *block_line_arg C1
      {spaces_before_argument: }
@@ -120,11 +120,11 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C5 l30 {section}
- |identifier:{section}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
+ |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

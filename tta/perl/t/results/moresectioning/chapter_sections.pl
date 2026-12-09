@@ -18,10 +18,10 @@ Next: [U1]
  *before_node_section C1
   *preamble
  *normal_command@unnumbered C2 l1 {unnumbered}
- |identifier:{unnumbered}
  |is_target:{1}
  |section_level:{1}
  |section_number:{1}
+ |target_identifier:{unnumbered}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -39,11 +39,11 @@ FastBack: [U0]
 Next: [U3]
 Prev: [U0]
  *normal_command@chapter C2 l3 {First chapter}
- |identifier:{First-chapter}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{First-chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -60,11 +60,11 @@ FastForward: [U3]
 FastBack: [U1]
 Up: [U1]
  *normal_command@section C2 l5 {second}
- |identifier:{second}
  |is_target:{1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
+ |target_identifier:{second}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -82,11 +82,11 @@ FastBack: [U1]
 Next: [U7]
 Prev: [U1]
  *normal_command@chapter C2 l7 {Chapter}
- |identifier:{Chapter}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{4}
+ |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -103,11 +103,11 @@ FastForward: [U7]
 FastBack: [U3]
 Up: [U3]
  *normal_command@section C2 l9 {Section of chapter}
- |identifier:{Section-of-chapter}
  |is_target:{1}
  |section_heading_number:{2.1}
  |section_level:{2}
  |section_number:{5}
+ |target_identifier:{Section-of-chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -125,11 +125,11 @@ FastBack: [U3]
 Next: [U6]
 Up: [U4]
  *normal_command@subsection C2 l11 {subsection 1}
- |identifier:{subsection-1}
  |is_target:{1}
  |section_heading_number:{2.1.1}
  |section_level:{3}
  |section_number:{6}
+ |target_identifier:{subsection-1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -147,11 +147,11 @@ FastBack: [U3]
 Prev: [U5]
 Up: [U4]
  *normal_command@subsection C2 l13 {subsection 2}
- |identifier:{subsection-2}
  |is_target:{1}
  |section_heading_number:{2.1.2}
  |section_level:{3}
  |section_number:{7}
+ |target_identifier:{subsection-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -166,11 +166,11 @@ Back: [U6]
 FastBack: [U3]
 Prev: [U3]
  *normal_command@chapter C1 l15 {Chapter 2}
- |identifier:{Chapter-2}
  |is_target:{1}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{8}
+ |target_identifier:{Chapter-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

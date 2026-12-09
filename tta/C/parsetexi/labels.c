@@ -76,7 +76,8 @@ check_register_target_element_label (ELEMENT *label_element,
         }
       else
         {
-          add_extra_string (target_element, AI_key_identifier, normalized);
+          add_extra_string (target_element, AI_key_target_identifier,
+                            normalized);
         }
     }
 

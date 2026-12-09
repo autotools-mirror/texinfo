@@ -12,41 +12,41 @@ $result_tree_text{'character_number_leading_toc_stoc'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@top C1 l1 {top}
- |identifier:{Top}
  |is_target:{1}
  |section_level:{0}
  |section_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
     {spaces_after_argument:\\n}
  *normal_command@chapter C1 l2 {0}
- |identifier:{0}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{0}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:0}
     {spaces_after_argument:\\n}
  *normal_command@unnumbered C1 l3 {_}
- |identifier:{_005f}
  |is_target:{1}
  |section_level:{1}
  |section_number:{3}
+ |target_identifier:{_005f}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:_}
     {spaces_after_argument:\\n}
  *normal_command@section C6 l4 {?}
- |identifier:{_003f}
  |is_target:{1}
  |section_level:{2}
  |section_number:{4}
+ |target_identifier:{_003f}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

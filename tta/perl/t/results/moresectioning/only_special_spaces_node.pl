@@ -14,9 +14,9 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 only_special_spaces_node.texi:l2 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -32,9 +32,9 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l5 {   }
- |identifier:{_2002_2003_2002}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{_2002_2003_2002}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -55,11 +55,11 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *line_arg C1
     {spaces_before_argument: \\t\\f\\n}
  *normal_command@chapter C2 only_special_spaces_node.texi:l9 {CHARACTER TABULATION|	| FORM FEED|| LINE TABULATION||}
- |identifier:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c-LINE-TABULATION_007c-_007c}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
+ |target_identifier:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c-LINE-TABULATION_007c-_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -71,11 +71,11 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *line_arg C1
     {spaces_before_argument: '."\r".'\\n}
  *normal_command@chapter C2 only_special_spaces_node.texi:l12 {CARRIAGE RETURN|'."\r".'|}
- |identifier:{CARRIAGE-RETURN_007c-_007c}
  |is_target:{1}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{4}
+ |target_identifier:{CARRIAGE-RETURN_007c-_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -83,9 +83,9 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l14 {  }
- |identifier:{_0085_00a0_1680}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{_0085_00a0_1680}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -112,9 +112,9 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l19 {᠎ }
- |identifier:{_180e_2003}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{_180e_2003}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -141,9 +141,9 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l24 {         　}
- |identifier:{_2004_2005_2006_2007_2008_2009_200a_202f_205f_3000}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{_2004_2005_2006_2007_2008_2009_200a_202f_205f_3000}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

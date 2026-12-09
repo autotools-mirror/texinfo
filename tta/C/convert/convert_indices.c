@@ -198,12 +198,12 @@ idx_leading_text_or_command (ELEMENT *tree, const char *ignore_chars)
                   else
                     {
                       int status;
-                      int expand_index
-                       = lookup_extra_integer (content, AI_key_expand_index,
+                      int inline_index
+                       = lookup_extra_integer (content, AI_key_inline_index,
                                                &status);
-                      if (expand_index > 0)
+                      if (inline_index > 0)
                         return idx_leading_text_or_command (
-                                   content->e.c->contents.list[expand_index],
+                                   content->e.c->contents.list[inline_index],
                                                             ignore_chars);
                     }
                 }

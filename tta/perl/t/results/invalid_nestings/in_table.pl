@@ -14,19 +14,19 @@ $result_tree_text{'in_table'} = '*document_root C3
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@node C11 l3 {chap}
- |identifier:{chap}
  |is_target:{1}
  |isindex:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -65,8 +65,8 @@ $result_tree_text{'in_table'} = '*document_root C3
          {normal_text:in titlefont}
        {normal_text: }
        *normal_command@anchor C1 l9
-       |identifier:{in-anchor}
        |is_target:{1}
+       |target_identifier:{in-anchor}
         *brace_arg C1
          {normal_text:in anchor}
        *normal_command@footnote C1 l9

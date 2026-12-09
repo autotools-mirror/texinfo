@@ -12,9 +12,9 @@ $result_tree_text{'node_sectop_before_chapter_no_node'} = '*document_root C4
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,11 +30,11 @@ $result_tree_text{'node_sectop_before_chapter_no_node'} = '*document_root C4
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l4 {chap}
- |identifier:{chap}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

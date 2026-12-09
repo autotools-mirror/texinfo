@@ -79,9 +79,9 @@ $result_tree_text{'glossary'} = '*document_root C5
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 glossary.texi:l35 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -319,9 +319,9 @@ $result_tree_text{'glossary'} = '*document_root C5
    {normal_text: is quite specific\\n}
   {empty_line:\\n}
  *normal_command@node C1 glossary.texi:l45 {glossary}
- |identifier:{glossary}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{glossary}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -352,8 +352,8 @@ $result_tree_text{'glossary'} = '*document_root C5
   >macro_expansion<end;5>
    {normal_text:name2 }
    *normal_command@anchor C1 glossary.texi:l47:@glossarytext
-   |identifier:{id2}
    |is_target:{1}
+   |target_identifier:{id2}
     *brace_arg C1
      {normal_text:id2}
    {spaces_after_close_brace:\\n}

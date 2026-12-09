@@ -12,18 +12,18 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@node C23 l2 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -126,8 +126,8 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {normal_text: \\n}
      {normal_text:anc-hor}
      *normal_command@anchor C1 l21:@testallowcodebreakspara
-     |identifier:{A-node0}
      |is_target:{1}
+     |target_identifier:{A-node0}
       *brace_arg C1
        {normal_text:A node0}
    {normal_text:\\n}
@@ -223,8 +223,8 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {normal_text: \\n}
      {normal_text:anc-hor}
      *normal_command@anchor C1 l26:@testallowcodebreakspara
-     |identifier:{A-node1}
      |is_target:{1}
+     |target_identifier:{A-node1}
       *brace_arg C1
        {normal_text:A node1}
    {normal_text:\\n}
@@ -315,8 +315,8 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
        {normal_text: \\n}
        {normal_text:anc-hor}
        *normal_command@anchor C1 l30:@testallowcodebreakspara
-       |identifier:{A-nodew}
        |is_target:{1}
+       |target_identifier:{A-nodew}
         *brace_arg C1
          {normal_text:A nodew}
      {normal_text:\\n}
@@ -409,8 +409,8 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {normal_text: \\n}
      {normal_text:anc-hor}
      *normal_command@anchor C1 l39:@testallowcodebreakspara
-     |identifier:{A-node2}
      |is_target:{1}
+     |target_identifier:{A-node2}
       *brace_arg C1
        {normal_text:A node2}
    {normal_text:\\n}

@@ -301,9 +301,9 @@ Texinfo::Document - Texinfo document tree and information
   my $internal_references_array
     = $document->internal_references_information();
 
-  # $identifier_target is an hash reference on normalized
+  # $identifiers_targets is an hash reference on normalized
   # node/float/anchor/namedanchor names.
-  my $identifier_target = $document->labels_information();
+  my $identifiers_targets = $document->labels_information();
 
   # A hash reference, keys are @-command names, value is the
   # corresponding @-commands tree element or an
@@ -440,10 +440,10 @@ C<labels_information>:
 
 =over
 
-=item $identifier_target = labels_information($document)
+=item $identifiers_targets = labels_information($document)
 X<C<labels_information>>
 
-I<$identifier_target> is a hash reference whose keys are normalized
+I<$identifiers_targets> is a hash reference whose keys are normalized
 labels, and the associated value is the corresponding @-command.
 
 =item $labels_list = labels_list($document)

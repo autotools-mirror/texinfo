@@ -12,9 +12,9 @@ $result_tree_text{'namedanchor'} = '*document_root C11
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,8 +30,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@namedanchor C2 l4
-  |identifier:{in-Top}
   |is_target:{1}
+  |target_identifier:{in-Top}
    *brace_arg C1
     {normal_text:in Top}
    *brace_arg C2
@@ -42,9 +42,9 @@ $result_tree_text{'namedanchor'} = '*document_root C11
   {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -59,8 +59,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_before_argument: }
     {normal_text:chapter }
     *normal_command@namedanchor C2 l7
-    |identifier:{Not-here_0021}
     |is_target:{1}
+    |target_identifier:{Not-here_0021}
      *brace_arg C1
       {normal_text:Not here!}
      *brace_arg C2
@@ -71,14 +71,14 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@namedanchor C1 l9
-  |identifier:{in-chap-no-name}
   |is_target:{1}
+  |target_identifier:{in-chap-no-name}
    *brace_arg C1
     {normal_text:in chap no name}
   {spaces_after_close_brace:\\n}
   *normal_command@namedanchor C2 l10
-  |identifier:{in-chap-empty-name}
   |is_target:{1}
+  |target_identifier:{in-chap-empty-name}
    *brace_arg C1
     {normal_text:in chap empty name}
    *brace_arg C1
@@ -93,8 +93,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@namedanchor C2 l15
-  |identifier:{normal}
   |is_target:{1}
+  |target_identifier:{normal}
    *brace_arg C1
     {normal_text:normal}
    *brace_arg C2
@@ -103,9 +103,9 @@ $result_tree_text{'namedanchor'} = '*document_root C11
   {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {secc1}
- |identifier:{secc1}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{secc1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -268,9 +268,9 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l43 {chap1}
- |identifier:{chap1}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{chap1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -358,9 +358,9 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l55 {secc2}
- |identifier:{secc2}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{secc2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

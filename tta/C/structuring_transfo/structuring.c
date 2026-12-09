@@ -518,7 +518,7 @@ sectioning_targets (DOCUMENT *document, int warn_duplicate_section_target)
 
       document->modified_information |= F_DOCM_tree;
 
-      add_extra_string (content, AI_key_identifier, normalized);
+      add_extra_string (content, AI_key_target_identifier, normalized);
 
       register_label_element (document, content, error_messages);
     }
@@ -725,7 +725,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
       appended_number++;
     }
 
-  add_extra_string (node, AI_key_identifier, normalized);
+  add_extra_string (node, AI_key_target_identifier, normalized);
   node->flags |= EF_added_element;
 
   if (associated_command)
@@ -835,10 +835,10 @@ reassociate_to_node (const char *type, ELEMENT *current, void *argument)
           if (element_node && previous_node_relations)
             {
               const char *new_normalized
-                = lookup_extra_string (added_node, AI_key_identifier);
+                = lookup_extra_string (added_node, AI_key_target_identifier);
               const ELEMENT *previous_node = previous_node_relations->element;
               const char *previous_normalized
-                = lookup_extra_string (previous_node, AI_key_identifier);
+                = lookup_extra_string (previous_node, AI_key_target_identifier);
               if (strcmp(element_node, previous_normalized))
                 {
                   char *element_debug = print_element_debug (current, 0);
@@ -1432,7 +1432,7 @@ register_referenced_node (const ELEMENT *node,
   if (node->e.c->cmd != CM_node)
     return referenced_identifiers;
 
-  normalized = lookup_extra_string (node, AI_key_identifier);
+  normalized = lookup_extra_string (node, AI_key_target_identifier);
   if (normalized)
     {
       if (referenced_identifier_space == referenced_identifier_number)
@@ -1527,7 +1527,8 @@ check_nodes_are_referenced (DOCUMENT *document)
   if (!top_node)
     {
       top_node = nodes_list->list[0]->element;
-      const char *normalized = lookup_extra_string (top_node, AI_key_identifier);
+      const char *normalized
+         = lookup_extra_string (top_node, AI_key_target_identifier);
       if (normalized)
         referenced_identifiers[0] = normalized;
       else
@@ -1726,7 +1727,8 @@ check_nodes_are_referenced (DOCUMENT *document)
 
       if (is_target)
         {
-          const char *normalized = lookup_extra_string (node, AI_key_identifier);
+          const char *normalized
+            = lookup_extra_string (node, AI_key_target_identifier);
           if (!all_nodes_are_referenced)
             {
               const char *found = (const char *)bsearch (&normalized,
@@ -2932,7 +2934,7 @@ number_floats (DOCUMENT *document)
             = &listoffloats->float_list.list[j];
           ELEMENT *float_elt = float_info->float_element;
           const char *normalized
-            = lookup_extra_string (float_elt, AI_key_identifier);
+            = lookup_extra_string (float_elt, AI_key_target_identifier);
           const SECTION_RELATIONS *up_relations;
 
           if (!normalized)
@@ -3197,7 +3199,7 @@ new_complete_node_menu (const NODE_RELATIONS *node_relations,
       && associated_section_relations->element->e.c->cmd == CM_top)
     {
       const char *normalized = lookup_extra_string (node_relations->element,
-                                                    AI_key_identifier);
+                                                    AI_key_target_identifier);
       if (normalized && !strcmp (normalized, "Top"))
         {
           size_t content_index = 0;
@@ -3434,7 +3436,7 @@ print_down_menus (const ELEMENT *node, CONST_ELEMENT_LIST *up_nodes,
         {
           const ELEMENT *child = node_children->list[i];
           const char *normalized_child
-            = lookup_extra_string (child, AI_key_identifier);
+            = lookup_extra_string (child, AI_key_target_identifier);
           size_t j;
           int up_node_in_menu = 0;
 
@@ -3442,7 +3444,7 @@ print_down_menus (const ELEMENT *node, CONST_ELEMENT_LIST *up_nodes,
             {
               const ELEMENT *up_node = up_nodes->list[j];
               const char *normalized_up_node
-                = lookup_extra_string (up_node, AI_key_identifier);
+                = lookup_extra_string (up_node, AI_key_target_identifier);
               if (!strcmp (normalized_child, normalized_up_node))
                 {
                   if (!options
@@ -3613,7 +3615,8 @@ new_complete_menu_master_menu (ERROR_MESSAGE_LIST *error_messages,
   if (menu_node)
     {
       const char *normalized
-        = lookup_extra_string (node_relations->element, AI_key_identifier);
+        = lookup_extra_string (node_relations->element,
+                               AI_key_target_identifier);
       if (normalized && !strcmp (normalized, "Top"))
         {
           if (node_relations->associated_section

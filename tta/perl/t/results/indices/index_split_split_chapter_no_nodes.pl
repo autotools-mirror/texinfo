@@ -15,10 +15,10 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 index_split.texi:l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |isindex:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -109,10 +109,10 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C10 index_split.texi:l21 {first}
- |identifier:{first}
  |is_target:{1}
  |isindex:{1}
  |node_number:{2}
+ |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -277,10 +277,10 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l49 {section 1}
- |identifier:{section-1}
  |is_target:{1}
  |isindex:{1}
  |node_number:{3}
+ |target_identifier:{section-1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -354,9 +354,9 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l64 {subsection 1}
- |identifier:{subsection-1}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{subsection-1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -376,10 +376,10 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    {normal_text:In subsection 1\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l69 {subsection 2}
- |identifier:{subsection-2}
  |is_target:{1}
  |isindex:{1}
  |node_number:{5}
+ |target_identifier:{subsection-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -423,9 +423,9 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l80 {section 2}
- |identifier:{section-2}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{section-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -445,10 +445,10 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    {normal_text:Section 2\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l85 {section 3}
- |identifier:{section-3}
  |is_target:{1}
  |isindex:{1}
  |node_number:{7}
+ |target_identifier:{section-3}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -481,9 +481,9 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 index_split.texi:l92 {node in section 3}
- |identifier:{node-in-section-3}
  |is_target:{1}
  |node_number:{8}
+ |target_identifier:{node-in-section-3}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -510,10 +510,10 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    {normal_text:Text for the node in section 3\\n}
   {empty_line:\\n}
  *normal_command@node C13 index_split.texi:l97 {node 2 in section 3}
- |identifier:{node-2-in-section-3}
  |is_target:{1}
  |isindex:{1}
  |node_number:{9}
+ |target_identifier:{node-2-in-section-3}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -569,9 +569,9 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 index_split.texi:l110 {node 3 in section 3}
- |identifier:{node-3-in-section-3}
  |is_target:{1}
  |node_number:{10}
+ |target_identifier:{node-3-in-section-3}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -593,9 +593,9 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l114 {second chapter}
- |identifier:{second-chapter}
  |is_target:{1}
  |node_number:{11}
+ |target_identifier:{second-chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

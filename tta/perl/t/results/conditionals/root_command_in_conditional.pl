@@ -19,9 +19,9 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
       >*block_line_arg C1
        >{spaces_before_argument:\\n}
  *normal_command@node C1 l2 {Getting Started}
- |identifier:{Getting-Started}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Getting-Started}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }

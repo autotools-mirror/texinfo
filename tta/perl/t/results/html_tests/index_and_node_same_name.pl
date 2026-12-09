@@ -12,20 +12,20 @@ $result_tree_text{'index_and_node_same_name'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@top C1 l1 {top}
- |identifier:{Top}
  |is_target:{1}
  |section_level:{0}
  |section_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
     {spaces_after_argument:\\n}
  *normal_command@node C5 l2 {index node}
- |identifier:{index-node}
  |is_target:{1}
  |isindex:{1}
  |node_number:{1}
+ |target_identifier:{index-node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

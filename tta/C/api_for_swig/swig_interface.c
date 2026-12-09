@@ -587,7 +587,7 @@ txi_ext_document_register_target_label (DOCUMENT *document,
                                         ELEMENT *target_element)
 {
   const char *normalized
-    = lookup_extra_string (target_element, AI_key_identifier);
+    = lookup_extra_string (target_element, AI_key_target_identifier);
 
   if (normalized)
     register_label_in_list (&document->labels_list, target_element,

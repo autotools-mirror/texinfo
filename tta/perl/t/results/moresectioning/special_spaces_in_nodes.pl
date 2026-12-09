@@ -14,9 +14,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 special_spaces_in_nodes.texi:l2 {Top }
- |identifier:{Top_2002}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top_2002}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -32,9 +32,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 special_spaces_in_nodes.texi:l5 {EN QUAD| | EM QUAD| | EN SPACE| |}
- |identifier:{EN-QUAD_007c_2002_007c-EM-QUAD_007c_2003_007c-EN-SPACE_007c_2002_007c}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{EN-QUAD_007c_2002_007c-EM-QUAD_007c_2003_007c-EN-SPACE_007c_2002_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -143,9 +143,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l20 {CHARACTER TABULATION|	| FORM FEED|| LINE TABULATION||}
- |identifier:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c-LINE-TABULATION_007c-_007c}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c-LINE-TABULATION_007c-_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -153,9 +153,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l22 {CARRIAGE RETURN|'."\r".'|}
- |identifier:{CARRIAGE-RETURN_007c-_007c}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{CARRIAGE-RETURN_007c-_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -163,9 +163,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l24 {NEXT LINE (NEL)|| NO-BREAK SPACE| | OGHAM SPACE MARK| |}
- |identifier:{NEXT-LINE-_0028NEL_0029_007c_0085_007c-NO_002dBREAK-SPACE_007c_00a0_007c-OGHAM-SPACE-MARK_007c_1680_007c}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{NEXT-LINE-_0028NEL_0029_007c_0085_007c-NO_002dBREAK-SPACE_007c_00a0_007c-OGHAM-SPACE-MARK_007c_1680_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -173,9 +173,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l26 {MONGOLIAN VOWEL SEPARATOR|᠎| EM SPACE| |}
- |identifier:{MONGOLIAN-VOWEL-SEPARATOR_007c_180e_007c-EM-SPACE_007c_2003_007c}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{MONGOLIAN-VOWEL-SEPARATOR_007c_180e_007c-EM-SPACE_007c_2003_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -183,9 +183,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l28 {THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| |}
- |identifier:{THREE_002dPER_002dEM-SPACE_007c_2004_007c-FOUR_002dPER_002dEM-SPACE_007c_2005_007c-SIX_002dPER_002dEM-SPACE_007c_2006_007c}
  |is_target:{1}
  |node_number:{7}
+ |target_identifier:{THREE_002dPER_002dEM-SPACE_007c_2004_007c-FOUR_002dPER_002dEM-SPACE_007c_2005_007c-SIX_002dPER_002dEM-SPACE_007c_2006_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -193,9 +193,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C3 special_spaces_in_nodes.texi:l30 {FIGURE SPACE| | PUNCTUATION SPACE| | THIN SPACE| |}
- |identifier:{FIGURE-SPACE_007c_2007_007c-PUNCTUATION-SPACE_007c_2008_007c-THIN-SPACE_007c_2009_007c}
  |is_target:{1}
  |node_number:{8}
+ |target_identifier:{FIGURE-SPACE_007c_2007_007c-PUNCTUATION-SPACE_007c_2008_007c-THIN-SPACE_007c_2009_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -208,9 +208,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     {rawline_text:Perl and C code give different width.}
     {spaces_after_argument:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l33 {HAIR SPACE| | LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
- |identifier:{HAIR-SPACE_007c_200a_007c-LINE-SEPARATOR_007c_2028_007c-PARAGRAPH-SEPARATOR_007c_2029_007c}
  |is_target:{1}
  |node_number:{9}
+ |target_identifier:{HAIR-SPACE_007c_200a_007c-LINE-SEPARATOR_007c_2028_007c-PARAGRAPH-SEPARATOR_007c_2029_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -218,9 +218,9 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 special_spaces_in_nodes.texi:l35 {NARROW NO-BREAK SPACE| | MEDIUM MATHEMATICAL SPACE| | IDEOGRAPHIC SPACE|　|}
- |identifier:{NARROW-NO_002dBREAK-SPACE_007c_202f_007c-MEDIUM-MATHEMATICAL-SPACE_007c_205f_007c-IDEOGRAPHIC-SPACE_007c_3000_007c}
  |is_target:{1}
  |node_number:{10}
+ |target_identifier:{NARROW-NO_002dBREAK-SPACE_007c_202f_007c-MEDIUM-MATHEMATICAL-SPACE_007c_205f_007c-IDEOGRAPHIC-SPACE_007c_3000_007c}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

@@ -686,7 +686,7 @@ sub _convert($$) {
             $arg_index = 2;
           }
         } elsif (exists($element->{'extra'})
-                 and $element->{'extra'}->{'expand_index'}) {
+                 and $element->{'extra'}->{'inline_index'}) {
           $arg_index = 1;
         }
         if ($arg_index != 0 and scalar(@$args) > $arg_index

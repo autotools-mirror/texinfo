@@ -12,9 +12,9 @@ $result_tree_text{'node_empty_direction'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {name}
- |identifier:{name}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{name}
   *arguments_line C2
    *line_arg C2
     {spaces_before_argument: }

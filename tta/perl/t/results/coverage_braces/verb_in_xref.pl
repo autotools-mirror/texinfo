@@ -12,8 +12,8 @@ $result_tree_text{'verb_in_xref'} = '*document_root C1
  *before_node_section C5
   *preamble
   *normal_command@anchor C1 l1
-  |identifier:{point}
   |is_target:{1}
+  |target_identifier:{point}
    *brace_arg C1
     {normal_text:point}
   {spaces_after_close_brace:\\n}

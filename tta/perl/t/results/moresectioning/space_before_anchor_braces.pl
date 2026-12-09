@@ -12,8 +12,8 @@ $result_tree_text{'space_before_anchor_braces'} = '*document_root C1
  *before_node_section C5
   *preamble
   *normal_command@anchor C2 l1
-  |identifier:{point}
   |is_target:{1}
+  |target_identifier:{point}
    {spaces_after_cmd_before_arg: }
    *brace_arg C1
     {normal_text:point}

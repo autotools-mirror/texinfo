@@ -26,7 +26,7 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
   *paragraph C3
    {normal_text:Toto }
    *normal_command@inlineifclear C2 l4
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:flag}
      >SOURCEMARKS
@@ -42,7 +42,7 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
   *paragraph C3
    {normal_text:Again with space }
    *normal_command@inlineifclear C2 l6
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:flag}
      >SOURCEMARKS

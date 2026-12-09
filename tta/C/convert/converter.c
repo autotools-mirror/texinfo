@@ -2471,7 +2471,7 @@ set_output_units_files (CONVERTER *self,
                       const ELEMENT *node_target = 0;
                       const char *normalized
                            = lookup_extra_string (root_command,
-                                                  AI_key_identifier);
+                                                  AI_key_target_identifier);
                       if (normalized)
                         node_target
                          = find_identifier_target (

@@ -16,9 +16,9 @@ NodeUp: [U0]
  *before_node_section C1
   *preamble
  *normal_command@node C4 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -58,9 +58,9 @@ NodeUp: [U0]
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l8 {chap node}
- |identifier:{chap-node}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap-node}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -84,9 +84,9 @@ NodeUp: [U0]
    {normal_text:second node\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {third node}
- |identifier:{third-node}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{third-node}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }

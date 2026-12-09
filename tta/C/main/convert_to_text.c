@@ -816,9 +816,9 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
               else
                 {
                   int status;
-                  int expand_index = lookup_extra_integer (element,
-                                        AI_key_expand_index, &status);
-                  if (expand_index)
+                  int inline_index = lookup_extra_integer (element,
+                                        AI_key_inline_index, &status);
+                  if (inline_index)
                     arg_index = 1;
                 }
 

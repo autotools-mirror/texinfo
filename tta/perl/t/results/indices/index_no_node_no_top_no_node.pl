@@ -32,10 +32,10 @@ $result_tree_text{'index_no_node_no_top_no_node'} = '*document_root C7
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@unnumbered C8 index_no_node_no_top.texi:l8 {unnumbered}
- |identifier:{unnumbered}
  |is_target:{1}
  |section_level:{1}
  |section_number:{1}
+ |target_identifier:{unnumbered}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -72,10 +72,10 @@ $result_tree_text{'index_no_node_no_top_no_node'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@unnumbered C15 index_no_node_no_top.texi:l17 {top (chapter) section}
- |identifier:{top-_0028chapter_0029-section}
  |is_target:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{top-_0028chapter_0029-section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -138,10 +138,10 @@ $result_tree_text{'index_no_node_no_top_no_node'} = '*document_root C7
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@section C7 index_no_node_no_top.texi:l32 {second}
- |identifier:{second}
  |is_target:{1}
  |section_level:{2}
  |section_number:{3}
+ |target_identifier:{second}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -178,11 +178,11 @@ $result_tree_text{'index_no_node_no_top_no_node'} = '*document_root C7
     {normal_text:cp}
     {spaces_after_argument:\\n}
  *normal_command@chapter C6 index_no_node_no_top.texi:l40 {Chapter}
- |identifier:{Chapter}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{4}
+ |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -212,11 +212,11 @@ $result_tree_text{'index_no_node_no_top_no_node'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C4 index_no_node_no_top.texi:l47 {Chapter 2}
- |identifier:{Chapter-2}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{5}
+ |target_identifier:{Chapter-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

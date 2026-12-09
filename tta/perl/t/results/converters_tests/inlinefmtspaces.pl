@@ -14,7 +14,7 @@ $result_tree_text{'inlinefmtspaces'} = '*document_root C1
   *paragraph C5
    {normal_text:A }
    *normal_command@inlinefmt C3 l1
-   |expand_index:{1}
+   |inline_index:{1}
     {spaces_after_cmd_before_arg: }
     *brace_arg C3
      {spaces_before_argument: }
@@ -28,7 +28,7 @@ $result_tree_text{'inlinefmtspaces'} = '*document_root C1
      {normal_text: }
    {normal_text: a.  Now html\\n}
    *normal_command@inlinefmt C2 l2
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:html}

@@ -24,11 +24,11 @@ This: [U0]
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C1 l3 {section}
- |identifier:{section}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

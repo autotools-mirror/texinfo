@@ -15,9 +15,9 @@ $result_tree_text{'punctuation_sc_accents_disable_encoding'} = '*document_root C
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 punctuation_small_case_accents_utf8.texi:l3 {top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -33,9 +33,9 @@ $result_tree_text{'punctuation_sc_accents_disable_encoding'} = '*document_root C
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 punctuation_small_case_accents_utf8.texi:l6 {node chap}
- |identifier:{node-chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{node-chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

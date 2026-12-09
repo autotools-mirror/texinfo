@@ -12,9 +12,9 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -90,7 +90,7 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
        {normal_text:argf}
      {normal_text: }
      *normal_command@inlinefmtifelse C3 l8
-     |expand_index:{2}
+     |inline_index:{2}
       *brace_arg C1
        {normal_text:latex}
       *elided_brace_command_arg C1
@@ -103,8 +103,8 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
          {verb_delimiter:!}
      {normal_text: }
      *normal_command@anchor C1 l8
-     |identifier:{inanchor}
      |is_target:{1}
+     |target_identifier:{inanchor}
       *brace_arg C1
        {normal_text:inanchor}
      {spaces_after_close_brace: }

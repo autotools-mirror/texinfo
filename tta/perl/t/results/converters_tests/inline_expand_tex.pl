@@ -39,7 +39,7 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
      {raw: <emphasis>docbook</emphasis> ``}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l6
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:tex}
     *brace_arg C3
@@ -83,7 +83,7 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
      {raw: raw <emphasis>docbook</emphasis> ``}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l14
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:tex}
     *brace_arg C4

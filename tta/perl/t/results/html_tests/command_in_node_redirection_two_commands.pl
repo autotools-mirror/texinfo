@@ -12,9 +12,9 @@ $result_tree_text{'command_in_node_redirection_two_commands'} = '*document_root 
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -33,8 +33,8 @@ $result_tree_text{'command_in_node_redirection_two_commands'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l4
-  |identifier:{ll-jj}
   |is_target:{1}
+  |target_identifier:{ll-jj}
    *brace_arg C3
     *normal_command@sansserif C1 l4
      *brace_container C1

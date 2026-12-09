@@ -19,8 +19,8 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
   |float_number:{1}
   |float_type:{A}
   |global_command_number:{1}
-  |identifier:{B}
   |is_target:{1}
+  |target_identifier:{B}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }

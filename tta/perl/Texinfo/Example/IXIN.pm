@@ -298,9 +298,9 @@ sub _associated_node_id($$$;$)
   }
   my $associated_node_id;
   if (defined($node_command)
-      and defined($node_command->{'extra'}->{'identifier'})) {
+      and defined($node_command->{'extra'}->{'target_identifier'})) {
     $associated_node_id
-      = $node_label_number->{$node_command->{'extra'}->{'identifier'}};
+      = $node_label_number->{$node_command->{'extra'}->{'target_identifier'}};
   } else {
     $associated_node_id = -1;
   }
@@ -449,11 +449,11 @@ sub output_ixin($$)
           # before first node
           if (not $root_command
               or not defined($root_command->{'extra'})
-              or not defined($root_command->{'extra'}->{'identifier'})) {
+              or not defined($root_command->{'extra'}->{'target_identifier'})) {
             $setting_commands{$global_command} = $command;
           } else {
             # register the setting value at the end of the node
-            $end_of_nodes_setting_commands{$root_command->{'extra'}->{'identifier'}}->{$global_command}
+            $end_of_nodes_setting_commands{$root_command->{'extra'}->{'target_identifier'}}->{$global_command}
               = $command;
           }
           #print STDERR "$element $root_command->{'extra'} $global_command\n";
@@ -526,7 +526,7 @@ sub output_ixin($$)
     $node_nr++;
     my $node = $output_unit->{'unit_command'};
     push @nodes, $node;
-    my $normalized_node_name = $node->{'extra'}->{'identifier'};
+    my $normalized_node_name = $node->{'extra'}->{'target_identifier'};
     foreach my $setting_command_name (keys(%current_settings)) {
       $node_tweaks{$normalized_node_name}->{$setting_command_name}
         = $current_settings{$setting_command_name};
@@ -562,7 +562,7 @@ sub output_ixin($$)
   my $nodes_index = $self->ixin_open_element('nodesindex');
   my $nodes_list = $self->{'document'}->nodes_list();
   foreach my $node (@nodes) {
-    my $normalized_node_name = $node->{'extra'}->{'identifier'};
+    my $normalized_node_name = $node->{'extra'}->{'target_identifier'};
     # FIXME name should be a renderable sequence
     my @attributes = (['name', $normalized_node_name],
                       ['length',
@@ -578,7 +578,7 @@ sub output_ixin($$)
           push @attributes, ['node'.lc($direction), -2];
         } else {
           push @attributes, ['node'.lc($direction),
-                 $node_label_number{$node_direction->{'extra'}->{'identifier'}}]
+                 $node_label_number{$node_direction->{'extra'}->{'target_identifier'}}]
         }
       } else {
         push @attributes, ['node'.lc($direction), -1];
@@ -702,7 +702,7 @@ sub output_ixin($$)
   my $labels_text = $self->ixin_open_element('labels', [['count', $labels_nr]]);
   foreach my $node (@nodes) {
     $labels_text .= $self->ixin_list_element('nodelabel', [['name',
-                                    $node->{'extra'}->{'identifier'}]]);
+                                    $node->{'extra'}->{'target_identifier'}]]);
     $labels_text .= ' ';
   }
   $labels_text .= $non_node_labels_text
@@ -834,9 +834,9 @@ sub output_ixin($$)
         }
         my @attribute = (['nodeid', $associated_node_id]);
         $float_text .= $self->ixin_open_element('floatentry', \@attribute);
-        if ($float->{'extra'}->{'identifier'}) {
+        if ($float->{'extra'}->{'target_identifier'}) {
           $float_text .= $self->ixin_list_element('floatlabel',
-                                  [['name', $float->{'extra'}->{'identifier'}]]);
+                                  [['name', $float->{'extra'}->{'target_identifier'}]]);
           $float_text .= ' ';
         } else {
           $float_text .= $self->ixin_none_element('floatlabel');

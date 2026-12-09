@@ -632,7 +632,7 @@ handle_comma (ELEMENT *current, const char **line_inout)
                     {
                       expandp = 1;
                       add_extra_integer (command_element,
-                                         AI_key_expand_index, 1);
+                                         AI_key_inline_index, 1);
                     }
                   else
                     expandp = 0;
@@ -646,7 +646,7 @@ handle_comma (ELEMENT *current, const char **line_inout)
                   if (command_element->e.c->cmd == CM_inlineifclear)
                     expandp = !expandp;
                   if (expandp)
-                    add_extra_integer (command_element, AI_key_expand_index, 1);
+                    add_extra_integer (command_element, AI_key_inline_index, 1);
                 }
               else
                 expandp = 0;
@@ -659,7 +659,7 @@ handle_comma (ELEMENT *current, const char **line_inout)
               ELEMENT *arg_text_e;
               int brace_count = 1;
 
-              add_extra_integer (command_element, AI_key_expand_index, 2);
+              add_extra_integer (command_element, AI_key_inline_index, 2);
 
               elided_arg_elt = new_element (ET_elided_brace_command_arg);
               add_to_element_contents (command_element, elided_arg_elt);

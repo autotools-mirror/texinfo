@@ -12,9 +12,9 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
  *before_node_section C1
   *preamble
  *normal_command@node C1 nodequote.texi:l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -309,9 +309,9 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 nodequote.texi:l42 {blah:blah}
- |identifier:{blah_003ablah}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{blah_003ablah}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -331,9 +331,9 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
    {normal_text:stuff here.\\n}
   {empty_line:\\n}
  *normal_command@node C1 nodequote.texi:l47 {blumpty.fump}
- |identifier:{blumpty_002efump}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{blumpty_002efump}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -350,9 +350,9 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 nodequote.texi:l50 {normal node}
- |identifier:{normal-node}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{normal-node}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -402,9 +402,9 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 nodequote.texi:l53 {@asis{secret,node}}
- |identifier:{secret_002cnode}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{secret_002cnode}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -425,9 +425,9 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C3 nodequote.texi:l56 {top secret node}
- |identifier:{top-secret-node}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{top-secret-node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

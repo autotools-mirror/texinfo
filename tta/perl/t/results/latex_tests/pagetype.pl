@@ -20,9 +20,9 @@ $result_tree_text{'pagetype'} = '*document_root C6
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -38,9 +38,9 @@ $result_tree_text{'pagetype'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -74,11 +74,11 @@ $result_tree_text{'pagetype'} = '*document_root C6
    {normal_text:After afourpaper\\n}
   {empty_line:\\n}
  *normal_command@chapter C3 l20 {afourpaper reset}
- |identifier:{afourpaper-reset}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
+ |target_identifier:{afourpaper-reset}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

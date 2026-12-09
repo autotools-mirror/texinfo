@@ -12,9 +12,9 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chapter 1}
- |identifier:{Chapter-1}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Chapter-1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -49,16 +49,16 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l7
-  |identifier:{myanchor}
   |is_target:{1}
+  |target_identifier:{myanchor}
    *brace_arg C1
     {normal_text:myanchor}
   {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Chapter 2}
- |identifier:{Chapter-2}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{Chapter-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

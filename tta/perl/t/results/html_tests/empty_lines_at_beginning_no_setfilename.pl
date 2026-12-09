@@ -22,9 +22,9 @@ $result_tree_text{'empty_lines_at_beginning_no_setfilename'} = '*document_root C
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 empty_lines_at_beginning_no_setfilename.texi:l6 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

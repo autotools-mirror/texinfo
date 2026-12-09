@@ -14,10 +14,10 @@ This: [U0]
  *before_node_section C1
   *preamble
  *normal_command@unnumbered C2 l1 {before nodes}
- |identifier:{before-nodes}
  |is_target:{1}
  |section_level:{1}
  |section_number:{1}
+ |target_identifier:{before-nodes}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -25,9 +25,9 @@ This: [U0]
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

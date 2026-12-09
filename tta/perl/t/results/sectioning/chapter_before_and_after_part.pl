@@ -17,11 +17,11 @@ FastForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@chapter C2 l1 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -45,11 +45,11 @@ FastBack: [U0]
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C3 l5 {chapter 2}
- |identifier:{chapter-2}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
+ |target_identifier:{chapter-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

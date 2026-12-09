@@ -3725,7 +3725,7 @@ sub _enter_index_entry($$$$) {
       = $self->{'nesting_context'}->{'regions_stack'}->[-1];
   } elsif (exists($self->{'current_node'})) {
     $element->{'extra'}->{'element_node'}
-      = $self->{'current_node'}->{'element'}->{'extra'}->{'identifier'};
+      = $self->{'current_node'}->{'element'}->{'extra'}->{'target_identifier'};
   } elsif (!exists($self->{'current_section'})) {
     # NOTE depending on the location, format and presence of @printindex,
     # an index entry out of node and sections may be correctly formatted (or
@@ -4165,7 +4165,7 @@ sub _end_line_misc_line($$$) {
 
     my $node_relations;
     if (exists($current->{'extra'})
-        and defined($current->{'extra'}->{'identifier'})) {
+        and defined($current->{'extra'}->{'target_identifier'})) {
       $node_relations
         = _add_to_relations_list($document, 'node', $current);
       $self->{'current_node'} = $node_relations;
@@ -5065,7 +5065,7 @@ sub _check_register_target_element_label($$$$) {
                                  $target_element->{'source_info'});
     } else {
       $target_element->{'extra'} = {} if (!exists($target_element->{'extra'}));
-      $target_element->{'extra'}->{'identifier'} = $normalized;
+      $target_element->{'extra'}->{'target_identifier'} = $normalized;
     }
   }
   push @{$self->{'document'}->{'labels_list'}}, $target_element;
@@ -7056,7 +7056,7 @@ sub _handle_comma($$$$) {
         if ($inline_format_commands{$command_element->{'cmdname'}}) {
           if ($self->{'expanded_formats_hash'}->{$inline_type}) {
             $expandp = 1;
-            $command_element->{'extra'}->{'expand_index'} = 1;
+            $command_element->{'extra'}->{'inline_index'} = 1;
           } else {
             $expandp = 0;
           }
@@ -7065,7 +7065,7 @@ sub _handle_comma($$$$) {
                  or ($command_element->{'cmdname'} eq 'inlineifclear'
                      and ! exists($self->{'values'}->{$inline_type}))) {
           $expandp = 1;
-          $command_element->{'extra'}->{'expand_index'} = 1;
+          $command_element->{'extra'}->{'inline_index'} = 1;
         } else {
           $expandp = 0;
         }
@@ -7073,7 +7073,7 @@ sub _handle_comma($$$$) {
 
       # Skip first argument for a false @inlinefmtifelse
       if (!$expandp and $command_element->{'cmdname'} eq 'inlinefmtifelse') {
-        $command_element->{'extra'}->{'expand_index'} = 2;
+        $command_element->{'extra'}->{'inline_index'} = 2;
 
         my $elided_arg_elt
           = Texinfo::TreeElement::new({'type' => 'elided_brace_command_arg',

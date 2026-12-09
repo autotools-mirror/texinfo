@@ -44,18 +44,18 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l10 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@node C18 l11 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

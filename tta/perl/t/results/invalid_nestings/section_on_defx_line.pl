@@ -49,11 +49,11 @@ $result_tree_text{'section_on_defx_line'} = '*document_root C2
        {normal_text:b}
      {spaces_after_argument: }
  *normal_command@section C4 l2 {s}
- |identifier:{s}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
+ |target_identifier:{s}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

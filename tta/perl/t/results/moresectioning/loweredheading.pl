@@ -15,12 +15,12 @@ $result_tree_text{'loweredheading'} = '*document_root C3
     *line_arg C1
      {spaces_before_argument:\\n}
  *normal_command@section C2 l2 {Foo}
- |identifier:{Foo}
  |is_target:{1}
  |level_modifier:{-1}
  |section_heading_number:{1}
  |section_level:{3}
  |section_number:{1}
+ |target_identifier:{Foo}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

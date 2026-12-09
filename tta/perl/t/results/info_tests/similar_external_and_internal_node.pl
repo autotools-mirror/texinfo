@@ -12,9 +12,9 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C3 l1 {aa}
- |identifier:{aa}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{aa}
   *arguments_line C2
    *line_arg C2
     {spaces_before_argument: }

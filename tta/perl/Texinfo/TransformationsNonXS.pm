@@ -266,7 +266,7 @@ sub _complete_node_menu($;$) {
     my $current_menu;
     foreach my $node_entry_relations (@node_childs) {
       my $node_entry = $node_entry_relations->{'element'};
-      my $normalized = $node_entry->{'extra'}->{'identifier'};
+      my $normalized = $node_entry->{'extra'}->{'target_identifier'};
       if (exists($existing_entries{$normalized})) {
         my $entry;
         ($current_menu, $entry) = @{$existing_entries{$normalized}};

@@ -15,14 +15,14 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
     *line_arg C5
      {spaces_before_argument: }
      *normal_command@inlineraw C2 l1
-     |expand_index:{1}
+     |inline_index:{1}
       *brace_arg C1
        {normal_text:html}
       *brace_arg C1
        {normal_text:<strong class="ttitle">}
      {normal_text:Title}
      *normal_command@inlineraw C2 l1
-     |expand_index:{1}
+     |inline_index:{1}
       *brace_arg C1
        {normal_text:html}
       *brace_arg C1
@@ -30,9 +30,9 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -46,21 +46,21 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {@inlineraw{html,<code class="tnode">}One@inlineraw{html,</code>}}
- |identifier:{htmlOnehtml}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{htmlOnehtml}
   *arguments_line C1
    *line_arg C5
     {spaces_before_argument: }
     *normal_command@inlineraw C2 l6
-    |expand_index:{1}
+    |inline_index:{1}
      *brace_arg C1
       {normal_text:html}
      *brace_arg C1
       {normal_text:<code class="tnode">}
     {normal_text:One}
     *normal_command@inlineraw C2 l6
-    |expand_index:{1}
+    |inline_index:{1}
      *brace_arg C1
       {normal_text:html}
      *brace_arg C1
@@ -74,14 +74,14 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
    *line_arg C5
     {spaces_before_argument: }
     *normal_command@inlineraw C2 l7
-    |expand_index:{1}
+    |inline_index:{1}
      *brace_arg C1
       {normal_text:html}
      *brace_arg C1
       {normal_text:<span class="test">}
     {normal_text:One}
     *normal_command@inlineraw C2 l7
-    |expand_index:{1}
+    |inline_index:{1}
      *brace_arg C1
       {normal_text:html}
      *brace_arg C1

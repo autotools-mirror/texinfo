@@ -27,8 +27,8 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
       {normal_text:Copying this document}
       {spaces_after_argument:\\n}
     *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l6
-    |identifier:{Copying-information}
     |is_target:{1}
+    |target_identifier:{Copying-information}
      *brace_arg C1
      |element_region:{copying}
       {normal_text:Copying information}
@@ -41,8 +41,8 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
      |global_command_number:{1}
       *brace_command_context C5
        *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l9
-       |identifier:{Public-domain-reference}
        |is_target:{1}
+       |target_identifier:{Public-domain-reference}
         *brace_arg C1
         |element_region:{copying}
          {normal_text:Public domain reference}
@@ -103,8 +103,8 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
       {normal_text:Titlepage index}
       {spaces_after_argument:\\n}
     *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l25
-    |identifier:{Titlepage-anchor}
     |is_target:{1}
+    |target_identifier:{Titlepage-anchor}
      *brace_arg C1
      |element_region:{titlepage}
       {normal_text:Titlepage anchor}
@@ -116,8 +116,8 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
      |global_command_number:{2}
       *brace_command_context C5
        *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l27
-       |identifier:{Titlepage-footnote-anchor}
        |is_target:{1}
+       |target_identifier:{Titlepage-footnote-anchor}
         *brace_arg C1
         |element_region:{titlepage}
          {normal_text:Titlepage footnote anchor}
@@ -146,9 +146,9 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 index_special_region_no_insertcopying.texi:l36 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -163,11 +163,11 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@chapter C15 index_special_region_no_insertcopying.texi:l38 {Chapter}
- |identifier:{Chapter}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C4
     {spaces_before_argument: }
@@ -289,9 +289,9 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_special_region_no_insertcopying.texi:l62 {Copying and indices}
- |identifier:{Copying-and-indices}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Copying-and-indices}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

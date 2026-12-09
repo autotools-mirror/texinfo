@@ -12,9 +12,9 @@ $result_tree_text{'double_top'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C2 l1 {ToP}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C2
    *line_arg C2
     {spaces_before_argument: }
@@ -27,8 +27,8 @@ $result_tree_text{'double_top'} = '*document_root C3
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l3 {top}
- |identifier:{Top}
  |node_number:{2}
+ |target_identifier:{Top}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -45,7 +45,7 @@ $result_tree_text{'double_top'} = '*document_root C3
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l5
-  |identifier:{Top}
+  |target_identifier:{Top}
    *brace_arg C1
     {normal_text:TOP}
   *paragraph C1

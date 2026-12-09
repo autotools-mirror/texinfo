@@ -15,8 +15,8 @@ $result_tree_text{'empty_caption'} = '*document_root C1
   |float_number:{1}
   |float_type:{a}
   |global_command_number:{1}
-  |identifier:{b}
   |is_target:{1}
+  |target_identifier:{b}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }
@@ -41,8 +41,8 @@ $result_tree_text{'empty_caption'} = '*document_root C1
   |float_number:{1}
   |float_type:{}
   |global_command_number:{2}
-  |identifier:{c}
   |is_target:{1}
+  |target_identifier:{c}
    *arguments_line C2
     *block_line_arg C1
      {spaces_before_argument: }

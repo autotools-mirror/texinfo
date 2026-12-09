@@ -12,9 +12,9 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chap}
- |identifier:{Chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -70,9 +70,9 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l11 {entiti}
- |identifier:{entiti}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{entiti}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -93,9 +93,9 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chip}
- |identifier:{chip}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{chip}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

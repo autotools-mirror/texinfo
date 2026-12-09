@@ -18,10 +18,10 @@ Next: [U5]
  *before_node_section C1
   *preamble
  *normal_command@top C2 l1 {top}
- |identifier:{Top}
  |is_target:{1}
  |section_level:{0}
  |section_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -38,11 +38,11 @@ FastForward: [U5]
 FastBack: [U0]
 Up: [U0]
  *normal_command@chapter C2 l3 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -59,11 +59,11 @@ FastForward: [U5]
 FastBack: [U1]
 Up: [U1]
  *normal_command@section C2 l5 {section}
- |identifier:{section}
  |is_target:{1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
+ |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -80,11 +80,11 @@ FastForward: [U5]
 FastBack: [U1]
 Up: [U2]
  *normal_command@subsection C2 l7 {subsection}
- |identifier:{subsection}
  |is_target:{1}
  |section_heading_number:{1.1.1}
  |section_level:{3}
  |section_number:{4}
+ |target_identifier:{subsection}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -101,11 +101,11 @@ FastForward: [U5]
 FastBack: [U1]
 Up: [U3]
  *normal_command@subsubsection C2 l9 {subsubsection}
- |identifier:{subsubsection}
  |is_target:{1}
  |section_heading_number:{1.1.1.1}
  |section_level:{4}
  |section_number:{5}
+ |target_identifier:{subsubsection}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -132,11 +132,11 @@ Next: [U6]
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l13 {chapter in part}
- |identifier:{chapter-in-part}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{7}
+ |target_identifier:{chapter-in-part}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -155,11 +155,11 @@ Next: [U7]
 Prev: [U5]
 Up: [U5]
  *normal_command@chapter C2 l15 {second chapter in part}
- |identifier:{second-chapter-in-part}
  |is_target:{1}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{8}
+ |target_identifier:{second-chapter-in-part}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -177,10 +177,10 @@ FastBack: [U6]
 Prev: [U6]
 Up: [U5]
  *normal_command@unnumbered C2 l17 {unnumbered}
- |identifier:{unnumbered}
  |is_target:{1}
  |section_level:{1}
  |section_number:{9}
+ |target_identifier:{unnumbered}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -196,11 +196,11 @@ Back: [U7]
 FastBack: [U7]
 Prev: [U5]
  *normal_command@appendix C2 l19 {appendix}
- |identifier:{appendix}
  |is_target:{1}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{10}
+ |target_identifier:{appendix}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -215,11 +215,11 @@ Back: [U8]
 FastBack: [U8]
 Up: [U8]
  *normal_command@appendixsec C1 l21 {appendixsec}
- |identifier:{appendixsec}
  |is_target:{1}
  |section_heading_number:{A.1}
  |section_level:{2}
  |section_number:{11}
+ |target_identifier:{appendixsec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

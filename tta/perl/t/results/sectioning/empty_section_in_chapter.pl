@@ -12,11 +12,11 @@ $result_tree_text{'empty_section_in_chapter'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@chapter C2 l1 {chap}
- |identifier:{chap}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

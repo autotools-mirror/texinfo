@@ -30,9 +30,9 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -74,9 +74,9 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {GFDL}
- |identifier:{GFDL}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{GFDL}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

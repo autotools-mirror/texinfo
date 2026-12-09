@@ -29,8 +29,8 @@ $result_tree_text{'example_invalid_at_commands_arguments'} = '*document_root C1
     *block_line_arg C4
      {spaces_before_argument: }
      *normal_command@anchor C1 l1
-     |identifier:{an-anchor}
      |is_target:{1}
+     |target_identifier:{an-anchor}
       *brace_arg C1
        {normal_text:an anchor}
      {spaces_after_close_brace: }

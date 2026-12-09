@@ -1110,10 +1110,10 @@ sub _associate_other_nodes_to_sections($$$) {
     if (exists($element_content->{'cmdname'})
         and $element_content->{'cmdname'} eq 'node'
         and exists($element_content->{'extra'})
-        and exists($element_content->{'extra'}->{'identifier'})) {
+        and exists($element_content->{'extra'}->{'target_identifier'})) {
       my $associated_section_relations;
       if (exists($element_content->{'extra'})
-          and exists($element_content->{'extra'}->{'identifier'})) {
+          and exists($element_content->{'extra'}->{'target_identifier'})) {
         if (defined($nodes_list)) {
           my $node_relations
             = $nodes_list->[$element_content->{'extra'}->{'node_number'} -1];
@@ -1124,21 +1124,22 @@ sub _associate_other_nodes_to_sections($$$) {
       if (!defined($associated_section_relations)) {
         if (defined($current_sectioning_command)) {
           $additional_node_section_associations
-              ->{$element_content->{'extra'}->{'identifier'}}
+              ->{$element_content->{'extra'}->{'target_identifier'}}
                    = $current_sectioning_command;
         } else {
-          push @$pending_nodes, $element_content->{'extra'}->{'identifier'};
+          push @$pending_nodes,
+               $element_content->{'extra'}->{'target_identifier'};
         }
       }
     } elsif (exists($element_content->{'cmdname'})
           and exists($root_commands{$element_content->{'cmdname'}})) {
       $current_sectioning_command = $element_content;
       if (exists($element_content->{'extra'})
-          and exists($element_content->{'extra'}->{'identifier'})) {
+          and exists($element_content->{'extra'}->{'target_identifier'})) {
        # section without associated node, and with unique label.  Associate
        # to itself
         $additional_node_section_associations
-              ->{$element_content->{'extra'}->{'identifier'}}
+              ->{$element_content->{'extra'}->{'target_identifier'}}
                    = $element_content;
       }
       if (scalar(@$pending_nodes)) {
@@ -3179,8 +3180,8 @@ sub _convert($$) {
     }
     if ((defined($node_element)
          and not (exists($node_element->{'extra'})
-                  and exists($node_element->{'extra'}->{'identifier'})
-                  and $node_element->{'extra'}->{'identifier'} eq 'Top'))
+                  and exists($node_element->{'extra'}->{'target_identifier'})
+                  and $node_element->{'extra'}->{'target_identifier'} eq 'Top'))
         or (defined($cmdname) and $cmdname eq 'part')) {
       $self->{'formatting_context'}->[-1]->{'in_skipped_node_top'} = 0;
     } elsif (not ((defined($cmdname)
@@ -3756,12 +3757,12 @@ sub _convert($$) {
                         }
                       }
                       if (!$section_command
-                          and (exists($current->{'extra'}->{'identifier'})
+                          and (exists($current->{'extra'}->{'target_identifier'})
                                and $self->{'normalized_nodes_associated_section'}
-                                    ->{$current->{'extra'}->{'identifier'}})) {
+                                ->{$current->{'extra'}->{'target_identifier'}})) {
                         $section_command
                           = $self->{'normalized_nodes_associated_section'}
-                                     ->{$current->{'extra'}->{'identifier'}};
+                                ->{$current->{'extra'}->{'target_identifier'}};
                       }
                     }
                     last;
@@ -4020,7 +4021,7 @@ sub _convert($$) {
             $arg_index = 2;
           }
         } elsif (exists($element->{'extra'})
-                 and $element->{'extra'}->{'expand_index'}) {
+                 and $element->{'extra'}->{'inline_index'}) {
           $arg_index = 1;
         }
         if ($arg_index != 0 and scalar(@$args) > $arg_index
@@ -4307,8 +4308,8 @@ sub _convert($$) {
         }
       }
       if ($node_element and $node_element->{'extra'}
-          and $node_element->{'extra'}->{'identifier'}
-          and $node_element->{'extra'}->{'identifier'} eq 'Top') {
+          and $node_element->{'extra'}->{'target_identifier'}
+          and $node_element->{'extra'}->{'target_identifier'} eq 'Top') {
         $self->{'formatting_context'}->[-1]->{'in_skipped_node_top'} = 1;
       }
       if ($cmdname eq 'node') {
@@ -4395,7 +4396,7 @@ sub _convert($$) {
           }
         }
         if (!defined($node_label) and exists($element->{'extra'})
-            and defined($element->{'extra'}->{'identifier'})) {
+            and defined($element->{'extra'}->{'target_identifier'})) {
          # section without associated node, and with unique label
           my $line_arg = $element->{'contents'}->[0]->{'contents'}->[0];
           $node_label = _tree_anchor_label($line_arg);

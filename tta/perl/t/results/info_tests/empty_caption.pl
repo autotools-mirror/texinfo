@@ -14,9 +14,9 @@ $result_tree_text{'empty_caption'} = '*document_root C2
    {empty_line:\\n}
   *preamble
  *normal_command@node C5 l2 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -27,8 +27,8 @@ $result_tree_text{'empty_caption'} = '*document_root C2
   |float_number:{1}
   |float_type:{a}
   |global_command_number:{1}
-  |identifier:{b}
   |is_target:{1}
+  |target_identifier:{b}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }

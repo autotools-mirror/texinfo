@@ -12,9 +12,9 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -123,9 +123,9 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -163,9 +163,9 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l27 {section}
- |identifier:{section}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -182,9 +182,9 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l30 {chapter 2}
- |identifier:{chapter-2}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{chapter-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -232,9 +232,9 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l38 {section chap 2}
- |identifier:{section-chap-2}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{section-chap-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -251,9 +251,9 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l41 {unnumberedsec}
- |identifier:{unnumberedsec}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{unnumberedsec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

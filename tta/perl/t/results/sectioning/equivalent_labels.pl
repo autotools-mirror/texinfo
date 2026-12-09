@@ -12,9 +12,9 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C8 l1 {first}
- |identifier:{first}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -22,8 +22,8 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l3
-  |identifier:{anch}
   |is_target:{1}
+  |target_identifier:{anch}
    *brace_arg C1
     *normal_command@samp C1 l3
      *brace_container C1
@@ -35,8 +35,8 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
   |float_number:{1}
   |float_type:{truc}
   |global_command_number:{1}
-  |identifier:{floa}
   |is_target:{1}
+  |target_identifier:{floa}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }

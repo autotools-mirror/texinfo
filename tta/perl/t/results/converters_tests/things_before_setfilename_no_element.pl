@@ -14,8 +14,8 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
    {raw:\\input texinfo\\n}
    {empty_line:\\n}
    *normal_command@anchor C1 things_before_setfilename_no_element.texi:l3
-   |identifier:{An-anchor}
    |is_target:{1}
+   |target_identifier:{An-anchor}
     *brace_arg C1
      {normal_text:An anchor}
    {spaces_after_close_brace:\\n}
@@ -46,8 +46,8 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
        {normal_text:In footnote.\\n}
       {empty_line:\\n}
       *normal_command@anchor C1 things_before_setfilename_no_element.texi:l13
-      |identifier:{Anchor-in-footnote}
       |is_target:{1}
+      |target_identifier:{Anchor-in-footnote}
        *brace_arg C1
         {normal_text:Anchor in footnote}
       {spaces_after_close_brace:\\n}
@@ -66,8 +66,8 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
    |float_number:{1}
    |float_type:{}
    |global_command_number:{1}
-   |identifier:{float-anchor}
    |is_target:{1}
+   |target_identifier:{float-anchor}
     *arguments_line C2
      *block_line_arg C1
       {spaces_before_argument: }
@@ -97,8 +97,8 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
    |float_number:{1}
    |float_type:{Text}
    |global_command_number:{2}
-   |identifier:{ta}
    |is_target:{1}
+   |target_identifier:{ta}
     *arguments_line C2
      *block_line_arg C2
       {spaces_before_argument: }

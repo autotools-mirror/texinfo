@@ -14,9 +14,9 @@ $result_tree_text{'reference_to_only_special_spaces_node_transliterate'} = '*doc
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 reference_to_only_special_spaces_node.texi:l2 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -32,9 +32,9 @@ $result_tree_text{'reference_to_only_special_spaces_node_transliterate'} = '*doc
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 reference_to_only_special_spaces_node.texi:l5 {   }
- |identifier:{_2002_2003_2002}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{_2002_2003_2002}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -63,8 +63,8 @@ $result_tree_text{'reference_to_only_special_spaces_node_transliterate'} = '*doc
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 reference_to_only_special_spaces_node.texi:l10 {@code{   }}
- |identifier:{_2002_2003_2002}
  |node_number:{3}
+ |target_identifier:{_2002_2003_2002}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

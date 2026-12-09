@@ -12,9 +12,9 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

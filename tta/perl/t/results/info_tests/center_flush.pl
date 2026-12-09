@@ -36,8 +36,8 @@ $result_tree_text{'center_flush'} = '*document_root C1
    *paragraph C4
     {normal_text:Now anchor\\n}
     *normal_command@anchor C1 l14
-    |identifier:{anchor-in-flushleft}
     |is_target:{1}
+    |target_identifier:{anchor-in-flushleft}
      *brace_arg C1
       {normal_text:anchor in flushleft}
     {spaces_after_close_brace:\\n}
@@ -68,16 +68,16 @@ $result_tree_text{'center_flush'} = '*document_root C1
    *paragraph C8
     {normal_text:Now anchor\\n}
     *normal_command@anchor C1 l29
-    |identifier:{anchor-in-flushright}
     |is_target:{1}
+    |target_identifier:{anchor-in-flushright}
      *brace_arg C1
       {normal_text:anchor in flushright}
     {spaces_after_close_brace:\\n}
     {normal_text:after anchor\\n}
     {normal_text:Second anchor in text }
     *normal_command@anchor C1 l31
-    |identifier:{second-anchor-in-flushright}
     |is_target:{1}
+    |target_identifier:{second-anchor-in-flushright}
      *brace_arg C1
       {normal_text:second anchor in flushright}
     {spaces_after_close_brace: }

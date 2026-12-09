@@ -115,7 +115,7 @@ sub check_node_same_texinfo_code($$) {
   my ($reference_node, $node_content) = @_;
 
   my $reference_node_texi;
-  if (defined($reference_node->{'extra'}->{'identifier'})) {
+  if (defined($reference_node->{'extra'}->{'target_identifier'})) {
     my $label_element = Texinfo::Common::get_label_element($reference_node);
     $reference_node_texi = convert_contents_to_texinfo($label_element);
     $reference_node_texi =~ s/\s+/ /g;

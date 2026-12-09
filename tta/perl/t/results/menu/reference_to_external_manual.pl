@@ -14,9 +14,9 @@ $result_tree_text{'reference_to_external_manual'} = '*document_root C2
    {empty_line:\\n}
   *preamble
  *normal_command@node C3 l2 {first}
- |identifier:{first}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

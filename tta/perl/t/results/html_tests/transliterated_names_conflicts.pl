@@ -22,9 +22,9 @@ NodeForward: [U1]
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 transliterated_names_conflicts.texi:l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -55,9 +55,9 @@ NodeUp: [U0]
 NodeForward: [U2]
 NodeBack: [U0]
  *normal_command@node C1 transliterated_names_conflicts.texi:l6 {Prés}
- |identifier:{Pr_00e9s}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Pr_00e9s}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -85,9 +85,9 @@ NodePrev: [U1]
 NodeUp: [U0]
 NodeBack: [U1]
  *normal_command@node C1 transliterated_names_conflicts.texi:l9 {Other node}
- |identifier:{Other-node}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{Other-node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -104,8 +104,8 @@ NodeBack: [U1]
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 transliterated_names_conflicts.texi:l12
-  |identifier:{Pr_00eas}
   |is_target:{1}
+  |target_identifier:{Pr_00eas}
    *brace_arg C1
     {normal_text:Prês}
   {spaces_after_close_brace:\\n}
@@ -114,8 +114,8 @@ NodeBack: [U1]
   |float_number:{2.1}
   |float_type:{Figure}
   |global_command_number:{1}
-  |identifier:{Pr_00e8s}
   |is_target:{1}
+  |target_identifier:{Pr_00e8s}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }

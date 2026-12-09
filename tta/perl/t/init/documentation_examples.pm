@@ -545,7 +545,7 @@ sub my_label_target_name($$$$) {
 
   if (defined($normalized)) {
     my $element = $converter->converter_find_identifier_target($normalized);
-    return 'prepended_to_labels-'.$element->{'extra'}->{'identifier'};
+    return 'prepended_to_labels-'.$element->{'extra'}->{'target_identifier'};
   }
   return $default_target;
 }

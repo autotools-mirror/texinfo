@@ -21,9 +21,9 @@ $result_tree_text{'node_in_copying_not_closed'} = '*document_root C3
     {empty_line:\\n}
     {empty_line:\\n}
  *normal_command@node C1 l6 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

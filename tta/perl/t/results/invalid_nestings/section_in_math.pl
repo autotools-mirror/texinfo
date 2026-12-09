@@ -23,11 +23,11 @@ $result_tree_text{'section_in_math'} = '*document_root C3
       {empty_line:\\n}
       {normal_text:}}
  *normal_command@section C3 l4 {sec1}
- |identifier:{sec1}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
+ |target_identifier:{sec1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -43,11 +43,11 @@ $result_tree_text{'section_in_math'} = '*document_root C3
      {spaces_after_argument:\\n}
      {empty_line:\\n}
  *normal_command@section C1 l8 {sec2}
- |identifier:{sec2}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{2}
  |section_number:{2}
+ |target_identifier:{sec2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

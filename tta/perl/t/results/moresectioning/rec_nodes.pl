@@ -12,9 +12,9 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  *before_node_section C1
   *preamble
  *normal_command@node C5 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -55,9 +55,9 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l9 {chap node}
- |identifier:{chap-node}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap-node}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -105,9 +105,9 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l16 {other node}
- |identifier:{other-node}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{other-node}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -142,9 +142,9 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l22 {node up node following second}
- |identifier:{node-up-node-following-second}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{node-up-node-following-second}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -181,9 +181,9 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    {normal_text:in node up node following second\\n}
   {empty_line:\\n}
  *normal_command@node C4 l29 {node following second}
- |identifier:{node-following-second}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{node-following-second}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }

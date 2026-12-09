@@ -25,8 +25,8 @@ $result_tree_text{'anchor_in_copying_in_footnote'} = '*document_root C3
        *paragraph C3
         {normal_text:In footnote.\\n}
         *normal_command@anchor C1 l5
-        |identifier:{Copying-footnote}
         |is_target:{1}
+        |target_identifier:{Copying-footnote}
          *brace_arg C1
          |element_region:{copying}
           {normal_text:Copying footnote}
@@ -41,9 +41,9 @@ $result_tree_text{'anchor_in_copying_in_footnote'} = '*document_root C3
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C2 l10 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -51,9 +51,9 @@ $result_tree_text{'anchor_in_copying_in_footnote'} = '*document_root C3
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C8 l12 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

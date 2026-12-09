@@ -12,9 +12,9 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {toto}
- |identifier:{toto}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{toto}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -86,9 +86,9 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {titi}
- |identifier:{titi}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{titi}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -118,9 +118,9 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {other}
- |identifier:{other}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{other}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

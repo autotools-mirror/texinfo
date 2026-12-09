@@ -2376,7 +2376,7 @@ menu (CONVERTER *self, const ELEMENT *menu_command)
         {
           const char *identifier
            = lookup_extra_string (self_plaintext->current_node,
-                                  AI_key_identifier);
+                                  AI_key_target_identifier);
           c_hashmap_register (&self_plaintext->seenmenus,
                               identifier, 0);
         }
@@ -4949,9 +4949,9 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
               else
                 {
                   int status;
-                  int expand_index = lookup_extra_integer (element,
-                                        AI_key_expand_index, &status);
-                  if (expand_index)
+                  int inline_index = lookup_extra_integer (element,
+                                        AI_key_inline_index, &status);
+                  if (inline_index)
                     arg_index = 1;
                 }
 
@@ -5484,7 +5484,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
           const ELEMENT *heading_element = 0;
           const ELEMENT *line_arg;
           const char *identifier = lookup_extra_string (element,
-                                                      AI_key_identifier);
+                                             AI_key_target_identifier);
           /* use settitle for empty @top
              ignore @part */
           if (cmd_data->flags & CF_root)
@@ -7021,7 +7021,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
           size_t node_number = lookup_extra_integer (node,
                                         AI_key_node_number, &status);
           const char *identifier
-                = lookup_extra_string (node, AI_key_identifier);
+                = lookup_extra_string (node, AI_key_target_identifier);
           if (node_number && automatic_directions
               && ! is_c_hashmap_registered (&self_plaintext->seenmenus,
                                             identifier))

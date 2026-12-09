@@ -18,7 +18,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
    *preformatted C9
     {normal_text:A }
     *normal_command@inlineraw C2 l2
-    |expand_index:{1}
+    |inline_index:{1}
      *brace_arg C1
       {normal_text:plaintext}
      *brace_arg C6
@@ -31,7 +31,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
       {normal_text: }
     {normal_text: a.\\n}
     *normal_command@inlinefmt C2 l5
-    |expand_index:{1}
+    |inline_index:{1}
      *brace_arg C1
       {normal_text:plaintext}
      *brace_arg C2
@@ -41,7 +41,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
     {empty_line:\\n}
     {normal_text:  Now html\\n}
     *normal_command@inlineraw C2 l8
-    |expand_index:{1}
+    |inline_index:{1}
      *brace_arg C1
       {normal_text:html}
      *brace_arg C5

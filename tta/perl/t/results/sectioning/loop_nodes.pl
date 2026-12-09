@@ -12,9 +12,9 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -51,9 +51,9 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l8 {chap node up}
- |identifier:{chap-node-up}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap-node-up}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -88,9 +88,9 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l14 {node middle}
- |identifier:{node-middle}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{node-middle}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -125,9 +125,9 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {node down}
- |identifier:{node-down}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{node-down}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

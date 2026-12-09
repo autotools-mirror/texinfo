@@ -967,7 +967,7 @@ info_format_footnotes (CONVERTER *self, const OUTPUT_UNIT *output_unit)
           if (node_element->e.c->cmd == CM_node)
             {
               identifier
-                = lookup_extra_string (node_element, AI_key_identifier);
+                = lookup_extra_string (node_element, AI_key_target_identifier);
               if (identifier)
                 {
                   const ELEMENT *arguments_line
@@ -1011,7 +1011,7 @@ info_format_footnotes (CONVERTER *self, const OUTPUT_UNIT *output_unit)
           add_element_to_element_contents (footnotes_node,
                                            footnote_arguments_line);
           footnotes_node->flags |= EF_is_target;
-          add_extra_string (footnotes_node, AI_key_identifier,
+          add_extra_string (footnotes_node, AI_key_target_identifier,
                             footnote_node_id);
 
           footnotes_node_relations.element = footnotes_node;
@@ -1058,7 +1058,7 @@ info_format_footnotes (CONVERTER *self, const OUTPUT_UNIT *output_unit)
                          footnote_anchor_postfix_e->e.text->text);
 
               footnote_anchor->flags |= EF_is_target;
-              add_extra_string (footnote_anchor, AI_key_identifier,
+              add_extra_string (footnote_anchor, AI_key_target_identifier,
                                 footnote_anchor_id);
               add_to_element_contents (footnote_anchor, footnote_anchor_arg);
 
@@ -1710,7 +1710,7 @@ info_format_node (CONVERTER *self, const ELEMENT *node,
             }
 
           const char *extra_identifier
-           = lookup_extra_string (node_direction, AI_key_identifier);
+           = lookup_extra_string (node_direction, AI_key_target_identifier);
           if (!extra_identifier)
             extra_identifier
               = lookup_extra_string (node_direction, AI_key_normalized);
@@ -1761,7 +1761,7 @@ info_format_node (CONVERTER *self, const ELEMENT *node,
       else if (i == D_up && self->conf->TOP_NODE_UP.o.string)
         {
           const char *extra_identifier
-           = lookup_extra_string (node, AI_key_identifier);
+           = lookup_extra_string (node, AI_key_target_identifier);
           if (!strcmp (extra_identifier, "Top"))
             {
               char *dir_direction;

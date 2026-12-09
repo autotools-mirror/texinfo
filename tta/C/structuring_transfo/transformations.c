@@ -610,7 +610,7 @@ complete_node_menu (NODE_RELATIONS *node_relations,
           const NODE_RELATIONS *node_entry_relations = node_childs->list[i];
           const ELEMENT *node_entry = node_entry_relations->element;
           const char *normalized = lookup_extra_string (node_entry,
-                                                        AI_key_identifier);
+                                                 AI_key_target_identifier);
           if (normalized)
             {
               size_t j;

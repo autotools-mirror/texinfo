@@ -27,7 +27,7 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse_else'} = '*document
   *paragraph C3
    {normal_text:Toto }
    *normal_command@inlinefmtifelse C3 l5
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2

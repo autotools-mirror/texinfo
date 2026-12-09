@@ -12,9 +12,9 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
  *before_node_section C1
   *preamble
  *normal_command@node C4 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -60,9 +60,9 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C14 l8 {One@asis{::}node@comma{} with entries.}
- |identifier:{One_003a_003anode_002c-with-entries_002e}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{One_003a_003anode_002c-with-entries_002e}
   *arguments_line C1
    *line_arg C7
     {spaces_before_argument: }
@@ -137,10 +137,10 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
    {normal_text:node one\\n}
   {empty_line:\\n}
  *normal_command@node C4 l24 {Concept Index}
- |identifier:{Concept-Index}
  |is_target:{1}
  |isindex:{1}
  |node_number:{3}
+ |target_identifier:{Concept-Index}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

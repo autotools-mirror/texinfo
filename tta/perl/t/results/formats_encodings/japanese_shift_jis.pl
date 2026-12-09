@@ -42,9 +42,9 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 japanese_shift_jis.texi:l8 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -126,9 +126,9 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 japanese_shift_jis.texi:l30 {Preface}
- |identifier:{Preface}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Preface}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -149,9 +149,9 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 japanese_shift_jis.texi:l36 {Introduction}
- |identifier:{Introduction}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{Introduction}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

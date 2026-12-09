@@ -12,9 +12,9 @@ $result_tree_text{'anchor_and_spaces'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -29,8 +29,8 @@ $result_tree_text{'anchor_and_spaces'} = '*document_root C3
     {normal_text:Element}
     {spaces_after_argument:\\n}
   *normal_command@anchor C1 l3
-  |identifier:{anchor-0}
   |is_target:{1}
+  |target_identifier:{anchor-0}
    *brace_arg C1
     {normal_text:anchor 0}
   {spaces_after_close_brace:\\n}
@@ -38,8 +38,8 @@ $result_tree_text{'anchor_and_spaces'} = '*document_root C3
   *paragraph C3
    {normal_text:Now }
    *normal_command@anchor C1 l5
-   |identifier:{anchor1}
    |is_target:{1}
+   |target_identifier:{anchor1}
     *brace_arg C1
      {normal_text:anchor1}
    {normal_text:.\\n}
@@ -47,8 +47,8 @@ $result_tree_text{'anchor_and_spaces'} = '*document_root C3
   *paragraph C3
    {normal_text:No space}
    *normal_command@anchor C1 l7
-   |identifier:{anchor2}
    |is_target:{1}
+   |target_identifier:{anchor2}
     *brace_arg C1
      {normal_text:anchor2}
    {normal_text:.\\n}

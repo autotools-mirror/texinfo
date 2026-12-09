@@ -12,9 +12,9 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -70,26 +70,26 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
    {normal_text:. v.\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l10
-  |identifier:{aaa}
   |is_target:{1}
+  |target_identifier:{aaa}
    *brace_arg C1
     {normal_text:aaa}
   {spaces_after_close_brace:\\n}
   *normal_command@anchor C1 l11
-  |identifier:{aaB}
   |is_target:{1}
+  |target_identifier:{aaB}
    *brace_arg C1
     {normal_text:aaB}
   {spaces_after_close_brace:\\n}
   *normal_command@anchor C1 l12
-  |identifier:{c_002edd}
   |is_target:{1}
+  |target_identifier:{c_002edd}
    *brace_arg C1
     {normal_text:c.dd}
   {spaces_after_close_brace:\\n}
   *normal_command@anchor C1 l13
-  |identifier:{c_002edD}
   |is_target:{1}
+  |target_identifier:{c_002edD}
    *brace_arg C1
     {normal_text:c.dD}
   {spaces_after_close_brace:\\n}

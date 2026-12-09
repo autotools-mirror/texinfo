@@ -21,8 +21,8 @@ $result_tree_text{'on_def_line'} = '*document_root C1
      *def_category C1
       *bracketed_arg C1 l1
        *normal_command@anchor C1 l1
-       |identifier:{in-anchor}
        |is_target:{1}
+       |target_identifier:{in-anchor}
         *brace_arg C1
          {normal_text:in anchor}
      {spaces: }
@@ -57,8 +57,8 @@ $result_tree_text{'on_def_line'} = '*document_root C1
      *def_category C1
       *bracketed_arg C1 l2
        *normal_command@anchor C1 l2
-       |identifier:{in-anchorx}
        |is_target:{1}
+       |target_identifier:{in-anchorx}
         *brace_arg C1
          {normal_text:in anchorx}
      {spaces: }

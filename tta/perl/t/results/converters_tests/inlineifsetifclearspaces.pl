@@ -13,7 +13,7 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@inlineifclear C3 l1
-   |expand_index:{1}
+   |inline_index:{1}
     {spaces_after_cmd_before_arg:\\n}
     *brace_arg C3
      {spaces_before_argument: }
@@ -55,7 +55,7 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifset C3 l11
-   |expand_index:{1}
+   |inline_index:{1}
     {spaces_after_cmd_before_arg: }
     *brace_arg C3
      {spaces_before_argument: }

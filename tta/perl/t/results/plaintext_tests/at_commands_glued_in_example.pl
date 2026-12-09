@@ -86,8 +86,8 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
       {spaces_after_argument:\\n}
     {normal_text:anchor}
     *normal_command@anchor C1 l14
-    |identifier:{anchor}
     |is_target:{1}
+    |target_identifier:{anchor}
      *brace_arg C1
       {normal_text:anchor}
     {normal_text:anchor\\n}

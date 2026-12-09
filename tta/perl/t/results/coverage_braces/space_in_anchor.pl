@@ -12,8 +12,8 @@ $result_tree_text{'space_in_anchor'} = '*document_root C1
  *before_node_section C3
   *preamble
   *normal_command@anchor C1 l1
-  |identifier:{anchor-name}
   |is_target:{1}
+  |target_identifier:{anchor-name}
    *brace_arg C3
     {spaces_before_argument:   }
     {normal_text:anchor  name}

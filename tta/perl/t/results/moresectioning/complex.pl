@@ -20,9 +20,9 @@ NodeForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@node C1 complex_sectioning_case.texi:l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C3
    *line_arg C2
     {spaces_before_argument: }
@@ -129,9 +129,9 @@ NodeUp: [U0]
 NodeForward: [U2]
 NodeBack: [U0]
  *normal_command@node C1 complex_sectioning_case.texi:l12 {First node}
- |identifier:{First-node}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{First-node}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -217,9 +217,9 @@ NodeUp: [U1]
 NodeForward: [U3]
 NodeBack: [U1]
  *normal_command@node C1 complex_sectioning_case.texi:l23 {unnumbered}
- |identifier:{unnumbered}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{unnumbered}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -300,9 +300,9 @@ NodeUp: [U2]
 NodeForward: [U4]
 NodeBack: [U2]
  *normal_command@node C1 complex_sectioning_case.texi:l33 {unnumbered sub}
- |identifier:{unnumbered-sub}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{unnumbered-sub}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -334,9 +334,9 @@ NodeUp: [U2]
 NodeForward: [U5]
 NodeBack: [U3]
  *normal_command@node C1 complex_sectioning_case.texi:l36 {numbered sub}
- |identifier:{numbered-sub}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{numbered-sub}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -368,9 +368,9 @@ NodeUp: [U2]
 NodeForward: [U6]
 NodeBack: [U4]
  *normal_command@node C1 complex_sectioning_case.texi:l39 {unnumbered sub2}
- |identifier:{unnumbered-sub2}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{unnumbered-sub2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -400,9 +400,9 @@ NodeUp: [U2]
 NodeForward: [U7]
 NodeBack: [U5]
  *normal_command@node C1 complex_sectioning_case.texi:l42 {numbered sub2}
- |identifier:{numbered-sub2}
  |is_target:{1}
  |node_number:{7}
+ |target_identifier:{numbered-sub2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -434,9 +434,9 @@ NodeUp: [U1]
 NodeForward: [U8]
 NodeBack: [U6]
  *normal_command@node C1 complex_sectioning_case.texi:l45 {unnumbered2}
- |identifier:{unnumbered2}
  |is_target:{1}
  |node_number:{8}
+ |target_identifier:{unnumbered2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -485,9 +485,9 @@ NodeUp: [U7]
 NodeForward: [U9]
 NodeBack: [U7]
  *normal_command@node C1 complex_sectioning_case.texi:l52 {numbered sub3}
- |identifier:{numbered-sub3}
  |is_target:{1}
  |node_number:{9}
+ |target_identifier:{numbered-sub3}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -517,9 +517,9 @@ NodePrev: [U7]
 NodeUp: [U1]
 NodeBack: [U8]
  *normal_command@node C1 complex_sectioning_case.texi:l56 {numbered}
- |identifier:{numbered}
  |is_target:{1}
  |node_number:{10}
+ |target_identifier:{numbered}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -536,9 +536,9 @@ NodeBack: [U8]
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 complex_sectioning_case.texi:l59 {between node}
- |identifier:{between-node}
  |is_target:{1}
  |node_number:{11}
+ |target_identifier:{between-node}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -569,9 +569,9 @@ NodeNext: [U11]
 NodeUp: [U0]
 NodeForward: [U11]
  *normal_command@node C4 complex_sectioning_case.texi:l63 {Second node}
- |identifier:{Second-node}
  |is_target:{1}
  |node_number:{12}
+ |target_identifier:{Second-node}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -620,9 +620,9 @@ NodeUp: [U0]
 NodeForward: [U12]
 NodeBack: [U10]
  *normal_command@node C1 complex_sectioning_case.texi:l71 {Third node unnumbered}
- |identifier:{Third-node-unnumbered}
  |is_target:{1}
  |node_number:{13}
+ |target_identifier:{Third-node-unnumbered}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -654,9 +654,9 @@ NodeUp: [U0]
 NodeForward: [U11]
 NodeBack: [U11]
  *normal_command@node C1 complex_sectioning_case.texi:l76 {continuity}
- |identifier:{continuity}
  |is_target:{1}
  |node_number:{14}
+ |target_identifier:{continuity}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -691,9 +691,9 @@ NodeBack: [U11]
    {normal_text:directions and lone node.\\n}
   {empty_line:\\n}
  *normal_command@node C3 complex_sectioning_case.texi:l82 {Last node no description}
- |identifier:{Last-node-no-description}
  |is_target:{1}
  |node_number:{15}
+ |target_identifier:{Last-node-no-description}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }

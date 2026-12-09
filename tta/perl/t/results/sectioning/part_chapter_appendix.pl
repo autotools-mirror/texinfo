@@ -24,11 +24,11 @@ $result_tree_text{'part_chapter_appendix'} = '*document_root C4
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l4 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -36,11 +36,11 @@ $result_tree_text{'part_chapter_appendix'} = '*document_root C4
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@appendix C1 l6 {Appendix}
- |identifier:{Appendix}
  |is_target:{1}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{3}
+ |target_identifier:{Appendix}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

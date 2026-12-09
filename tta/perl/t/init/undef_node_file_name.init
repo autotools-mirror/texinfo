@@ -6,9 +6,9 @@ sub _undef_node_file_name($$$) {
   my $filename = shift;
 
   if (exists($element->{'extra'})
-      and defined($element->{'extra'}->{'identifier'})) {
+      and defined($element->{'extra'}->{'target_identifier'})) {
     my $normalized_node_name
-       = $element->{'extra'}->{'identifier'};
+       = $element->{'extra'}->{'target_identifier'};
     if ($normalized_node_name eq 'chap-Other') {
       return undef;
     }

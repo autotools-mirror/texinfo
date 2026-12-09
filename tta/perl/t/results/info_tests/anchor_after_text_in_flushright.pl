@@ -12,9 +12,9 @@ $result_tree_text{'anchor_after_text_in_flushright'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C3 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -28,8 +28,8 @@ $result_tree_text{'anchor_after_text_in_flushright'} = '*document_root C2
    *paragraph C3
     {normal_text:something\\n}
     *normal_command@anchor C1 l5
-    |identifier:{point}
     |is_target:{1}
+    |target_identifier:{point}
      *brace_arg C1
       {normal_text:point}
     {spaces_after_close_brace:\\n}

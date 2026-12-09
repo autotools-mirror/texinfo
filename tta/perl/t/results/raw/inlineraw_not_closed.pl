@@ -13,18 +13,18 @@ $result_tree_text{'inlineraw_not_closed'} = '*document_root C2
   *preamble
   *paragraph C1
    *normal_command@inlineraw C2 l1
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2
      {spaces_before_argument: }
      {normal_text:aa\\n}
  *normal_command@section C1 l2 {sec}
- |identifier:{sec}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
+ |target_identifier:{sec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

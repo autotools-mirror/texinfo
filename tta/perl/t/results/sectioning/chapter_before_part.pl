@@ -16,11 +16,11 @@ Forward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@chapter C2 l1 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

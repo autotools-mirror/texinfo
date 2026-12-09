@@ -32,9 +32,9 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -55,9 +55,9 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {in main}
- |identifier:{in-main}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{in-main}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -117,9 +117,9 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
       >{spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_file.texi:l12 {Chapter in included file}
- |identifier:{Chapter-in-included-file}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{Chapter-in-included-file}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -157,9 +157,9 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_file.texi:l19 {Section}
- |identifier:{Section}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{Section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -197,9 +197,9 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_file.texi:l26 {Subsection}
- |identifier:{Subsection}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{Subsection}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -322,11 +322,11 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
      >{spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 section_file_no_node_include.texi:l2 {Chapter in included file Include}
- |identifier:{Chapter-in-included-file-Include}
  |is_target:{1}
  |section_heading_number:{4}
  |section_level:{1}
  |section_number:{9}
+ |target_identifier:{Chapter-in-included-file-Include}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -334,11 +334,11 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 section_file_no_node_include.texi:l4 {Section Include}
- |identifier:{Section-Include}
  |is_target:{1}
  |section_heading_number:{4.1}
  |section_level:{2}
  |section_number:{10}
+ |target_identifier:{Section-Include}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -346,11 +346,11 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@subsection C6 section_file_no_node_include.texi:l6 {Subsection Include}
- |identifier:{Subsection-Include}
  |is_target:{1}
  |section_heading_number:{4.1.1}
  |section_level:{3}
  |section_number:{11}
+ |target_identifier:{Subsection-Include}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -496,9 +496,9 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
   >include<end;5><p:1>
   {empty_line:\\n}
  *normal_command@node C1 l21 {last chap}
- |identifier:{last-chap}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{last-chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

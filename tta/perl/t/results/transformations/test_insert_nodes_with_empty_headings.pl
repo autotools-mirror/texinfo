@@ -13,9 +13,9 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
   *preamble
  *normal_command@node C1 l1 {Top}
  |added_element:{1}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -32,9 +32,9 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
   {empty_line:\\n}
  *normal_command@node C1 l3 {Chap}
  |added_element:{1}
- |identifier:{Chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -52,9 +52,9 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
   {empty_line:\\n}
  *normal_command@node C1 l5 { [+1+]}
  |added_element:{1}
- |identifier:{-_005b_002b1_002b_005d}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{-_005b_002b1_002b_005d}
   *arguments_line C1
    *line_arg C4
     {spaces_before_argument: }
@@ -71,9 +71,9 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
   {empty_line:\\n}
  *normal_command@node C1 l7 { [+2+]}
  |added_element:{1}
- |identifier:{-_005b_002b2_002b_005d}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{-_005b_002b2_002b_005d}
   *arguments_line C1
    *line_arg C4
     {spaces_before_argument: }
@@ -97,9 +97,9 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
     {spaces_after_argument:\\n}
  *normal_command@node C1 l10 {@strong{} [+3+]}
  |added_element:{1}
- |identifier:{-_005b_002b3_002b_005d}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{-_005b_002b3_002b_005d}
   *arguments_line C1
    *line_arg C4
     {spaces_before_argument: }

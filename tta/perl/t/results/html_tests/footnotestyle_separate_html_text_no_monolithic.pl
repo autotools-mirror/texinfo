@@ -19,9 +19,9 @@ $result_tree_text{'footnotestyle_separate_html_text_no_monolithic'} = '*document
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -45,9 +45,9 @@ $result_tree_text{'footnotestyle_separate_html_text_no_monolithic'} = '*document
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

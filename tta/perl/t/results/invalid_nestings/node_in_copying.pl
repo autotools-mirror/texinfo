@@ -16,9 +16,9 @@ $result_tree_text{'node_in_copying'} = '*document_root C2
      *block_line_arg C1
       {spaces_before_argument:\\n}
  *normal_command@node C2 l2 {node}
- |identifier:{node}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

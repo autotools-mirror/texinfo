@@ -12,9 +12,9 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,16 +30,16 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l4 {lone node @anchor{iln} a}
- |identifier:{lone-node-a}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{lone-node-a}
   *arguments_line C1
    *line_arg C6
     {spaces_before_argument: }
     {normal_text:lone node }
     *normal_command@anchor C1 l4
-    |identifier:{iln}
     |is_target:{1}
+    |target_identifier:{iln}
      *brace_arg C1
       {normal_text:iln}
     {spaces_after_close_brace: }
@@ -47,16 +47,16 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chapter node @anchor{cnl} b}
- |identifier:{chapter-node-b}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{chapter-node-b}
   *arguments_line C1
    *line_arg C6
     {spaces_before_argument: }
     {normal_text:chapter node }
     *normal_command@anchor C1 l6
-    |identifier:{cnl}
     |is_target:{1}
+    |target_identifier:{cnl}
      *brace_arg C1
       {normal_text:cnl}
     {spaces_after_close_brace: }

@@ -4890,7 +4890,8 @@ new_sectioning_command_target (CONVERTER *self, const ELEMENT *command)
   unsigned long flags = command_data[data_cmd].flags;
   HTML_TARGET *element_target = 0;
 
-  const char *identifier = lookup_extra_string (command, AI_key_identifier);
+  const char *identifier
+     = lookup_extra_string (command, AI_key_target_identifier);
 
   if (identifier)
     {
@@ -6152,8 +6153,9 @@ html_set_pages_files (CONVERTER *self, const OUTPUT_UNIT_LIST *output_units,
                   if (root_command->e.c->cmd == CM_node)
                     {
                       const ELEMENT *node_target = 0;
-                      const char *normalized = lookup_extra_string (root_command,
-                                                               AI_key_identifier);
+                      const char *normalized
+                         = lookup_extra_string (root_command,
+                                                AI_key_target_identifier);
                       if (normalized)
                         node_target
                          = find_identifier_target (

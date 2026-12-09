@@ -14,9 +14,9 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -32,9 +32,9 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -53,7 +53,7 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
   *paragraph C6
    {normal_text:Text }
    *normal_command@inlinefmt C2 l8
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:epub}
     *brace_arg C2
@@ -62,7 +62,7 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
    {normal_text:.\\n}
    {normal_text:Format }
    *normal_command@inlineraw C2 l9
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:epub}
     *brace_arg C2

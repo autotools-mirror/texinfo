@@ -22,9 +22,9 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
   *paragraph C1
    {normal_text:i}
  *normal_command@node C2 l3 {LD Version Scripts}
- |identifier:{LD-Version-Scripts}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{LD-Version-Scripts}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

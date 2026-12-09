@@ -12,9 +12,9 @@ $result_tree_text{'recursive_self_section_reference'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {sharp}
- |identifier:{sharp}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{sharp}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

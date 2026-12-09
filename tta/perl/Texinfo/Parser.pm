@@ -1026,7 +1026,7 @@ The first argument normalized is in I<normalized>.
 
 =item C<@float>
 
-@-commands that are targets for cross-references have an I<identifier> key for
+@-commands that are targets for cross-references have a I<target_identifier> key for
 the normalized label, built as specified in the Texinfo documentation in the
 I<HTML Xref> node.  There is also a I<node_content> key with the indices of the
 beginning and end of the node name elements in the label contents.
@@ -1089,7 +1089,7 @@ formatted as plain text.
 
 If an argument has been determined
 as being expanded by the Parser, the index of this argument is in
-I<expand_index>.  Index numbering begins at 0, but the first argument is
+I<inline_index>.  Index numbering begins at 0, but the first argument is
 always the format or flag name, so, if set, it should be 1 or 2 for
 C<@inlinefmtifelse>, and 1 for other commands.
 
@@ -1141,7 +1141,7 @@ Node name and explicit directions labels information are available
 as I<line_arg> tree element arguments of the C<@node> line.
 Each I<line_arg> argument element C<extra> hash I<node_content> key value is an
 array holding the indices of the beginning and end of the contents
-corresponding to the node name.  The node name argument has an I<identifier>
+corresponding to the node name.  The node name argument has a I<target_identifier>
 key for the node identifier.  Node directions arguments also have a
 I<manual_content> key if there is an associated external manual name holding
 the indices of the beginning and end of the contents corresponding to the

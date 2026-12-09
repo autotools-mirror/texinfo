@@ -20,7 +20,7 @@ $result_tree_text{'closing_brace_in_value_in_ignored_inline'} = '*document_root 
    {empty_line:\\n}
   *paragraph C3
    *normal_command@inlinefmt C2 l3
-   |expand_index:{1}
+   |inline_index:{1}
    >SOURCEMARKS
    >value_expansion<end;1>
     *brace_arg C1

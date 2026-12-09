@@ -12,9 +12,9 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -64,8 +64,8 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
       *line_arg C4
        {spaces_before_argument: }
        *normal_command@anchor C1 l9
-       |identifier:{label1}
        |is_target:{1}
+       |target_identifier:{label1}
         *brace_arg C1
          {normal_text:label1}
        {normal_text:label1}
@@ -82,8 +82,8 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
       *line_arg C5
        {spaces_before_argument: }
        *normal_command@anchor C1 l12
-       |identifier:{label2}
        |is_target:{1}
+       |target_identifier:{label2}
         *brace_arg C1
          {normal_text:label2}
        {spaces_after_close_brace: }
@@ -112,10 +112,10 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l19 {Idx}
- |identifier:{Idx}
  |is_target:{1}
  |isindex:{1}
  |node_number:{3}
+ |target_identifier:{Idx}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

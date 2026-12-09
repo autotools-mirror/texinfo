@@ -12,9 +12,9 @@ $result_tree_text{'link'} = '*document_root C4
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {One}
- |identifier:{One}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{One}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -34,9 +34,9 @@ $result_tree_text{'link'} = '*document_root C4
    {normal_text:target node\\n}
   {empty_line:\\n}
  *normal_command@node C19 l6 {Two}
- |identifier:{Two}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Two}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

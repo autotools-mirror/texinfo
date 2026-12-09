@@ -655,8 +655,8 @@ sub _docbook_section_element($$) {
     if (exists($section_relations->{'associated_node'})) {
       my $associated_node = $section_relations->{'associated_node'}->{'element'};
       if ($docbook_special_unnumbered{
-              lc($associated_node->{'extra'}->{'identifier'})}) {
-        return lc($associated_node->{'extra'}->{'identifier'});
+              lc($associated_node->{'extra'}->{'target_identifier'})}) {
+        return lc($associated_node->{'extra'}->{'target_identifier'});
       }
     }
   }
@@ -809,7 +809,7 @@ sub _output_anchor($) {
 
   if (exists($element->{'extra'}) and $element->{'extra'}->{'is_target'}) {
     # FIXME DocBook 5 id -> xml:id
-    return "<anchor id=\"$element->{'extra'}->{'identifier'}\"/>";
+    return "<anchor id=\"$element->{'extra'}->{'target_identifier'}\"/>";
   } else {
     return '';
   }
@@ -1070,11 +1070,11 @@ sub _convert($$;$) {
               = $section_relations->{'part_following_node'}->{'element'};
           }
           if (defined($node_element) or $cmdname eq 'part') {
-            # $node_element->{'extra'}->{'identifier'} not set happens for
-            # empty nodes
+            # $node_element->{'extra'}->{'target_identifier'} not set happens
+            # for empty nodes
             if (defined($node_element) and exists($node_element->{'extra'})
-                and exists($node_element->{'extra'}->{'identifier'})
-                and $node_element->{'extra'}->{'identifier'} eq 'Top') {
+                and exists($node_element->{'extra'}->{'target_identifier'})
+                and $node_element->{'extra'}->{'target_identifier'} eq 'Top') {
               $self->{'in_skipped_node_top'} = 1;
             } elsif (exists($self->{'in_skipped_node_top'})
                      and $self->{'in_skipped_node_top'} == 1) {
@@ -1167,13 +1167,13 @@ sub _convert($$;$) {
             = $sections_list->[$opened_element->{'extra'}->{'section_number'} -1];
               if (exists($section_relations->{'associated_node'})) {
                 $id = $section_relations->{'associated_node'}
-                        ->{'element'}->{'extra'}->{'identifier'};
+                        ->{'element'}->{'extra'}->{'target_identifier'};
               }
             }
             # section without associated node, and with unique label
             if (!defined($id) and exists($opened_element->{'extra'})
-                and defined($opened_element->{'extra'}->{'identifier'})) {
-              $id = $opened_element->{'extra'}->{'identifier'};
+                and defined($opened_element->{'extra'}->{'target_identifier'})) {
+              $id = $opened_element->{'extra'}->{'target_identifier'};
             }
             if (defined($id)) {
               # FIXME DocBook 5 id -> xml:id
@@ -1748,7 +1748,7 @@ sub _convert($$;$) {
             $arg_index = 2;
           }
         } elsif (exists($element->{'extra'})
-                 and $element->{'extra'}->{'expand_index'}) {
+                 and $element->{'extra'}->{'inline_index'}) {
           $arg_index = 1;
         }
         if ($arg_index > 0 and scalar(@$args) > $arg_index

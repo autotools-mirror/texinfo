@@ -12,9 +12,9 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -49,9 +49,9 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {Chapter}
- |identifier:{Chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -89,9 +89,9 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {Section}
- |identifier:{Section}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{Section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -129,9 +129,9 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l22 {Subsection}
- |identifier:{Subsection}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{Subsection}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -179,9 +179,9 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l30 {Subsubsection}
- |identifier:{Subsubsection}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{Subsubsection}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -201,9 +201,9 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
    *line_arg C1
     {spaces_before_argument:\\n}
  *normal_command@node C1 l34 {Lowered subsec}
- |identifier:{Lowered-subsec}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{Lowered-subsec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -242,9 +242,9 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l41 {Lowered subsubsection}
- |identifier:{Lowered-subsubsection}
  |is_target:{1}
  |node_number:{7}
+ |target_identifier:{Lowered-subsubsection}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

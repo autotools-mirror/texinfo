@@ -20,9 +20,9 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -38,9 +38,9 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -64,9 +64,9 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
     {normal_text:fr}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l10 {chapter fr}
- |identifier:{chapter-fr}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{chapter-fr}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -90,9 +90,9 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
     {normal_text:pt}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l14 {subnode pt}
- |identifier:{subnode-pt}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{subnode-pt}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -116,9 +116,9 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
     {normal_text:fr}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l18 {subnode fr}
- |identifier:{subnode-fr}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{subnode-fr}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

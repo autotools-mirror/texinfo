@@ -12,9 +12,9 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chap}
- |identifier:{Chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -49,16 +49,16 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l7
-  |identifier:{Up-and-Down}
   |is_target:{1}
+  |target_identifier:{Up-and-Down}
    *brace_arg C1
     {normal_text:Up and Down}
   {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {4 section}
- |identifier:{4-section}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{4-section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -75,8 +75,8 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l12
-  |identifier:{12-lowerc}
   |is_target:{1}
+  |target_identifier:{12-lowerc}
    *brace_arg C1
     {normal_text:12 lowerc}
   {spaces_after_close_brace:\\n}

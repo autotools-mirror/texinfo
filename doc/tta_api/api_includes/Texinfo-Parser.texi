@@ -1126,7 +1126,7 @@ The first argument normalized is in @emph{normalized}.
 @item @code{@@float}
 @anchor{Texinfo@asis{::}Parser @code{@@float}}
 
-@@-commands that are targets for cross-references have an @emph{identifier} key for
+@@-commands that are targets for cross-references have a @emph{target_identifier} key for
 the normalized label, built as specified in the Texinfo documentation in the
 @emph{HTML Xref} node.  There is also a @emph{node_content} key with the indices of the
 beginning and end of the node name elements in the label contents.
@@ -1201,7 +1201,7 @@ formatted as plain text.
 
 If an argument has been determined
 as being expanded by the Parser, the index of this argument is in
-@emph{expand_index}.  Index numbering begins at 0, but the first argument is
+@emph{inline_index}.  Index numbering begins at 0, but the first argument is
 always the format or flag name, so, if set, it should be 1 or 2 for
 @code{@@inlinefmtifelse}, and 1 for other commands.
 
@@ -1264,7 +1264,7 @@ Node name and explicit directions labels information are available
 as @emph{line_arg} tree element arguments of the @code{@@node} line.
 Each @emph{line_arg} argument element @code{extra} hash @emph{node_content} key value is an
 array holding the indices of the beginning and end of the contents
-corresponding to the node name.  The node name argument has an @emph{identifier}
+corresponding to the node name.  The node name argument has a @emph{target_identifier}
 key for the node identifier.  Node directions arguments also have a
 @emph{manual_content} key if there is an associated external manual name holding
 the indices of the beginning and end of the contents corresponding to the

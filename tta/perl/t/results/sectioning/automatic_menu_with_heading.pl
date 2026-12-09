@@ -12,9 +12,9 @@ $result_tree_text{'automatic_menu_with_heading'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -46,9 +46,9 @@ $result_tree_text{'automatic_menu_with_heading'} = '*document_root C5
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C3 l8 {heading or chapter}
- |identifier:{heading-or-chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{heading-or-chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

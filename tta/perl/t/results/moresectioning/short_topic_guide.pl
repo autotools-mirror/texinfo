@@ -15,9 +15,9 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 short_topic_guide.texi:l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -33,9 +33,9 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 short_topic_guide.texi:l6 {guide1}
- |identifier:{guide1}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{guide1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -83,9 +83,9 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 short_topic_guide.texi:l14 {topic1}
- |identifier:{topic1}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{topic1}
   *arguments_line C2
    *line_arg C2
     {spaces_before_argument: }
@@ -130,9 +130,9 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 short_topic_guide.texi:l23 {topic3}
- |identifier:{topic3}
  |is_target:{1}
  |node_number:{4}
+ |target_identifier:{topic3}
   *arguments_line C3
    *line_arg C2
     {spaces_before_argument: }
@@ -189,9 +189,9 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 short_topic_guide.texi:l33 {topic4}
- |identifier:{topic4}
  |is_target:{1}
  |node_number:{5}
+ |target_identifier:{topic4}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -234,9 +234,9 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 short_topic_guide.texi:l44 {guide2}
- |identifier:{guide2}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{guide2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

@@ -3453,12 +3453,12 @@ sub _new_sectioning_command_target($$) {
 
   my $registered_target;
   if (exists($command->{'extra'})
-      and exists($command->{'extra'}->{'identifier'})) {
+      and exists($command->{'extra'}->{'target_identifier'})) {
     # case of a sectioning command that is also a target for cross-references.
     $registered_target = $self->{'targets'}->{$command};
     $target = $registered_target->{'target'};
     $filename = $registered_target->{'node_filename'};
-    $normalized_name = $command->{'extra'}->{'identifier'};
+    $normalized_name = $command->{'extra'}->{'target_identifier'};
   } else {
     ($normalized_name, $filename)
      = $self->normalized_sectioning_command_filename($command);
@@ -3675,8 +3675,8 @@ sub _set_root_commands_targets_node_files($) {
                or not $target_element->{'extra'}->{'is_target'});
       my $label_element = Texinfo::Common::get_label_element($target_element);
       my ($node_filename, $target)
-        = _normalized_label_id_file($self, $target_element->{'extra'}
-                                                              ->{'identifier'},
+        = _normalized_label_id_file($self,
+                 $target_element->{'extra'}->{'target_identifier'},
                                            $label_element);
       $node_filename .= $extension;
       if (defined($self->{'file_id_setting'}->{'node_file_name'})) {
@@ -4125,9 +4125,9 @@ sub _html_set_pages_files($$$$$$$$) {
               and $root_command->{'cmdname'} eq 'node') {
             # double node are not normalized, they are handled here
             if (!exists($root_command->{'extra'})
-                or !exists($root_command->{'extra'}->{'identifier'})
+                or !exists($root_command->{'extra'}->{'target_identifier'})
                 or !exists($identifiers_target->{
-                           $root_command->{'extra'}->{'identifier'}})) {
+                           $root_command->{'extra'}->{'target_identifier'}})) {
               $node_filename = 'unknown_node';
               $node_filename .= $extension;
 
@@ -4896,7 +4896,7 @@ sub _node_redirections($$$$) {
       next if (!defined($filename));
 
       my $node_filename;
-      my $normalized = $target_element->{'extra'}->{'identifier'};
+      my $normalized = $target_element->{'extra'}->{'target_identifier'};
       # NOTE 'node_filename' is not used for Top, TOP_NODE_FILE_TARGET
       # is.  The other manual must use the same convention to get it
       # right.  We do not do 'node_filename' as a redirection file

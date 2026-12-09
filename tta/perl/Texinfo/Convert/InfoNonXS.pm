@@ -661,7 +661,7 @@ sub format_footnotes($;$) {
       # without node that can be a target to cross-references.
       if ($node_element->{'cmdname'} eq 'node'
           and exists($node_element->{'extra'})
-          and exists($node_element->{'extra'}->{'identifier'})) {
+          and exists($node_element->{'extra'}->{'target_identifier'})) {
         # arguments_line type element
         my $arguments_line = $node_element->{'contents'}->[0];
         $label_element = $arguments_line->{'contents'}->[0];
@@ -690,8 +690,8 @@ sub format_footnotes($;$) {
                                       'contents' => [$footnotes_node_arg],})],
         'extra' => {'is_target' => 1,
            # identifier added to be like other nodes, but should not be used
-                    'identifier'
-                     => $node_element->{'extra'}->{'identifier'}.'-Footnotes',
+                    'target_identifier'
+              => $node_element->{'extra'}->{'target_identifier'}.'-Footnotes',
                    }
       });
       my $footnotes_node_relations = {
@@ -725,8 +725,8 @@ sub format_footnotes($;$) {
                                     'contents' => [$footnote_anchor_arg],
                                     'extra' => {'is_target' => 1,
            # identifier added to be like other anchors, but should not be used
-                                                'identifier'
-       => $node_element->{'extra'}->{'identifier'}.$footnote_anchor_postfix
+                                                'target_identifier'
+    => $node_element->{'extra'}->{'target_identifier'}.$footnote_anchor_postfix
                                                },
                             });
         $self->add_target_location($footnote_anchor);
@@ -1187,7 +1187,7 @@ sub format_node($$;$) {
         $self->convert_line($file_formatted, undef, 1);
       }
 
-      if (exists($node_direction->{'extra'}->{'identifier'})
+      if (exists($node_direction->{'extra'}->{'target_identifier'})
           or exists($node_direction->{'extra'}->{'normalized'})) {
         my $pre_quote = '';
         my $post_quote = '';
@@ -1221,7 +1221,7 @@ sub format_node($$;$) {
         $self->_stream_output($pre_quote . $node_text . $post_quote);
       }
     } elsif ($direction eq 'Up'
-             and $node->{'extra'}->{'identifier'} eq 'Top') {
+             and $node->{'extra'}->{'target_identifier'} eq 'Top') {
       # add an up direction for Top node
       my $top_node_up = $self->get_conf('TOP_NODE_UP');
       if (defined($top_node_up)) {

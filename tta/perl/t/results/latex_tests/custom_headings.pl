@@ -51,9 +51,9 @@ $result_tree_text{'custom_headings'} = '*document_root C8
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -69,9 +69,9 @@ $result_tree_text{'custom_headings'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -102,11 +102,11 @@ $result_tree_text{'custom_headings'} = '*document_root C8
    {normal_text:after ch--ap second page\\n}
   {empty_line:\\n}
  *normal_command@section C2 l19 {sec1}
- |identifier:{sec1}
  |is_target:{1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
+ |target_identifier:{sec1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -114,11 +114,11 @@ $result_tree_text{'custom_headings'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C12 l21 {chap 2}
- |identifier:{chap-2}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{4}
+ |target_identifier:{chap-2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -148,11 +148,11 @@ $result_tree_text{'custom_headings'} = '*document_root C8
    {normal_text:after everyheading before chap 3 second page\\n}
   {empty_line:\\n}
  *normal_command@chapter C6 l33 {chap 3}
- |identifier:{chap-3}
  |is_target:{1}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{5}
+ |target_identifier:{chap-3}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

@@ -3392,7 +3392,7 @@ sub _convert($$) {
             $arg_index = 2;
           }
         } elsif (exists($element->{'extra'})
-                 and $element->{'extra'}->{'expand_index'}) {
+                 and $element->{'extra'}->{'inline_index'}) {
           $arg_index = 1;
         }
 
@@ -3722,7 +3722,7 @@ sub _convert($$) {
 
       # section command without node (also not conflicting with existing label).
       if (exists($element->{'extra'})
-          and exists($element->{'extra'}->{'identifier'})) {
+          and exists($element->{'extra'}->{'target_identifier'})) {
         $self->format_anchor($element);
       }
 

@@ -17,9 +17,9 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -35,10 +35,10 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chapter}
- |identifier:{chapter}
  |is_target:{1}
  |isindex:{1}
  |node_number:{2}
+ |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -63,9 +63,9 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {@code{append}ix}
- |identifier:{appendix}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{appendix}
   *arguments_line C1
    *line_arg C4
     {spaces_before_argument: }

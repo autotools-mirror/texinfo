@@ -24,9 +24,9 @@ $result_tree_text{'test_accents_sc_enable_encoding_to_utf8_latin1'} = '*document
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 punctuation_small_case_accents_latin1.texi:l5 {top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -42,9 +42,9 @@ $result_tree_text{'test_accents_sc_enable_encoding_to_utf8_latin1'} = '*document
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 punctuation_small_case_accents_latin1.texi:l8 {node chap}
- |identifier:{node-chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{node-chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

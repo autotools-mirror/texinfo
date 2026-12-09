@@ -864,16 +864,16 @@ sub set_output_units_files($$$$$$) {
               and $root_command->{'cmdname'} eq 'node') {
             my $node_filename;
             # double node are not normalized, they are handled here
-            if (!defined($root_command->{'extra'}->{'identifier'})
+            if (!defined($root_command->{'extra'}->{'target_identifier'})
                 or !defined($identifiers_target->{
-                               $root_command->{'extra'}->{'identifier'}})) {
+                       $root_command->{'extra'}->{'target_identifier'}})) {
               $node_filename = 'unknown_node';
             } else {
               # arguments_line type element
               my $arguments_line = $root_command->{'contents'}->[0];
               $node_filename
                = $self->node_information_filename(
-                               $root_command->{'extra'}->{'identifier'},
+                         $root_command->{'extra'}->{'target_identifier'},
                         # node label is the first arguments_line content,
                         # the first argument on the line
                                   $arguments_line->{'contents'}->[0]);
@@ -1059,9 +1059,9 @@ sub _idx_leading_text_or_command($$) {
             }
           } else {
             if (exists($content->{'extra'})
-                and defined($content->{'extra'}->{'expand_index'})) {
+                and defined($content->{'extra'}->{'inline_index'})) {
               return _idx_leading_text_or_command($content->{'contents'}
-                             ->[$content->{'extra'}->{'expand_index'}],
+                             ->[$content->{'extra'}->{'inline_index'}],
                                                   $ignore_chars);
             }
           }

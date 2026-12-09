@@ -13,11 +13,11 @@ $result_tree_text{'on_section_line'} = '*document_root C2
   *preamble
  *normal_command@section C1 l1 {@noindent Text @titlefont{in titlefont} @anchor{in anchor}@footnote{footnote} @exdent exdent
 }
- |identifier:{Text-in-titlefont-}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
+ |target_identifier:{Text-in-titlefont-}
   *arguments_line C1
    *line_arg C10
     {spaces_before_argument: }
@@ -30,8 +30,8 @@ $result_tree_text{'on_section_line'} = '*document_root C2
       {normal_text:in titlefont}
     {normal_text: }
     *normal_command@anchor C1 l1
-    |identifier:{in-anchor}
     |is_target:{1}
+    |target_identifier:{in-anchor}
      *brace_arg C1
       {normal_text:in anchor}
     *normal_command@footnote C1 l1

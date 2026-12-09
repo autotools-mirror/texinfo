@@ -12,10 +12,10 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
  *before_node_section C1
   *preamble
  *normal_command@top C2 l1 {top}
- |identifier:{Top}
  |is_target:{1}
  |section_level:{0}
  |section_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -23,11 +23,11 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l3 {Chap}
- |identifier:{Chap}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{Chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -35,11 +35,11 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l5 {Section}
- |identifier:{Section}
  |is_target:{1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
+ |target_identifier:{Section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -57,10 +57,10 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@subsubsection C1 l7 {There}
- |identifier:{There}
  |is_target:{1}
  |section_level:{4}
  |section_number:{5}
+ |target_identifier:{There}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

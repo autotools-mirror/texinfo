@@ -12,9 +12,9 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C7 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -25,8 +25,8 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
   |float_number:{1}
   |float_type:{Text}
   |global_command_number:{1}
-  |identifier:{text1}
   |is_target:{1}
+  |target_identifier:{text1}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }
@@ -51,8 +51,8 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
   |float_number:{2}
   |float_type:{Text}
   |global_command_number:{2}
-  |identifier:{text2}
   |is_target:{1}
+  |target_identifier:{text2}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }

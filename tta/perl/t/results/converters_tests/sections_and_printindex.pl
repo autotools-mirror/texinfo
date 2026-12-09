@@ -12,9 +12,9 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {node}
- |identifier:{node}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -56,10 +56,10 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
     {normal_text:entry1}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l8 {sec}
- |identifier:{sec}
  |is_target:{1}
  |isindex:{1}
  |node_number:{3}
+ |target_identifier:{sec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -83,11 +83,11 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
     {normal_text:entry2}
     {spaces_after_argument:\\n}
  *normal_command@appendix C4 l12 {App}
- |identifier:{App}
  |is_target:{1}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{4}
+ |target_identifier:{App}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

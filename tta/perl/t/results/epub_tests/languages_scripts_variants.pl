@@ -27,9 +27,9 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -47,11 +47,11 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   *paragraph C1
    {normal_text:node chap\\n}
  *normal_command@chapter C32 l8 {chap}
- |identifier:{chap}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

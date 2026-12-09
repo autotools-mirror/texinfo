@@ -22,10 +22,10 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C6 nodes_before_top.texi:l6 {first before top}
- |identifier:{first-before-top}
  |is_target:{1}
  |isindex:{1}
  |node_number:{1}
+ |target_identifier:{first-before-top}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -81,10 +81,10 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C9 nodes_before_top.texi:l14 {node in menu before top}
- |identifier:{node-in-menu-before-top}
  |is_target:{1}
  |isindex:{1}
  |node_number:{2}
+ |target_identifier:{node-in-menu-before-top}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -124,10 +124,10 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C13 nodes_before_top.texi:l23 {Top}
- |identifier:{Top}
  |is_target:{1}
  |isindex:{1}
  |node_number:{3}
+ |target_identifier:{Top}
   *arguments_line C3
    *line_arg C2
     {spaces_before_argument: }
@@ -196,10 +196,10 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 nodes_before_top.texi:l38 {chap first}
- |identifier:{chap-first}
  |is_target:{1}
  |isindex:{1}
  |node_number:{4}
+ |target_identifier:{chap-first}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -269,10 +269,10 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 nodes_before_top.texi:l50 {second}
- |identifier:{second}
  |is_target:{1}
  |isindex:{1}
  |node_number:{5}
+ |target_identifier:{second}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -324,9 +324,9 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C6 nodes_before_top.texi:l58 {another}
- |identifier:{another}
  |is_target:{1}
  |node_number:{6}
+ |target_identifier:{another}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }
@@ -368,10 +368,10 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C10 nodes_before_top.texi:l64 {a node}
- |identifier:{a-node}
  |is_target:{1}
  |isindex:{1}
  |node_number:{7}
+ |target_identifier:{a-node}
   *arguments_line C4
    *line_arg C2
     {spaces_before_argument: }

@@ -12,9 +12,9 @@ $result_tree_text{'anchor_in_chapter'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -30,9 +30,9 @@ $result_tree_text{'anchor_in_chapter'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -47,8 +47,8 @@ $result_tree_text{'anchor_in_chapter'} = '*document_root C5
     {spaces_before_argument: }
     {normal_text:Chapter }
     *normal_command@anchor C1 l5
-    |identifier:{point}
     |is_target:{1}
+    |target_identifier:{point}
      *brace_arg C1
       {normal_text:point}
     {spaces_after_close_brace: }

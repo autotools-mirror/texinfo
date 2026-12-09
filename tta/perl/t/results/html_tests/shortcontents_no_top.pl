@@ -12,11 +12,11 @@ $result_tree_text{'shortcontents_no_top'} = '*document_root C4
  *before_node_section C1
   *preamble
  *normal_command@chapter C2 l1 {chap}
- |identifier:{chap}
  |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -24,11 +24,11 @@ $result_tree_text{'shortcontents_no_top'} = '*document_root C4
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l3 {chap2}
- |identifier:{chap2}
  |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{2}
+ |target_identifier:{chap2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -36,11 +36,11 @@ $result_tree_text{'shortcontents_no_top'} = '*document_root C4
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C3 l5 {sec}
- |identifier:{sec}
  |is_target:{1}
  |section_heading_number:{2.1}
  |section_level:{2}
  |section_number:{3}
+ |target_identifier:{sec}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

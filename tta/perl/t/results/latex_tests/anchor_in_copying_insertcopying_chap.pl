@@ -18,8 +18,8 @@ $result_tree_text{'anchor_in_copying_insertcopying_chap'} = '*document_root C5
     *paragraph C3
      {normal_text:Cop. }
      *normal_command@anchor C1 l2
-     |identifier:{a-in-copying}
      |is_target:{1}
+     |target_identifier:{a-in-copying}
       *brace_arg C1
       |element_region:{copying}
        {normal_text:a in copying}
@@ -32,9 +32,9 @@ $result_tree_text{'anchor_in_copying_insertcopying_chap'} = '*document_root C5
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -50,9 +50,9 @@ $result_tree_text{'anchor_in_copying_insertcopying_chap'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {Chapter}
- |identifier:{Chapter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

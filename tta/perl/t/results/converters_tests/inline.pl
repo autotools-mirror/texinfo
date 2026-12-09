@@ -15,7 +15,7 @@ $result_tree_text{'inline'} = '*document_root C1
   *preamble
   *paragraph C12
    *normal_command@inlinefmt C2 l2
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2
@@ -23,7 +23,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:<blink>html</blink> ``}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l3
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:plaintext}
     *brace_arg C2
@@ -37,7 +37,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {raw: <para>xml</para> ``}
    {normal_text:,\\n}
    *normal_command@inlinefmt C2 l5
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:docbook}
     *brace_arg C2
@@ -51,7 +51,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {raw: $\\underline{a < b @code{tex \\hbox{ code }}}$ ``}
    {normal_text:\\n}
    *normal_command@inlinefmt C2 l7
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:latex}
     *brace_arg C3
@@ -75,7 +75,7 @@ $result_tree_text{'inline'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C12
    *normal_command@inlineraw C2 l10
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2
@@ -83,7 +83,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:raw <blink>html</blink> ``}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l11
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:plaintext}
     *brace_arg C2
@@ -97,7 +97,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {raw: raw <para>xml</para> ``}
    {normal_text:,\\n}
    *normal_command@inlineraw C2 l13
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:docbook}
     *brace_arg C2
@@ -111,7 +111,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {raw: raw $\\underline{a < b @code{tex \\hbox{ code }}}$ ``}
    {normal_text:\\n}
    *normal_command@inlineraw C2 l15
-   |expand_index:{1}
+   |inline_index:{1}
     *brace_arg C1
      {normal_text:latex}
     *brace_arg C5

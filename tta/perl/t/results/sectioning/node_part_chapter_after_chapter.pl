@@ -20,9 +20,9 @@ NodeForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -83,9 +83,9 @@ NodeUp: [U0]
 NodeForward: [U2]
 NodeBack: [U0]
  *normal_command@node C2 l9 {chapter node}
- |identifier:{chapter-node}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{chapter-node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -112,9 +112,9 @@ NodePrev: [U1]
 NodeUp: [U0]
 NodeBack: [U1]
  *normal_command@node C1 l13 {part chapter node}
- |identifier:{part-chapter-node}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{part-chapter-node}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }

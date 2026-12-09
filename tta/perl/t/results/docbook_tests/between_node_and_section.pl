@@ -14,9 +14,9 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {chap}
- |identifier:{chap}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -33,9 +33,9 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {sec1}
- |identifier:{sec1}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{sec1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -52,17 +52,17 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l8 {sec2}
- |identifier:{sec2}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{sec2}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec2}
     {spaces_after_argument:\\n}
   *normal_command@anchor C1 l9
-  |identifier:{Old-name}
   |is_target:{1}
+  |target_identifier:{Old-name}
    *brace_arg C1
     {normal_text:Old name}
   {spaces_after_close_brace:\\n}

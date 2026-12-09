@@ -91,9 +91,9 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 maketitle_documentinfo_publication.texi:l23 {top}
- |identifier:{Top}
  |is_target:{1}
  |node_number:{1}
+ |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -112,9 +112,9 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    {normal_text:aaa\\n}
   {empty_line: \\n}
  *normal_command@node C1 maketitle_documentinfo_publication.texi:l28 {chùpter}
- |identifier:{ch_00f9pter}
  |is_target:{1}
  |node_number:{2}
+ |target_identifier:{ch_00f9pter}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -131,9 +131,9 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line: \\n}
  *normal_command@node C1 maketitle_documentinfo_publication.texi:l31 {section}
- |identifier:{section}
  |is_target:{1}
  |node_number:{3}
+ |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
