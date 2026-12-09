@@ -1,5 +1,22 @@
 2026-12-09  Patrice Dumas  <pertusus@free.fr>
 
+	add a separate #define for extra key flags
+
+	* tta/C/main/tree_types.h (AI_FLAGS_LIST, AI_KEYS_LIST): split
+	AI_FLAGS_LIST out of AI_KEYS_LIST with flags only.  Change
+	AI_KEYS_LIST to have only two arguments for ai_key, as the last one is
+	now the same for all.
+
+	* tta/C/main/tree.c (associated_info_table), tta/C/main/tree_types.h
+	(enum ai_key_name): use both AI_KEYS_LIST and AI_FLAGS_LIST.
+
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_enumerate_element_attributes), tta/C/main/build_perl_info.c
+	(element_to_perl_hash), tta/C/main/manipulate_tree.c
+	(print_element_extra): use AI_FLAGS_LIST.
+
+2026-12-09  Patrice Dumas  <pertusus@free.fr>
+
 	rename normalized extra as normalized_target
 
 	* tta/C/parsetexi/end_line.c (end_line_misc_line),

@@ -803,33 +803,14 @@ print_element_extra (ELEMENT *element, int level,
   static ADDITIONAL_INFO_NAME_VAL_LIST info_strings;
   ASSOCIATED_INFO *a = &element->e.c->extra_info;
 
-  #define store_flag(flag) \
+  #define ai_flag(flag) \
   if (element->flags & EF_##flag) { \
     ADDITIONAL_INFO_NAME_VAL name_value = {#flag, strdup ("{1}")}; \
     add_(info_name_val) (&info_strings, name_value); \
   }
 
-  /* node */
-  store_flag(node_isindex)
-  store_flag(added_element)
-  /* node, anchor, float */
-  store_flag(is_target)
-  /* def_line for block/line for @def*x */
-  store_flag(omit_def_name_space)
-  /* @def*x */
-  store_flag(not_after_command)
-  /* @*table */
-  store_flag(command_as_argument_kbd_code)
-  /* kbd */
-  store_flag(kbd_code)
-  /* ET_paragraph */
-  store_flag(paragraph_indent)
-  /* ET_paragraph */
-  store_flag(paragraph_noindent)
-  /* ET_def_category */
-  store_flag(added_for_definition)
-
-  #undef store_flag
+   AI_FLAGS_LIST
+  #undef ai_flag
 
   for (i = 0; i < a->info_number; i++)
     {

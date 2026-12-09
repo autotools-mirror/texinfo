@@ -37,11 +37,14 @@
 #include "tree.h"
 
 const ASSOCIATED_INFO_DATA associated_info_table[] = {
-  #define ai_key(name, type, data) \
- {AI_key_ ## name, extra_##type, #name, data}, \
-
+  #define ai_key(name, type) \
+ {AI_key_ ## name, extra_##type, #name, 0},
    AI_KEYS_LIST
   #undef ai_key
+  #define ai_flag(name) \
+ {AI_key_ ## name, extra_flag, #name, EF_ ##name},
+  AI_FLAGS_LIST
+ #undef ai_flag
 };
 
 static ELEMENT *

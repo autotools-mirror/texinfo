@@ -715,31 +715,12 @@ element_to_perl_hash (ELEMENT *e, int avoid_recursion)
       hv_store (element_hv, "parent", strlen ("parent"), sv, HSH_parent);
     }
 
-#define store_flag(flag) \
+ #define ai_flag(flag) \
   if (e->flags & EF_##flag) \
     store_extra_flag (element_hv, #flag, &extra_hv); \
 
-  /* node */
-  store_flag(node_isindex)
-  store_flag(added_element)
-  /* node, anchor, float */
-  store_flag(is_target)
-  /* def_line for block/line for @def*x */
-  store_flag(omit_def_name_space)
-  /* @def*x */
-  store_flag(not_after_command)
-  /* @*table */
-  store_flag(command_as_argument_kbd_code)
-  /* kbd */
-  store_flag(kbd_code)
-  /* ET_paragraph */
-  store_flag(paragraph_indent)
-  /* ET_paragraph */
-  store_flag(paragraph_noindent)
-  /* ET_def_category */
-  store_flag(added_for_definition)
-
-#undef store_flag
+  AI_FLAGS_LIST
+ #undef ai_flag
 
   if (e->e.c->contents.number > 0)
     {

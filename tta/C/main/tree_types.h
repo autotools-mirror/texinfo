@@ -75,9 +75,30 @@ enum extra_type {
    only when useful */
 #define EF_added_element                 0x2000
 
-/* sync string_list with Texinfo/ManipulateTree.pm
-   _print_element_associated_info list for ARRAY ref
-*/
+/* @node: node_isindex, added_element
+   @node, @*anchor, @float, sectioning commands: is_target
+   def_line for block/line for @def*x: omit_def_name_space
+   @def*x: not_after_command
+   @*table: command_as_argument_kbd_code
+   @kbd: kbd_code
+   paragraph: paragraph_indent, paragraph_noindent
+   def_category: added_for_definition
+ */
+
+#define AI_FLAGS_LIST \
+  ai_flag(added_element) \
+  ai_flag(added_for_definition) \
+  ai_flag(command_as_argument_kbd_code) \
+  ai_flag(is_target) \
+  ai_flag(kbd_code) \
+  ai_flag(node_isindex) \
+  ai_flag(not_after_command) \
+  ai_flag(omit_def_name_space) \
+  ai_flag(paragraph_indent) \
+  ai_flag(paragraph_noindent) \
+
+
+
 /* corresponds to name, extra type and associated data.  The associated data
    is only used for interfacing with Perl and in SWIG interface */
 /* none is not used besides having a name that should not be searched for
@@ -86,66 +107,62 @@ enum extra_type {
    "type" nor "cmdname" used here, such that those two names can also be used
    as attributes for the element type name and element command name */
 #define AI_KEYS_LIST \
-  ai_key(none, none, 0) \
-  ai_key(cell_number, integer, 0) \
-  ai_key(item_number, integer, 0) \
-  ai_key(global_command_number, integer, 0) \
-  ai_key(inline_index, integer, 0) \
-  ai_key(level_modifier, integer, 0) \
-  ai_key(max_columns, integer, 0) \
-  ai_key(row_number, integer, 0) \
-  ai_key(section_level, integer, 0) \
-  ai_key(node_number, integer, 0) \
-  ai_key(heading_number, integer, 0) \
-  ai_key(section_number, integer, 0) \
+  ai_key(none, none) \
+  ai_key(cell_number, integer) \
+  ai_key(item_number, integer) \
+  ai_key(global_command_number, integer) \
+  ai_key(inline_index, integer) \
+  ai_key(level_modifier, integer) \
+  ai_key(max_columns, integer) \
+  ai_key(row_number, integer) \
+  ai_key(section_level, integer) \
+  ai_key(node_number, integer) \
+  ai_key(heading_number, integer) \
+  ai_key(section_number, integer) \
   \
-  ai_key(alias_of, string, 0) \
-  ai_key(infoenclose_begin, string, 0) \
-  ai_key(def_command, string, 0) \
-  ai_key(documentlanguage, string, 0) \
-  ai_key(documentscript, string, 0) \
-  ai_key(element_node, string, 0) \
-  ai_key(element_region, string, 0) \
-  ai_key(infoenclose_end, string, 0) \
-  ai_key(float_number, string, 0) \
-  ai_key(float_type, string, 0) \
-  ai_key(target_identifier, string, 0) \
-  ai_key(index_ignore_chars, string, 0) \
-  ai_key(input_encoding_name, string, 0) \
-  ai_key(macro_name, string, 0) \
-  ai_key(normalized_target, string, 0) \
-  ai_key(original_def_cmdname, string, 0) \
-  ai_key(section_heading_number, string, 0) \
-  ai_key(sortas, string, 0) \
-  ai_key(text_arg, string, 0) \
-  ai_key(translation_context, string, 0) \
+  ai_key(alias_of, string) \
+  ai_key(infoenclose_begin, string) \
+  ai_key(def_command, string) \
+  ai_key(documentlanguage, string) \
+  ai_key(documentscript, string) \
+  ai_key(element_node, string) \
+  ai_key(element_region, string) \
+  ai_key(infoenclose_end, string) \
+  ai_key(float_number, string) \
+  ai_key(float_type, string) \
+  ai_key(target_identifier, string) \
+  ai_key(index_ignore_chars, string) \
+  ai_key(input_encoding_name, string) \
+  ai_key(macro_name, string) \
+  ai_key(normalized_target, string) \
+  ai_key(original_def_cmdname, string) \
+  ai_key(section_heading_number, string) \
+  ai_key(sortas, string) \
+  ai_key(text_arg, string) \
+  ai_key(translation_context, string) \
   \
-  ai_key(manual_content, integer_list, 0) \
-  ai_key(node_content, integer_list, 0) \
+  ai_key(manual_content, integer_list) \
+  ai_key(node_content, integer_list) \
   \
-  ai_key(documentlanguagevariant, string_list, 0) \
-  ai_key(formal_args, string_list, 0) \
-  ai_key(misc_args, string_list, 0) \
+  ai_key(documentlanguagevariant, string_list) \
+  ai_key(formal_args, string_list) \
+  ai_key(misc_args, string_list) \
   \
-  ai_key(index_entry, index_entry, 0) \
-  ai_key(associated_index_entry, index_entry, 0) \
-  \
-  ai_key(added_for_definition, flag, EF_added_for_definition) \
-  ai_key(kbd_code, flag, EF_kbd_code) \
-  ai_key(is_target, flag, EF_is_target) \
-  ai_key(omit_def_name_space, flag, EF_omit_def_name_space) \
-  ai_key(not_after_command, flag, EF_not_after_command) \
-  ai_key(command_as_argument_kbd_code, flag, EF_command_as_argument_kbd_code) \
-  ai_key(paragraph_indent, flag, EF_paragraph_indent) \
-  ai_key(paragraph_noindent, flag, EF_paragraph_noindent) \
-  ai_key(node_isindex, flag, EF_node_isindex) \
+  ai_key(index_entry, index_entry) \
+  ai_key(associated_index_entry, index_entry) \
+
 
 /* Keys used in ASSOCIATED_INFO and other associated info structures. */
 enum ai_key_name {
-  #define ai_key(name, type, data) AI_key_ ## name,
+  #define ai_key(name, type) AI_key_ ## name,
    AI_KEYS_LIST
   #undef ai_key
+  #define ai_flag(name) AI_key_ ## name,
+   AI_FLAGS_LIST
+  #undef ai_flag
 };
+
+#undef ai_flag
 
 typedef struct ASSOCIATED_INFO_DATA {
     enum ai_key_name key;

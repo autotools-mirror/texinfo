@@ -461,9 +461,10 @@ txi_ext_element_index_entry (DOCUMENT *document, ELEMENT *element)
   return 0;
 }
 
-#define store_flag(flag) \
+#define ai_flag(flag) \
   if (element->flags & EF_##flag) \
     add_string (result, #flag); \
+
 
 STRING_LIST *
 txi_ext_enumerate_element_attributes (const ELEMENT *element)
@@ -471,7 +472,7 @@ txi_ext_enumerate_element_attributes (const ELEMENT *element)
   STRING_LIST *result = new_string_list ();
   if (type_data[element->type].flags & TF_text)
     {
-      store_flag (added_for_definition);
+      ai_flag (added_for_definition);
       return result;
     }
 
@@ -496,30 +497,11 @@ txi_ext_enumerate_element_attributes (const ELEMENT *element)
         }
     }
 
-  /* node */
-  store_flag(node_isindex)
-  store_flag(added_element)
-  /* node, anchor, float */
-  store_flag(is_target)
-  /* def_line for block/line for @def*x */
-  store_flag(omit_def_name_space)
-  /* @def*x */
-  store_flag(not_after_command)
-  /* @*table */
-  store_flag(command_as_argument_kbd_code)
-  /* kbd */
-  store_flag(kbd_code)
-  /* ET_paragraph */
-  store_flag(paragraph_indent)
-  /* ET_paragraph */
-  store_flag(paragraph_noindent)
-  /* ET_def_category */
-  store_flag(added_for_definition)
+  AI_FLAGS_LIST
 
   return result;
 }
-
-#undef add_flag_key
+#undef ai_flag
 
 const INDEX *
 txi_ext_index_entry_index_info (DOCUMENT *document, INDEX_ENTRY *index_entry)
