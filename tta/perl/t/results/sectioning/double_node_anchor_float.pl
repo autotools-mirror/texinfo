@@ -53,7 +53,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@float C2 l11
-  |float_number:{1}
   |float_type:{Text}
   |global_command_number:{1}
   |target_identifier:{node1}
@@ -73,7 +72,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@float C2 l14
-  |float_number:{2}
   |float_type:{Text}
   |global_command_number:{2}
   |target_identifier:{anchor1}
@@ -93,7 +91,7 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@float C2 l17
-  |float_number:{3}
+  |float_number:{1}
   |float_type:{Text}
   |global_command_number:{3}
   |is_target:{1}
@@ -202,9 +200,9 @@ $result_errors{'double_node_anchor_float'} = '* E l3|@node `node1\' previously d
 ';
 
 $result_floats{'double_node_anchor_float'} = 'Text: 3
- F1: {node1}
- F2: {anchor1}
- F3: {float1}
+ F {node1}
+ F {anchor1}
+ F1: {float1}
 ';
 
 $result_nodes_list{'double_node_anchor_float'} = '1|node1
@@ -225,17 +223,17 @@ $result_converted{'info'}->{'double_node_anchor_float'} = Encode::encode('utf-8'
 
 File: ,  Node: node1
 
+Text
+
+Text
+
 Text 1
-
-Text 2
-
-Text 3
 
 
 Tag Table:
 Node: node127
 Ref: anchor151
-Ref: float167
+Ref: float163
 
 End Tag Table
 
@@ -283,11 +281,11 @@ span:hover a.copiable-link {visibility: visible}
 <hr>
 
 <div class="float">
-<div class="type-number-float"><p><strong class="strong">Text 1</strong></p></div></div>
+<div class="type-number-float"><p><strong class="strong">Text</strong></p></div></div>
 <div class="float">
-<div class="type-number-float"><p><strong class="strong">Text 2</strong></p></div></div>
+<div class="type-number-float"><p><strong class="strong">Text</strong></p></div></div>
 <div class="float" id="float1">
-<div class="type-number-float"><p><strong class="strong">Text 3</strong></p></div></div>
+<div class="type-number-float"><p><strong class="strong">Text 1</strong></p></div></div>
 <hr>
 
 
@@ -312,13 +310,13 @@ $result_converted{'xml'}->{'double_node_anchor_float'} = '<node identifier="node
 
 <node identifier=""><nodename></nodename></node>
 
-<float type="Text" number="1" endspaces=" "><floattype> Text</floattype><floatname> node1</floatname>
+<float type="Text" endspaces=" "><floattype> Text</floattype><floatname> node1</floatname>
 </float>
 
-<float type="Text" number="2" endspaces=" "><floattype> Text</floattype><floatname> anchor1</floatname>
+<float type="Text" endspaces=" "><floattype> Text</floattype><floatname> anchor1</floatname>
 </float>
 
-<float identifier="float1" type="Text" number="3" endspaces=" "><floattype> Text</floattype><floatname> float1</floatname>
+<float identifier="float1" type="Text" number="1" endspaces=" "><floattype> Text</floattype><floatname> float1</floatname>
 </float>
 
 <node identifier=""><nodename></nodename></node>

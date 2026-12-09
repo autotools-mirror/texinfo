@@ -62,7 +62,6 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l9
-  |float_number:{1}
   |float_type:{Figure}
   |global_command_number:{1}
   |target_identifier:{chap}
@@ -172,7 +171,7 @@ $result_errors{'equivalent_nodes_defined_linked'} = '* E l9|@float `@samp{chap}\
 ';
 
 $result_floats{'equivalent_nodes_defined_linked'} = 'Figure: 1
- F1: {chap}
+ F {chap}
 ';
 
 $result_nodes_list{'equivalent_nodes_defined_linked'} = '1|Top
@@ -206,11 +205,11 @@ File: ,  Node: chap,  Up: Top
 
 A figure
 
-Figure 1
+Figure
 
 * Menu:
 
-* Figure 1: ‘chap’.                      
+* Figure: ‘chap’.                        
 
    Ref to node *note chap::.
 
@@ -271,7 +270,7 @@ td.menu-entry-destination {vertical-align: top}
 
 <div class="float">
 <p>A figure
-</p><div class="type-number-float"><p><strong class="strong">Figure 1</strong></p></div></div>
+</p><div class="type-number-float"><p><strong class="strong">Figure</strong></p></div></div>
 <dl class="listoffloats">
 </dl>
 

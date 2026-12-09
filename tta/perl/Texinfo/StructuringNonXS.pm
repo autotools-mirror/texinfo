@@ -2178,8 +2178,12 @@ sub number_floats($) {
     my $nr_in_chapter = 0;
     foreach my $float_and_section (@{$listoffloats_and_sections->{$style}}) {
       my ($float, $float_section_relations) = @$float_and_section;
+      # we do not number floats that are not targets to avoid
+      # numbering floats being duplicates with nodes/anchors/floats
       next if (!exists($float->{'extra'})
-               or !defined($float->{'extra'}->{'target_identifier'}));
+               or not exists($float->{'extra'}->{'is_target'}));
+      #next if (!exists($float->{'extra'})
+      #         or !defined($float->{'extra'}->{'target_identifier'}));
       $float_index++;
       my $number;
       if (defined($float_section_relations)) {

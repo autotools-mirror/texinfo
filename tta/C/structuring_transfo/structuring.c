@@ -2934,12 +2934,17 @@ number_floats (DOCUMENT *document)
           FLOAT_INFORMATION *float_info
             = &listoffloats->float_list.list[j];
           ELEMENT *float_elt = float_info->float_element;
-          const char *normalized
-            = lookup_extra_string (float_elt, AI_key_target_identifier);
           const SECTION_RELATIONS *up_relations;
 
-          if (!normalized)
+          /* we do not number floats that are not targets to avoid
+             numbering floats being duplicates with nodes/anchors/floats */
+          if (!(float_elt->flags & EF_is_target))
             continue;
+          /*
+          const char *normalized
+            = lookup_extra_string (float_elt, AI_key_target_identifier);
+          if (!normalized)
+           */
 
           text_reset (&number);
           float_index++;
