@@ -13,7 +13,6 @@ $result_tree_text{'inlineifset_false_not_closed'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@inlineifset C2 l1
-   |format:{aaa}
     *brace_arg C1
      {normal_text:aaa}
     *elided_brace_command_arg C1

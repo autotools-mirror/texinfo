@@ -28,7 +28,6 @@ $result_tree_text{'macro_call_in_ignored_inlinefmtifelse'} = '*document_root C1
    {normal_text:Toto }
    *normal_command@inlinefmtifelse C2 l5
    |expand_index:{2}
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1

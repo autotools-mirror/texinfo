@@ -14,7 +14,6 @@ $result_tree_text{'inlineifset_empty_second_arg'} = '*document_root C1
   *paragraph C3
    {normal_text:Toto }
    *normal_command@inlineifset C2 l1
-   |format:{flag}
     *brace_arg C1
      {normal_text:flag}
     *elided_brace_command_arg C1
@@ -24,7 +23,6 @@ $result_tree_text{'inlineifset_empty_second_arg'} = '*document_root C1
   *paragraph C3
    {normal_text:Again with space }
    *normal_command@inlineifset C2 l3
-   |format:{flag}
     *brace_arg C1
      {normal_text:flag}
     *elided_brace_command_arg C1

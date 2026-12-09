@@ -14,7 +14,6 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   *paragraph C2
    *normal_command@inlineifclear C2 l1
    |expand_index:{1}
-   |format:{aaa}
     *brace_arg C1
      {normal_text:aaa}
     *brace_arg C2
@@ -24,7 +23,6 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifset C2 l3
-   |format:{aaa}
     *brace_arg C1
      {normal_text:aaa}
     *elided_brace_command_arg C1
@@ -40,7 +38,6 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifclear C2 l7
-   |format:{aaa}
     *brace_arg C1
      {normal_text:aaa}
     *elided_brace_command_arg C1
@@ -50,7 +47,6 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   *paragraph C2
    *normal_command@inlineifset C2 l9
    |expand_index:{1}
-   |format:{aaa}
     *brace_arg C1
      {normal_text:aaa}
     *brace_arg C2

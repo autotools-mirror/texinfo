@@ -15,7 +15,6 @@ $result_tree_text{'inlineraw_with_empty_line'} = '*document_root C1
    {normal_text:A }
    *normal_command@inlineraw C2 l1
    |expand_index:{1}
-   |format:{plaintext}
     *brace_arg C1
      {normal_text:plaintext}
     *brace_arg C5
@@ -28,7 +27,6 @@ $result_tree_text{'inlineraw_with_empty_line'} = '*document_root C1
    {normal_text: a.  Now html\\n}
    *normal_command@inlineraw C2 l4
    |expand_index:{1}
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *brace_arg C6

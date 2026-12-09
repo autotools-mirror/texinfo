@@ -630,28 +630,6 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
       || element->type == ET_arguments_line)
     return;
 
-  if (data_cmd
-      && command_data[data_cmd].flags & CF_brace
-      && command_data[data_cmd].data == BRACE_inline
-      && data_cmd != CM_inlinefmtifelse)
-    {
-      if (command_data[data_cmd].other_flags & CF_inline_format)
-        {
-          char *format = lookup_extra_string (element, AI_key_format);
-          if (!format
-              || !format_expanded_p (text_options->expanded_formats, format))
-            return;
-        }
-      else
-        {
-          int status;
-          int expand_index = lookup_extra_integer (element, AI_key_expand_index,
-                                                 &status);
-          if (!expand_index)
-            return;
-        }
-    }
-
   if (data_cmd)
     {
       if (nobrace_symbol_text[data_cmd])
@@ -810,25 +788,51 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
             }
           else if (command_data[data_cmd].data == BRACE_inline)
             {
-              size_t arg_index = 1;
-              if (data_cmd == CM_inlineraw)
-                text_options->raw_state++;
-
-              if (data_cmd == CM_inlinefmtifelse)
+              unsigned int arg_index = 0;
+              if (command_data[data_cmd].other_flags & CF_inline_format)
                 {
-                  char *format = lookup_extra_string (element, AI_key_format);
-                  if (!format
-                      || !format_expanded_p (text_options->expanded_formats,
-                                             format))
+                  const char *format = 0;
+                  size_t j;
+                  if (args->list[0])
+                    {
+                      for (j = 0; j < args->list[0]->e.c->contents.number; j++)
+                        {
+                          const ELEMENT *content
+                            = args->list[0]->e.c->contents.list[j];
+                          if (content->type != ET_spaces_before_argument
+                              && type_data[content->type].flags & TF_text)
+                            {
+                              format = content->e.text->text;
+                              break;
+                            }
+                        }
+                    }
+                  if (format
+         && format_expanded_p (text_options->expanded_formats, format))
+                    arg_index = 1;
+                  else if (data_cmd == CM_inlinefmtifelse)
                     arg_index = 2;
                 }
+              else
+                {
+                  int status;
+                  int expand_index = lookup_extra_integer (element,
+                                        AI_key_expand_index, &status);
+                  if (expand_index)
+                    arg_index = 1;
+                }
 
-              if (args->number > arg_index && args->list[arg_index])
-                convert_to_text_internal (args->list[arg_index],
-                                          text_options, result);
+              if (arg_index > 0 && args->number > arg_index
+                  && args->list[arg_index])
+                {
+                  if (data_cmd == CM_inlineraw)
+                    text_options->raw_state++;
+                  convert_to_text_internal (args->list[arg_index],
+                                            text_options, result);
 
-              if (data_cmd == CM_inlineraw)
-                text_options->raw_state--;
+                  if (data_cmd == CM_inlineraw)
+                    text_options->raw_state--;
+                }
             }
           else if (data_cmd == CM_U)
             {

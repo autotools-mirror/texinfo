@@ -572,22 +572,6 @@ sub _convert($$) {
                  or (exists($ignored_format_raw_commands{$cmdname})
                      and !(defined($options->{'expanded_formats'})
                            and $options->{'expanded_formats'}->{$cmdname}))
-                 or (exists($Texinfo::Commands::brace_commands{$cmdname})
-                     and $Texinfo::Commands::brace_commands{
-                                             $cmdname} eq 'inline'
-                     and $cmdname ne 'inlinefmtifelse'
-                     and ((exists(
-                           $Texinfo::Commands::inline_format_commands{$cmdname})
-                           and (!exists($element->{'extra'})
-                                or !exists($element->{'extra'}->{'format'})
-                                or !exists($options->{'expanded_formats'})
-                                or !$options->{'expanded_formats'}
-                                           ->{$element->{'extra'}->{'format'}}))
-                         or (!exists(
-                          $Texinfo::Commands::inline_format_commands{$cmdname})
-                             and (!exists($element->{'extra'})
-                                  or !defined($element->{'extra'}
-                                                         ->{'expand_index'})))))
              # here ignore most of the line commands
                  or ($element->{'type'} eq 'index_entry_command')
                  or (exists($line_commands{$data_cmdname})
@@ -683,23 +667,37 @@ sub _convert($$) {
           }
         }
       } elsif ($Texinfo::Commands::brace_commands{$data_cmdname} eq 'inline') {
-        if ($cmdname eq 'inlineraw') {
-          $options->{'_raw_state'}++;
+        my $arg_index = 0;
+        if (exists($Texinfo::Commands::inline_format_commands{$data_cmdname})) {
+          my $format;
+          if (defined($args->[0])) {
+            foreach my $content (@{$args->[0]->{'contents'}}) {
+              if ($content->{'type'} ne 'spaces_before_argument'
+                  and exists($content->{'text'})) {
+                $format = $content->{'text'};
+                last;
+              }
+            }
+          }
+          if (defined($format)
+              and $options->{'expanded_formats'}->{$format}) {
+            $arg_index = 1;
+          } elsif ($cmdname eq 'inlinefmtifelse') {
+            $arg_index = 2;
+          }
+        } elsif (exists($element->{'extra'})
+                 and $element->{'extra'}->{'expand_index'}) {
+          $arg_index = 1;
         }
-        my $arg_index = 1;
-        if ($cmdname eq 'inlinefmtifelse'
-            and (!exists($element->{'extra'})
-                 or !exists($element->{'extra'}->{'format'})
-                 or !exists($options->{'expanded_formats'})
-                 or !$options->{'expanded_formats'}
-                                   ->{$element->{'extra'}->{'format'}})) {
-          $arg_index = 2;
-        }
-        if (scalar(@$args) > $arg_index and defined($args->[$arg_index])) {
+        if ($arg_index != 0 and scalar(@$args) > $arg_index
+            and defined($args->[$arg_index])) {
+          if ($cmdname eq 'inlineraw') {
+            $options->{'_raw_state'}++;
+          }
           $result = _convert($options, $args->[$arg_index]);
-        }
-        if ($cmdname eq 'inlineraw') {
-          $options->{'_raw_state'}--;
+          if ($cmdname eq 'inlineraw') {
+            $options->{'_raw_state'}--;
+          }
         }
       } elsif ($data_cmdname eq 'U') {
         if (defined($args->[0])) {

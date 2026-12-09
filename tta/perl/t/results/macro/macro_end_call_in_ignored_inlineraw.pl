@@ -31,7 +31,6 @@ $result_tree_text{'macro_end_call_in_ignored_inlineraw'} = '*document_root C1
     >*macro_call@startraw C1
      >*brace_arg
    *normal_command@inlineraw C2 l5:@startraw
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1

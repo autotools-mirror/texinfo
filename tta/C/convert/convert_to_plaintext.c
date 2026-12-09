@@ -4214,31 +4214,6 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
     {
       if (self_plaintext->commands_data[cmd].flags & PF_ignored)
         return;
-
-      const COMMAND *cmd_data = &command_data[cmd];
-
-      if (cmd_data->flags & CF_brace
-          && cmd_data->data == BRACE_inline
-          && cmd != CM_inlinefmtifelse)
-        {
-          if (command_other_flags (element) & CF_inline_format)
-            {
-              const char *format
-                = lookup_extra_string (element, AI_key_format);
-              if (!format
-                  || !format_expanded_p (self->expanded_formats, format))
-                return;
-            }
-          else
-            {
-              int status;
-              int expand_index
-               = lookup_extra_integer (element, AI_key_expand_index, &status);
-
-              if (!expand_index)
-                return;
-            }
-        }
     }
 
   index_entry_info
@@ -4946,17 +4921,42 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
             }
           else if (cmd_data->data == BRACE_inline)
             {
-              unsigned int arg_index = 1;
-              if (cmd == CM_inlinefmtifelse)
+              unsigned int arg_index = 0;
+              if (cmd_data->other_flags & CF_inline_format)
                 {
-                  const char *format
-                    = lookup_extra_string (element, AI_key_format);
-                  if (!format
-                      || !format_expanded_p (self->expanded_formats, format))
+                  const char *format = 0;
+                  if (args->number > 0 && args->list[0])
+                    {
+                      size_t j;
+                      for (j = 0; j < args->list[0]->e.c->contents.number; j++)
+                        {
+                          const ELEMENT *content
+                            = args->list[0]->e.c->contents.list[j];
+                          if (content->type != ET_spaces_before_argument
+                              && type_data[content->type].flags & TF_text)
+                            {
+                              format = content->e.text->text;
+                              break;
+                            }
+                        }
+                    }
+                  if (format
+                 && format_expanded_p (self->expanded_formats, format))
+                    arg_index = 1;
+                  else if (cmd == CM_inlinefmtifelse)
                     arg_index = 2;
                 }
+              else
+                {
+                  int status;
+                  int expand_index = lookup_extra_integer (element,
+                                        AI_key_expand_index, &status);
+                  if (expand_index)
+                    arg_index = 1;
+                }
 
-              if (args->number > arg_index && args->list[arg_index]
+              if (arg_index > 0 && args->number > arg_index
+                  && args->list[arg_index]
                   && args->list[arg_index]->e.c->contents.number > 0)
                 {
                   if (cmd == CM_inlineraw)

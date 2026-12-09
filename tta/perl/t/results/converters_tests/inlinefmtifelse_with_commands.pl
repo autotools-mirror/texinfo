@@ -14,7 +14,6 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l1
    |expand_index:{2}
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1
@@ -29,7 +28,6 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l3
    |expand_index:{2}
-   |format:{plaintext}
     *brace_arg C1
      {normal_text:plaintext}
     *elided_brace_command_arg C1
@@ -44,7 +42,6 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l5
    |expand_index:{2}
-   |format:{xml}
     *brace_arg C1
      {normal_text:xml}
     *elided_brace_command_arg C1
@@ -60,7 +57,6 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l7
    |expand_index:{2}
-   |format:{docbook}
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:docbook}
@@ -79,7 +75,6 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l9
    |expand_index:{2}
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1
@@ -94,7 +89,6 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l11
    |expand_index:{2}
-   |format:{latex}
     *brace_arg C1
      {normal_text:latex}
     *elided_brace_command_arg C1
@@ -178,7 +172,7 @@ $result_converted{'xml'}->{'inlinefmtifelse_with_commands'} = '<para><inlinefmti
 </para>
 <para><inlinefmtifelse><inlinefmtifelseformat>plaintext</inlinefmtifelseformat><inlinefmtifelsecontentif>if @emph{plaintext}</inlinefmtifelsecontentif><inlinefmtifelsecontentelse>else <emph>plaintext</emph></inlinefmtifelsecontentelse></inlinefmtifelse>.
 </para>
-<para>if xml @env{second} arg.
+<para><inlinefmtifelse><inlinefmtifelseformat>xml</inlinefmtifelseformat><inlinefmtifelsecontentif>if xml @env{second} arg</inlinefmtifelsecontentif><inlinefmtifelsecontentelse> xml <env>else</env></inlinefmtifelsecontentelse></inlinefmtifelse>.
 </para>
 <para><inlinefmtifelse><inlinefmtifelseformat> docbook </inlinefmtifelseformat><inlinefmtifelsecontentif> if docbook @string{spaces} </inlinefmtifelsecontentif><inlinefmtifelsecontentelse> else <strong>docbook spaces</strong> </inlinefmtifelsecontentelse></inlinefmtifelse>.
 </para>

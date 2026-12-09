@@ -1729,32 +1729,41 @@ sub _convert($$;$) {
         }
         return '';
       } elsif ($brace_commands{$cmdname} eq 'inline') {
-        my $expand = 0;
+        my $arg_index = 0;
         if (exists($Texinfo::Commands::inline_format_commands{$cmdname})) {
-          if ($cmdname eq 'inlinefmtifelse'
-              or (exists($element->{'extra'})
-                  and exists($element->{'extra'}->{'format'})
-                  and $self->{'expanded_formats'}->{$element->{'extra'}->{'format'}})) {
-            $expand = 1;
+          my $format;
+          if (defined($args->[0])) {
+            foreach my $content (@{$args->[0]->{'contents'}}) {
+              if ($content->{'type'} ne 'spaces_before_argument'
+                  and exists($content->{'text'})) {
+                $format = $content->{'text'};
+                last;
+              }
+            }
           }
-        } elsif (defined($element->{'extra'}->{'expand_index'})) {
-          $expand = 1;
+          if (defined($format)
+              and $self->{'expanded_formats'}->{$format}) {
+            $arg_index = 1;
+          } elsif ($cmdname eq 'inlinefmtifelse') {
+            $arg_index = 2;
+          }
+        } elsif (exists($element->{'extra'})
+                 and $element->{'extra'}->{'expand_index'}) {
+          $arg_index = 1;
         }
-        return '' if (! $expand);
-        my $arg_index = 1;
-        if ($cmdname eq 'inlineraw') {
-          _new_document_context($self);
-          $self->{'document_context'}->[-1]->{'raw'} = 1;
-        } elsif ($cmdname eq 'inlinefmtifelse'
-                 and ! $self->{'expanded_formats'}->{$element->{'extra'}->{'format'}}) {
-          $arg_index = 2;
-        }
-        if (scalar(@$args) > $arg_index and defined($args->[$arg_index])
+        if ($arg_index > 0 and scalar(@$args) > $arg_index
+            and defined($args->[$arg_index])
             and exists($args->[$arg_index]->{'contents'})) {
+          if ($cmdname eq 'inlineraw') {
+            _new_document_context($self);
+            $self->{'document_context'}->[-1]->{'raw'} = 1;
+          }
+
           $result .= _convert($self, $args->[$arg_index]);
-        }
-        if ($cmdname eq 'inlineraw') {
-          pop @{$self->{'document_context'}};
+
+          if ($cmdname eq 'inlineraw') {
+            pop @{$self->{'document_context'}};
+          }
         }
         #warn "  returning braced cmd result $result\n";
         return $result;

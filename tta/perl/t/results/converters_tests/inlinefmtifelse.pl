@@ -14,7 +14,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
   *paragraph C4
    *normal_command@inlinefmtifelse C3 l1
    |expand_index:{2}
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1
@@ -24,7 +23,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
    {normal_text:.\\n}
    *normal_command@inlinefmtifelse C3 l2
    |expand_index:{2}
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1
@@ -36,7 +34,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
   *paragraph C4
    *normal_command@inlinefmtifelse C2 l4
    |expand_index:{2}
-   |format:{plaintext}
     *brace_arg C1
      {normal_text:plaintext}
     *elided_brace_command_arg C1
@@ -44,7 +41,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
    {normal_text:.\\n}
    *normal_command@inlinefmtifelse C3 l5
    |expand_index:{2}
-   |format:{plaintext}
     *brace_arg C1
      {normal_text:plaintext}
     *elided_brace_command_arg C1
@@ -56,7 +52,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l7
    |expand_index:{2}
-   |format:{xml}
     *brace_arg C1
      {normal_text:xml}
     *elided_brace_command_arg C1
@@ -67,7 +62,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l9
    |expand_index:{2}
-   |format:{docbook}
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:docbook}
@@ -82,7 +76,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l11
    |expand_index:{2}
-   |format:{tex}
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:tex}
@@ -97,7 +90,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l13
    |expand_index:{2}
-   |format:{docbook}
     *brace_arg C1
      {normal_text:docbook}
     *elided_brace_command_arg C1
@@ -109,7 +101,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l15
    |expand_index:{2}
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1
@@ -121,7 +112,6 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l17
    |expand_index:{2}
-   |format:{latex}
     *brace_arg C1
      {normal_text:latex}
     *elided_brace_command_arg C1
@@ -226,7 +216,7 @@ $result_converted{'xml'}->{'inlinefmtifelse'} = '<para><inlinefmtifelse><inlinef
 <para><inlinefmtifelse><inlinefmtifelseformat>plaintext</inlinefmtifelseformat><inlinefmtifelsecontentif>if plaintext no second arg</inlinefmtifelsecontentif></inlinefmtifelse>.
 <inlinefmtifelse><inlinefmtifelseformat>plaintext</inlinefmtifelseformat><inlinefmtifelsecontentif>if plaintext</inlinefmtifelsecontentif><inlinefmtifelsecontentelse>else plaintext</inlinefmtifelsecontentelse></inlinefmtifelse>.
 </para>
-<para>if xml empty second arg.
+<para><inlinefmtifelse><inlinefmtifelseformat>xml</inlinefmtifelseformat><inlinefmtifelsecontentif>if xml empty second arg</inlinefmtifelsecontentif><inlinefmtifelsecontentelse></inlinefmtifelsecontentelse></inlinefmtifelse>.
 </para>
 <para><inlinefmtifelse><inlinefmtifelseformat> docbook </inlinefmtifelseformat><inlinefmtifelsecontentif> if docbook spaces </inlinefmtifelsecontentif><inlinefmtifelsecontentelse> else docbook spaces </inlinefmtifelsecontentelse></inlinefmtifelse>.
 </para>

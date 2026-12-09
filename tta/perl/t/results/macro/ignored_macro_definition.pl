@@ -27,7 +27,6 @@ $result_tree_text{'ignored_macro_definition'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmt C2 l6
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1

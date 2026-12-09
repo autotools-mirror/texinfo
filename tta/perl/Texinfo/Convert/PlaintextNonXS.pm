@@ -2970,23 +2970,6 @@ sub _convert($$) {
   if (defined($cmdname)) {
     return if (exists($self->{'ignored_commands'}->{$cmdname}));
 
-    if (exists($brace_commands{$cmdname})
-        and $brace_commands{$cmdname} eq 'inline'
-        and $cmdname ne 'inlinefmtifelse') {
-      if (exists($inline_format_commands{$cmdname})) {
-        if (!exists($element->{'extra'})
-             or !exists($element->{'extra'}->{'format'})
-             or !$self->{'expanded_formats'}
-                         ->{$element->{'extra'}->{'format'}}) {
-          return;
-        }
-      } else {
-        if (!exists($element->{'extra'})
-             or !defined($element->{'extra'}->{'expand_index'})) {
-          return;
-        }
-      }
-    }
   }
 
   if (exists($element->{'extra'})
@@ -3390,14 +3373,30 @@ sub _convert($$) {
           }
         }
       } elsif ($brace_commands{$cmdname} eq 'inline') {
-        my $arg_index = 1;
-        if ($cmdname eq 'inlinefmtifelse'
-            and (!exists($element->{'extra'}->{'format'})
-                 or !$self->{'expanded_formats'}
-                                  ->{$element->{'extra'}->{'format'}})) {
-          $arg_index = 2;
+        my $arg_index = 0;
+        if (exists($inline_format_commands{$cmdname})) {
+          my $format;
+          if (defined($args->[0])) {
+            foreach my $content (@{$args->[0]->{'contents'}}) {
+              if ($content->{'type'} ne 'spaces_before_argument'
+                  and exists($content->{'text'})) {
+                $format = $content->{'text'};
+                last;
+              }
+            }
+          }
+          if (defined($format)
+              and $self->{'expanded_formats'}->{$format}) {
+            $arg_index = 1;
+          } elsif ($cmdname eq 'inlinefmtifelse') {
+            $arg_index = 2;
+          }
+        } elsif (exists($element->{'extra'})
+                 and $element->{'extra'}->{'expand_index'}) {
+          $arg_index = 1;
         }
-        if (scalar(@$args) > $arg_index
+
+        if ($arg_index > 0 and scalar(@$args) > $arg_index
             and defined($args->[$arg_index])
             and exists($args->[$arg_index]->{'contents'})) {
           my $arg = $args->[$arg_index];

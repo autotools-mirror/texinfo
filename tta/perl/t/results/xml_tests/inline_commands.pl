@@ -14,7 +14,6 @@ $result_tree_text{'inline_commands'} = '*document_root C1
   *paragraph C4
    *normal_command@inlineraw C2 l1
    |expand_index:{1}
-   |format:{xml}
     *brace_arg C1
      {normal_text:xml}
     *brace_arg C2
@@ -22,7 +21,6 @@ $result_tree_text{'inline_commands'} = '*document_root C1
      {normal_text:<sc>xml inlineraw</sc>}
    {normal_text:\\n}
    *normal_command@inlineraw C2 l2
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1
@@ -32,7 +30,6 @@ $result_tree_text{'inline_commands'} = '*document_root C1
   *paragraph C4
    *normal_command@inlinefmt C2 l4
    |expand_index:{1}
-   |format:{xml}
     *brace_arg C1
      {normal_text:xml}
     *brace_arg C3
@@ -43,7 +40,6 @@ $result_tree_text{'inline_commands'} = '*document_root C1
      {normal_text:, xml}
    {normal_text:\\n}
    *normal_command@inlinefmt C2 l5
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1
@@ -53,7 +49,6 @@ $result_tree_text{'inline_commands'} = '*document_root C1
   *paragraph C4
    *normal_command@inlinefmtifelse C3 l7
    |expand_index:{1}
-   |format:{xml}
     *brace_arg C1
      {normal_text:xml}
     *brace_arg C3
@@ -67,7 +62,6 @@ $result_tree_text{'inline_commands'} = '*document_root C1
    {normal_text:\\n}
    *normal_command@inlinefmtifelse C3 l8
    |expand_index:{2}
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1
@@ -111,13 +105,13 @@ $result_sectioning_root{'inline_commands'} = '';
 $result_headings_list{'inline_commands'} = '';
 
 
-$result_converted{'xml'}->{'inline_commands'} = '<para> <sc>xml inlineraw</sc>
+$result_converted{'xml'}->{'inline_commands'} = '<para><inlineraw><inlinerawformat>xml</inlinerawformat><inlinerawcontent> &lt;sc&gt;xml inlineraw&lt;/sc&gt;</inlinerawcontent></inlineraw>
 <inlineraw><inlinerawformat>html</inlinerawformat><inlinerawcontent> &lt;code&gt;html&lt;/code&gt;</inlinerawcontent></inlineraw>
 </para>
-<para> <env>inlinefmt</env>, xml
+<para><inlinefmt><inlinefmtformat>xml</inlinefmtformat><inlinefmtcontent> <env>inlinefmt</env>, xml</inlinefmtcontent></inlinefmt>
 <inlinefmt><inlinefmtformat>html</inlinefmtformat><inlinefmtcontent> @env{inlinefmt}, html</inlinefmtcontent></inlinefmt>
 </para>
-<para> xml <code>inlinefmtifelse</code>
+<para><inlinefmtifelse><inlinefmtifelseformat>xml</inlinefmtifelseformat><inlinefmtifelsecontentif> xml <code>inlinefmtifelse</code></inlinefmtifelsecontentif><inlinefmtifelsecontentelse> else xml</inlinefmtifelsecontentelse></inlinefmtifelse>
 <inlinefmtifelse><inlinefmtifelseformat>html</inlinefmtifelseformat><inlinefmtifelsecontentif> html @var{inlinefmtifelse}</inlinefmtifelsecontentif><inlinefmtifelsecontentelse> else html</inlinefmtifelsecontentelse></inlinefmtifelse>
 </para>';
 

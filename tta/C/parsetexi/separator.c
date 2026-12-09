@@ -593,8 +593,9 @@ handle_comma (ELEMENT *current, const char **line_inout)
   if (parsed_command_data(command_element->e.c->cmd).data == BRACE_inline)
     {
       int expandp = 0;
-      const char *format = lookup_extra_string (command_element, AI_key_format);
-      if (!format)
+      /* this means that the comma is right after the first argument */
+      if (counter_value (&count_remaining_args, command_element) + 1
+           == parsed_command_data(command_element->e.c->cmd).args_number - 1)
         {/* get the first argument, which is also current that was before the comma
             and put it in extra format */
           const char *inline_type = 0;
@@ -649,8 +650,6 @@ handle_comma (ELEMENT *current, const char **line_inout)
                 }
               else
                 expandp = 0;
-
-              add_extra_string_dup (command_element, AI_key_format, inline_type);
             }
 
           /* Skip first argument for a false @inlinefmtifelse */

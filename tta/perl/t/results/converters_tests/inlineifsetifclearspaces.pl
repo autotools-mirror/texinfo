@@ -14,7 +14,6 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
   *paragraph C2
    *normal_command@inlineifclear C3 l1
    |expand_index:{1}
-   |format:{aaa}
     {spaces_after_cmd_before_arg:\\n}
     *brace_arg C3
      {spaces_before_argument: }
@@ -27,7 +26,6 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifset C3 l4
-   |format:{aaa}
     {spaces_after_cmd_before_arg:\\n}
     *brace_arg C3
      {spaces_before_argument: }
@@ -46,7 +44,6 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifclear C3 l9
-   |format:{aaa}
     {spaces_after_cmd_before_arg: }
     *brace_arg C3
      {spaces_before_argument: }
@@ -59,7 +56,6 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
   *paragraph C2
    *normal_command@inlineifset C3 l11
    |expand_index:{1}
-   |format:{aaa}
     {spaces_after_cmd_before_arg: }
     *brace_arg C3
      {spaces_before_argument: }

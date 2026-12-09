@@ -20,7 +20,6 @@ $result_tree_text{'ignored_value_definition'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmt C2 l3
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1

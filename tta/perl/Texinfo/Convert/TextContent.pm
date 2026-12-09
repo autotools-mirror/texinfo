@@ -148,11 +148,6 @@ sub _convert($$) {
                  or (exists($ignored_block_commands{$element->{'cmdname'}})
                      and !(exists($self->{'expanded_formats'})
                            and $self->{'expanded_formats'}->{$element->{'cmdname'}}))
-                 or (exists(
-             $Texinfo::Commands::inline_format_commands{$element->{'cmdname'}})
-                     and (!exists($element->{'extra'}->{'format'})
-                          or !$self->{'expanded_formats'}
-                                        ->{$element->{'extra'}->{'format'}}))
                  or ($element->{'cmdname'} eq 'menu'
                      and $self->get_conf('FORMAT_MENU') eq 'nomenu')
              # here ignore most of the line commands
@@ -194,11 +189,41 @@ sub _convert($$) {
     my $contents_nr = scalar(@{$element->{'contents'}});
 
     my $start = 0;
-    if (exists($element->{'cmdname'})
-        and exists(
-          $Texinfo::Commands::inline_format_commands{$element->{'cmdname'}})) {
-      # TODO there is no test for that code
-      $start = 1;
+    $start++ if ($element->{'contents'}->[0]->{'type'}
+                     eq 'ignorable_spaces_after_command');
+    if ($start < $contents_nr and exists($element->{'cmdname'})
+        and exists($Texinfo::Commands::brace_commands{$element->{'cmdname'}})
+        and $Texinfo::Commands::brace_commands{$element->{'cmdname'}} eq 'inline') {
+      # TODO there are no tests for that code
+      if (exists($Texinfo::Commands::inline_format_commands{$element->{'cmdname'}})) {
+        # past first argument
+        $start++;
+        my $format;
+        my $format_arg = $element->{'contents'}->[$start];
+        if (exists($format_arg->{'contents'})) {
+          foreach my $content (@{$format_arg->{'contents'}}) {
+            if ($content->{'type'} ne 'spaces_before_argument'
+                and exists($content->{'text'})) {
+              $format = $content->{'text'};
+              last;
+            }
+          }
+        }
+        if (defined($format)
+            and $self->{'expanded_formats'}->{$format}) {
+          if ($element->{'cmdname'} eq 'inlinefmtifelse'
+              and $contents_nr > $start+1) {
+            # expand only the second arg
+            $contents_nr = $start+1;
+          }
+        } else {# should be correct both for inlinefmtifelse (third arg)
+                # and other commands (past contents_nr => ignored)
+          $start++;
+        }
+      } elsif (!exists($element->{'extra'})
+               or ! $element->{'extra'}->{'expand_index'}) {
+        $start++;
+      }
     }
     for (my $i = $start; $i < $contents_nr; $i++) {
       my $content = $element->{'contents'}->[$i];

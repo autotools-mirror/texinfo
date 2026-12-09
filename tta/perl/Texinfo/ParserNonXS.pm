@@ -7026,7 +7026,9 @@ sub _handle_comma($$$$) {
       and $brace_commands{$command_element->{'cmdname'}} eq 'inline') {
     my $expandp = 0;
     $command_element->{'extra'} = {} if (!exists($command_element->{'extra'}));
-    if (! exists($command_element->{'extra'}->{'format'})) {
+    # this means that the comma is right after the first argument
+    if ($command_element->{'remaining_args'} + 1
+          == $commands_args_number{$command_element->{'cmdname'}} - 1) {
       my $inline_type;
       # get the first argument, which is also $current, which was before the comma
       # and put it in extra format
@@ -7063,9 +7065,6 @@ sub _handle_comma($$$$) {
         } else {
           $expandp = 0;
         }
-      }
-      if (defined($inline_type)) {
-        $command_element->{'extra'}->{'format'} = $inline_type;
       }
 
       # Skip first argument for a false @inlinefmtifelse

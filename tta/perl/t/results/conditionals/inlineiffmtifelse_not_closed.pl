@@ -14,7 +14,6 @@ $result_tree_text{'inlineiffmtifelse_not_closed'} = '*document_root C1
   *paragraph C1
    *normal_command@inlinefmtifelse C2 l1
    |expand_index:{2}
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1

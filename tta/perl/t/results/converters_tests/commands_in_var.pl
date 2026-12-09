@@ -91,7 +91,6 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
      {normal_text: }
      *normal_command@inlinefmtifelse C3 l8
      |expand_index:{2}
-     |format:{latex}
       *brace_arg C1
        {normal_text:latex}
       *elided_brace_command_arg C1

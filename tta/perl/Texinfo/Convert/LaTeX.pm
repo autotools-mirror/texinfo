@@ -3161,21 +3161,9 @@ sub _convert($$) {
 
   if (exists($self->{'ignored_types'}->{$type})
        or (defined($cmdname)
-            and (exists($self->{'ignored_commands'}->{$cmdname})
-                 or (exists($Texinfo::Commands::brace_commands{$cmdname})
-                     and $Texinfo::Commands::brace_commands{$cmdname} eq 'inline'
-                     and $cmdname ne 'inlinefmtifelse'
-                     and ((exists($inline_format_commands{$cmdname})
-                          and (!exists($element->{'extra'})
-                               or !exists($element->{'extra'}->{'format'})
-                               or !$self->{'expanded_formats'}
-                                      ->{$element->{'extra'}->{'format'}}))
-                         or (!exists($inline_format_commands{$cmdname})
-                             and (!exists($element->{'extra'})
-                     or !defined($element->{'extra'}->{'expand_index'})))))))) {
+            and exists($self->{'ignored_commands'}->{$cmdname}))) {
     return $result;
   }
-
   if ($self->{'formatting_context'}->[-1]->{'in_skipped_node_top'}) {
     my $node_element;
     if (defined($cmdname) and $cmdname eq 'node') {
@@ -4013,15 +4001,31 @@ sub _convert($$) {
           }
         }
       } elsif ($Texinfo::Commands::brace_commands{$cmdname} eq 'inline') {
-        my $arg_index = 1;
-        if ($cmdname eq 'inlinefmtifelse'
-            and (!$element->{'extra'}->{'format'}
-                 or !$self->{'expanded_formats'}
-                                        ->{$element->{'extra'}->{'format'}})) {
-          $arg_index = 2;
+        my $arg_index = 0;
+        if (exists($inline_format_commands{$cmdname})) {
+          my $format;
+          if (defined($args->[0])) {
+            foreach my $content (@{$args->[0]->{'contents'}}) {
+              if ($content->{'type'} ne 'spaces_before_argument'
+                  and exists($content->{'text'})) {
+                $format = $content->{'text'};
+                last;
+              }
+            }
+          }
+          if (defined($format)
+              and $self->{'expanded_formats'}->{$format}) {
+            $arg_index = 1;
+          } elsif ($cmdname eq 'inlinefmtifelse') {
+            $arg_index = 2;
+          }
+        } elsif (exists($element->{'extra'})
+                 and $element->{'extra'}->{'expand_index'}) {
+          $arg_index = 1;
         }
-        if (scalar(@$args) > $arg_index and defined($args->[$arg_index])
-           and exists($args->[$arg_index]->{'contents'})) {
+        if ($arg_index != 0 and scalar(@$args) > $arg_index
+            and defined($args->[$arg_index])
+            and exists($args->[$arg_index]->{'contents'})) {
           if ($cmdname eq 'inlineraw') {
             push @{$self->{'formatting_context'}->[-1]->{'text_context'}},
                  'ctx_raw';

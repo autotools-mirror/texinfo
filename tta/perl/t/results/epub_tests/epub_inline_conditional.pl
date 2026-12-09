@@ -54,7 +54,6 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
    {normal_text:Text }
    *normal_command@inlinefmt C2 l8
    |expand_index:{1}
-   |format:{epub}
     *brace_arg C1
      {normal_text:epub}
     *brace_arg C2
@@ -64,7 +63,6 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
    {normal_text:Format }
    *normal_command@inlineraw C2 l9
    |expand_index:{1}
-   |format:{epub}
     *brace_arg C1
      {normal_text:epub}
     *brace_arg C2

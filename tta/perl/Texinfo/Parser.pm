@@ -1087,7 +1087,7 @@ formatted as plain text.
 
 =item C<@inlineifset>
 
-The first argument is in I<format>.  If an argument has been determined
+If an argument has been determined
 as being expanded by the Parser, the index of this argument is in
 I<expand_index>.  Index numbering begins at 0, but the first argument is
 always the format or flag name, so, if set, it should be 1 or 2 for

@@ -16,7 +16,6 @@ $result_tree_text{'inline'} = '*document_root C1
   *paragraph C12
    *normal_command@inlinefmt C2 l2
    |expand_index:{1}
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2
@@ -25,7 +24,6 @@ $result_tree_text{'inline'} = '*document_root C1
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l3
    |expand_index:{1}
-   |format:{plaintext}
     *brace_arg C1
      {normal_text:plaintext}
     *brace_arg C2
@@ -33,7 +31,6 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:plaintext ``}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l4
-   |format:{xml}
     *brace_arg C1
      {normal_text:xml}
     *elided_brace_command_arg C1
@@ -41,7 +38,6 @@ $result_tree_text{'inline'} = '*document_root C1
    {normal_text:,\\n}
    *normal_command@inlinefmt C2 l5
    |expand_index:{1}
-   |format:{docbook}
     *brace_arg C1
      {normal_text:docbook}
     *brace_arg C2
@@ -49,7 +45,6 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:<emphasis>docbook</emphasis> ``}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l6
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1
@@ -57,7 +52,6 @@ $result_tree_text{'inline'} = '*document_root C1
    {normal_text:\\n}
    *normal_command@inlinefmt C2 l7
    |expand_index:{1}
-   |format:{latex}
     *brace_arg C1
      {normal_text:latex}
     *brace_arg C3
@@ -82,7 +76,6 @@ $result_tree_text{'inline'} = '*document_root C1
   *paragraph C12
    *normal_command@inlineraw C2 l10
    |expand_index:{1}
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2
@@ -91,7 +84,6 @@ $result_tree_text{'inline'} = '*document_root C1
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l11
    |expand_index:{1}
-   |format:{plaintext}
     *brace_arg C1
      {normal_text:plaintext}
     *brace_arg C2
@@ -99,7 +91,6 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:raw plaintext ``}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l12
-   |format:{xml}
     *brace_arg C1
      {normal_text:xml}
     *elided_brace_command_arg C1
@@ -107,7 +98,6 @@ $result_tree_text{'inline'} = '*document_root C1
    {normal_text:,\\n}
    *normal_command@inlineraw C2 l13
    |expand_index:{1}
-   |format:{docbook}
     *brace_arg C1
      {normal_text:docbook}
     *brace_arg C2
@@ -115,7 +105,6 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:raw <emphasis>docbook</emphasis> ``}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l14
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1
@@ -123,7 +112,6 @@ $result_tree_text{'inline'} = '*document_root C1
    {normal_text:\\n}
    *normal_command@inlineraw C2 l15
    |expand_index:{1}
-   |format:{latex}
     *brace_arg C1
      {normal_text:latex}
     *brace_arg C5
@@ -215,7 +203,7 @@ $result_converted{'html_text'}->{'inline'} = '<p>&lt;blink&gt;html&lt;/blink&gt;
 $result_converted{'xml'}->{'inline'} = '<preamblebeforebeginning>
 </preamblebeforebeginning><para><inlinefmt><inlinefmtformat>html</inlinefmtformat><inlinefmtcontent> &lt;blink&gt;html&lt;/blink&gt; &textldquo;</inlinefmtcontent></inlinefmt>, 
 <inlinefmt><inlinefmtformat>plaintext</inlinefmtformat><inlinefmtcontent> plaintext &textldquo;</inlinefmtcontent></inlinefmt>, 
- &lt;para&gt;xml&lt;/para&gt; ``,
+<inlinefmt><inlinefmtformat>xml</inlinefmtformat><inlinefmtcontent> &lt;para&gt;xml&lt;/para&gt; ``</inlinefmtcontent></inlinefmt>,
 <inlinefmt><inlinefmtformat>docbook</inlinefmtformat><inlinefmtcontent> &lt;emphasis&gt;docbook&lt;/emphasis&gt; &textldquo;</inlinefmtcontent></inlinefmt>, 
 <inlinefmt><inlinefmtformat>tex</inlinefmtformat><inlinefmtcontent> $\\underline{a &lt; b @code{tex \\hbox{ code }}}$ ``</inlinefmtcontent></inlinefmt>
 <inlinefmt><inlinefmtformat>latex</inlinefmtformat><inlinefmtcontent> <math>\\frac{a &lt; b <code>tex \\hbox{ code }</code>}{b}</math> &textldquo;</inlinefmtcontent></inlinefmt>
@@ -223,7 +211,7 @@ $result_converted{'xml'}->{'inline'} = '<preamblebeforebeginning>
 
 <para><inlineraw><inlinerawformat>html</inlinerawformat><inlinerawcontent> raw &lt;blink&gt;html&lt;/blink&gt; &textldquo;</inlinerawcontent></inlineraw>, 
 <inlineraw><inlinerawformat>plaintext</inlinerawformat><inlinerawcontent> raw plaintext &textldquo;</inlinerawcontent></inlineraw>, 
- raw <para>xml</para> ``,
+<inlineraw><inlinerawformat>xml</inlinerawformat><inlinerawcontent> raw &lt;para&gt;xml&lt;/para&gt; ``</inlinerawcontent></inlineraw>,
 <inlineraw><inlinerawformat>docbook</inlinerawformat><inlinerawcontent> raw &lt;emphasis&gt;docbook&lt;/emphasis&gt; &textldquo;</inlinerawcontent></inlineraw>, 
 <inlineraw><inlinerawformat>tex</inlinerawformat><inlinerawcontent> raw $\\underline{a &lt; b @code{tex \\hbox{ code }}}$ ``</inlinerawcontent></inlineraw>
 <inlineraw><inlinerawformat>latex</inlinerawformat><inlinerawcontent> raw $\\frac{a &lt; b <code>tex \\hbox{ code }</code>}{b}$ &textldquo;</inlinerawcontent></inlineraw>

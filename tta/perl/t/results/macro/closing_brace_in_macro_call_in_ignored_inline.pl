@@ -27,7 +27,6 @@ $result_tree_text{'closing_brace_in_macro_call_in_ignored_inline'} = '*document_
   *paragraph C3
    *normal_command@inlinefmt C2 l5
    |expand_index:{1}
-   |format:{html}
    >SOURCEMARKS
    >macro_expansion<end;1>
     *brace_arg C1
@@ -44,7 +43,6 @@ $result_tree_text{'closing_brace_in_macro_call_in_ignored_inline'} = '*document_
   {empty_line:\\n}
   *paragraph C1
    *normal_command@inlinefmt C2 l9
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *elided_brace_command_arg C1

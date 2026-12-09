@@ -1088,6 +1088,8 @@ sub _convert($$;$) {
              and exists($brace_commands{$cmdname})) {
 
       if ($Texinfo::Commands::inline_format_commands{$cmdname}
+          # TODO format extra key does not exist anymore, should find the first
+          # argument in the tree.
           and $element->{'extra'} and $element->{'extra'}->{'format'}
           and $self->{'expanded_formats'}->{$element->{'extra'}->{'format'}}) {
         if ($cmdname eq 'inlineraw') {

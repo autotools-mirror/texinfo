@@ -15,28 +15,24 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
   *preamble
   *paragraph C12
    *normal_command@inlinefmt C2 l2
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1
      {raw: <blink>html</blink> ``}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l3
-   |format:{plaintext}
     *brace_arg C1
      {normal_text:plaintext}
     *elided_brace_command_arg C1
      {raw: plaintext ``}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l4
-   |format:{xml}
     *brace_arg C1
      {normal_text:xml}
     *elided_brace_command_arg C1
      {raw: <para>xml</para> ``}
    {normal_text:,\\n}
    *normal_command@inlinefmt C2 l5
-   |format:{docbook}
     *brace_arg C1
      {normal_text:docbook}
     *elided_brace_command_arg C1
@@ -44,7 +40,6 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l6
    |expand_index:{1}
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *brace_arg C3
@@ -55,7 +50,6 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
        {normal_text:tex \\hbox code }
    {normal_text:$ ``\\n}
    *normal_command@inlinefmt C2 l7
-   |format:{latex}
     *brace_arg C1
      {normal_text:latex}
     *elided_brace_command_arg C1
@@ -65,28 +59,24 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C12
    *normal_command@inlineraw C2 l10
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *elided_brace_command_arg C1
      {raw: raw <blink>html</blink> ``}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l11
-   |format:{plaintext}
     *brace_arg C1
      {normal_text:plaintext}
     *elided_brace_command_arg C1
      {raw: raw plaintext ``}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l12
-   |format:{xml}
     *brace_arg C1
      {normal_text:xml}
     *elided_brace_command_arg C1
      {raw: raw <para>xml</para> ``}
    {normal_text:,\\n}
    *normal_command@inlineraw C2 l13
-   |format:{docbook}
     *brace_arg C1
      {normal_text:docbook}
     *elided_brace_command_arg C1
@@ -94,7 +84,6 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l14
    |expand_index:{1}
-   |format:{tex}
     *brace_arg C1
      {normal_text:tex}
     *brace_arg C4
@@ -111,7 +100,6 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
      {normal_text:$ ``}
    {normal_text:\\n}
    *normal_command@inlineraw C2 l15
-   |format:{latex}
     *brace_arg C1
      {normal_text:latex}
     *elided_brace_command_arg C1
@@ -205,7 +193,7 @@ $result_converted{'xml'}->{'inline_expand_tex'} = '<preamblebeforebeginning>
 <inlinefmt><inlinefmtformat>plaintext</inlinefmtformat><inlinefmtcontent> plaintext ``</inlinefmtcontent></inlinefmt>, 
 <inlinefmt><inlinefmtformat>xml</inlinefmtformat><inlinefmtcontent> &lt;para&gt;xml&lt;/para&gt; ``</inlinefmtcontent></inlinefmt>,
 <inlinefmt><inlinefmtformat>docbook</inlinefmtformat><inlinefmtcontent> &lt;emphasis&gt;docbook&lt;/emphasis&gt; ``</inlinefmtcontent></inlinefmt>, 
- $\\underlinea &lt; b <code>tex \\hbox code </code>$ &textldquo;
+<inlinefmt><inlinefmtformat>tex</inlinefmtformat><inlinefmtcontent> $\\underlinea &lt; b <code>tex \\hbox code </code></inlinefmtcontent></inlinefmt>$ &textldquo;
 <inlinefmt><inlinefmtformat>latex</inlinefmtformat><inlinefmtcontent> @math{\\frac{a &lt; b @code{tex \\hbox{ code }}}{b}} ``</inlinefmtcontent></inlinefmt>
 </para>
 
@@ -213,7 +201,7 @@ $result_converted{'xml'}->{'inline_expand_tex'} = '<preamblebeforebeginning>
 <inlineraw><inlinerawformat>plaintext</inlinerawformat><inlinerawcontent> raw plaintext ``</inlinerawcontent></inlineraw>, 
 <inlineraw><inlinerawformat>xml</inlinerawformat><inlinerawcontent> raw &lt;para&gt;xml&lt;/para&gt; ``</inlinerawcontent></inlineraw>,
 <inlineraw><inlinerawformat>docbook</inlinerawformat><inlinerawcontent> raw &lt;emphasis&gt;docbook&lt;/emphasis&gt; ``</inlinerawcontent></inlineraw>, 
- raw $\\underline{a < b <code>tex \\hbox{ code }</code>}$ ``
+<inlineraw><inlinerawformat>tex</inlinerawformat><inlinerawcontent> raw $\\underline{a &lt; b <code>tex \\hbox{ code }</code>}$ &textldquo;</inlinerawcontent></inlineraw>
 <inlineraw><inlinerawformat>latex</inlinerawformat><inlinerawcontent> raw $\\frac{a &lt; b @code{tex \\hbox{ code }}}{b}$ ``</inlinerawcontent></inlineraw>
 </para>';
 

@@ -14,7 +14,6 @@ $result_tree_text{'inlineraw_not_closed'} = '*document_root C2
   *paragraph C1
    *normal_command@inlineraw C2 l1
    |expand_index:{1}
-   |format:{html}
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2

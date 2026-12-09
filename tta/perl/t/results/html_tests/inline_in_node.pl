@@ -16,7 +16,6 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
      {spaces_before_argument: }
      *normal_command@inlineraw C2 l1
      |expand_index:{1}
-     |format:{html}
       *brace_arg C1
        {normal_text:html}
       *brace_arg C1
@@ -24,7 +23,6 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
      {normal_text:Title}
      *normal_command@inlineraw C2 l1
      |expand_index:{1}
-     |format:{html}
       *brace_arg C1
        {normal_text:html}
       *brace_arg C1
@@ -56,7 +54,6 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
     {spaces_before_argument: }
     *normal_command@inlineraw C2 l6
     |expand_index:{1}
-    |format:{html}
      *brace_arg C1
       {normal_text:html}
      *brace_arg C1
@@ -64,7 +61,6 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
     {normal_text:One}
     *normal_command@inlineraw C2 l6
     |expand_index:{1}
-    |format:{html}
      *brace_arg C1
       {normal_text:html}
      *brace_arg C1
@@ -79,7 +75,6 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
     {spaces_before_argument: }
     *normal_command@inlineraw C2 l7
     |expand_index:{1}
-    |format:{html}
      *brace_arg C1
       {normal_text:html}
      *brace_arg C1
@@ -87,7 +82,6 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
     {normal_text:One}
     *normal_command@inlineraw C2 l7
     |expand_index:{1}
-    |format:{html}
      *brace_arg C1
       {normal_text:html}
      *brace_arg C1
