@@ -196,7 +196,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
   {empty_line:\\n}
  *normal_command@node C1 float_copying.texi:l45 {Copying and floats}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{Copying-and-floats}
   *arguments_line C1

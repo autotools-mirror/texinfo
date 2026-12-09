@@ -16,7 +16,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
   *preamble
  *normal_command@node C10 nodes_before_top_and_sections.texi:l3 {first before top}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{first-before-top}
   *arguments_line C4
@@ -87,7 +87,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
   {empty_line:\\n}
  *normal_command@node C10 nodes_before_top_and_sections.texi:l15 {node in menu before top}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{node-in-menu-before-top}
   *arguments_line C4
@@ -132,7 +132,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
   {empty_line:\\n}
  *normal_command@node C11 nodes_before_top_and_sections.texi:l25 {Top}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{Top}
   *arguments_line C3
@@ -244,7 +244,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
   {empty_line:\\n}
  *normal_command@node C7 nodes_before_top_and_sections.texi:l47 {first}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{first}
   *arguments_line C4
@@ -317,7 +317,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
   {empty_line:\\n}
  *normal_command@node C5 nodes_before_top_and_sections.texi:l59 {second}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{5}
  |target_identifier:{second}
   *arguments_line C4
@@ -416,7 +416,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
   {empty_line:\\n}
  *normal_command@node C10 nodes_before_top_and_sections.texi:l73 {a node}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{7}
  |target_identifier:{a-node}
   *arguments_line C4
@@ -476,7 +476,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
   {empty_line:\\n}
  *normal_command@node C1 nodes_before_top_and_sections.texi:l83 {chapter}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{8}
  |target_identifier:{chapter}
   *arguments_line C4

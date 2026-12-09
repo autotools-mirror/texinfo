@@ -3187,7 +3187,7 @@ html_default_format_contents (CONVERTER *self, const enum command_id cmd,
                       if (section_relations->associated_node)
                         {
                           int is_index
-          = (section_relations->associated_node->element->flags & EF_isindex);
+     = (section_relations->associated_node->element->flags & EF_node_isindex);
                           if (is_index)
                             text_append_n (&result, " rel=\"index\"", 12);
                         }
@@ -12339,7 +12339,7 @@ html_convert_menu_entry_type (CONVERTER *self, const enum element_type type,
           /* will mark the target as an index with rel index.  See
   http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions
            */
-              isindex = (node->flags & EF_isindex);
+              isindex = (node->flags & EF_node_isindex);
 
               if (node_description
                   /* not menu_description probably cannot happen */

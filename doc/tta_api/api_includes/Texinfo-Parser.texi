@@ -1272,7 +1272,7 @@ manual name, excluding the parentheses, and a @emph{normalized} key for the
 normalized label, built as specified in the @emph{HTML Xref} Texinfo documentation
 node.
 
-A node containing a @code{@@printindex} @@-command has the @emph{isindex}
+A node containing a @code{@@printindex} @@-command has the @emph{node_isindex}
 key set.
 
 @item @code{paragraph}

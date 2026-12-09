@@ -22,7 +22,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
     {spaces_after_argument:\\n}
  *normal_command@node C105 l2 {chap}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1

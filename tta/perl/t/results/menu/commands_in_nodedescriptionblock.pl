@@ -171,7 +171,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C1 l29 {node2}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{node2}
   *arguments_line C1

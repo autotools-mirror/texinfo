@@ -6154,7 +6154,7 @@ sub _convert_menu_entry_type($$$) {
       } else {
         $href = $self->command_href($node, undef, $element);
       }
-      if (exists($node->{'extra'}) and $node->{'extra'}->{'isindex'}) {
+      if (exists($node->{'extra'}) and $node->{'extra'}->{'node_isindex'}) {
         # Mark the target as an index.  See
         # http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions
         $rel = ' rel="index"';
@@ -7204,7 +7204,7 @@ sub _default_format_contents($$;$$) {
             }
             if (exists($section_relations->{'associated_node'})
                 and $section_relations->{'associated_node'}
-                            ->{'element'}->{'extra'}->{'isindex'}) {
+                            ->{'element'}->{'extra'}->{'node_isindex'}) {
               $result .= ' rel="index"';
             }
             $result .= ">$text</a>";

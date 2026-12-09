@@ -6387,7 +6387,7 @@ sub _handle_line_command($$$$$$) {
         my $node_relations = $self->{'current_node'};
         $node_relations->{'element'}->{'extra'} = {}
            if (!exists($node_relations->{'element'}->{'extra'}));
-        $node_relations->{'element'}->{'extra'}->{'isindex'} = 1;
+        $node_relations->{'element'}->{'extra'}->{'node_isindex'} = 1;
       }
     }
 

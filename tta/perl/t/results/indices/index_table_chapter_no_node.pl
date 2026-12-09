@@ -191,7 +191,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   {empty_line:\\n}
  *normal_command@node C1 index_table.texi:l36 {node with printindex}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{node-with-printindex}
   *arguments_line C1
@@ -233,7 +233,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   {empty_line:\\n}
  *normal_command@node C1 index_table.texi:l43 {indices refs}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{indices-refs}
   *arguments_line C1

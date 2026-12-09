@@ -1170,7 +1170,7 @@ references to menu elements occuring in the node.
 
 =end comment
 
-A node containing a C<@printindex> @-command has the I<isindex>
+A node containing a C<@printindex> @-command has the I<node_isindex>
 key set.
 
 =item C<paragraph>

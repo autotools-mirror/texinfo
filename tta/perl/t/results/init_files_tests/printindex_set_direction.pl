@@ -72,7 +72,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
   {empty_line:\\n}
  *normal_command@node C1 l11 {Vindex}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{Vindex}
   *arguments_line C1
@@ -100,7 +100,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
   {empty_line:\\n}
  *normal_command@node C1 l16 {Cindex}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{Cindex}
   *arguments_line C1
@@ -128,7 +128,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
   {empty_line:\\n}
  *normal_command@node C1 l21 {Findex}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{5}
  |target_identifier:{Findex}
   *arguments_line C1

@@ -42,7 +42,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C59 encoding_index_utf8.texi:l7 {chap}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1

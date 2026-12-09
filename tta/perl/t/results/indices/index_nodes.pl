@@ -16,7 +16,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   *preamble
  *normal_command@node C13 index_nodes.texi:l3 {Top}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -82,7 +82,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C7 index_nodes.texi:l18 {chap first}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap-first}
   *arguments_line C4
@@ -162,7 +162,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C5 index_nodes.texi:l31 {second}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{second}
   *arguments_line C4
@@ -261,7 +261,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C10 index_nodes.texi:l45 {a node}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{5}
  |target_identifier:{a-node}
   *arguments_line C4

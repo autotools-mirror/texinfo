@@ -40,7 +40,7 @@ $result_tree_text{'indices'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C1 l7 {chapter}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1

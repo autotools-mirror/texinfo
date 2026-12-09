@@ -67,7 +67,7 @@ enum extra_type {
 #define EF_command_as_argument_kbd_code  0x0080
 #define EF_paragraph_indent              0x0100
 #define EF_paragraph_noindent            0x0200
-#define EF_isindex                       0x0400
+#define EF_node_isindex                  0x0400
 /* either a @def* line command or a def_line type
    Not in Perl */
 #define EF_def_line                      0x0800
@@ -138,7 +138,7 @@ enum extra_type {
   ai_key(command_as_argument_kbd_code, flag, EF_command_as_argument_kbd_code) \
   ai_key(paragraph_indent, flag, EF_paragraph_indent) \
   ai_key(paragraph_noindent, flag, EF_paragraph_noindent) \
-  ai_key(isindex, flag, EF_isindex) \
+  ai_key(node_isindex, flag, EF_node_isindex) \
 
 /* Keys used in ASSOCIATED_INFO and other associated info structures. */
 enum ai_key_name {

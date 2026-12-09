@@ -85,7 +85,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C1 l14 {sec}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{sec}
   *arguments_line C1

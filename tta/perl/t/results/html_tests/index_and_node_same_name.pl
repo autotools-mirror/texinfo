@@ -23,7 +23,7 @@ $result_tree_text{'index_and_node_same_name'} = '*document_root C3
     {spaces_after_argument:\\n}
  *normal_command@node C5 l2 {index node}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{index-node}
   *arguments_line C1

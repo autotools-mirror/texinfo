@@ -15,7 +15,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   *preamble
  *normal_command@node C1 l2 {node! After punc}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{node_0021-After-punc}
   *arguments_line C1

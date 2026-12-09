@@ -84,7 +84,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C1 l14 {Node index}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{Node-index}
   *arguments_line C1

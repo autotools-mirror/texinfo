@@ -31,7 +31,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1

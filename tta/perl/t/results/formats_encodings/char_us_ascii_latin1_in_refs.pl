@@ -25,7 +25,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs'} = '*document_root C14
    {empty_line:\\n}
  *normal_command@node C1 char_us_ascii_latin1_in_refs.texi:l5 {Top}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1

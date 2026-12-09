@@ -1,5 +1,20 @@
 2026-12-09  Patrice Dumas  <pertusus@free.fr>
 
+	rename isindex extra as node_isindex
+
+	* tta/C/api_for_swig/swig_interface.c
+	(txi_ext_enumerate_element_attributes), tta/C/convert/format_html.c
+	(html_default_format_contents, html_convert_menu_entry_type),
+	tta/C/main/build_perl_info.c (element_to_perl_hash),
+	tta/C/main/manipulate_tree.c (print_element_extra),
+	tta/C/main/tree_types.h (AI_KEYS_LIST),
+	tta/C/parsetexi/handle_commands.c (handle_line_command),
+	tta/perl/Texinfo/Convert/HTML.pm (_convert_menu_entry_type)
+	(_default_format_contents), tta/perl/Texinfo/ParserNonXS.pm
+	(_handle_line_command): rename isindex extra key as node_isindex.
+
+2026-12-09  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/tree_types.h (AI_KEYS_LIST): fix flags names.
 
 2026-12-09  Patrice Dumas  <pertusus@free.fr>

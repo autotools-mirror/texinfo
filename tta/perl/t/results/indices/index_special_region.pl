@@ -274,7 +274,7 @@ $result_tree_text{'index_special_region'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C1 index_special_region.texi:l59 {Copying and indices}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{Copying-and-indices}
   *arguments_line C1

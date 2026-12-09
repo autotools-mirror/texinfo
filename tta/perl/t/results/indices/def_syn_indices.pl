@@ -38,7 +38,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C1 l6 {Chapter index}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{Chapter-index}
   *arguments_line C1

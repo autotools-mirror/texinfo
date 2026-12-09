@@ -138,7 +138,7 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
   {empty_line:\\n}
  *normal_command@node C4 l24 {Concept Index}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{Concept-Index}
   *arguments_line C1

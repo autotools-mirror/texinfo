@@ -57,7 +57,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
     {spaces_after_argument:\\n}
  *normal_command@node C1 l8 {sec}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{sec}
   *arguments_line C1

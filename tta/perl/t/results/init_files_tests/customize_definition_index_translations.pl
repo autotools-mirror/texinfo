@@ -379,7 +379,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
   {empty_line:\\n}
  *normal_command@node C1 customize_definition_index_translations.texi:l50 {Last chapter}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{7}
  |target_identifier:{Last-chapter}
   *arguments_line C1

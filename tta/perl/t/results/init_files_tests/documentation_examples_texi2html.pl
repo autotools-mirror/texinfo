@@ -316,7 +316,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   {empty_line:\\n}
  *normal_command@node C1 l59 {Index}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{Index}
   *arguments_line C1

@@ -1137,7 +1137,7 @@ handle_line_command (ELEMENT *current, const char **line_inout,
       else if (cmd == CM_dircategory && current_node)
         line_warn ("@dircategory after first node");
       else if (cmd == CM_printindex && current_node)
-        current_node->element->flags |= EF_isindex;
+        current_node->element->flags |= EF_node_isindex;
 
 
       if (parsed_command_data(data_cmd).flags & CF_def)

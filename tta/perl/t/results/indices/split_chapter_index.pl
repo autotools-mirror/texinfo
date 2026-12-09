@@ -73,7 +73,7 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
   {empty_line:\\n}
  *normal_command@node C1 split_chapter_index.texi:l16 {first}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{first}
   *arguments_line C1

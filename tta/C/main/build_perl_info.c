@@ -720,7 +720,7 @@ element_to_perl_hash (ELEMENT *e, int avoid_recursion)
     store_extra_flag (element_hv, #flag, &extra_hv); \
 
   /* node */
-  store_flag(isindex)
+  store_flag(node_isindex)
   store_flag(added_element)
   /* node, anchor, float */
   store_flag(is_target)

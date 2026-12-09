@@ -282,7 +282,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
   {empty_line:\\n}
  *normal_command@node C1 sample_utf8.texi:l66 {Index node}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{Index-node}
   *arguments_line C1

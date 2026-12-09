@@ -22,7 +22,7 @@ $result_tree_text{'complex_recursive_synindex'} = '*document_root C3
     {spaces_after_argument:\\n}
  *normal_command@node C38 l2 {chap}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1

@@ -66,7 +66,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C1 l9 {chap @* f     nl Something? @* After punct}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap-f-nl-Something_003f-After-punct}
   *arguments_line C1

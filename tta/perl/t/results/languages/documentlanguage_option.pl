@@ -133,7 +133,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
   {empty_line:\\n}
  *normal_command@node C1 documentlanguage.texi:l27 {chapter}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1

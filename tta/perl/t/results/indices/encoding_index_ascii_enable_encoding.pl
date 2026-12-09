@@ -47,7 +47,7 @@ $result_tree_text{'encoding_index_ascii_enable_encoding'} = '*document_root C4
     {spaces_after_argument:\\n}
  *normal_command@node C61 l7 {chap}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1

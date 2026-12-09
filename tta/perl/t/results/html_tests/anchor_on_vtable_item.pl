@@ -113,7 +113,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C1 l19 {Idx}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{Idx}
   *arguments_line C1

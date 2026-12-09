@@ -129,7 +129,7 @@ $result_tree_text{'reassociation_of_def_index_entries'} = '*document_root C9
   {empty_line:\\n}
  *normal_command@node C1 l14 {app}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{app}
   *arguments_line C1

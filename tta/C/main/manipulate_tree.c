@@ -810,7 +810,7 @@ print_element_extra (ELEMENT *element, int level,
   }
 
   /* node */
-  store_flag(isindex)
+  store_flag(node_isindex)
   store_flag(added_element)
   /* node, anchor, float */
   store_flag(is_target)

@@ -269,7 +269,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C1 l43 {Indices}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{Indices}
   *arguments_line C1

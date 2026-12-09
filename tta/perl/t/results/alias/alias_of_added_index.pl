@@ -54,7 +54,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C1 l10 {chap}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1

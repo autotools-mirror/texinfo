@@ -185,7 +185,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C1 l20 {chapter second}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{chapter-second}
   *arguments_line C1

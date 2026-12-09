@@ -23,7 +23,7 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
   {empty_line:\\n}
  *normal_command@node C5 l3 {chap}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1

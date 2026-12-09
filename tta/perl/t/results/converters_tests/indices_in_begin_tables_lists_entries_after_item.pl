@@ -898,7 +898,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
   {empty_line:\\n}
  *normal_command@node C1 indices_in_begin_tables_lists.texi:l187 {printindex}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{printindex}
   *arguments_line C1

@@ -221,7 +221,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@node C1 chapter_char_latin2_latin2_in_refs.texi:l3 {char latin2 latin2}
  |is_target:{1}
- |isindex:{1}
+ |node_isindex:{1}
  |node_number:{5}
  |target_identifier:{char-latin2-latin2}
   *arguments_line C1
