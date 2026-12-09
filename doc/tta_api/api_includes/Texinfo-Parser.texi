@@ -1278,8 +1278,8 @@ key set.
 @item @code{paragraph}
 @anchor{Texinfo@asis{::}Parser @code{paragraph} 1}
 
-The @emph{indent} or @emph{noindent} key value is set if the corresponding
-@@-commands are associated with that paragraph.
+The @emph{paragraph_indent} or @emph{paragraph_noindent} key value is set if the
+corresponding @@-commands are associated with that paragraph.
 
 @item @code{@@ref}
 @anchor{Texinfo@asis{::}Parser @code{@@ref}}

@@ -1175,8 +1175,8 @@ key set.
 
 =item C<paragraph>
 
-The I<indent> or I<noindent> key value is set if the corresponding
-@-commands are associated with that paragraph.
+The I<paragraph_indent> or I<paragraph_noindent> key value is set if the
+corresponding @-commands are associated with that paragraph.
 
 =begin comment
 
