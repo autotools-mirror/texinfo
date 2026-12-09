@@ -730,7 +730,6 @@ element_to_perl_hash (ELEMENT *e, int avoid_recursion)
   store_flag(not_after_command)
   /* @*table */
   store_flag(command_as_argument_kbd_code)
-  store_flag(invalid_syntax)
   /* kbd */
   store_flag(kbd_code)
   /* ET_paragraph */

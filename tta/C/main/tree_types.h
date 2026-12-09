@@ -61,7 +61,9 @@ enum extra_type {
 #define EF_is_target                     0x0008
 #define EF_omit_def_name_space           0x0010
 #define EF_not_after_command             0x0020
-#define EF_invalid_syntax                0x0040
+/*
+#define EF_                0x0040
+ */
 #define EF_command_as_argument_kbd_code  0x0080
 #define EF_indent                        0x0100
 #define EF_noindent                      0x0200
@@ -133,7 +135,6 @@ enum extra_type {
   ai_key(is_target, flag, EF_is_target) \
   ai_key(omit_def_name_space, flag, EF_omit_def_name_space) \
   ai_key(not_after_command, flag, EF_not_after_command) \
-  ai_key(invalid_syntax, flag, EF_invalid_syntax) \
   ai_key(command_as_argument_kbd_code, flag, EF_command_as_argument_kbd_code) \
   ai_key(indent, flag, EF_indent) \
   ai_key(noindent, flag, EF_noindent) \

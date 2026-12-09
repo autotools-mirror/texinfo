@@ -1443,21 +1443,19 @@ sub _parse_macro_command_line($$$$$;$) {
   } else {
     _line_error($self, sprintf(
                __("\@%s requires a name"), $command), $source_info);
-    $macro->{'extra'} = {'invalid_syntax' => 1};
     return $macro;
   }
 
   if ($line ne '' and $line !~ /^([{@]|\s)/) {
     _line_error($self, sprintf(
                     __("bad name for \@%s"), $command), $source_info);
-    $macro->{'extra'} = {'invalid_syntax' => 1};
     return $macro;
   }
 
   print STDERR "MACRO \@$command $macro_name\n"
                            if ($self->{'conf'}->{'DEBUG'});
 
-  $macro->{'extra'} = {'macro_name' => $macro_name, 'formal_args' => []};
+  $macro->{'extra'} = {'macro_name' => $macro_name};
 
   my $args_def = $line;
   $args_def =~ s/^\s*//;
@@ -1467,12 +1465,14 @@ sub _parse_macro_command_line($$$$$;$) {
     @args = split(/\s*,\s*/, $1);
   }
 
+  my $invalid_syntax;
+  my @formal_args;
   foreach my $formal_arg (@args) {
-    push @{$macro->{'extra'}->{'formal_args'}}, $formal_arg;
+    push @formal_args, $formal_arg;
     if ($formal_arg !~ /^[\w\-]+$/) {
       _line_error($self, sprintf(__("bad or empty \@%s formal argument: %s"),
                                  $command, $formal_arg), $source_info);
-      $macro->{'extra'}->{'invalid_syntax'} = 1;
+      $invalid_syntax = 1;
     }
   }
   # accept an @-command after the arguments in case there is a @c or
@@ -1483,7 +1483,11 @@ sub _parse_macro_command_line($$$$$;$) {
     _line_error($self, sprintf(__("bad syntax for \@%s argument: %s"),
                                $command, $no_eol_args),
                        $source_info);
-    $macro->{'extra'}->{'invalid_syntax'} = 1;
+    $invalid_syntax = 1;
+  }
+
+  if (!$invalid_syntax) {
+    $macro->{'extra'}->{'formal_args'} = \@formal_args;
   }
 
   return $macro;
@@ -7255,8 +7259,8 @@ sub _process_macro_block_contents($$) {
                               "redefining Texinfo language command: \@%s"),
                                       $name), $current->{'source_info'});
           }
-          if (!(exists($current->{'extra'})
-                and $current->{'extra'}->{'invalid_syntax'})) {
+          if (exists($current->{'extra'})
+              and exists($current->{'extra'}->{'formal_args'})) {
             _new_macro($self, $name, $current);
           }
         }

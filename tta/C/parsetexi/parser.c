@@ -1620,7 +1620,9 @@ process_macro_block_contents (ELEMENT *current, const char **line_out)
                                 name);
                             }
                         }
-                      if (!(current->flags & EF_invalid_syntax))
+                      const STRING_LIST *formal_args_list
+                  = lookup_extra_string_list (current, AI_key_formal_args);
+                      if (formal_args_list)
                         {
                           new_macro (name, current);
                         }

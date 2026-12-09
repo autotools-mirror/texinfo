@@ -24,8 +24,6 @@ $result_tree_text{'macro_and_args'} = '*document_root C1
       {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C2 l4
-   |formal_args:A{ggg"@@^_ ff|nnn_b|ccc v}
-   |invalid_syntax:{1}
    |macro_name:{bad}
     *arguments_line C1
      {macro_line: bad { ggg"@@^_ ff, nnn_b, ccc v}\\n}
@@ -69,7 +67,7 @@ $result_headings_list{'macro_and_args'} = '';
 $result_converted{'xml'}->{'macro_and_args'} = '<macro name="good" line=" good { aaa, 2b-bb}" endspaces=" "><formalarg>aaa</formalarg><formalarg>2b-bb</formalarg>
 </macro>
 
-<macro name="bad" line=" bad { ggg&quot;@@^_ ff, nnn_b, ccc v}" endspaces=" "><formalarg>ggg&quot;@@^_ ff</formalarg><formalarg>nnn_b</formalarg><formalarg>ccc v</formalarg>
+<macro name="bad" line=" bad { ggg&quot;@@^_ ff, nnn_b, ccc v}" endspaces=" ">
 </macro>
 ';
 

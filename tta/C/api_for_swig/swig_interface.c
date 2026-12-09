@@ -507,7 +507,6 @@ txi_ext_enumerate_element_attributes (const ELEMENT *element)
   store_flag(not_after_command)
   /* @*table */
   store_flag(command_as_argument_kbd_code)
-  store_flag(invalid_syntax)
   /* kbd */
   store_flag(kbd_code)
   /* ET_paragraph */

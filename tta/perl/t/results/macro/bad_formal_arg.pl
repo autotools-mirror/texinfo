@@ -14,8 +14,6 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
    {empty_line:\\n}
   *preamble C5
    *normal_command@macro C3 l2
-   |formal_args:A{|not_empty}
-   |invalid_syntax:{1}
    |macro_name:{bad}
     *arguments_line C1
      {macro_line: bad  { , not_empty}\\n}
@@ -28,8 +26,6 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
       {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l6
-   |formal_args:A{first|in 2arg}
-   |invalid_syntax:{1}
    |macro_name:{badspace}
     *arguments_line C1
      {macro_line: badspace{first, in 2arg}\\n}
@@ -42,8 +38,6 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
       {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C6 l10
-   |formal_args:A{:::}
-   |invalid_syntax:{1}
    |macro_name:{abar}
     *arguments_line C1
      {macro_line: abar {:::}\\n}

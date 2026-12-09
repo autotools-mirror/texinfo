@@ -157,7 +157,6 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
   if (!name)
     {
       line_error ("@%s requires a name", command_name (cmd));
-      macro->flags |= EF_invalid_syntax;
       return macro;
     }
 
@@ -165,7 +164,6 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
       && !strchr (whitespace_chars, *pline))
     {
       line_error ("bad name for @%s", command_name (cmd));
-      macro->flags |= EF_invalid_syntax;
       free (name);
       return macro;
     }
@@ -175,10 +173,11 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
   add_extra_string (macro, AI_key_macro_name, name);
 
   formal_args = new_string_list ();
-  add_extra_string_list (macro, AI_key_formal_args, formal_args);
 
   args_ptr = pline;
   args_ptr += strspn (args_ptr, whitespace_chars);
+
+  int invalid_syntax = 0;
 
   if (*args_ptr != '{')
     {
@@ -220,7 +219,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
               line_error ("bad or empty @%s formal argument: ",
                           command_name(cmd));
               add_string (formal_args, "");
-              macro->flags |= EF_invalid_syntax;
+              invalid_syntax = 1;
             }
         }
       else
@@ -240,7 +239,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
                       line_error ("bad or empty @%s formal argument: %s",
                                   command_name(cmd), formal_arg);
                       free (formal_arg);
-                      macro->flags |= EF_invalid_syntax;
+                      invalid_syntax = 1;
                       break;
                     }
                 }
@@ -267,8 +266,12 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
       line_error ("bad syntax for @%s argument: %s",
                   command_name(cmd), argument_str);
       free (argument_str);
-      macro->flags |= EF_invalid_syntax;
+      invalid_syntax = 1;
     }
+  if (!invalid_syntax)
+    add_extra_string_list (macro, AI_key_formal_args, formal_args);
+  else
+    destroy_string_list (formal_args);
 
   *line_inout = pline;
   return macro;

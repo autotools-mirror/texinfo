@@ -820,7 +820,6 @@ print_element_extra (ELEMENT *element, int level,
   store_flag(not_after_command)
   /* @*table */
   store_flag(command_as_argument_kbd_code)
-  store_flag(invalid_syntax)
   /* kbd */
   store_flag(kbd_code)
   /* ET_paragraph */

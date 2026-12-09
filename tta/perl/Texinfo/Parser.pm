@@ -1122,9 +1122,8 @@ I<kbd_code> is set depending on the context and C<@kbdinputstyle>.
 =item C<@linemacro>
 
 I<macro_name> holds the macro name.
-I<invalid_syntax> is set if there was an error on the C<@macro>
-line.  I<formal_args> is an array containing the name of the formal
-arguments.
+If there was no error on the C<@macro> line, I<formal_args> is an array
+containing the name of the formal arguments.
 
 =item C<menu_entry_node>
 

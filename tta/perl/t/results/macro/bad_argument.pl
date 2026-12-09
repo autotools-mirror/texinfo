@@ -12,7 +12,6 @@ $result_tree_text{'bad_argument'} = '*document_root C1
  *before_node_section C1
   *preamble C7
    *normal_command@macro C3 l1
-   |invalid_syntax:{1}
     *arguments_line C1
      {macro_line:\\n}
     {raw:in macro\\n}
@@ -24,8 +23,6 @@ $result_tree_text{'bad_argument'} = '*document_root C1
       {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@rmacro C3 l5
-   |formal_args:A{}
-   |invalid_syntax:{1}
    |macro_name:{abar}
     *arguments_line C1
      {macro_line: abar aaa\\n}
@@ -38,8 +35,6 @@ $result_tree_text{'bad_argument'} = '*document_root C1
       {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l9
-   |formal_args:A{ggg}
-   |invalid_syntax:{1}
    |macro_name:{aftername}
     *arguments_line C1
      {macro_line: aftername {ggg} more  \\n}
@@ -52,7 +47,6 @@ $result_tree_text{'bad_argument'} = '*document_root C1
       {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l13
-   |invalid_syntax:{1}
     *arguments_line C1
      {macro_line: #badname\\n}
     {raw:in #\\n}
