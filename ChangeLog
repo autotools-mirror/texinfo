@@ -1,5 +1,9 @@
 2026-12-09  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/tree_types.h (AI_KEYS_LIST): fix flags names.
+
+2026-12-09  Patrice Dumas  <pertusus@free.fr>
+
 	rename indent extra as paragraph_indent and noindent as paragraph_noindent
 
 	* tta/C/api_for_swig/swig_interface.c

@@ -136,8 +136,8 @@ enum extra_type {
   ai_key(omit_def_name_space, flag, EF_omit_def_name_space) \
   ai_key(not_after_command, flag, EF_not_after_command) \
   ai_key(command_as_argument_kbd_code, flag, EF_command_as_argument_kbd_code) \
-  ai_key(indent, flag, EF_paragraph_indent) \
-  ai_key(noindent, flag, EF_paragraph_noindent) \
+  ai_key(paragraph_indent, flag, EF_paragraph_indent) \
+  ai_key(paragraph_noindent, flag, EF_paragraph_noindent) \
   ai_key(isindex, flag, EF_isindex) \
 
 /* Keys used in ASSOCIATED_INFO and other associated info structures. */
