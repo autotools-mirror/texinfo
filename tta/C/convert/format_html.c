@@ -7847,43 +7847,50 @@ html_convert_heading_command (CONVERTER *self, const enum command_id cmd,
 
 
  /* heading not defined may happen if the command is a @node, for example
-    if there is an error in the node. */
+    if there is an error in the node, or the node is a duplicate.
+    Also for an empty @top.
+  */
   heading = html_command_text (self, element, 0);
 
   /* node is used as heading if there is nothing else. */
-  if (node_relations)
+  if (heading && strcmp (heading, ""))
     {
-      const ELEMENT *associated_title_command
-        = node_relations->associated_title_command;
-      const char *normalized = lookup_extra_string (element,
+      if (node_relations)
+        {
+          const ELEMENT *associated_title_command
+            = node_relations->associated_title_command;
+          const char *normalized = lookup_extra_string (element,
                                                     AI_key_target_identifier);
-      if (output_unit && output_unit->unit_node
-          && output_unit->unit_node == node_relations
-          && !associated_title_command)
-        {
-          if (!strcmp (normalized, "Top"))
-            heading_level = 0;
-          else
+          if (output_unit && output_unit->unit_node
+              && output_unit->unit_node == node_relations
+              && !associated_title_command)
             {
-              /* use node */
-              heading_level = 3;
+              if (!strcmp (normalized, "Top"))
+                heading_level = 0;
+              else
+                {
+                  /* use node */
+                  heading_level = 3;
+                }
             }
-        }
-    }
-  else
-    {
-      int status;
-      int level = lookup_extra_integer (element, AI_key_section_level, &status);
-      if (status >= 0)
-        {
-          heading_level = level;
         }
       else
         {
-          heading_level = section_level (element);
+          int status;
+          int level = lookup_extra_integer (element,
+                                            AI_key_section_level, &status);
+          if (status >= 0)
+            {
+              heading_level = level;
+            }
+          else
+            {
+              heading_level = section_level (element);
+            }
         }
     }
-  do_heading = (heading && strlen (heading) && heading_level >= 0);
+
+  do_heading = (heading_level >= 0);
 
   /* if set, the id is associated to the heading text */
   if (opening_section)
@@ -7936,11 +7943,11 @@ html_convert_heading_command (CONVERTER *self, const enum command_id cmd,
       text_append (result, attribute_class);
       free (attribute_class);
 
-      if (element_id && strlen (element_id))
+      if (element_id && strcmp (element_id, ""))
         text_printf (result, " id=\"%s\"", element_id);
       text_append (result, ">\n");
    }
-  else if (element_id && strlen (element_id))
+  else if (element_id && strcmp (element_id, ""))
    {
      if (element_header.end > 0)
        {

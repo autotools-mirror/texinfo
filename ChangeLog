@@ -1,5 +1,13 @@
 2026-12-09  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/convert/format_html.c (html_convert_heading_command),
+	tta/perl/Texinfo/Convert/HTML.pm (_convert_heading_command): do not
+	try to set the heading level if there is heading.
+
+	* tta/perl/init/book.pm: synchronize.
+
+2026-12-09  Patrice Dumas  <pertusus@free.fr>
+
 	add a separate #define for extra key flags
 
 	* tta/C/main/tree_types.h (AI_FLAGS_LIST, AI_KEYS_LIST): split

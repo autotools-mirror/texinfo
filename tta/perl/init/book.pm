@@ -329,35 +329,37 @@ sub book_convert_heading_command($$$$$) {
   #my $empty_heading = (!scalar(@$args) or !defined($args->[0]));
 
   # $heading not defined may happen if the command is a @node, for example
-  # if there is an error in the node.
+  # if there is an error in the node, or the node is a duplicate.
+  # Also for an empty @top.
   my $heading = $self->command_text($element);
   my $heading_level;
-  # node is used as heading if there is nothing else.
-  if (defined($node_relations)) {
-    if (defined($output_unit) and exists($output_unit->{'unit_node'})
-        and $output_unit->{'unit_node'} eq $node_relations
-        and !exists($node_relations->{'associated_title_command'})) {
-      if ($element->{'extra'}->{'target_identifier'} eq 'Top') {
-        $heading_level = 0;
-      } else {
-        # use node
-        $heading_level = 3;
+  if (defined($heading) and $heading ne '') {
+    # node is used as heading if there is nothing else.
+    if (defined($node_relations)) {
+      if (defined($output_unit) and exists($output_unit->{'unit_node'})
+          and $output_unit->{'unit_node'} eq $node_relations
+          and !exists($node_relations->{'associated_title_command'})) {
+        if ($element->{'extra'}->{'target_identifier'} eq 'Top') {
+          $heading_level = 0;
+        } else {
+          # use node
+          $heading_level = 3;
+        }
       }
+    } elsif (exists($element->{'extra'})
+             and exists($element->{'extra'}->{'section_level'})) {
+      $heading_level = $element->{'extra'}->{'section_level'};
+    } else {
+      # for *heading* @-commands which do not have a level in the document
+      # as they are not associated with the sectioning tree, but still
+      # have a $heading_level.  For all sectioning elements if
+      # Structuring sectioning_structure was not called on the
+      # document (cannot happen in main program nor test_utils.pl based tests)
+      $heading_level = Texinfo::Common::section_level($element);
     }
-  } elsif (exists($element->{'extra'})
-           and exists($element->{'extra'}->{'section_level'})) {
-    $heading_level = $element->{'extra'}->{'section_level'};
-  } else {
-    # for *heading* @-commands which do not have a level in the document
-    # as they are not associated with the sectioning tree, but still
-    # have a $heading_level.  For all sectioning elements if
-    # Structuring sectioning_structure was not called on the
-    # document (cannot happen in main program nor test_utils.pl based tests)
-    $heading_level = Texinfo::Common::section_level($element);
   }
 
-  my $do_heading = (defined($heading) and $heading ne ''
-                    and defined($heading_level));
+  my $do_heading = (defined($heading_level));
 
   # if set, the id is associated to the heading text
   my $heading_id;
