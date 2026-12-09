@@ -6152,17 +6152,9 @@ html_set_pages_files (CONVERTER *self, const OUTPUT_UNIT_LIST *output_units,
                      = file_output_unit->unit_contents.list[j];
                   if (root_command->e.c->cmd == CM_node)
                     {
-                      const ELEMENT *node_target = 0;
-                      const char *normalized
-                         = lookup_extra_string (root_command,
-                                                AI_key_target_identifier);
-                      if (normalized)
-                        node_target
-                         = find_identifier_target (
-                                  &self->document->identifiers_target,
-                                  normalized);
-                   /* double node are not normalized, they are handled here */
-                      if (!node_target)
+        /* double nodes do not have is_target set, they are handled here.
+           (they are in general normalized). */
+                      if (!(root_command->flags & EF_is_target))
                         {
                           const FILE_SOURCE_INFO *file_source_info = 0;
 

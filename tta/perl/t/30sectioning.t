@@ -366,6 +366,12 @@ in chap
 ', {}, {'USE_NODES' => 0},]
 );
 
+my $double_top_text = '@node ToP, top
+
+@node top,,ToP,Top
+
+@anchor{TOP}.
+';
 
 my @tests_info = (
 ['anchor_zero',
@@ -459,12 +465,8 @@ undef, {'test_file' => 'reference_to_only_special_spaces_node.texi',
 @node float1
 '],
 ['double_top',
-'@node ToP, top
-
-@node top,,ToP,Top
-
-@anchor{TOP}.
-'],
+$double_top_text
+],
 ['ref_to_top',
 '
 @node ToP
@@ -1442,6 +1444,10 @@ in chap
 );
 
 my @test_out_files = (
+['double_top_split',
+ $double_top_text,
+ {},
+ {'SPLIT' => 'node'}],
 ['transliterated_split_equivalent_nodes',
 '@node top
 

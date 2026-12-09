@@ -4123,11 +4123,10 @@ sub _html_set_pages_files($$$$$$$$) {
         foreach my $root_command (@{$file_output_unit->{'unit_contents'}}) {
           if (exists($root_command->{'cmdname'})
               and $root_command->{'cmdname'} eq 'node') {
-            # double node are not normalized, they are handled here
+            # double nodes do not have is_target set, they are handled here.
+            # (they are in general normalized).
             if (!exists($root_command->{'extra'})
-                or !exists($root_command->{'extra'}->{'target_identifier'})
-                or !exists($identifiers_target->{
-                           $root_command->{'extra'}->{'target_identifier'}})) {
+                or !exists($root_command->{'extra'}->{'is_target'})) {
               $node_filename = 'unknown_node';
               $node_filename .= $extension;
 

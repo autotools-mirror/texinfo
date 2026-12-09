@@ -852,6 +852,8 @@ t/results/same_parser_multiple_files/three_files_next_file_same_parser/res_info
 t/results/sectioning
 t/results/sectioning/chapter_between_nodes
 t/results/sectioning/chapter_between_nodes/res_latex
+t/results/sectioning/double_top_split
+t/results/sectioning/double_top_split/res_html
 t/results/sectioning/lone_Top_node
 t/results/sectioning/lone_Top_node/res_latex
 t/results/sectioning/loop_nodes

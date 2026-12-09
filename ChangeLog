@@ -1,5 +1,17 @@
 2026-12-09  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/convert/html_prepare_converter.c (html_set_pages_files),
+	tta/perl/Texinfo/Convert/HTMLNonXS.pm (_html_set_pages_files): check
+	is_target for nodes to be used for file names and not normalized, as
+	duplicate nodes have, in general, normalized set.
+
+	* tta/perl/t/30sectioning.t ($double_top_text, double_top)
+	(double_top_split), tta/perl/t/test_dirs_generated_list.txt,
+	tta/perl/t/test_files_generated_list.txt: add test based on
+	double_top, but split at nodes.
+
+2026-12-09  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/structuring_transfo/structuring.c (number_floats),
 	tta/perl/Texinfo/StructuringNonXS.pm (number_floats): do not number
 	floats that are not targets to avoid numbering floats being duplicates

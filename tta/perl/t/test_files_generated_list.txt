@@ -2813,6 +2813,9 @@ t/results/sectioning/double_recursive_self_section_reference.pl
 t/results/sectioning/double_top.pl
 t/results/sectioning/double_top_in_menu.pl
 t/results/sectioning/double_top_section.pl
+t/results/sectioning/double_top_split.pl
+t/results/sectioning/double_top_split/res_html/index.html
+t/results/sectioning/double_top_split/res_html/unknown_node.html
 t/results/sectioning/email_in_node.pl
 t/results/sectioning/empty_anchor.pl
 t/results/sectioning/empty_node.pl
