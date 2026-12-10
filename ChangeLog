@@ -1,5 +1,14 @@
 2026-12-10  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/build_perl_info.c (build_target_elements_list),
+	tta/perl/Texinfo/ParserNonXS.pm (_end_line),
+	tta/perl/Texinfo/StructuringNonXS.pm (_register_label_element): put an
+	array reference holding a pair of a Texinfo tree command element and
+	the associated normalized label in labels_list.  Update callers and
+	users of labels_list.
+
+2026-12-10  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Texinfo/ParserNonXS.pm: remove _get_current_node_relations
 	unused and now incorrect function.
 

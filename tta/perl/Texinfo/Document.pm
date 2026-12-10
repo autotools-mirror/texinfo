@@ -449,8 +449,9 @@ labels, and the associated value is the corresponding @-command.
 =item $labels_list = labels_list($document)
 X<C<labels_list>>
 
-I<$labels_list> is a list of Texinfo tree command elements that
-could be the target of cross references.
+I<$labels_list> is an array reference holding a pair of a Texinfo tree command
+element and the associated normalized label for commands could be the target of
+cross references.
 
 =back
 

@@ -3670,7 +3670,8 @@ sub _set_root_commands_targets_node_files($) {
                 if (defined($self->get_conf('EXTENSION'))
                     and $self->get_conf('EXTENSION') ne '');
 
-    foreach my $target_element (@$labels_list) {
+    foreach my $element_label (@$labels_list) {
+      my ($target_element, $normalized_name) = @{$element_label};
       next if (not exists($target_element->{'extra'})
                or not $target_element->{'extra'}->{'is_target'});
       my $label_element = Texinfo::Common::get_label_element($target_element);
@@ -4885,7 +4886,8 @@ sub _node_redirections($$$$) {
     }
 
     my %redirection_filenames;
-    foreach my $target_element (@$labels_list) {
+    foreach my $element_label (@$labels_list) {
+      my ($target_element, $normalized_name) = @{$element_label};
       next if (not exists($target_element->{'extra'})
                or not $target_element->{'extra'}->{'is_target'});
       my $label_element = Texinfo::Common::get_label_element($target_element);
@@ -5577,7 +5579,8 @@ sub output_internal_links($) {
     my $labels_list = $self->{'document'}->labels_list();
     if (defined($labels_list)) {
       my %commands_lists;
-      foreach my $target_element (@$labels_list) {
+      foreach my $element_label (@$labels_list) {
+        my ($target_element, $normalized_name) = @{$element_label};
         next if (not exists($target_element->{'extra'})
                  or not $target_element->{'extra'}->{'is_target'});
 

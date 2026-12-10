@@ -1294,7 +1294,6 @@ static AV *
 build_target_elements_list (const LABEL_LIST *labels_list)
 {
   AV *target_array;
-  SV *sv;
   size_t i;
 
   dTHX;
@@ -1304,8 +1303,13 @@ build_target_elements_list (const LABEL_LIST *labels_list)
 
   for (i = 0; i < labels_list->number; i++)
     {
-      sv = newSVsv (labels_list->list[i].element->sv);
-      av_store (target_array, i, sv);
+      SV *sv_element = newSVsv (labels_list->list[i].element->sv);
+      SV *sv_normalized = newSVpv_utf8 (labels_list->list[i].identifier, 0);
+      AV *label_av = newAV ();
+      av_unshift (label_av, 2);
+      av_store (label_av, 1, sv_element);
+      av_store (label_av, 2, sv_normalized);
+      av_store (target_array, i, newRV_noinc ((SV *)label_av));
     }
 
   return target_array;

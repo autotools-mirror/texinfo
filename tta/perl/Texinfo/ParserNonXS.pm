@@ -5036,6 +5036,7 @@ sub _end_line($$$) {
 sub _check_register_target_element_label($$$$) {
   my ($self, $label_element, $target_element, $source_info) = @_;
 
+  my $normalized;
   if (defined($label_element)
       and !Texinfo::Common::empty_spaces_argument($label_element)) {
     my $external_link
@@ -5046,7 +5047,7 @@ sub _check_register_target_element_label($$$$) {
                                                         $label_element)),
                          $source_info);
     }
-    my $normalized
+    $normalized
       = Texinfo::Convert::NodeNameNormalization::convert_to_node_identifier(
           $label_element);
     if ($normalized !~ /[^-]/) {
@@ -5054,12 +5055,13 @@ sub _check_register_target_element_label($$$$) {
         Texinfo::Convert::Texinfo::convert_contents_to_texinfo(
                                                         $label_element)),
                                  $target_element->{'source_info'});
+      $normalized = undef;
     } else {
       $target_element->{'extra'} = {} if (!exists($target_element->{'extra'}));
       $target_element->{'extra'}->{'target_identifier'} = $normalized;
     }
   }
-  push @{$self->{'document'}->{'labels_list'}}, $target_element;
+  push @{$self->{'document'}->{'labels_list'}}, [$target_element, $normalized];
 }
 
 # Return 1 if an element is all whitespace.

@@ -354,7 +354,8 @@ sub label_targets($) {
   # initialized at document creation
   #$document->{'identifiers_target'} = {};
   if (exists($document->{'labels_list'})) {
-    foreach my $element (@{$document->{'labels_list'}}) {
+    foreach my $element_label (@{$document->{'labels_list'}}) {
+      my ($element, $identifier) = @$element_label;
       my $retval = _add_element_to_identifiers_target($document, $element);
       if (!$retval and exists($element->{'extra'})
           and defined($element->{'extra'}->{'target_identifier'})) {
@@ -378,13 +379,12 @@ sub label_targets($) {
   }
 }
 
-# Not clear whether this should be considered as a private function
-# here solely to reuse code, or if it should be considered to be public.
+# Currently a private function, but could have been public before.
 # There is no XS override but the function modifies Perl data that is also
 # in C when XS is used.  Therefore this function should only be called from
 # Perl if there is no XS used.
-sub register_label_element($$;$$) {
-  my ($document, $element, $error_messages, $debug) = @_;
+sub _register_label_element($$$;$$) {
+  my ($document, $element, $identifier, $error_messages, $debug) = @_;
 
   my $retval = _add_element_to_identifiers_target($document, $element);
   if (!$retval) {
@@ -392,7 +392,7 @@ sub register_label_element($$;$$) {
   }
   # TODO do not push at the end but have the caller give an information
   # on the element it should be after or before in the list?
-  push @{$document->{'labels_list'}}, $element;
+  push @{$document->{'labels_list'}}, [$element, $identifier];
   return $retval;
 }
 
@@ -455,8 +455,9 @@ sub sectioning_targets($;$) {
 
     $content->{'extra'}->{'target_identifier'} = $normalized;
 
-    register_label_element($document, $content, $document->{'error_messages'},
-                                              $document->get_conf('DEBUG'));
+    _register_label_element($document, $content, $normalized,
+                            $document->{'error_messages'},
+                            $document->get_conf('DEBUG'));
   }
 }
 
@@ -730,8 +731,9 @@ sub _new_node($$;$$) {
     }
   }
 
-  register_label_element($document, $node, $document->{'error_messages'},
-                                            $document->get_conf('DEBUG'));
+  _register_label_element($document, $node, $normalized,
+                          $document->{'error_messages'},
+                          $document->get_conf('DEBUG'));
 
   return $node;
 }
