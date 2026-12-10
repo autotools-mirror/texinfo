@@ -1,5 +1,10 @@
 2026-12-10  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/ParserNonXS.pm: remove _get_current_node_relations
+	unused and now incorrect function.
+
+2026-12-10  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/output_unit.c (split_by_node),
 	tta/perl/Texinfo/OutputUnits.pm (split_by_node): only split at nodes
 	that can be targets to references, such that, if split, they can be

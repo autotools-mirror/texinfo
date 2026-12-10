@@ -3844,19 +3844,6 @@ sub _associate_title_command_anchor($$$) {
   }
 }
 
-sub _get_current_node_relations($$) {
-  my ($self, $document) = @_;
-
-  if (exists($self->{'current_node'})) {
-    my $current_node = $self->{'current_node'};
-    my $nodes_list = $document->nodes_list();
-    my $node_relations
-      = $nodes_list->[$current_node->{'extra'}->{'node_number'} -1];
-    return $node_relations;
-  }
-  return undef;
-}
-
 # NOTE @c is allowed inside most brace commands although the result
 # will be different from TeX, typically for constructs like
 #   @uref{something  @comment a closing brace in comment } some text
