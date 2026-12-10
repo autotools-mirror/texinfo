@@ -283,6 +283,9 @@ FORMATTED_ERROR_MESSAGE_LIST *txi_ext_get_parser_error_messages (
 %newobject convert_to_identifier;
 char *convert_to_identifier (const ELEMENT *element);
 
+%newobject convert_to_node_identifier;
+char *convert_to_node_identifier (const ELEMENT *element);
+
 
 // Document interface
 
@@ -352,11 +355,24 @@ txi_ext_inline_get_element_by_identifier (DOCUMENT *document,
 }
 %}
 
-// register target element
-// swig_interface.h
-%rename(document_register_target_label) txi_ext_document_register_target_label;
-void txi_ext_document_register_target_label (DOCUMENT *document,
-                                        ELEMENT *target_element);
+// register label element
+%rename(document_register_label_in_list) txi_ext_document_register_label_in_list;
+%inline %{
+void txi_ext_document_register_label_in_list (DOCUMENT *document,
+                            ELEMENT *element, const char *normalized);
+%}
+
+%{
+void
+txi_ext_document_register_label_in_list (DOCUMENT *document,
+                            ELEMENT *element, const char *normalized)
+{
+  if (normalized)
+    register_label_in_list (&document->labels_list, element,
+                            strdup (normalized));
+}
+%}
+
 
 // Internal references registration
 

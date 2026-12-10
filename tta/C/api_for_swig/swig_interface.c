@@ -565,19 +565,6 @@ txi_ext_document_set_index_in_code (DOCUMENT *document,
 }
 
 void
-txi_ext_document_register_target_label (DOCUMENT *document,
-                                        ELEMENT *target_element)
-{
-  /* FIXME wrong to use target_identifier for that */
-  const char *normalized
-    = lookup_extra_string (target_element, AI_key_target_identifier);
-
-  if (normalized)
-    register_label_in_list (&document->labels_list, target_element,
-                            normalized);
-}
-
-void
 txi_ext_document_add_global_multi_command (DOCUMENT *document,
                                            ELEMENT *element)
 {

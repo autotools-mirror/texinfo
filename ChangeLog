@@ -1,5 +1,18 @@
 2026-12-10  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/swig/texinfo.i (convert_to_node_identifier): add.
+
+	* tta/C/api_for_swig/swig_interface.c, tta/swig/texinfo.i
+	(document_register_label_in_list): remove
+	document_register_target_label and
+	txi_ext_document_register_target_label.  Add
+	document_register_label_in_list.
+
+	* contrib/read_dump_tree/read_texinfo_tree_xml.py: update for changes
+	in tree.  Reindent.
+
+2026-12-10  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/tree_types.h: reorder enum and list.
 
 	* tta/perl/Texinfo/Convert/LaTeX.pm (_convert),

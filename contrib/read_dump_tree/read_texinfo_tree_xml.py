@@ -121,6 +121,26 @@ def empty_spaces_argument(txi_element):
             return False
     return True
 
+def get_non_empty_brace_args(txi_element):
+    contents_nr = Texinfo.element_children_number(txi_element)
+    args = []
+    for i in range(0, contents_nr):
+        arg = Texinfo.element_get_child(txi_element, i)
+        if Texinfo.element_type(arg) == 'spaces_after_cmd_before_arg':
+            continue
+        if empty_spaces_argument(arg):
+            args.append(None)
+        else:
+            args.append(arg)
+    return args
+
+# based on labels.c check_register_target_element_label
+def check_register_target_element_label(document, label_element, txi_element):
+    normalized = Texinfo.convert_to_node_identifier(label_element)
+    if re.search(r'[^-]', normalized):
+        Texinfo.document_register_label_in_list(document, txi_element,
+                                                normalized)
+
 # add information not already in the tree, in indices, global info,
 # global commands, structuring commands lists...
 def start_element_set_document_info(document, txi_element, current_node,
@@ -129,7 +149,8 @@ def start_element_set_document_info(document, txi_element, current_node,
     # code in end_line_misc_line
     if Texinfo.element_command_is_root(txi_element):
         if cmdname != 'node':
-            section_relations = Texinfo.place_document_section_in_list(document, txi_element)
+            section_relations = \
+                Texinfo.place_document_section_in_list(document, txi_element)
             if section_relations is not None:
                 if cmdname != "part":
                     if current_node is not None:
@@ -146,8 +167,8 @@ def start_element_set_document_info(document, txi_element, current_node,
                 else:
                     current_part = section_relations
         else:
-            Texinfo.document_register_target_label(document, txi_element)
-            node_relations = Texinfo.place_document_node_in_list(document, txi_element)
+            node_relations = Texinfo.place_document_node_in_list(document,
+                                                                 txi_element)
             if node_relations is not None:
                 current_node = node_relations
 
@@ -156,20 +177,18 @@ def start_element_set_document_info(document, txi_element, current_node,
                     current_part.part_following_node = node_relations
     elif Texinfo.element_command_is_sectioning_heading(txi_element) \
          or cmdname == "xrefname":
-        heading_relations = Texinfo.place_document_heading_in_list(document, txi_element)
+        heading_relations = Texinfo.place_document_heading_in_list(document,
+                                                                   txi_element)
         if current_node:
             associate_title_command_anchor (current_node, txi_element,
                                             None, heading_relations)
     elif cmdname == "float":
-        Texinfo.document_register_target_label(document, txi_element)
         float_type = Texinfo.element_attribute_string(txi_element, 'float_type')
         if float_type is not None:
             # the C char is used, not the float_type string, as the python string
             # will be reused when it goes out of scope
             Texinfo.add_to_document_listoffloats(document,
                                                  txi_element, current_section)
-    elif cmdname == "anchor" or cmdname == "namedanchor":
-        Texinfo.document_register_target_label(document, txi_element)
     elif cmdname == 'menu':
         if current_node is not None:
             parent = Texinfo.element_parent(txi_element)
@@ -196,18 +215,21 @@ def start_element_set_document_info(document, txi_element, current_node,
                                                              'node_content')
         if do_register is None:
             do_register = Texinfo.element_attribute_integer_list(txi_element,
-                                                                 'manual_content')
+                                                                'manual_content')
         if do_register is not None:
             Texinfo.document_register_internal_reference(document, txi_element)
     elif cmdname == 'synindex' or cmdname == 'syncodeindex':
-        txi_misc_args = Texinfo.element_attribute_string_list(txi_element, 'misc_args')
+        txi_misc_args = Texinfo.element_attribute_string_list(txi_element,
+                                                              'misc_args')
         if txi_misc_args is not None:
             misc_args = string_list_to_list(txi_misc_args)
-            Texinfo.document_set_merged_index(document, misc_args[0], misc_args[1])
+            Texinfo.document_set_merged_index(document, misc_args[0],
+                                              misc_args[1])
             if cmdname == 'syncodeindex':
                 Texinfo.document_set_index_in_code(document, misc_args[0], 1)
     elif cmdname == 'defindex' or cmdname == 'defcodeindex':
-        txi_misc_args = Texinfo.element_attribute_string_list(txi_element, 'misc_args')
+        txi_misc_args = Texinfo.element_attribute_string_list(txi_element,
+                                                              'misc_args')
         if txi_misc_args is not None:
             misc_args = string_list_to_list(txi_misc_args)
             if cmdname == 'defindex':
@@ -215,7 +237,8 @@ def start_element_set_document_info(document, txi_element, current_node,
             else:
                 Texinfo.document_set_index_in_code(document, misc_args[0], 1)
     elif cmdname == 'documentencoding':
-        encoding_name = Texinfo.element_attribute_string(txi_element, 'encoding_name')
+        encoding_name = Texinfo.element_attribute_string(txi_element,
+                                                         'encoding_name')
         if encoding_name is not None:
             current_encoding = encoding_name
 
@@ -230,7 +253,21 @@ def start_element_set_document_info(document, txi_element, current_node,
 def end_element_set_document_info(document, txi_element, current_node,
                              current_section, current_part, current_encoding):
     cmdname = Texinfo.element_cmdname(txi_element)
-    if Texinfo.element_command_is_ref(txi_element):
+    if cmdname == 'node' or cmdname == 'float':
+        arguments_line = Texinfo.element_get_child(txi_element, 0)
+        if cmdname == 'node':
+            arg = Texinfo.element_get_child(arguments_line, 0)
+        elif Texinfo.element_children_number(arguments_line) >= 2:
+            arg = Texinfo.element_get_child(arguments_line, 1)
+        else:
+            return
+        if not empty_spaces_argument(arg):
+            check_register_target_element_label(document, arg, txi_element)
+    elif cmdname == "anchor" or cmdname == "namedanchor":
+        args = get_non_empty_brace_args(txi_element)
+        if len(args) > 0 and args[0] is not None:
+            check_register_target_element_label(document, args[0], txi_element)
+    elif Texinfo.element_command_is_ref(txi_element):
         # code in handle_close_brace
         contents_nr = Texinfo.element_children_number(txi_element)
         if contents_nr > 0:
@@ -242,8 +279,8 @@ def end_element_set_document_info(document, txi_element, current_node,
                 if Texinfo.element_type(content) == "brace_arg":
                     arg_nr += 1
                     if arg_nr == 1:
-                        do_register = Texinfo.element_attribute_integer_list(content,
-                                                                      'node_content')
+                        do_register = Texinfo.element_attribute_integer_list(
+                                                      content, 'node_content')
                         if do_register is None:
                             break
                     elif (link_or_inforef and arg_nr == 2
@@ -255,7 +292,8 @@ def end_element_set_document_info(document, txi_element, current_node,
                         do_register = None
                         break
             if do_register is not None:
-                Texinfo.document_register_internal_reference(document, txi_element)
+                Texinfo.document_register_internal_reference(document,
+                                                             txi_element)
 
 Texinfo.setup()
 input_file_path = args.input_file
