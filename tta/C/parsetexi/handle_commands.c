@@ -953,11 +953,12 @@ handle_line_command (ELEMENT *current, const char **line_inout,
 
           if (cmd == CM_nodedescription)
             {
-              if (current_node)
+              if (current_node.node)
                 {
-                  if (!current_node->node_descriptions)
-                    current_node->node_descriptions = new_const_element_list ();
-                  add_to_const_element_list (current_node->node_descriptions,
+                  if (!current_node.node->node_descriptions)
+                    current_node.node->node_descriptions
+                       = new_const_element_list ();
+                  add_to_const_element_list (current_node.node->node_descriptions,
                                              command_e);
                 }
             }
@@ -1134,10 +1135,10 @@ handle_line_command (ELEMENT *current, const char **line_inout,
             line_warn ("@author not meaningful outside "
           "`@titlepage', `@documentinfo' and `@quotation' environments");
         }
-      else if (cmd == CM_dircategory && current_node)
+      else if (cmd == CM_dircategory && current_node.node)
         line_warn ("@dircategory after first node");
-      else if (cmd == CM_printindex && current_node)
-        current_node->element->flags |= EF_node_isindex;
+      else if (cmd == CM_printindex && current_node.node)
+        current_node.node->element->flags |= EF_node_isindex;
 
 
       if (parsed_command_data(data_cmd).flags & CF_def)
@@ -1267,7 +1268,7 @@ handle_block_command (ELEMENT *current, const char **line_inout,
                                                  .dircategory_direntry,
                                  block);
 
-          if (current_node)
+          if (current_node.node)
             {
               if (cmd == CM_direntry && global_parser_conf->show_menu)
                 {
@@ -1279,9 +1280,9 @@ handle_block_command (ELEMENT *current, const char **line_inout,
                     line_warn ("@menu in invalid context");
                   else
                     {
-                      if (!current_node->menus)
-                        current_node->menus = new_const_element_list ();
-                      add_to_const_element_list (current_node->menus, block);
+                      if (!current_node.node->menus)
+                        current_node.node->menus = new_const_element_list ();
+                      add_to_const_element_list (current_node.node->menus, block);
                     }
                 }
             }
@@ -1292,12 +1293,12 @@ handle_block_command (ELEMENT *current, const char **line_inout,
       /* BLOCK_other */
       else if (cmd == CM_nodedescriptionblock)
         {
-          if (current_node)
+          if (current_node.node)
             {
-              if (!current_node->node_long_descriptions)
-                current_node->node_long_descriptions
+              if (!current_node.node->node_long_descriptions)
+                current_node.node->node_long_descriptions
                                    = new_const_element_list ();
-              add_to_const_element_list (current_node->node_long_descriptions,
+              add_to_const_element_list (current_node.node->node_long_descriptions,
                                          block);
             }
         }

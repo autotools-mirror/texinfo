@@ -507,7 +507,7 @@ parse_line_command_args (ELEMENT *line_command)
                       ("printing an index `%s' merged in another one, `%s'",
                        arg, i2->name);
                   }
-                if (!current_node && !current_section
+                if (!current_node.node && !current_section
                       && nesting_context.regions_stack.number == 0)
                   {
                     line_warn ("printindex before document beginning: "
@@ -1620,7 +1620,9 @@ end_line_misc_line (ELEMENT *current)
                                               current);
           add_extra_integer (current, AI_key_node_number,
                              parsed_document->nodes_list.number);
-          current_node = node_relations;
+
+          current_node.node = node_relations;
+          current_node.normalized = node_normalized;
         }
 
       if (current_part && !current_part->part_associated_section
@@ -1872,7 +1874,7 @@ end_line_misc_line (ELEMENT *current)
         current = begin_preformatted (current);
     }
 
-  if (cmd == CM_setfilename && (current_node || current_section))
+  if (cmd == CM_setfilename && (current_node.node || current_section))
     command_warn (misc_cmd, "@setfilename after the first element");
   else if (cmd == CM_columnfractions)
     {
@@ -1898,15 +1900,15 @@ end_line_misc_line (ELEMENT *current)
           if (cmd != CM_part)
             {
              /* associate section with the current node as its title. */
-              if (current_node)
+              if (current_node.node)
                 {
-                  associate_title_command_anchor (current_node, current,
+                  associate_title_command_anchor (current_node.node, current,
                                                   section_relations, 0);
-                  if (!current_node->associated_section)
+                  if (!current_node.node->associated_section)
                     {
                       /* Set 'associated_section' key for a node relations. */
-                      current_node->associated_section = section_relations;
-                      section_relations->associated_node = current_node;
+                      current_node.node->associated_section = section_relations;
+                      section_relations->associated_node = current_node.node;
                     }
                 }
 
@@ -1928,9 +1930,9 @@ end_line_misc_line (ELEMENT *current)
           else /* if (cmd == CM_part) */
             {
               current_part = section_relations;
-              if (current_node)
+              if (current_node.node)
                 {
-                  if (!(current_node->associated_section))
+                  if (!(current_node.node->associated_section))
                     line_warn ("@node precedes @part, but parts may not be "
                                "associated with nodes");
                 }
@@ -1947,8 +1949,8 @@ end_line_misc_line (ELEMENT *current)
                                         command_element);
      add_extra_integer (command_element, AI_key_heading_number,
                         parsed_document->headings_list.number);
-     if (current_node)
-       associate_title_command_anchor (current_node, command_element,
+     if (current_node.node)
+       associate_title_command_anchor (current_node.node, command_element,
                                        0, heading_relations);
    }
 

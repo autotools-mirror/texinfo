@@ -121,23 +121,23 @@ enum extra_type {
   ai_key(section_number, integer) \
   \
   ai_key(alias_of, string) \
-  ai_key(infoenclose_begin, string) \
   ai_key(def_command, string) \
   ai_key(documentlanguage, string) \
   ai_key(documentscript, string) \
   ai_key(element_node, string) \
   ai_key(element_region, string) \
-  ai_key(infoenclose_end, string) \
   ai_key(float_number, string) \
   ai_key(float_type, string) \
-  ai_key(target_identifier, string) \
   ai_key(index_ignore_chars, string) \
+  ai_key(infoenclose_begin, string) \
+  ai_key(infoenclose_end, string) \
   ai_key(input_encoding_name, string) \
   ai_key(macro_name, string) \
   ai_key(normalized_target, string) \
   ai_key(original_def_cmdname, string) \
   ai_key(section_heading_number, string) \
   ai_key(sortas, string) \
+  ai_key(target_identifier, string) \
   ai_key(text_arg, string) \
   ai_key(translation_context, string) \
   \
@@ -300,6 +300,11 @@ typedef struct SECTION_RELATIONS {
 } SECTION_RELATIONS;
 
 def_list_type(SECTION_RELATIONS_LIST, struct SECTION_RELATIONS *);
+
+typedef struct NODE_RELATIONS_LABEL {
+    NODE_RELATIONS *node;
+    const char *normalized;
+} NODE_RELATIONS_LABEL;
 
 /* not used in parser */
 typedef struct SECTIONING_ROOT {

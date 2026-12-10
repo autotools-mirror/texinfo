@@ -99,7 +99,8 @@ initialize_parsing (enum context root_ct)
   /* initialize document state */
   global_kbdinputstyle = kbd_distinct;
 
-  current_node = 0;
+  current_node.node = 0;
+  current_node.normalized = 0;
   current_section = 0;
   current_part = 0;
   source_marks_reset_counters ();

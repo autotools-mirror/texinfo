@@ -163,7 +163,7 @@ my %parser_document_state_initialization = (
   # parsing information still relevant at the end of the parsing
   'kbdinputstyle' => 'distinct',  #
   'source_mark_counters' => {},   #
-  #'current_node'    => undef,     # last seen node relations.
+  #'current_node'    => undef,     # last seen node relations and identifier.
   #'current_section' => undef,     # last seen section relations.
   #'current_part'    => undef,     # last seen part relations.
 
@@ -3728,8 +3728,8 @@ sub _enter_index_entry($$$$) {
     $element->{'extra'}->{'element_region'}
       = $self->{'nesting_context'}->{'regions_stack'}->[-1];
   } elsif (exists($self->{'current_node'})) {
-    $element->{'extra'}->{'element_node'}
-      = $self->{'current_node'}->{'element'}->{'extra'}->{'target_identifier'};
+    my $normalized_node = $self->{'current_node'}->[1];
+    $element->{'extra'}->{'element_node'} = $normalized_node;
   } elsif (!exists($self->{'current_section'})) {
     # NOTE depending on the location, format and presence of @printindex,
     # an index entry out of node and sections may be correctly formatted (or
@@ -4158,7 +4158,7 @@ sub _end_line_misc_line($$$) {
     if (defined($normalized)) {
       $node_relations
         = _add_to_relations_list($document, 'node', $current);
-      $self->{'current_node'} = $node_relations;
+      $self->{'current_node'} = [$node_relations, $normalized];
     }
     if (exists($self->{'current_part'})) {
       my $part_relations = $self->{'current_part'};
@@ -4351,7 +4351,7 @@ sub _end_line_misc_line($$$) {
     if ($command ne 'node' and $command ne 'part') {
       # associate section with the current node as its title.
       if (exists($self->{'current_node'})) {
-        my $node_relations = $self->{'current_node'};
+        my $node_relations = $self->{'current_node'}->[0];
         _associate_title_command_anchor($node_relations, $command_element,
                                         $section_relations);
         if (!exists($node_relations->{'associated_section'})) {
@@ -4373,7 +4373,7 @@ sub _end_line_misc_line($$$) {
     } elsif ($command eq 'part') {
       $self->{'current_part'} = $section_relations;
       if (exists($self->{'current_node'})) {
-        my $node_relations = $self->{'current_node'};
+        my $node_relations = $self->{'current_node'}->[0];
         if (!exists($node_relations->{'associated_section'})) {
           _line_warn($self, sprintf(__(
       "\@node precedes \@%s, but parts may not be associated with nodes"),
@@ -4387,7 +4387,8 @@ sub _end_line_misc_line($$$) {
     my $heading_relations = _add_to_relations_list($document, 'heading',
                                                    $command_element);
     if (exists($self->{'current_node'})) {
-      _associate_title_command_anchor($self->{'current_node'},
+      my $node_relations = $self->{'current_node'}->[0];
+      _associate_title_command_anchor($node_relations,
                                     $command_element, $heading_relations);
     }
   }
@@ -6238,7 +6239,7 @@ sub _handle_line_command($$$$$$) {
                                               'source_info' => {%$source_info} });
       if ($command eq 'nodedescription') {
         if (exists($self->{'current_node'})) {
-          my $node_relations = $self->{'current_node'};
+          my $node_relations = $self->{'current_node'}->[0];
           $node_relations->{'node_descriptions'} = []
             if (!exists($node_relations->{'node_descriptions'}));
           push @{$node_relations->{'node_descriptions'}}, $command_e;
@@ -6373,7 +6374,7 @@ sub _handle_line_command($$$$$$) {
       # Record that @printindex occurs in this node so we know it
       # is an index node.
       if (exists($self->{'current_node'})) {
-        my $node_relations = $self->{'current_node'};
+        my $node_relations = $self->{'current_node'}->[0];
         $node_relations->{'element'}->{'extra'} = {}
            if (!exists($node_relations->{'element'}->{'extra'}));
         $node_relations->{'element'}->{'extra'}->{'node_isindex'} = 1;
@@ -6484,7 +6485,7 @@ sub _handle_block_command($$$$$) {
         } elsif ($command eq 'menu') {
           if (!(exists($current->{'cmdname'}))
               or $root_commands{$current->{'cmdname'}}) {
-            my $node_relations = $self->{'current_node'};
+            my $node_relations = $self->{'current_node'}->[0];
             $node_relations->{'menus'} = []
               if (!exists($node_relations->{'menus'}));
             push @{$node_relations->{'menus'}}, $block;
@@ -6500,7 +6501,7 @@ sub _handle_block_command($$$$$) {
       $block->{'items_count'} = 0;
     } elsif ($command eq 'nodedescriptionblock') {
       if (exists($self->{'current_node'})) {
-        my $node_relations = $self->{'current_node'};
+        my $node_relations = $self->{'current_node'}->[0];
         $node_relations->{'node_long_descriptions'} = []
           if (!exists($node_relations->{'node_long_descriptions'}));
         push @{$node_relations->{'node_long_descriptions'}}, $block;

@@ -1,5 +1,20 @@
 2026-12-10  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/tree_types.h (NODE_RELATIONS_LABEL),
+	tta/C/parsetexi/end_line.c (end_line_misc_line),
+	tta/C/parsetexi/indices.c (enter_index_entry),
+	tta/C/parsetexi/parser.c (current_node), tta/C/parsetexi/parser_api.c
+	(initialize_parsing), tta/perl/Texinfo/ParserNonXS.pm
+	(_enter_index_entry, _end_line_misc_line): add NODE_RELATIONS_LABEL
+	and use it to store the current node relations with the associated
+	normalized label.  Use the label in enter_index_entry.  Use a pair in
+	an array reference in Perl for current_node.  Update users of the
+	current node relation.
+
+	* tta/C/main/tree_types.h (AI_KEYS_LIST): reorder.
+
+2026-12-10  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/targets.c (add_element_to_identifiers_target)
 	(register_label_element), tta/perl/Texinfo/StructuringNonXS.pm
 	(_add_element_to_identifiers_target, label_targets)

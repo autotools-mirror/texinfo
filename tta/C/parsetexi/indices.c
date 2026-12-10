@@ -281,15 +281,15 @@ enter_index_entry (enum command_id index_type_cmd,
       enum command_id region = *top_(command) (&nesting_context.regions_stack);
       add_extra_string_dup (element, AI_key_element_region, command_name (region));
     }
-  else if (current_node)
-    {
-      const char *normalized = lookup_extra_string (current_node->element,
-                                                    AI_key_target_identifier);
-      add_extra_string_dup (element, AI_key_element_node, normalized);
+  else if (current_node.normalized)
+    {/* NOTE if the node is a duplicate, the index entry will end up associated
+        to the other node */
+      add_extra_string_dup (element, AI_key_element_node,
+                            current_node.normalized);
     }
 
   if (nesting_context.regions_stack.number == 0
-      && !current_node && !current_section)
+      && !current_node.node && !current_section)
     line_warn ("entry for index `%s' outside of any node", idx->name);
 }
 

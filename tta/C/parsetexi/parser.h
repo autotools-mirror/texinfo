@@ -113,7 +113,7 @@ extern DOCUMENT *parsed_document;
 
 extern C_HASHMAP warned_deprecated_commands;
 
-extern NODE_RELATIONS *current_node;
+extern NODE_RELATIONS_LABEL current_node;
 extern const SECTION_RELATIONS *current_section;
 extern SECTION_RELATIONS *current_part;
 
