@@ -86,7 +86,6 @@ set_labels_identifiers_target (const LABEL_LIST *labels, C_HASHMAP *hashmap,
         }
       else
         {
-          l->element->flags |= EF_is_target;
           add_extra_string_dup (l->element, AI_key_target_identifier,
                                 l->identifier);
 
@@ -156,8 +155,6 @@ add_element_to_identifiers_target (DOCUMENT *document, ELEMENT *element,
                                                       normalized);
       if (!target)
         {
-          element->flags |= EF_is_target;
-
           add_extra_string_dup (element, AI_key_target_identifier,
                                 normalized);
 

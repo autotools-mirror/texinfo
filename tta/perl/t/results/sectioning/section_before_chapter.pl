@@ -12,7 +12,6 @@ $result_tree_text{'section_before_chapter'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@section C2 l1 {section}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
@@ -24,7 +23,6 @@ $result_tree_text{'section_before_chapter'} = '*document_root C3
     {spaces_after_argument: \\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l3 {chapter}
- |is_target:{1}
  |section_heading_number:{2}
  |section_level:{2}
  |section_number:{2}

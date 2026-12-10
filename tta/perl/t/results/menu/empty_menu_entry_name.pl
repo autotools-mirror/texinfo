@@ -12,7 +12,6 @@ $result_tree_text{'empty_menu_entry_name'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C4 l1 {first}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
@@ -58,7 +57,6 @@ $result_tree_text{'empty_menu_entry_name'} = '*document_root C3
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {aaa}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{aaa}
   *arguments_line C1

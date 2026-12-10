@@ -12,7 +12,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -30,7 +29,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {@atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
   *arguments_line C1
@@ -106,7 +104,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
   {empty_line:\\n}
  *normal_command@node C1 l7 {s @atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e}
  |added_element:{1}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{s-_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
   *arguments_line C1
@@ -183,7 +180,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {@acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8.27@dmn {in}}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
   *arguments_line C1
@@ -259,7 +255,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
   {empty_line:\\n}
  *normal_command@node C1 l12 {s @acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8@asis{.}27@dmn {in}}
  |added_element:{1}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{s-AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
   *arguments_line C1
@@ -340,7 +335,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {@link {@atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e} @ref {@acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8.27@dmn {in}}}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a-AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
   *arguments_line C1
@@ -496,7 +490,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
   {empty_line:\\n}
  *normal_command@node C1 l17 {s @atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e @acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8@asis{.}27@dmn {in}}
  |added_element:{1}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{s-_0040-TeX-_00a1-_00c6-_1ebd-e_030a-AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
   *arguments_line C1
@@ -649,7 +642,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l19 {@link {external, , manuuuu} @ref {,,,, This} @link {, , lman}}
- |is_target:{1}
  |node_number:{8}
  |target_identifier:{external-This-lman}
   *arguments_line C1
@@ -725,7 +717,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
   {empty_line:\\n}
  *normal_command@node C1 l22 {s external This lman}
  |added_element:{1}
- |is_target:{1}
  |node_number:{9}
  |target_identifier:{s-external-This-lman}
   *arguments_line C1
@@ -787,7 +778,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text:phoo,;,:}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l25 {@phoo {aphb}}
- |is_target:{1}
  |node_number:{10}
  |target_identifier:{aphb}
   *arguments_line C1
@@ -817,7 +807,6 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
   {empty_line:\\n}
  *normal_command@node C1 l28 {s @phoo {aphb}}
  |added_element:{1}
- |is_target:{1}
  |node_number:{11}
  |target_identifier:{s-aphb}
   *arguments_line C1

@@ -1332,7 +1332,10 @@ find_element_from_sv (const CONVERTER *converter, const DOCUMENT *document_in,
               ELEMENT *element_found
                 = find_identifier_target
                       (&document->identifiers_target, identifier);
-         /* check the element found in case of multiple defined identifier */
+         /* elements with target_identifier set should be the only one
+            that can be found, but it is was not the case before, and it
+            is better to check more.
+            check the element found */
               if (element_found && element_hv
                                     == (HV *) SvRV ((SV *) element_found->sv))
                 return element_found;

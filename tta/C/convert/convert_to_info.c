@@ -769,8 +769,10 @@ info_output (CONVERTER *self, DOCUMENT *document)
           const ELEMENT *element = target_location->tl.target_element;
           STRING_WITH_WIDTH node_name_width;
           const char *prefix;
+          const char *identifier
+            = lookup_extra_string (element, AI_key_target_identifier);
 
-          if (!(element->flags & EF_is_target))
+          if (!identifier)
             continue;
 
           plaintext_node_name (self, element, &node_name_width);
@@ -1010,7 +1012,6 @@ info_format_footnotes (CONVERTER *self, const OUTPUT_UNIT *output_unit)
                                            footnotes_node_arg);
           add_element_to_element_contents (footnotes_node,
                                            footnote_arguments_line);
-          footnotes_node->flags |= EF_is_target;
           add_extra_string (footnotes_node, AI_key_target_identifier,
                             footnote_node_id);
 
@@ -1057,7 +1058,6 @@ info_format_footnotes (CONVERTER *self, const OUTPUT_UNIT *output_unit)
               xasprintf (&footnote_anchor_id, "%s%s", identifier,
                          footnote_anchor_postfix_e->e.text->text);
 
-              footnote_anchor->flags |= EF_is_target;
               add_extra_string (footnote_anchor, AI_key_target_identifier,
                                 footnote_anchor_id);
               add_to_element_contents (footnote_anchor, footnote_anchor_arg);
@@ -1587,7 +1587,8 @@ info_format_node (CONVERTER *self, const ELEMENT *node,
 {
   PLAINTEXT_CONVERTER_STATE *self_plaintext = self->plaintext_converter;
   const char *output_filename;
-  int is_target = (node->flags & EF_is_target);
+  const char *identifier
+    = lookup_extra_string (node, AI_key_target_identifier);
   int quoting_required = 0;
   int file_name_quoting_required = 0;
   STRING_WITH_WIDTH node_name_width;
@@ -1598,7 +1599,7 @@ info_format_node (CONVERTER *self, const ELEMENT *node,
   COUNT_CONTEXT *count_context
         = top_(count_context) (&self_plaintext->count_context);
 
-  if (!is_target)
+  if (!identifier)
     return;
 
   plaintext_node_name (self, node, &node_name_width);

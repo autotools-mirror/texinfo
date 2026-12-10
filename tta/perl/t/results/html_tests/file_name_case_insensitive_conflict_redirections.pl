@@ -12,7 +12,6 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -30,7 +29,6 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C7 l4 {Chapter}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
@@ -58,7 +56,6 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
        {spaces_after_argument:\\n}
     *table_definition C4
      *normal_command@anchor C1 l9
-     |is_target:{1}
      |target_identifier:{foo}
       *brace_arg C1
        {normal_text:foo}
@@ -79,7 +76,6 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
        {spaces_after_argument:\\n}
     *table_definition C4
      *normal_command@anchor C1 l13
-     |is_target:{1}
      |target_identifier:{Foo}
       *brace_arg C1
        {normal_text:Foo}

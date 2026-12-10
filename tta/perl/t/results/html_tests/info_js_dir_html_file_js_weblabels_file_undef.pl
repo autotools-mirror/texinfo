@@ -12,7 +12,6 @@ $result_tree_text{'info_js_dir_html_file_js_weblabels_file_undef'} = '*document_
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -30,7 +29,6 @@ $result_tree_text{'info_js_dir_html_file_js_weblabels_file_undef'} = '*document_
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1

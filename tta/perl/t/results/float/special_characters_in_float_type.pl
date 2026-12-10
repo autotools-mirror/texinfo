@@ -12,7 +12,6 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -30,7 +29,6 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
@@ -52,7 +50,6 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
   |float_number:{1.1}
   |float_type:{A < " `` ` \' \' \\aaa . --- in var}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{L-_003c-_0022-_0060_0060-_0060-_0027-_0027-_005caaa-_002e-_002d_002d_002d-in-var}
    *arguments_line C2
     *block_line_arg C5

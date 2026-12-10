@@ -57,7 +57,6 @@ $result_tree_text{'documentdescription'} = '*document_root C2
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@top C1 l5 {top}
- |is_target:{1}
  |section_level:{0}
  |section_number:{1}
  |target_identifier:{Top}

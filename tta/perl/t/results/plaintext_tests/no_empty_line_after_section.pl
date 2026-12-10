@@ -14,7 +14,6 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
   *paragraph C1
    {normal_text:Text\\n}
  *normal_command@top C3 l2 {top}
- |is_target:{1}
  |section_level:{0}
  |section_number:{1}
  |target_identifier:{Top}
@@ -27,7 +26,6 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
    {normal_text:Other text\\n}
   {empty_line:\\n}
  *normal_command@chapter C4 l5 {chap}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
@@ -51,7 +49,6 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
      {rawline_text:c}
      {spaces_after_argument:\\n}
  *normal_command@section C4 l10 {sec}
- |is_target:{1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
@@ -74,7 +71,6 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
     {normal_text:3}
     {spaces_after_argument:\\n}
  *normal_command@section C5 l14 {after sp}
- |is_target:{1}
  |section_heading_number:{1.2}
  |section_level:{2}
  |section_number:{4}

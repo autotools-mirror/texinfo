@@ -7859,13 +7859,13 @@ html_convert_heading_command (CONVERTER *self, const enum command_id cmd,
         {
           const ELEMENT *associated_title_command
             = node_relations->associated_title_command;
-          const char *normalized = lookup_extra_string (element,
+          const char *identifier = lookup_extra_string (element,
                                                     AI_key_target_identifier);
           if (output_unit && output_unit->unit_node
               && output_unit->unit_node == node_relations
               && !associated_title_command)
             {
-              if (!strcmp (normalized, "Top"))
+              if (!strcmp (identifier, "Top"))
                 heading_level = 0;
               else
                 {
@@ -11640,9 +11640,9 @@ html_open_node_part_command (CONVERTER *self, const enum command_id cmd,
           int node_is_top = 0;
           if (node_element)
             {
-              const char *normalized = lookup_extra_string (node_element,
+              const char *identifier = lookup_extra_string (node_element,
                                                   AI_key_target_identifier);
-              if (normalized && !strcmp (normalized, "Top"))
+              if (identifier && !strcmp (identifier, "Top"))
                 {
                   node_is_top = 1;
                   in_skipped_node_top = 1;

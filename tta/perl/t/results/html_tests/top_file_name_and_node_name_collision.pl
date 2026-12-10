@@ -12,7 +12,6 @@ $result_tree_text{'top_file_name_and_node_name_collision'} = '*document_root C6
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {my node}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{my-node}
   *arguments_line C1
@@ -31,7 +30,6 @@ $result_tree_text{'top_file_name_and_node_name_collision'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {other node}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{other-node}
   *arguments_line C1
@@ -50,7 +48,6 @@ $result_tree_text{'top_file_name_and_node_name_collision'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@top C2 l7 {top}
- |is_target:{1}
  |section_level:{1}
  |section_number:{3}
  |target_identifier:{Top}

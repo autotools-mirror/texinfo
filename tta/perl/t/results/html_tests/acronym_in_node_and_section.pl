@@ -12,7 +12,6 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -30,7 +29,6 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
@@ -49,7 +47,6 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {sec define}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{sec-define}
   *arguments_line C1
@@ -77,7 +74,6 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {sec here is @acronym{GHJ}}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{sec-here-is-GHJ}
   *arguments_line C1

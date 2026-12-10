@@ -19,7 +19,6 @@ $result_tree_text{'customize_translations'} = '*document_root C15
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -37,7 +36,6 @@ $result_tree_text{'customize_translations'} = '*document_root C15
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {Chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1
@@ -68,7 +66,6 @@ $result_tree_text{'customize_translations'} = '*document_root C15
     {normal_text:fr}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l13 {Chapter fr}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Chapter-fr}
   *arguments_line C1
@@ -92,7 +89,6 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l18 {section fr}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{section-fr}
   *arguments_line C1
@@ -118,7 +114,6 @@ $result_tree_text{'customize_translations'} = '*document_root C15
     {normal_text:de}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l22 {Chapter de}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{Chapter-de}
   *arguments_line C1
@@ -149,7 +144,6 @@ $result_tree_text{'customize_translations'} = '*document_root C15
     {normal_text:de_AT}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l28 {Chapter de_AT}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{Chapter-de_005fAT}
   *arguments_line C1
@@ -173,7 +167,6 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l33 {Last chapter}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{Last-chapter}
   *arguments_line C1

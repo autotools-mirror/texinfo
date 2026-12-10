@@ -17,7 +17,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -91,7 +90,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {node}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{node}
   *arguments_line C1
@@ -123,7 +121,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {chap}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{chap}
   *arguments_line C1
@@ -147,7 +144,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l17 {for example @ref{node} (@pxref{node}) (@pxref{Top,,, file, Manual})}
- |is_target:{1}
  |section_heading_number:{2.1}
  |section_level:{2}
  |section_number:{4}
@@ -184,7 +180,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l19 {@ref{node, cross ref name}  node, crossref arg2}
- |is_target:{1}
  |section_heading_number:{2.2}
  |section_level:{2}
  |section_number:{5}
@@ -204,7 +199,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l21 {@ref{@code{node},, @samp{title}}  code node, samptitle arg3}
- |is_target:{1}
  |section_heading_number:{2.3}
  |section_level:{2}
  |section_number:{6}
@@ -229,7 +223,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l23 {@ref{@code{node},,, file name} code node, file name}
- |is_target:{1}
  |section_heading_number:{2.4}
  |section_level:{2}
  |section_number:{7}
@@ -252,7 +245,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l25 {@ref{node,,,, Manual } node and manual}
- |is_target:{1}
  |section_heading_number:{2.5}
  |section_level:{2}
  |section_number:{8}
@@ -275,7 +267,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l27 {@ref{Top,,,, Manual } Top and manual}
- |is_target:{1}
  |section_heading_number:{2.6}
  |section_level:{2}
  |section_number:{9}
@@ -298,7 +289,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l29 {@ref{,,,, Manual } no node just manual}
- |is_target:{1}
  |section_heading_number:{2.7}
  |section_level:{2}
  |section_number:{10}
@@ -319,7 +309,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l31 {@ref{,,, file name} no node just file name}
- |is_target:{1}
  |section_heading_number:{2.8}
  |section_level:{2}
  |section_number:{11}
@@ -338,7 +327,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l33 {@inforef{a, b, c} inforef a b c}
- |is_target:{1}
  |section_heading_number:{2.9}
  |section_level:{2}
  |section_number:{12}
@@ -360,7 +348,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument: \\n}
   {empty_line:\\n}
  *normal_command@section C2 l35 {(@pxref{ Top ,,, file name }) pxref Top file name, spaces}
- |is_target:{1}
  |section_heading_number:{2.10}
  |section_level:{2}
  |section_number:{13}
@@ -385,7 +372,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l37 {(@pxref{,,, file name }) pxref file name only, spaces}
- |is_target:{1}
  |section_heading_number:{2.11}
  |section_level:{2}
  |section_number:{14}
@@ -406,7 +392,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l39 {@xref{Top,,,filename}, xref Top filename only, no spaces}
- |is_target:{1}
  |section_heading_number:{2.12}
  |section_level:{2}
  |section_number:{15}
@@ -426,7 +411,6 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l41 {@xref{,,,filename}. xref filename only, no spaces}
- |is_target:{1}
  |section_heading_number:{2.13}
  |section_level:{2}
  |section_number:{16}

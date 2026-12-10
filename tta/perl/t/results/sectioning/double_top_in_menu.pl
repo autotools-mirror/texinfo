@@ -12,7 +12,6 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C5 l1 {ToP}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C2

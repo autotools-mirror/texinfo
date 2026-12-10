@@ -12,7 +12,6 @@ $result_tree_text{'ignored_text'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C2 l1 {before ignore}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{before-ignore}
   *arguments_line C1

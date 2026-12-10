@@ -24,7 +24,6 @@ This: [U0]
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@top C1 l3 {top}
- |is_target:{1}
  |section_level:{0}
  |section_number:{2}
  |target_identifier:{Top}

@@ -17,7 +17,6 @@ FastForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@top C2 l1 {top}
- |is_target:{1}
  |section_level:{0}
  |section_number:{1}
  |target_identifier:{Top}
@@ -38,7 +37,6 @@ FastBack: [U0]
 Next: [U2]
 Up: [U0]
  *normal_command@unnumbered C2 l3 {unnumbered}
- |is_target:{1}
  |section_level:{1}
  |section_number:{2}
  |target_identifier:{unnumbered}
@@ -60,7 +58,6 @@ Next: [U4]
 Prev: [U1]
 Up: [U0]
  *normal_command@chapter C2 l5 {First chapter}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{3}
@@ -81,7 +78,6 @@ FastForward: [U4]
 FastBack: [U2]
 Up: [U2]
  *normal_command@section C2 l7 {second}
- |is_target:{1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{4}
@@ -104,7 +100,6 @@ Next: [U8]
 Prev: [U2]
 Up: [U0]
  *normal_command@chapter C2 l9 {Chapter}
- |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{5}
@@ -125,7 +120,6 @@ FastForward: [U8]
 FastBack: [U4]
 Up: [U4]
  *normal_command@section C2 l11 {Section of chapter}
- |is_target:{1}
  |section_heading_number:{2.1}
  |section_level:{2}
  |section_number:{6}
@@ -147,7 +141,6 @@ FastBack: [U4]
 Next: [U7]
 Up: [U5]
  *normal_command@subsection C2 l13 {subsection 1}
- |is_target:{1}
  |section_heading_number:{2.1.1}
  |section_level:{3}
  |section_number:{7}
@@ -169,7 +162,6 @@ FastBack: [U4]
 Prev: [U6]
 Up: [U5]
  *normal_command@subsection C2 l15 {subsection 2}
- |is_target:{1}
  |section_heading_number:{2.1.2}
  |section_level:{3}
  |section_number:{8}
@@ -189,7 +181,6 @@ FastBack: [U4]
 Prev: [U4]
 Up: [U0]
  *normal_command@chapter C1 l17 {Chapter 2}
- |is_target:{1}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{9}

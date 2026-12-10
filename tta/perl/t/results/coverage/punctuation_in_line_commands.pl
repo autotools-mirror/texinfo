@@ -14,7 +14,6 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {node! After punc}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{node_0021-After-punc}
@@ -76,7 +75,6 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |float_number:{1}
   |float_type:{float type! After punc}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{float-label_0021-After-punc}
    *arguments_line C2
     *block_line_arg C2
@@ -104,7 +102,6 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |float_number:{2}
   |float_type:{float type! After punc}
   |global_command_number:{2}
-  |is_target:{1}
   |target_identifier:{label-with-caption}
    *arguments_line C2
     *block_line_arg C2

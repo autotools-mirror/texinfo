@@ -18,7 +18,6 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
     *paragraph C3
      {normal_text:Cop. }
      *normal_command@anchor C1 l2
-     |is_target:{1}
      |target_identifier:{a-in-copying}
       *brace_arg C1
       |element_region:{copying}
@@ -45,7 +44,6 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
      *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@anchor C1 l9
-    |is_target:{1}
     |target_identifier:{a-in-titlepage}
      *brace_arg C1
      |element_region:{titlepage}
@@ -63,7 +61,6 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l13 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -81,7 +78,6 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {Chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1

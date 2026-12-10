@@ -12,7 +12,6 @@ $result_tree_text{'section_below_unnumbered_no_top'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@unnumbered C1 l1 {U}
- |is_target:{1}
  |section_level:{1}
  |section_number:{1}
  |target_identifier:{U}
@@ -22,7 +21,6 @@ $result_tree_text{'section_below_unnumbered_no_top'} = '*document_root C3
     {normal_text:U}
     {spaces_after_argument:\\n}
  *normal_command@section C1 l2 {S}
- |is_target:{1}
  |section_level:{2}
  |section_number:{2}
  |target_identifier:{S}

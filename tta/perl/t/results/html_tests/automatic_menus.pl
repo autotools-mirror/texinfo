@@ -12,7 +12,6 @@ $result_tree_text{'automatic_menus'} = '*document_root C9
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -30,7 +29,6 @@ $result_tree_text{'automatic_menus'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
@@ -54,7 +52,6 @@ $result_tree_text{'automatic_menus'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {sec}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{sec}
   *arguments_line C1
@@ -78,7 +75,6 @@ $result_tree_text{'automatic_menus'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {sec after}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{sec-after}
   *arguments_line C1

@@ -16,7 +16,6 @@ Forward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@chapter C2 l1 {chapter}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}

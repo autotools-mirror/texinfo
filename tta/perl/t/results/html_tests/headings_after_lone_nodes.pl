@@ -12,7 +12,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -30,7 +29,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
@@ -49,7 +47,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l7 {Qt}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Qt}
   *arguments_line C1
@@ -69,7 +66,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
    {normal_text:Some text\\n}
   {empty_line:\\n}
  *normal_command@node C20 l12 {Other}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{Other}
   *arguments_line C1
@@ -79,7 +75,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l14
-  |is_target:{1}
   |target_identifier:{toto}
    *brace_arg C1
     {normal_text:toto}
@@ -158,7 +153,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l38 {Not associated}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{Not-associated}
   *arguments_line C1
@@ -179,7 +173,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l44 {2 not}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{2-not}
   *arguments_line C1
@@ -210,7 +203,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l52 {3 not}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{3-not}
   *arguments_line C1
@@ -241,7 +233,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l60 {4 not}
- |is_target:{1}
  |node_number:{8}
  |target_identifier:{4-not}
   *arguments_line C1
@@ -266,7 +257,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l66 {5 not}
- |is_target:{1}
  |node_number:{9}
  |target_identifier:{5-not}
   *arguments_line C1
@@ -305,7 +295,6 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l74 {subnode}
- |is_target:{1}
  |node_number:{10}
  |target_identifier:{subnode}
   *arguments_line C1

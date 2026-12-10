@@ -12,7 +12,6 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -75,7 +74,6 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {node1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{node1}
   *arguments_line C1
@@ -98,7 +96,6 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@anchor C1 l15
-   |is_target:{1}
    |target_identifier:{in-nodescription}
     *brace_arg C1
      {normal_text:in nodescription}
@@ -134,7 +131,6 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    |float_number:{1.1}
    |float_type:{tfloat}
    |global_command_number:{1}
-   |is_target:{1}
    |target_identifier:{f1}
     *arguments_line C2
      *block_line_arg C2
@@ -170,7 +166,6 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l29 {node2}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{node2}

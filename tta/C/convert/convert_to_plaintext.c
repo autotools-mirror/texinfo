@@ -2377,8 +2377,9 @@ menu (CONVERTER *self, const ELEMENT *menu_command)
           const char *identifier
            = lookup_extra_string (self_plaintext->current_node,
                                   AI_key_target_identifier);
-          c_hashmap_register (&self_plaintext->seenmenus,
-                              identifier, 0);
+          if (identifier)
+            c_hashmap_register (&self_plaintext->seenmenus,
+                                identifier, 0);
         }
     }
 }

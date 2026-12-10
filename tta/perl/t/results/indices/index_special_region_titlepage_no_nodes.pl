@@ -27,7 +27,6 @@ $result_tree_text{'index_special_region_titlepage_no_nodes'} = '*document_root C
       {normal_text:Copying this document}
       {spaces_after_argument:\\n}
     *normal_command@anchor C1 index_special_region.texi:l6
-    |is_target:{1}
     |target_identifier:{Copying-information}
      *brace_arg C1
      |element_region:{copying}
@@ -41,7 +40,6 @@ $result_tree_text{'index_special_region_titlepage_no_nodes'} = '*document_root C
      |global_command_number:{1}
       *brace_command_context C5
        *normal_command@anchor C1 index_special_region.texi:l9
-       |is_target:{1}
        |target_identifier:{Public-domain-reference}
         *brace_arg C1
         |element_region:{copying}
@@ -88,7 +86,6 @@ $result_tree_text{'index_special_region_titlepage_no_nodes'} = '*document_root C
       {normal_text:Titlepage index}
       {spaces_after_argument:\\n}
     *normal_command@anchor C1 index_special_region.texi:l22
-    |is_target:{1}
     |target_identifier:{Titlepage-anchor}
      *brace_arg C1
      |element_region:{titlepage}
@@ -101,7 +98,6 @@ $result_tree_text{'index_special_region_titlepage_no_nodes'} = '*document_root C
      |global_command_number:{2}
       *brace_command_context C5
        *normal_command@anchor C1 index_special_region.texi:l24
-       |is_target:{1}
        |target_identifier:{Titlepage-footnote-anchor}
         *brace_arg C1
         |element_region:{titlepage}
@@ -131,7 +127,6 @@ $result_tree_text{'index_special_region_titlepage_no_nodes'} = '*document_root C
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 index_special_region.texi:l33 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -148,7 +143,6 @@ $result_tree_text{'index_special_region_titlepage_no_nodes'} = '*document_root C
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@chapter C15 index_special_region.texi:l35 {Chapter}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
@@ -273,7 +267,6 @@ $result_tree_text{'index_special_region_titlepage_no_nodes'} = '*document_root C
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_special_region.texi:l59 {Copying and indices}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{Copying-and-indices}

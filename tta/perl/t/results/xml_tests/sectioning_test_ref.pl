@@ -12,7 +12,6 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -33,7 +32,6 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    {normal_text:In T.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
@@ -55,7 +53,6 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    {normal_text:In c1.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {sec}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{sec}
   *arguments_line C1
@@ -77,7 +74,6 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    {normal_text:In s1.1.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chap2}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{chap2}
   *arguments_line C1

@@ -17,7 +17,6 @@ $result_tree_text{'no_argument_and_contents'} = '*document_root C3
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@top C2 l3 {for example}
- |is_target:{1}
  |section_level:{0}
  |section_number:{1}
  |target_identifier:{for-example}

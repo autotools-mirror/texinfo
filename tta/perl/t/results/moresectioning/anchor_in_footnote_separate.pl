@@ -18,7 +18,6 @@ $result_tree_text{'anchor_in_footnote_separate'} = '*document_root C5
      {normal_text:separate}
      {spaces_after_argument:\\n}
  *normal_command@node C1 l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -43,7 +42,6 @@ $result_tree_text{'anchor_in_footnote_separate'} = '*document_root C5
      *paragraph C3
       {normal_text:in footnote\\n}
       *normal_command@anchor C1 l6
-      |is_target:{1}
       |target_identifier:{Anchor-in-footnote}
        *brace_arg C1
         {normal_text:Anchor in footnote}
@@ -72,7 +70,6 @@ $result_tree_text{'anchor_in_footnote_separate'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1

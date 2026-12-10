@@ -20,7 +20,6 @@ NodeForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -89,7 +88,6 @@ NodeBack: [U0]
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l11 {a node after part}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{a-node-after-part}
   *arguments_line C4
@@ -116,7 +114,6 @@ NodeBack: [U0]
    {normal_text:After a node after part\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {chapter}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{chapter}
   *arguments_line C4

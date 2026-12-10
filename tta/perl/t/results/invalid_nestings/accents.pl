@@ -34,7 +34,6 @@ $result_tree_text{'accents'} = '*document_root C1
    *normal_command@^ C1 l5
     *brace_container C1
      *normal_command@anchor C1 l5
-     |is_target:{1}
      |target_identifier:{truc}
       *brace_arg C1
        {normal_text:truc}

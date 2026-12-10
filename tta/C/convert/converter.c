@@ -2468,24 +2468,18 @@ set_output_units_files (CONVERTER *self,
                      = file_output_unit->unit_contents.list[j];
                   if (root_command->e.c->cmd == CM_node)
                     {
-                      const ELEMENT *node_target = 0;
-                      const char *normalized
+                      const char *identifier
                            = lookup_extra_string (root_command,
                                                   AI_key_target_identifier);
-                      if (normalized)
-                        node_target
-                         = find_identifier_target (
-                                  &self->document->identifiers_target,
-                                  normalized);
                    /* double node are not normalized, they are handled here */
-                      if (!node_target)
+                      if (!identifier)
                         text_append (&file_name_text, "unknown_node");
                       else
                         {
                           const ELEMENT *arguments_line
                             = root_command->e.c->contents.list[0];
                           char *node_filename
-                            = node_information_filename (self, normalized,
+                            = node_information_filename (self, identifier,
                           /* node label is the first arguments_line content,
                              the first argument on the line */
                                       arguments_line->e.c->contents.list[0]);

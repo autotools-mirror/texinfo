@@ -18,7 +18,6 @@ NodeForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@node C4 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -59,7 +58,6 @@ NodeUp: (manual3)
 NodeForward: (manual1)
 NodeBack: [U0]
  *normal_command@node C1 l7 {chap first}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap-first}
   *arguments_line C4

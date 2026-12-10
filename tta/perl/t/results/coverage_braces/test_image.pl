@@ -153,7 +153,6 @@ $result_tree_text{'test_image'} = '*document_root C3
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l12 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -162,7 +161,6 @@ $result_tree_text{'test_image'} = '*document_root C3
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@node C16 l13 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
@@ -421,7 +419,6 @@ $result_tree_text{'test_image'} = '*document_root C3
   |float_number:{1}
   |float_type:{Image}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{Image-with-commands}
    *arguments_line C2
     *block_line_arg C2

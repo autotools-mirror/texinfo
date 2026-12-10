@@ -18,7 +18,6 @@ $result_tree_text{'section_on_index_entry_line'} = '*document_root C2
     {normal_text:a}
     {spaces_after_argument: }
  *normal_command@section C3 l1 {b}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}

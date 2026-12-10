@@ -19,14 +19,12 @@ $result_tree_text{'top_is_an_anchor_and_node'} = '*document_root C2
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *normal_command@anchor C1 l3
-  |is_target:{1}
   |target_identifier:{Top}
    *brace_arg C1
     {normal_text:Top}
   {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {some node}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{some-node}
   *arguments_line C1

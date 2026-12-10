@@ -14,7 +14,6 @@ $result_tree_text{'some_at_commands_in_ref_nodes_transliterate'} = '*document_ro
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -93,7 +92,6 @@ $result_tree_text{'some_at_commands_in_ref_nodes_transliterate'} = '*document_ro
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {A @sc{sc @~n @aa{} @TeX{}} node @"i @"{@dotless{i}} @`{@=E} @l{} @,{@\'C} @exclamdown{}}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{A-sc-_00f1-_00e5-TeX-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
   *arguments_line C1

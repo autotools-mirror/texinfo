@@ -20,7 +20,6 @@ $result_tree_text{'contents_at_document_begin_separate_element'} = '*document_ro
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 contents_at_document_begin.texi:l5 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -62,7 +61,6 @@ $result_tree_text{'contents_at_document_begin_separate_element'} = '*document_ro
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 contents_at_document_begin.texi:l14 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1

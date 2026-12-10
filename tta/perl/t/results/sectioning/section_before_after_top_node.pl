@@ -12,7 +12,6 @@ $result_tree_text{'section_before_after_top_node'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@unnumbered C2 l1 {before}
- |is_target:{1}
  |section_level:{1}
  |section_number:{1}
  |target_identifier:{before}
@@ -23,7 +22,6 @@ $result_tree_text{'section_before_after_top_node'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -41,7 +39,6 @@ $result_tree_text{'section_before_after_top_node'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C3 l6 {Chapter}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{3}

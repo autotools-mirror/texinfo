@@ -807,7 +807,8 @@ sub _convert_argument_and_end_line($$) {
 sub _output_anchor($) {
   my $element = shift;
 
-  if (exists($element->{'extra'}) and $element->{'extra'}->{'is_target'}) {
+  if (exists($element->{'extra'})
+      and exists($element->{'extra'}->{'target_identifier'})) {
     # FIXME DocBook 5 id -> xml:id
     return "<anchor id=\"$element->{'extra'}->{'target_identifier'}\"/>";
   } else {

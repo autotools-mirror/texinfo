@@ -12,7 +12,6 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
  *before_node_section C18
   *preamble
   *normal_command@anchor C1 l1
-  |is_target:{1}
   |target_identifier:{An-anchor}
    *brace_arg C1
     {normal_text:An anchor}
@@ -44,7 +43,6 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
       {normal_text:In footnote.\\n}
      {empty_line:\\n}
      *normal_command@anchor C1 l11
-     |is_target:{1}
      |target_identifier:{Anchor-in-footnote}
       *brace_arg C1
        {normal_text:Anchor in footnote}
@@ -64,7 +62,6 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
   |float_number:{1}
   |float_type:{}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{float-anchor}
    *arguments_line C2
     *block_line_arg C1
@@ -120,7 +117,6 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l30 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -138,7 +134,6 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l33 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1

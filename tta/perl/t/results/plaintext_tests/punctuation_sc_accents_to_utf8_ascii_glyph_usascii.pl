@@ -24,7 +24,6 @@ $result_tree_text{'punctuation_sc_accents_to_utf8_ascii_glyph_usascii'} = '*docu
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 punctuation_small_case_accents_us_ascii.texi:l5 {top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -42,7 +41,6 @@ $result_tree_text{'punctuation_sc_accents_to_utf8_ascii_glyph_usascii'} = '*docu
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 punctuation_small_case_accents_us_ascii.texi:l8 {node chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{node-chap}
   *arguments_line C1

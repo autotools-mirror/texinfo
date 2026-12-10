@@ -19,7 +19,6 @@ NodeForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@node C1 character_and_spaces_in_refs_text.texi:l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -83,7 +82,6 @@ NodeUp: [U0]
 NodeForward: [U2]
 NodeBack: [U0]
  *normal_command@node C1 character_and_spaces_in_refs_text.texi:l9 {node to avoid DocBook or LaTeX ignored}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{node-to-avoid-DocBook-or-LaTeX-ignored}
   *arguments_line C1
@@ -197,7 +195,6 @@ NodeBack: [U0]
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 character_and_spaces_in_refs_text.texi:l27
-  |is_target:{1}
   |target_identifier:{_0028texinfo_0029Cross-References}
    *brace_arg C1
     {normal_text:(texinfo)Cross References}
@@ -218,7 +215,6 @@ NodeUp: [U0]
 NodeForward: [U3]
 NodeBack: [U1]
  *normal_command@node C1 character_and_spaces_in_refs_text.texi:l29 {other nodes}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{other-nodes}
   *arguments_line C4
@@ -305,7 +301,6 @@ NodeUp: [U2]
 NodeForward: [U4]
 NodeBack: [U2]
  *normal_command@node C2 character_and_spaces_in_refs_text.texi:l38 {!_"#$%&\'()*+-.}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
   *arguments_line C4
@@ -342,7 +337,6 @@ NodeUp: [U2]
 NodeForward: [U5]
 NodeBack: [U3]
  *normal_command@node C2 character_and_spaces_in_refs_text.texi:l40 {/;<=>?[\\]^_`|~}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
   *arguments_line C4
@@ -375,7 +369,6 @@ NodeUp: [U2]
 NodeForward: [U3]
 NodeBack: [U4]
  *normal_command@node C2 character_and_spaces_in_refs_text.texi:l42 {local   node}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{local-node}
   *arguments_line C4

@@ -568,6 +568,7 @@ void
 txi_ext_document_register_target_label (DOCUMENT *document,
                                         ELEMENT *target_element)
 {
+  /* FIXME wrong to use target_identifier for that */
   const char *normalized
     = lookup_extra_string (target_element, AI_key_target_identifier);
 

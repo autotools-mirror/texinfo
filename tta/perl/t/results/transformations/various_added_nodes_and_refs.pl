@@ -13,7 +13,6 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   *preamble
  *normal_command@node C1 l1 {Top}
  |added_element:{1}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -32,7 +31,6 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@node C1 l3 {a node [+1+]}
  |added_element:{1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{a-node-_005b_002b1_002b_005d}
   *arguments_line C1
@@ -53,7 +51,6 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@node C1 l5 {a node @code{in code}}
  |added_element:{1}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{a-node-in-code}
   *arguments_line C1
@@ -84,7 +81,6 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@node C1 l7 {a @comma{}@comma{} node @code{a@comma{}b@comma{}}}
  |added_element:{1}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{a-_002c_002c-node-a_002cb_002c}
   *arguments_line C1
@@ -120,7 +116,6 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@node C1 l9 {@asis{(}in paren(too  aaa}
  |added_element:{1}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{_0028in-paren_0028too-aaa}
   *arguments_line C1
@@ -143,7 +138,6 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@node C1 l11 {changed @code{node} and (@samp{file})}
  |added_element:{1}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{changed-node-and-_0028file_0029}
   *arguments_line C1
@@ -194,7 +188,6 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@node C1 l13 {@asis{} [+1+]}
  |added_element:{1}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{-_005b_002b1_002b_005d}
   *arguments_line C1
@@ -217,7 +210,6 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@node C1 l15 {a@asis{::}b@asis{	} c}
  |added_element:{1}
- |is_target:{1}
  |node_number:{8}
  |target_identifier:{a_003a_003ab-c}
   *arguments_line C1
@@ -245,7 +237,6 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@node C1 l17 {a node [+2+]}
  |added_element:{1}
- |is_target:{1}
  |node_number:{9}
  |target_identifier:{a-node-_005b_002b2_002b_005d}
   *arguments_line C1

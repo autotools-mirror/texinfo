@@ -1015,7 +1015,6 @@ $result_tree_text{'bib_example'} = '*document_root C9
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 bib-example.texi:l30 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -1077,7 +1076,6 @@ $result_tree_text{'bib_example'} = '*document_root C9
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 bib-example.texi:l39 {Introduction}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Introduction}
   *arguments_line C1
@@ -1172,7 +1170,6 @@ $result_tree_text{'bib_example'} = '*document_root C9
    {normal_text:currently supported in Texinfo.\\n}
   {empty_line:\\n}
  *normal_command@node C1 bib-example.texi:l46 {References}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{References}
   *arguments_line C1
@@ -1242,7 +1239,6 @@ $result_tree_text{'bib_example'} = '*document_root C9
    |item_number:{1}
     {ignorable_spaces_after_command:\\n}
     *normal_command@anchor C1 bib-example.texi:l51:@mybibitem
-    |is_target:{1}
     |target_identifier:{LaTeX2e}
      *brace_arg C1
       {normal_text:LaTeX2e}

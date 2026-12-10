@@ -18,7 +18,6 @@ $result_tree_text{'novalidate'} = '*document_root C2
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C5 l4 {first}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C2

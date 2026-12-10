@@ -107,7 +107,6 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
       >*block_line_arg C1
        >{spaces_before_argument:\\n}
  *normal_command@node C1 sample_utf8.texi:l27 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -181,7 +180,6 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sample_utf8.texi:l41 {第一章（First Chapter）}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_7b2c_4e00_7ae0_ff08First-Chapter_ff09}
   *arguments_line C1
@@ -259,7 +257,6 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sample_utf8.texi:l61 {Second Chapter AE ĄĘ ae ąę}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Second-Chapter-AE-_0104_0118-ae-_0105_0119}
   *arguments_line C1
@@ -281,7 +278,6 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    {normal_text:Zażółć gęślą jaźń!\\n}
   {empty_line:\\n}
  *normal_command@node C1 sample_utf8.texi:l66 {Index node}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{Index-node}

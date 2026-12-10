@@ -14,7 +14,6 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
    {empty_line:\\n}
   *preamble
  *normal_command@node C4 l2 {first}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
@@ -92,7 +91,6 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l16 {@sc{node}}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{node}
   *arguments_line C1

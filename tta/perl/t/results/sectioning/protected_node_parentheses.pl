@@ -14,7 +14,6 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {first}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
@@ -56,7 +55,6 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C8 l9 {@asis{(}manual) name}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_0028manual_0029-name}
   *arguments_line C1
@@ -69,7 +67,6 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l11
-  |is_target:{1}
   |target_identifier:{_0028manual2_0029-name2}
    *brace_arg C2
     *normal_command@asis C1 l11

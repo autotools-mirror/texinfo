@@ -12,7 +12,6 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -21,7 +20,6 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@node C5 l2 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
@@ -42,7 +40,6 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
   |float_number:{1}
   |float_type:{fl}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{label}
    *arguments_line C2
     *block_line_arg C2

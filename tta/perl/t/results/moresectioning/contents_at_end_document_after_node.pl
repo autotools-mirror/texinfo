@@ -12,7 +12,6 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -51,7 +50,6 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l8 {chap}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
@@ -63,7 +61,6 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l10 {a node}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{a-node}
   *arguments_line C4

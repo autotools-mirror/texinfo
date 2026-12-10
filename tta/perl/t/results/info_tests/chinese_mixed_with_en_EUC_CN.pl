@@ -28,7 +28,6 @@ $result_tree_text{'chinese_mixed_with_en_EUC_CN'} = '*document_root C6
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 chinese_mixed_with_en_EUC_CN.texi:l5 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -49,7 +48,6 @@ $result_tree_text{'chinese_mixed_with_en_EUC_CN'} = '*document_root C6
    {normal_text:Example of english and chinese, chinese aligned or not.\\n}
   {empty_line:\\n}
  *normal_command@node C1 chinese_mixed_with_en_EUC_CN.texi:l10 {Mixed english and chinese}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Mixed-english-and-chinese}
   *arguments_line C1

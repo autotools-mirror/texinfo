@@ -16,7 +16,6 @@ $result_tree_text{'unknown_node_in_menu_novalidate'} = '*document_root C2
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C3 l3 {first}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1

@@ -15,7 +15,6 @@ $result_tree_text{'contents_in_middle_section'} = '*document_root C10
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 contents_in_middle_section.texi:l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -57,7 +56,6 @@ $result_tree_text{'contents_in_middle_section'} = '*document_root C10
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 contents_in_middle_section.texi:l12 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
@@ -108,7 +106,6 @@ $result_tree_text{'contents_in_middle_section'} = '*document_root C10
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 contents_in_middle_section.texi:l21 {section}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{section}
   *arguments_line C1
@@ -134,7 +131,6 @@ $result_tree_text{'contents_in_middle_section'} = '*document_root C10
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 contents_in_middle_section.texi:l27 {section1}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{section1}
   *arguments_line C1

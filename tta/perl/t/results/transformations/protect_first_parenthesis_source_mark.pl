@@ -25,7 +25,6 @@ $result_tree_text{'protect_first_parenthesis_source_mark'} = '*document_root C1
       {spaces_after_argument:\\n}
    {empty_line:\\n}
   *normal_command@anchor C1 l5
-  |is_target:{1}
   |target_identifier:{_0028some-text_0029-aa_002c_002c}
    *brace_arg C2
     *normal_command@asis C1

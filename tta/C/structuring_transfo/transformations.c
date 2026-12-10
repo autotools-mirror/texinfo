@@ -609,16 +609,17 @@ complete_node_menu (NODE_RELATIONS *node_relations,
         {
           const NODE_RELATIONS *node_entry_relations = node_childs->list[i];
           const ELEMENT *node_entry = node_entry_relations->element;
-          const char *normalized = lookup_extra_string (node_entry,
+          const char *entry_identifier = lookup_extra_string (node_entry,
                                                  AI_key_target_identifier);
-          if (normalized)
+          if (entry_identifier)
             {
               size_t j;
               ELEMENT *entry = 0;
 
               for (j = 0; j < existing_entries_nr; j++)
                 {
-                  if (!strcmp (existing_entries[j].normalized, normalized))
+                  if (!strcmp (existing_entries[j].normalized,
+                               entry_identifier))
                     {
                       current_menu = existing_entries[j].menu;
                       entry = existing_entries[j].entry;

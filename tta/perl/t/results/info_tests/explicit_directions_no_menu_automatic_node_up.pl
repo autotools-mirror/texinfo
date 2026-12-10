@@ -12,7 +12,6 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -34,7 +33,6 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
   {empty_line:\\n}
  *normal_command@node C1 l6 {Introduction}
  |added_element:{1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Introduction}
   *arguments_line C1
@@ -76,7 +74,6 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {Location}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Location}
   *arguments_line C4

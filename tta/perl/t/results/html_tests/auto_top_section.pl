@@ -13,7 +13,6 @@ $result_tree_text{'auto_top_section'} = '*document_root C3
   *preamble
  *normal_command@node C1 l1 {Top}
  |added_element:{1}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1

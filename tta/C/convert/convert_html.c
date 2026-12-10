@@ -2932,7 +2932,7 @@ html_node_redirections (CONVERTER *self,
           const ELEMENT *target_element;
           char *node_filename;
           LABEL *label = &label_targets->list[i];
-          const char *normalized;
+          const char *identifier;
           char *node_redirection_filename;
           size_t file_idx;
           const FILE_NAME_PATH_COUNTER *output_unit_file;
@@ -2954,9 +2954,9 @@ html_node_redirections (CONVERTER *self,
         is.  The other manual must use the same convention to get it
         right.  We do not do 'node_filename' as a redirection file
         either. */
-          normalized = lookup_extra_string (target_element,
+          identifier = lookup_extra_string (target_element,
                                             AI_key_target_identifier);
-          if (normalized && !strcmp (normalized, "Top")
+          if (identifier && !strcmp (identifier, "Top")
               && self->conf->TOP_NODE_FILE_TARGET.o.string)
             {
               node_filename = strdup (self->conf->TOP_NODE_FILE_TARGET.o.string);
@@ -2964,7 +2964,7 @@ html_node_redirections (CONVERTER *self,
           else
             {
               TARGET_FILENAME *target_filename
-                = html_standard_label_id_file (self, normalized, label_element,
+                = html_standard_label_id_file (self, identifier, label_element,
                               self->conf->EXTERNAL_CROSSREF_EXTENSION.o.string,
             html_default_options->options->EXTENSION.o.string);
               free (target_filename->target);
@@ -3098,7 +3098,7 @@ html_node_redirections (CONVERTER *self,
                 }
             }
 
-          if (add_translit_redirection && strcmp (normalized, "Top"))
+          if (add_translit_redirection && strcmp (identifier, "Top"))
             {
               /* based on converter.c node_information_filename */
               char *translit_filename;

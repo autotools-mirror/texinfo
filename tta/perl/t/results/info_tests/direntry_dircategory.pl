@@ -93,7 +93,6 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C1 direntry_dircategory.texi:l19 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -164,7 +163,6 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 direntry_dircategory.texi:l32 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1

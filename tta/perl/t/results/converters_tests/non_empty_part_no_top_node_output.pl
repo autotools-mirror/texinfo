@@ -25,7 +25,6 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
    {normal_text:Content before\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -87,7 +86,6 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
    {normal_text:Content I\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l17 {chap in Top node}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{4}
@@ -112,7 +110,6 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
    {normal_text:Content II\\n}
   {empty_line:\\n}
  *normal_command@node C1 l23 {part chapter node}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{part-chapter-node}
   *arguments_line C1
@@ -170,7 +167,6 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
    {normal_text:Content V\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l38 {with part no node}
- |is_target:{1}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{10}
@@ -195,7 +191,6 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
    {normal_text:Content VI\\n}
   {empty_line:\\n}
  *normal_command@node C2 l44 {node between part and chapter}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{node-between-part-and-chapter}
   *arguments_line C1

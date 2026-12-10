@@ -15,7 +15,6 @@ $result_tree_text{'topic_guide'} = '*document_root C13
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 topic_guide.texi:l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -68,7 +67,6 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 topic_guide.texi:l14 {guide1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{guide1}
   *arguments_line C1
@@ -131,7 +129,6 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 topic_guide.texi:l25 {topic1}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{topic1}
   *arguments_line C2
@@ -181,7 +178,6 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 topic_guide.texi:l36 {topic2}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{topic2}
   *arguments_line C3
@@ -236,7 +232,6 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 topic_guide.texi:l47 {topic3}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{topic3}
   *arguments_line C3
@@ -281,7 +276,6 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 topic_guide.texi:l57 {topic4}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{topic4}
   *arguments_line C1
@@ -326,7 +320,6 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 topic_guide.texi:l68 {topic5}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{topic5}
   *arguments_line C3
@@ -388,7 +381,6 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 topic_guide.texi:l80 {guide2}
- |is_target:{1}
  |node_number:{8}
  |target_identifier:{guide2}
   *arguments_line C1

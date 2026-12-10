@@ -12,7 +12,6 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C7 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1

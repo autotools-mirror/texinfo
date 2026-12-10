@@ -15,7 +15,6 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -61,7 +60,6 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {Chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1
@@ -173,7 +171,6 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
       >{spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_file.texi:l12 {Chapter in included file}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Chapter-in-included-file}
   *arguments_line C1
@@ -214,7 +211,6 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_file.texi:l19 {Section}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{Section}
   *arguments_line C1
@@ -255,7 +251,6 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_file.texi:l26 {Subsection}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{Subsection}
   *arguments_line C1
@@ -331,7 +326,6 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l30 {Second chapter}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{Second-chapter}
   *arguments_line C1

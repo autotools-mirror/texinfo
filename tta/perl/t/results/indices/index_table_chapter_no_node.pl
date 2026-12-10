@@ -15,7 +15,6 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 index_table.texi:l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -73,7 +72,6 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_table.texi:l11 {node with ftable and vtable}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{node-with-ftable-and-vtable}
   *arguments_line C1
@@ -190,7 +188,6 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_table.texi:l36 {node with printindex}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{node-with-printindex}
@@ -232,7 +229,6 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_table.texi:l43 {indices refs}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{indices-refs}
@@ -1186,7 +1182,6 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_table.texi:l181 {node}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{node}
   *arguments_line C4

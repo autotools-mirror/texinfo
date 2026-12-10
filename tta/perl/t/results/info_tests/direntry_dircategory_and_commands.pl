@@ -83,7 +83,6 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l15 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1

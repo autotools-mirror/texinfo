@@ -12,7 +12,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -71,7 +70,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l10 {c1}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
@@ -83,7 +81,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {n c2}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{n-c2}
   *arguments_line C1
@@ -102,7 +99,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l15 {s1}
- |is_target:{1}
  |section_heading_number:{2.1}
  |section_level:{2}
  |section_number:{4}
@@ -114,7 +110,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {n c3}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{n-c3}
   *arguments_line C4
@@ -169,7 +164,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l24 {C3 s1}
- |is_target:{1}
  |section_heading_number:{3.1}
  |section_level:{2}
  |section_number:{6}
@@ -181,7 +175,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l26 {n c3 s 2}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{n-c3-s-2}
   *arguments_line C1
@@ -200,7 +193,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l29 {c3 s3}
- |is_target:{1}
  |section_heading_number:{3.3}
  |section_level:{2}
  |section_number:{8}
@@ -212,7 +204,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l31 {c4}
- |is_target:{1}
  |section_heading_number:{4}
  |section_level:{1}
  |section_number:{9}
@@ -224,7 +215,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l33 {c3 s1}
- |is_target:{1}
  |section_heading_number:{4.1}
  |section_level:{2}
  |section_number:{10}
@@ -236,7 +226,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@subsection C2 l35 {c3 s1 s1}
- |is_target:{1}
  |section_heading_number:{4.1.1}
  |section_level:{3}
  |section_number:{11}
@@ -248,7 +237,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l37 {n c3 s1 s2}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{n-c3-s1-s2}
   *arguments_line C4
@@ -276,7 +264,6 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@appendix C1 l40 {appendix}
- |is_target:{1}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{13}

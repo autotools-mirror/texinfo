@@ -22,7 +22,6 @@ $result_tree_text{'center'} = '*document_root C1
       {normal_text:in titlefont}
     {normal_text: }
     *normal_command@anchor C1 l1
-    |is_target:{1}
     |target_identifier:{in-anchor}
      *brace_arg C1
       {normal_text:in anchor}

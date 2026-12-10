@@ -58,7 +58,9 @@ enum extra_type {
 #define EF_added_for_definition          0x0001
 /* in extra in Perl */
 #define EF_kbd_code                      0x0004
-#define EF_is_target                     0x0008
+/*
+#define EF_                     0x0008
+ */
 #define EF_omit_def_name_space           0x0010
 #define EF_not_after_command             0x0020
 /*
@@ -76,7 +78,6 @@ enum extra_type {
 #define EF_added_element                 0x2000
 
 /* @node: node_isindex, added_element
-   @node, @*anchor, @float, sectioning commands: is_target
    def_line for block/line for @def*x: omit_def_name_space
    @def*x: not_after_command
    @*table: command_as_argument_kbd_code
@@ -89,7 +90,6 @@ enum extra_type {
   ai_flag(added_element) \
   ai_flag(added_for_definition) \
   ai_flag(command_as_argument_kbd_code) \
-  ai_flag(is_target) \
   ai_flag(kbd_code) \
   ai_flag(node_isindex) \
   ai_flag(not_after_command) \
@@ -355,7 +355,7 @@ typedef struct {
 typedef struct {
     size_t label_number;
     const char *identifier;
- /* cannot be const because is_target is added */
+ /* cannot be const because target_identifier is added */
     ELEMENT *element;
  /* for label that is a duplicate, points to the element used in links */
     const ELEMENT *reference;

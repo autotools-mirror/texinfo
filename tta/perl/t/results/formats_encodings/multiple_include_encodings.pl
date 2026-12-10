@@ -77,7 +77,6 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 multiple_include_encodings.texi:l12 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -108,7 +107,6 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    >include<end;2><p:2>
   {empty_line:\\n}
  *normal_command@node C1 multiple_include_encodings.texi:l17 {ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
   *arguments_line C1
@@ -152,7 +150,6 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_japanese_shift_jis.texi:l5 {Preface}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Preface}
   *arguments_line C1
@@ -178,7 +175,6 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_japanese_shift_jis.texi:l13 {Introduction}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{Introduction}
   *arguments_line C1
@@ -220,7 +216,6 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_char_latin2_latin2_in_refs.texi:l3 {char latin2 latin2}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{5}
  |target_identifier:{char-latin2-latin2}
@@ -282,7 +277,6 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_char_latin2_latin2_in_refs.texi:l15 {Ą ą ˛ Ę ę}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{_0104-_0105-_02db-_0118-_0119}
   *arguments_line C1
@@ -329,7 +323,6 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_chinese_mixed_with_en_EUC_CN.texi:l3 {Mixed english and chinese EUC-CN}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{Mixed-english-and-chinese-EUC_002dCN}
   *arguments_line C1
@@ -414,7 +407,6 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_chinese_mixed_with_en.texi:l3 {Mixed chinese and english utf-8}
- |is_target:{1}
  |node_number:{8}
  |target_identifier:{Mixed-chinese-and-english-utf_002d8}
   *arguments_line C1

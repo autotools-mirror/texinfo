@@ -26,7 +26,6 @@ $result_tree_text{'thispart'} = '*document_root C11
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -55,7 +54,6 @@ $result_tree_text{'thispart'} = '*document_root C11
     {normal_text: The beginning}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l7 {first}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{first}
   *arguments_line C1
@@ -86,7 +84,6 @@ $result_tree_text{'thispart'} = '*document_root C11
     {normal_text:Part II}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l13 {second}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{second}
   *arguments_line C1
@@ -118,7 +115,6 @@ $result_tree_text{'thispart'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@appendix C3 l20 {Appendix}
- |is_target:{1}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{7}

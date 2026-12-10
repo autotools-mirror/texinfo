@@ -17,7 +17,6 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
   |float_number:{1}
   |float_type:{}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{label1}
    *arguments_line C2
     *block_line_arg C1
@@ -39,7 +38,6 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
   |float_number:{2}
   |float_type:{}
   |global_command_number:{2}
-  |is_target:{1}
   |target_identifier:{label2}
    *arguments_line C2
     *block_line_arg C1

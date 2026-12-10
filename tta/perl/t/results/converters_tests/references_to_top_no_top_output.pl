@@ -27,7 +27,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
     *paragraph C3
      {normal_text:Copying\\n}
      *normal_command@anchor C1 l6
-     |is_target:{1}
      |target_identifier:{a-in-copying}
       *brace_arg C1
       |element_region:{copying}
@@ -41,7 +40,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l9 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -62,7 +60,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
    {normal_text:Begin Top\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l14
-  |is_target:{1}
   |target_identifier:{a-in-top}
    *brace_arg C1
     {normal_text:a in top}
@@ -71,7 +68,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   *paragraph C3
    {normal_text:Paragraph }
    *normal_command@anchor C1 l16
-   |is_target:{1}
    |target_identifier:{a-in-paragraph-in-top}
     *brace_arg C1
      {normal_text:a in paragraph in top}
@@ -84,7 +80,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
      *paragraph C2
       {normal_text:in footnote }
       *normal_command@anchor C1 l18
-      |is_target:{1}
       |target_identifier:{a-in-footnote}
        *brace_arg C1
         {normal_text:a in footnote}
@@ -99,7 +94,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   |float_number:{1}
   |float_type:{list}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{My-Flist}
    *arguments_line C2
     *block_line_arg C2
@@ -112,7 +106,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
    *paragraph C3
     {normal_text:In Flist\\n}
     *normal_command@anchor C1 l24
-    |is_target:{1}
     |target_identifier:{a-in-float}
      *brace_arg C1
       {normal_text:a in float}
@@ -122,7 +115,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
      *paragraph C2
       {normal_text:Caption Flist. }
       *normal_command@anchor C1 l25
-      |is_target:{1}
       |target_identifier:{a-in-caption}
        *brace_arg C1
         {normal_text:a in caption}
@@ -146,7 +138,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
    {normal_text:End of Top\\n}
   {empty_line:\\n}
  *normal_command@node C1 l32 {chapter}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chapter}
@@ -223,7 +214,6 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   |float_number:{1.1}
   |float_type:{list}
   |global_command_number:{2}
-  |is_target:{1}
   |target_identifier:{Main-Flist}
    *arguments_line C2
     *block_line_arg C2

@@ -12,7 +12,6 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -71,7 +70,6 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chapter 1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter-1}
   *arguments_line C4
@@ -105,7 +103,6 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l13 {node between chapters}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{node-between-chapters}
   *arguments_line C1
@@ -115,7 +112,6 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {chapter 2}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{chapter-2}
   *arguments_line C1

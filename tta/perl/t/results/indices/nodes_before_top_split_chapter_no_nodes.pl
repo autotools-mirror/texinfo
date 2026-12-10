@@ -22,7 +22,6 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C6 nodes_before_top.texi:l6 {first before top}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{first-before-top}
@@ -81,7 +80,6 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C9 nodes_before_top.texi:l14 {node in menu before top}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{node-in-menu-before-top}
@@ -124,7 +122,6 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C13 nodes_before_top.texi:l23 {Top}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{Top}
@@ -196,7 +193,6 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 nodes_before_top.texi:l38 {chap first}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{chap-first}
@@ -269,7 +265,6 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 nodes_before_top.texi:l50 {second}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{5}
  |target_identifier:{second}
@@ -324,7 +319,6 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C6 nodes_before_top.texi:l58 {another}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{another}
   *arguments_line C4
@@ -368,7 +362,6 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C10 nodes_before_top.texi:l64 {a node}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{7}
  |target_identifier:{a-node}

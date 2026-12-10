@@ -12,7 +12,6 @@ $result_tree_text{'one_subsection_and_node'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {one node}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{one-node}
   *arguments_line C1

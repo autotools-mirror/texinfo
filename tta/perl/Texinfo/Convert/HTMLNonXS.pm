@@ -3672,13 +3672,12 @@ sub _set_root_commands_targets_node_files($) {
 
     foreach my $element_label (@$labels_list) {
       my ($target_element, $normalized_name) = @{$element_label};
-      next if (not exists($target_element->{'extra'})
-               or not $target_element->{'extra'}->{'is_target'});
+      next if (not exists($target_element->{'extra'}));
+      my $identifier = $target_element->{'extra'}->{'target_identifier'};
+      next if (!defined($identifier));
       my $label_element = Texinfo::Common::get_label_element($target_element);
       my ($node_filename, $target)
-        = _normalized_label_id_file($self,
-                 $target_element->{'extra'}->{'target_identifier'},
-                                           $label_element);
+        = _normalized_label_id_file($self, $identifier, $label_element);
       $node_filename .= $extension;
       if (defined($self->{'file_id_setting'}->{'node_file_name'})) {
         # a non defined filename is ok if called with convert, but not
@@ -4124,10 +4123,9 @@ sub _html_set_pages_files($$$$$$$$) {
         foreach my $root_command (@{$file_output_unit->{'unit_contents'}}) {
           if (exists($root_command->{'cmdname'})
               and $root_command->{'cmdname'} eq 'node') {
-            # double nodes do not have is_target set, they are handled here.
-            # (they are in general normalized).
+            # double nodes do not have target_identifier set
             if (!exists($root_command->{'extra'})
-                or !exists($root_command->{'extra'}->{'is_target'})) {
+                or !exists($root_command->{'extra'}->{'target_identifier'})) {
               $node_filename = 'unknown_node';
               $node_filename .= $extension;
 
@@ -4139,7 +4137,7 @@ sub _html_set_pages_files($$$$$$$$) {
                                   'file_info_path' => undef};
               }
             } else {
-              # Nodes with {'extra'}->{'is_target'} should always be in
+              # Nodes with target_identifier should always be in
               # 'identifiers_target', and thus in targets.  It is a bug otherwise.
               $node_filename
                 = $self->{'targets'}->{$root_command}->{'node_filename'};
@@ -4888,8 +4886,9 @@ sub _node_redirections($$$$) {
     my %redirection_filenames;
     foreach my $element_label (@$labels_list) {
       my ($target_element, $normalized_name) = @{$element_label};
-      next if (not exists($target_element->{'extra'})
-               or not $target_element->{'extra'}->{'is_target'});
+      next if (not exists($target_element->{'extra'}));
+      my $identifier = $target_element->{'extra'}->{'target_identifier'};
+      next if (!defined($identifier));
       my $label_element = Texinfo::Common::get_label_element($target_element);
       # filename may not be defined in case of an @anchor or similar in
       # @titlepage, and @titlepage is not used.
@@ -4897,17 +4896,16 @@ sub _node_redirections($$$$) {
       next if (!defined($filename));
 
       my $node_filename;
-      my $normalized = $target_element->{'extra'}->{'target_identifier'};
       # NOTE 'node_filename' is not used for Top, TOP_NODE_FILE_TARGET
       # is.  The other manual must use the same convention to get it
       # right.  We do not do 'node_filename' as a redirection file
       # either.
-      if ($normalized eq 'Top'
+      if ($identifier eq 'Top'
           and defined($self->get_conf('TOP_NODE_FILE_TARGET'))) {
         $node_filename = $self->get_conf('TOP_NODE_FILE_TARGET');
       } else {
         my ($target_filebase, $external_file_extension, $id)
-          = _standard_label_id_file($self, $normalized, $label_element,
+          = _standard_label_id_file($self, $identifier, $label_element,
                                $self->get_conf('EXTERNAL_CROSSREF_EXTENSION'),
                                      $defaults{'EXTENSION'});
         $node_filename = $target_filebase.$external_file_extension;
@@ -5003,7 +5001,7 @@ sub _node_redirections($$$$) {
         }
       }
 
-      if ($add_translit_redirection and $normalized ne 'Top') {
+      if ($add_translit_redirection and $identifier ne 'Top') {
         # based on Texinfo::Convert::Converter node_information_filename
 
         my $translit_filename
@@ -5582,7 +5580,7 @@ sub output_internal_links($) {
       foreach my $element_label (@$labels_list) {
         my ($target_element, $normalized_name) = @{$element_label};
         next if (not exists($target_element->{'extra'})
-                 or not $target_element->{'extra'}->{'is_target'});
+          or not exists($target_element->{'extra'}->{'target_identifier'}));
 
         my $cmdname = $target_element->{'cmdname'};
         if (!exists($commands_lists{$cmdname})) {

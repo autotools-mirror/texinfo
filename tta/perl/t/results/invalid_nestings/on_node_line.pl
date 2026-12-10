@@ -12,7 +12,6 @@ $result_tree_text{'on_node_line'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {@ref{a, b, c, filename}}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{a}
   *arguments_line C2
@@ -49,7 +48,6 @@ $result_tree_text{'on_node_line'} = '*document_root C2
     {normal_text:)}
     {normal_text: }
     *normal_command@anchor C1 l1
-    |is_target:{1}
     |target_identifier:{in-anchor}
      *brace_arg C1
       {normal_text:in anchor}

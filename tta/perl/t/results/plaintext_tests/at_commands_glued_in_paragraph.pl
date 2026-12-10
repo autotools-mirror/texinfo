@@ -83,7 +83,6 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
   *paragraph C5
    {normal_text:anchor}
    *normal_command@anchor C1 l13
-   |is_target:{1}
    |target_identifier:{anchor}
     *brace_arg C1
      {normal_text:anchor}

@@ -14,7 +14,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 section_in_unnumbered_text.texi:l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -101,7 +100,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l17 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
@@ -141,7 +139,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l24 {section in chapter}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{section-in-chapter}
   *arguments_line C1
@@ -160,7 +157,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l27 {unnumbered}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{unnumbered}
   *arguments_line C1
@@ -199,7 +195,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l34 {section in unnumbered}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{section-in-unnumbered}
   *arguments_line C1
@@ -217,7 +212,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l37 {chapter 2}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{chapter-2}
   *arguments_line C1
@@ -267,7 +261,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l45 {unnumberedsec 2}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{unnumberedsec-2}
   *arguments_line C1
@@ -336,7 +329,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l55 {unnumbered sub 2}
- |is_target:{1}
  |node_number:{8}
  |target_identifier:{unnumbered-sub-2}
   *arguments_line C1
@@ -354,7 +346,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l58 {numbered sub 2}
- |is_target:{1}
  |node_number:{9}
  |target_identifier:{numbered-sub-2}
   *arguments_line C1
@@ -372,7 +363,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l61 {unnumbered sub2 2}
- |is_target:{1}
  |node_number:{10}
  |target_identifier:{unnumbered-sub2-2}
   *arguments_line C1
@@ -390,7 +380,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l64 {numbered sub2 2}
- |is_target:{1}
  |node_number:{11}
  |target_identifier:{numbered-sub2-2}
   *arguments_line C1
@@ -408,7 +397,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l67 {unnumberedsec 2-1}
- |is_target:{1}
  |node_number:{12}
  |target_identifier:{unnumberedsec-2_002d1}
   *arguments_line C1
@@ -447,7 +435,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l74 {numbered sub 2-1}
- |is_target:{1}
  |node_number:{13}
  |target_identifier:{numbered-sub-2_002d1}
   *arguments_line C1
@@ -466,7 +453,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l78 {chapter 3}
- |is_target:{1}
  |node_number:{14}
  |target_identifier:{chapter-3}
   *arguments_line C1
@@ -546,7 +532,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l89 {unnumberedsec 3}
- |is_target:{1}
  |node_number:{15}
  |target_identifier:{unnumberedsec-3}
   *arguments_line C1
@@ -615,7 +600,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l99 {unnumbered sub 3}
- |is_target:{1}
  |node_number:{16}
  |target_identifier:{unnumbered-sub-3}
   *arguments_line C1
@@ -633,7 +617,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l102 {numbered sub 3}
- |is_target:{1}
  |node_number:{17}
  |target_identifier:{numbered-sub-3}
   *arguments_line C1
@@ -651,7 +634,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l105 {unnumbered sub2 3}
- |is_target:{1}
  |node_number:{18}
  |target_identifier:{unnumbered-sub2-3}
   *arguments_line C1
@@ -669,7 +651,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l108 {numbered sub2 3}
- |is_target:{1}
  |node_number:{19}
  |target_identifier:{numbered-sub2-3}
   *arguments_line C1
@@ -687,7 +668,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l111 {section 3-1}
- |is_target:{1}
  |node_number:{20}
  |target_identifier:{section-3_002d1}
   *arguments_line C1
@@ -706,7 +686,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l114 {unnumberedsec 3-2}
- |is_target:{1}
  |node_number:{21}
  |target_identifier:{unnumberedsec-3_002d2}
   *arguments_line C1
@@ -745,7 +724,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l121 {numbered sub 3-2}
- |is_target:{1}
  |node_number:{22}
  |target_identifier:{numbered-sub-3_002d2}
   *arguments_line C1
@@ -763,7 +741,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l124 {section 3-3}
- |is_target:{1}
  |node_number:{23}
  |target_identifier:{section-3_002d3}
   *arguments_line C1
@@ -803,7 +780,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l131 {subsection 3-3}
- |is_target:{1}
  |node_number:{24}
  |target_identifier:{subsection-3_002d3}
   *arguments_line C1
@@ -822,7 +798,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l134 {unnumberedsec 3-4}
- |is_target:{1}
  |node_number:{25}
  |target_identifier:{unnumberedsec-3_002d4}
   *arguments_line C1
@@ -861,7 +836,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l141 {numbered sub 3-4}
- |is_target:{1}
  |node_number:{26}
  |target_identifier:{numbered-sub-3_002d4}
   *arguments_line C1
@@ -879,7 +853,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l144 {unnumbered 4}
- |is_target:{1}
  |node_number:{27}
  |target_identifier:{unnumbered-4}
   *arguments_line C1
@@ -918,7 +891,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l151 {unnumberedsec 4}
- |is_target:{1}
  |node_number:{28}
  |target_identifier:{unnumberedsec-4}
   *arguments_line C1
@@ -987,7 +959,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l161 {unnumbered sub 4}
- |is_target:{1}
  |node_number:{29}
  |target_identifier:{unnumbered-sub-4}
   *arguments_line C1
@@ -1005,7 +976,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l164 {numbered sub 4}
- |is_target:{1}
  |node_number:{30}
  |target_identifier:{numbered-sub-4}
   *arguments_line C1
@@ -1023,7 +993,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l167 {unnumbered sub2 4}
- |is_target:{1}
  |node_number:{31}
  |target_identifier:{unnumbered-sub2-4}
   *arguments_line C1
@@ -1041,7 +1010,6 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l170 {numbered sub2 4}
- |is_target:{1}
  |node_number:{32}
  |target_identifier:{numbered-sub2-4}
   *arguments_line C1

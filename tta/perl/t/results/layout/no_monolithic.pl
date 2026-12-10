@@ -15,7 +15,6 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 no_monolithic.texi:l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -71,7 +70,6 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_monolithic.texi:l14 {chapter}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chapter}

@@ -39,7 +39,6 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
       >{spaces_before_argument: }
       >{macro_call_arg_text:and @code{more}}
   *normal_command@anchor C1 l5:@mycommand
-  |is_target:{1}
   |target_identifier:{aa}
    *brace_arg C1
     {normal_text:aa}

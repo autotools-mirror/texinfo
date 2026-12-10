@@ -14,7 +14,6 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 reference_to_only_special_spaces_node.texi:l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -32,7 +31,6 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 reference_to_only_special_spaces_node.texi:l5 {   }
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_2002_2003_2002}
   *arguments_line C1

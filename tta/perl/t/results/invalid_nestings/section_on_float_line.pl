@@ -15,7 +15,6 @@ $result_tree_text{'section_on_float_line'} = '*document_root C2
   |float_number:{1}
   |float_type:{t}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{l}
    *arguments_line C2
     *block_line_arg C2
@@ -26,7 +25,6 @@ $result_tree_text{'section_on_float_line'} = '*document_root C2
      {normal_text:l}
      {spaces_after_argument: }
  *normal_command@section C1 l1 {first}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}

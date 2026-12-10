@@ -334,7 +334,6 @@ sub _add_element_to_identifiers_target($$$) {
     $document->{'identifiers_target'}->{$normalized} = $element;
     $element->{'extra'} = {} if (!exists($element->{'extra'}));
     $element->{'extra'}->{'target_identifier'} = $normalized;
-    $element->{'extra'}->{'is_target'} = 1;
     return 1;
   }
   return 0;
@@ -924,11 +923,11 @@ sub insert_nodes_for_sectioning_commands($;$) {
         }
       }
     }
-    # check is_target to avoid erroneous nodes, such as duplicates
+    # check target_identifier to avoid erroneous nodes, such as duplicates
     if (exists($content->{'cmdname'})
         and $content->{'cmdname'} eq 'node'
         and exists($content->{'extra'})
-        and $content->{'extra'}->{'is_target'}) {
+        and exists($content->{'extra'}->{'target_identifier'})) {
       $previous_node_relations = $nodes_list->[$node_idx];
       # debug
       if ($previous_node_relations->{'element'} ne $content) {
@@ -1146,7 +1145,8 @@ sub check_nodes_are_referenced($) {
   foreach my $node_relations (@{$nodes_list}) {
     my $node = $node_relations->{'element'};
     # it is normal that a redundant node is not referenced
-    if ($node->{'extra'}->{'is_target'}) {
+    my $identifier = $node->{'extra'}->{'target_identifier'};
+    if (defined($identifier)) {
       if (not exists($referenced_nodes{$node})) {
         $document->document_line_warn(sprintf(__("node `%s' unreferenced"),
                                       target_element_to_texi_label($node)),
@@ -1154,7 +1154,7 @@ sub check_nodes_are_referenced($) {
       # if the node is referenced, warn if there is no menu up
       } elsif ($customization_information->get_conf(
                                              'CHECK_NORMAL_MENU_STRUCTURE')
-               and $node->{'extra'}->{'target_identifier'} ne 'Top'
+               and $identifier ne 'Top'
                and scalar(@{$nodes_list}) > 1) {
         if (not ((exists($node_relations->{'associated_section'})
                   and _node_automatic_directions($node))
@@ -1531,7 +1531,7 @@ sub check_node_tree_menu_structure($) {
           and not exists($up_node->{'extra'}->{'manual_content'})
           # no check for a redundant node, the node registered in the menu
           # was the main equivalent node
-          and $node->{'extra'}->{'is_target'}) {
+          and exists($node->{'extra'}->{'target_identifier'})) {
 
         # check only if there are menus
         next if (!exists($up_node_relations->{'menus'}));
@@ -2174,9 +2174,7 @@ sub number_floats($) {
       # we do not number floats that are not targets to avoid
       # numbering floats being duplicates with nodes/anchors/floats
       next if (!exists($float->{'extra'})
-               or not exists($float->{'extra'}->{'is_target'}));
-      #next if (!exists($float->{'extra'})
-      #         or !defined($float->{'extra'}->{'target_identifier'}));
+               or !defined($float->{'extra'}->{'target_identifier'}));
       $float_index++;
       my $number;
       if (defined($float_section_relations)) {

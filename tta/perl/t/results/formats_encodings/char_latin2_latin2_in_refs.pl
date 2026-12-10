@@ -24,7 +24,6 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 char_latin2_latin2_in_refs.texi:l5 {Top}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{Top}
@@ -85,7 +84,6 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_latin2_latin2_in_refs.texi:l17 {Ą ą Ę ę}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_0104-_0105-_0118-_0119}
   *arguments_line C1

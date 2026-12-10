@@ -14,7 +14,6 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
    {empty_line:\\n}
   *preamble
  *normal_command@node C4 l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -77,7 +76,6 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l10 {@asis{nodename. a}}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{nodename_002e-a}
   *arguments_line C1
@@ -89,7 +87,6 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l12 {node@comma{}comma}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{node_002ccomma}
   *arguments_line C1
@@ -102,7 +99,6 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l14 {@asis{bidule:}}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{bidule_003a}
   *arguments_line C1

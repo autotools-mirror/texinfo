@@ -12,7 +12,6 @@ $result_tree_text{'complex_float'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -66,7 +65,6 @@ $result_tree_text{'complex_float'} = '*document_root C5
   |float_number:{1}
   |float_type:{Text}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{text-with-a-lot-of-features}
    *arguments_line C2
     *block_line_arg C2
@@ -251,7 +249,6 @@ $result_tree_text{'complex_float'} = '*document_root C5
         {spaces_after_argument:\\n}
      {empty_line:\\n}
      *normal_command@anchor C1 l57
-     |is_target:{1}
      |target_identifier:{Anchor-in-caption}
       *brace_arg C1
        {normal_text:Anchor in caption}
@@ -471,7 +468,6 @@ $result_tree_text{'complex_float'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l91 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
@@ -493,7 +489,6 @@ $result_tree_text{'complex_float'} = '*document_root C5
   |float_number:{1.1}
   |float_type:{Text}
   |global_command_number:{2}
-  |is_target:{1}
   |target_identifier:{float-with-a-lot-of-features-and-no-shortcaption}
    *arguments_line C2
     *block_line_arg C2
@@ -630,7 +625,6 @@ $result_tree_text{'complex_float'} = '*document_root C5
         {spaces_after_argument:\\n}
      {empty_line:\\n}
      *normal_command@anchor C1 l124
-     |is_target:{1}
      |target_identifier:{Anchor-in-caption-2}
       *brace_arg C1
        {normal_text:Anchor in caption 2}

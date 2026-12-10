@@ -102,7 +102,7 @@ sub split_by_node($) {
         # that, if split, they can be referred to naturally, without adding
         # an artificial target
         and exists($content->{'extra'})
-        and exists($content->{'extra'}->{'is_target'})) {
+        and exists($content->{'extra'}->{'target_identifier'})) {
       my $node_relations
         = $nodes_list->[$content->{'extra'}->{'node_number'} -1];
       if (not exists($current->{'unit_command'})) {

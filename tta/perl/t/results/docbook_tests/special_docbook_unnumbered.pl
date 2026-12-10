@@ -12,7 +12,6 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -84,7 +83,6 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {Dedication}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Dedication}
   *arguments_line C1
@@ -105,7 +103,6 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
    {normal_text:Dedicated\\n}
   {empty_line:\\n}
  *normal_command@node C1 l18 {preface}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{preface}
   *arguments_line C1
@@ -126,7 +123,6 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
    {normal_text:Preface.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l23 {colophon}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{colophon}
   *arguments_line C1
@@ -147,7 +143,6 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
    {normal_text:Glossary\\n}
   {empty_line:\\n}
  *normal_command@node C1 l28 {acknowledgements}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{acknowledgements}
   *arguments_line C1

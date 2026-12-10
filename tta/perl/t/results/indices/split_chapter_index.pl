@@ -22,7 +22,6 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 split_chapter_index.texi:l5 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -72,7 +71,6 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 split_chapter_index.texi:l16 {first}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{first}
@@ -182,7 +180,6 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 split_chapter_index.texi:l37 {section 1}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{section-1}
   *arguments_line C1
@@ -238,7 +235,6 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 split_chapter_index.texi:l48 {subsection 1}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{subsection-1}
   *arguments_line C1

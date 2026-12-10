@@ -14,7 +14,6 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C4
@@ -121,7 +120,6 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l14 {first}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{first}
   *arguments_line C2
@@ -137,7 +135,6 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chapter}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{chapter}
   *arguments_line C3

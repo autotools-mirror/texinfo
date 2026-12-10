@@ -18,7 +18,6 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C3 l3 {Node 1}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Node-1}
   *arguments_line C1
@@ -35,7 +34,6 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l6 {Node 2}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Node-2}
   *arguments_line C1
@@ -52,7 +50,6 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Cap 1}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Cap-1}
   *arguments_line C1
@@ -102,7 +99,6 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {Cap 2}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{Cap-2}
   *arguments_line C1

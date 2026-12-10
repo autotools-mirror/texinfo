@@ -18,7 +18,6 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
      {spaces_before_argument: }
      *bracketed_arg C1 l1
       *normal_command@anchor C1 l1
-      |is_target:{1}
       |target_identifier:{in-anchor}
        *brace_arg C1
         {normal_text:in anchor}
@@ -58,7 +57,6 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
        {normal_text:in titlefont}
      {normal_text: }
      *normal_command@anchor C1 l5
-     |is_target:{1}
      |target_identifier:{in-quotation-anchor}
       *brace_arg C1
        {normal_text:in quotation anchor}

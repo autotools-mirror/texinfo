@@ -14,7 +14,6 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {one arg1}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{one-arg1}
   *arguments_line C1
@@ -23,7 +22,6 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text:one arg1}
     {spaces_after_argument: \\n}
  *normal_command@node C1 l3 {one arg2}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{one-arg2}
   *arguments_line C2
@@ -37,7 +35,6 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text:two arg}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l4 {one arg3}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{one-arg3}
   *arguments_line C3
@@ -56,7 +53,6 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text:three arg}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l5 {one arg4}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{one-arg4}
   *arguments_line C4
@@ -80,7 +76,6 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {normal_text:four arg}
     {spaces_after_argument:\\n}
  *normal_command@node C2 l6 {one arg5}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{one-arg5}
   *arguments_line C4
@@ -105,7 +100,6 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l8 {comment}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{comment}
   *arguments_line C1
@@ -119,7 +113,6 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
       {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {arg1 @comma{} arg2}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{arg1-_002c-arg2}
   *arguments_line C3

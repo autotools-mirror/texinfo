@@ -23,7 +23,6 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 no_master_menu_fr.texi:l5 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -104,7 +103,6 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_master_menu_fr.texi:l12 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
@@ -144,7 +142,6 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_master_menu_fr.texi:l19 {section}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{section}
   *arguments_line C1

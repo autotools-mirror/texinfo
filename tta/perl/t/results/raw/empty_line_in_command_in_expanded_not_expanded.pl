@@ -38,7 +38,6 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
       {spaces_before_argument:\\n}
     *rawpreformatted C5
      *normal_command@anchor C1 l13
-     |is_target:{1}
      |target_identifier:{ha-hb}
       *brace_arg C3
        {normal_text:ha\\n}

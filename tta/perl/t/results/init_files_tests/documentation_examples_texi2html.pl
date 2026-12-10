@@ -42,7 +42,6 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l6 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -60,7 +59,6 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
@@ -278,7 +276,6 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l50 {my node}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{my-node}
   *arguments_line C1
@@ -315,7 +312,6 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l59 {Index}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{Index}
@@ -343,7 +339,6 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l64 {Second appendix}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{Second-appendix}
   *arguments_line C1

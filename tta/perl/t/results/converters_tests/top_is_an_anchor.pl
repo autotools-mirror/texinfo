@@ -19,7 +19,6 @@ $result_tree_text{'top_is_an_anchor'} = '*document_root C1
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *normal_command@anchor C1 l3
-  |is_target:{1}
   |target_identifier:{Top}
    *brace_arg C1
     {normal_text:Top}

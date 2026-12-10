@@ -19,7 +19,6 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -62,7 +61,6 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {Unn}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Unn}
   *arguments_line C1
@@ -101,7 +99,6 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l21 {Sec}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Sec}
   *arguments_line C1

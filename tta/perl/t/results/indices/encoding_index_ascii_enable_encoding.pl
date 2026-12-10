@@ -29,7 +29,6 @@ $result_tree_text{'encoding_index_ascii_enable_encoding'} = '*document_root C4
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -46,7 +45,6 @@ $result_tree_text{'encoding_index_ascii_enable_encoding'} = '*document_root C4
     {normal_text:top}
     {spaces_after_argument:\\n}
  *normal_command@node C61 l7 {chap}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap}

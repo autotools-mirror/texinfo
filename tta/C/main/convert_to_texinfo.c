@@ -244,10 +244,10 @@ check_node_same_texinfo_code (const ELEMENT *reference_node,
   char *reference_node_texi;
   char *node_texi;
   int equal_texi;
-  const char *normalized = lookup_extra_string (reference_node,
+  const char *identifier = lookup_extra_string (reference_node,
                                                 AI_key_target_identifier);
 
-  if (normalized)
+  if (identifier)
     {
       char *tmp_texi;
       const ELEMENT *label_element = get_label_element (reference_node);

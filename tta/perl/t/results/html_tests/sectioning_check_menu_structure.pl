@@ -15,7 +15,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 sectioning.texi:l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C3
@@ -134,7 +133,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l29 {First node}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{First-node}
   *arguments_line C4
@@ -208,7 +206,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l40 {unnumbered}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{unnumbered}
   *arguments_line C1
@@ -277,7 +274,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l50 {unnumbered sub}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{unnumbered-sub}
   *arguments_line C1
@@ -295,7 +291,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l53 {numbered sub}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{numbered-sub}
   *arguments_line C1
@@ -313,7 +308,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l56 {unnumbered sub2}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{unnumbered-sub2}
   *arguments_line C1
@@ -331,7 +325,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l59 {numbered sub2}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{numbered-sub2}
   *arguments_line C1
@@ -349,7 +342,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l62 {unnumbered2}
- |is_target:{1}
  |node_number:{8}
  |target_identifier:{unnumbered2}
   *arguments_line C1
@@ -388,7 +380,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l69 {numbered sub3}
- |is_target:{1}
  |node_number:{9}
  |target_identifier:{numbered-sub3}
   *arguments_line C1
@@ -407,7 +398,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l73 {numbered}
- |is_target:{1}
  |node_number:{10}
  |target_identifier:{numbered}
   *arguments_line C1
@@ -426,7 +416,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 sectioning.texi:l76 {between node}
- |is_target:{1}
  |node_number:{11}
  |target_identifier:{between-node}
   *arguments_line C4
@@ -445,7 +434,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    {normal_text:between node, node without sectioning node\\n}
   {empty_line:\\n}
  *normal_command@node C4 sectioning.texi:l80 {Second node}
- |is_target:{1}
  |node_number:{12}
  |target_identifier:{Second-node}
   *arguments_line C4
@@ -480,7 +468,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    {normal_text:second node chapter text.\\n}
   {empty_line:\\n}
  *normal_command@node C1 sectioning.texi:l88 {Third node unnumbered}
- |is_target:{1}
  |node_number:{13}
  |target_identifier:{Third-node-unnumbered}
   *arguments_line C1
@@ -502,7 +489,6 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C3 sectioning.texi:l94 {Last node no description}
- |is_target:{1}
  |node_number:{14}
  |target_identifier:{Last-node-no-description}
   *arguments_line C4

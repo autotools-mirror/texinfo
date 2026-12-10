@@ -62,7 +62,6 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l12 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -148,7 +147,6 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
     {normal_text:ja}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l24 {chapter ja}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter-ja}
   *arguments_line C1
@@ -217,7 +215,6 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
     {normal_text:en}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l32 {chapter en}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{chapter-en}
   *arguments_line C1
@@ -286,7 +283,6 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
     {normal_text:fr_FR}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l40 {chapter fr_FR}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{chapter-fr_005fFR}
   *arguments_line C1
@@ -347,7 +343,6 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
     {normal_text:de}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l47 {chapter de}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{chapter-de}
   *arguments_line C1
@@ -373,7 +368,6 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
     {normal_text:pt_BR}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l51 {chapter pt_BR}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{chapter-pt_005fBR}
   *arguments_line C1

@@ -12,7 +12,6 @@ $result_tree_text{'end_line_in_anchor'} = '*document_root C1
  *before_node_section C3
   *preamble
   *normal_command@anchor C1 l1
-  |is_target:{1}
   |target_identifier:{an-anchor}
    *brace_arg C2
     {normal_text:an\\n}

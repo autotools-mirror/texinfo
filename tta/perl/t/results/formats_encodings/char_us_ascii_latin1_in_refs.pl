@@ -24,7 +24,6 @@ $result_tree_text{'char_us_ascii_latin1_in_refs'} = '*document_root C14
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 char_us_ascii_latin1_in_refs.texi:l5 {Top}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{Top}
@@ -112,7 +111,6 @@ $result_tree_text{'char_us_ascii_latin1_in_refs'} = '*document_root C14
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_us_ascii_latin1_in_refs.texi:l18 {ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
   *arguments_line C1
@@ -131,7 +129,6 @@ $result_tree_text{'char_us_ascii_latin1_in_refs'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_us_ascii_latin1_in_refs.texi:l21 {é}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{_00e9}
   *arguments_line C1
@@ -150,7 +147,6 @@ $result_tree_text{'char_us_ascii_latin1_in_refs'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_us_ascii_latin1_in_refs.texi:l24 {à è ù}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{_00e0-_00e8-_00f9}
   *arguments_line C1
@@ -169,7 +165,6 @@ $result_tree_text{'char_us_ascii_latin1_in_refs'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_us_ascii_latin1_in_refs.texi:l27 {â ê î ô û Â Ê Î Ô Û}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{_00e2-_00ea-_00ee-_00f4-_00fb-_00c2-_00ca-_00ce-_00d4-_00db}
   *arguments_line C1
@@ -188,7 +183,6 @@ $result_tree_text{'char_us_ascii_latin1_in_refs'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_us_ascii_latin1_in_refs.texi:l30 {ç}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{_00e7}
   *arguments_line C1

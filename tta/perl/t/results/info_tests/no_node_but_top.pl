@@ -12,7 +12,6 @@ $result_tree_text{'no_node_but_top'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@top C1 l1 {top}
- |is_target:{1}
  |section_level:{0}
  |section_number:{1}
  |target_identifier:{Top}

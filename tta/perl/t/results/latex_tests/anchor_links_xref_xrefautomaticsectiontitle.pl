@@ -12,7 +12,6 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
  *before_node_section C1
   *preamble
  *normal_command@node C4 l1 {node before}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{node-before}
   *arguments_line C1
@@ -24,14 +23,12 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
   *paragraph C3
    {normal_text:In node before\\n}
    *normal_command@anchor C1 l4
-   |is_target:{1}
    |target_identifier:{anch_003a-in-node-before}
     *brace_arg C1
      {normal_text:anch: in node before}
    {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {Top}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Top}
   *arguments_line C1
@@ -51,14 +48,12 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
   *paragraph C3
    {normal_text:in node Top\\n}
    *normal_command@anchor C1 l10
-   |is_target:{1}
    |target_identifier:{anch_003a-in-node-top}
     *brace_arg C1
      {normal_text:anch: in node top}
    {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l12 {after}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{after}
   *arguments_line C1
@@ -70,14 +65,12 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
   *paragraph C3
    {normal_text:in node after\\n}
    *normal_command@anchor C1 l15
-   |is_target:{1}
    |target_identifier:{anch_003a-in-node-after}
     *brace_arg C1
      {normal_text:anch: in node after}
    {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {chap}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{chap}
   *arguments_line C1
@@ -98,7 +91,6 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
   *paragraph C3
    {normal_text:in chap\\n}
    *normal_command@anchor C1 l21
-   |is_target:{1}
    |target_identifier:{anch_003a-in-chap}
     *brace_arg C1
      {normal_text:anch: in chap}

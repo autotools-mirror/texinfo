@@ -12,7 +12,6 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -31,7 +30,6 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
    {normal_text:in top.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {One:}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{One_003a}
   *arguments_line C1
@@ -54,7 +52,6 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@node C1 l11 {@asis{(}Two)}
  |added_element:{1}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{_0028Two_0029}
   *arguments_line C1

@@ -17,7 +17,6 @@ FastForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@top C2 l1 {top}
- |is_target:{1}
  |section_level:{0}
  |section_number:{1}
  |target_identifier:{Top}
@@ -36,7 +35,6 @@ Back: [U0]
 FastBack: [U0]
 Up: [U0]
  *normal_command@chapter C2 l3 {chap}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
@@ -55,7 +53,6 @@ Back: [U1]
 FastBack: [U1]
 Up: [U1]
  *normal_command@section C4 l5 {sec}
- |is_target:{1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}

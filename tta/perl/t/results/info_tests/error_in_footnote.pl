@@ -14,7 +14,6 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
    {empty_line:\\n}
   *preamble
  *normal_command@node C7 l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -27,7 +26,6 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
   |float_number:{1}
   |float_type:{Text}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{label}
    *arguments_line C2
     *block_line_arg C2

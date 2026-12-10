@@ -12,7 +12,6 @@ $result_tree_text{'double_recursive_self_section_reference_node_no_use_node'} = 
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {n1}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{n1}
   *arguments_line C1
@@ -35,7 +34,6 @@ $result_tree_text{'double_recursive_self_section_reference_node_no_use_node'} = 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {n2}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{n2}
   *arguments_line C1

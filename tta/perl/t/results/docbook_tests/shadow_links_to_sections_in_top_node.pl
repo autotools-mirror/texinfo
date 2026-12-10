@@ -12,7 +12,6 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -57,7 +56,6 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@chapter C4 l10 {bar}
- |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
@@ -78,7 +76,6 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
    {normal_text:. -- goes to baz chapter.\\n}
   {empty_line:\\n}
  *normal_command@section C6 l14 {two}
- |is_target:{1}
  |section_heading_number:{2.1}
  |section_level:{2}
  |section_number:{4}
@@ -101,7 +98,6 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
    {normal_text:. --- fails\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {foo}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{foo}
   *arguments_line C1
@@ -136,7 +132,6 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
    {normal_text:DDDDDDDDD.\\n}
   {empty_line:\\n}
  *normal_command@section C5 l29 {with @ref{foo, b} after}
- |is_target:{1}
  |section_heading_number:{3.2}
  |section_level:{2}
  |section_number:{7}

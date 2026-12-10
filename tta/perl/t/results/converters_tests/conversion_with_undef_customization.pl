@@ -12,7 +12,6 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -39,7 +38,6 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {chap@^e}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap_00ea}
   *arguments_line C1
@@ -84,7 +82,6 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {sec}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{sec}

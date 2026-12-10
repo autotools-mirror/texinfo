@@ -19,7 +19,6 @@ NodeForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@node C1 simple_only_special_spaces_node.texi:l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -50,7 +49,6 @@ NodePrev: [U0]
 NodeUp: [U0]
 NodeBack: [U0]
  *normal_command@node C1 simple_only_special_spaces_node.texi:l4 {  }
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_2002_2003}
   *arguments_line C1
@@ -84,7 +82,6 @@ Next: [U3]
 Prev: [U1]
 Up: [U0]
  *normal_command@chapter C2 simple_only_special_spaces_node.texi:l8 {CARRIAGE RETURN|'."\r".'|}
- |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
@@ -105,7 +102,6 @@ Prev: [U2]
 Up: [U0]
 NodeUp: [U0]
  *normal_command@node C1 simple_only_special_spaces_node.texi:l10 {  }
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{_2004_2005}
   *arguments_line C1

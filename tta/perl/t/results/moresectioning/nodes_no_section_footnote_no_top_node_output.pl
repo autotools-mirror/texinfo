@@ -12,7 +12,6 @@ $result_tree_text{'nodes_no_section_footnote_no_top_node_output'} = '*document_r
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -21,7 +20,6 @@ $result_tree_text{'nodes_no_section_footnote_no_top_node_output'} = '*document_r
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@node C3 l2 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1

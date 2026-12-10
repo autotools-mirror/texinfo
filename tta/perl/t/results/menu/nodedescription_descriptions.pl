@@ -12,7 +12,6 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -120,7 +119,6 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {toto}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{toto}
   *arguments_line C1
@@ -163,7 +161,6 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {titi}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{titi}
   *arguments_line C1
@@ -188,7 +185,6 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l25 {other}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{other}
   *arguments_line C1
@@ -213,7 +209,6 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l30 {last}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{last}
   *arguments_line C1
@@ -238,7 +233,6 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l35 {a somewhat long node without description nor following space}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{a-somewhat-long-node-without-description-nor-following-space}
   *arguments_line C1
@@ -263,7 +257,6 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l40 {a very long node without description with very little space left for}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{a-very-long-node-without-description-with-very-little-space-left-for}
   *arguments_line C1
@@ -288,7 +281,6 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l45 {very very long node extending past the max columns and without description}
- |is_target:{1}
  |node_number:{8}
  |target_identifier:{very-very-long-node-extending-past-the-max-columns-and-without-description}
   *arguments_line C1

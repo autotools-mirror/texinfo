@@ -17,7 +17,6 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
      {normal_text:heading node after chap}
      {spaces_after_argument:\\n}
  *normal_command@node C1 l2 {Cap 1}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Cap-1}
   *arguments_line C1
@@ -49,7 +48,6 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {Cap 2}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Cap-2}
   *arguments_line C1
@@ -68,7 +66,6 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l11 {Node 1}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Node-1}
   *arguments_line C1

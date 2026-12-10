@@ -23,7 +23,6 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
        {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -52,7 +51,6 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
       {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap}
@@ -152,7 +150,6 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   |float_number:{1.1}
   |float_type:{Text}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{label}
    *arguments_line C2
     *block_line_arg C2

@@ -39,7 +39,6 @@ $result_tree_text{'paragraphindent_in_preamble_and_in_document'} = '*document_ro
    {normal_text:After paragraphindent.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1

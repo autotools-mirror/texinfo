@@ -19,7 +19,6 @@ NodeForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -100,7 +99,6 @@ NodeUp: [U0]
 NodeForward: [U1]
 NodeBack: [U0]
  *normal_command@node C1 l12 {umlaut}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{umlaut}
   *arguments_line C1
@@ -156,7 +154,6 @@ NodeBack: [U0]
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l20 {@"i}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{_00ef}
   *arguments_line C1
@@ -168,7 +165,6 @@ NodeBack: [U0]
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l22 {@~{@dotless{i}}}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{_0129}
   *arguments_line C1
@@ -194,7 +190,6 @@ NodeUp: [U0]
 NodeForward: [U2]
 NodeBack: [U2]
  *normal_command@node C1 l24 {circumflex}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{circumflex}
   *arguments_line C1
@@ -236,7 +231,6 @@ NodeBack: [U2]
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l31 {@^i}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{_00ee}
   *arguments_line C1

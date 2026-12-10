@@ -220,14 +220,13 @@ sub new_node_menu_entry($;$) {
 
   my $node = $node_relations->{'element'};
 
-  my $node_name_element;
-  if ($node->{'extra'}->{'is_target'}) {
-    my $arguments_line = $node->{'contents'}->[0];
-    $node_name_element = $arguments_line->{'contents'}->[0];
+  # can happen with node without argument or with empty argument
+  if (!exists($node->{'extra'}->{'target_identifier'})) {
+    return undef;
   }
 
-  # can happen with node without argument or with empty argument
-  return undef if (not defined($node_name_element));
+  my $arguments_line = $node->{'contents'}->[0];
+  my $node_name_element = $arguments_line->{'contents'}->[0];
 
   my $menu_entry_name;
   if ($use_sections) {
@@ -438,7 +437,8 @@ sub new_complete_node_menu($;$$$) {
     my $content_index = 0;
     my $in_appendix = 0;
     foreach my $node_child_relations (@node_childs) {
-      if (!$node_child_relations->{'element'}->{'extra'}->{'is_target'}) {
+      if (!exists($node_child_relations->{'element'}
+                             ->{'extra'}->{'target_identifier'})) {
         next;
       }
       my $child_relations = $node_child_relations->{'associated_section'};

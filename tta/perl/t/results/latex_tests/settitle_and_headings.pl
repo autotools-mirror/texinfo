@@ -28,7 +28,6 @@ $result_tree_text{'settitle_and_headings'} = '*document_root C2
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@chapter C9 l5 {chap}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}

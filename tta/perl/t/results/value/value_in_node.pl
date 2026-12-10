@@ -19,7 +19,6 @@ $result_tree_text{'value_in_node'} = '*document_root C6
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C4
@@ -83,7 +82,6 @@ $result_tree_text{'value_in_node'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {Node 1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Node-1}
   *arguments_line C4
@@ -154,7 +152,6 @@ $result_tree_text{'value_in_node'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l19 {Section 1.1}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Section-1_002e1}
   *arguments_line C4

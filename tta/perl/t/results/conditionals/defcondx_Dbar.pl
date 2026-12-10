@@ -32,7 +32,6 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@top C4 defxcond.texi:l8 {deffnx inside conditional}
- |is_target:{1}
  |section_level:{0}
  |section_number:{1}
  |target_identifier:{deffnx-inside-conditional}

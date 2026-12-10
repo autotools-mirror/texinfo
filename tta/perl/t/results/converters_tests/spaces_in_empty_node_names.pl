@@ -12,7 +12,6 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@node C4 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1

@@ -12,7 +12,6 @@ $result_tree_text{'top_no_sectioning_command'} = '*document_root C4
  *before_node_section C1
   *preamble
  *normal_command@node C2 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -22,7 +21,6 @@ $result_tree_text{'top_no_sectioning_command'} = '*document_root C4
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {Chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1

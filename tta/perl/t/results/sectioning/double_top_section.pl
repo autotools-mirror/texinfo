@@ -12,7 +12,6 @@ $result_tree_text{'double_top_section'} = '*document_root C3
  *before_node_section C1
   *preamble
  *normal_command@top C4 l1 {First top}
- |is_target:{1}
  |section_level:{0}
  |section_number:{1}
  |target_identifier:{First-top}
@@ -26,7 +25,6 @@ $result_tree_text{'double_top_section'} = '*document_root C3
    {normal_text:First top.\\n}
   {empty_line:\\n}
  *normal_command@top C3 l5 {Second top}
- |is_target:{1}
  |section_level:{0}
  |section_number:{2}
  |target_identifier:{Second-top}

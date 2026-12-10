@@ -27,7 +27,6 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
       {normal_text:Copying this document}
       {spaces_after_argument:\\n}
     *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l6
-    |is_target:{1}
     |target_identifier:{Copying-information}
      *brace_arg C1
      |element_region:{copying}
@@ -41,7 +40,6 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
      |global_command_number:{1}
       *brace_command_context C5
        *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l9
-       |is_target:{1}
        |target_identifier:{Public-domain-reference}
         *brace_arg C1
         |element_region:{copying}
@@ -103,7 +101,6 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
       {normal_text:Titlepage index}
       {spaces_after_argument:\\n}
     *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l25
-    |is_target:{1}
     |target_identifier:{Titlepage-anchor}
      *brace_arg C1
      |element_region:{titlepage}
@@ -116,7 +113,6 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
      |global_command_number:{2}
       *brace_command_context C5
        *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l27
-       |is_target:{1}
        |target_identifier:{Titlepage-footnote-anchor}
         *brace_arg C1
         |element_region:{titlepage}
@@ -146,7 +142,6 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 index_special_region_no_insertcopying.texi:l36 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -163,7 +158,6 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@chapter C15 index_special_region_no_insertcopying.texi:l38 {Chapter}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
@@ -289,7 +283,6 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_special_region_no_insertcopying.texi:l62 {Copying and indices}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Copying-and-indices}
   *arguments_line C1

@@ -12,7 +12,6 @@ $result_tree_text{'no_menu'} = '*document_root C9
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -28,7 +27,6 @@ $result_tree_text{'no_menu'} = '*document_root C9
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {c1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{c1}
   *arguments_line C1
@@ -47,7 +45,6 @@ $result_tree_text{'no_menu'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {c2}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{c2}
   *arguments_line C1
@@ -66,7 +63,6 @@ $result_tree_text{'no_menu'} = '*document_root C9
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {c3}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{c3}
   *arguments_line C1

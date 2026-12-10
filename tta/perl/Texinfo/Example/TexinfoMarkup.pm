@@ -836,7 +836,8 @@ sub _convert($$;$) {
         if ($cmdname eq 'node') {
           my $nodename;
           my $node_relations;
-          if ($element->{'extra'} and $element->{'extra'}->{'is_target'}) {
+          if ($element->{'extra'}
+              and exists($element->{'extra'}->{'target_identifier'})) {
             $nodename = $element->{'extra'}->{'target_identifier'};
             my $nodes_list = $self->{'document'}->nodes_list();
             $node_relations
@@ -1124,7 +1125,8 @@ sub _convert($$;$) {
       } elsif ($cmdname eq 'anchor'
                or $cmdname eq 'namedanchor') {
         my $anchor_name;
-        if ($element->{'extra'} and $element->{'extra'}->{'is_target'}) {
+        if ($element->{'extra'}
+            and exists($element->{'extra'}->{'target_identifier'})) {
           $anchor_name = $element->{'extra'}->{'target_identifier'};
         } else {
           $anchor_name = '';
@@ -1319,7 +1321,7 @@ sub _convert($$;$) {
         }
         push @$attribute, ['first', $specification];
       } elsif ($cmdname eq 'float' and $element->{'extra'}) {
-        if ($element->{'extra'}->{'is_target'}) {
+        if (exists($element->{'extra'}->{'target_identifier'})) {
           push @$attribute, ['identifier',
                              $element->{'extra'}->{'target_identifier'}];
         }

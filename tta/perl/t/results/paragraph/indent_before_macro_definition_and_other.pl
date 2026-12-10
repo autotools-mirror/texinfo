@@ -63,7 +63,6 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
     {normal_text:on}
     {spaces_after_argument:\\n}
   *normal_command@anchor C1 l13
-  |is_target:{1}
   |target_identifier:{spot}
    *brace_arg C1
     {normal_text:spot}

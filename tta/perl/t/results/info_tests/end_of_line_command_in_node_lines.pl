@@ -12,7 +12,6 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -65,7 +64,6 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {chap @* f     nl Something? @* After punct}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{chap-f-nl-Something_003f-After-punct}
@@ -89,7 +87,6 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l12
-  |is_target:{1}
   |target_identifier:{ankh-p}
    *brace_arg C3
     {normal_text:ankh }
@@ -123,7 +120,6 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {new n}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{new-n}
   *arguments_line C1

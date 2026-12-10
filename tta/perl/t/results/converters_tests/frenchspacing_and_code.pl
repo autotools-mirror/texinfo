@@ -22,7 +22,6 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -40,7 +39,6 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {chapter frenchspacing}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter-frenchspacing}
   *arguments_line C1
@@ -200,7 +198,6 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     {normal_text:off}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l27 {chap no}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{chap-no}
   *arguments_line C1

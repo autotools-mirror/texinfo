@@ -15,7 +15,6 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
   |float_number:{1}
   |float_type:{Text}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{Label1}
    *arguments_line C2
     *block_line_arg C2
@@ -38,7 +37,6 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
   |float_number:{1}
   |float_type:{}
   |global_command_number:{2}
-  |is_target:{1}
   |target_identifier:{Label2}
    *arguments_line C2
     *block_line_arg C1

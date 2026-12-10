@@ -30,7 +30,6 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -46,7 +45,6 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {@inlineraw{html,<code class="tnode">}One@inlineraw{html,</code>}}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{htmlOnehtml}
   *arguments_line C1

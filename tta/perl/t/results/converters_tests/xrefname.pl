@@ -12,7 +12,6 @@ $result_tree_text{'xrefname'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -31,7 +30,6 @@ $result_tree_text{'xrefname'} = '*document_root C7
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l5 {ntiti}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{ntiti}
   *arguments_line C1
@@ -58,7 +56,6 @@ $result_tree_text{'xrefname'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chip}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{chip}
   *arguments_line C1

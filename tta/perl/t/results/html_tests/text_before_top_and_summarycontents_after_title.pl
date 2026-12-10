@@ -17,7 +17,6 @@ $result_tree_text{'text_before_top_and_summarycontents_after_title'} = '*documen
    {normal_text:Some text before top\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -38,7 +37,6 @@ $result_tree_text{'text_before_top_and_summarycontents_after_title'} = '*documen
    {normal_text:In top.\\n}
   {empty_line:\\n}
  *normal_command@chapter C4 l9 {the chap}
- |is_target:{1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}

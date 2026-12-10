@@ -47,7 +47,6 @@ $result_tree_text{'two_paragraphindent_in_preamble_and_in_document'} = '*documen
    {normal_text:After two paragraphindent.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1

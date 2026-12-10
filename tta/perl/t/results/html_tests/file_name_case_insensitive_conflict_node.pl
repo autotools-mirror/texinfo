@@ -12,7 +12,6 @@ $result_tree_text{'file_name_case_insensitive_conflict_node'} = '*document_root 
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -30,7 +29,6 @@ $result_tree_text{'file_name_case_insensitive_conflict_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
@@ -49,14 +47,12 @@ $result_tree_text{'file_name_case_insensitive_conflict_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l7
-  |is_target:{1}
   |target_identifier:{fOO}
    *brace_arg C1
     {normal_text:fOO}
   {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Foo}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Foo}
   *arguments_line C1
@@ -75,7 +71,6 @@ $result_tree_text{'file_name_case_insensitive_conflict_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {Bar}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{Bar}
   *arguments_line C1
@@ -94,7 +89,6 @@ $result_tree_text{'file_name_case_insensitive_conflict_node'} = '*document_root 
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {foo}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{foo}
   *arguments_line C1

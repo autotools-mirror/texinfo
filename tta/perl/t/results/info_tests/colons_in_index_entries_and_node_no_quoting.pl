@@ -12,7 +12,6 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
  *before_node_section C1
   *preamble
  *normal_command@node C4 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -60,7 +59,6 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C14 l8 {One@asis{::}node@comma{} with entries.}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{One_003a_003anode_002c-with-entries_002e}
   *arguments_line C1
@@ -137,7 +135,6 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
    {normal_text:node one\\n}
   {empty_line:\\n}
  *normal_command@node C4 l24 {Concept Index}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{Concept-Index}

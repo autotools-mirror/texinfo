@@ -15,7 +15,6 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
    {empty_line:\\n}
   *preamble
  *normal_command@node C10 nodes_before_top_and_sections.texi:l3 {first before top}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{first-before-top}
@@ -86,7 +85,6 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C10 nodes_before_top_and_sections.texi:l15 {node in menu before top}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{node-in-menu-before-top}
@@ -131,7 +129,6 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C11 nodes_before_top_and_sections.texi:l25 {Top}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{3}
  |target_identifier:{Top}
@@ -243,7 +240,6 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 nodes_before_top_and_sections.texi:l47 {first}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{4}
  |target_identifier:{first}
@@ -316,7 +312,6 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C5 nodes_before_top_and_sections.texi:l59 {second}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{5}
  |target_identifier:{second}
@@ -371,7 +366,6 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C6 nodes_before_top_and_sections.texi:l67 {another}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{another}
   *arguments_line C4
@@ -415,7 +409,6 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C10 nodes_before_top_and_sections.texi:l73 {a node}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{7}
  |target_identifier:{a-node}
@@ -475,7 +468,6 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 nodes_before_top_and_sections.texi:l83 {chapter}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{8}
  |target_identifier:{chapter}
@@ -512,7 +504,6 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 nodes_before_top_and_sections.texi:l88 {node in chapter}
- |is_target:{1}
  |node_number:{9}
  |target_identifier:{node-in-chapter}
   *arguments_line C4

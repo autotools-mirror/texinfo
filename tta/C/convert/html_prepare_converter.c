@@ -6152,9 +6152,11 @@ html_set_pages_files (CONVERTER *self, const OUTPUT_UNIT_LIST *output_units,
                      = file_output_unit->unit_contents.list[j];
                   if (root_command->e.c->cmd == CM_node)
                     {
-        /* double nodes do not have is_target set, they are handled here.
-           (they are in general normalized). */
-                      if (!(root_command->flags & EF_is_target))
+                    /* double nodes do not have target_identifier set */
+                      const char *identifier
+                       = lookup_extra_string (root_command,
+                                              AI_key_target_identifier);
+                      if (!identifier)
                         {
                           const FILE_SOURCE_INFO *file_source_info = 0;
 
@@ -6182,7 +6184,7 @@ html_set_pages_files (CONVERTER *self, const OUTPUT_UNIT_LIST *output_units,
                         }
                       else
                         {
-          /* Nodes with {'extra'}->{'is_target'} should always be in
+          /* Nodes with target_identifier set should always be in
             'identifiers_target', and thus in targets.  It is a bug otherwise. */
                           FILE_SOURCE_INFO *file_source_info = 0;
                           HTML_TARGET *node_target

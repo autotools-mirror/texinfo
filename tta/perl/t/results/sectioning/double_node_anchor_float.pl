@@ -12,7 +12,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
  *before_node_section C1
   *preamble
  *normal_command@node C2 l1 {node1}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{node1}
   *arguments_line C1
@@ -35,7 +34,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   {spaces_after_close_brace:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l7
-  |is_target:{1}
   |target_identifier:{anchor1}
    *brace_arg C1
     {normal_text:anchor1}
@@ -89,7 +87,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   |float_number:{1}
   |float_type:{Text}
   |global_command_number:{3}
-  |is_target:{1}
   |target_identifier:{float1}
    *arguments_line C2
     *block_line_arg C2

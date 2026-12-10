@@ -14,7 +14,6 @@ $result_tree_text{'undef_split_and_big_rule'} = '*document_root C6
   *paragraph C1
    {normal_text:node Top\\n}
  *normal_command@top C2 l2 {top}
- |is_target:{1}
  |section_level:{0}
  |section_number:{1}
  |target_identifier:{Top}
@@ -25,7 +24,6 @@ $result_tree_text{'undef_split_and_big_rule'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{chap}
   *arguments_line C1
@@ -44,7 +42,6 @@ $result_tree_text{'undef_split_and_big_rule'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {sec}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{sec}
   *arguments_line C1

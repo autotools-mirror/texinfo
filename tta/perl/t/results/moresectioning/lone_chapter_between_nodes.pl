@@ -12,7 +12,6 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -61,7 +60,6 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{1}
   *arguments_line C1
@@ -80,7 +78,6 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l12 {2}
- |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
@@ -92,7 +89,6 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {3}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{3}
   *arguments_line C1

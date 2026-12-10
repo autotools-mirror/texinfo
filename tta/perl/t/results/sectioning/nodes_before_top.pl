@@ -12,7 +12,6 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
  *before_node_section C1
   *preamble
  *normal_command@node C4 l1 {first}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C4
@@ -55,7 +54,6 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l7 {node in menu before top}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{node-in-menu-before-top}
   *arguments_line C4
@@ -71,7 +69,6 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Top}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Top}
   *arguments_line C3
@@ -115,7 +112,6 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {second node}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{second-node}
   *arguments_line C1

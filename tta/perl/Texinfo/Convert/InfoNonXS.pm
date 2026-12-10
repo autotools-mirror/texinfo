@@ -547,7 +547,7 @@ sub output($$) {
       my $element = $location->{'target_element'};
 
       next unless (exists($element->{'extra'})
-                   and $element->{'extra'}->{'is_target'});
+                   and exists($element->{'extra'}->{'target_identifier'}));
       my $prefix;
 
       my ($label_text, undef) = $self->node_name($element);
@@ -688,8 +688,8 @@ sub format_footnotes($;$) {
         'type' => 'normal_command',
         'contents' => [Texinfo::TreeElement::new({'type' => 'arguments_line',
                                       'contents' => [$footnotes_node_arg],})],
-        'extra' => {'is_target' => 1,
-           # identifier added to be like other nodes, but should not be used
+        'extra' => {
+    # identifier added to be like other target nodes, but should not be used
                     'target_identifier'
               => $node_element->{'extra'}->{'target_identifier'}.'-Footnotes',
                    }
@@ -723,9 +723,9 @@ sub format_footnotes($;$) {
         my $footnote_anchor = Texinfo::TreeElement::new({'cmdname' => 'anchor',
                                     'type' => 'normal_command',
                                     'contents' => [$footnote_anchor_arg],
-                                    'extra' => {'is_target' => 1,
-           # identifier added to be like other anchors, but should not be used
-                                                'target_identifier'
+       # identifier added to be like other target anchors, but should not be used
+                                    'extra' => {
+                           'target_identifier'
     => $node_element->{'extra'}->{'target_identifier'}.$footnote_anchor_postfix
                                                },
                             });
@@ -1115,7 +1115,7 @@ sub format_node($$;$) {
   my ($self, $node, $node_relations) = @_;
 
   return if (not exists($node->{'extra'})
-                or not $node->{'extra'}->{'is_target'});
+                or not exists($node->{'extra'}->{'target_identifier'}));
 
   my ($node_text, undef) = $self->node_name($node);
 

@@ -14,7 +14,6 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -23,7 +22,6 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l3 {chap nodes}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chap-nodes}
   *arguments_line C4
@@ -47,7 +45,6 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {normal_text:Top}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l4 {!_"#$%&\'()*+-.}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
   *arguments_line C4
@@ -71,7 +68,6 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {normal_text:chap nodes}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l5 {/;<=>?[\\]^_`|~}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
   *arguments_line C4
@@ -93,7 +89,6 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {normal_text:chap nodes}
     {spaces_after_argument:\\n}
  *normal_command@node C1 l6 {local   node}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{local-node}
   *arguments_line C4

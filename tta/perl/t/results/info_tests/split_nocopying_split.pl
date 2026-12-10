@@ -15,7 +15,6 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 split_nocopying.texi:l3 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -59,7 +58,6 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 split_nocopying.texi:l12 {Ch1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Ch1}
   *arguments_line C1

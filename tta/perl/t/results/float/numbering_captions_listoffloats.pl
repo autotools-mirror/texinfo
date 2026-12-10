@@ -12,7 +12,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -33,7 +32,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{1}
   |float_type:{Text}
   |global_command_number:{1}
-  |is_target:{1}
   |target_identifier:{text-with-a-lot-of-features}
    *arguments_line C2
     *block_line_arg C2
@@ -98,7 +96,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{1}
   |float_type:{}
   |global_command_number:{3}
-  |is_target:{1}
   |target_identifier:{label-but-no-type}
    *arguments_line C2
     *block_line_arg C1
@@ -131,7 +128,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{2}
   |float_type:{}
   |global_command_number:{4}
-  |is_target:{1}
   |target_identifier:{label-but-no-type-and-no-caption}
    *arguments_line C2
     *block_line_arg C1
@@ -195,7 +191,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{3}
   |float_type:{}
   |global_command_number:{7}
-  |is_target:{1}
   |target_identifier:{label-but-no-type-2}
    *arguments_line C2
     *block_line_arg C1
@@ -227,7 +222,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{1}
   |float_type:{Warning}
   |global_command_number:{8}
-  |is_target:{1}
   |target_identifier:{warning-in-top}
    *arguments_line C2
     *block_line_arg C2
@@ -319,7 +313,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l64 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
@@ -341,7 +334,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{1.1}
   |float_type:{Text}
   |global_command_number:{9}
-  |is_target:{1}
   |target_identifier:{text-in-chapter}
    *arguments_line C2
     *block_line_arg C2
@@ -370,7 +362,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{1.2}
   |float_type:{Text}
   |global_command_number:{10}
-  |is_target:{1}
   |target_identifier:{float-with-a-lot-of-features-and-no-shortcaption}
    *arguments_line C2
     *block_line_arg C2
@@ -399,7 +390,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{1.1}
   |float_type:{théorème}
   |global_command_number:{11}
-  |is_target:{1}
   |target_identifier:{theoreme}
    *arguments_line C2
     *block_line_arg C6
@@ -452,7 +442,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{1.1}
   |float_type:{}
   |global_command_number:{12}
-  |is_target:{1}
   |target_identifier:{label-but-no-type-in-chapter}
    *arguments_line C2
     *block_line_arg C1
@@ -484,7 +473,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{1.1}
   |float_type:{Warning}
   |global_command_number:{13}
-  |is_target:{1}
   |target_identifier:{warning-in-chapter}
    *arguments_line C2
     *block_line_arg C2
@@ -536,7 +524,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l101 {section}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{section}
   *arguments_line C1
@@ -558,7 +545,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{1.3}
   |float_type:{Text}
   |global_command_number:{14}
-  |is_target:{1}
   |target_identifier:{text-in-section}
    *arguments_line C2
     *block_line_arg C2
@@ -580,7 +566,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l110 {Unnumbered}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{Unnumbered}
   *arguments_line C1
@@ -621,7 +606,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{5}
   |float_type:{Text}
   |global_command_number:{15}
-  |is_target:{1}
   |target_identifier:{unnumbered-float}
    *arguments_line C2
     *block_line_arg C2
@@ -653,7 +637,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{5}
   |float_type:{}
   |global_command_number:{16}
-  |is_target:{1}
   |target_identifier:{label-but-no-type-in-unnumbered}
    *arguments_line C2
     *block_line_arg C1
@@ -683,7 +666,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l129 {Section within unnumbered}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{Section-within-unnumbered}
   *arguments_line C1
@@ -705,7 +687,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{6}
   |float_type:{Text}
   |global_command_number:{17}
-  |is_target:{1}
   |target_identifier:{Section-within-unnumbered-float}
    *arguments_line C2
     *block_line_arg C2
@@ -735,7 +716,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l139 {Chapter with unnumbsubsec}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{Chapter-with-unnumbsubsec}
   *arguments_line C1
@@ -777,7 +757,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{2.1}
   |float_type:{Text}
   |global_command_number:{18}
-  |is_target:{1}
   |target_identifier:{Chapter-with-subsec-float}
    *arguments_line C2
     *block_line_arg C2
@@ -807,7 +786,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l151 {unnumbered sec}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{unnumbered-sec}
   *arguments_line C1
@@ -828,7 +806,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{2.2}
   |float_type:{Text}
   |global_command_number:{19}
-  |is_target:{1}
   |target_identifier:{unnumbered-sec-float}
    *arguments_line C2
     *block_line_arg C2
@@ -861,7 +838,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{2.1}
   |float_type:{}
   |global_command_number:{20}
-  |is_target:{1}
   |target_identifier:{label-but-no-type-in-unnumbered-subsec-in-chapter}
    *arguments_line C2
     *block_line_arg C1
@@ -890,7 +866,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l167 {Appendix for float}
- |is_target:{1}
  |node_number:{8}
  |target_identifier:{Appendix-for-float}
   *arguments_line C1
@@ -912,7 +887,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
   |float_number:{A.1}
   |float_type:{Text}
   |global_command_number:{21}
-  |is_target:{1}
   |target_identifier:{appendix-sec-float}
    *arguments_line C2
     *block_line_arg C2
@@ -943,7 +917,6 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l177 {list of floats}
- |is_target:{1}
  |node_number:{9}
  |target_identifier:{list-of-floats}
   *arguments_line C1

@@ -14,7 +14,6 @@ $result_tree_text{'ref_to_top'} = '*document_root C3
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 l2 {ToP}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1

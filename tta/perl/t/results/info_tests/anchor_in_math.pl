@@ -12,7 +12,6 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C6 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -27,7 +26,6 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
     *brace_arg C2
      {normal_text:A + B }
      *normal_command@anchor C1 l3
-     |is_target:{1}
      |target_identifier:{in-math}
       *brace_arg C1
        {normal_text:in math}
@@ -39,7 +37,6 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
      {spaces_before_argument:\\n}
    {normal_text:f(x) = }
    *normal_command@anchor C1 l6
-   |is_target:{1}
    |target_identifier:{equal-point}
     *brace_arg C1
      {normal_text:equal point}
@@ -51,7 +48,6 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
     {normal_text:{b}}
    {normal_text: }
    *normal_command@anchor C1 l6
-   |is_target:{1}
    |target_identifier:{displm-point}
     *brace_arg C1
      {normal_text:displm point}

@@ -14,7 +14,6 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
    {empty_line:\\n}
   *preamble
  *normal_command@node C6 l2 {first}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
@@ -129,7 +128,6 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l9
-  |is_target:{1}
   |target_identifier:{myanchor}
    *brace_arg C1
     {normal_text:myanchor}

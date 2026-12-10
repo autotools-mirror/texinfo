@@ -18,7 +18,6 @@ NodeForward: [U1]
  *before_node_section C1
   *preamble
  *normal_command@node C4 l1 {top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -84,7 +83,6 @@ NodeUp: [U0]
 NodeForward: [U2]
 NodeBack: [U0]
  *normal_command@node C1 l9 {@~a}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_00e3}
   *arguments_line C1
@@ -118,7 +116,6 @@ NodeUp: [U0]
 NodeForward: [U3]
 NodeBack: [U1]
  *normal_command@node C2 l12 {n}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{n}
   *arguments_line C1
@@ -137,7 +134,6 @@ NodePrev: [U2]
 NodeUp: [U0]
 NodeBack: [U2]
  *normal_command@node C1 l14 {@^a}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{_00e2}
   *arguments_line C1

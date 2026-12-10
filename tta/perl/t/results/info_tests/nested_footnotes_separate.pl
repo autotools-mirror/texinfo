@@ -18,7 +18,6 @@ $result_tree_text{'nested_footnotes_separate'} = '*document_root C2
      {normal_text:separate}
      {spaces_after_argument:\\n}
  *normal_command@node C3 l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1

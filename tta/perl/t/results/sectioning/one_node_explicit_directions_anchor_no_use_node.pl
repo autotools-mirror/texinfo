@@ -12,7 +12,6 @@ $result_tree_text{'one_node_explicit_directions_anchor_no_use_node'} = '*documen
  *before_node_section C1
   *preamble
  *normal_command@node C6 l1 {one node}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{one-node}
   *arguments_line C4
@@ -33,7 +32,6 @@ $result_tree_text{'one_node_explicit_directions_anchor_no_use_node'} = '*documen
   *paragraph C3
    {normal_text:anchor ref }
    *normal_command@anchor C1 l4
-   |is_target:{1}
    |target_identifier:{ref}
     *brace_arg C1
      {normal_text:ref}

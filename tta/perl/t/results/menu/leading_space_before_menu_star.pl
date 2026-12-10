@@ -12,7 +12,6 @@ $result_tree_text{'leading_space_before_menu_star'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@node C3 l1 {a node}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{a-node}
   *arguments_line C1

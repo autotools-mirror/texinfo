@@ -21,7 +21,6 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C4 node_footnote.texi:l5 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -88,7 +87,6 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 node_footnote.texi:l14 {@\'a}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_00e1}
   *arguments_line C1
@@ -117,7 +115,6 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C4 node_footnote.texi:l19 {@^a}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{_00e2}
   *arguments_line C1
@@ -146,7 +143,6 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 node_footnote.texi:l24 {chapter}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{chapter}
   *arguments_line C1
@@ -188,7 +184,6 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C4 node_footnote.texi:l31 {@`a}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{_00e0}
   *arguments_line C1

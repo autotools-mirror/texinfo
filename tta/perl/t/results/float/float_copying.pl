@@ -20,7 +20,6 @@ $result_tree_text{'float_copying'} = '*document_root C5
     |float_number:{1}
     |float_type:{Copyright notice}
     |global_command_number:{1}
-    |is_target:{1}
     |target_identifier:{public-domain}
      *arguments_line C2
       *block_line_arg C2
@@ -46,7 +45,6 @@ $result_tree_text{'float_copying'} = '*document_root C5
           *paragraph C3
            {normal_text:The caption copying footnote\\n}
            *normal_command@anchor C1 l10
-           |is_target:{1}
            |target_identifier:{caption-copying-footnote-anchor}
             *brace_arg C1
             |element_region:{copying}
@@ -80,7 +78,6 @@ $result_tree_text{'float_copying'} = '*document_root C5
         {normal_text:\\n}
        {empty_line:\\n}
        *normal_command@anchor C1 l19
-       |is_target:{1}
        |target_identifier:{public-domain-anchor}
         *brace_arg C1
         |element_region:{copying}
@@ -115,7 +112,6 @@ $result_tree_text{'float_copying'} = '*document_root C5
       {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l26 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -159,7 +155,6 @@ $result_tree_text{'float_copying'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l35 {Copying and floats}
- |is_target:{1}
  |node_isindex:{1}
  |node_number:{2}
  |target_identifier:{Copying-and-floats}

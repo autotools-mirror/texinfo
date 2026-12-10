@@ -42,7 +42,6 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 japanese_utf8.texi:l8 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -126,7 +125,6 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 japanese_utf8.texi:l30 {Preface}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{Preface}
   *arguments_line C1
@@ -149,7 +147,6 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 japanese_utf8.texi:l36 {Introduction}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{Introduction}
   *arguments_line C1

@@ -1,5 +1,51 @@
 2026-12-10  Patrice Dumas  <pertusus@free.fr>
 
+	remove is_target, always use target_identifier instead
+
+	* tta/C/convert/convert_to_plaintext.c (menu): register in seenmenus
+	only if identifier is set.
+
+	* tta/C/convert/converter.c (set_output_units_files): only use
+	target_identifier to select the node as the node should be unique.
+
+	* tta/C/convert/convert_to_info.c (info_format_footnotes),
+	tta/C/main/targets.c (set_labels_identifiers_target)
+	(add_element_to_identifiers_target),
+	tta/perl/Texinfo/Convert/InfoNonXS.pm (format_footnotes),
+	tta/perl/Texinfo/StructuringNonXS.pm
+	(_add_element_to_identifiers_target): do not set is_target.
+
+	* tta/C/convert/convert_to_info.c (info_output, info_format_node),
+	tta/C/convert/html_prepare_converter.c (html_set_pages_files),
+	tta/C/main/output_unit.c (split_by_node),
+	tta/C/structuring_transfo/structuring.c
+	(insert_nodes_for_sectioning_commands, check_nodes_are_referenced)
+	(check_node_tree_menu_structure, number_floats, new_node_menu_entry)
+	(new_complete_node_menu), tta/perl/Texinfo/Convert/DocBook.pm
+	(_output_anchor), tta/perl/Texinfo/Convert/HTMLNonXS.pm
+	(_set_root_commands_targets_node_filesg, _html_set_pages_files)
+	(_node_redirections, output_internal_links),
+	tta/perl/Texinfo/Convert/InfoNonXS.pm (output, format_node),
+	tta/perl/Texinfo/OutputUnits.pm (split_by_node),
+	tta/perl/Texinfo/Structuring.pm (new_node_menu_entry)
+	(new_complete_node_menu), tta/perl/Texinfo/StructuringNonXS.pm
+	(insert_nodes_for_sectioning_commands, check_nodes_are_referenced)
+	(check_node_tree_menu_structure, number_floats): use target_identifier
+	instead of is_target.
+
+	* tta/C/main/tree_types.h (AI_FLAGS_LIST): remove EF_is_target.
+
+	* tta/C/convert/convert_html.c (html_node_redirections),
+	tta/C/convert/format_html.c (html_convert_heading_command)
+	(html_open_node_part_command), tta/C/main/convert_to_texinfo.c
+	(check_node_same_texinfo_code),
+	tta/C/structuring_transfo/structuring.c (register_referenced_node)
+	(check_nodes_are_referenced, new_complete_menu_master_menu),
+	tta/C/structuring_transfo/transformations.c (complete_node_menu):
+	rename normalized and similar variable as identifier.
+
+2026-12-10  Patrice Dumas  <pertusus@free.fr>
+
 	add target_identifier extra only if the node is a target
 
 	* tta/C/main/targets.c (set_labels_identifiers_target)

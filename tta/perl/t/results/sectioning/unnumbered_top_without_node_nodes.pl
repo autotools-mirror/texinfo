@@ -19,7 +19,6 @@ NodeUp: (dir)
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {a node}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{a-node}
   *arguments_line C4
@@ -47,7 +46,6 @@ NodeUp: (dir)
    {normal_text:in unnumbered\\n}
   {empty_line:\\n}
  *normal_command@top C3 l6 {top section}
- |is_target:{1}
  |section_level:{1}
  |section_number:{2}
  |target_identifier:{top-section}
@@ -67,7 +65,6 @@ Back: [U0]
 Prev: [U0]
 NodeUp: (dir)
  *normal_command@node C1 l9 {second}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{second}
   *arguments_line C4

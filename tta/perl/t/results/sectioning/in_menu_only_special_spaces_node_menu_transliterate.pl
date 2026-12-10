@@ -14,7 +14,6 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    {empty_line:\\n}
   *preamble
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l2 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -103,7 +102,6 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l16 {   }
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{_2002_2003_2002}
   *arguments_line C1
@@ -126,7 +124,6 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C1
     {spaces_before_argument: \\t\\f\\n}
  *normal_command@chapter C2 in_menu_only_special_spaces_node.texi:l20 {CHARACTER TABULATION|	| FORM FEED|| LINE TABULATION||}
- |is_target:{1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
@@ -142,7 +139,6 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C1
     {spaces_before_argument: '."\r".'\\n}
  *normal_command@chapter C2 in_menu_only_special_spaces_node.texi:l23 {CARRIAGE RETURN|'."\r".'|}
- |is_target:{1}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{4}
@@ -154,7 +150,6 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l25 {  }
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{_0085_00a0_1680}
   *arguments_line C1
@@ -183,7 +178,6 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l30 {᠎ }
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{_180e_2003}
   *arguments_line C1
@@ -212,7 +206,6 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l35 {         　}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{_2004_2005_2006_2007_2008_2009_200a_202f_205f_3000}
   *arguments_line C1

@@ -43,7 +43,6 @@ $result_tree_text{'menutextorder'} = '*document_root C15
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {bar}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{bar}
   *arguments_line C1
@@ -83,7 +82,6 @@ $result_tree_text{'menutextorder'} = '*document_root C15
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {onesub1}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{onesub1}
   *arguments_line C1
@@ -102,7 +100,6 @@ $result_tree_text{'menutextorder'} = '*document_root C15
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {onesub2}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{onesub2}
   *arguments_line C1
@@ -122,7 +119,6 @@ $result_tree_text{'menutextorder'} = '*document_root C15
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {foo}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{foo}
   *arguments_line C1
@@ -182,7 +178,6 @@ $result_tree_text{'menutextorder'} = '*document_root C15
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l29 {sub1}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{sub1}
   *arguments_line C1
@@ -201,7 +196,6 @@ $result_tree_text{'menutextorder'} = '*document_root C15
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l32 {sub2}
- |is_target:{1}
  |node_number:{6}
  |target_identifier:{sub2}
   *arguments_line C1
@@ -220,7 +214,6 @@ $result_tree_text{'menutextorder'} = '*document_root C15
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l35 {sub3}
- |is_target:{1}
  |node_number:{7}
  |target_identifier:{sub3}
   *arguments_line C1

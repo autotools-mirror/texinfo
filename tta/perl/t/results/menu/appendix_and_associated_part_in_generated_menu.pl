@@ -12,7 +12,6 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
  *before_node_section C1
   *preamble
  *normal_command@node C1 l1 {Top}
- |is_target:{1}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
@@ -30,7 +29,6 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chapter}
- |is_target:{1}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
@@ -49,7 +47,6 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {sec}
- |is_target:{1}
  |node_number:{3}
  |target_identifier:{sec}
   *arguments_line C1
@@ -78,7 +75,6 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {chap2}
- |is_target:{1}
  |node_number:{4}
  |target_identifier:{chap2}
   *arguments_line C1
@@ -107,7 +103,6 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {app}
- |is_target:{1}
  |node_number:{5}
  |target_identifier:{app}
   *arguments_line C1
