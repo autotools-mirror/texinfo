@@ -1,5 +1,29 @@
 2026-12-10  Patrice Dumas  <pertusus@free.fr>
 
+	add target_identifier extra only if the node is a target
+
+	* tta/C/main/targets.c (set_labels_identifiers_target)
+	(add_element_to_identifiers_target), tta/C/parsetexi/labels.c
+	(check_register_target_element_label),
+	tta/C/structuring_transfo/structuring.c (sectioning_targets)
+	(new_node), tta/perl/Texinfo/ParserNonXS.pm
+	(_check_register_target_element_label),
+	tta/perl/Texinfo/StructuringNonXS.pm
+	(_add_element_to_identifiers_target, sectioning_targets, _new_node):
+	do not set target_identifier in check_register_target_element_label,
+	sectioning_targets nor _new_node when registering the node in the
+	labels_list, but set it when it is known that the node can be a target
+	for references, when it is added to target_identifier.
+
+	* tta/perl/Texinfo/StructuringNonXS.pm (_existing_label_error)
+	(label_targets, _register_label_element): pass normalized name
+	directly to _existing_label_error.
+
+	* tta/C/convert/convert_to_plaintext.c
+	(convert_to_plaintext_internal): check that the identifier is set.
+
+2026-12-10  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/tree_types.h (NODE_RELATIONS_LABEL),
 	tta/C/parsetexi/end_line.c (end_line_misc_line),
 	tta/C/parsetexi/indices.c (enter_index_entry),

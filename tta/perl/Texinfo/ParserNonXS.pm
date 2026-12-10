@@ -5056,9 +5056,6 @@ sub _check_register_target_element_label($$$$) {
                                                         $label_element)),
                                  $target_element->{'source_info'});
       $normalized = undef;
-    } else {
-      $target_element->{'extra'} = {} if (!exists($target_element->{'extra'}));
-      $target_element->{'extra'}->{'target_identifier'} = $normalized;
     }
   }
   push @{$self->{'document'}->{'labels_list'}}, [$target_element, $normalized];

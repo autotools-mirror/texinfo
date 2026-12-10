@@ -23,7 +23,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C8 l3 {node1}
  |node_number:{2}
- |target_identifier:{node1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -31,7 +30,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l5
-  |target_identifier:{node1}
    *brace_arg C1
     {normal_text:node1}
   {spaces_after_close_brace:\\n}
@@ -45,7 +43,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C8 l9 {anchor1}
  |node_number:{3}
- |target_identifier:{anchor1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -55,7 +52,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   *normal_command@float C2 l11
   |float_type:{Text}
   |global_command_number:{1}
-  |target_identifier:{node1}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }
@@ -74,7 +70,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   *normal_command@float C2 l14
   |float_type:{Text}
   |global_command_number:{2}
-  |target_identifier:{anchor1}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }
@@ -113,7 +108,6 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C1 l20 {float1}
  |node_number:{4}
- |target_identifier:{float1}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -200,8 +194,8 @@ $result_errors{'double_node_anchor_float'} = '* E l3|@node `node1\' previously d
 ';
 
 $result_floats{'double_node_anchor_float'} = 'Text: 3
- F {node1}
- F {anchor1}
+ F
+ F
  F1: {float1}
 ';
 

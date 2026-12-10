@@ -518,9 +518,6 @@ sectioning_targets (DOCUMENT *document, int warn_duplicate_section_target)
 
       document->modified_information |= F_DOCM_tree;
 
-       /* TODO add only if is_target */
-      add_extra_string (content, AI_key_target_identifier, normalized);
-
       register_label_element (document, content, normalized, error_messages);
     }
 }
@@ -726,8 +723,6 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
       appended_number++;
     }
 
-       /* TODO add only if is_target */
-  add_extra_string (node, AI_key_target_identifier, normalized);
   node->flags |= EF_added_element;
 
   if (associated_command)

@@ -64,7 +64,6 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
   *normal_command@float C3 l9
   |float_type:{Figure}
   |global_command_number:{1}
-  |target_identifier:{chap}
    *arguments_line C2
     *block_line_arg C2
      {spaces_before_argument: }
@@ -171,7 +170,7 @@ $result_errors{'equivalent_nodes_defined_linked'} = '* E l9|@float `@samp{chap}\
 ';
 
 $result_floats{'equivalent_nodes_defined_linked'} = 'Figure: 1
- F {chap}
+ F
 ';
 
 $result_nodes_list{'equivalent_nodes_defined_linked'} = '1|Top

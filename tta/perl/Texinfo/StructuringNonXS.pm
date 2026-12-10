@@ -307,26 +307,22 @@ sub sectioning_structure($) {
 # parser_error_messages error messages to be modified in the document, and not
 # the error messages of the document, so we pass the error messages list
 # separately.
-sub _existing_label_error($$;$$) {
-  my ($document, $element, $error_messages, $debug) = @_;
+sub _existing_label_error($$$;$$) {
+  my ($document, $element, $normalized, $error_messages, $debug) = @_;
 
-  if (exists($element->{'extra'})
-      and defined($element->{'extra'}->{'target_identifier'})) {
-    my $normalized = $element->{'extra'}->{'target_identifier'};
-    if (defined($error_messages)) {
-      my $existing_target = $document->{'identifiers_target'}->{$normalized};
-      my $label_element = Texinfo::Common::get_label_element($element);
-      push @$error_messages, Texinfo::Report::line_error(
-                       sprintf(__("\@%s `%s' previously defined"),
-                                     $element->{'cmdname'},
-          Texinfo::Convert::Texinfo::convert_contents_to_texinfo(
-                                                           $label_element)),
-                              $element->{'source_info'}, 0, $debug);
-      push @$error_messages, Texinfo::Report::line_error(
-                    sprintf(__("here is the previous definition as \@%s"),
-                            $existing_target->{'cmdname'}),
-                             $existing_target->{'source_info'}, 1, $debug);
-    }
+  if (defined($normalized) and defined($error_messages)) {
+    my $existing_target = $document->{'identifiers_target'}->{$normalized};
+    my $label_element = Texinfo::Common::get_label_element($element);
+    push @$error_messages, Texinfo::Report::line_error(
+                     sprintf(__("\@%s `%s' previously defined"),
+                                   $element->{'cmdname'},
+        Texinfo::Convert::Texinfo::convert_contents_to_texinfo(
+                                                         $label_element)),
+                            $element->{'source_info'}, 0, $debug);
+    push @$error_messages, Texinfo::Report::line_error(
+                  sprintf(__("here is the previous definition as \@%s"),
+                          $existing_target->{'cmdname'}),
+                           $existing_target->{'source_info'}, 1, $debug);
   }
 }
 
@@ -336,6 +332,8 @@ sub _add_element_to_identifiers_target($$$) {
   if (defined($normalized)
       and !exists($document->{'identifiers_target'}->{$normalized})) {
     $document->{'identifiers_target'}->{$normalized} = $element;
+    $element->{'extra'} = {} if (!exists($element->{'extra'}));
+    $element->{'extra'}->{'target_identifier'} = $normalized;
     $element->{'extra'}->{'is_target'} = 1;
     return 1;
   }
@@ -356,7 +354,7 @@ sub label_targets($) {
       my $retval = _add_element_to_identifiers_target($document, $element,
                                                       $normalized);
       if (!$retval and defined($normalized)) {
-        push @elements_with_error, $element;
+        push @elements_with_error, [$element, $normalized];
       }
     }
   }
@@ -364,12 +362,9 @@ sub label_targets($) {
   # order was used to have the same error messages order; otherwise document
   # order should be used
   if (scalar(@elements_with_error) > 0) {
-    my @sorted
-    # use document order since C code uses hashmap for identifiers.
-     = #sort {$a->{'extra'}->{'target_identifier'} cmp $b->{'extra'}->{'target_identifier'}}
-        @elements_with_error;
-    foreach my $element (@sorted) {
-      _existing_label_error($document, $element,
+    foreach my $label_element (@elements_with_error) {
+      my ($element, $normalized) = @$label_element;
+      _existing_label_error($document, $element, $normalized,
                             $document->{'error_messages'},
                             $document->get_conf('DEBUG'));
     }
@@ -386,7 +381,8 @@ sub _register_label_element($$$;$$) {
   my $retval = _add_element_to_identifiers_target($document, $element,
                                                   $normalized);
   if (!$retval) {
-    _existing_label_error($document, $element, $error_messages, $debug);
+    _existing_label_error($document, $element, $normalized, $error_messages,
+                          $debug);
   }
   # TODO do not push at the end but have the caller give an information
   # on the element it should be after or before in the list?
@@ -450,8 +446,6 @@ sub sectioning_targets($;$) {
 
       next;
     }
-
-    $content->{'extra'}->{'target_identifier'} = $normalized;
 
     _register_label_element($document, $content, $normalized,
                             $document->{'error_messages'},
@@ -689,7 +683,6 @@ sub _new_node($$;$$) {
     }
     $appended_number++;
   }
-  $node->{'extra'}->{'target_identifier'} = $normalized;
   $node->{'extra'}->{'added_element'} = 1;
 
   if (defined($associated_command)

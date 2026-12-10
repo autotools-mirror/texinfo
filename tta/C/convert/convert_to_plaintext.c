@@ -7022,7 +7022,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                                         AI_key_node_number, &status);
           const char *identifier
                 = lookup_extra_string (node, AI_key_target_identifier);
-          if (node_number && automatic_directions
+          if (node_number && automatic_directions && identifier
               && ! is_c_hashmap_registered (&self_plaintext->seenmenus,
                                             identifier))
             {

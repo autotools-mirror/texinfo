@@ -64,7 +64,6 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
   {empty_line:\\n}
  *normal_command@node C1 reference_to_only_special_spaces_node.texi:l10 {@code{   }}
  |node_number:{3}
- |target_identifier:{_2002_2003_2002}
   *arguments_line C1
    *line_arg C3
     {spaces_before_argument: }
@@ -222,7 +221,7 @@ top
 *    ::
 
 
-File: ,  Node:    ,  Next:    ,  Prev: Top,  Up: Top
+File: ,  Node:    ,  Next: ,  Prev: Top,  Up: Top
 
 1 EN QUAD| | EM QUAD| | EN SPACE| |
 ***********************************

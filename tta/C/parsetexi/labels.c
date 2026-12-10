@@ -42,7 +42,7 @@
 #include "labels.h"
 
 /* Register a target element associated to a label that may be the target of
-   a reference and must be unique in the document.  Corresponds to @node,
+   a reference (and must be unique in the document).  Corresponds to @node,
    @*anchor, and @float (float label corresponds to the second argument). */
 char *
 check_register_target_element_label (ELEMENT *label_element,
@@ -73,12 +73,6 @@ check_register_target_element_label (ELEMENT *label_element,
           free (label_texi);
           free (normalized);
           normalized = 0;
-        }
-      else
-        {
-          /* TODO do not do that here, only if is_target */
-          add_extra_string (target_element, AI_key_target_identifier,
-                            normalized);
         }
     }
 
