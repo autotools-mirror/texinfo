@@ -1611,8 +1611,8 @@ end_line_misc_line (ELEMENT *current)
           line_error_ext (MSG_error, 0, &current->e.c->source_info,
                           "empty argument in @%s", command_name (cmd));
         }
-      check_register_target_element_label (line_arg, current);
-      node_normalized = lookup_extra_string (current, AI_key_target_identifier);
+      node_normalized
+        = check_register_target_element_label (line_arg, current);
       if (node_normalized)
         {
           node_relations

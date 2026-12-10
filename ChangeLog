@@ -1,5 +1,19 @@
 2026-12-10  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/targets.c (add_element_to_identifiers_target)
+	(register_label_element), tta/perl/Texinfo/StructuringNonXS.pm
+	(_add_element_to_identifiers_target, label_targets)
+	(_register_label_element): pass normalized as argument. Pass status as
+	return value for add_element_to_identifiers_target.  Update callers.
+
+	* tta/C/parsetexi/end_line.c (end_line_misc_line),
+	tta/C/parsetexi/labels.c (check_register_target_element_label),
+	tta/perl/Texinfo/ParserNonXS.pm (_check_register_target_element_label)
+	(_end_line_misc_line): have check_register_target_element_label return
+	the normalized node name.  Update callers.
+
+2026-12-10  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/build_perl_info.c (build_target_elements_list),
 	tta/perl/Texinfo/ParserNonXS.pm (_end_line),
 	tta/perl/Texinfo/StructuringNonXS.pm (_register_label_element): put an

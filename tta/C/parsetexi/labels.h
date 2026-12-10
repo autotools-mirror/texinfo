@@ -20,7 +20,7 @@
 
 #include "tree_types.h"
 
-void check_register_target_element_label (ELEMENT *label_element,
+char *check_register_target_element_label (ELEMENT *label_element,
                                           ELEMENT *target_element);
 
 #endif

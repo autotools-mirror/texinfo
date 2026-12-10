@@ -330,17 +330,14 @@ sub _existing_label_error($$;$$) {
   }
 }
 
-sub _add_element_to_identifiers_target($$) {
-  my ($document, $element) = @_;
+sub _add_element_to_identifiers_target($$$) {
+  my ($document, $element, $normalized) = @_;
 
-  if (exists($element->{'extra'})
-      and defined($element->{'extra'}->{'target_identifier'})) {
-    my $normalized = $element->{'extra'}->{'target_identifier'};
-    if (!exists($document->{'identifiers_target'}->{$normalized})) {
-      $document->{'identifiers_target'}->{$normalized} = $element;
-      $element->{'extra'}->{'is_target'} = 1;
-      return 1;
-    }
+  if (defined($normalized)
+      and !exists($document->{'identifiers_target'}->{$normalized})) {
+    $document->{'identifiers_target'}->{$normalized} = $element;
+    $element->{'extra'}->{'is_target'} = 1;
+    return 1;
   }
   return 0;
 }
@@ -355,10 +352,10 @@ sub label_targets($) {
   #$document->{'identifiers_target'} = {};
   if (exists($document->{'labels_list'})) {
     foreach my $element_label (@{$document->{'labels_list'}}) {
-      my ($element, $identifier) = @$element_label;
-      my $retval = _add_element_to_identifiers_target($document, $element);
-      if (!$retval and exists($element->{'extra'})
-          and defined($element->{'extra'}->{'target_identifier'})) {
+      my ($element, $normalized) = @$element_label;
+      my $retval = _add_element_to_identifiers_target($document, $element,
+                                                      $normalized);
+      if (!$retval and defined($normalized)) {
         push @elements_with_error, $element;
       }
     }
@@ -384,15 +381,16 @@ sub label_targets($) {
 # in C when XS is used.  Therefore this function should only be called from
 # Perl if there is no XS used.
 sub _register_label_element($$$;$$) {
-  my ($document, $element, $identifier, $error_messages, $debug) = @_;
+  my ($document, $element, $normalized, $error_messages, $debug) = @_;
 
-  my $retval = _add_element_to_identifiers_target($document, $element);
+  my $retval = _add_element_to_identifiers_target($document, $element,
+                                                  $normalized);
   if (!$retval) {
     _existing_label_error($document, $element, $error_messages, $debug);
   }
   # TODO do not push at the end but have the caller give an information
   # on the element it should be after or before in the list?
-  push @{$document->{'labels_list'}}, [$element, $identifier];
+  push @{$document->{'labels_list'}}, [$element, $normalized];
   return $retval;
 }
 

@@ -44,7 +44,7 @@
 /* Register a target element associated to a label that may be the target of
    a reference and must be unique in the document.  Corresponds to @node,
    @*anchor, and @float (float label corresponds to the second argument). */
-void
+char *
 check_register_target_element_label (ELEMENT *label_element,
                                      ELEMENT *target_element)
 {
@@ -76,6 +76,7 @@ check_register_target_element_label (ELEMENT *label_element,
         }
       else
         {
+          /* TODO do not do that here, only if is_target */
           add_extra_string (target_element, AI_key_target_identifier,
                             normalized);
         }
@@ -83,5 +84,6 @@ check_register_target_element_label (ELEMENT *label_element,
 
   register_label_in_list (&parsed_document->labels_list, target_element,
                           normalized);
+  return normalized;
 }
 

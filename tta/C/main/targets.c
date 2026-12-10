@@ -87,6 +87,10 @@ set_labels_identifiers_target (const LABEL_LIST *labels, C_HASHMAP *hashmap,
       else
         {
           l->element->flags |= EF_is_target;
+          /* TODO add only if is_target
+          add_extra_string_dup (l->element, AI_key_target_identifier,
+                                l->identifier);
+           */
 
           c_hashmap_register (hashmap, l->identifier, l->element);
         }
@@ -141,14 +145,12 @@ register_label_in_list (LABEL_LIST *labels_list, ELEMENT *element,
 }
 
 /* ALTIMP Texinfo/StructuringNonXS.pm */
-/* *STATUS 0 means success, 1 or 2 means error */
-static const char *
+/* return value 0 means success, 1 or 2 means error */
+static int
 add_element_to_identifiers_target (DOCUMENT *document, ELEMENT *element,
-                                   int *status)
+                                   const char *normalized)
 {
-  const char *normalized
-    = lookup_extra_string (element, AI_key_target_identifier);
-
+  int status;
   if (normalized)
     {
       C_HASHMAP *identifiers_target = &document->identifiers_target;
@@ -158,19 +160,24 @@ add_element_to_identifiers_target (DOCUMENT *document, ELEMENT *element,
         {
           element->flags |= EF_is_target;
 
+          /* TODO add only if is_target
+          add_extra_string_dup (element, AI_key_target_identifier,
+                                normalized);
+           */
+
           c_hashmap_register (identifiers_target, normalized,
                               element);
 
           document->modified_information |= F_DOCM_identifiers_target;
 
-          *status = 0;
+          status = 0;
         }
       else
-        *status = 1;
+        status = 1;
     }
   else
-    *status = 2;
-  return normalized;
+    status = 2;
+  return status;
 }
 
 /* ALTIMP Texinfo/StructuringNonXS.pm */
@@ -207,12 +214,12 @@ existing_label_error (const DOCUMENT *document, const ELEMENT *element,
 /* return value is 1 for success, 0 for failure */
 int
 register_label_element (DOCUMENT *document, ELEMENT *element,
+                        const char *normalized,
                         ERROR_MESSAGE_LIST *error_messages)
 {
-  int status;
+  int status
+    = add_element_to_identifiers_target (document, element, normalized);
 
-  const char *normalized
-     = add_element_to_identifiers_target (document, element, &status);
   if (status)
     {
       existing_label_error (document, element, normalized, error_messages);

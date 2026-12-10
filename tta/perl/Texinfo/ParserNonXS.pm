@@ -4151,12 +4151,11 @@ sub _end_line_misc_line($$$) {
         sprintf(__("empty argument in \@%s"),
           $current->{'cmdname'}), $current->{'source_info'});
     }
-    _check_register_target_element_label($self, $line_arg,
-                                         $current, $source_info);
+    my $normalized = _check_register_target_element_label($self, $line_arg,
+                                                   $current, $source_info);
 
     my $node_relations;
-    if (exists($current->{'extra'})
-        and defined($current->{'extra'}->{'target_identifier'})) {
+    if (defined($normalized)) {
       $node_relations
         = _add_to_relations_list($document, 'node', $current);
       $self->{'current_node'} = $node_relations;
@@ -5062,6 +5061,7 @@ sub _check_register_target_element_label($$$$) {
     }
   }
   push @{$self->{'document'}->{'labels_list'}}, [$target_element, $normalized];
+  return $normalized;
 }
 
 # Return 1 if an element is all whitespace.
