@@ -3377,7 +3377,7 @@ sub _convert($$) {
         my $arg_index = 0;
         if (exists($inline_format_commands{$cmdname})) {
           my $format;
-          if (defined($args->[0])) {
+          if (defined($args) and defined($args->[0])) {
             foreach my $content (@{$args->[0]->{'contents'}}) {
               if ($content->{'type'} ne 'spaces_before_argument'
                   and exists($content->{'text'})) {

@@ -1136,12 +1136,12 @@ as I<line_arg> tree element arguments of the C<@node> line.
 Each I<line_arg> argument element C<extra> hash I<node_content> key value is an
 array holding the indices of the beginning and end of the contents
 corresponding to the node name.  The node name argument has a I<target_identifier>
-key for the node identifier.  Node directions arguments also have a
-I<manual_content> key if there is an associated external manual name holding
-the indices of the beginning and end of the contents corresponding to the
-manual name, excluding the parentheses, and a I<normalized_target> key for the
-normalized label, built as specified in the I<HTML Xref> Texinfo documentation
-node.
+key for the node identifier, if the node can be a target for references.  Node
+directions arguments also have a I<manual_content> key if there is an
+associated external manual name holding the indices of the beginning and end of
+the contents corresponding to the manual name, excluding the parentheses, and a
+I<normalized_target> key for the normalized label, built as specified in the
+I<HTML Xref> Texinfo documentation node.
 
 =begin comment
 

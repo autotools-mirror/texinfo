@@ -1257,12 +1257,12 @@ as @emph{line_arg} tree element arguments of the @code{@@node} line.
 Each @emph{line_arg} argument element @code{extra} hash @emph{node_content} key value is an
 array holding the indices of the beginning and end of the contents
 corresponding to the node name.  The node name argument has a @emph{target_identifier}
-key for the node identifier.  Node directions arguments also have a
-@emph{manual_content} key if there is an associated external manual name holding
-the indices of the beginning and end of the contents corresponding to the
-manual name, excluding the parentheses, and a @emph{normalized_target} key for the
-normalized label, built as specified in the @emph{HTML Xref} Texinfo documentation
-node.
+key for the node identifier, if the node can be a target for references.  Node
+directions arguments also have a @emph{manual_content} key if there is an
+associated external manual name holding the indices of the beginning and end of
+the contents corresponding to the manual name, excluding the parentheses, and a
+@emph{normalized_target} key for the normalized label, built as specified in the
+@emph{HTML Xref} Texinfo documentation node.
 
 A node containing a @code{@@printindex} @@-command has the @emph{node_isindex}
 key set.

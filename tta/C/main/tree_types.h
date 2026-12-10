@@ -36,46 +36,37 @@ enum directions {
    D_up,
 };
 
-/* types without corresponding keys cannot be set, but are still used
-   in code in case they would become useful again */
 enum extra_type {
  /* used to compare to 0 for found key */
    extra_none,
  /* CONTAINER ASSOCIATED_INFO and lookup_* functions */
-   extra_string,
-   extra_string_list,
-   /* index name and position in index */
-   extra_index_entry,
+   extra_index_entry, /* index name and position in index */
    extra_integer,
    extra_integer_list,
+   extra_string,
+   extra_string_list,
 
    /* ELEMENT flags */
    extra_flag,
 };
 
 /* tree element flags */
-/* for text is extra_added_for_definition in Perl */
+/* for text, is extra_added_for_definition in Perl */
 #define EF_added_for_definition          0x0001
 /* in extra in Perl */
-#define EF_kbd_code                      0x0004
-/*
-#define EF_                     0x0008
- */
-#define EF_omit_def_name_space           0x0010
-#define EF_not_after_command             0x0020
-/*
-#define EF_                0x0040
- */
-#define EF_command_as_argument_kbd_code  0x0080
-#define EF_paragraph_indent              0x0100
-#define EF_paragraph_noindent            0x0200
-#define EF_node_isindex                  0x0400
+#define EF_kbd_code                      0x0002
+#define EF_omit_def_name_space           0x0004
+#define EF_not_after_command             0x0008
+#define EF_command_as_argument_kbd_code  0x0010
+#define EF_paragraph_indent              0x0020
+#define EF_paragraph_noindent            0x0040
+#define EF_node_isindex                  0x0080
 /* either a @def* line command or a def_line type
    Not in Perl */
-#define EF_def_line                      0x0800
+#define EF_def_line                      0x0100
 /* an added element, not in the initial tree.  Not systematically set,
    only when useful */
-#define EF_added_element                 0x2000
+#define EF_added_element                 0x0200
 
 /* @node: node_isindex, added_element
    def_line for block/line for @def*x: omit_def_name_space
@@ -98,7 +89,6 @@ enum extra_type {
   ai_flag(paragraph_noindent) \
 
 
-
 /* corresponds to name, extra type and associated data.  The associated data
    is only used for interfacing with Perl and in SWIG interface */
 /* none is not used besides having a name that should not be searched for
@@ -109,15 +99,15 @@ enum extra_type {
 #define AI_KEYS_LIST \
   ai_key(none, none) \
   ai_key(cell_number, integer) \
-  ai_key(item_number, integer) \
   ai_key(global_command_number, integer) \
+  ai_key(heading_number, integer) \
   ai_key(inline_index, integer) \
+  ai_key(item_number, integer) \
   ai_key(level_modifier, integer) \
   ai_key(max_columns, integer) \
+  ai_key(node_number, integer) \
   ai_key(row_number, integer) \
   ai_key(section_level, integer) \
-  ai_key(node_number, integer) \
-  ai_key(heading_number, integer) \
   ai_key(section_number, integer) \
   \
   ai_key(alias_of, string) \
@@ -148,8 +138,8 @@ enum extra_type {
   ai_key(formal_args, string_list) \
   ai_key(misc_args, string_list) \
   \
-  ai_key(index_entry, index_entry) \
   ai_key(associated_index_entry, index_entry) \
+  ai_key(index_entry, index_entry) \
 
 
 /* Keys used in ASSOCIATED_INFO and other associated info structures. */
@@ -161,8 +151,6 @@ enum ai_key_name {
    AI_FLAGS_LIST
   #undef ai_flag
 };
-
-#undef ai_flag
 
 typedef struct ASSOCIATED_INFO_DATA {
     enum ai_key_name key;
