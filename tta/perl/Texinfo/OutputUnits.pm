@@ -98,8 +98,11 @@ sub split_by_node($) {
       next;
     }
     if (exists($content->{'cmdname'}) and $content->{'cmdname'} eq 'node'
+        # we only split at nodes that can be target to references, such
+        # that, if split, they can be referred to naturally, without adding
+        # an artificial target
         and exists($content->{'extra'})
-        and exists($content->{'extra'}->{'target_identifier'})) {
+        and exists($content->{'extra'}->{'is_target'})) {
       my $node_relations
         = $nodes_list->[$content->{'extra'}->{'node_number'} -1];
       if (not exists($current->{'unit_command'})) {

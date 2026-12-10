@@ -274,11 +274,9 @@ span:hover a.copiable-link {visibility: visible}
 <body>
 <h4 class="node" id="node1"><span>node1<a class="copiable-link" href="#node1"> &para;</a></span></h4>
 
-<hr>
 
 
 <a class="anchor" id="anchor1"></a>
-<hr>
 
 <div class="float">
 <div class="type-number-float"><p><strong class="strong">Text</strong></p></div></div>
@@ -286,7 +284,6 @@ span:hover a.copiable-link {visibility: visible}
 <div class="type-number-float"><p><strong class="strong">Text</strong></p></div></div>
 <div class="float" id="float1">
 <div class="type-number-float"><p><strong class="strong">Text 1</strong></p></div></div>
-<hr>
 
 
 
