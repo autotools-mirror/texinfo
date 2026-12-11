@@ -121,7 +121,7 @@ def_list_fns(LABEL_LIST, label, LABEL, 10);
 
 void
 register_label_in_list (LABEL_LIST *labels_list, ELEMENT *element,
-                        const char *normalized)
+                        char *normalized)
 {
   LABEL *label;
 
@@ -203,7 +203,7 @@ existing_label_error (const DOCUMENT *document, const ELEMENT *element,
 /* return value is 1 for success, 0 for failure */
 int
 register_label_element (DOCUMENT *document, ELEMENT *element,
-                        const char *normalized,
+                        char *normalized,
                         ERROR_MESSAGE_LIST *error_messages)
 {
   int status
@@ -214,8 +214,7 @@ register_label_element (DOCUMENT *document, ELEMENT *element,
       existing_label_error (document, element, normalized, error_messages);
     }
 
-  register_label_in_list (&document->labels_list, element,
-                          normalized);
+  register_label_in_list (&document->labels_list, element, normalized);
   document->modified_information |= F_DOCM_labels_list;
 
   return !status;

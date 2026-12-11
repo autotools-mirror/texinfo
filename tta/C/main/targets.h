@@ -12,9 +12,9 @@ void set_labels_identifiers_target (const LABEL_LIST *labels,
                                ERROR_MESSAGE_LIST *error_messages,
                                int debug_level);
 void register_label_in_list (LABEL_LIST *labels_list, ELEMENT *element,
-                             const char *normalized);
+                             char *normalized);
 int register_label_element (DOCUMENT *document, ELEMENT *element,
-                            const char *normalized,
+                            char *normalized,
                             ERROR_MESSAGE_LIST *error_messages);
 
 size_t identifiers_target_number (const struct C_HASHMAP *identifiers_target);

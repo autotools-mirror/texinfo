@@ -451,6 +451,9 @@ destroy_document_information_except_tree (DOCUMENT *document)
   delete_global_commands (&document->global_commands);
   free (document->internal_references.list);
   free_listoffloats_list (&document->listoffloats);
+  size_t i;
+  for (i = 0; i < document->labels_list.number; i++)
+    free (document->labels_list.list[i].identifier);
   free (document->labels_list.list);
   clear_c_hashmap (&document->identifiers_target);
   free_indices_info (&document->indices_info);

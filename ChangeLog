@@ -1,5 +1,13 @@
 2026-12-11  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/document.c (destroy_document_information_except_tree),
+	tta/C/main/tree_types.h (LABEL), tta/C/main/targets.c
+	(register_label_in_list, register_label_element): set identifier LABEL
+	field and register_label_in_list and register_label_element argument
+	non-const.  Free the labels_list identifiers.
+
+2026-12-11  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/convert/format_html.c (html_convert_float_command)
 	(html_convert_listoffloats_command), tta/perl/Texinfo/Convert/HTML.pm
 	(_convert_listoffloats_command, _convert_float_command): determine
