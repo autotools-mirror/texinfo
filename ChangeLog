@@ -5,6 +5,9 @@
 	update manual.  Reindent in documentation_examples.pm to match the
 	manual.
 
+	* tta/perl/Texinfo/Convert/HTML.pm (_convert_explained_command): use
+	args for first argument.
+
 2026-12-11  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/convert/convert_html.c (FILE_SOURCE_INFO_LIST)
