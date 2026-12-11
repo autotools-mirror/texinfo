@@ -1,3 +1,16 @@
+2026-12-11  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/convert/convert_html.c (FILE_SOURCE_INFO_LIST)
+	(html_add_to_files_source_info), tta/C/convert/converter.c
+	(add_output_units_file, FILE_NAME_PATH_COUNTER_LIST),
+	tta/C/main/targets.c (LABEL_LIST, register_label_in_list): use list
+	macros.
+
+	* tta/C/convert/format_html.c (ELEMENT_REFERENCE_STACK_STACK)
+	(open_quotation_titlepage_stack, format_maketitle)
+	(html_default_format_titlepage, html_convert_quotation_command)
+	(html_convert_author_command): use list and stack macros.
+
 2026-12-10  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/swig/texinfo.i (convert_to_node_identifier): add.

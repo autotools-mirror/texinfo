@@ -5782,26 +5782,23 @@ contents_shortcontents_in_title (CONVERTER *self, TEXT *result)
     }
 }
 
+def_list_fns(ELEMENT_REFERENCE_STACK_STACK, element_reference_stack,
+             ELEMENT_REFERENCE_STACK *, 5);
+def_stack_fns(ELEMENT_REFERENCE_STACK_STACK , element_reference_stack,
+              ELEMENT_REFERENCE_STACK *);
+
 void
 open_quotation_titlepage_stack (CONVERTER *self, int do_authors_list)
 {
   HTML_CONVERTER_STATE *self_html = self->html_converter;
   ELEMENT_REFERENCE_STACK_STACK *stack
     = &self_html->shared_conversion_state.elements_authors;
-
-  if (stack->number >= stack->space)
-    {
-      stack->list
-        = realloc (stack->list,
-                   (stack->space += 5) * sizeof (ELEMENT_REFERENCE_STACK *));
-    }
+  ELEMENT_REFERENCE_STACK *new_element_reference = 0;
 
   if (do_authors_list)
-    stack->list[stack->number] = new_element_reference_stack ();
-  else
-    stack->list[stack->number] = 0;
+    new_element_reference = new_element_reference_stack ();
 
-  stack->number++;
+  add_(element_reference_stack) (stack, new_element_reference);
 }
 
 static char *maketitle_titlepage_array[] = {"maketitle-titlepage"};
@@ -5838,7 +5835,8 @@ format_maketitle (CONVERTER *self, TEXT *result)
       open_quotation_titlepage_stack (self, 0);
       html_convert_tree_append (self, e, result, "format maketitle");
       destroy_element (e);
-      self_html->shared_conversion_state.elements_authors.number--;
+      pop_(element_reference_stack) (
+          &self_html->shared_conversion_state.elements_authors);
 
       text_append_n (result, "</div>\n", 7);
 
@@ -5856,14 +5854,16 @@ html_default_format_titlepage (CONVERTER *self)
   text_append (&result, "");
   if (self->document->global_commands.titlepage)
     {
-      open_quotation_titlepage_stack (self, 0);
       ELEMENT *tmp = new_element (ET_generic_container);
       tmp->e.c->contents = self->document->global_commands.titlepage->e.c->contents;
+
+      open_quotation_titlepage_stack (self, 0);
       html_convert_tree_append (self, tmp, &result, "convert titlepage");
       tmp->e.c->contents.list = 0;
       destroy_element (tmp);
+      pop_(element_reference_stack) (
+        &self_html->shared_conversion_state.elements_authors);
       titlepage_text = 1;
-      self_html->shared_conversion_state.elements_authors.number--;
     }
   else if (self->document->global_commands.maketitle)
     {
@@ -9222,7 +9222,7 @@ html_convert_quotation_command (CONVERTER *self, const enum command_id cmd,
     {
       size_t i;
       ELEMENT_REFERENCE_STACK *authors
-        = elements_authors->list[elements_authors->number -1];
+        = *top_(element_reference_stack) (elements_authors);
 
       if (!authors)
         {
@@ -9252,8 +9252,7 @@ html_convert_quotation_command (CONVERTER *self, const enum command_id cmd,
                 }
             }
           destroy_element_reference_stack (authors);
-          elements_authors->list[elements_authors->number -1] = 0;
-          elements_authors->number--;
+          pop_(element_reference_stack) (elements_authors);
         }
     }
   else
@@ -9760,7 +9759,7 @@ html_convert_author_command (CONVERTER *self, const enum command_id cmd,
   if (elements_authors->number == 0)
     return;
 
-  authors_list = elements_authors->list[elements_authors->number -1];
+  authors_list = *top_(element_reference_stack) (elements_authors);
 
   if (!authors_list)
     {/* in titlepage */

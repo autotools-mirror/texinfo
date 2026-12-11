@@ -126,11 +126,7 @@ typedef struct FILE_NAME_PATH_COUNTER {
     const OUTPUT_UNIT *first_unit;
 } FILE_NAME_PATH_COUNTER;
 
-typedef struct FILE_NAME_PATH_COUNTER_LIST {
-    size_t number;
-    size_t space;
-    FILE_NAME_PATH_COUNTER *list;
-} FILE_NAME_PATH_COUNTER_LIST;
+def_list_type(FILE_NAME_PATH_COUNTER_LIST, FILE_NAME_PATH_COUNTER);
 
 /* contains only indices with entries */
 def_list_type(SORTED_INDEX_NAMES, const INDEX *);

@@ -23,6 +23,7 @@
 #include "document_types.h"
 #include "option_types.h"
 #include "options_data.h"
+#include "list_macros.h"
 /* fatal */
 #include "base_utils.h"
 #include "errors.h"
@@ -116,21 +117,16 @@ find_identifier_target (const struct C_HASHMAP *identifiers_target,
   return result;
 }
 
+def_list_fns(LABEL_LIST, label, LABEL, 10);
+
 void
 register_label_in_list (LABEL_LIST *labels_list, ELEMENT *element,
                         const char *normalized)
 {
   LABEL *label;
 
-  if (labels_list->number == labels_list->space)
-   {
-      labels_list->space += 1;
-      labels_list->space *= 1.5;
-      labels_list->list = realloc (labels_list->list,
-                                   labels_list->space * sizeof (LABEL));
-      if (!labels_list->list)
-        fatal ("realloc failed");
-    }
+  reallocate_(label) (labels_list);
+
   label = &labels_list->list[labels_list->number];
 
   label->element = element;

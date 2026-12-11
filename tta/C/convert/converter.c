@@ -44,6 +44,7 @@
 #include "html_converter_state.h"
 #include "options_defaults.h"
 #include "converters_options.h"
+#include "list_macros.h"
 /* fatal isascii_alnum isascii_alpha */
 #include "base_utils.h"
 #include "tree.h"
@@ -2186,35 +2187,24 @@ find_output_unit_file (const CONVERTER *self, const char *filename, int *status)
   return 0;
 }
 
+def_list_fns(FILE_NAME_PATH_COUNTER_LIST, output_unit_file,
+             FILE_NAME_PATH_COUNTER, 5);
+
 static size_t
 add_output_units_file (CONVERTER *self, const char *filename,
                        const char *normalized_filename)
 {
-  size_t file_index;
-  FILE_NAME_PATH_COUNTER *new_output_unit_file;
-  FILE_NAME_PATH_COUNTER_LIST *output_unit_files
-    = &self->output_unit_files;
-
-  if (output_unit_files->number == output_unit_files->space)
-    {
-      output_unit_files->list = realloc (output_unit_files->list,
-         (output_unit_files->space += 5) * sizeof (FILE_NAME_PATH_COUNTER));
-      if (!output_unit_files->list)
-        fatal ("realloc failed");
-    }
-
-  file_index = output_unit_files->number;
-  new_output_unit_file = &output_unit_files->list[file_index];
-  memset (new_output_unit_file, 0, sizeof (FILE_NAME_PATH_COUNTER));
-  new_output_unit_file->filename = strdup (filename);
+  FILE_NAME_PATH_COUNTER new_output_unit_file = { 0 };
+  new_output_unit_file.filename = strdup (filename);
   if (normalized_filename)
-    new_output_unit_file->normalized_filename = strdup (normalized_filename);
+    new_output_unit_file.normalized_filename = strdup (normalized_filename);
   else
-    new_output_unit_file->normalized_filename = strdup (filename);
+    new_output_unit_file.normalized_filename = strdup (filename);
 
-  output_unit_files->number++;
+  add_(output_unit_file) (&self->output_unit_files, new_output_unit_file);
 
-  return file_index;
+  /* return index of the newly added file */
+  return self->output_unit_files.number -1;
 }
 
 /*

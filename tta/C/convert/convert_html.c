@@ -2827,6 +2827,8 @@ html_set_file_source_info (FILE_SOURCE_INFO *file_source_info,
     file_source_info->path = 0;
 }
 
+def_list_fns(FILE_SOURCE_INFO_LIST, file_source_info, FILE_SOURCE_INFO, 5);
+
 FILE_SOURCE_INFO *
 html_add_to_files_source_info (FILE_SOURCE_INFO_LIST *files_source_info,
                               const char *filename,
@@ -2835,23 +2837,16 @@ html_add_to_files_source_info (FILE_SOURCE_INFO_LIST *files_source_info,
                               const ELEMENT *file_info_element,
                               const char *filepath)
 {
-  FILE_SOURCE_INFO *new_file_source_info;
-  if (files_source_info->number == files_source_info->space)
-    {
-      files_source_info->list = realloc (files_source_info->list,
-               (files_source_info->space += 5) * sizeof (FILE_SOURCE_INFO));
-      if (!files_source_info->list)
-       fatal ("realloc failed");
-    }
+  FILE_SOURCE_INFO added_file_source_info = { 0 };
+  added_file_source_info.filename = strdup (filename);
 
-  new_file_source_info =
-   &files_source_info->list[files_source_info->number];
+  add_(file_source_info) (files_source_info, added_file_source_info);
 
-  new_file_source_info->filename = strdup (filename);
+  FILE_SOURCE_INFO *new_file_source_info
+    = &files_source_info->list[files_source_info->number -1];
+
   html_set_file_source_info (new_file_source_info, file_info_type,
                              file_info_name, file_info_element, filepath);
-
-  files_source_info->number++;
 
   return new_file_source_info;
 }
