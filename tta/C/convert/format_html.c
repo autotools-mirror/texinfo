@@ -6327,10 +6327,12 @@ html_convert_explained_command (CONVERTER *self, const enum command_id cmd,
   EXPLAINED_COMMAND_TYPE_LIST *type_explanations
     = &self_html->shared_conversion_state.explained_commands;
 
-  if (element->e.c->contents.number > 0
-      && element->e.c->contents.list[0]->e.c->contents.number > 0)
+  if (args_formatted && args_formatted->number > 0
+      && args_formatted->args[0].arg_tree
+      && args_formatted->args[0].arg_tree->e.c->contents.number > 0)
     {
-      normalized_type = convert_to_identifier (element->e.c->contents.list[0]);
+      normalized_type = convert_to_identifier (
+             args_formatted->args[0].arg_tree->e.c->contents.list[0]);
     }
   else
     normalized_type = strdup ("");
@@ -9048,15 +9050,19 @@ html_convert_float_command (CONVERTER *self, const enum command_id cmd,
 
       if (caption_element && caption_element->e.c->contents.number > 0)
         {
-          char *caption_text
-            = html_convert_tree_new_formatting_context (self,
-                          caption_element->e.c->contents.list[0],
-                          "float caption", 0, 0, 0, 0);
-          if (caption_text)
+          CONST_ELEMENT_LIST *args = get_non_empty_brace_args (caption_element);
+          if (args->number > 0 && args->list[0])
             {
-              text_append (result, caption_text);
-              free (caption_text);
+              char *caption_text
+                = html_convert_tree_new_formatting_context (self,
+                          args->list[0], "float caption", 0, 0, 0, 0);
+              if (caption_text)
+                {
+                  text_append (result, caption_text);
+                  free (caption_text);
+                }
             }
+          destroy_const_element_list (args);
         }
       return;
     }
@@ -9081,11 +9087,11 @@ html_convert_float_command (CONVERTER *self, const enum command_id cmd,
 
   if (prepended)
     {
-      ELEMENT *args = new_element (ET_brace_container);
+      ELEMENT *brace_container = new_element (ET_brace_container);
       ELEMENT *strong_element = new_command_element (CM_strong);
 
-      add_to_element_contents (strong_element, args);
-      add_to_element_contents (args, prepended);
+      add_to_element_contents (strong_element, brace_container);
+      add_to_element_contents (brace_container, prepended);
 
       add_tree_to_build (self, strong_element);
       prepended_text = html_convert_tree_new_formatting_context (self,
@@ -9096,32 +9102,45 @@ html_convert_float_command (CONVERTER *self, const enum command_id cmd,
 
       if (caption_element && caption_element->e.c->contents.number > 0)
         {
-          char *cancelled_prepended;
-      /* Allows an empty/spaces only caption */
-      /* register the converted prepended tree to be prepended to
-         the first paragraph in caption formatting */
-          if (prepended_text)
-            html_register_pending_formatted_inline_content (self,
-                              caption_command_name, prepended_text);
-          caption_text = html_convert_tree_new_formatting_context (self,
-                               caption_element->e.c->contents.list[0],
-                               "float caption", 0, 0, 0, 0);
-          if (prepended_text)
+          CONST_ELEMENT_LIST *args
+            = get_non_empty_brace_args (caption_element);
+          if (args)
             {
-              cancelled_prepended
-                = html_cancel_pending_formatted_inline_content (self,
+              if (args->number > 0 && args->list[0])
+                {
+                  char *cancelled_prepended;
+              /* register the converted prepended tree to be prepended to
+                 the first paragraph in caption formatting */
+                  if (prepended_text)
+                    html_register_pending_formatted_inline_content (self,
+                                  caption_command_name, prepended_text);
+                  caption_text
+                    = html_convert_tree_new_formatting_context (self,
+                               args->list[0], "float caption", 0, 0, 0, 0);
+                  if (prepended_text)
+                    {
+                      cancelled_prepended
+                    = html_cancel_pending_formatted_inline_content (self,
                                                    caption_command_name);
            /* unset if prepended text is in caption, i.e. is not cancelled */
-              if (!cancelled_prepended)
-                {
-                  free (prepended_text);
-                  prepended_text = 0;
+                      if (!cancelled_prepended)
+                        {
+                          free (prepended_text);
+                          prepended_text = 0;
+                        }
+                      else
+                        free (cancelled_prepended);
+                    }
                 }
               else
-                free (cancelled_prepended);
+                {
+                  /* Allows an empty/spaces only caption */
+                  caption_text = strdup ("");
+                }
+              destroy_const_element_list (args);
             }
         }
-      if (prepended_text && strlen (prepended_text))
+      if (prepended_text && strcmp (prepended_text, ""))
         {
           /* prepended text is not empty and did not find its way in caption */
           char *tmp;
@@ -9132,9 +9151,11 @@ html_convert_float_command (CONVERTER *self, const enum command_id cmd,
     }
   else if (caption_element)
     {
-      caption_text = html_convert_tree_new_formatting_context (self,
-                                  caption_element->e.c->contents.list[0],
-                                  "float caption", 0, 0, 0, 0);
+      CONST_ELEMENT_LIST *args = get_non_empty_brace_args (caption_element);
+      if (args->number > 0 && args->list[0])
+        caption_text = html_convert_tree_new_formatting_context (self,
+                                    args->list[0], "float caption", 0, 0, 0, 0);
+      destroy_const_element_list (args);
     }
 
   if (caption_text && strlen (caption_text))
@@ -10192,7 +10213,7 @@ html_convert_listoffloats_command (CONVERTER *self, const enum command_id cmd,
 
               text_append_n (result, "<dt>", 4);
               float_text = html_command_text (self, float_elt, 0);
-              if (float_text && strlen (float_text))
+              if (float_text && strcmp (float_text, ""))
                 {
                   if (strlen (float_href))
                     {
@@ -10221,7 +10242,17 @@ html_convert_listoffloats_command (CONVERTER *self, const enum command_id cmd,
                     caption_classes = &caption_in_listoffloats_classes;
                 }
 
-              if (caption_classes && caption_element->e.c->contents.number == 0)
+              const ELEMENT *formatted_caption = 0;
+              if (caption_element && caption_element->e.c->contents.number > 0)
+                {
+                  CONST_ELEMENT_LIST *args
+                    = get_non_empty_brace_args (caption_element);
+                  if (args->number > 0 && args->list[0])
+                    formatted_caption = args->list[0];
+                  destroy_const_element_list (args);
+                }
+
+              if (caption_classes && !formatted_caption)
                 caption_classes = 0;
 
               caption_attribute_class = html_attribute_class (self, "dd",
@@ -10229,12 +10260,11 @@ html_convert_listoffloats_command (CONVERTER *self, const enum command_id cmd,
               text_append (result, caption_attribute_class);
               free (caption_attribute_class);
               text_append_n (result, ">", 1);
-              if (caption_element && caption_element->e.c->contents.number > 0)
+              if (formatted_caption)
                 {
                   char *caption_text
                     = html_convert_tree_new_formatting_context (self,
-                        caption_element->e.c->contents.list[0],
-                        builtin_command_name (cmd), 0,
+                        formatted_caption, builtin_command_name (cmd), 0,
                         multiple_pass_str, 0, 0);
                   text_append (result, caption_text);
                   free (caption_text);

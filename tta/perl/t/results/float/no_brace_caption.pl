@@ -216,11 +216,9 @@ span:hover a.copiable-link {visibility: visible}
 
 <div class="float" id="b">
 <p>HH
-</p><div class="caption">
-</div></div>
+</p><div class="type-number-float"><p><strong class="strong">a 1.1: </strong></p></div></div>
 <dl class="listoffloats">
-<dt><a href="#b">a 1.1</a></dt><dd class="caption-in-listoffloats">
-</dd>
+<dt><a href="#b">a 1.1</a></dt><dd></dd>
 </dl>
 </div>
 </div>

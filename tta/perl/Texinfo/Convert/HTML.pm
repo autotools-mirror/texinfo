@@ -4025,19 +4025,19 @@ sub _convert_listoffloats_command($$$$) {
         $caption_cmdname = 'caption';
       }
 
-      my $caption_text;
+      my $caption_text = '';
       my @caption_classes;
       if (defined($caption_element) and exists($caption_element->{'contents'})) {
-        my $multiple_formatted = 'listoffloats';
-        if ($formatted_listoffloats_nr > 1) {
-          $multiple_formatted .= '-'.($formatted_listoffloats_nr - 1);
+        my $args = Texinfo::Common::get_non_empty_brace_args($caption_element);
+        if (defined($args) and defined($args->[0])) {
+          my $multiple_formatted = 'listoffloats';
+          if ($formatted_listoffloats_nr > 1) {
+            $multiple_formatted .= '-'.($formatted_listoffloats_nr - 1);
+          }
+          $caption_text = $self->convert_tree_new_formatting_context(
+                        $args->[0], $cmdname, undef, $multiple_formatted);
+          push @caption_classes, "${caption_cmdname}-in-${cmdname}";
         }
-        $caption_text = $self->convert_tree_new_formatting_context(
-          $caption_element->{'contents'}->[0], $cmdname, undef,
-          $multiple_formatted);
-        push @caption_classes, "${caption_cmdname}-in-${cmdname}";
-      } else {
-        $caption_text = '';
       }
       $result .= $self->html_attribute_class('dd', \@caption_classes).'>'
                                            .$caption_text.'</dd>'."\n";
@@ -4100,8 +4100,11 @@ sub _convert_float_command($$$$$) {
     }
     my $caption_text = '';
     if (defined($caption_element) and exists($caption_element->{'contents'})) {
-      $caption_text = $self->convert_tree_new_formatting_context(
-                         $caption_element->{'contents'}->[0], 'float caption');
+      my $args = Texinfo::Common::get_non_empty_brace_args($caption_element);
+      if (defined($args) and defined($args->[0])) {
+        $caption_text = $self->convert_tree_new_formatting_context(
+                         $args->[0], 'float caption');
+      }
     }
     return $prepended_text.$content.$caption_text;
   }
@@ -4133,25 +4136,37 @@ sub _convert_float_command($$$$$) {
                                               'contents' => [$prepended]})]}),
                                'float number type');
     if (defined($caption_element) and exists($caption_element->{'contents'})) {
-      # Allows an empty/spaces only caption.
-      # Register the converted prepended tree to be prepended to
-      # the first paragraph in caption formatting
-      $self->register_pending_formatted_inline_content($caption_command_name,
-                                                       $prepended_text);
-      $caption_text = $self->convert_tree_new_formatting_context(
-                   $caption_element->{'contents'}->[0], 'float caption');
-      my $cancelled_prepended
-        = $self->cancel_pending_formatted_inline_content($caption_command_name);
-      # unset if prepended text is in caption, i.e. is not cancelled
-      $prepended_text = '' if (not defined($cancelled_prepended));
+      my $args = Texinfo::Common::get_non_empty_brace_args($caption_element);
+      if (defined($args)) {
+        if (defined($args->[0])) {
+          # Register the converted prepended tree to be prepended to
+          # the first paragraph in caption formatting
+          $self->register_pending_formatted_inline_content(
+                           $caption_command_name, $prepended_text);
+
+          $caption_text = $self->convert_tree_new_formatting_context(
+                                                  $args->[0], 'float caption');
+          my $cancelled_prepended
+            = $self->cancel_pending_formatted_inline_content(
+                                              $caption_command_name);
+          # unset if prepended text is in caption, i.e. is not cancelled
+          $prepended_text = '' if (not defined($cancelled_prepended));
+        } else {
+        # Allows an empty/spaces only caption.
+          $caption_text = '';
+        }
+      }
     }
     if ($prepended_text ne '') {
       # prepended text is not empty and did not find its way in caption
       $prepended_text = '<p>'.$prepended_text.'</p>';
     }
   } elsif (defined($caption_element)) {
-    $caption_text = $self->convert_tree_new_formatting_context(
-                   $caption_element->{'contents'}->[0], 'float caption');
+    my $args = Texinfo::Common::get_non_empty_brace_args($caption_element);
+    if (defined($args) and defined($args->[0])) {
+      $caption_text = $self->convert_tree_new_formatting_context(
+                                            $args->[0], 'float caption');
+    }
   }
 
   if (defined($caption_text) and $caption_text ne '') {

@@ -86,6 +86,37 @@ HH
 
 @listoffloats a
 '],
+['space_before_brace_caption',
+'@node Top
+@top top
+
+@node chap
+@chapter Chap
+
+@float a, b
+HH
+@caption {about something}
+@end float
+
+@float a
+GG
+@shortcaption {no label}
+@end float
+
+@float , clab
+II
+@caption {no type}
+@end float
+
+@float 
+JJ
+@caption {nothing}
+@end float
+
+@listoffloats a
+
+@listoffloats
+'],
 ['footnote_in_caption',
 '@node Top
 @node chap
