@@ -1,5 +1,12 @@
 2026-12-11  Patrice Dumas  <pertusus@free.fr>
 
+	* doc/texi2any_api.texi, tta/perl/t/init/documentation_examples.pm:
+	modify examples to use Texinfo::TreeElement::new and have a type,
+	update manual.  Reindent in documentation_examples.pm to match the
+	manual.
+
+2026-12-11  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/convert/convert_html.c (FILE_SOURCE_INFO_LIST)
 	(html_add_to_files_source_info), tta/C/convert/converter.c
 	(add_output_units_file, FILE_NAME_PATH_COUNTER_LIST),

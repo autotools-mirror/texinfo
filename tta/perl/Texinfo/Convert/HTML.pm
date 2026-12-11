@@ -2114,11 +2114,11 @@ sub _convert_explained_command($$$$) {
   my $explanation_string;
   my $normalized_type = '';
 
-  if (exists($command->{'contents'})
-      and exists($command->{'contents'}->[0]->{'contents'})) {
+  if (defined($args) and defined($args->[0])
+      and exists($args->[0]->{'arg_tree'}->{'contents'})) {
     $normalized_type
        = Texinfo::Convert::NodeNameNormalization::convert_to_identifier(
-                                   $command->{'contents'}->[0]);
+                              $args->[0]->{'arg_tree'}->{'contents'}->[0]);
   }
 
   if (defined($args) and defined($args->[1])

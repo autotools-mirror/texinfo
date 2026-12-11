@@ -50,8 +50,7 @@ Texts.  A copy of the license is included in the section entitled
 @node Overview
 @chapter Overview
 
-@cartouche
-@quotation Warning
+@cartouche Warning
 All of this information, with the exception of command-line options
 and search directories associated with command line options
 (@pxref{Loading Init Files}), may become
@@ -60,7 +59,6 @@ described in this chapter is immature,
 so we must keep open the possibility of incompatible, possibly major,
 changes.  Of course we try to avoid incompatible changes, but it is
 not a promise.
-@end quotation
 @end cartouche
 
 This manual describes how to customize the @command{texi2any} HTML output.
@@ -2687,7 +2685,7 @@ The following keys of the @code{extra} node elements hash
 can be interesting in user-defined formatting and conversion functions:
 
 @table @code
-@item identifier
+@item target_identifier
 Normalized node name. @xref{HTML Xref,,, texinfo, Texinfo}.
 @end table
 
@@ -3064,23 +3062,50 @@ Texinfo::Convert::Text::reset_options_encoding(
 @node Texinfo Tree Elements in User Defined Functions
 @subsection Texinfo Tree Elements in User Defined Functions
 
+@cartouche Warning
+The design of the interface to the Texinfo tree is still in progress.
+Be prepared for major changes in this area.
+@end cartouche
+
 Many user defined functions used for formatting have Texinfo tree elements
-as arguments.  The user defined code should never modify the tree elements.
+as arguments.
+
+You create Texinfo tree elements with the @code{Texinfo::TreeElement::new}
+function:
+@deftypefun {@var{\%element} =} Texinfo::reeElement::new (@var{\%in})
+The @var{\%in} mandatory argument hash reference describes the new
+element to be created.
+
+The @code{type} key and associate value in @var{\%in} are mandatory and should
+be an existing type, @samp{generic_container} being available as a generic
+container.
+
+The newly created element is returned.
+@end deftypefun
+
+
+The user defined code should never modify the tree elements.
 It is possible to reuse Texinfo tree elements information, but with
 a copy.  For example, the following is correct:
 
 @example
 my @@contents = @@@{$element->@{'contents'@}@};
-push @@contents, @{'text' => ' my added text'@};
-my $result = $converter->convert_tree(@{'cmdname' => 'strong',
-                                  'contents' => \@@contents @});
+push @@contents, Texinfo::TreeElement::new(@{'text' => ' my added text',
+                                           'type' => 'normal_text'@};
+my $result = $converter->convert_tree(
+            Texinfo::TreeElement::new(@{'cmdname' => 'strong',
+                                       'type' => 'normal_command',
+                                       'contents' => \@@contents @}));
 @end example
 
 The following is incorrect:
 
 @example
-push @@@{$element->@{'contents'@}@}, @{'text' => ' my added text'@};
+push @@@{$element->@{'contents'@}@},
+   Texinfo::TreeElement::new(@{'text' => ' my added text',
+                              'type' => 'normal_text'@};
 @end example
+
 
 
 @node Customization and Use of Formatting Functions
@@ -3256,7 +3281,8 @@ anchor formatting function using a @code{<p>} element with:
 sub my_format_separate_anchor($$;$) @{
   my ($converter, $id, $class) = @@_;
 
-  return $converter->html_attribute_class('p', [$class])." id=\"$id\"></p>";
+  return $converter->html_attribute_class('p', [$class])
+                                        ." id=\"$id\"></p>";
 @}
 
 texinfo_register_formatting_function('format_separate_anchor',
@@ -4364,9 +4390,13 @@ Texinfo tree elements.
 @example
 @group
   $converter->cdt('Generated @@emph@{@@today@{@}@} using '
-   .'@@uref@{@{homepage@}, @@emph@{@{program@}@}@}.',
-      @{ 'homepage' => @{ 'text' => $converter->get_conf('PACKAGE_URL') @},
-        'program' => @{ 'text' => $converter->get_conf('PROGRAM') @}@});
+                   .'@@uref@{@{homepage@}, @@emph@{@{program@}@}@}.',
+           @{ 'homepage' => Texinfo::TreeElement::new(@{
+                  'text' => $converter->get_conf('PACKAGE_URL'),
+                  'type' => 'normal_text'@}),
+             'program' => Texinfo::TreeElement::new(@{
+                   'text' => $converter->get_conf('PROGRAM'),
+                    'type' => 'normal_text'@}) @});
 @end group
 @end example
 
@@ -4380,11 +4410,14 @@ to be already formatted.
 An example of combining conversion with translation:
 @example
 $converter->convert_tree($converter->cdt(
-       '@{explained_string@} (@{explanation@})',
-       @{'explained_string' => @{'type' => '_converted',
-                               'text' => $result@},
-        'explanation' => @{'type' => '_converted',
-                          'text' => $explanation_result@}@}),
+                          '@{explained_string@} (@{explanation@})',
+     @{'explained_string' => Texinfo::TreeElement::new(
+                                    @{'type' => '_converted',
+                                     'text' => $translated1@}),
+      'explanation' => Texinfo::TreeElement::new(
+                                    @{'type' => '_converted',
+                                     'text' => $explanation_result@})
+     @}),
                          "convert explained $cmdname");
 @end example
 

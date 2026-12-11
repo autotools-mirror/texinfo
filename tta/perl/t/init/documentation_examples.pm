@@ -279,11 +279,14 @@ sub my_email_formatting_function {
      .' href="'.$converter->url_protect_url_text($mail_string)."\">$text</a>";
   }
   my $translated2 = $converter->convert_tree($converter->cdt(
-                                      '{explained_string} ({explanation})',
-     {'explained_string' => Texinfo::TreeElement::new({'type' => '_converted',
-                                                       'text' => $translated1}),
-      'explanation' => Texinfo::TreeElement::new({'type' => '_converted',
-                                            'text' => $explanation_result}) }),
+                               '{explained_string} ({explanation})',
+     {'explained_string' => Texinfo::TreeElement::new(
+                                      {'type' => '_converted',
+                                       'text' => $translated1}),
+      'explanation' => Texinfo::TreeElement::new(
+                                      {'type' => '_converted',
+                                       'text' => $explanation_result})
+      }),
                                   "convert explained $cmdname");
 
   $text .= " $translated2;";
