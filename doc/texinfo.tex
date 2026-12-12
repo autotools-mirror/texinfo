@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-12.14}
+\def\texinfoversion{2026-12-12.15}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4593,6 +4593,10 @@ $$%
 % Used as base for columnfractions calculation
 \newdimen\havail
 
+% Compatability option.  Use as \global\txioldcolumnfractionstrue inside
+% @tex block.
+\newif\iftxioldcolumnfractions
+
 \def\setuptable#1{%
   \def\firstarg{#1}%
   \ifx\firstarg\xendsetuptable
@@ -4630,15 +4634,19 @@ $$%
   \ifx\firstarg\xendsetuptable
     \lastcolumn = \colcount
     %
-    % Now we know the number of columns, subtract the intercolumn padding
-    % from \havail.
-    % \havail = \havail - (\colcount - 1) * \multitablecolspace
-    \countA = \colcount
-    \advance\countA by -1
-    \dimenA = \havail
-    \multiply\countA by -1
-    \advance\dimenA by \countA\multitablecolspace
-    \havail = \dimenA
+    \iftxioldcolumnfractions
+      % Compatibility option.  See comment in \domultitable.
+    \else
+      % Now we know the number of columns, subtract the intercolumn padding
+      % from \havail.
+      % \havail = \havail - (\colcount - 1) * \multitablecolspace
+      \countA = \colcount
+      \advance\countA by -1
+      \dimenA = \havail
+      \multiply\countA by -1
+      \advance\dimenA by \countA\multitablecolspace
+      \havail = \dimenA
+    \fi
     %
     \let\go = \relax
   \else
@@ -4741,6 +4749,17 @@ $$%
       \advance\havail by -1\leftskip
       % Find the correct column width
       \hsize=\csname col\the\colcount\endcsname
+      %
+      \iftxioldcolumnfractions
+        % Compatibility option to match old output for Texinfo files with
+        % precisely chosen columnfractions.  Fractions were calculated based
+        % on the total length of the line including inter-column padding, and
+        % all columns except the first had padding included in their width.
+        % Here we find the available width for text not including padding.
+        \ifnum\colcount = 1 \else
+          \advance\hsize by -1\multitablecolspace
+        \fi
+      \fi
       %
       \advance\rightskip by -1\rightskip % Zero leaving only any stretch
       \ifnum\colcount=1

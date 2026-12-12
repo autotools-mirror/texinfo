@@ -1,5 +1,17 @@
 2026-12-12  Gavin Smith <gavinsmith0123@gmail.com>
 
+	Add \txioldcolumnfractionstrue option
+
+	* doc/texinfo.tex (\iftxioldcolumnfractions)
+	(\setuptablecolumnfractions, \domultitable): Add compatibility option
+	in order to use the old column width calculation scheme where column
+	widths were calculated as a fraction of the total line width including
+	padding but the first column did not have any padding.
+	
+	Request from Werner Lemberg.
+
+2026-12-12  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* doc/texinfo.tex (\domultitable): Fix width of indented multitable.
 
 2026-12-12  Gavin Smith <gavinsmith0123@gmail.com>
