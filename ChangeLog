@@ -1,5 +1,11 @@
 2026-12-12  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.tex (\setuptablecolumnfractions, \domultitable):
+	Correct line length for \iftximultitableborders.
+	(\dimenB): Add new scratch register.
+
+2026-12-12  Gavin Smith <gavinsmith0123@gmail.com>
+
 	Add \txioldcolumnfractionstrue option
 
 	* doc/texinfo.tex (\iftxioldcolumnfractions)

@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-12.15}
+\def\texinfoversion{2026-12-12.20}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -156,8 +156,9 @@
 % scratch count register
 \newcount\countA
 
-% scratch dimen register
+% scratch dimen registers
 \newdimen\dimenA
+\newdimen\dimenB
 
 % Give the space character the catcode for a space.
 \def\spaceisspace{\catcode`\ =10\relax}
@@ -4645,6 +4646,17 @@ $$%
       \dimenA = \havail
       \multiply\countA by -1
       \advance\dimenA by \countA\multitablecolspace
+      \iftximultitableborders
+        % Subtract space for padding before first column and after last column,
+        % as well as the width of vertical rules.
+        \advance\dimenA by -1\multitablecolspace
+        \countA = \colcount
+        \advance\countA by 1
+        \multiply\countA by -1
+        \dimenB=0.4pt % width of \vrule
+        \advance\dimenA by \countA\dimenB
+      \else
+      \fi
       \havail = \dimenA
     \fi
     %
@@ -4773,6 +4785,7 @@ $$%
       \ifnum\colcount=1
         \iftximultitableborders
           \leftskip=.5\multitablecolspace
+          \advance\hsize by \leftskip
         \fi
       \else
         \leftskip=.5\multitablecolspace
@@ -4781,6 +4794,7 @@ $$%
       \ifnum\colcount=\lastcolumn
         \iftximultitableborders
           \rightskip=.5\multitablecolspace
+          \advance\hsize by \rightskip
         \fi
       \else
         \rightskip=.5\multitablecolspace
