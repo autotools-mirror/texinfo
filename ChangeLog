@@ -1,3 +1,14 @@
+2026-12-12  Gavin Smith <gavinsmith0123@gmail.com>
+
+	Calculate columnfractions as fraction of available space
+
+	* doc/texinfo.tex (\setuptable, \setutablecolumnfractions):
+	Subtract intercolumn padding from available space.
+	(\pickupwholefraction): Do not evaluate column width at this stage
+	as the available space isn't known yet.
+	(\adjustedgecolumns): Remove.
+	(\domultitable): Assume that column widths do not contain padding.
+
 2026-12-12  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/convert/convert_to_plaintext.c
