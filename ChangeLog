@@ -1,5 +1,9 @@
 2026-12-12  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.tex (\domultitable): Fix width of indented multitable.
+
+2026-12-12  Gavin Smith <gavinsmith0123@gmail.com>
+
 	Calculate columnfractions as fraction of available space
 
 	* doc/texinfo.tex (\setuptable, \setutablecolumnfractions):
