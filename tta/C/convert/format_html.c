@@ -3374,13 +3374,20 @@ html_default_format_single_footnote (CONVERTER *self, const ELEMENT *element,
   char *context_str;
   char *footnote_text_with_eol;
 
-  xasprintf (&context_str, "%s %d %s", element_command_name (element),
-                           number_in_doc, footid);
-  footnote_text
-    = html_convert_tree_new_formatting_context (self,
-                                                element->e.c->contents.list[0],
-                                                context_str, 0, 0, 0, 0);
-  free (context_str);
+  CONST_ELEMENT_LIST *args = get_non_empty_brace_args (element);
+  if (args->number > 0 && args->list[0])
+    {
+      xasprintf (&context_str, "%s %d %s", element_command_name (element),
+                               number_in_doc, footid);
+
+      footnote_text
+        = html_convert_tree_new_formatting_context (self, args->list[0],
+                                                  context_str, 0, 0, 0, 0);
+      free (context_str);
+    }
+  else
+    footnote_text = strdup ("");
+  destroy_const_element_list (args);
 
   footnote_text_len = strlen (footnote_text);
   if (footnote_text_len <= 0

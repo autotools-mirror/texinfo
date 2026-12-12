@@ -1501,8 +1501,9 @@ sub process_one_footnote($$) {
   _stream_output($self, $footnote_text);
 
   my $footnote_element = $footnote_info->{'footnote_element'};
-  if (exists($footnote_element->{'contents'})) {
-    _convert($self, $footnote_element->{'contents'}->[0]);
+  my $args = Texinfo::Common::get_non_empty_brace_args($footnote_element);
+  if (defined($args) and defined($args->[0])) {
+    _convert($self, $args->[0]);
   }
   _add_newline_if_needed($self);
 

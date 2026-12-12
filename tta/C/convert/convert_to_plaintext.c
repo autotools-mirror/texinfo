@@ -1697,9 +1697,10 @@ plaintext_process_one_footnote (CONVERTER *self,
       text_element_context->counter += 4;
     }
 
-  if (footnote_info->element->e.c->contents.number > 0)
-    convert_to_plaintext_internal (self,
-                footnote_info->element->e.c->contents.list[0]);
+  CONST_ELEMENT_LIST *args = get_non_empty_brace_args (footnote_info->element);
+  if (args->number > 0 && args->list[0])
+    convert_to_plaintext_internal (self, args->list[0]);
+  destroy_const_element_list (args);
 
   add_newline_if_needed (self);
 

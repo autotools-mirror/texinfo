@@ -7746,9 +7746,13 @@ $after_body_open
 sub _default_format_single_footnote($$$$$$) {
   my ($self, $command, $footid, $number_in_doc, $href, $mark) = @_;
 
-  my $footnote_text
-      = $self->convert_tree_new_formatting_context($command->{'contents'}->[0],
+  my $footnote_text = '';
+  my $args = Texinfo::Common::get_non_empty_brace_args($command);
+  if (defined($args) and defined($args->[0])) {
+    $footnote_text
+      = $self->convert_tree_new_formatting_context($args->[0],
                             "$command->{'cmdname'} $number_in_doc $footid");
+  }
   chomp ($footnote_text);
   $footnote_text .= "\n";
 
