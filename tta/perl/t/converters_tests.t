@@ -1371,10 +1371,13 @@ defop n
 @namedanchor{in chap no name}
 @namedanchor{in chap empty name, }
 
+@namedanchor {chap space before brace no name}
+
 Empty namedanchor
 @namedanchor{ }.
 
 @namedanchor{normal, here we are}
+@namedanchor  {space before brace, point}
 
 @node secc1
 @section secc1
@@ -1385,9 +1388,17 @@ Empty namedanchor
 @xref{in chap no name, t}
 @xref{in chap no name, t, o}
 
+@xref{chap space before brace no name}
+@xref{chap space before brace no name, t}
+@xref{chap space before brace no name, t, o}
+
 @xref{normal}
 @xref{normal, nt}
 @xref{normal, nt, no}
+
+@xref{space before brace}
+@xref{space before brace, nt}
+@xref{space before brace, nt, no}
 
 @xrefautomaticsectiontitle on
 
@@ -1398,6 +1409,10 @@ Empty namedanchor
 @xref{normal}
 @xref{normal, xat on nt}
 @xref{normal, xat on nt, xat on no}
+
+@xref{space before brace}
+@xref{space before brace, xat on nt}
+@xref{space before brace, xat on nt, xat on no}
 
 @xref{in Top}
 @xref{Not here!}
@@ -1410,7 +1425,9 @@ Empty namedanchor
 * in Top::
 * Not here!::
 * in chap no name::
+* chap space before brace no name::
 * normal::
+* space before brace::
 * in chap empty name::
 @end menu
 

@@ -47,7 +47,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_before_argument: }
     {normal_text:chap}
     {spaces_after_argument:\\n}
- *normal_command@chapter C12 l7 {chapter @namedanchor{Not here!, There} after}
+ *normal_command@chapter C17 l7 {chapter @namedanchor{Not here!, There} after}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
@@ -79,14 +79,21 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_before_argument: }
   {spaces_after_close_brace:\\n}
   {empty_line:\\n}
+  *normal_command@namedanchor C2 l12
+  |target_identifier:{chap-space-before-brace-no-name}
+   {spaces_after_cmd_before_arg: }
+   *brace_arg C1
+    {normal_text:chap space before brace no name}
+  {spaces_after_close_brace:\\n}
+  {empty_line:\\n}
   *paragraph C3
    {normal_text:Empty namedanchor\\n}
-   *normal_command@namedanchor C1 l13
+   *normal_command@namedanchor C1 l15
     *brace_arg C1
      {spaces_before_argument: }
    {normal_text:.\\n}
   {empty_line:\\n}
-  *normal_command@namedanchor C2 l15
+  *normal_command@namedanchor C2 l17
   |target_identifier:{normal}
    *brace_arg C1
     {normal_text:normal}
@@ -94,8 +101,17 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_before_argument: }
     {normal_text:here we are}
   {spaces_after_close_brace:\\n}
+  *normal_command@namedanchor C3 l18
+  |target_identifier:{space-before-brace}
+   {spaces_after_cmd_before_arg:  }
+   *brace_arg C1
+    {normal_text:space before brace}
+   *brace_arg C2
+    {spaces_before_argument: }
+    {normal_text:point}
+  {spaces_after_close_brace:\\n}
   {empty_line:\\n}
- *normal_command@node C1 l17 {secc1}
+ *normal_command@node C1 l20 {secc1}
  |node_number:{3}
  |target_identifier:{secc1}
   *arguments_line C1
@@ -103,7 +119,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_before_argument: }
     {normal_text:secc1}
     {spaces_after_argument:\\n}
- *normal_command@section C16 l18 {secc1}
+ *normal_command@section C22 l21 {secc1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
@@ -113,7 +129,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {normal_text:secc1}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
-  *normal_command@xrefautomaticsectiontitle C1 l20
+  *normal_command@xrefautomaticsectiontitle C1 l23
   |global_command_number:{1}
   |misc_args:A{off}
    *line_arg C3
@@ -122,13 +138,13 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *paragraph C6
-   *normal_command@xref C1 l22
+   *normal_command@xref C1 l25
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{in-chap-no-name}
      {normal_text:in chap no name}
    {normal_text:\\n}
-   *normal_command@xref C2 l23
+   *normal_command@xref C2 l26
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{in-chap-no-name}
@@ -137,7 +153,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {spaces_before_argument: }
      {normal_text:t}
    {normal_text:\\n}
-   *normal_command@xref C3 l24
+   *normal_command@xref C3 l27
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{in-chap-no-name}
@@ -151,13 +167,42 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C6
-   *normal_command@xref C1 l26
+   *normal_command@xref C1 l29
+    *brace_arg C1
+    |node_content:A{0|0}
+    |normalized_target:{chap-space-before-brace-no-name}
+     {normal_text:chap space before brace no name}
+   {normal_text:\\n}
+   *normal_command@xref C2 l30
+    *brace_arg C1
+    |node_content:A{0|0}
+    |normalized_target:{chap-space-before-brace-no-name}
+     {normal_text:chap space before brace no name}
+    *brace_arg C2
+     {spaces_before_argument: }
+     {normal_text:t}
+   {normal_text:\\n}
+   *normal_command@xref C3 l31
+    *brace_arg C1
+    |node_content:A{0|0}
+    |normalized_target:{chap-space-before-brace-no-name}
+     {normal_text:chap space before brace no name}
+    *brace_arg C2
+     {spaces_before_argument: }
+     {normal_text:t}
+    *brace_arg C2
+     {spaces_before_argument: }
+     {normal_text:o}
+   {normal_text:\\n}
+  {empty_line:\\n}
+  *paragraph C6
+   *normal_command@xref C1 l33
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{normal}
      {normal_text:normal}
    {normal_text:\\n}
-   *normal_command@xref C2 l27
+   *normal_command@xref C2 l34
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{normal}
@@ -166,7 +211,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {spaces_before_argument: }
      {normal_text:nt}
    {normal_text:\\n}
-   *normal_command@xref C3 l28
+   *normal_command@xref C3 l35
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{normal}
@@ -179,7 +224,36 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:no}
    {normal_text:\\n}
   {empty_line:\\n}
-  *normal_command@xrefautomaticsectiontitle C1 l30
+  *paragraph C6
+   *normal_command@xref C1 l37
+    *brace_arg C1
+    |node_content:A{0|0}
+    |normalized_target:{space-before-brace}
+     {normal_text:space before brace}
+   {normal_text:\\n}
+   *normal_command@xref C2 l38
+    *brace_arg C1
+    |node_content:A{0|0}
+    |normalized_target:{space-before-brace}
+     {normal_text:space before brace}
+    *brace_arg C2
+     {spaces_before_argument: }
+     {normal_text:nt}
+   {normal_text:\\n}
+   *normal_command@xref C3 l39
+    *brace_arg C1
+    |node_content:A{0|0}
+    |normalized_target:{space-before-brace}
+     {normal_text:space before brace}
+    *brace_arg C2
+     {spaces_before_argument: }
+     {normal_text:nt}
+    *brace_arg C2
+     {spaces_before_argument: }
+     {normal_text:no}
+   {normal_text:\\n}
+  {empty_line:\\n}
+  *normal_command@xrefautomaticsectiontitle C1 l41
   |global_command_number:{2}
   |misc_args:A{on}
    *line_arg C3
@@ -188,13 +262,13 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *paragraph C6
-   *normal_command@xref C1 l32
+   *normal_command@xref C1 l43
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{in-chap-empty-name}
      {normal_text:in chap empty name}
    {normal_text:\\n}
-   *normal_command@xref C2 l33
+   *normal_command@xref C2 l44
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{in-chap-empty-name}
@@ -203,7 +277,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {spaces_before_argument: }
      {normal_text:xat on t}
    {normal_text:\\n}
-   *normal_command@xref C3 l34
+   *normal_command@xref C3 l45
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{in-chap-empty-name}
@@ -217,13 +291,13 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C6
-   *normal_command@xref C1 l36
+   *normal_command@xref C1 l47
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{normal}
      {normal_text:normal}
    {normal_text:\\n}
-   *normal_command@xref C2 l37
+   *normal_command@xref C2 l48
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{normal}
@@ -232,7 +306,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {spaces_before_argument: }
      {normal_text:xat on nt}
    {normal_text:\\n}
-   *normal_command@xref C3 l38
+   *normal_command@xref C3 l49
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{normal}
@@ -245,21 +319,50 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:xat on no}
    {normal_text:\\n}
   {empty_line:\\n}
+  *paragraph C6
+   *normal_command@xref C1 l51
+    *brace_arg C1
+    |node_content:A{0|0}
+    |normalized_target:{space-before-brace}
+     {normal_text:space before brace}
+   {normal_text:\\n}
+   *normal_command@xref C2 l52
+    *brace_arg C1
+    |node_content:A{0|0}
+    |normalized_target:{space-before-brace}
+     {normal_text:space before brace}
+    *brace_arg C2
+     {spaces_before_argument: }
+     {normal_text:xat on nt}
+   {normal_text:\\n}
+   *normal_command@xref C3 l53
+    *brace_arg C1
+    |node_content:A{0|0}
+    |normalized_target:{space-before-brace}
+     {normal_text:space before brace}
+    *brace_arg C2
+     {spaces_before_argument: }
+     {normal_text:xat on nt}
+    *brace_arg C2
+     {spaces_before_argument: }
+     {normal_text:xat on no}
+   {normal_text:\\n}
+  {empty_line:\\n}
   *paragraph C4
-   *normal_command@xref C1 l40
+   *normal_command@xref C1 l55
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{in-Top}
      {normal_text:in Top}
    {normal_text:\\n}
-   *normal_command@xref C1 l41
+   *normal_command@xref C1 l56
     *brace_arg C1
     |node_content:A{0|0}
     |normalized_target:{Not-here_0021}
      {normal_text:Not here!}
    {normal_text:\\n}
   {empty_line:\\n}
- *normal_command@node C1 l43 {chap1}
+ *normal_command@node C1 l58 {chap1}
  |node_number:{4}
  |target_identifier:{chap1}
   *arguments_line C1
@@ -267,7 +370,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_before_argument: }
     {normal_text:chap1}
     {spaces_after_argument:\\n}
- *normal_command@chapter C4 l44 {chap1}
+ *normal_command@chapter C4 l59 {chap1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{4}
@@ -277,11 +380,11 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {normal_text:chap1}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
-  *normal_command@menu C8 l46
+  *normal_command@menu C10 l61
    *arguments_line C1
     *block_line_arg C1
      {spaces_before_argument:\\n}
-   *menu_entry C4 l47
+   *menu_entry C4 l62
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
@@ -291,7 +394,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
-   *menu_entry C4 l48
+   *menu_entry C4 l63
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
@@ -301,7 +404,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
-   *menu_entry C4 l49
+   *menu_entry C4 l64
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
@@ -311,7 +414,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
-   *menu_entry C4 l50
+   *menu_entry C4 l65
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
@@ -321,7 +424,17 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
-   *menu_entry C4 l51
+   *menu_entry C4 l66
+    {menu_entry_leading_text:* }
+    *menu_entry_node C1
+    |node_content:A{0|0}
+    |normalized_target:{chap-space-before-brace-no-name}
+     {normal_text:chap space before brace no name}
+    {menu_entry_separator:::}
+    *menu_entry_description C1
+     *preformatted C1
+      {normal_text:\\n}
+   *menu_entry C4 l67
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
@@ -331,7 +444,17 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
-   *menu_entry C4 l52
+   *menu_entry C4 l68
+    {menu_entry_leading_text:* }
+    *menu_entry_node C1
+    |node_content:A{0|0}
+    |normalized_target:{space-before-brace}
+     {normal_text:space before brace}
+    {menu_entry_separator:::}
+    *menu_entry_description C1
+     *preformatted C1
+      {normal_text:\\n}
+   *menu_entry C4 l69
     {menu_entry_leading_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
@@ -341,14 +464,14 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
-   *normal_command@end C1 l53
+   *normal_command@end C1 l70
    |text_arg:{menu}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
      {spaces_after_argument:\\n}
   {empty_line:\\n}
- *normal_command@node C1 l55 {secc2}
+ *normal_command@node C1 l72 {secc2}
  |node_number:{5}
  |target_identifier:{secc2}
   *arguments_line C1
@@ -356,7 +479,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {spaces_before_argument: }
     {normal_text:secc2}
     {spaces_after_argument:\\n}
- *normal_command@section C1 l56 {Secc2}
+ *normal_command@section C1 l73 {Secc2}
  |section_heading_number:{2.1}
  |section_level:{2}
  |section_number:{5}
@@ -379,10 +502,13 @@ $result_texis{'namedanchor'} = '@node Top
 @namedanchor{in chap no name}
 @namedanchor{in chap empty name, }
 
+@namedanchor {chap space before brace no name}
+
 Empty namedanchor
 @namedanchor{ }.
 
 @namedanchor{normal, here we are}
+@namedanchor  {space before brace, point}
 
 @node secc1
 @section secc1
@@ -393,9 +519,17 @@ Empty namedanchor
 @xref{in chap no name, t}
 @xref{in chap no name, t, o}
 
+@xref{chap space before brace no name}
+@xref{chap space before brace no name, t}
+@xref{chap space before brace no name, t, o}
+
 @xref{normal}
 @xref{normal, nt}
 @xref{normal, nt, no}
+
+@xref{space before brace}
+@xref{space before brace, nt}
+@xref{space before brace, nt, no}
 
 @xrefautomaticsectiontitle on
 
@@ -406,6 +540,10 @@ Empty namedanchor
 @xref{normal}
 @xref{normal, xat on nt}
 @xref{normal, xat on nt, xat on no}
+
+@xref{space before brace}
+@xref{space before brace, xat on nt}
+@xref{space before brace, xat on nt, xat on no}
 
 @xref{in Top}
 @xref{Not here!}
@@ -418,7 +556,9 @@ Empty namedanchor
 * in Top::
 * Not here!::
 * in chap no name::
+* chap space before brace no name::
 * normal::
+* space before brace::
 * in chap empty name::
 @end menu
 
@@ -435,6 +575,7 @@ $result_texts{'namedanchor'} = 'top
 ***************
 
 
+
 Empty namedanchor
 .
 
@@ -447,9 +588,17 @@ in chap no name
 in chap no name
 in chap no name
 
+chap space before brace no name
+chap space before brace no name
+chap space before brace no name
+
 normal
 normal
 normal
+
+space before brace
+space before brace
+space before brace
 
 
 in chap empty name
@@ -459,6 +608,10 @@ in chap empty name
 normal
 normal
 normal
+
+space before brace
+space before brace
+space before brace
 
 in Top
 Not here!
@@ -470,7 +623,9 @@ Not here!
 * in Top::
 * Not here!::
 * in chap no name::
+* chap space before brace no name::
 * normal::
+* space before brace::
 * in chap empty name::
 
 2.1 Secc2
@@ -480,7 +635,7 @@ Not here!
 $result_errors{'namedanchor'} = '* W l7|@namedanchor should not appear on @chapter line
  warning: @namedanchor should not appear on @chapter line
 
-* E l13|empty argument in @namedanchor
+* E l15|empty argument in @namedanchor
  empty argument in @namedanchor
 
 ';
@@ -510,7 +665,9 @@ $result_nodes_list{'namedanchor'} = '1|Top
   in Top
   Not here!
   in chap no name
+  chap space before brace no name
   normal
+  space before brace
   in chap empty name
  node_directions:
   prev->chap
@@ -587,12 +744,21 @@ Empty namedanchor .
 
 See in chap no name See t: in chap no name See t: in chap no name
 
+   See chap space before brace no name See t: chap space before brace no
+name See t: chap space before brace no name
+
    See normal See nt: normal See nt: normal
+
+   See space before brace See nt: space before brace See nt: space
+before brace
 
    See in chap empty name See xat on t: in chap empty name See xat on t:
 in chap empty name
 
    See normal See xat on nt: normal See xat on nt: normal
+
+   See space before brace See xat on nt: space before brace See xat on
+nt: space before brace
 
    See in Top See Not here!
 
@@ -618,10 +784,11 @@ $result_converted{'html_text'}->{'namedanchor'} = '<div class="top-level-extent"
 <h2 class="chapter" id="chapter-after"><span>1 chapter after<a class="copiable-link" href="#chapter-after"> &para;</a></span></h2>
 
 <a class="namedanchor" id="in-chap-no-name"></a><a class="namedanchor" id="in-chap-empty-name"></a>
+<a class="namedanchor" id="chap-space-before-brace-no-name"></a>
 <p>Empty namedanchor
 .
 </p>
-<a class="namedanchor" id="normal"></a>
+<a class="namedanchor" id="normal"></a><a class="namedanchor" id="space-before-brace"></a>
 <ul class="mini-toc">
 <li><a href="#secc1">secc1</a></li>
 </ul>
@@ -634,9 +801,17 @@ $result_converted{'html_text'}->{'namedanchor'} = '<div class="top-level-extent"
 See <a class="xref" href="#in-chap-no-name">t</a>
 See <a class="xref" href="#in-chap-no-name">o</a>
 </p>
+<p>See <a class="xref" href="#chap-space-before-brace-no-name">chap space before brace no name</a>
+See <a class="xref" href="#chap-space-before-brace-no-name">t</a>
+See <a class="xref" href="#chap-space-before-brace-no-name">o</a>
+</p>
 <p>See <a class="xref" href="#normal">normal</a>
 See <a class="xref" href="#normal">nt</a>
 See <a class="xref" href="#normal">no</a>
+</p>
+<p>See <a class="xref" href="#space-before-brace">space before brace</a>
+See <a class="xref" href="#space-before-brace">nt</a>
+See <a class="xref" href="#space-before-brace">no</a>
 </p>
 
 <p>See <a class="xref" href="#in-chap-empty-name">in chap empty name</a>
@@ -646,6 +821,10 @@ See <a class="xref" href="#in-chap-empty-name">xat on o</a>
 <p>See <a class="xref" href="#normal">here we are</a>
 See <a class="xref" href="#normal">xat on nt</a>
 See <a class="xref" href="#normal">xat on no</a>
+</p>
+<p>See <a class="xref" href="#space-before-brace">point</a>
+See <a class="xref" href="#space-before-brace">xat on nt</a>
+See <a class="xref" href="#space-before-brace">xat on no</a>
 </p>
 <p>See <a class="xref" href="#in-Top"><em class="emph">n in Top</em></a>
 See <a class="xref" href="#Not-here_0021">There</a>
@@ -681,10 +860,13 @@ $result_converted{'xml'}->{'namedanchor'} = '<node identifier="Top"><nodename> T
 <namedanchor><anchoridentifier identifier="in-chap-no-name">in chap no name</anchoridentifier></namedanchor>
 <namedanchor><anchoridentifier identifier="in-chap-empty-name">in chap empty name</anchoridentifier><anchorname> </anchorname></namedanchor>
 
+<namedanchor><anchoridentifier identifier="chap-space-before-brace-no-name"> </anchoridentifier><anchorname>chap space before brace no name</anchorname></namedanchor>
+
 <para>Empty namedanchor
 <namedanchor><anchoridentifier identifier=""> </anchoridentifier></namedanchor>.
 </para>
 <namedanchor><anchoridentifier identifier="normal">normal</anchoridentifier><anchorname> here we are</anchorname></namedanchor>
+<namedanchor><anchoridentifier identifier="space-before-brace">  </anchoridentifier><anchorname>space before brace</anchorname></namedanchor>
 
 <node identifier="secc1"><nodename> secc1</nodename><nodeup automatic="on"> chap</nodeup></node>
 <section><sectiontitle> secc1</sectiontitle>
@@ -695,9 +877,17 @@ $result_converted{'xml'}->{'namedanchor'} = '<node identifier="Top"><nodename> T
 <xref label="in-chap-no-name"><xrefnodename>in chap no name</xrefnodename><xrefinfoname> t</xrefinfoname></xref>
 <xref label="in-chap-no-name"><xrefnodename>in chap no name</xrefnodename><xrefinfoname> t</xrefinfoname><xrefprinteddesc> o</xrefprinteddesc></xref>
 </para>
+<para><xref label="chap-space-before-brace-no-name"><xrefnodename>chap space before brace no name</xrefnodename></xref>
+<xref label="chap-space-before-brace-no-name"><xrefnodename>chap space before brace no name</xrefnodename><xrefinfoname> t</xrefinfoname></xref>
+<xref label="chap-space-before-brace-no-name"><xrefnodename>chap space before brace no name</xrefnodename><xrefinfoname> t</xrefinfoname><xrefprinteddesc> o</xrefprinteddesc></xref>
+</para>
 <para><xref label="normal"><xrefnodename>normal</xrefnodename></xref>
 <xref label="normal"><xrefnodename>normal</xrefnodename><xrefinfoname> nt</xrefinfoname></xref>
 <xref label="normal"><xrefnodename>normal</xrefnodename><xrefinfoname> nt</xrefinfoname><xrefprinteddesc> no</xrefprinteddesc></xref>
+</para>
+<para><xref label="space-before-brace"><xrefnodename>space before brace</xrefnodename></xref>
+<xref label="space-before-brace"><xrefnodename>space before brace</xrefnodename><xrefinfoname> nt</xrefinfoname></xref>
+<xref label="space-before-brace"><xrefnodename>space before brace</xrefnodename><xrefinfoname> nt</xrefinfoname><xrefprinteddesc> no</xrefprinteddesc></xref>
 </para>
 <xrefautomaticsectiontitle value="on" line=" on"></xrefautomaticsectiontitle>
 
@@ -708,6 +898,10 @@ $result_converted{'xml'}->{'namedanchor'} = '<node identifier="Top"><nodename> T
 <para><xref label="normal"><xrefnodename>normal</xrefnodename></xref>
 <xref label="normal"><xrefnodename>normal</xrefnodename><xrefinfoname> xat on nt</xrefinfoname></xref>
 <xref label="normal"><xrefnodename>normal</xrefnodename><xrefinfoname> xat on nt</xrefinfoname><xrefprinteddesc> xat on no</xrefprinteddesc></xref>
+</para>
+<para><xref label="space-before-brace"><xrefnodename>space before brace</xrefnodename></xref>
+<xref label="space-before-brace"><xrefnodename>space before brace</xrefnodename><xrefinfoname> xat on nt</xrefinfoname></xref>
+<xref label="space-before-brace"><xrefnodename>space before brace</xrefnodename><xrefinfoname> xat on nt</xrefinfoname><xrefprinteddesc> xat on no</xrefprinteddesc></xref>
 </para>
 <para><xref label="in-Top"><xrefnodename>in Top</xrefnodename></xref>
 <xref label="Not-here_0021"><xrefnodename>Not here!</xrefnodename></xref>
@@ -722,7 +916,9 @@ $result_converted{'xml'}->{'namedanchor'} = '<node identifier="Top"><nodename> T
 </pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>in Top</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>Not here!</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>in chap no name</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap space before brace no name</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>normal</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>space before brace</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>in chap empty name</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
@@ -737,10 +933,11 @@ $result_converted{'docbook'}->{'namedanchor'} = '<chapter label="1" id="chap">
 <title>chapter <anchor id="Not-here_0021"/>after</title>
 
 <anchor id="in-chap-no-name"/><anchor id="in-chap-empty-name"/>
+<anchor id="chap-space-before-brace-no-name"/>
 <para>Empty namedanchor
 .
 </para>
-<anchor id="normal"/>
+<anchor id="normal"/><anchor id="space-before-brace"/>
 <sect1 label="1.1" id="secc1">
 <title>secc1</title>
 
@@ -749,9 +946,17 @@ $result_converted{'docbook'}->{'namedanchor'} = '<chapter label="1" id="chap">
 See <link linkend="in-chap-no-name">t</link>
 See <link linkend="in-chap-no-name">o</link>
 </para>
+<para>See <link linkend="chap-space-before-brace-no-name">chap space before brace no name</link>
+See <link linkend="chap-space-before-brace-no-name">t</link>
+See <link linkend="chap-space-before-brace-no-name">o</link>
+</para>
 <para>See <link linkend="normal">normal</link>
 See <link linkend="normal">nt</link>
 See <link linkend="normal">no</link>
+</para>
+<para>See <link linkend="space-before-brace">space before brace</link>
+See <link linkend="space-before-brace">nt</link>
+See <link linkend="space-before-brace">no</link>
 </para>
 
 <para>See <link linkend="in-chap-empty-name">in chap empty name</link>
@@ -761,6 +966,10 @@ See <link linkend="in-chap-empty-name">xat on o</link>
 <para>See <link linkend="normal">normal</link>
 See <link linkend="normal">xat on nt</link>
 See <link linkend="normal">xat on no</link>
+</para>
+<para>See <link linkend="space-before-brace">space before brace</link>
+See <link linkend="space-before-brace">xat on nt</link>
+See <link linkend="space-before-brace">xat on no</link>
 </para>
 <para>See <link linkend="in-Top">in Top</link>
 See <link linkend="Not-here_0021">Not here!</link>
@@ -788,10 +997,13 @@ after}}
 \\label{anchor:in-chap-no-name}%
 \\label{anchor:in-chap-empty-name}%
 
+\\label{anchor:chap-space-before-brace-no-name}%
+
 Empty namedanchor
 .
 
 \\label{anchor:normal}%
+\\label{anchor:space-before-brace}%
 
 \\section{{secc1}}
 \\label{anchor:secc1}%
@@ -801,9 +1013,17 @@ See \\hyperref[anchor:in-chap-no-name]{[in chap no name], page~\\pageref*{anchor
 See \\hyperref[anchor:in-chap-no-name]{[in chap no name], page~\\pageref*{anchor:in-chap-no-name}}
 See \\hyperref[anchor:in-chap-no-name]{[o], page~\\pageref*{anchor:in-chap-no-name}}
 
+See \\hyperref[anchor:chap-space-before-brace-no-name]{[chap space before brace no name], page~\\pageref*{anchor:chap-space-before-brace-no-name}}
+See \\hyperref[anchor:chap-space-before-brace-no-name]{[chap space before brace no name], page~\\pageref*{anchor:chap-space-before-brace-no-name}}
+See \\hyperref[anchor:chap-space-before-brace-no-name]{[o], page~\\pageref*{anchor:chap-space-before-brace-no-name}}
+
 See \\hyperref[anchor:normal]{[normal], page~\\pageref*{anchor:normal}}
 See \\hyperref[anchor:normal]{[normal], page~\\pageref*{anchor:normal}}
 See \\hyperref[anchor:normal]{[no], page~\\pageref*{anchor:normal}}
+
+See \\hyperref[anchor:space-before-brace]{[space before brace], page~\\pageref*{anchor:space-before-brace}}
+See \\hyperref[anchor:space-before-brace]{[space before brace], page~\\pageref*{anchor:space-before-brace}}
+See \\hyperref[anchor:space-before-brace]{[no], page~\\pageref*{anchor:space-before-brace}}
 
 
 See \\hyperref[anchor:in-chap-empty-name]{[chapter \\label{anchor:Not-here_0021}%
@@ -815,6 +1035,10 @@ See \\hyperref[anchor:in-chap-empty-name]{[xat on o], page~\\pageref*{anchor:in-
 See \\hyperref[anchor:normal]{[here we are], page~\\pageref*{anchor:normal}}
 See \\hyperref[anchor:normal]{[here we are], page~\\pageref*{anchor:normal}}
 See \\hyperref[anchor:normal]{[xat on no], page~\\pageref*{anchor:normal}}
+
+See \\hyperref[anchor:space-before-brace]{[space before brace], page~\\pageref*{anchor:space-before-brace}}
+See \\hyperref[anchor:space-before-brace]{[space before brace], page~\\pageref*{anchor:space-before-brace}}
+See \\hyperref[anchor:space-before-brace]{[xat on no], page~\\pageref*{anchor:space-before-brace}}
 
 See \\hyperref[anchor:in-Top]{[\\emph{n in Top}], page~\\pageref*{anchor:in-Top}}
 See \\hyperref[anchor:Not-here_0021]{[There], page~\\pageref*{anchor:Not-here_0021}}

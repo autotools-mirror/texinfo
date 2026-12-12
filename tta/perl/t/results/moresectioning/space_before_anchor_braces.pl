@@ -92,7 +92,7 @@ $result_converted{'html'}->{'space_before_anchor_braces'} = '<!DOCTYPE html>
 
 <body>
 <a class="anchor" id="point"></a>
-<p><a class="ref" href="#point"> </a>
+<p><a class="ref" href="#point">point</a>
 </p>
 
 

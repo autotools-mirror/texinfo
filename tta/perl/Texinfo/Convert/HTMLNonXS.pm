@@ -920,7 +920,8 @@ sub _internal_command_tree($$$) {
         my $label_element;
         if ($command->{'cmdname'} eq 'anchor'
             or $command->{'cmdname'} eq 'namedanchor') {
-          $label_element = $command->{'contents'}->[0];
+          my $args = Texinfo::Common::get_non_empty_brace_args($command);
+          $label_element = $args->[0];
         } else {
           # arguments_line type element
           my $arguments_line = $command->{'contents'}->[0];
@@ -1094,11 +1095,11 @@ sub _internal_command_name_tree($$$) {
     if (!exists($target->{'name_tree'})) {
       my $tree;
       if (exists($command->{'cmdname'})
-          and $command->{'cmdname'} eq 'namedanchor'
-          and scalar(@{$command->{'contents'}}) > 1
-          and not Texinfo::Common::empty_spaces_argument(
-                                  $command->{'contents'}->[1])) {
-        $tree = $command->{'contents'}->[1];
+          and $command->{'cmdname'} eq 'namedanchor') {
+        my $args = Texinfo::Common::get_non_empty_brace_args($command);
+        if (defined($args) and scalar(@$args) > 1 and defined($args->[1])) {
+          $tree = $args->[1];
+        }
       }
       $target->{'name_tree'} = $tree;
     }

@@ -1994,7 +1994,14 @@ html_internal_command_tree (CONVERTER *self, const ELEMENT *command,
               ELEMENT *label_element;
               if (command->e.c->cmd == CM_anchor
                   || command->e.c->cmd == CM_namedanchor)
-                label_element = command->e.c->contents.list[0];
+                {
+                  CONST_ELEMENT_LIST *args
+                    = get_non_empty_brace_args (command);
+        /* cast to drop const; although the label_element is unchanged,
+           it goes in a structure as a non-const type */
+                  label_element = (ELEMENT *)args->list[0];
+                  destroy_const_element_list (args);
+                }
               else
                 {
                   /* arguments_line type element */
@@ -2258,12 +2265,14 @@ html_internal_command_name_tree (CONVERTER *self, const ELEMENT *command,
       if (!target_info->name_tree.status)
         {
           tree = &target_info->name_tree;
-          if (command->e.c->cmd == CM_namedanchor
-              && command->e.c->contents.number > 1
-              && ! empty_spaces_argument (command->e.c->contents.list[1]))
+          if (command->e.c->cmd == CM_namedanchor)
             {
-              tree->status = tree_added_status_reused_tree;
-              tree->tree = command->e.c->contents.list[1];
+              CONST_ELEMENT_LIST *args = get_non_empty_brace_args (command);
+              if (args->number > 1 && args->list[1])
+                {
+                  tree->status = tree_added_status_reused_tree;
+                  tree->tree = (ELEMENT *)args->list[1];
+                }
             }
         }
 
@@ -12401,8 +12410,7 @@ html_convert_menu_entry_type (CONVERTER *self, const enum element_type type,
              whitespace_chars)] == '\0'))))))
                 {
         /* update the number of time the node description was formatted */
-                  HTML_TARGET *target_info
-                     = html_get_target (self, node);
+                  HTML_TARGET *target_info = html_get_target (self, node);
                   target_info->formatted_nodedescription_nr++;
                   formatted_nodedescription_nr
                     = target_info->formatted_nodedescription_nr;
