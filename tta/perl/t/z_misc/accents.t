@@ -23,8 +23,10 @@ ok(1, 'modules loading');
 # Similar input and conversion result are tested as part
 # of other tests.  Therefore this file could be removed without much
 # loss in test coverage.  If this is done, it should be checked, however,
-# that the peculiar use of a converter outside of output/convert done
-# below is also tested somewhere else.
+# that the peculiar use of the tree, without document, with
+# direct use of the tree elements and use of the Text converter
+# convert_to_text (not convert nor output) done below is also tested somewhere
+# else.
 
 sub _find_accent($) {
   my $root = shift;

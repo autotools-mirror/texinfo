@@ -1,3 +1,7 @@
+2026-12-13  Patrice Dumas  <pertusus@free.fr>
+
+	remove perl centric uninteresting tta/perl/t/z_misc/01use.t test
+
 2026-12-12  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/convert/format_html.c (html_internal_command_tree)

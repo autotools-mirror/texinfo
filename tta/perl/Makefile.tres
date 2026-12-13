@@ -43,7 +43,6 @@ test_tap_files_generated_list = \
   t/plaintext_tests.t \
   t/transformations.t \
   t/xml_tests.t \
-  t/z_misc/01use.t \
   t/z_misc/accents.t \
   t/z_misc/automatic_menus.t \
   t/z_misc/automatic_nodes.t \
