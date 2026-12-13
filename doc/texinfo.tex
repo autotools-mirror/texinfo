@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-12.20}
+\def\texinfoversion{2026-12-13.19}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4580,6 +4580,9 @@ $$%
 \newdimen\multitablecolspace
 \multitablecolspace=12pt
 
+\newdimen\multitableindent % Space to indent multitable
+\newdimen\multitablewidth % Width when borders are being shown
+
 % Macros used to set up halign preamble:
 %
 \let\endsetuptable\relax
@@ -4599,6 +4602,7 @@ $$%
 \newif\iftxioldcolumnfractions
 
 \def\setuptable#1{%
+  \multitablewidth=0pt
   \def\firstarg{#1}%
   \ifx\firstarg\xendsetuptable
     \let\go = \relax
@@ -4668,6 +4672,26 @@ $$%
   \fi
   \go
 }
+
+% Calculate total width of multitable on the page.  This calculation
+% assumes that borders are being displayed.
+\def\setmultitablewidth{%
+  \countA = \colcount
+  \loop
+    \advance\multitablewidth by \csname col\the\countA\endcsname
+    \advance \countA by -1
+  \ifnum\countA > 0\repeat
+  %
+  % Add padding
+  \countA = \colcount
+  \advance\multitablewidth by \countA\multitablecolspace
+  %
+  % Add borders
+  \advance\countA by 1
+  \dimenB=0.4pt % width of \vrule
+  \advance\multitablewidth by \countA\dimenB
+}
+
 % #1 is the @columnfraction, usually a decimal number like .5, but might
 % be just 1.  We just use it, whatever it is.
 %
@@ -4715,6 +4739,7 @@ $$%
   \parskip=0pt
   \parindent=6pt
   \overfullrule=0pt
+  \multitableindent=\leftskip
   %
   % Always add 0pt between rows of the table.  This avoids gaps when adding
   % vertical borders.  The \halign preamble uses \strut so we should have
@@ -4733,7 +4758,10 @@ $$%
       % Perhaps a \nobreak, then reset:
       \headitemcrhook
       \global\let\headitemcrhook=\relax
-      \iftximultitableborders\hrule\fi
+      % Add indent of surrounding text
+      \iftximultitableborders\hbox{%
+        \hskip\multitableindent\leaders\hrule \hskip \multitablewidth}%
+      \fi
     }%
   }%
   %
@@ -4742,6 +4770,8 @@ $$%
 \def\domultitable#1{%
   % To parse everything between @multitable and @item:
   \setuptable#1 \endsetuptable
+  \advance\havail by -1\multitableindent
+  \iftximultitableborders\setmultitablewidth\fi
   %
   % This preamble sets up a generic cell template, which will
   % be used for each cell in the multitable.  \colcount starts at 0
@@ -4752,13 +4782,15 @@ $$%
   % continue for many paragraphs if desired.
   \halign\bgroup &%
     \global\advance\colcount by 1
+    \ifnum\colcount=1
+      \hskip\multitableindent
+    \fi
     \iftximultitableborders
       \vrule
     \fi
     \strut
     \vtop{%
       \lineskiplimit=0pt \lineskip=1pt % restore usual inter-line spacing
-      \advance\havail by -1\leftskip
       % Find the correct column width
       \hsize=\csname col\the\colcount\endcsname
       %
@@ -4774,9 +4806,6 @@ $$%
       \fi
       %
       \advance\rightskip by -1\rightskip % Zero leaving only any stretch
-      \ifnum\colcount=1
-        \advance\hsize by\leftskip % Add indent of surrounding text
-      \fi
       %
       % Add space between columns in order to keep entries from bumping
       % into each other.  Add space at both left and right, except at the
@@ -4786,6 +4815,8 @@ $$%
         \iftximultitableborders
           \leftskip=.5\multitablecolspace
           \advance\hsize by \leftskip
+        \else
+          \leftskip=0pt
         \fi
       \else
         \leftskip=.5\multitablecolspace

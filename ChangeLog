@@ -1,3 +1,20 @@
+2026-12-13  Gavin Smith <gavinsmith0123@gmail.com>
+
+	Correct borders for indented multitable
+
+	* doc/texinfo.tex (\multitableindent, \multitablewidth): New.
+	(\multitable, \domultitable):
+	Initialise \multitableindent with \leftskip. Do not use \leftskip
+	to indent multitable in case it is inside an indented enviroment
+	such as @enumerate.  Instead, add this indentation as glue before
+	the \vtop containing the cell contents.  This enables us to
+	indent the left border with \multitableborderstrue.
+	(\setmultitablewidth): Calculate \multitablewidth so we can
+	draw horizontal borders the correct length.
+	(\multitable, \domultitable): Subtract indent from line length outside
+	of halign template and call \setmultitablewidth.  Use \multitablewidth
+	to draw horizontal borders the correct length, indented if necessary.
+
 2026-12-12  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* doc/texinfo.tex (\setuptablecolumnfractions, \domultitable):
