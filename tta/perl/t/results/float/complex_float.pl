@@ -107,7 +107,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
        >{spaces_after_argument:\\n}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:makeinfo --docbook segfaults}
+     {raw:makeinfo --docbook segfaults}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *paragraph C2

@@ -84,8 +84,6 @@ following_arg                        container
 # similar to line_arg, but not delimited by commas.
 linemacro_arg                              container
 
-rawline_text                               text
-
 menu_entry                                 container
 menu_entry_leading_text                    text
 menu_entry_name                            container

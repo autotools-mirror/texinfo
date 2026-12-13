@@ -29,7 +29,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comment itemize}
+       {raw:comment itemize}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C2 l5
@@ -45,7 +45,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l8
@@ -70,7 +70,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:table}
+       {raw:table}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l12
@@ -88,7 +88,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:quot no arg}
+       {raw:quot no arg}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l16
@@ -106,7 +106,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l20
@@ -124,7 +124,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l24
@@ -160,7 +160,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l28
@@ -186,7 +186,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@flushright C3 l32
@@ -204,7 +204,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@raggedright C3 l36
@@ -222,7 +222,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
 ';
 

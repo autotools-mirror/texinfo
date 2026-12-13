@@ -109,7 +109,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {spaces_after_argument: }
     *normal_command@comment C1
      *line_arg C2
-      {rawline_text:}
+      {raw:}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {arg1 @comma{} arg2}
@@ -141,7 +141,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comma , end}
+      {raw:comma , end}
       {spaces_after_argument:\\n}
 ';
 

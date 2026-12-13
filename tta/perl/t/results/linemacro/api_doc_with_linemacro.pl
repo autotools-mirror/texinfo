@@ -52,13 +52,13 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
    |misc_args:A{txidefnamenospace|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:txidefnamenospace}
+     {raw:txidefnamenospace}
      {spaces_after_argument:\\n}
    *normal_command@clear C1
    |misc_args:A{txicodevaristt}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:txicodevaristt}
+     {raw:txicodevaristt}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *normal_command@defblock C4 l14

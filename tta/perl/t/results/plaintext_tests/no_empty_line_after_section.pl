@@ -38,7 +38,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:comment}
+    {raw:comment}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -46,7 +46,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
    *normal_command@comment C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:c}
+     {raw:c}
      {spaces_after_argument:\\n}
  *normal_command@section C4 l10 {sec}
  |section_heading_number:{1.1}

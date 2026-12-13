@@ -15,7 +15,7 @@ $result_tree_text{'value_zero'} = '*document_root C1
    |misc_args:A{zero|0}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:zero 0}
+     {raw:zero 0}
      {spaces_after_argument:\\n}
   *paragraph C2
    {normal_text:Value\\n}

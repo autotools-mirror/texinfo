@@ -1,5 +1,15 @@
 2026-12-13  Patrice Dumas  <pertusus@free.fr>
 
+	merge rawline_text text type in raw
+
+	* tta/C/main/element_types.txt, tta/C/main/manipulate_tree.c
+	(protect_text), tta/C/parsetexi/handle_commands.c (add_comment_at_end)
+	(handle_line_command), tta/perl/Texinfo/ManipulateTree.pm
+	(_protect_text), tta/perl/Texinfo/ParserNonXS.pm (_add_comment_at_end)
+	(_handle_line_command): replace rawline_text text type by raw type.
+
+2026-12-13  Patrice Dumas  <pertusus@free.fr>
+
 	remove perl centric uninteresting tta/perl/t/z_misc/01use.t test
 
 2026-12-12  Patrice Dumas  <pertusus@free.fr>

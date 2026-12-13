@@ -63,7 +63,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:an example in the footnote}
+       {raw:an example in the footnote}
        {spaces_after_argument:\\n}
      {empty_line:\\n}
      *normal_command@example C3 l11

@@ -43,7 +43,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
        >{spaces_before_argument:\\n}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:@node Top is ignored in TeX and LaTeX, so switch here}
+     {raw:@node Top is ignored in TeX and LaTeX, so switch here}
      {spaces_after_argument:\\n}
    *normal_command@documentlanguage C1 l9
    |global_command_number:{1}

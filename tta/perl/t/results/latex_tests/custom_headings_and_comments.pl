@@ -50,7 +50,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comment}
+       {raw:comment}
        {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}

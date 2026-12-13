@@ -22,38 +22,38 @@ $result_tree_text{'bad_syntax'} = '*document_root C1
    *normal_command@set C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:?}
+     {raw:?}
      {spaces_after_argument:\\n}
    *normal_command@set C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text::-/ hey!}
+     {raw::-/ hey!}
      {spaces_after_argument:\\n}
    *normal_command@set C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:a@b}
+     {raw:a@b}
      {spaces_after_argument:\\n}
    *normal_command@set C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text::-" bad}
+     {raw::-" bad}
      {spaces_after_argument:\\n}
    *normal_command@set C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:} no}
+     {raw:} no}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@clear C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:aaa ggg}
+     {raw:aaa ggg}
      {spaces_after_argument:\\n}
    *normal_command@clear C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:and{other}
+     {raw:and{other}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C1

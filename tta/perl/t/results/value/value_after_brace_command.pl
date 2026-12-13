@@ -15,13 +15,13 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    |misc_args:A{bracedletter|{a}}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:bracedletter {a}}
+     {raw:bracedletter {a}}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{unknowncmd|@unknown}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:unknowncmd @unknown}
+     {raw:unknowncmd @unknown}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C12

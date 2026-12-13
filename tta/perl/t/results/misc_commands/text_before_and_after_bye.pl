@@ -16,7 +16,7 @@ $result_tree_text{'text_before_and_after_bye'} = '*document_root C3
  *normal_command@bye C1
   *line_arg C3
    {spaces_before_argument: }
-   {rawline_text:on bye line}
+   {raw:on bye line}
    {spaces_after_argument:\\n}
  *after_end C2
   {raw:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'empty_set_in_ifclear'} = '*document_root C1
    |misc_args:A{a|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:a}
+     {raw:a}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

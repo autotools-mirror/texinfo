@@ -24,13 +24,13 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@afourpaper C1 l2
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:on line following afourpaper}
+     {raw:on line following afourpaper}
      {spaces_after_argument:\\n}
    {normal_text:smallbook }
    *normal_command@smallbook C1 l3
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:on line following smallbook}
+     {raw:on line following smallbook}
      {spaces_after_argument:\\n}
    {normal_text:headings }
    *normal_command@headings C1 l4
@@ -100,13 +100,13 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@raisesections C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:on line following raisesections}
+     {raw:on line following raisesections}
      {spaces_after_argument:\\n}
    {normal_text:lowersections }
    *normal_command@lowersections C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:on line following lowersections}
+     {raw:on line following lowersections}
      {spaces_after_argument:\\n}
    {normal_text:kbdinputstyle code }
    *normal_command@kbdinputstyle C1 l16
@@ -119,19 +119,19 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@afourpaper C1 l17
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:on line following afourpaper}
+     {raw:on line following afourpaper}
      {spaces_after_argument:\\n}
    {normal_text:afourlatex }
    *normal_command@afourlatex C1 l18
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:on line following afourlatex}
+     {raw:on line following afourlatex}
      {spaces_after_argument:\\n}
    {normal_text:afourwide }
    *normal_command@afourwide C1 l19
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:on line following afourwide}
+     {raw:on line following afourwide}
      {spaces_after_argument:\\n}
    {normal_text:paragraphindent asis }
    *normal_command@paragraphindent C1 l20
@@ -288,7 +288,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@finalout C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:a word after finalout}
+     {raw:a word after finalout}
      {spaces_after_argument:\\n}
    {normal_text:Line after finalout\\n}
 ';

@@ -17,7 +17,7 @@ $result_tree_text{'end_ifset_in_format'} = '*document_root C1
    |misc_args:A{notset|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:notset}
+     {raw:notset}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

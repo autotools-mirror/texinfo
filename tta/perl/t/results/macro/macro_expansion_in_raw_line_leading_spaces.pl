@@ -34,7 +34,7 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
      {spaces_before_argument:  }
      >SOURCEMARKS
      >macro_expansion<end;1><p:1>
-     {rawline_text:b c}
+     {raw:b c}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l7
@@ -62,7 +62,7 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
      >macro_expansion<end;2>
      *normal_command@c C1
       *line_arg C2
-       {rawline_text:}
+       {raw:}
        {spaces_after_argument:\\n}
 ';
 

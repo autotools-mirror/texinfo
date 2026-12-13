@@ -45,7 +45,7 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:float}
+       {raw:float}
        {spaces_after_argument:\\n}
    *paragraph C1
     {normal_text:Float\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:listoffloats}
+      {raw:listoffloats}
       {spaces_after_argument:\\n}
 ';
 

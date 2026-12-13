@@ -100,7 +100,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:comment in displaymath}
+     {raw:comment in displaymath}
      {spaces_after_argument:\\n}
    {normal_text:a/2\\n}
    *normal_command@end C1 l20

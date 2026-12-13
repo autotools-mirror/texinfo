@@ -23,7 +23,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment}
+      {raw:comment}
       {spaces_after_argument:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
@@ -44,7 +44,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment}
+      {raw:comment}
       {spaces_after_argument:\\n}
    *normal_command@end C1 l11
    |text_arg:{example}

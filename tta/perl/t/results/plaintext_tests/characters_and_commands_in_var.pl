@@ -36,7 +36,7 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:]}
+       {raw:]}
        {spaces_after_argument:\\n}
      {normal_text:vvar}
    {normal_text:.\\n}

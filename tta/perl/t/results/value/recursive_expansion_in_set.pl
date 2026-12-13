@@ -15,7 +15,7 @@ $result_tree_text{'recursive_expansion_in_set'} = '*document_root C1
    |misc_args:A{V|@value{V}}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:V @value{V}}
+     {raw:V @value{V}}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

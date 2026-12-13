@@ -82,12 +82,12 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:comment @text{}}
+     {raw:comment @text{}}
      {spaces_after_argument:\\n}
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:comment @text{}}
+     {raw:comment @text{}}
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l16
@@ -715,7 +715,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:accepts 10 or 11}
+    {raw:accepts 10 or 11}
     {spaces_after_argument:\\n}
   *normal_command@macro C3 l137
   |formal_args:A{}
@@ -744,7 +744,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:accept false or true}
+    {raw:accept false or true}
     {spaces_after_argument:\\n}
   *normal_command@macro C3 l142
   |formal_args:A{}
@@ -847,7 +847,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {spaces_before_argument: }
     >SOURCEMARKS
     >macro_expansion<end;33>
-    {rawline_text:on page line}
+    {raw:on page line}
     {spaces_after_argument:\\n}
   *paragraph C8
    *normal_command@@
@@ -914,7 +914,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {spaces_before_argument:         }
     >SOURCEMARKS
     >macro_expansion<end;39>
-    {rawline_text:page at beginning of line}
+    {raw:page at beginning of line}
     {spaces_after_argument:\\n}
   *normal_command@page C1
    *line_arg C1
@@ -985,7 +985,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@vskip C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:@atext{}}
+    {raw:@atext{}}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l183

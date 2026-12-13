@@ -21,7 +21,7 @@ $result_tree_text{'comments'} = '*document_root C1
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:comment}
+     {raw:comment}
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *paragraph C4
@@ -35,7 +35,7 @@ $result_tree_text{'comments'} = '*document_root C1
    *normal_command@c C1
     *line_arg C2
      {spaces_before_argument: }
-     {rawline_text:other comment}
+     {raw:other comment}
 ';
 
 

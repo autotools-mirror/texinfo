@@ -742,7 +742,6 @@ sub _protect_text($$) {
   #                         .debug_print_element($current, 1)."\n";
   if (exists($current->{'text'}) and $current->{'text'} =~ /$to_protect/
       and !($current->{'type'} eq 'raw'
-            or $current->{'type'} eq 'rawline_text'
             or $current->{'type'} eq 'verb_delimiter')) {
     my @result = ();
     my $remaining_text = $current->{'text'};

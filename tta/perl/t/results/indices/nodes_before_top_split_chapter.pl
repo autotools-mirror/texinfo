@@ -17,7 +17,7 @@ $result_tree_text{'nodes_before_top_split_chapter'} = '*document_root C9
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:test nodes before Top node}
+     {raw:test nodes before Top node}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    {empty_line:\\n}

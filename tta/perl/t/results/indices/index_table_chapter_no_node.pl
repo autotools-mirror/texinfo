@@ -1165,12 +1165,12 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:@printindex fn}
+    {raw:@printindex fn}
     {spaces_after_argument:\\n}
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:@printindex vr}
+    {raw:@printindex vr}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 index_table.texi:l179

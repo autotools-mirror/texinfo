@@ -42,7 +42,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
   *normal_command@page C1
    *line_arg C3
     {spaces_before_argument:         }
-    {rawline_text:page at beginning of line}
+    {raw:page at beginning of line}
     {spaces_after_argument:\\n}
   *normal_command@page C1
    *line_arg C1
@@ -66,7 +66,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    *normal_command@novalidate C1 l16
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:something}
+     {raw:something}
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 l18

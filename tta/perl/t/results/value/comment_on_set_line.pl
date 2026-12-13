@@ -15,37 +15,37 @@ $result_tree_text{'comment_on_set_line'} = '*document_root C1
    |misc_args:A{x|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:x}
+     {raw:x}
      *normal_command@c C1
       *line_arg C2
-       {rawline_text:}
+       {raw:}
        {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{y|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:y }
+     {raw:y }
      *normal_command@c C1
       *line_arg C2
-       {rawline_text:}
+       {raw:}
        {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{z|g}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:z g}
+     {raw:z g}
      *normal_command@c C1
       *line_arg C2
-       {rawline_text:}
+       {raw:}
        {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{t|a vv}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:t a vv }
+     {raw:t a vv }
      *normal_command@comment C1
       *line_arg C2
-       {rawline_text:@ggg}
+       {raw:@ggg}
        {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C1

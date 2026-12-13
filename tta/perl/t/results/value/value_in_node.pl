@@ -15,7 +15,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    |misc_args:A{node1|Node 1}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:node1 Node 1}
+     {raw:node1 Node 1}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
@@ -121,7 +121,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
   |misc_args:A{sec1|Section 1.1}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:sec1 Section 1.1}
+    {raw:sec1 Section 1.1}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l15

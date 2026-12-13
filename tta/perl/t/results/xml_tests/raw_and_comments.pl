@@ -18,7 +18,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:comment}
+        {raw:comment}
         {spaces_after_argument:\\n}
     *rawpreformatted C1
      {normal_text:in <tex>\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
       *normal_command@comment C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:other comment}
+        {raw:other comment}
         {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C2
@@ -43,7 +43,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:in xml comment}
+        {raw:in xml comment}
         {spaces_after_argument:\\n}
     *rawpreformatted C1
      {normal_text:<in />\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
       *normal_command@comment C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:end xml comment}
+        {raw:end xml comment}
         {spaces_after_argument:\\n}
 ';
 

@@ -107,7 +107,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:Perl and C code give different width.}
+    {raw:Perl and C code give different width.}
     {spaces_after_argument:\\n}
   *paragraph C1
    {normal_text:LINE SEPARATOR: | |\\n}
@@ -115,7 +115,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:Perl and C code give different width.}
+    {raw:Perl and C code give different width.}
     {spaces_after_argument:\\n}
   *paragraph C1
    {normal_text:PARAGRAPH SEPARATOR: | |\\n}

@@ -60,7 +60,7 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:Aogonek(0xa1=0241) aogonek(0xb1=0261) Eogonek(0xea=0352) eogonek}
+    {raw:Aogonek(0xa1=0241) aogonek(0xb1=0261) Eogonek(0xea=0352) eogonek}
     {spaces_after_argument:\\n}
   *normal_command@menu C3 char_latin2_latin2_in_refs.texi:l13
    *arguments_line C1

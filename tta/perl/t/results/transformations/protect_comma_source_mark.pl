@@ -28,7 +28,7 @@ $result_tree_text{'protect_comma_source_mark'} = '*document_root C1
    |misc_args:A{punct|,,}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:punct ,,}
+     {raw:punct ,,}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C8

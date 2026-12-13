@@ -609,7 +609,7 @@ add_comment_at_end (ELEMENT *line_args, ELEMENT *text_element,
   enum command_id cmd;
   ELEMENT *comment_e;
   ELEMENT *comment_line_args = new_element (ET_line_arg);
-  ELEMENT *comment_text_element = new_text_element (ET_rawline_text);
+  ELEMENT *comment_text_element = new_text_element (ET_raw);
   const char *argument_text;
   char *comment_cmd_text = strndup (input_comment_cmd_text, comment_byte_len);
   if (comment_cmd_text[comment_byte_len -1] == '\n')
@@ -729,7 +729,7 @@ handle_line_command (ELEMENT *current, const char **line_inout,
     {
       STRING_LIST *args = 0;
       ELEMENT *line_args = new_element (ET_line_arg);
-      ELEMENT *text_element = new_text_element (ET_rawline_text);
+      ELEMENT *text_element = new_text_element (ET_raw);
       /* can be set if there is a @set equivalent to a command */
       enum command_id global_cmd = CM_NONE;
       const char *comment_text = 0;

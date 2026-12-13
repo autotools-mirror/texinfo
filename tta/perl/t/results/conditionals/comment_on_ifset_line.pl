@@ -15,7 +15,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
    |misc_args:A{x|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:x}
+     {raw:x}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
@@ -27,7 +27,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{normal_text:x}
        >*normal_command@c C1
         >*line_arg C2
-         >{rawline_text:}
+         >{raw:}
          >{spaces_after_argument:\\n}
   *paragraph C6
    {normal_text:Y1\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >*normal_command@c C1
         >*line_arg C3
          >{spaces_before_argument: }
-         >{rawline_text:comm}
+         >{raw:comm}
          >{spaces_after_argument:\\n}
    {normal_text:Y2\\n}
    >SOURCEMARKS
@@ -67,7 +67,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{normal_text:x}
        >*normal_command@c C1
         >*line_arg C2
-         >{rawline_text:@ggg}
+         >{raw:@ggg}
          >{spaces_after_argument:\\n}
    {normal_text:Y3\\n}
    >SOURCEMARKS
@@ -87,7 +87,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{spaces_after_argument: }
        >*normal_command@c C1
         >*line_arg C2
-         >{rawline_text:}
+         >{raw:}
          >{spaces_after_argument:\\n}
    {normal_text:Y4\\n}
    >SOURCEMARKS
@@ -108,7 +108,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >*normal_command@c C1
         >*line_arg C3
          >{spaces_before_argument: }
-         >{rawline_text:comm}
+         >{raw:comm}
          >{spaces_after_argument:\\n}
    {normal_text:Y5\\n}
    >SOURCEMARKS
@@ -128,7 +128,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{spaces_after_argument: }
        >*normal_command@c C1
         >*line_arg C2
-         >{rawline_text:@ggg}
+         >{raw:@ggg}
          >{spaces_after_argument:\\n}
    {normal_text:Y6\\n}
    >SOURCEMARKS

@@ -26,10 +26,10 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        |misc_args:A{ca|b}
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:ca b}
+         {raw:ca b}
          *normal_command@c C1
           *line_arg C2
-           {rawline_text:}
+           {raw:}
            {spaces_after_argument:\\n}
     *table_definition C1
      *paragraph C2
@@ -45,10 +45,10 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        |misc_args:A{cj|}
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:cj}
+         {raw:cj}
          *normal_command@c C1
           *line_arg C2
-           {rawline_text:}
+           {raw:}
            {spaces_after_argument:\\n}
     *table_definition C1
      *paragraph C1
@@ -63,10 +63,10 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        |misc_args:A{cg|}
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:cg}
+         {raw:cg}
          *normal_command@c C1
           *line_arg C2
-           {rawline_text:}
+           {raw:}
            {spaces_after_argument:\\n}
    *normal_command@end C1 l8
    |text_arg:{table}
@@ -90,7 +90,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        |misc_args:A{a|b}
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:a b}
+         {raw:a b}
          {spaces_after_argument:\\n}
     *table_definition C1
      *paragraph C2
@@ -106,7 +106,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        |misc_args:A{j|}
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:j}
+         {raw:j}
          {spaces_after_argument:\\n}
     *table_definition C1
      *paragraph C1
@@ -121,7 +121,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        |misc_args:A{g|}
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:g}
+         {raw:g}
          {spaces_after_argument:\\n}
    *normal_command@end C1 l17
    |text_arg:{table}

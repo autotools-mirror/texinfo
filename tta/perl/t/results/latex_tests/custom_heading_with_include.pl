@@ -83,14 +83,14 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
      >{spaces_after_argument:\\n}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:do-top}
+    {raw:do-top}
     {spaces_after_argument:\\n}
   *paragraph C2
    {normal_text:\\input texinfo }
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:-*-texinfo-*-}
+     {raw:-*-texinfo-*-}
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   >SOURCEMARKS

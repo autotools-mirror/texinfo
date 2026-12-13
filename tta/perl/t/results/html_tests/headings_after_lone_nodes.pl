@@ -89,7 +89,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:comment}
+    {raw:comment}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l20

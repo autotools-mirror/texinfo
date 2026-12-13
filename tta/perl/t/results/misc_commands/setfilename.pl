@@ -19,7 +19,7 @@ $result_tree_text{'setfilename'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comment}
+       {raw:comment}
        {spaces_after_argument:\\n}
    *normal_command@setfilename C1 l2
    |text_arg:{file_and_spaces}
@@ -36,7 +36,7 @@ $result_tree_text{'setfilename'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comment}
+       {raw:comment}
        {spaces_after_argument:\\n}
    *normal_command@setfilename C1 l4
     *line_arg C5

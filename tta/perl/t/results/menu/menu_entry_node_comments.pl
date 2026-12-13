@@ -31,7 +31,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:c}
+        {raw:c}
         {spaces_after_argument:\\n}
    *menu_entry C4 l3
     {menu_entry_leading_text:* }
@@ -49,7 +49,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:c}
+        {raw:c}
         {spaces_after_argument:\\n}
    *menu_entry C4 l4
     {menu_entry_leading_text:* }
@@ -68,7 +68,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:c}
+        {raw:c}
         {spaces_after_argument:\\n}
    *menu_entry C4 l5
     {menu_entry_leading_text:* }
@@ -88,7 +88,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:c}
+        {raw:c}
         {spaces_after_argument:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}

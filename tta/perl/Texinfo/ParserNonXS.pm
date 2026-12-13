@@ -5989,7 +5989,7 @@ sub _add_comment_at_end($$$) {
      = Texinfo::TreeElement::new(
                       # do not keep the leading @c/@comment
                       {'text' => substr($comment_cmd_text, $command_len),
-                                  'type' => 'rawline_text',});
+                                  'type' => 'raw',});
   $comment_line_args->{'contents'} = [$comment_text_element];
 
   # remove comment text from initial text and relocate source marks
@@ -6083,7 +6083,7 @@ sub _handle_line_command($$$$$$) {
     my $misc_line_args
         = Texinfo::TreeElement::new({'type' => 'line_arg',});
     my $text_element = Texinfo::TreeElement::new({'text' => $line,
-                                            'type' => 'rawline_text',});
+                                            'type' => 'raw',});
     $misc_line_args->{'contents'} = [$text_element];
 
     # if the line is completed, the source info is not the source info

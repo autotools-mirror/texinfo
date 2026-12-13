@@ -50,13 +50,13 @@ $result_tree_text{'table'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:samp}
+       {raw:samp}
        {spaces_after_argument:\\n}
    *before_item C3
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:after vtable}
+      {raw:after vtable}
       {spaces_after_argument:\\n}
     *index_entry_command@cindex C1 l11
     |index_entry:I{cp,1}
@@ -77,7 +77,7 @@ $result_tree_text{'table'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:after item}
+        {raw:after item}
         {spaces_after_argument:\\n}
      *index_entry_command@kindex C1 l15
      |index_entry:I{ky,1}
@@ -94,7 +94,7 @@ $result_tree_text{'table'} = '*document_root C1
        *normal_command@comment C1
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:comment in itemx line}
+         {raw:comment in itemx line}
          {spaces_after_argument:\\n}
     *table_definition C1
      {empty_line:\\n}

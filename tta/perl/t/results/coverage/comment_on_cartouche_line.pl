@@ -18,7 +18,7 @@ $result_tree_text{'comment_on_cartouche_line'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comment}
+       {raw:comment}
        {spaces_after_argument:\\n}
    *paragraph C1
     {normal_text:in cartouche.\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'comment_on_cartouche_line'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comment}
+       {raw:comment}
        {spaces_after_argument:\\n}
    *paragraph C1
     {normal_text:Out of main text\\n}

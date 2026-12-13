@@ -34,7 +34,7 @@ $result_tree_text{'anchor_in_command'} = '*document_root C2
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:emph @emph{emph2 @anchor{anchor in emph} }}.}
+       {raw:emph @emph{emph2 @anchor{anchor in emph} }}.}
        {spaces_after_argument:\\n}
      {normal_text:emph }
      *normal_command@emph C1 l5

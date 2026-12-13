@@ -191,7 +191,7 @@ normal_text[T: OO the arg\\n]|2
  1: c:3; s:2; p:10|
 normal_text[T: text before OO another arg]|1
  0: c:4; s:1; p:12|{@onearg  another arg@comment am I there?}
-rawline_text[T: am I there?]|1
+raw[T: am I there?]|1
  0: c:4; s:2; p:11|
 empty_line[T: \\n]|1
  0: c:1; s:1; p:1|{@lm @

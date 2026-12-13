@@ -43,7 +43,7 @@ $result_tree_text{'comment_in_linemacro_call'} = '*document_root C1
      *normal_command@comment C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:in} d}
+       {raw:in} d}
        {spaces_after_argument:\\n}
      {normal_text:out\\n}
      >SOURCEMARKS

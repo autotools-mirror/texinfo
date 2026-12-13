@@ -81,7 +81,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
   |misc_args:A{hash|#}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:hash #}
+    {raw:hash #}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *paragraph C1

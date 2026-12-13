@@ -38,7 +38,7 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
      *normal_command@comment C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:in} out d}
+       {raw:in} out d}
        >SOURCEMARKS
        >linemacro_expansion<end;1><p:9>
        {spaces_after_argument:\\n}

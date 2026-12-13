@@ -33,7 +33,7 @@ $result_tree_text{'macro_for_ignored_line_command'} = '*document_root C1
     {spaces_before_argument: }
     >SOURCEMARKS
     >macro_expansion<end;1>
-    {rawline_text:on the line}
+    {raw:on the line}
     {spaces_after_argument:\\n}
 ';
 

@@ -316,7 +316,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:before 2026 was a reference to the mtexinfo external manual}
+    {raw:before 2026 was a reference to the mtexinfo external manual}
     {spaces_after_argument:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l61

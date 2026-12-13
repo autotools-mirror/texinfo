@@ -17,7 +17,7 @@ $result_tree_text{'ifclear_in_ifset_set'} = '*document_root C1
    |misc_args:A{a|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:a}
+     {raw:a}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
@@ -38,7 +38,7 @@ $result_tree_text{'ifclear_in_ifset_set'} = '*document_root C1
        >*normal_command@c C1
         >*line_arg C3
          >{spaces_before_argument: }
-         >{rawline_text:- ok, ignored}
+         >{raw:- ok, ignored}
          >{spaces_after_argument:\\n}
    *normal_command@end C1 l6
    |text_arg:{junky   - ok, ignored}
@@ -49,7 +49,7 @@ $result_tree_text{'ifclear_in_ifset_set'} = '*document_root C1
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:WRONG - missing @end ifset.}
+     {raw:WRONG - missing @end ifset.}
      {spaces_after_argument:\\n}
 ';
 

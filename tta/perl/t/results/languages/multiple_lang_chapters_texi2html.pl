@@ -50,7 +50,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
        >{spaces_after_argument:\\n}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:@node Top is ignored in TeX and LaTeX, so switch here}
+     {raw:@node Top is ignored in TeX and LaTeX, so switch here}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l12 {Top}

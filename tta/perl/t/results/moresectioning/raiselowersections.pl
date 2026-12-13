@@ -119,7 +119,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
   |misc_args:A{do-top|}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:do-top}
+    {raw:do-top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@lowersections C1
@@ -146,7 +146,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:-*-texinfo-*-}
+     {raw:-*-texinfo-*-}
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
@@ -322,7 +322,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
   |misc_args:A{do-top}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:do-top}
+    {raw:do-top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l30 {Second chapter}

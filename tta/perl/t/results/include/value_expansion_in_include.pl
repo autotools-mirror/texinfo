@@ -15,31 +15,31 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
    |misc_args:A{testvar|incl-incl.txi}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:testvar incl-incl.txi}
+     {raw:testvar incl-incl.txi}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:test - in the variable name, and concatenation of text after.}
+     {raw:test - in the variable name, and concatenation of text after.}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{test-var|incl-incl.tx}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:test-var incl-incl.tx}
+     {raw:test-var incl-incl.tx}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:test - in the variable name, and concatenation of text before and after.}
+     {raw:test - in the variable name, and concatenation of text before and after.}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{test_var|ncl-incl.tx}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:test_var ncl-incl.tx}
+     {raw:test_var ncl-incl.tx}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    {empty_line:\\n}

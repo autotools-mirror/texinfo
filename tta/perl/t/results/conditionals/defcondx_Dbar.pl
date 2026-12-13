@@ -17,18 +17,18 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:test def*x in a conditional}
+     {raw:test def*x in a conditional}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:set this from the command line.}
+     {raw:set this from the command line.}
      {spaces_after_argument:\\n}
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:set bar}
+     {raw:set bar}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@top C4 defxcond.texi:l8 {deffnx inside conditional}

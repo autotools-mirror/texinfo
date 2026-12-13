@@ -29,7 +29,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
   *normal_command@vskip C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:0pt plus 1filll}
+    {raw:0pt plus 1filll}
     {spaces_after_argument:\\n}
   *normal_command@html C3 l6
   >SOURCEMARKS

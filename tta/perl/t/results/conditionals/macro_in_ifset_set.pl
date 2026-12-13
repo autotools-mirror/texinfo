@@ -17,7 +17,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
    |misc_args:A{a|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:a}
+     {raw:a}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l4
@@ -45,7 +45,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
    |misc_args:A{truc}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:truc}
+     {raw:truc}
      {spaces_after_argument:\\n}
    *normal_command@macro C3 l10
    |formal_args:A{}

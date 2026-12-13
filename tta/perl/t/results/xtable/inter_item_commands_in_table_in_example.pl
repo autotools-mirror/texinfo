@@ -39,12 +39,12 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
         *normal_command@c C1
          *line_arg C3
           {spaces_before_argument: }
-          {rawline_text:and a comment}
+          {raw:and a comment}
           {spaces_after_argument:\\n}
         *normal_command@comment C1
          *line_arg C3
           {spaces_before_argument: }
-          {rawline_text:and another comment}
+          {raw:and another comment}
           {spaces_after_argument:\\n}
       *normal_command@itemx C1 l7
        *line_arg C3

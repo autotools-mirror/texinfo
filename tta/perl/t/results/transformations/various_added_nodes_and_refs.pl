@@ -76,7 +76,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment}
+      {raw:comment}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {a @comma{}@comma{} node @code{a@comma{}b@comma{}}}
@@ -275,7 +275,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comment}
+       {raw:comment}
        {spaces_after_argument:\\n}
    {normal_text:\\n}
    *normal_command@ref C3 l23

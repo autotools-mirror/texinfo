@@ -23,7 +23,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment before first item}
+      {raw:comment before first item}
       {spaces_after_argument:\\n}
     {empty_line:\\n}
    *multitable_body C2
@@ -52,7 +52,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
        *normal_command@c C1
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:last comment}
+         {raw:last comment}
          {spaces_after_argument:\\n}
    *normal_command@end C1 l10
    |text_arg:{multitable}
@@ -101,7 +101,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
        *normal_command@c C1
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:comment in multitable}
+         {raw:comment in multitable}
          {spaces_after_argument:\\n}
     *row C2
     |row_number:{3}

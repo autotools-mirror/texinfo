@@ -15,19 +15,19 @@ $result_tree_text{'set_form_feed'} = '*document_root C1
    |misc_args:A{gg|a\\a\\f\\\\}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:gg \\f a\\a\\f\\\\}
+     {raw:gg \\f a\\a\\f\\\\}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{hh|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:hh\\f}
+     {raw:hh\\f}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{ll|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:ll \\f}
+     {raw:ll \\f}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C2

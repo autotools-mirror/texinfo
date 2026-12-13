@@ -345,7 +345,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:arg is command -- @dotless{i} is special-cased for HTML}
+    {raw:arg is command -- @dotless{i} is special-cased for HTML}
     {spaces_after_argument:\\n}
   *paragraph C3
    {normal_text:should be dotless i`: }
@@ -386,7 +386,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:arg is command -- @dotless{j}}
+    {raw:arg is command -- @dotless{j}}
     {spaces_after_argument:\\n}
   *paragraph C3
    {normal_text:should be dotless j`: }

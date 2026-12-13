@@ -98,12 +98,12 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:different transliteration in Perl and C}
+    {raw:different transliteration in Perl and C}
     {spaces_after_argument:\\n}
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:NEXT LINE (NEL)|| OGHAM SPACE MARK| |}
+    {raw:NEXT LINE (NEL)|| OGHAM SPACE MARK| |}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l19 {᠎ }
@@ -126,12 +126,12 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:different transliteration in Perl and C}
+    {raw:different transliteration in Perl and C}
     {spaces_after_argument:\\n}
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:MONGOLIAN VOWEL SEPARATOR|᠎| }
+    {raw:MONGOLIAN VOWEL SEPARATOR|᠎| }
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l24 {         　}
@@ -154,28 +154,28 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:different transliteration in Perl and C}
+    {raw:different transliteration in Perl and C}
     {spaces_after_argument:\\n}
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:FIGURE SPACE| | MEDIUM MATHEMATICAL SPACE| |}
+    {raw:FIGURE SPACE| | MEDIUM MATHEMATICAL SPACE| |}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:Perl and C code give different width.}
+    {raw:Perl and C code give different width.}
     {spaces_after_argument:\\n}
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:@node   }
+    {raw:@node   }
     {spaces_after_argument:\\n}
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:@chapter LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
+    {raw:@chapter LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1

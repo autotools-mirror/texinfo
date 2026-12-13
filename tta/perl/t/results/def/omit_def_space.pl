@@ -33,7 +33,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
   |misc_args:A{txidefnamenospace|}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:txidefnamenospace}
+    {raw:txidefnamenospace}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@defun C4 l7

@@ -15,7 +15,7 @@ $result_tree_text{'not_only_characters'} = '*document_root C1
    |misc_args:A{-e_\'::;|hh}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:-e_\'::; hh}
+     {raw:-e_\'::; hh}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C1

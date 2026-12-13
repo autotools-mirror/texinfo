@@ -22,7 +22,7 @@ $result_tree_text{'include_comment'} = '*document_root C1
       >*normal_command@c C1
        >*line_arg C2
         >{spaces_before_argument: }
-        >{rawline_text:comment}
+        >{raw:comment}
   *paragraph C1
    {normal_text:In included file.\\n}
    >SOURCEMARKS

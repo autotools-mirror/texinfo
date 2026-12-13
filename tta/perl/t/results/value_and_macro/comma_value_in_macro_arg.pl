@@ -15,7 +15,7 @@ $result_tree_text{'comma_value_in_macro_arg'} = '*document_root C1
    |misc_args:A{comma|,}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:comma ,}
+     {raw:comma ,}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l3

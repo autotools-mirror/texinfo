@@ -19,7 +19,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:settittle}
+       {raw:settittle}
        {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
@@ -33,7 +33,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@comment C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:@node Top}
+      {raw:@node Top}
       {spaces_after_argument:\\n}
  *normal_command@top C2 l4 {top element@ }
  |section_level:{0}
@@ -47,7 +47,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@comment C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:@top}
+      {raw:@top}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
@@ -62,7 +62,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@comment C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:@node chap}
+      {raw:@node chap}
       {spaces_after_argument:\\n}
  *normal_command@chapter C16 l7 {Chapter@ }
  |section_heading_number:{1}
@@ -77,7 +77,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@comment C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:@chapter}
+      {raw:@chapter}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@frenchspacing C1 l9
@@ -90,7 +90,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment frenchspacing}
+      {raw:comment frenchspacing}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@microtype C1 l11
@@ -102,7 +102,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment microtype}
+      {raw:comment microtype}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l13
@@ -116,7 +116,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:index entry}
+      {raw:index entry}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@heading C1 l15
@@ -130,7 +130,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:heading}
+      {raw:heading}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l17
@@ -143,7 +143,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:printindex }
+      {raw:printindex }
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l19
@@ -170,7 +170,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:end}
+       {raw:end}
        {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l23
@@ -183,7 +183,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:listoffloats}
+      {raw:listoffloats}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
@@ -192,7 +192,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:bye}
+     {raw:bye}
      {spaces_after_argument:\\n}
 ';
 

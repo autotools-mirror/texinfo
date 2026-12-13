@@ -50,13 +50,13 @@ $result_tree_text{'double_macro_expansion_in_set_arg_comment'} = '*document_root
    |misc_args:A{flag|value alsov}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:flag value alsov }
+     {raw:flag value alsov }
      >SOURCEMARKS
      >macro_expansion<end;2><p:10>
      *normal_command@comment C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:in after}
+       {raw:in after}
        >SOURCEMARKS
        >macro_expansion<end;1><p:2>
        {spaces_after_argument:\\n}

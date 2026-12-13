@@ -28,7 +28,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_line'} = '*document_root C
    |misc_args:A{flag|1}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:flag 1}
+     {raw:flag 1}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

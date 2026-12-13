@@ -90,7 +90,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:no warning for @ref in @w}
+    {raw:no warning for @ref in @w}
     {spaces_after_argument:\\n}
   *paragraph C8
    {normal_text:Text }

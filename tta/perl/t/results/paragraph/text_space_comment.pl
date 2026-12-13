@@ -17,7 +17,7 @@ $result_tree_text{'text_space_comment'} = '*document_root C1
    *normal_command@c C1
     *line_arg C2
      {spaces_before_argument: }
-     {rawline_text:space comment}
+     {raw:space comment}
 ';
 
 

@@ -42,7 +42,7 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
    |misc_args:A{b|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:b}
+     {raw:b}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

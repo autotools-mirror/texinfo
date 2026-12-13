@@ -50,11 +50,11 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
    |misc_args:A{flag|vv}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:flag vv }
+     {raw:flag vv }
      *normal_command@comment C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:in  here after }
+       {raw:in  here after }
        >SOURCEMARKS
        >macro_expansion<end;2><p:3>
        >macro_expansion<end;1><p:8>

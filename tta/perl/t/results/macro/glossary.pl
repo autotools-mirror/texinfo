@@ -168,7 +168,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    |misc_args:A{expandglossary}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:expandglossary}
+     {raw:expandglossary}
      {spaces_after_argument:\\n}
    *normal_command@macro C8 glossary.texi:l42:@gentry
    |formal_args:A{glossary}
@@ -197,7 +197,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    |misc_args:A{glossarytext}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:glossarytext}
+     {raw:glossarytext}
      {spaces_after_argument:\\n}
    *normal_command@macro C5 glossary.texi:l42:@expandglossary
    |formal_args:A{}
@@ -266,7 +266,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    |misc_args:A{expandglossary}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:expandglossary}
+     {raw:expandglossary}
      {spaces_after_argument:\\n}
    *normal_command@macro C8 glossary.texi:l43:@gentry
    |formal_args:A{glossary}
@@ -295,7 +295,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    |misc_args:A{glossarytext}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:glossarytext}
+     {raw:glossarytext}
      {spaces_after_argument:\\n}
    *normal_command@macro C5 glossary.texi:l43:@expandglossary
    |formal_args:A{}

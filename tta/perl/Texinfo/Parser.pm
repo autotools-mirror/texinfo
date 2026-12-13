@@ -287,7 +287,7 @@ arguments are, for example, C<@set>, C<@unmacro>
 and C<@comment>.  C<@raisesections>, C<@contents> and C<@novalidate>
 are examples of I<lineraw> line commands without arguments.
 They only have one I<line_arg> container, which should only contain
-one I<rawline_text> text element.
+one I<raw> text element.
 
 =item regular line commands
 
@@ -632,13 +632,9 @@ Space appearing before a paragraph beginning.
 =item raw
 
 Text in an environment where it should be kept as is (in C<@verbatim>,
-C<@verb>, C<@macro> body).
-
-=item rawline_text
-
-Used for the text in arguments to some special line commands whose arguments
-aren't subject to the usual macro expansion.  For example C<@set>,
-C<@unmacro>, C<@comment>.
+C<@verb>, C<@macro> body) and in argument to some special line commands
+whose arguments aren't subject to the usual macro expansion.  For example
+C<@set>, C<@unmacro>, C<@comment>.
 
 =item spaces_at_end
 

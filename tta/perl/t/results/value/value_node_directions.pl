@@ -15,7 +15,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
    |misc_args:A{a--foo|bar}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:a--foo bar}
+     {raw:a--foo bar}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}

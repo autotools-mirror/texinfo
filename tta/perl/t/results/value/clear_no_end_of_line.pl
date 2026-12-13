@@ -15,7 +15,7 @@ $result_tree_text{'clear_no_end_of_line'} = '*document_root C1
    |misc_args:A{jj}
     *line_arg C2
      {spaces_before_argument: }
-     {rawline_text:jj}
+     {raw:jj}
 ';
 
 

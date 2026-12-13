@@ -20,7 +20,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:setfilename (text)}
+       {raw:setfilename (text)}
        {spaces_after_argument:\\n}
    *normal_command@definfoenclose C1 l2
    |misc_args:A{phoo|;|:}
@@ -31,7 +31,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:definfoenclose (number)}
+       {raw:definfoenclose (number)}
        {spaces_after_argument:\\n}
    *normal_command@firstparagraphindent C1 l3
    |global_command_number:{1}
@@ -43,7 +43,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:c (number)}
+       {raw:c (number)}
        {spaces_after_argument:\\n}
    *normal_command@raisesections C1
     *line_arg C2
@@ -51,7 +51,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:raisesections (skipline)}
+       {raw:raisesections (skipline)}
        {spaces_after_argument:\\n}
   *normal_command@insertcopying C1 l5
   |global_command_number:{1}
@@ -60,7 +60,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
     *normal_command@comment C1
      *line_arg C3
       {spaces_before_argument:  }
-      {rawline_text:(noarg)}
+      {raw:(noarg)}
       {spaces_after_argument:\\n}
   *normal_command@pagesizes C1 l6
    *line_arg C4
@@ -70,7 +70,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:pagesizes  (line)}
+      {raw:pagesizes  (line)}
       {spaces_after_argument:\\n}
   *normal_command@everyheading C1 l7
    *line_arg C7
@@ -83,7 +83,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:everyheading (lineraw)}
+      {raw:everyheading (lineraw)}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@indent l9
@@ -91,7 +91,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:indent (skipspace)}
+    {raw:indent (skipspace)}
     {spaces_after_argument:\\n}
   *paragraph C1
   |paragraph_indent:{1}

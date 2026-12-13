@@ -24,7 +24,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:test having an alias and not an ISO 4 letter script tag}
+     {raw:test having an alias and not an ISO 4 letter script tag}
      {spaces_after_argument:\\n}
    *normal_command@documentscript C1 no_detailmenu_lang_at_begin_end.texi:l5
    |global_command_number:{1}

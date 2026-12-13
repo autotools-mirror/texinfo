@@ -16,7 +16,7 @@ $result_tree_text{'set_flag_command_equivalent'} = '*document_root C1
    |misc_args:A{txicodequoteundirected|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:txicodequoteundirected}
+     {raw:txicodequoteundirected}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C1
@@ -33,7 +33,7 @@ $result_tree_text{'set_flag_command_equivalent'} = '*document_root C1
   |misc_args:A{txicodequoteundirected}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:txicodequoteundirected}
+    {raw:txicodequoteundirected}
     {spaces_after_argument:\\n}
 ';
 

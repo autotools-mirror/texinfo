@@ -19,7 +19,7 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment itemize}
+      {raw:comment itemize}
       {spaces_after_argument:\\n}
     *paragraph C1
      {normal_text:before first itemize\\n}
@@ -37,13 +37,13 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comment on enumerate line}
+       {raw:comment on enumerate line}
        {spaces_after_argument:\\n}
    *before_item C2
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment enumerate}
+      {raw:comment enumerate}
       {spaces_after_argument:\\n}
     *paragraph C1
      {normal_text:before first enumerate\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment table}
+      {raw:comment table}
       {spaces_after_argument:\\n}
     *paragraph C1
      {normal_text:before first table\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comment on vtable line}
+       {raw:comment on vtable line}
        {spaces_after_argument:\\n}
    *before_item C1
     *paragraph C1
@@ -111,7 +111,7 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment multitable}
+      {raw:comment multitable}
       {spaces_after_argument:\\n}
     *paragraph C1
      {normal_text:before first multitable\\n}

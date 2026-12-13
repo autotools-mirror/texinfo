@@ -15,7 +15,7 @@ $result_tree_text{'value_in_invalid_documentencoding'} = '*document_root C1
    |misc_args:A{badvalue|bad}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:badvalue bad}
+     {raw:badvalue bad}
      {spaces_after_argument:\\n}
    *normal_command@documentencoding C1 l2
    |global_command_number:{1}

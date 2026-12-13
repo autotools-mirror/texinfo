@@ -14,7 +14,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:this one is valid}
+     {raw:this one is valid}
      {spaces_after_argument:\\n}
    *normal_command@documentencoding C1 l2
    |global_command_number:{1}

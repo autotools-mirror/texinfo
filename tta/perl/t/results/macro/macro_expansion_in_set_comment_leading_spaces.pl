@@ -33,13 +33,13 @@ $result_tree_text{'macro_expansion_in_set_comment_leading_spaces'} = '*document_
    |misc_args:A{flag|v}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:flag v }
+     {raw:flag v }
      *normal_command@comment C1
       *line_arg C3
        {spaces_before_argument:  }
        >SOURCEMARKS
        >macro_expansion<end;1><p:1>
-       {rawline_text:here}
+       {raw:here}
        {spaces_after_argument:\\n}
    {empty_line:\\n}
 ';

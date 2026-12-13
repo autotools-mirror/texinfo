@@ -40,7 +40,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:comment before first deffnx}
+      {raw:comment before first deffnx}
       {spaces_after_argument:\\n}
     {empty_line:\\n}
    *normal_command@deffnx C1 l4

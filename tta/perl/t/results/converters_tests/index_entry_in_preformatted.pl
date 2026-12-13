@@ -70,7 +70,7 @@ $result_tree_text{'index_entry_in_preformatted'} = '*document_root C5
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:comment}
+        {raw:comment}
         {spaces_after_argument:\\n}
     {normal_text:text2\\n}
     *index_entry_command@cindex C1 l13

@@ -37,7 +37,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
    |misc_args:A{somevar|}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:somevar}
+     {raw:somevar}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{anothervar|}
@@ -61,7 +61,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
        >{spaces_after_argument:\\n}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:anothervar}
+     {raw:anothervar}
      {spaces_after_argument:\\n}
   *paragraph C1
    {normal_text:Both somevar and anothervar are set.\\n}
@@ -101,7 +101,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
   |misc_args:A{somevar|}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:somevar}
+    {raw:somevar}
     {spaces_after_argument:\\n}
   *normal_command@clear C1
   |misc_args:A{anothervar}
@@ -139,7 +139,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{spaces_after_argument:\\n}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:anothervar}
+    {raw:anothervar}
     {spaces_after_argument:\\n}
   *paragraph C1
    {normal_text:Somevar is set, anothervar is not.\\n}
@@ -165,7 +165,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
   |misc_args:A{somevar}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:somevar}
+    {raw:somevar}
     {spaces_after_argument:\\n}
   *normal_command@set C1
   |misc_args:A{anothervar|}
@@ -196,14 +196,14 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{spaces_after_argument:\\n}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:anothervar}
+    {raw:anothervar}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@clear C1
   |misc_args:A{somevar}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:somevar}
+    {raw:somevar}
     {spaces_after_argument:\\n}
   *normal_command@clear C1
   |misc_args:A{anothervar}
@@ -234,7 +234,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{spaces_after_argument:\\n}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:anothervar}
+    {raw:anothervar}
     {spaces_after_argument:\\n}
 ';
 

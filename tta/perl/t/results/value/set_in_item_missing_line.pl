@@ -27,7 +27,7 @@ $result_tree_text{'set_in_item_missing_line'} = '*document_root C1
        |misc_args:A{n|}
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:n}
+         {raw:n}
          {spaces_after_argument:\\n}
    *table_entry C1
     *table_term C1
@@ -59,10 +59,10 @@ $result_tree_text{'set_in_item_missing_line'} = '*document_root C1
        |misc_args:A{cn|}
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:cn}
+         {raw:cn}
          *normal_command@c C1
           *line_arg C2
-           {rawline_text:}
+           {raw:}
            {spaces_after_argument:\\n}
    *table_entry C1
     *table_term C1

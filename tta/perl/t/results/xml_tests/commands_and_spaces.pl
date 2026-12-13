@@ -15,7 +15,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    |misc_args:A{foo|some @value}
     *line_arg C3
      {spaces_before_argument:  }
-     {rawline_text:foo   some @value}
+     {raw:foo   some @value}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *preamble C4
@@ -30,7 +30,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    |misc_args:A{ggg}
     *line_arg C3
      {spaces_before_argument:  }
-     {rawline_text:ggg}
+     {raw:ggg}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C46 l7 {a}

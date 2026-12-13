@@ -37,7 +37,7 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:needed to have Node 1 referenced}
+    {raw:needed to have Node 1 referenced}
     {spaces_after_argument:\\n}
   *paragraph C2
    *normal_command@xref C1 l6

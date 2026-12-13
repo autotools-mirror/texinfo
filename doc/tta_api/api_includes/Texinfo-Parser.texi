@@ -260,7 +260,7 @@ arguments are, for example, @code{@@set}, @code{@@unmacro}
 and @code{@@comment}.  @code{@@raisesections}, @code{@@contents} and @code{@@novalidate}
 are examples of @emph{lineraw} line commands without arguments.
 They only have one @emph{line_arg} container, which should only contain
-one @emph{rawline_text} text element.
+one @emph{raw} text element.
 
 @item regular line commands
 @anchor{Texinfo@asis{::}Parser regular line commands}
@@ -656,14 +656,9 @@ Space appearing before a paragraph beginning.
 @anchor{Texinfo@asis{::}Parser raw}
 
 Text in an environment where it should be kept as is (in @code{@@verbatim},
-@code{@@verb}, @code{@@macro} body).
-
-@item rawline_text
-@anchor{Texinfo@asis{::}Parser rawline_text}
-
-Used for the text in arguments to some special line commands whose arguments
-aren't subject to the usual macro expansion.  For example @code{@@set},
-@code{@@unmacro}, @code{@@comment}.
+@code{@@verb}, @code{@@macro} body) and in argument to some special line commands
+whose arguments aren't subject to the usual macro expansion.  For example
+@code{@@set}, @code{@@unmacro}, @code{@@comment}.
 
 @item spaces_at_end
 @anchor{Texinfo@asis{::}Parser spaces_at_end}

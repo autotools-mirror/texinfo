@@ -15,7 +15,7 @@ $result_tree_text{'indent_with_text_after_without_space'} = '*document_root C1
    |misc_args:A{myvalue|a}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:myvalue a}
+     {raw:myvalue a}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@indent l3

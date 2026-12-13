@@ -17,7 +17,7 @@ $result_tree_text{'cond_xml'} = '*document_root C5
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:test conditions}
+     {raw:test conditions}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@html C3 cond.texi:l5

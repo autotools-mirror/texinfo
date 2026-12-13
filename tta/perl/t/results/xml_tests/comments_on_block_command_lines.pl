@@ -18,7 +18,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
@@ -41,7 +41,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *normal_command@item C2 l6
    |item_number:{1}
@@ -64,7 +64,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
@@ -88,7 +88,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *normal_command@item C2 l14
    |item_number:{1}
@@ -109,7 +109,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *normal_command@item C2 l18
    |item_number:{1}
@@ -132,7 +132,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *normal_command@item C2 l22
    |item_number:{1}
@@ -155,7 +155,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:table}
+       {raw:table}
        {spaces_after_argument:\\n}
    *table_entry C1
     *table_term C1
@@ -178,7 +178,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:quot no arg}
+       {raw:quot no arg}
        {spaces_after_argument:\\n}
    *paragraph C1
     {normal_text:Quot no arg\\n}
@@ -198,7 +198,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:quot arg}
+       {raw:quot arg}
        {spaces_after_argument:\\n}
    *paragraph C1
     {normal_text:Quot arg\\n}
@@ -216,7 +216,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *paragraph C1
     {normal_text:in gr\\n}
@@ -234,7 +234,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *preformatted C1
     {normal_text:in ex\\n}
@@ -261,7 +261,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *preformatted C1
     {normal_text:in ex with arg\\n}
@@ -287,7 +287,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *preformatted C1
     {normal_text:in ex 3 args\\n}
@@ -315,7 +315,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *preformatted C1
     {normal_text:in ex 4 args\\n}
@@ -333,7 +333,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *preformatted C1
     {normal_text:in display\\n}
@@ -358,7 +358,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        *normal_command@c C1
         *line_arg C3
          {spaces_before_argument: }
-         {rawline_text:comm}
+         {raw:comm}
          {spaces_after_argument:\\n}
    *multitable_body C1
     *row C2
@@ -394,7 +394,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:c}
+       {raw:c}
        {spaces_after_argument:\\n}
    *multitable_body C1
     *row C2
@@ -431,7 +431,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *paragraph C1
     {normal_text:In f\\n}
@@ -449,7 +449,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *paragraph C1
     {normal_text:flushright\\n}
@@ -467,7 +467,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:comm}
+       {raw:comm}
        {spaces_after_argument:\\n}
    *paragraph C1
     {normal_text:raggedright\\n}

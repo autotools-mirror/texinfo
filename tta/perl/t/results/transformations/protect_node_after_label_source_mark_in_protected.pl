@@ -28,7 +28,7 @@ $result_tree_text{'protect_node_after_label_source_mark_in_protected'} = '*docum
    |misc_args:A{punct|,.}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:punct ,.}
+     {raw:punct ,.}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C5

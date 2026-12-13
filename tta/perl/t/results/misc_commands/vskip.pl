@@ -14,7 +14,7 @@ $result_tree_text{'vskip'} = '*document_root C1
   *normal_command@vskip C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:0pt plus 1filll}
+    {raw:0pt plus 1filll}
     {spaces_after_argument:\\n}
 ';
 

@@ -44,17 +44,17 @@ NodeForward: [U1]
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:* @"i::}
+       {raw:* @"i::}
        {spaces_after_argument:\\n}
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:* @~{@dotless{i}}::}
+       {raw:* @~{@dotless{i}}::}
        {spaces_after_argument:\\n}
      *normal_command@c C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:* @^i::}
+       {raw:* @^i::}
        {spaces_after_argument:\\n}
    *menu_entry C4 l8
     {menu_entry_leading_text:* }

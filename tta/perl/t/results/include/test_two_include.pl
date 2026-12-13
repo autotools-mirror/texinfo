@@ -25,38 +25,38 @@ $result_tree_text{'test_two_include'} = '*document_root C1
    |misc_args:A{UPDATED|28 March 2002}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:UPDATED 28 March 2002}
+     {raw:UPDATED 28 March 2002}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{UPDATED-MONTH|March 2002}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:UPDATED-MONTH March 2002}
+     {raw:UPDATED-MONTH March 2002}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{EDITION|4.2}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:EDITION 4.2}
+     {raw:EDITION 4.2}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{VERSION|4.2}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:VERSION 4.2}
+     {raw:VERSION 4.2}
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@set C1
   |misc_args:A{VERSION_DATE|October 2002}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:VERSION_DATE October 2002}
+    {raw:VERSION_DATE October 2002}
     {spaces_after_argument:\\n}
   *normal_command@set C1
   |misc_args:A{SHORT_VERSION|2-0}
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:SHORT_VERSION 2-0}
+    {raw:SHORT_VERSION 2-0}
     {spaces_after_argument:\\n}
   *normal_command@set C1
   |misc_args:A{RPM_VERSION|2.0.4}
@@ -64,7 +64,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
   >include<end;1>
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:RPM_VERSION 2.0.4}
+    {raw:RPM_VERSION 2.0.4}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *paragraph C2

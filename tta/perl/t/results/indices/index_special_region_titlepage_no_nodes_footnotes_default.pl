@@ -155,7 +155,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
     *normal_command@c C1
      *line_arg C3
       {spaces_before_argument: }
-      {rawline_text:note this chapter is not associated to a node}
+      {raw:note this chapter is not associated to a node}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 index_special_region.texi:l37

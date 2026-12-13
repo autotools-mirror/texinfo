@@ -20,7 +20,7 @@ $result_tree_text{'misc_raw_comments'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:comment space}
+        {raw:comment space}
         {spaces_after_argument:\\n}
     *rawpreformatted C1
      {normal_text:in html }
@@ -32,7 +32,7 @@ $result_tree_text{'misc_raw_comments'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:comment no space}
+        {raw:comment no space}
         {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@tex C2 l5
@@ -50,7 +50,7 @@ $result_tree_text{'misc_raw_comments'} = '*document_root C1
       *normal_command@c C1
        *line_arg C3
         {spaces_before_argument: }
-        {rawline_text:comment after end tex}
+        {raw:comment after end tex}
         {spaces_after_argument:\\n}
    {empty_line:\\n}
   *normal_command@verbatim C4 l8

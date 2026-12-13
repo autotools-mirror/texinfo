@@ -15,13 +15,13 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
    |misc_args:A{xval|x}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:xval x}
+     {raw:xval x}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{x|1}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:x 1}
+     {raw:x 1}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

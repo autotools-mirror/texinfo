@@ -15,7 +15,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:%**start of header}
+     {raw:%**start of header}
      {spaces_after_argument:\\n}
   *preamble C12
    *normal_command@setfilename C1 sample_utf8.texi:l3
@@ -40,7 +40,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:%**end of header}
+     {raw:%**end of header}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@copying C5 sample_utf8.texi:l8
@@ -77,7 +77,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
      *normal_command@vskip C1
       *line_arg C3
        {spaces_before_argument: }
-       {rawline_text:0pt plus 1filll}
+       {raw:0pt plus 1filll}
        {spaces_after_argument:\\n}
     *normal_command@insertcopying C1 sample_utf8.texi:l20
     |global_command_number:{1}
@@ -93,7 +93,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:Output the table of the contents at the beginning.}
+     {raw:Output the table of the contents at the beginning.}
      {spaces_after_argument:\\n}
    *normal_command@contents C1 sample_utf8.texi:l24
    |global_command_number:{1}

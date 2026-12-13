@@ -197,7 +197,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:Perl and C code give different width.}
+    {raw:Perl and C code give different width.}
     {spaces_after_argument:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l33 {HAIR SPACE| | LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
  |node_number:{9}

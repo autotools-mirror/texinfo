@@ -253,7 +253,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:Aogonek(0xa1=0241) aogonek(0xb1=0261) standalone ogonek(0xca=0312) Eogonek(0xea=0352) eogonek}
+    {raw:Aogonek(0xa1=0241) aogonek(0xb1=0261) standalone ogonek(0xca=0312) Eogonek(0xea=0352) eogonek}
     {spaces_after_argument:\\n}
   *normal_command@menu C3 chapter_char_latin2_latin2_in_refs.texi:l11
    *arguments_line C1
@@ -381,12 +381,12 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:need to finish with an encoding that can accept all the}
+    {raw:need to finish with an encoding that can accept all the}
     {spaces_after_argument:\\n}
   *normal_command@c C1
    *line_arg C3
     {spaces_before_argument: }
-    {rawline_text:codepoints used in the other encodings}
+    {raw:codepoints used in the other encodings}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   >SOURCEMARKS

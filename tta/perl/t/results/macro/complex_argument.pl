@@ -73,7 +73,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:@macrofour}
+     {raw:@macrofour}
      {spaces_after_argument:\\n}
    *normal_command@pagesizes C1 l38:@macrothree
     *line_arg C3

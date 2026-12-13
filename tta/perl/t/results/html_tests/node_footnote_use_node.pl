@@ -17,7 +17,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
    *normal_command@c C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:test footnotes with nodes only}
+     {raw:test footnotes with nodes only}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C4 node_footnote.texi:l5 {Top}

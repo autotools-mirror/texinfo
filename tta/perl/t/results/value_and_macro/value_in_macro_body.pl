@@ -15,7 +15,7 @@ $result_tree_text{'value_in_macro_body'} = '*document_root C1
    |misc_args:A{bodyarg|\\arg\\}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:bodyarg \\arg\\ }
+     {raw:bodyarg \\arg\\ }
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l3

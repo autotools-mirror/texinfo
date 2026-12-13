@@ -14,13 +14,13 @@ $result_tree_text{'begin_like_comment_on_set_line'} = '*document_root C1
    *normal_command@set C1
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:x@come with me}
+     {raw:x@come with me}
      {spaces_after_argument:\\n}
    *normal_command@set C1
    |misc_args:A{y|some thing @commentary is it}
     *line_arg C3
      {spaces_before_argument: }
-     {rawline_text:y some thing @commentary is it}
+     {raw:y some thing @commentary is it}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C3
