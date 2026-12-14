@@ -11,10 +11,10 @@
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU General Public License for more details.
-#   
+#
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
-    
+
 import os
 import sys
 import argparse
@@ -61,12 +61,7 @@ def set_attributes(document, element, txi_element):
             Texinfo.set_element_attribute_integer_list(txi_element, key, int_list);
         elif attribute_type == Texinfo.att_type_string_list:
             text_list = Texinfo.new_string_list()
-            element_cmdname = element.get("cmdname")
-            # there can be commas in set second argument
-            if element_cmdname == 'set':
-                values = value.split(',', maxsplit=1)
-            else:
-                values = value.split(',')
+            values = value.split(',')
             for text_value in values:
                 Texinfo.add_string(text_list, unprotect_text(text_value))
             Texinfo.set_element_attribute_string_list(txi_element, key, text_list);
@@ -93,7 +88,7 @@ def set_source_info(document, element, txi_element):
         Texinfo.set_element_source_info(txi_element, source_info)
 
 def string_list_to_list(list_input):
-    return [Texinfo.string_list_string_by_index(list_input, i) \
+    return [Texinfo.string_list_string_by_index(list_input, i)
        for i in range(0, Texinfo.string_list_strings_number(list_input))]
 
 def associate_title_command_anchor(current_node_relations, current,
@@ -175,8 +170,8 @@ def start_element_set_document_info(document, txi_element, current_node,
                 if current_part and current_part.part_associated_section is None:
                     node_relations.node_preceding_part = current_part
                     current_part.part_following_node = node_relations
-    elif Texinfo.element_command_is_sectioning_heading(txi_element) \
-         or cmdname == "xrefname":
+    elif (Texinfo.element_command_is_sectioning_heading(txi_element)
+          or cmdname == "xrefname"):
         heading_relations = Texinfo.place_document_heading_in_list(document,
                                                                    txi_element)
         if current_node:
@@ -248,7 +243,7 @@ def start_element_set_document_info(document, txi_element, current_node,
         Texinfo.document_set_global_uniq_command(document, txi_element)
 
     return current_node, current_section, current_part, current_encoding
-    
+
 # for code that requires contents elements to be set
 def end_element_set_document_info(document, txi_element, current_node,
                              current_section, current_part, current_encoding):
@@ -380,9 +375,9 @@ for event, element in ET.iterparse(input_file_path, ["start", "end"]):
         else:
             txi_element = parents[-1][1]
             parents.pop()
-            end_element_set_document_info(document,
-                                         txi_element, current_node, current_section,
-                                         current_part, current_encoding)
+            end_element_set_document_info(document, txi_element,
+                                          current_node, current_section,
+                                          current_part, current_encoding)
             if len(parents) > 0:
                 parents[-1][0].remove(element)
     if event == "end":

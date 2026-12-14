@@ -1,5 +1,12 @@
 2026-12-14  Patrice Dumas  <pertusus@free.fr>
 
+	* contrib/read_dump_tree/read_texinfo_tree_xml.py (set_attributes):
+	update for change in @set tree.
+
+	Reindent.
+
+2026-12-14  Patrice Dumas  <pertusus@free.fr>
+
 	use new type for raw line, for arguments separated by spaces 
 
 	* tta/C/main/element_types.txt (line_following_arg),
