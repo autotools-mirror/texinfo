@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-14.19}
+\def\texinfoversion{2026-12-14.20}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4797,8 +4797,6 @@ $$%
   % at the beginning of a row and is incremented for each column.
   % We access the column widths in the macros \colN where N is the
   % value of \colcount.
-  % \vtop will set a single line and will also let text wrap and
-  % continue for many paragraphs if desired.
   \halign\bgroup &%
     \global\advance\colcount by 1
     \ifnum\colcount=1
@@ -4806,8 +4804,12 @@ $$%
     \fi
     \iftximultitableborders
       \vrule
+      % Increase minimum space between baseline and horizontal border above
+      \vrule width 0pt height 10.5pt
     \fi
     \strut
+    % \vtop will set a single line and will also let text wrap and
+    % continue for many paragraphs if desired.
     \vtop{%
       \lineskiplimit=0pt \lineskip=1pt % restore usual inter-line spacing
       % Find the correct column width

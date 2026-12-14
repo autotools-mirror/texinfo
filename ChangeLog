@@ -1,5 +1,11 @@
 2026-12-14  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.tex (\startmultitablealign) <\iftximultitableborders>:
+	Use a vrule as a strut to increase the space below horizontal
+	borders.
+
+2026-12-14  Gavin Smith <gavinsmith0123@gmail.com>
+
 	No extra halign row for @c or @iftex before @headitem or @item
 
 	* doc/texinfo.tex (\domultitable, \startmultitablealign):
