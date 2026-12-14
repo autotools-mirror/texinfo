@@ -4597,10 +4597,6 @@ $$%
 % Used as base for columnfractions calculation
 \newdimen\havail
 
-% Compatability option.  Use as \global\txioldcolumnfractionstrue inside
-% @tex block.
-\newif\iftxioldcolumnfractions
-
 \def\setuptable#1{%
   \multitablewidth=0pt
   \def\firstarg{#1}%
@@ -4639,9 +4635,10 @@ $$%
   \ifx\firstarg\xendsetuptable
     \lastcolumn = \colcount
     %
-    \iftxioldcolumnfractions
-      % Compatibility option.  See comment in \domultitable.
-    \else
+    \ifflagclear{txioldcolumnfractions}{%
+      % "@set txioldcolumnfractions" is a compatibility option.
+      % See comment in \startmultitablehalign.
+      %
       % Now we know the number of columns, subtract the intercolumn padding
       % from \havail.
       % \havail = \havail - (\colcount - 1) * \multitablecolspace
@@ -4662,7 +4659,7 @@ $$%
       \else
       \fi
       \havail = \dimenA
-    \fi
+    }{}%
     %
     \let\go = \relax
   \else
@@ -4683,10 +4680,15 @@ $$%
   \ifnum\countA > 0\repeat
   %
   % Add padding
-  \countA = \colcount
-  \advance\multitablewidth by \countA\multitablecolspace
-  %
+  \ifflagclear{txioldcolumnfractions}{%
+    \countA = \colcount
+    \advance\multitablewidth by \countA\multitablecolspace
+    %
+  }{%
+    \advance\multitablewidth by \multitablecolspace
+  }%
   % Add borders
+  \countA = \colcount
   \advance\countA by 1
   \dimenB=0.4pt % width of \vrule
   \advance\multitablewidth by \countA\dimenB
@@ -4815,7 +4817,7 @@ $$%
       % Find the correct column width
       \hsize=\csname col\the\colcount\endcsname
       %
-      \iftxioldcolumnfractions
+      \ifflagclear{txioldcolumnfractions}{}{%
         % Compatibility option to match old output for Texinfo files with
         % precisely chosen columnfractions.  Fractions were calculated based
         % on the total length of the line including inter-column padding, and
@@ -4824,7 +4826,7 @@ $$%
         \ifnum\colcount = 1 \else
           \advance\hsize by -1\multitablecolspace
         \fi
-      \fi
+      }%
       %
       \advance\rightskip by -1\rightskip % Zero leaving only any stretch
       %

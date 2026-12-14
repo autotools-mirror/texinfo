@@ -1,5 +1,12 @@
 2026-12-14  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.tex (\iftxioldcolumnfractions): Remove and
+	replace with use of "@set txioldcolumnfractions" flag throughout.
+	(\setmultitablewidth): Fix to work correctly in combination with
+	"@set txioldcolumnfractions".
+
+2026-12-14  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* doc/texinfo.tex (\startmultitablealign) <\iftximultitableborders>:
 	Use a vrule as a strut to increase the space below horizontal
 	borders.

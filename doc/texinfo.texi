@@ -25,6 +25,10 @@
 @set commandlookup
 @end ifhtml
 
+@tex
+\global\tximultitableborderstrue
+@end tex
+
 @microtype on
 
 @copying
