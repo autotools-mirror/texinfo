@@ -495,9 +495,8 @@ elements for @@-commands and user-defined macro call elements.
 @item definfoenclose_command
 @anchor{Texinfo@asis{::}Parser definfoenclose_command}
 
-This type is set for an @@-command that is redefined by @code{@@definfoenclose}.
-The beginning is in @code{@{'extra'@}->@{'infoenclose_begin'@}} and the end in
-@code{@{'extra'@}->@{'infoenclose_end'@}}.
+This type is set for an @@-command that is defined or redefined
+by @code{@@definfoenclose}.
 
 @item index_entry_command
 @anchor{Texinfo@asis{::}Parser index_entry_command}
@@ -779,6 +778,9 @@ with items (@code{@@table}, @code{@@multitable}, @code{@@enumerate}...).
 @item line_arg
 @anchor{Texinfo@asis{::}Parser line_arg}
 
+@item line_following_arg
+@anchor{Texinfo@asis{::}Parser line_following_arg}
+
 @item block_line_arg
 @anchor{Texinfo@asis{::}Parser block_line_arg}
 
@@ -799,7 +801,13 @@ commas (@code{@@image}, @code{@@url}, @code{@@ref}).  @emph{brace_command_contex
 line as their argument, such as @code{@@settitle}, or for @code{@@node}, @code{@@section}
 @emph{arguments_line} container.  @emph{block_line_arg} is similar but is used for
 @emph{arguments_line} container of commands that start a new block (which is to be
-ended with @code{@@end}).
+ended with @code{@@end}).  If there are several arguments separated by commas, each
+argument is in one @emph{line_arg} or @emph{block_line_arg} container.
+
+@emph{line_following_arg} is used for raw line commands that take the code
+on the rest of the line as their argument.  If there are several arguments
+separated by spaces, for @code{@@set}, each argument is in one @emph{line_following_arg}
+container.
 
 @emph{following_arg} is used for the accent @@-commands argument that did not use
 braces but instead followed the @@-command, possibly after a space, as
@@ -818,9 +826,10 @@ For example
 leads to
 
 @verbatim
- {'cmdname' => 'code',
+ {'cmdname' => 'code', 'type' => 'normal_command',
   'contents' => [{'type' => 'brace_container',
-                  'contents' => [{'text' => 'in code'}]}]}
+                  'contents' => [{'type' => 'normal_text',
+                                  'text' => 'in code'}]}]}
 @end verbatim
 
 @item bracketed_arg

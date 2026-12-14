@@ -498,9 +498,8 @@ elements for @-commands and user-defined macro call elements.
 
 =item definfoenclose_command
 
-This type is set for an @-command that is redefined by C<@definfoenclose>.
-The beginning is in C<< {'extra'}->{'infoenclose_begin'} >> and the end in
-C<< {'extra'}->{'infoenclose_end'} >>.
+This type is set for an @-command that is defined or redefined
+by C<@definfoenclose>.
 
 =item index_entry_command
 
@@ -739,6 +738,8 @@ with items (C<@table>, C<@multitable>, C<@enumerate>...).
 
 =item line_arg
 
+=item line_following_arg
+
 =item block_line_arg
 
 =item following_arg
@@ -757,7 +758,13 @@ I<line_arg> is used for commands that take the texinfo code on the rest of the
 line as their argument, such as C<@settitle>, or for C<@node>, C<@section>
 I<arguments_line> container.  I<block_line_arg> is similar but is used for
 I<arguments_line> container of commands that start a new block (which is to be
-ended with C<@end>).
+ended with C<@end>).  If there are several arguments separated by commas, each
+argument is in one I<line_arg> or I<block_line_arg> container.
+
+I<line_following_arg> is used for raw line commands that take the code
+on the rest of the line as their argument.  If there are several arguments
+separated by spaces, for C<@set>, each argument is in one I<line_following_arg>
+container.
 
 I<following_arg> is used for the accent @-commands argument that did not use
 braces but instead followed the @-command, possibly after a space, as
@@ -771,9 +778,10 @@ For example
 
 leads to
 
- {'cmdname' => 'code',
+ {'cmdname' => 'code', 'type' => 'normal_command',
   'contents' => [{'type' => 'brace_container',
-                  'contents' => [{'text' => 'in code'}]}]}
+                  'contents' => [{'type' => 'normal_text',
+                                  'text' => 'in code'}]}]}
 
 =item bracketed_arg
 
