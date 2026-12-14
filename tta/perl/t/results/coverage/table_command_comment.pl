@@ -17,7 +17,7 @@ $result_tree_text{'table_command_comment'} = '*document_root C1
      {spaces_before_argument: }
      *normal_command@code l1
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:in comment}
        {spaces_after_argument:\\n}

@@ -15,18 +15,18 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
    {empty_line:\\n}
   *preamble C5
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:test def*x in a conditional}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:set this from the command line.}
      {spaces_after_argument:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:set bar}
      {spaces_after_argument:\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

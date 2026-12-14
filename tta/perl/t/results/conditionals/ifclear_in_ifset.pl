@@ -30,7 +30,7 @@ $result_tree_text{'ifclear_in_ifset'} = '*document_root C1
    {empty_line:\\n}
   *preamble C1
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:WRONG - missing @end ifset.}
      {spaces_after_argument:\\n}

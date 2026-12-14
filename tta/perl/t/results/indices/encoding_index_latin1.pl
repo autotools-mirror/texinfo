@@ -500,7 +500,7 @@ $result_tree_text{'encoding_index_latin1'} = '*document_root C5
     {normal_text:cp}
     {spaces_after_argument:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

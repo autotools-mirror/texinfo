@@ -23,7 +23,7 @@ $result_tree_text{'bye_on_end_command_line'} = '*document_root C2
      {spaces_before_argument: }
      {normal_text:cartouche}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

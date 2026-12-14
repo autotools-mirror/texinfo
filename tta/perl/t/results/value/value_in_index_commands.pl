@@ -11,23 +11,29 @@ use Encode;
 $result_tree_text{'value_in_index_commands'} = '*document_root C3
  *before_node_section C11
   *preamble C9
-   *normal_command@set C1
-   |misc_args:A{cp|cp}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:cp cp}
+     {raw:cp}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:cp}
      {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{fn|fn}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:fn fn}
+     {raw:fn}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:fn}
      {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{syncodeindex_command|@syncodeindex}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:syncodeindex_command @syncodeindex}
+     {raw:syncodeindex_command}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:@syncodeindex}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@syncodeindex C1 l5
@@ -62,11 +68,13 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
      {normal_text:cp fn}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
-   *normal_command@set C1
-   |misc_args:A{truc|truc}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:truc truc}
+     {raw:truc}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:truc}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C3
@@ -86,18 +94,22 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
      {spaces_after_argument:\\n}
    {normal_text:after\\n}
   {empty_line:\\n}
-  *normal_command@set C1
-  |misc_args:A{trucindex_command|@trucindex}
-   *line_arg C3
+  *normal_command@set C2
+   *line_following_arg C2
     {spaces_before_argument: }
-    {raw:trucindex_command @trucindex}
+    {raw:trucindex_command}
+   *line_following_arg C3
+    {spaces_before_argument: }
+    {raw:@trucindex}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
-  *normal_command@set C1
-  |misc_args:A{codeidx|codeidx}
-   *line_arg C3
+  *normal_command@set C2
+   *line_following_arg C2
     {spaces_before_argument: }
-    {raw:codeidx codeidx}
+    {raw:codeidx}
+   *line_following_arg C3
+    {spaces_before_argument: }
+    {raw:codeidx}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@defcodeindex C1 l18
@@ -114,11 +126,13 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >value_expansion<end;5><p:7>
     {spaces_after_argument:\\n}
   {empty_line:\\n}
-  *normal_command@set C1
-  |misc_args:A{defcodeindex_entry|a @var{index entry} t@\'e @^{@dotless{i}}}
-   *line_arg C3
+  *normal_command@set C2
+   *line_following_arg C2
     {spaces_before_argument: }
-    {raw:defcodeindex_entry a @var{index entry} t@\'e @^{@dotless{i}}}
+    {raw:defcodeindex_entry}
+   *line_following_arg C3
+    {spaces_before_argument: }
+    {raw:a @var{index entry} t@\'e @^{@dotless{i}}}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l22 {Top}

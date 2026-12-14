@@ -96,12 +96,12 @@ $result_tree_text{'only_special_spaces_node_transliterate'} = '*document_root C1
     {normal_text:NO-BREAK SPACE| |}
     {spaces_after_argument:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:different transliteration in Perl and C}
     {spaces_after_argument:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:NEXT LINE (NEL)|| OGHAM SPACE MARK| |}
     {spaces_after_argument:\\n}
@@ -124,12 +124,12 @@ $result_tree_text{'only_special_spaces_node_transliterate'} = '*document_root C1
     {normal_text:EM SPACE| |}
     {spaces_after_argument:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:different transliteration in Perl and C}
     {spaces_after_argument:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:MONGOLIAN VOWEL SEPARATOR|᠎| }
     {spaces_after_argument:\\n}
@@ -152,34 +152,34 @@ $result_tree_text{'only_special_spaces_node_transliterate'} = '*document_root C1
     {normal_text:THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|}
     {spaces_after_argument:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:different transliteration in Perl and C}
     {spaces_after_argument:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:FIGURE SPACE| | MEDIUM MATHEMATICAL SPACE| |}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:Perl and C code give different width.}
     {spaces_after_argument:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:@node   }
     {spaces_after_argument:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:@chapter LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

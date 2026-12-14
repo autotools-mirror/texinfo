@@ -42,8 +42,7 @@ $result_tree_text{'alias_macro_target_removed'} = '*document_root C1
    >macro_expansion<end;1><p:6>
   {empty_line:\\n}
   *normal_command@unmacro C1
-  |misc_args:A{mystrong}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:mystrong}
     {spaces_after_argument:\\n}

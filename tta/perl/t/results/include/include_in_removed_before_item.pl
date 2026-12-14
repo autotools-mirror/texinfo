@@ -28,14 +28,14 @@ $result_tree_text{'include_in_removed_before_item'} = '*document_root C1
         >{spaces_before_argument: }
         >{normal_text:only_comment.texi}
         >{spaces_after_argument:\\n}
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:source mark holder comment}
        {spaces_after_argument:\\n}
      *normal_command@c C1
      >SOURCEMARKS
      >include<end;1>
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:in here}
        {spaces_after_argument:\\n}

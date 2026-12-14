@@ -12,7 +12,7 @@ $result_tree_text{'loweredheading'} = '*document_root C3
  *before_node_section C1
   *preamble C1
    *normal_command@lowersections C1
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
  *normal_command@section C2 l2 {Foo}
  |level_modifier:{-1}
@@ -34,7 +34,7 @@ $result_tree_text{'loweredheading'} = '*document_root C3
     {normal_text:Bar}
     {spaces_after_argument:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

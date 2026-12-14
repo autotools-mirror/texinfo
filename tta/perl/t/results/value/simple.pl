@@ -11,13 +11,16 @@ use Encode;
 $result_tree_text{'simple'} = '*document_root C1
  *before_node_section C2
   *preamble C2
-   *normal_command@set C1
-   |misc_args:A{a-_5b|the value @b{b}}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:a-_5b the value @b{b} }
+     {raw:a-_5b}
+    *line_following_arg C4
+     {spaces_before_argument: }
+     {raw:the value @b{b}}
+     {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment}
        {spaces_after_argument:\\n}

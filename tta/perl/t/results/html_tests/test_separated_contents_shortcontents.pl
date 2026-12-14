@@ -13,7 +13,7 @@ $result_tree_text{'test_separated_contents_shortcontents'} = '*document_root C7
   *preamble C2
    *normal_command@contents C1 l1
    |global_command_number:{1}
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
@@ -71,7 +71,7 @@ $result_tree_text{'test_separated_contents_shortcontents'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@shortcontents C1 l12
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
 ';
 

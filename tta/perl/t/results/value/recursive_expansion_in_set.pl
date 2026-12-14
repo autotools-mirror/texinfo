@@ -11,11 +11,13 @@ use Encode;
 $result_tree_text{'recursive_expansion_in_set'} = '*document_root C1
  *before_node_section C1
   *preamble C2
-   *normal_command@set C1
-   |misc_args:A{V|@value{V}}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:V @value{V}}
+     {raw:V}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:@value{V}}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

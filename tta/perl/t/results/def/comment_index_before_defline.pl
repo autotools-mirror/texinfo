@@ -17,7 +17,7 @@ $result_tree_text{'comment_index_before_defline'} = '*document_root C1
      {spaces_before_argument:\\n}
    *before_defline C4
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:a comment}
       {spaces_after_argument:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'comment_index_before_defline'} = '*document_root C1
       {normal_text:entry}
       {spaces_after_argument:\\n}
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:another}
       {spaces_after_argument:\\n}

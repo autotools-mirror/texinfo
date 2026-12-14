@@ -39,14 +39,14 @@ $result_tree_text{'settitle_and_headings'} = '*document_root C2
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@page C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:More text\\n}
   {empty_line:\\n}
   *normal_command@page C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C1

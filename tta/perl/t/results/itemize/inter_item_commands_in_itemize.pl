@@ -54,7 +54,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
      {spaces_after_argument:\\n}
    *before_item C2
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment in itemize}
       {spaces_after_argument:\\n}
@@ -123,7 +123,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
      {spaces_before_argument:\\n}
    *before_item C2
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment in itemize}
       {spaces_after_argument:\\n}

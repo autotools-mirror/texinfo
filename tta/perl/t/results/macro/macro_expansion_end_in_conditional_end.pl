@@ -26,11 +26,13 @@ $result_tree_text{'macro_expansion_end_in_conditional_end'} = '*document_root C1
       {normal_text:macro}
       {spaces_after_argument:\\n}
    {empty_line:\\n}
-   *normal_command@set C1
-   |misc_args:A{flag|1}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:flag 1}
+     {raw:flag}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:1}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

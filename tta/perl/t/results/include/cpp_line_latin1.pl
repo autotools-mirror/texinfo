@@ -56,7 +56,7 @@ $result_tree_text{'cpp_line_latin1'} = '*document_root C5
    {normal_text:aaa\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

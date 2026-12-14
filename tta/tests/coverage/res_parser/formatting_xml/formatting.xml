@@ -19,8 +19,7 @@
 <defindex value="truc" line=" truc"></defindex>
 <defcodeindex value="codeidx" line=" codeidx"></defcodeindex>
 
-<set name="VERSION"> VERSION G vers</set>
-
+<set> VERSION</set>
 <macro name="mymacro" line=" mymacro" endspaces=" ">
 
 &lt;
@@ -5986,7 +5985,7 @@ Various deff lines
 
 </pre></example>
 
-<clear name="validinexample"> validinexample</clear>
+<clear> validinexample</clear>
 
 <para><xref label="node-with-xrefname"><xrefnodename>node with xrefname</xrefnodename></xref>.
 <xref label="node-with-xrefname"><xrefnodename>node with xrefname</xrefnodename><xrefinfoname> sec for node with xrefname</xrefinfoname></xref>.

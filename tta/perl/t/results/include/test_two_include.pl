@@ -21,50 +21,64 @@ $result_tree_text{'test_two_include'} = '*document_root C1
       >{spaces_before_argument: }
       >{normal_text:version.texi}
       >{spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{UPDATED|28 March 2002}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:UPDATED 28 March 2002}
+     {raw:UPDATED}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:28 March 2002}
      {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{UPDATED-MONTH|March 2002}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:UPDATED-MONTH March 2002}
+     {raw:UPDATED-MONTH}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:March 2002}
      {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{EDITION|4.2}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:EDITION 4.2}
+     {raw:EDITION}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:4.2}
      {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{VERSION|4.2}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:VERSION 4.2}
+     {raw:VERSION}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:4.2}
      {spaces_after_argument:\\n}
   {empty_line:\\n}
-  *normal_command@set C1
-  |misc_args:A{VERSION_DATE|October 2002}
-   *line_arg C3
+  *normal_command@set C2
+   *line_following_arg C2
     {spaces_before_argument: }
-    {raw:VERSION_DATE October 2002}
-    {spaces_after_argument:\\n}
-  *normal_command@set C1
-  |misc_args:A{SHORT_VERSION|2-0}
-   *line_arg C3
+    {raw:VERSION_DATE}
+   *line_following_arg C3
     {spaces_before_argument: }
-    {raw:SHORT_VERSION 2-0}
+    {raw:October 2002}
     {spaces_after_argument:\\n}
-  *normal_command@set C1
-  |misc_args:A{RPM_VERSION|2.0.4}
+  *normal_command@set C2
+   *line_following_arg C2
+    {spaces_before_argument: }
+    {raw:SHORT_VERSION}
+   *line_following_arg C3
+    {spaces_before_argument: }
+    {raw:2-0}
+    {spaces_after_argument:\\n}
+  *normal_command@set C2
   >SOURCEMARKS
   >include<end;1>
-   *line_arg C3
+   *line_following_arg C2
     {spaces_before_argument: }
-    {raw:RPM_VERSION 2.0.4}
+    {raw:RPM_VERSION}
+   *line_following_arg C3
+    {spaces_before_argument: }
+    {raw:2.0.4}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *paragraph C2

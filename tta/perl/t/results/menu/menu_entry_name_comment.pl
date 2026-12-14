@@ -31,7 +31,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
     *menu_entry_description C1
      *preformatted C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:c}
         {spaces_after_argument:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
     *menu_entry_description C1
      *preformatted C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:c}
         {spaces_after_argument:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
     *menu_entry_description C1
      *preformatted C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:c}
         {spaces_after_argument:\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
     *menu_entry_description C1
      *preformatted C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:c}
         {spaces_after_argument:\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
      *preformatted C2
       {normal_text:d}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:c}
         {spaces_after_argument:\\n}

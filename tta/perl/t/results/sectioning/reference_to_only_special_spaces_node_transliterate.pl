@@ -98,7 +98,7 @@ $result_tree_text{'reference_to_only_special_spaces_node_transliterate'} = '*doc
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

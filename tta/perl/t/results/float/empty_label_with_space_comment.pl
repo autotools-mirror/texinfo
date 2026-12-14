@@ -21,7 +21,7 @@ $result_tree_text{'empty_label_with_space_comment'} = '*document_root C1
     *block_line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment}
        {spaces_after_argument:\\n}

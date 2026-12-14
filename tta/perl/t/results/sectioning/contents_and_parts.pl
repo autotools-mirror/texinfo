@@ -145,11 +145,11 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@contents C1 l23
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   *normal_command@shortcontents C1 l24
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
 ';
 

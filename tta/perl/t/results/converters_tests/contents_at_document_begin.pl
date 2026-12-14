@@ -16,7 +16,7 @@ $result_tree_text{'contents_at_document_begin'} = '*document_root C6
   *preamble C2
    *normal_command@contents C1 contents_at_document_begin.texi:l3
    |global_command_number:{1}
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 contents_at_document_begin.texi:l5 {Top}
@@ -82,7 +82,7 @@ $result_tree_text{'contents_at_document_begin'} = '*document_root C6
    {normal_text:The chapter\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

@@ -635,7 +635,7 @@ $result_tree_text{'test_index'} = '*document_root C13
   {spaces_after_close_brace:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

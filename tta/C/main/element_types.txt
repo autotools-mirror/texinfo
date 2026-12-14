@@ -74,12 +74,13 @@ arguments_line                       container
 brace_command_context                container
 # @-commands containers for one argument content
 brace_container                      container
-# with separate leading spaces in info, and trailing (if not in inline)
+# with leading spaces, and trailing (if not in inline)
 brace_arg                            container
-# with comment_at_end
 block_line_arg                       container
 line_arg                             container
 following_arg                        container
+# line arguments not separated by commas (@set)
+line_following_arg                   container
 # similar to def_line_arg, but for user-defined linemacro calls.  Also
 # similar to line_arg, but not delimited by commas.
 linemacro_arg                              container

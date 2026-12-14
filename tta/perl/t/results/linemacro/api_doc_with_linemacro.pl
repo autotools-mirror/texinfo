@@ -49,14 +49,12 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@set C1
-   |misc_args:A{txidefnamenospace|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:txidefnamenospace}
      {spaces_after_argument:\\n}
    *normal_command@clear C1
-   |misc_args:A{txicodevaristt}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:txicodevaristt}
      {spaces_after_argument:\\n}

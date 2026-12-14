@@ -18,7 +18,7 @@ $result_tree_text{'comment_on_quotation_line'} = '*document_root C1
      {normal_text:truc}
      *normal_command@ 
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:quotation }
        {spaces_after_argument:\\n}

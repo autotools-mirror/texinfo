@@ -36,8 +36,7 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@set C1
-  |misc_args:A{aaa|}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:aaa}
     {spaces_after_argument:\\n}
@@ -136,7 +135,7 @@ $result_converted{'xml'}->{'inlineifsetifclearspaces'} = '<para><inlineifclear><
 <para><inlineifset><inlineifsetformat>
 </inlineifsetformat><inlineifsetcontent> aaa </inlineifsetcontent></inlineifset>.
 </para>
-<set name="aaa"> aaa</set>
+<set> aaa</set>
 
 <para><inlineifclear><inlineifclearformat> </inlineifclearformat><inlineifclearcontent> aaa </inlineifclearcontent></inlineifclear>.
 </para>

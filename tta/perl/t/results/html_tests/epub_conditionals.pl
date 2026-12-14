@@ -60,7 +60,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
       {spaces_after_argument:\\n}
    {empty_line:\\n}
   *normal_command@maketitle C1 l11
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {Top}

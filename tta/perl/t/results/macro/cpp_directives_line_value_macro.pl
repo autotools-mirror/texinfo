@@ -77,11 +77,13 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
       >{macro_call_arg_text:900}
    >macro_expansion<end;3><p:17>
   {empty_line:\\n}
-  *normal_command@set C1
-  |misc_args:A{hash|#}
-   *line_arg C3
+  *normal_command@set C2
+   *line_following_arg C2
     {spaces_before_argument: }
-    {raw:hash #}
+    {raw:hash}
+   *line_following_arg C3
+    {spaces_before_argument: }
+    {raw:#}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *paragraph C1

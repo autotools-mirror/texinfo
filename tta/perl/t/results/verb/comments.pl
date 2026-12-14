@@ -19,7 +19,7 @@ $result_tree_text{'comments'} = '*document_root C1
      {raw:in a verb }
      {verb_delimiter:a}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:comment}
      {spaces_after_argument:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'comments'} = '*document_root C1
      {verb_delimiter:,}
    {normal_text: }
    *normal_command@c C1
-    *line_arg C2
+    *line_following_arg C2
      {spaces_before_argument: }
      {raw:other comment}
 ';

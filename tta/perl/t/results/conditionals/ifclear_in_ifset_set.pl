@@ -14,8 +14,7 @@ $result_tree_text{'ifclear_in_ifset_set'} = '*document_root C1
    {empty_line:\\n}
   *preamble C4
    *normal_command@set C1
-   |misc_args:A{a|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:a}
      {spaces_after_argument:\\n}
@@ -36,7 +35,7 @@ $result_tree_text{'ifclear_in_ifset_set'} = '*document_root C1
        >{normal_text:ok}
        >{spaces_after_argument: }
        >*normal_command@c C1
-        >*line_arg C3
+        >*line_following_arg C3
          >{spaces_before_argument: }
          >{raw:- ok, ignored}
          >{spaces_after_argument:\\n}
@@ -47,7 +46,7 @@ $result_tree_text{'ifclear_in_ifset_set'} = '*document_root C1
      {normal_text:junky   - ok, ignored}
      {spaces_after_argument:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:WRONG - missing @end ifset.}
      {spaces_after_argument:\\n}

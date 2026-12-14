@@ -604,7 +604,7 @@ $result_tree_text{'index_split'} = '*document_root C21
    {normal_text:Second chapter\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

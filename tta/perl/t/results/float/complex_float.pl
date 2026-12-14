@@ -105,7 +105,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
        >{spaces_before_argument: }
        >{normal_text:ifset}
        >{spaces_after_argument:\\n}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:makeinfo --docbook segfaults}
      {spaces_after_argument:\\n}

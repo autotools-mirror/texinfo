@@ -132,7 +132,7 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
     {empty_line:\\n}
     *normal_command@insertcopying C1 index_special_region_no_insertcopying.texi:l33
     |global_command_number:{1}
-     *line_arg C1
+     *line_following_arg C1
       {spaces_before_argument:\\n}
     *normal_command@end C1 index_special_region_no_insertcopying.texi:l34
     |text_arg:{titlepage}
@@ -168,13 +168,13 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
     {normal_text:Chapter}
     {spaces_after_argument:  }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:note this chapter is not associated to a node}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:@insertcopying}
     {spaces_after_argument:\\n}
@@ -348,17 +348,17 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
    {normal_text: for reference on the titlepage.\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:@insertcopying}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 index_special_region_no_insertcopying.texi:l79
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

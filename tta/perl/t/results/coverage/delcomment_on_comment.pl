@@ -17,7 +17,7 @@ $result_tree_text{'delcomment_on_comment'} = '*document_root C2
   *paragraph C2
    {normal_text:some text }
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:a comment with del next line}
      >SOURCEMARKS
@@ -25,7 +25,7 @@ $result_tree_text{'delcomment_on_comment'} = '*document_root C2
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

@@ -15,7 +15,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    {empty_line:\\n}
   *preamble C3
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:test nodes before Top node}
      {spaces_after_argument:\\n}
@@ -421,7 +421,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

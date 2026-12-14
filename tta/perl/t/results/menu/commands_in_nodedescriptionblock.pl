@@ -199,7 +199,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:node1 again to test two nodescription expansions}
     {spaces_after_argument:\\n}

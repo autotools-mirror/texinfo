@@ -276,7 +276,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

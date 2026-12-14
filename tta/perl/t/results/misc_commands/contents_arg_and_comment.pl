@@ -13,11 +13,11 @@ $result_tree_text{'contents_arg_and_comment'} = '*document_root C1
   *preamble C1
    *normal_command@contents C1 l1
    |global_command_number:{1}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:aa }
      *normal_command@comment C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:v}
        {spaces_after_argument:\\n}

@@ -88,7 +88,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:no warning for @ref in @w}
     {spaces_after_argument:\\n}

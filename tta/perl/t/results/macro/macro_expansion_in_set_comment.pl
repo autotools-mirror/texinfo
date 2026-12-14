@@ -29,13 +29,16 @@ $result_tree_text{'macro_expansion_in_set_comment'} = '*document_root C1
     >*macro_call@mymac C1
      >*brace_arg C1
       >{macro_call_arg_text:v}
-   *normal_command@set C1
-   |misc_args:A{flag|v}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:flag v }
+     {raw:flag}
+    *line_following_arg C4
+     {spaces_before_argument: }
+     {raw:v}
+     {spaces_after_argument: }
      *normal_command@comment C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:in   here}
        >SOURCEMARKS

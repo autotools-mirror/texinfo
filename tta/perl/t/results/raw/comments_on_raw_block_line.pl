@@ -15,7 +15,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
     *arguments_line C1
      *block_line_arg C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:Hcomment}
         {spaces_after_argument:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
       {spaces_before_argument: }
       {normal_text:html}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:Hafter end}
         {spaces_after_argument:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
     *arguments_line C1
      *block_line_arg C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:Tcomment}
         {spaces_after_argument:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
       {spaces_before_argument: }
       {normal_text:tex}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:Tafter end}
         {spaces_after_argument:\\n}

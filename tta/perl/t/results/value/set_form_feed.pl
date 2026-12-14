@@ -11,24 +11,24 @@ use Encode;
 $result_tree_text{'set_form_feed'} = '*document_root C1
  *before_node_section C2
   *preamble C4
-   *normal_command@set C1
-   |misc_args:A{gg|a\\a\\f\\\\}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:gg \\f a\\a\\f\\\\}
+     {raw:gg}
+    *line_following_arg C3
+     {spaces_before_argument: \\f }
+     {raw:a\\a\\f\\\\}
      {spaces_after_argument:\\n}
    *normal_command@set C1
-   |misc_args:A{hh|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
-     {raw:hh\\f}
-     {spaces_after_argument:\\n}
+     {raw:hh}
+     {spaces_after_argument:\\f\\n}
    *normal_command@set C1
-   |misc_args:A{ll|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
-     {raw:ll \\f}
-     {spaces_after_argument:\\n}
+     {raw:ll}
+     {spaces_after_argument: \\f\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l5
@@ -77,9 +77,8 @@ $result_sectioning_root{'set_form_feed'} = '';
 $result_headings_list{'set_form_feed'} = '';
 
 
-$result_converted{'xml'}->{'set_form_feed'} = '<set name="gg"> gg &formfeed; a\\a\\f\\\\</set>
-<set name="hh"> hh&formfeed;</set>
-<set name="ll"> ll &formfeed;</set>
+$result_converted{'xml'}->{'set_form_feed'} = '<set> gg</set><set> hh&formfeed;</set>
+<set> ll &formfeed;</set>
 
 <para><code>a\\a\\f\\\\. . </code>.
 </para>';

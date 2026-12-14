@@ -264,7 +264,7 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

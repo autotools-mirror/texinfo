@@ -29,7 +29,7 @@ $result_tree_text{'split_for_format_not_split'} = '*document_root C3
    {normal_text: <>.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

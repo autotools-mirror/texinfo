@@ -12,7 +12,7 @@ $result_tree_text{'lone_bye'} = '*document_root C2
  *before_node_section C1
   *preamble
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

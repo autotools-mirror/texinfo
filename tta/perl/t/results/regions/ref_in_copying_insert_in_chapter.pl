@@ -66,7 +66,7 @@ $result_tree_text{'ref_in_copying_insert_in_chapter'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@insertcopying C1 l11
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l13

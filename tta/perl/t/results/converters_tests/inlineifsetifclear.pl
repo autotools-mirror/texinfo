@@ -30,8 +30,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@set C1
-  |misc_args:A{aaa|}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:aaa}
     {spaces_after_argument:\\n}
@@ -114,7 +113,7 @@ $result_converted{'xml'}->{'inlineifsetifclear'} = '<para><inlineifclear><inline
 </para>
 <para><inlineifset><inlineifsetformat>aaa</inlineifsetformat><inlineifsetcontent> ifset first </inlineifsetcontent></inlineifset>.
 </para>
-<set name="aaa"> aaa</set>
+<set> aaa</set>
 
 <para><inlineifclear><inlineifclearformat>aaa</inlineifclearformat><inlineifclearcontent> ifclear second </inlineifclearcontent></inlineifclear>.
 </para>

@@ -127,7 +127,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    {normal_text:The section with contents\\n}
   *normal_command@contents C1 contents_in_middle_section.texi:l25
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 contents_in_middle_section.texi:l27 {section1}
@@ -152,7 +152,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    {normal_text:Section 1.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

@@ -50,7 +50,7 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
   {empty_line:\\n}
   *normal_command@contents C1 l7
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {in main}
@@ -72,7 +72,6 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@set C1
-  |misc_args:A{do-top|}
   >SOURCEMARKS
   >include<start;1>
    >*normal_command@include C1 l13
@@ -81,14 +80,14 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
      >{spaces_before_argument: }
      >{normal_text:section_file.texi}
      >{spaces_after_argument:\\n}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:do-top}
     {spaces_after_argument:\\n}
   *paragraph C2
    {normal_text:\\input texinfo }
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:-*-texinfo-*-}
      {spaces_after_argument:\\n}

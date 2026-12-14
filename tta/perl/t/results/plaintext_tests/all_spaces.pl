@@ -105,7 +105,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
    {normal_text:HAIR SPACE: | |\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:Perl and C code give different width.}
     {spaces_after_argument:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
    {normal_text:LINE SEPARATOR: | |\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:Perl and C code give different width.}
     {spaces_after_argument:\\n}

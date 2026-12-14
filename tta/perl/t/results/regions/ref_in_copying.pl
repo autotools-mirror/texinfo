@@ -48,7 +48,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@insertcopying C1 l8
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l10

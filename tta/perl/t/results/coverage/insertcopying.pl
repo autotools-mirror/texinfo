@@ -42,7 +42,7 @@ $result_tree_text{'insertcopying'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@insertcopying C1 l11
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
 ';
 

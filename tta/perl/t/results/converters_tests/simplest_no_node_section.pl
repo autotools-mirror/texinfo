@@ -27,7 +27,7 @@ $result_tree_text{'simplest_no_node_section'} = '*document_root C2
    {normal_text: <>.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

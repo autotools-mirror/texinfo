@@ -1,3 +1,42 @@
+2026-12-14  Patrice Dumas  <pertusus@free.fr>
+
+	use new type for raw line, for arguments separated by spaces 
+
+	* tta/C/main/element_types.txt (line_following_arg),
+	tta/C/parsetexi/handle_commands.c (add_comment_at_end)
+	(handle_line_command), tta/perl/Texinfo/ParserNonXS.pm
+	(_add_comment_at_end, _handle_line_command): use new
+	line_following_arg container for raw line commands.
+
+	* tta/C/parsetexi/handle_commands.c (parse_rawline_command)
+	(handle_line_command), tta/perl/Texinfo/ParserNonXS.pm
+	(_handle_line_command, _parse_rawline_command): call
+	parse_rawline_command after gathering comment at end of line, leading
+	and trailing spaces.  Call isolate_leading_trailing for @set, @clear
+	and @unmacro.  Simplify parse_rawline_command accordingly.  Add a
+	second argument in line_following_arg container for the second
+	argument of @set in parse_rawline_command.
+
+	* tta/C/parsetexi/handle_commands.c (handle_line_command): do not set
+	extra misc_args for raw line commands.
+
+	* tta/C/main/utils.c (element_value_equivalent),
+	tta/perl/Texinfo/Common.pm (element_value_equivalent),
+	tta/perl/t/init/t2h_singular.init (singular_collect_values): update
+	for change in @set command tree.
+
+	* tta/C/main/convert_to_texinfo.c (convert_args),
+	tta/perl/Texinfo/Convert/Texinfo.pm (_convert_args): handle
+	line_following_arg.
+
+	* tta/C/main/node_name_normalization.c
+	(convert_to_normalized_internal),
+	tta/perl/Texinfo/Convert/NodeNameNormalization.pm (_convert),
+	tta/perl/Texinfo/Convert/TextContent.pm (_convert, %ignored_types):
+	use @-command line flag to determine that an @-command is a line
+	command.  Put 'index_entry_command' in ignored types in
+	TextContent.pm.
+
 2026-12-13  Patrice Dumas  <pertusus@free.fr>
 
 	merge rawline_text text type in raw

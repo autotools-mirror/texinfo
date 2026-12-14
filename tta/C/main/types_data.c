@@ -37,6 +37,7 @@ const TYPE_DATA type_data[] = {
 {"block_line_arg", TF_container, CM_NONE},
 {"line_arg", TF_container, CM_NONE},
 {"following_arg", TF_container, CM_NONE},
+{"line_following_arg", TF_container, CM_NONE},
 {"linemacro_arg", TF_container, CM_NONE},
 {"menu_entry", TF_container, CM_NONE},
 {"menu_entry_leading_text", TF_text, CM_NONE},

@@ -32,7 +32,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@contents C1 section_in_unnumbered_text.texi:l5
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C1

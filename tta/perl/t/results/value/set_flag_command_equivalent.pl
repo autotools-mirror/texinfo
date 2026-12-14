@@ -13,8 +13,7 @@ $result_tree_text{'set_flag_command_equivalent'} = '*document_root C1
   *preamble C2
    *normal_command@set C1 l1
    |global_command_number:{1}
-   |misc_args:A{txicodequoteundirected|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:txicodequoteundirected}
      {spaces_after_argument:\\n}
@@ -30,8 +29,7 @@ $result_tree_text{'set_flag_command_equivalent'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@clear C1 l5
   |global_command_number:{2}
-  |misc_args:A{txicodequoteundirected}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:txicodequoteundirected}
     {spaces_after_argument:\\n}

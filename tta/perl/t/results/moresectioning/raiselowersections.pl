@@ -116,14 +116,13 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@set C1
-  |misc_args:A{do-top|}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:do-top}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@lowersections C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
@@ -144,7 +143,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
   *paragraph C2
    {normal_text:\\input texinfo }
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:-*-texinfo-*-}
      {spaces_after_argument:\\n}
@@ -315,12 +314,11 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
      >{normal_text:ifclear}
      >{spaces_after_argument:\\n}
   *normal_command@raisesections C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@clear C1
-  |misc_args:A{do-top}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:do-top}
     {spaces_after_argument:\\n}
@@ -348,10 +346,10 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
   {empty_line:\\n}
   *normal_command@contents C1 l35
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

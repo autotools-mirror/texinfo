@@ -57,7 +57,7 @@ $result_tree_text{'macro_in_menu_comment_like_entry'} = '*document_root C1
        >macro_expansion<end;3><p:1>
      {normal_text:: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:c}
        {spaces_after_argument:\\n}

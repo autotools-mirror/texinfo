@@ -57,7 +57,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
      {spaces_after_argument:\\n}
    *before_item C2
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment in itemize}
       {spaces_after_argument:\\n}
@@ -126,7 +126,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
      {spaces_before_argument:\\n}
    *before_item C2
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment in itemize}
       {spaces_after_argument:\\n}
@@ -158,7 +158,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
    *before_item C2
     {empty_line:\\n}
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment before first item in enumerate}
       {spaces_after_argument:\\n}
@@ -289,7 +289,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
       {normal_text:first idx}
       {spaces_after_argument:\\n}
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
       {spaces_after_argument:\\n}
@@ -385,7 +385,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
         {normal_text:in example itemize before comment}
         {spaces_after_argument:\\n}
       *normal_command@comment C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:in comment}
         {spaces_after_argument:\\n}
@@ -410,7 +410,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
         {normal_text:before comment}
         {spaces_after_argument:\\n}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment after index entry}
         {spaces_after_argument:\\n}
@@ -443,7 +443,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
         {spaces_after_argument:\\n}
       {normal_text:Some content\\n}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:in c}
         {spaces_after_argument:\\n}
@@ -490,7 +490,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
    *table_entry C2
     *table_term C2
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment in table}
        {spaces_after_argument:\\n}
@@ -528,7 +528,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
        {spaces_after_argument:\\n}
      *inter_item C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment between item and itemx}
         {spaces_after_argument:\\n}
@@ -573,12 +573,12 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
         {normal_text:index entry between item and itemx}
         {spaces_after_argument:\\n}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:and a comment}
         {spaces_after_argument:\\n}
       *normal_command@comment C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:and another comment}
         {spaces_after_argument:\\n}
@@ -604,7 +604,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
      *inter_item C3
       {empty_line:\\n}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment between lines}
         {spaces_after_argument:\\n}
@@ -619,7 +619,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
     *table_definition C2
      {empty_line:\\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment at end}
        {spaces_after_argument:\\n}
@@ -646,7 +646,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
        {normal_text:cindex in table}
        {spaces_after_argument: \\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment in table}
        {spaces_after_argument:\\n}
@@ -711,7 +711,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
        {normal_text:samp cindex in table}
        {spaces_after_argument: \\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:samp comment in table}
        {spaces_after_argument:\\n}
@@ -864,7 +864,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
        {normal_text:cindex first}
        {spaces_after_argument:\\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:commant}
        {spaces_after_argument:\\n}
@@ -938,7 +938,7 @@ $result_tree_text{'indices_in_begin_tables_lists'} = '*document_root C8
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

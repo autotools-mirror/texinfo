@@ -71,7 +71,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
      {verb_delimiter:%}
    {normal_text:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:@macrofour}
      {spaces_after_argument:\\n}

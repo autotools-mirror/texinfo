@@ -188,7 +188,9 @@ sub _convert_args($) {
   my $result = '';
   my $arg_nr = 0;
   foreach my $arg (@{$element->{'contents'}}) {
-    $result .= ',' if ($arg_nr);
+    if ($arg_nr and $arg->{'type'} ne 'line_following_arg') {
+      $result .= ',';
+    }
     $arg_nr++;
     $result .= _convert_to_texinfo($arg);
   }

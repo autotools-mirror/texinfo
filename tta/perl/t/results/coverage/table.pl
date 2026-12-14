@@ -48,13 +48,13 @@ $result_tree_text{'table'} = '*document_root C1
      {spaces_before_argument: }
      *normal_command@samp l9
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:samp}
        {spaces_after_argument:\\n}
    *before_item C3
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:after vtable}
       {spaces_after_argument:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'table'} = '*document_root C1
        {spaces_after_argument:\\n}
      *inter_item C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:after item}
         {spaces_after_argument:\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'table'} = '*document_root C1
        {normal_text:itemx vtable}
        {spaces_after_argument: }
        *normal_command@comment C1
-        *line_arg C3
+        *line_following_arg C3
          {spaces_before_argument: }
          {raw:comment in itemx line}
          {spaces_after_argument:\\n}

@@ -276,7 +276,7 @@ $result_tree_text{'char_utf8_latin1_in_refs'} = '*document_root C14
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

@@ -22,13 +22,15 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
      *normal_command@item C1 l2
       *line_arg C2
        {spaces_before_argument: }
-       *normal_command@set C1
-       |misc_args:A{ca|b}
-        *line_arg C3
+       *normal_command@set C2
+        *line_following_arg C2
          {spaces_before_argument: }
-         {raw:ca b}
+         {raw:ca}
+        *line_following_arg C3
+         {spaces_before_argument: }
+         {raw:b}
          *normal_command@c C1
-          *line_arg C2
+          *line_following_arg C2
            {raw:}
            {spaces_after_argument:\\n}
     *table_definition C1
@@ -42,12 +44,11 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        {spaces_before_argument: }
        {normal_text:cjj }
        *normal_command@set C1
-       |misc_args:A{cj|}
-        *line_arg C3
+        *line_following_arg C3
          {spaces_before_argument: }
          {raw:cj}
          *normal_command@c C1
-          *line_arg C2
+          *line_following_arg C2
            {raw:}
            {spaces_after_argument:\\n}
     *table_definition C1
@@ -60,12 +61,11 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        {spaces_before_argument: }
        {normal_text:cvvv }
        *normal_command@set C1
-       |misc_args:A{cg|}
-        *line_arg C3
+        *line_following_arg C3
          {spaces_before_argument: }
          {raw:cg}
          *normal_command@c C1
-          *line_arg C2
+          *line_following_arg C2
            {raw:}
            {spaces_after_argument:\\n}
    *normal_command@end C1 l8
@@ -86,11 +86,13 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
      *normal_command@item C1 l11
       *line_arg C2
        {spaces_before_argument: }
-       *normal_command@set C1
-       |misc_args:A{a|b}
-        *line_arg C3
+       *normal_command@set C2
+        *line_following_arg C2
          {spaces_before_argument: }
-         {raw:a b}
+         {raw:a}
+        *line_following_arg C3
+         {spaces_before_argument: }
+         {raw:b}
          {spaces_after_argument:\\n}
     *table_definition C1
      *paragraph C2
@@ -103,8 +105,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        {spaces_before_argument: }
        {normal_text:jj }
        *normal_command@set C1
-       |misc_args:A{j|}
-        *line_arg C3
+        *line_following_arg C3
          {spaces_before_argument: }
          {raw:j}
          {spaces_after_argument:\\n}
@@ -118,8 +119,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        {spaces_before_argument: }
        {normal_text:vvv }
        *normal_command@set C1
-       |misc_args:A{g|}
-        *line_arg C3
+        *line_following_arg C3
          {spaces_before_argument: }
          {raw:g}
          {spaces_after_argument:\\n}

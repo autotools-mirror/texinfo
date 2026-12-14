@@ -18,7 +18,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
      {normal_text:comments_on_misc_command_line.info}
      {spaces_after_argument:  }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:setfilename (text)}
        {spaces_after_argument:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
      {normal_text:phoo,;,:}
      {spaces_after_argument:  }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:definfoenclose (number)}
        {spaces_after_argument:\\n}
@@ -41,24 +41,24 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
      {normal_text:none}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:c (number)}
        {spaces_after_argument:\\n}
    *normal_command@raisesections C1
-    *line_arg C2
+    *line_following_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:raisesections (skipline)}
        {spaces_after_argument:\\n}
   *normal_command@insertcopying C1 l5
   |global_command_number:{1}
-   *line_arg C2
+   *line_following_arg C2
     {spaces_before_argument:  }
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument:  }
       {raw:(noarg)}
       {spaces_after_argument:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
     {normal_text:200mm}
     {spaces_after_argument: }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:pagesizes  (line)}
       {spaces_after_argument:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
     {normal_text: aaa}
     {spaces_after_argument: }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:everyheading (lineraw)}
       {spaces_after_argument:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
   *normal_command@indent l9
   {ignorable_spaces_after_command: }
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:indent (skipspace)}
     {spaces_after_argument:\\n}

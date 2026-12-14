@@ -54,7 +54,7 @@ $result_tree_text{'today_in_copying'} = '*document_root C4
   {empty_line:\\n}
   *normal_command@insertcopying C1 l10
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
 ';
 

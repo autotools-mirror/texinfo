@@ -21,7 +21,7 @@ $result_tree_text{'brace_opened_no_command'} = '*document_root C2
      {normal_text:truc}
    {normal_text:.\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:}
 ';
 

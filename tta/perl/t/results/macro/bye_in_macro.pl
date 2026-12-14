@@ -33,7 +33,7 @@ $result_tree_text{'bye_in_macro'} = '*document_root C3
    >macro_expansion<start;1>
     >*macro_call@byeinmacro
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
  *after_end C5
   {raw:\\n}

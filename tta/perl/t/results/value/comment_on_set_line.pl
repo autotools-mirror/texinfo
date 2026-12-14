@@ -12,39 +12,43 @@ $result_tree_text{'comment_on_set_line'} = '*document_root C1
  *before_node_section C2
   *preamble C5
    *normal_command@set C1
-   |misc_args:A{x|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:x}
      *normal_command@c C1
-      *line_arg C2
+      *line_following_arg C2
        {raw:}
        {spaces_after_argument:\\n}
    *normal_command@set C1
-   |misc_args:A{y|}
-    *line_arg C3
+    *line_following_arg C4
      {spaces_before_argument: }
-     {raw:y }
+     {raw:y}
+     {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C2
+      *line_following_arg C2
        {raw:}
        {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{z|g}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:z g}
+     {raw:z}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:g}
      *normal_command@c C1
-      *line_arg C2
+      *line_following_arg C2
        {raw:}
        {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{t|a vv}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:t a vv }
+     {raw:t}
+    *line_following_arg C4
+     {spaces_before_argument: }
+     {raw:a vv}
+     {spaces_after_argument: }
      *normal_command@comment C1
-      *line_arg C2
+      *line_following_arg C2
        {raw:@ggg}
        {spaces_after_argument:\\n}
    {empty_line:\\n}

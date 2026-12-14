@@ -196,68 +196,109 @@ skip_to_comment_if_comment_or_spaces (const char *after_argument,
   return r;
 }
 
-/* Process argument to raw line command. */
-static STRING_LIST *
-parse_rawline_command (const char *line, enum command_id cmd,
-                       const char **comment_text)
+static ELEMENT *
+new_element_at_begin_reloc (ELEMENT *text_element, size_t leading_len,
+                            enum element_type type)
 {
-#define ADD_ARG(string, len) do { \
-  tmp_string = strndup (string, len); \
-  add_string (args, tmp_string); \
-  free (tmp_string); \
-} while (0)
-  char *tmp_string;
-  STRING_LIST *args = 0;
+  ELEMENT *new_e = new_text_element (type);
+  char *text_text = strdup (text_element->e.text->text);
+  size_t text_len = text_element->e.text->end;
+
+  text_reset (text_element->e.text);
+  text_append_n (text_element->e.text, text_text + leading_len,
+                 text_len - leading_len);
+
+  text_append_n (new_e->e.text, text_text, leading_len);
+
+  free (text_text);
+
+  if (text_element->source_mark_list)
+    {
+      size_t i;
+      size_t leading_len = count_multibyte (new_e->e.text->text);
+      relocate_source_marks (text_element->source_mark_list, new_e,
+                             0, leading_len);
+      if (text_element->source_mark_list->number > 0)
+        {
+          for (i = 0; i < text_element->source_mark_list->number; i++)
+            text_element->source_mark_list->list[i]->position -= leading_len;
+        }
+      else
+        destroy_element_empty_source_mark_list (text_element);
+    }
+  return new_e;
+}
+
+/* Process argument to raw line command. */
+static void
+parse_rawline_command (const char *line, enum command_id cmd,
+                       ELEMENT *element)
+{
   const char *p = 0;
   const char *q = 0;
-  const char *r = 0;
   char *value = 0;
-
-  *comment_text = 0;
-  int has_comment = 0;
 
   switch (cmd)
     {
     case CM_set:
       {
+      size_t flag_len;
       p = line;
-      p += strspn (p, whitespace_chars);
-      if (!*p)
-        goto set_no_name;
-      if (!isascii_alnum (*p) && *p != '-' && *p != '_')
-        goto set_invalid;
-      q = strpbrk (p,
-                   " \t\f\r\n"       /* whitespace */
-                   "{\\}~^+\"<>|@"); /* other bytes that aren't allowed */
-      if (q)
+      flag_len = read_flag_len (p);
+      if (!flag_len)
         {
-        /* see also read_flag_len function in utils.c */
-          r = skip_to_comment_if_comment_or_spaces (q, &has_comment);
-          if (!r)
-            goto set_invalid;
+          p += strspn (p, whitespace_chars);
+          if (!*p)
+            goto set_no_name;
+          goto set_invalid;
         }
-      else /* very specific case of end of text fragment after name
-              without anything following the name, in particular
-              without new line */
-        q = p + strlen (p);
-
-      args = new_string_list ();
-      ADD_ARG(p, q - p); /* name */
-
-      p = q + strspn (q, whitespace_chars);
-      /* Actually, whitespace characters except form feed. */
-
-      if (r >= p)
-        ADD_ARG(p, r - p); /* value */
+      q = p + flag_len;
+      if (!*q)
+        store_parser_value_parsed_document (p, "");
       else
-        ADD_ARG("", 0);
+        {
+          p = q;
+          size_t spaces_nr = strspn (p, whitespace_chars);
+          if (!spaces_nr) /* unexpected trailing characters */
+            goto set_invalid;
 
-      store_parser_value_parsed_document (args->list[0],
-                                          args->list[1]);
+          /* add a new line_arg for the value argument */
+          size_t idx;
+          ELEMENT *line_arg = element->e.c->contents.list[0];
+          size_t content_nr = line_arg->e.c->contents.number;
 
-      if (has_comment)
-        *comment_text = r + strspn(r, whitespace_chars);
+          for (idx = 0; idx < content_nr; idx++)
+            {
+              if (line_arg->e.c->contents.list[idx]->type == ET_raw)
+                break;
+            }
+          ELEMENT *misc_line_args = new_element (ET_line_following_arg);
+          add_to_element_contents (element, misc_line_args);
 
+          insert_slice_into_contents (misc_line_args, 0,
+                                      line_arg, idx, content_nr);
+          remove_slice_from_contents (line_arg, idx, content_nr);
+
+          ELEMENT *name_e = new_element_at_begin_reloc (
+             misc_line_args->e.c->contents.list[0], p - line, ET_raw);
+          add_to_contents_as_array (line_arg, name_e);
+
+          ELEMENT *space_e = new_element_at_begin_reloc (
+             misc_line_args->e.c->contents.list[0], spaces_nr,
+             ET_spaces_before_argument);
+
+          store_parser_value_parsed_document (name_e->e.text->text,
+                     misc_line_args->e.c->contents.list[0]->e.text->text);
+
+          insert_into_contents_as_array (misc_line_args, space_e, 0);
+
+          for (idx = 0; idx < misc_line_args->e.c->contents.number; idx++)
+            {
+              ELEMENT *content = misc_line_args->e.c->contents.list[idx];
+              if (!(type_data[content->type].flags & TF_text))
+                content->e.c->parent = misc_line_args;
+            }
+        }
       break;
     set_no_name:
       line_error ("@set requires a name");
@@ -268,36 +309,28 @@ parse_rawline_command (const char *line, enum command_id cmd,
       }
     case CM_clear:
       {
-      char *flag = 0;
       size_t flag_len;
       p = line;
-      p += strspn (p, whitespace_chars);
-      if (!*p)
-        goto clear_no_name;
-      q = p;
       flag_len = read_flag_len (p);
       if (!flag_len)
-        goto clear_invalid;
+        {
+          p += strspn (p, whitespace_chars);
+          if (!*p)
+            goto clear_no_name;
+          goto clear_invalid;
+        }
       q = p + flag_len;
-      r = skip_to_comment_if_comment_or_spaces (q, &has_comment);
-      if (!r || r != q)
+      if (*q)
         goto clear_invalid; /* Trailing argument. */
 
-      args = new_string_list ();
-      ADD_ARG (p, flag_len);
-      flag = strndup (p, flag_len);
+      char *flag = strndup (p, flag_len);
       clear_parser_value_parsed_document (flag);
       free (flag);
-
-      if (has_comment)
-        *comment_text = r + strspn(r, whitespace_chars);
-
       break;
     clear_no_name:
       line_error ("@clear requires a name");
       break;
     clear_invalid:
-      free (flag);
       line_error ("bad name for @clear");
       break;
       }
@@ -306,21 +339,15 @@ parse_rawline_command (const char *line, enum command_id cmd,
       p += strspn (p, whitespace_chars);
       if (!*p)
         goto unmacro_noname;
-      q = p;
+      q = line;
       value = read_command_name (&q);
       if (!value)
         goto unmacro_badname;
-      r = skip_to_comment_if_comment_or_spaces (q, &has_comment);
-      if (!r || r != q)
+      if (*q)
         goto unmacro_badname; /* Trailing argument. */
       delete_macro (value);
-      args = new_string_list ();
-      ADD_ARG(value, q - p);
       debug ("C|UNMACRO %s", value);
       free (value);
-
-      if (has_comment)
-        *comment_text = r + strspn(r, whitespace_chars);
 
       break;
     unmacro_noname:
@@ -332,9 +359,6 @@ parse_rawline_command (const char *line, enum command_id cmd,
     default:
       break;
     }
-
-  return args;
-#undef ADD_ARG
 }
 
 /* symbol skipspace other */
@@ -535,39 +559,6 @@ handle_other_command (ELEMENT *current, const char **line_inout,
   return current;
 }
 
-static ELEMENT *
-new_element_at_begin_reloc (ELEMENT *text_element, size_t leading_len,
-                            enum element_type type)
-{
-  ELEMENT *new_e = new_text_element (type);
-  char *text_text = strdup (text_element->e.text->text);
-  size_t text_len = text_element->e.text->end;
-
-  text_reset (text_element->e.text);
-  text_append_n (text_element->e.text, text_text + leading_len,
-                 text_len - leading_len);
-
-  text_append_n (new_e->e.text, text_text, leading_len);
-
-  free (text_text);
-
-  if (text_element->source_mark_list)
-    {
-      size_t i;
-      size_t leading_len = count_multibyte (new_e->e.text->text);
-      relocate_source_marks (text_element->source_mark_list, new_e,
-                             0, leading_len);
-      if (text_element->source_mark_list->number > 0)
-        {
-          for (i = 0; i < text_element->source_mark_list->number; i++)
-            text_element->source_mark_list->list[i]->position -= leading_len;
-        }
-      else
-        destroy_element_empty_source_mark_list (text_element);
-    }
-  return new_e;
-}
-
 static void
 raw_line_command_arg_spaces (ELEMENT *text_element, ELEMENT *line_args)
 {
@@ -608,7 +599,7 @@ add_comment_at_end (ELEMENT *line_args, ELEMENT *text_element,
   int has_comment = 0;
   enum command_id cmd;
   ELEMENT *comment_e;
-  ELEMENT *comment_line_args = new_element (ET_line_arg);
+  ELEMENT *comment_line_args = new_element (ET_line_following_arg);
   ELEMENT *comment_text_element = new_text_element (ET_raw);
   const char *argument_text;
   char *comment_cmd_text = strndup (input_comment_cmd_text, comment_byte_len);
@@ -727,12 +718,10 @@ handle_line_command (ELEMENT *current, const char **line_inout,
    */
   if (arg_spec == LINE_lineraw)
     {
-      STRING_LIST *args = 0;
-      ELEMENT *line_args = new_element (ET_line_arg);
+      ELEMENT *line_args = new_element (ET_line_following_arg);
       ELEMENT *text_element = new_text_element (ET_raw);
       /* can be set if there is a @set equivalent to a command */
       enum command_id global_cmd = CM_NONE;
-      const char *comment_text = 0;
       int ignored = 0;
       SOURCE_INFO next_source_info;
 
@@ -790,9 +779,6 @@ handle_line_command (ELEMENT *current, const char **line_inout,
       else
         next_source_info = current_source_info;
 
-      args = parse_rawline_command (text_element->e.text->text, cmd,
-                                    &comment_text);
-
       if (!ignored)
         {
           command_e = new_command_element (cmd);
@@ -809,7 +795,9 @@ handle_line_command (ELEMENT *current, const char **line_inout,
             }
           else
             {
-              if (!comment_text && parsed_command_data(data_cmd).args_number == 0)
+              const char *comment_text = 0;
+              if (cmd == CM_set || cmd == CM_clear || cmd == CM_unmacro
+                  || parsed_command_data(data_cmd).args_number == 0)
                 {
                   int has_comment = 0;
                   const char *q
@@ -832,16 +820,12 @@ handle_line_command (ELEMENT *current, const char **line_inout,
                     }
                   else
                     {
-                      size_t spaces_len
-                        = strspn (text_element->e.text->text, whitespace_chars);
-                      if (spaces_len > 0)
-                        {
-                          ELEMENT *spaces_before
-                             = new_element_at_begin_reloc (text_element,
-                                     spaces_len, ET_spaces_before_argument);
-                          insert_into_contents_as_array (line_args,
-                                                         spaces_before, 0);
-                        }
+                      if (cmd == CM_set || cmd == CM_clear
+                          || cmd == CM_unmacro)
+                        isolate_leading_trailing (line_args, 0);
+                      else
+                        raw_line_command_arg_spaces (text_element,
+                                                     line_args);
 
                       if (parsed_command_data(data_cmd).args_number == 0)
                         {
@@ -855,7 +839,10 @@ handle_line_command (ELEMENT *current, const char **line_inout,
                 }
               else
                 {
-                  raw_line_command_arg_spaces (text_element, line_args);
+                  if (cmd == CM_set || cmd == CM_clear || cmd == CM_unmacro)
+                    isolate_leading_trailing (line_args, 0);
+                  else
+                    raw_line_command_arg_spaces (text_element, line_args);
                   if (parsed_command_data(data_cmd).args_number == 0)
                     {
                    /* For commands without argument, a bogus argument is in
@@ -867,10 +854,12 @@ handle_line_command (ELEMENT *current, const char **line_inout,
                 }
             }
 
-          if (args)
-            add_extra_string_list (command_e, AI_key_misc_args, args);
+          parse_rawline_command (text_element->e.text->text, cmd,
+                                 command_e);
 
           element_value_equivalent (command_e, &global_cmd);
+
+          register_global_command (command_e, global_cmd);
         }
       else
         destroy_element_and_children (line_args);
@@ -883,9 +872,6 @@ handle_line_command (ELEMENT *current, const char **line_inout,
         {
           parsed_document->global_info.sections_level_modifier--;
         }
-
-      if (command_e)
-        register_global_command (command_e, global_cmd);
 
       current_source_info = next_source_info;
 

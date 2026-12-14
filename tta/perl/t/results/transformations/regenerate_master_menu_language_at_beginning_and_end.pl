@@ -22,7 +22,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
      {normal_text:sr}
      {spaces_after_argument:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:test having an alias and not an ISO 4 letter script tag}
      {spaces_after_argument:\\n}

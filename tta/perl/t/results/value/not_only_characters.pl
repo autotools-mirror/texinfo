@@ -11,11 +11,13 @@ use Encode;
 $result_tree_text{'not_only_characters'} = '*document_root C1
  *before_node_section C2
   *preamble C2
-   *normal_command@set C1
-   |misc_args:A{-e_\'::;|hh}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:-e_\'::; hh}
+     {raw:-e_\'::;}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:hh}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C1

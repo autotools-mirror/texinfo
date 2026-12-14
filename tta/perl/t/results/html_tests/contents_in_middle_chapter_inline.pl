@@ -77,7 +77,7 @@ $result_tree_text{'contents_in_middle_chapter_inline'} = '*document_root C8
    {normal_text:The chapter with contents\\n}
   *normal_command@contents C1 contents_in_middle_chapter.texi:l16
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 contents_in_middle_chapter.texi:l18
@@ -123,7 +123,7 @@ $result_tree_text{'contents_in_middle_chapter_inline'} = '*document_root C8
    {normal_text:Section.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

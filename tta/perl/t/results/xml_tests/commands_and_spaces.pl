@@ -11,11 +11,13 @@ use Encode;
 $result_tree_text{'commands_and_spaces'} = '*document_root C2
  *before_node_section C2
   *before_beginning C2
-   *normal_command@set C1
-   |misc_args:A{foo|some @value}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument:  }
-     {raw:foo   some @value}
+     {raw:foo}
+    *line_following_arg C3
+     {spaces_before_argument:   }
+     {raw:some @value}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *preamble C4
@@ -27,8 +29,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
      {spaces_after_argument:  \\n}
    {empty_line:\\n}
    *normal_command@unmacro C1
-   |misc_args:A{ggg}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument:  }
      {raw:ggg}
      {spaces_after_argument:\\n}
@@ -494,11 +495,10 @@ $result_indices_sort_strings{'commands_and_spaces'} = 'fn:
 ';
 
 
-$result_converted{'xml'}->{'commands_and_spaces'} = '<preamblebeforebeginning><set name="foo">  foo   some @value</set>
-
+$result_converted{'xml'}->{'commands_and_spaces'} = '<preamblebeforebeginning><set>  foo</set>
 </preamblebeforebeginning><setfilename file="commands_and_spaces.info">  commands_and_spaces.info  </setfilename>
 
-<unmacro name="ggg">  ggg</unmacro>
+<unmacro>  ggg</unmacro>
 
 <node identifier="a"><nodename> a</nodename><nodenext>(b)</nodenext><nodeprev>(c)</nodeprev><nodeup> (d)</nodeup></node>
 

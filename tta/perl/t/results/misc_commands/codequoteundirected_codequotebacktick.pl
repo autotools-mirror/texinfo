@@ -308,7 +308,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
      {normal_text:Titlepage\\n}
     *normal_command@insertcopying C1 l35
     |global_command_number:{1}
-     *line_arg C1
+     *line_following_arg C1
       {spaces_before_argument:\\n}
     *normal_command@end C1 l36
     |text_arg:{titlepage}

@@ -35,7 +35,7 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:needed to have Node 1 referenced}
     {spaces_after_argument:\\n}

@@ -11,11 +11,13 @@ use Encode;
 $result_tree_text{'comma_value_in_macro_arg'} = '*document_root C1
  *before_node_section C2
   *preamble C4
-   *normal_command@set C1
-   |misc_args:A{comma|,}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:comma ,}
+     {raw:comma}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:,}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l3

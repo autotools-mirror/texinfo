@@ -12,15 +12,17 @@ $result_tree_text{'begin_like_comment_on_set_line'} = '*document_root C1
  *before_node_section C2
   *preamble C3
    *normal_command@set C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:x@come with me}
      {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{y|some thing @commentary is it}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:y some thing @commentary is it}
+     {raw:y}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:some thing @commentary is it}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C3

@@ -40,7 +40,7 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
      {spaces_before_argument: }
      {normal_text:A}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment}
        {spaces_after_argument:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
      {normal_text:z}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment}
        {spaces_after_argument:\\n}

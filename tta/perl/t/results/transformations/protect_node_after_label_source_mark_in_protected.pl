@@ -24,11 +24,13 @@ $result_tree_text{'protect_node_after_label_source_mark_in_protected'} = '*docum
       {normal_text:macro}
       {spaces_after_argument:\\n}
    {empty_line:\\n}
-   *normal_command@set C1
-   |misc_args:A{punct|,.}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:punct ,.}
+     {raw:punct}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:,.}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C5

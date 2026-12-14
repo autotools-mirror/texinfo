@@ -79,7 +79,7 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
    {normal_text:First chapter.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

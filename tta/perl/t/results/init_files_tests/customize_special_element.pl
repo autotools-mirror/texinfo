@@ -15,11 +15,11 @@ $result_tree_text{'customize_special_element'} = '*document_root C7
   *preamble C3
    *normal_command@contents C1 l2
    |global_command_number:{1}
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    *normal_command@shortcontents C1 l3
    |global_command_number:{1}
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}

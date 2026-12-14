@@ -48,7 +48,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
        >{spaces_before_argument: }
        >{normal_text:iflatex}
        >{spaces_after_argument:\\n}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:@node Top is ignored in TeX and LaTeX, so switch here}
      {spaces_after_argument:\\n}

@@ -61,7 +61,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
    |global_command_number:{2}
     *brace_command_context C3
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:an example in the footnote}
        {spaces_after_argument:\\n}

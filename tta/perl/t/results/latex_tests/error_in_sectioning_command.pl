@@ -13,7 +13,7 @@ $result_tree_text{'error_in_sectioning_command'} = '*document_root C5
   *preamble C2
    *normal_command@contents C1 l1
    |global_command_number:{1}
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}

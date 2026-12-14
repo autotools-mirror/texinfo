@@ -78,10 +78,10 @@ $result_tree_text{'contents_at_end_separate_element'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@contents C1 contents_at_end.texi:l17
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

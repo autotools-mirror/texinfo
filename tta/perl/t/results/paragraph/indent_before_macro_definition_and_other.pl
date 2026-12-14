@@ -27,7 +27,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
     {normal_text:my_image}
   {normal_text:\\n}
   *normal_command@vskip C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:0pt plus 1filll}
     {spaces_after_argument:\\n}

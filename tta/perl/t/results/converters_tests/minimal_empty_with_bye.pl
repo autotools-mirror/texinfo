@@ -15,7 +15,7 @@ $result_tree_text{'minimal_empty_with_bye'} = '*document_root C2
    {empty_line:\\n}
   *preamble
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

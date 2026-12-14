@@ -278,7 +278,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

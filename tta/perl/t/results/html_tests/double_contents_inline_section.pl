@@ -16,7 +16,7 @@ $result_tree_text{'double_contents_inline_section'} = '*document_root C8
   *preamble C2
    *normal_command@contents C1 double_contents.texi:l3
    |global_command_number:{1}
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 double_contents.texi:l5 {Top}
@@ -80,7 +80,7 @@ $result_tree_text{'double_contents_inline_section'} = '*document_root C8
   {empty_line:\\n}
   *normal_command@contents C1 double_contents.texi:l17
   |global_command_number:{2}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   *paragraph C1
    {normal_text:The chapter\\n}
@@ -125,11 +125,11 @@ $result_tree_text{'double_contents_inline_section'} = '*document_root C8
     {spaces_after_argument:\\n}
   *normal_command@contents C1 double_contents.texi:l26
   |global_command_number:{3}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

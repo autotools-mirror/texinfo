@@ -53,7 +53,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
    *before_item C2
     {empty_line:\\n}
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment before first item in enumerate}
       {spaces_after_argument:\\n}
@@ -184,7 +184,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
       {normal_text:first idx}
       {spaces_after_argument:\\n}
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
       {spaces_after_argument:\\n}

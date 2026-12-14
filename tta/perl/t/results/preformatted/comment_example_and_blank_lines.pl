@@ -21,7 +21,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
    *preformatted C2
     {normal_text:comment, blank after }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
       {spaces_after_argument:\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
    *preformatted C2
     {normal_text:comment, no blank after }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
       {spaces_after_argument:\\n}

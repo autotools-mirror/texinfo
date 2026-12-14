@@ -100,7 +100,7 @@ $result_tree_text{'chinese_mixed_with_en_EUC_CN'} = '*document_root C6
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

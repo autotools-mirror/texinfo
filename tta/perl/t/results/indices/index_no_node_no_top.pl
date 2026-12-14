@@ -222,7 +222,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
    {normal_text:In chapter 2\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

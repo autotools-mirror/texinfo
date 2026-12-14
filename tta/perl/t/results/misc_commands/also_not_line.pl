@@ -17,7 +17,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
   *paragraph C1
    {normal_text:page }
   *normal_command@page C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument: \\n}
   *paragraph C6
    {normal_text:noindent }
@@ -40,12 +40,12 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    {ignorable_spaces_after_command:    }
    {normal_text:noindent after space at beginning of line\\n}
   *normal_command@page C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument:         }
     {raw:page at beginning of line}
     {spaces_after_argument:\\n}
   *normal_command@page C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   *paragraph C1
    {normal_text:After page on its own line.\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
   *paragraph C1
    {normal_text:page }
   *normal_command@page C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:   \\n}
   *paragraph C8
    {normal_text:noindent }
@@ -64,7 +64,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    {normal_text: \\n}
    {normal_text:novalidate }
    *normal_command@novalidate C1 l16
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:something}
      {spaces_after_argument:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    {normal_text:Only valid between iftex:\\n}
    {normal_text:vskip }
    *normal_command@vskip C1
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument: \\n}
   {empty_line:\\n}
   *paragraph C1

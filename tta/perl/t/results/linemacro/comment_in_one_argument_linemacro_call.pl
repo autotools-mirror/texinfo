@@ -36,7 +36,7 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
     *brace_container C2
      {normal_text:something }
      *normal_command@comment C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:in} out d}
        >SOURCEMARKS

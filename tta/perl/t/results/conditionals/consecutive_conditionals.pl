@@ -39,8 +39,7 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
        >{spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@set C1
-   |misc_args:A{b|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:b}
      {spaces_after_argument:\\n}

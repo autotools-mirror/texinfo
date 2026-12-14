@@ -1639,22 +1639,18 @@ sub element_value_equivalent($) {
   my $cmdname = $element->{'cmdname'};
 
   if ($cmdname eq 'set' or $cmdname eq 'clear') {
-    my $misc_args;
-    if (exists($element->{'extra'})
-        and exists($element->{'extra'}->{'misc_args'})) {
-      $misc_args = $element->{'extra'}->{'misc_args'};
-      if (scalar(@$misc_args)) {
-        my $flag = $misc_args->[0];
-        my $equivalent_cmdname = $set_flag_command_equivalent{$flag};
-        if (defined($equivalent_cmdname)) {
-          my $value;
-          if ($cmdname eq 'set') {
-            $value = 'on';
-          } else {
-            $value = 'off';
-          }
-          return ($equivalent_cmdname, $value);
+    if (exists($element->{'contents'})) {
+      my ($flag, $surplus_arg)
+        = Texinfo::Common::simple_arg_text($element->{'contents'}->[0]);
+      my $equivalent_cmdname = $set_flag_command_equivalent{$flag};
+      if (defined($equivalent_cmdname)) {
+        my $value;
+        if ($cmdname eq 'set') {
+          $value = 'on';
+        } else {
+          $value = 'off';
         }
+        return ($equivalent_cmdname, $value);
       }
     }
     # returning a cmdname avoid having the argument checked, and

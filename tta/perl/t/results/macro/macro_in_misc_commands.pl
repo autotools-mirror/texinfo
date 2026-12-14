@@ -80,12 +80,12 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *paragraph C3
    {normal_text:Text line followed by a comment on the same line and another below }
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:comment @text{}}
      {spaces_after_argument:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:comment @text{}}
      {spaces_after_argument:\\n}
@@ -190,7 +190,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >macro_expansion<end;6><p:11>
     {spaces_after_argument:\\n}
   *normal_command@afourpaper C1 l38:@afourpapermacro
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
     >SOURCEMARKS
     >macro_expansion<end;7>
@@ -269,7 +269,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      {normal_text:macro}
      {spaces_after_argument:\\n}
   *normal_command@raisesections C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
     >SOURCEMARKS
     >macro_expansion<end;12>
@@ -290,7 +290,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      {normal_text:macro}
      {spaces_after_argument:\\n}
   *normal_command@lowersections C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
     >SOURCEMARKS
     >macro_expansion<end;13>
@@ -713,7 +713,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:accepts 10 or 11}
     {spaces_after_argument:\\n}
@@ -742,7 +742,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >macro_expansion<end;30><p:2>
     {spaces_after_argument:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:accept false or true}
     {spaces_after_argument:\\n}
@@ -843,7 +843,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >*macro_call@pagemacro C1
      >*brace_arg
   *normal_command@page C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     >SOURCEMARKS
     >macro_expansion<end;33>
@@ -910,14 +910,14 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   >macro_expansion<start;40>
    >*macro_call@pagemacro C1
     >*brace_arg
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument:         }
     >SOURCEMARKS
     >macro_expansion<end;39>
     {raw:page at beginning of line}
     {spaces_after_argument:\\n}
   *normal_command@page C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
     >SOURCEMARKS
     >macro_expansion<end;40>
@@ -932,7 +932,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >*macro_call@pagemacro C1
      >*brace_arg
   *normal_command@page C1
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
     >SOURCEMARKS
     >macro_expansion<end;41>
@@ -977,13 +977,13 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      {spaces_after_argument:\\n}
   *normal_command@contents C1 l179:@contentsmacro
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
     >SOURCEMARKS
     >macro_expansion<end;44>
   {empty_line:\\n}
   *normal_command@vskip C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:@atext{}}
     {spaces_after_argument:\\n}
@@ -1092,7 +1092,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >*brace_arg
   *normal_command@contents C1 l200:@contentsmacro
   |global_command_number:{2}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
     >SOURCEMARKS
     >macro_expansion<end;49>
@@ -1115,7 +1115,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      {spaces_after_argument:\\n}
   *normal_command@shortcontents C1 l205:@shortcontentsmacro
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
     >SOURCEMARKS
     >macro_expansion<end;50>
@@ -1138,7 +1138,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    >*macro_call@byemacro C1
     >*brace_arg
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
    >SOURCEMARKS
    >macro_expansion<end;51>

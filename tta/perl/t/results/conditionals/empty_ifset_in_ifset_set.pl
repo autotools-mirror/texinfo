@@ -14,8 +14,7 @@ $result_tree_text{'empty_ifset_in_ifset_set'} = '*document_root C1
    {empty_line:\\n}
   *preamble C2
    *normal_command@set C1
-   |misc_args:A{notset|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:notset}
      {spaces_after_argument:\\n}

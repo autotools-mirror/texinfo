@@ -2896,20 +2896,25 @@ element_value_equivalent (const ELEMENT *element, enum command_id *cmd_out)
 
   if (cmd == CM_set || cmd == CM_clear)
     {
-      const STRING_LIST *misc_args
-        = lookup_extra_string_list (element, AI_key_misc_args);
-      if (misc_args && misc_args->number > 0)
+      if (element->e.c->contents.number > 0)
         {
-          if (!strcmp (misc_args->list[0], "txicodequoteundirected"))
-            *cmd_out = CM_codequoteundirected;
-          else if (!strcmp (misc_args->list[0], "txicodequotebacktick"))
-             *cmd_out = CM_codequotebacktick;
-          if (*cmd_out)
+          int surplus_arg;
+          const TEXT *arg_text
+              = simple_arg_text (element->e.c->contents.list[0],
+                                 &surplus_arg);
+          if (arg_text)
             {
-              if (cmd == CM_set)
-                return "on";
-              else
-                return "off";
+              if (!strcmp (arg_text->text, "txicodequoteundirected"))
+                *cmd_out = CM_codequoteundirected;
+              else if (!strcmp (arg_text->text, "txicodequotebacktick"))
+                 *cmd_out = CM_codequotebacktick;
+              if (*cmd_out)
+                {
+                  if (cmd == CM_set)
+                    return "on";
+                  else
+                    return "off";
+                }
             }
         }
 

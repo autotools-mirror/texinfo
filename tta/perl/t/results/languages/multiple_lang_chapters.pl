@@ -41,7 +41,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
      >*arguments_line C1
       >*block_line_arg C1
        >{spaces_before_argument:\\n}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:@node Top is ignored in TeX and LaTeX, so switch here}
      {spaces_after_argument:\\n}

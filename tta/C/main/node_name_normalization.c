@@ -107,16 +107,7 @@ convert_to_normalized_internal (const ELEMENT *e, TEXT *result)
                || cmd == CM_sortas
                || cmd == CM_seealso
                || cmd == CM_seeentry)
-             /* here ignore the 'regular' line commands */
-              || (e->e.c->contents.number > 0
-                  && e->e.c->contents.list[0]->type == ET_line_arg)
-             /* here ignore the root-level line commands, @node and
-                sectioning commands */
-              || (e->e.c->contents.number > 0
-                  && e->e.c->contents.list[0]->type == ET_arguments_line
-                  && e->e.c->contents.list[0]->e.c->contents.number > 0
-                  && e->e.c->contents.list[0]->e.c->contents.list[0]->type
-                                                   == ET_line_arg))))
+              || command_data[cmd].flags & CF_line)))
     return;
 
   if (cmd)

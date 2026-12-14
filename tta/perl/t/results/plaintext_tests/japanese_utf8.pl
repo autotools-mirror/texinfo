@@ -168,7 +168,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    {normal_text:この章では読者に LilyPond とこのドキュメントについての紹介を行います。\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

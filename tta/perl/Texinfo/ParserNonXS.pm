@@ -5981,7 +5981,7 @@ sub _add_comment_at_end($$$) {
   my $comment = Texinfo::TreeElement::new({'cmdname' => $cmdname,
                                       'type' => 'normal_command',});
   my $comment_line_args
-        = Texinfo::TreeElement::new({'type' => 'line_arg',
+    = Texinfo::TreeElement::new({'type' => 'line_following_arg',
                             'parent' => $comment,});
   $comment->{'contents'} = [$comment_line_args];
 
@@ -6081,7 +6081,7 @@ sub _handle_line_command($$$$$$) {
 
     # prepare tree to gather source marks
     my $misc_line_args
-        = Texinfo::TreeElement::new({'type' => 'line_arg',});
+        = Texinfo::TreeElement::new({'type' => 'line_following_arg',});
     my $text_element = Texinfo::TreeElement::new({'text' => $line,
                                             'type' => 'raw',});
     $misc_line_args->{'contents'} = [$text_element];
@@ -6107,10 +6107,6 @@ sub _handle_line_command($$$$$$) {
       $next_source_info = $source_info;
     }
 
-    my ($args, $comment_text)
-      = _parse_rawline_command($self, $text_element->{'text'}, $command,
-                               $source_info);
-
     my $global_command;
     if (!$ignored) {
       $command_e = Texinfo::TreeElement::new({'cmdname' => $command,
@@ -6124,26 +6120,27 @@ sub _handle_line_command($$$$$$) {
           and $text_element->{'text'} !~ /\S/) {
         # nothing else than spaces.  Reuse the text element as space element.
         $text_element->{'type'} = 'spaces_before_argument';
-      # note the condition on command args number, as we do not
-      # want lineraw commands with argument that did not have a
-      # comment detected by _parse_rawline_command to contain comments.
+      # note the condition on command args number, we only want lineraw
+      # commands with argument handled by _parse_rawline_command
+      # to contain comments.
       # Currently excludes c/comment and vfill.
       } elsif ((!$commands_args_number{$command}
-                and $text_element->{'text'} =~ /(\@(comment|c)((\@|\s+).*)?)$/)
-               or (defined($comment_text))) {
-        $comment_text = $1 if (!defined($comment_text));
+                or $command eq 'set' or $command eq 'clear'
+                or $command eq 'unmacro')
+               and $text_element->{'text'} =~ /(\@(comment|c)((\@|\s+).*)?)$/) {
+        my $comment_text = $1;
         _add_comment_at_end($misc_line_args, $text_element, $comment_text);
         if ($text_element->{'text'} !~ /\S/) {
           # nothing else than spaces after removing the comment.  Reuse the
           # text element as space element kept in info
           $text_element->{'type'} = 'spaces_before_argument';
         } else {
-          if ($text_element->{'text'} =~ s/^(\s+)//) {
-            my $spaces_text = $1;
-            my $spaces_before =
-              _new_element_at_begin_reloc($text_element, $spaces_text,
-                                          'spaces_before_argument');
-            unshift @{$misc_line_args->{'contents'}}, $spaces_before;
+          if ($command eq 'clear' or $command eq 'unmacro'
+              or $command eq 'set') {
+            _isolate_leading_trailing($self, $misc_line_args);
+          } else {
+            # keep trailing spaces except new line in text
+            _raw_line_command_arg_spaces($text_element, $misc_line_args);
           }
 
           if (!$commands_args_number{$command}) {
@@ -6156,7 +6153,12 @@ sub _handle_line_command($$$$$$) {
         }
       } else { # no comment or with an argument, possibly bogus
                # for commands without argument
-        _raw_line_command_arg_spaces($text_element, $misc_line_args);
+        if ($command eq 'clear' or $command eq 'unmacro'
+              or $command eq 'set') {
+          _isolate_leading_trailing($self, $misc_line_args);
+        } else {
+          _raw_line_command_arg_spaces($text_element, $misc_line_args);
+        }
         if (!$commands_args_number{$command}) {
           # For commands without argument, a bogus argument is in
           # text_element.
@@ -6166,23 +6168,24 @@ sub _handle_line_command($$$$$$) {
         }
       }
 
-      if (defined($args)) {
-         $command_e->{'extra'} = {'misc_args' => $args,};
-      }
-      push @{$current->{'contents'}}, $command_e;
+      _parse_rawline_command($self, $text_element->{'text'}, $command,
+                             $source_info, $command_e);
 
       my $value;
       ($global_command, $value)
         = Texinfo::Common::element_value_equivalent($command_e);
+      _register_global_command($self, $command_e, $source_info,
+                               $global_command);
+
+      push @{$current->{'contents'}}, $command_e;
     }
+
 
     if ($command eq 'raisesections') {
       $self->{'sections_level_modifier'}++;
     } elsif ($command eq 'lowersections') {
       $self->{'sections_level_modifier'}--;
     }
-    _register_global_command($self, $command_e, $source_info, $global_command)
-      if defined($command_e);
 
     $line = '';
     $source_info = $next_source_info;
@@ -8184,26 +8187,53 @@ sub _parse_texi($$) {
   return $document;
 }
 
-# parse special rawline @-commands, unmacro, set, clear, and simply set
-# the line as argument for other commands.
-sub _parse_rawline_command($$$$) {
-  my ($self, $line, $command, $source_info) = @_;
-
-  my $args;
-
-  my $comment_text;
+# parse special rawline @-commands, unmacro, set, clear.
+sub _parse_rawline_command($$$$$) {
+  my ($self, $line, $command, $source_info, $element) = @_;
 
   if ($command eq 'set') {
     # REVALUE
-    if ($line =~ /^\s+([\w\-][^\s{\\}~`\^+"<>|@]*)(\@(comment|c)((\@|\s+).*)?|\s+(.*?))?\s*$/) {
-      if ($line =~ s/(\@(comment|c)((\@|\s+).*)?)$//) {
-        $comment_text = $1;
-      }
-      $line =~ /^\s+([\w\-][^\s{\\}~`\^+"<>|@]*)(\s+(.*?))?\s*$/;
+    #if ($line =~ /^([\w\-][^\s{\\}~`\^+"<>|@]*)((\s+)(.+)|(\s+))?$/) {
+    # TODO the trailing spaces are not in the value, which does not
+    # seems to be what the manual says:
+    #   "The value is the remainder of the input line, and can contain
+    #    anything."
+    if ($line =~ /^([\w\-][^\s{\\}~`\^+"<>|@]*)((\s+)(.*?))?$/) {
       my $name = $1;
-      my $arg = $3;
-      $arg = '' if (!defined($arg));
-      $args = [$name, $arg];
+      my $arg = $4;
+      if (!defined($arg)) {
+        $arg = '';
+      } else {
+        # add a new following_arg for the value argument
+
+        my $idx;
+        my $line_arg = $element->{'contents'}->[0];
+        my $content_nr = scalar(@{$line_arg->{'contents'}});
+        for (my $i = 0; $i < $content_nr; $i++) {
+          my $content = $line_arg->{'contents'}->[$i];
+          if ($content->{'type'} eq 'raw') {
+            $idx = $i;
+            last;
+          }
+        }
+        my $misc_line_args
+          = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+                                       'parent' => $element});
+        $misc_line_args->{'contents'} = [splice(@{$line_arg->{'contents'}},
+                                                $idx, $content_nr - $idx)];
+        my $name_e = _new_element_at_begin_reloc(
+          $misc_line_args->{'contents'}->[0], $name, 'raw');
+        push @{$line_arg->{'contents'}}, $name_e;
+        my $space_e = _new_element_at_begin_reloc(
+          $misc_line_args->{'contents'}->[0], $3, 'spaces_before_argument');
+        $misc_line_args->{'contents'}->[0]->{'text'} = $arg;
+        unshift @{$misc_line_args->{'contents'}}, $space_e;
+        foreach my $content (@{$misc_line_args->{'contents'}}) {
+          $content->{'parent'} = $misc_line_args
+            if (exists($content->{'parent'}));
+        }
+        push @{$element->{'contents'}}, $misc_line_args;
+      }
       $self->{'values'}->{$name} = $arg;
     } elsif ($line !~ /\S/) {
       _line_error($self, __("\@set requires a name"), $source_info);
@@ -8213,11 +8243,9 @@ sub _parse_rawline_command($$$$) {
     }
   } elsif ($command eq 'clear') {
     # REVALUE
-    if ($line =~ /^\s+([\w\-][^\s{\\}~`\^+"<>|@]*)\s*(\@(comment|c)((\@|\s+).*)?)?$/) {
+    if ($line =~ /^([\w\-][^\s{\\}~`\^+"<>|@]*)$/) {
       my $arg = $1;
-      $args = [$arg];
       delete $self->{'values'}->{$arg};
-      $comment_text = $2 if (defined($3));
     } elsif ($line !~ /\S/) {
       _line_error($self, __("\@clear requires a name"), $source_info);
     } else {
@@ -8226,11 +8254,9 @@ sub _parse_rawline_command($$$$) {
     }
   } elsif ($command eq 'unmacro') {
     # REMACRO
-    if ($line =~ /^\s+([[:alnum:]][[:alnum:]\-]*)\s*(\@(comment|c)((\@|\s+).*)?)?$/) {
+    if ($line =~ /^([[:alnum:]][[:alnum:]\-]*)$/) {
       my $arg = $1;
-      $args = [$arg];
       delete $self->{'macros'}->{$arg};
-      $comment_text = $2 if (defined($3));
       print STDERR "UNMACRO $arg\n" if ($self->{'conf'}->{'DEBUG'});
     } elsif ($line !~ /\S/) {
       _line_error($self, __("\@unmacro requires a name"), $source_info);
@@ -8239,7 +8265,6 @@ sub _parse_rawline_command($$$$) {
                     __("bad name for \@%s"), $command), $source_info);
     }
   }
-  return ($args, $comment_text);
 }
 
 # at the end of an @-command line with arguments, parse the resulting

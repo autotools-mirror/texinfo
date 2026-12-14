@@ -44,12 +44,12 @@ $result_tree_text{'defx_after_empty_line_in_example'} = '*document_root C1
      *preformatted C4
       {empty_line:\\n}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:c}
         {spaces_after_argument:\\n}
       *normal_command@comment C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment}
         {spaces_after_argument:\\n}

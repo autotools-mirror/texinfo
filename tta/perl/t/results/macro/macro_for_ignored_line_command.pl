@@ -29,7 +29,7 @@ $result_tree_text{'macro_for_ignored_line_command'} = '*document_root C1
     >*macro_call@pagemacro C1
      >*brace_arg
   *normal_command@page C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     >SOURCEMARKS
     >macro_expansion<end;1>

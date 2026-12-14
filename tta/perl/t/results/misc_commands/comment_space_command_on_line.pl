@@ -17,7 +17,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
      {normal_text:Settitle }
      *normal_command@ 
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:settittle}
        {spaces_after_argument:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     {normal_text:Top}
     {spaces_after_argument:  }
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:@node Top}
       {spaces_after_argument:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@ 
     {spaces_after_argument: }
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:@top}
       {spaces_after_argument:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     {normal_text:chap}
     {spaces_after_argument: }
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:@node chap}
       {spaces_after_argument:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@ 
     {spaces_after_argument: }
     *normal_command@comment C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:@chapter}
       {spaces_after_argument:\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     {normal_text:on}
     {spaces_after_argument: }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment frenchspacing}
       {spaces_after_argument:\\n}
@@ -100,7 +100,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     {spaces_before_argument: }
     {normal_text:off}
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment microtype}
       {spaces_after_argument:\\n}
@@ -114,7 +114,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@ 
     {spaces_after_argument: }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:index entry}
       {spaces_after_argument:\\n}
@@ -128,7 +128,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@ 
     {spaces_after_argument:    }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:heading}
       {spaces_after_argument:\\n}
@@ -141,7 +141,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     {normal_text:cp}
     {spaces_after_argument: }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:printindex }
       {spaces_after_argument:\\n}
@@ -168,7 +168,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
      {normal_text:float}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:end}
        {spaces_after_argument:\\n}
@@ -181,16 +181,16 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     {normal_text:Text }
     *normal_command@ 
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:listoffloats}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C2
+  *line_following_arg C2
    {spaces_before_argument: }
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:bye}
      {spaces_after_argument:\\n}

@@ -93,24 +93,24 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
            {spaces_after_argument:\\n}
       {spaces_after_argument:\\n}
     *normal_command@page C1
-     *line_arg C1
+     *line_following_arg C1
       {spaces_before_argument:\\n}
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:The following two commands start the copyright page.}
       {spaces_after_argument:\\n}
     *normal_command@page C1
-     *line_arg C1
+     *line_following_arg C1
       {spaces_before_argument:\\n}
     *normal_command@vskip C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:0pt plus 1filll}
       {spaces_after_argument:\\n}
     *normal_command@insertcopying C1 l22
     |global_command_number:{1}
-     *line_arg C1
+     *line_following_arg C1
       {spaces_before_argument:\\n}
     *normal_command@end C1 l23
     |text_arg:{titlepage}

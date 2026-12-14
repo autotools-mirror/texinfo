@@ -55,7 +55,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
    *table_entry C2
     *table_term C2
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment in table}
        {spaces_after_argument:\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
        {spaces_after_argument:\\n}
      *inter_item C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment between item and itemx}
         {spaces_after_argument:\\n}
@@ -138,12 +138,12 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
         {normal_text:index entry between item and itemx}
         {spaces_after_argument:\\n}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:and a comment}
         {spaces_after_argument:\\n}
       *normal_command@comment C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:and another comment}
         {spaces_after_argument:\\n}
@@ -169,7 +169,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      *inter_item C3
       {empty_line:\\n}
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment between lines}
         {spaces_after_argument:\\n}
@@ -184,7 +184,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
     *table_definition C2
      {empty_line:\\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment at end}
        {spaces_after_argument:\\n}
@@ -251,7 +251,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
        {normal_text:cindex in table}
        {spaces_after_argument: \\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment in table}
        {spaces_after_argument:\\n}
@@ -316,7 +316,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
        {normal_text:samp cindex in table}
        {spaces_after_argument: \\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:samp comment in table}
        {spaces_after_argument:\\n}
@@ -469,7 +469,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
        {normal_text:cindex first}
        {spaces_after_argument:\\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:commant}
        {spaces_after_argument:\\n}

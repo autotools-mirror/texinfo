@@ -20,7 +20,7 @@ $result_tree_text{'comment_and_itemx_before_item'} = '*document_root C1
    *table_entry C1
     *table_term C2
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment}
        {spaces_after_argument:\\n}

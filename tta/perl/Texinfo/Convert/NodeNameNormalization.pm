@@ -247,15 +247,8 @@ sub _convert($) {
   return '' if ($ignored_types{$element->{'type'}}
           or (exists($element->{'cmdname'})
              and (exists($ignored_brace_commands{$element->{'cmdname'}})
-                 # here ignore the 'regular' line commands
-                 or (exists($element->{'contents'})
-                     and $element->{'contents'}->[0]->{'type'} eq 'line_arg')
-                 # here ignore the root-level line commands, @node and
-                 # sectioning commands
-                 or (exists($element->{'contents'})
-                   and $element->{'contents'}->[0]->{'type'} eq 'arguments_line'
-                   and exists($element->{'contents'}->[0]->{'contents'})
- and $element->{'contents'}->[0]->{'contents'}->[0]->{'type'} eq 'line_arg'))));
+                 or (exists($Texinfo::Commands::line_commands{
+                                               $element->{'cmdname'}})))));
   if (exists($element->{'cmdname'})) {
     my $cmdname = $element->{'cmdname'};
     if (exists($normalize_node_nobrace_symbol_text{$cmdname})) {

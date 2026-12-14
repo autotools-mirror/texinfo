@@ -78,7 +78,7 @@ $result_tree_text{'style_not_closed_root_commands'} = '*document_root C6
      {normal_text:still not closed\\n}
      {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

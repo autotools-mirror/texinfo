@@ -168,7 +168,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
        {spaces_after_argument:\\n}
      *inter_item C1
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment}
         {spaces_after_argument:\\n}

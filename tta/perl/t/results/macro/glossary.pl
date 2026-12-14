@@ -165,8 +165,7 @@ $result_tree_text{'glossary'} = '*document_root C5
        >{normal_text:ifnothtml}
        >{spaces_after_argument:\\n}
    *normal_command@unmacro C1
-   |misc_args:A{expandglossary}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:expandglossary}
      {spaces_after_argument:\\n}
@@ -194,8 +193,7 @@ $result_tree_text{'glossary'} = '*document_root C5
       {normal_text:macro}
       {spaces_after_argument:\\n}
    *normal_command@unmacro C1
-   |misc_args:A{glossarytext}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:glossarytext}
      {spaces_after_argument:\\n}
@@ -263,8 +261,7 @@ $result_tree_text{'glossary'} = '*document_root C5
        >{normal_text:ifnothtml}
        >{spaces_after_argument:\\n}
    *normal_command@unmacro C1
-   |misc_args:A{expandglossary}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:expandglossary}
      {spaces_after_argument:\\n}
@@ -292,8 +289,7 @@ $result_tree_text{'glossary'} = '*document_root C5
       {normal_text:macro}
       {spaces_after_argument:\\n}
    *normal_command@unmacro C1
-   |misc_args:A{glossarytext}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:glossarytext}
      {spaces_after_argument:\\n}

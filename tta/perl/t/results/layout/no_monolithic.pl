@@ -93,11 +93,11 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@contents C1 no_monolithic.texi:l19
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   *normal_command@shortcontents C1 no_monolithic.texi:l20
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 no_monolithic.texi:l22
@@ -108,7 +108,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
     {normal_text:cp}
     {spaces_after_argument:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

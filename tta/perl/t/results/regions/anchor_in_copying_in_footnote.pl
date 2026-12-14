@@ -59,12 +59,12 @@ $result_tree_text{'anchor_in_copying_in_footnote'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@insertcopying C1 l14
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l16
   |global_command_number:{2}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C2

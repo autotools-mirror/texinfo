@@ -34,13 +34,11 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@set C1
-   |misc_args:A{somevar|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:somevar}
      {spaces_after_argument:\\n}
    *normal_command@set C1
-   |misc_args:A{anothervar|}
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@conditionals C1
@@ -59,7 +57,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
        >{spaces_before_argument: }
        >{normal_text:anothervar}
        >{spaces_after_argument:\\n}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:anothervar}
      {spaces_after_argument:\\n}
@@ -98,13 +96,11 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@set C1
-  |misc_args:A{somevar|}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:somevar}
     {spaces_after_argument:\\n}
   *normal_command@clear C1
-  |misc_args:A{anothervar}
   >SOURCEMARKS
   >macro_expansion<start;2>
    >*macro_call@conditionals C1
@@ -137,7 +133,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{spaces_before_argument: }
       >{normal_text:anothervar}
       >{spaces_after_argument:\\n}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:anothervar}
     {spaces_after_argument:\\n}
@@ -162,13 +158,11 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@clear C1
-  |misc_args:A{somevar}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:somevar}
     {spaces_after_argument:\\n}
   *normal_command@set C1
-  |misc_args:A{anothervar|}
   >SOURCEMARKS
   >macro_expansion<start;3>
    >*macro_call@conditionals C1
@@ -194,19 +188,17 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >>SOURCEMARKS
       >>macro_expansion<end;3><p:5>
       >{spaces_after_argument:\\n}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:anothervar}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@clear C1
-  |misc_args:A{somevar}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:somevar}
     {spaces_after_argument:\\n}
   *normal_command@clear C1
-  |misc_args:A{anothervar}
   >SOURCEMARKS
   >macro_expansion<start;4>
    >*macro_call@conditionals C1
@@ -232,7 +224,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >>SOURCEMARKS
       >>macro_expansion<end;4><p:5>
       >{spaces_after_argument:\\n}
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:anothervar}
     {spaces_after_argument:\\n}

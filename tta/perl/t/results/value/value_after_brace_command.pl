@@ -11,17 +11,21 @@ use Encode;
 $result_tree_text{'value_after_brace_command'} = '*document_root C1
  *before_node_section C2
   *preamble C3
-   *normal_command@set C1
-   |misc_args:A{bracedletter|{a}}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:bracedletter {a}}
+     {raw:bracedletter}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:{a}}
      {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{unknowncmd|@unknown}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:unknowncmd @unknown}
+     {raw:unknowncmd}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:@unknown}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C12

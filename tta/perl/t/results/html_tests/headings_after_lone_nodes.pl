@@ -87,14 +87,14 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:comment}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l20
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@frenchspacing C1 l22

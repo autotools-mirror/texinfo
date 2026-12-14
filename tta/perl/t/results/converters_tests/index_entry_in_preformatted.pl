@@ -68,7 +68,7 @@ $result_tree_text{'index_entry_in_preformatted'} = '*document_root C5
       {normal_text:other}
       {spaces_after_argument: }
       *normal_command@c C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment}
         {spaces_after_argument:\\n}

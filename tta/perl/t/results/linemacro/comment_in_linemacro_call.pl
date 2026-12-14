@@ -41,7 +41,7 @@ $result_tree_text{'comment_in_linemacro_call'} = '*document_root C1
      {normal_text:\\n}
      {normal_text:something }
      *normal_command@comment C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:in} d}
        {spaces_after_argument:\\n}

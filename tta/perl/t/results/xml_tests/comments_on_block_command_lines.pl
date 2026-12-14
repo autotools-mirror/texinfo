@@ -16,7 +16,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *block_line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:x}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@bullet l9
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
       *brace_container
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *block_line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -130,7 +130,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:a}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -153,7 +153,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@asis l25
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:table}
        {spaces_after_argument:\\n}
@@ -176,7 +176,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *block_line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:quot no arg}
        {spaces_after_argument:\\n}
@@ -196,7 +196,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:quotarg}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:quot arg}
        {spaces_after_argument:\\n}
@@ -214,7 +214,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *block_line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -232,7 +232,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *block_line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -259,7 +259,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:second arg}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -285,7 +285,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:third}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -313,7 +313,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:fourth}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -331,7 +331,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *block_line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -356,7 +356,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {normal_text:0.4 0.6}
        {spaces_after_argument: }
        *normal_command@c C1
-        *line_arg C3
+        *line_following_arg C3
          {spaces_before_argument: }
          {raw:comm}
          {spaces_after_argument:\\n}
@@ -392,7 +392,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
       {normal_text:bbb}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:c}
        {spaces_after_argument:\\n}
@@ -429,7 +429,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:g}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -447,7 +447,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *block_line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}
@@ -465,7 +465,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *block_line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:comm}
        {spaces_after_argument:\\n}

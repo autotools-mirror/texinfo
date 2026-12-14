@@ -12,7 +12,7 @@ $result_tree_text{'vskip'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@vskip C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:0pt plus 1filll}
     {spaces_after_argument:\\n}

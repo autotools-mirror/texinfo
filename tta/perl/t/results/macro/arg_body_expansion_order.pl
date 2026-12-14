@@ -49,8 +49,7 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
      >*brace_arg C1
       >{macro_call_arg_text:@othermacro{}}
    *normal_command@unmacro C1
-   |misc_args:A{othermacro}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:othermacro}
      {spaces_after_argument:\\n}

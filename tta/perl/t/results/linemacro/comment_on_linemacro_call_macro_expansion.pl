@@ -60,7 +60,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
    >SOURCEMARKS
    >linemacro_expansion<end;1><p:9>
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:in comment text}
      {spaces_after_argument:\\n}

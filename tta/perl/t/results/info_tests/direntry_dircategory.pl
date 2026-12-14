@@ -184,7 +184,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
    {normal_text:In chapter\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

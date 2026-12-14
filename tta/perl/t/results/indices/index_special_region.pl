@@ -117,7 +117,7 @@ $result_tree_text{'index_special_region'} = '*document_root C7
     {empty_line:\\n}
     *normal_command@insertcopying C1 index_special_region.texi:l30
     |global_command_number:{1}
-     *line_arg C1
+     *line_following_arg C1
       {spaces_before_argument:\\n}
     *normal_command@end C1 index_special_region.texi:l31
     |text_arg:{titlepage}
@@ -153,14 +153,14 @@ $result_tree_text{'index_special_region'} = '*document_root C7
     {normal_text:Chapter}
     {spaces_after_argument:  }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:note this chapter is not associated to a node}
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 index_special_region.texi:l37
   |global_command_number:{2}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C6
@@ -334,7 +334,7 @@ $result_tree_text{'index_special_region'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@insertcopying C1 index_special_region.texi:l74
   |global_command_number:{3}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 index_special_region.texi:l76
@@ -354,10 +354,10 @@ $result_tree_text{'index_special_region'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@contents C1 index_special_region.texi:l79
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

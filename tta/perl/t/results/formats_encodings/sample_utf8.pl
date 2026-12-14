@@ -13,7 +13,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
   *before_beginning C2
    {raw:\\input texinfo   @c -*-texinfo-*-\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:%**start of header}
      {spaces_after_argument:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
      {normal_text:UTF-8}
      {spaces_after_argument:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:%**end of header}
      {spaces_after_argument:\\n}
@@ -70,18 +70,18 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
       {normal_text:标题示例 ĄĘ ae ąę Â ù}
       {spaces_after_argument:\\n}
     *normal_command@page C1
-     *line_arg C1
+     *line_following_arg C1
       {spaces_before_argument:\\n}
     *paragraph C2
      {normal_text:Texinfo中文示例\\n}
      *normal_command@vskip C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:0pt plus 1filll}
        {spaces_after_argument:\\n}
     *normal_command@insertcopying C1 sample_utf8.texi:l20
     |global_command_number:{1}
-     *line_arg C1
+     *line_following_arg C1
       {spaces_before_argument:\\n}
     *normal_command@end C1 sample_utf8.texi:l21
     |text_arg:{titlepage}
@@ -91,13 +91,13 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
       {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:Output the table of the contents at the beginning.}
      {spaces_after_argument:\\n}
    *normal_command@contents C1 sample_utf8.texi:l24
    |global_command_number:{1}
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
@@ -133,7 +133,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
      >{spaces_before_argument: }
      >{normal_text:ifnottex}
      >{spaces_after_argument:\\n}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 sample_utf8.texi:l33
@@ -304,7 +304,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

@@ -12,8 +12,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
  *before_node_section C2
   *preamble C2
    *normal_command@set C1
-   |misc_args:A{x|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:x}
      {spaces_after_argument:\\n}
@@ -26,7 +25,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{spaces_before_argument: }
        >{normal_text:x}
        >*normal_command@c C1
-        >*line_arg C2
+        >*line_following_arg C2
          >{raw:}
          >{spaces_after_argument:\\n}
   *paragraph C6
@@ -46,7 +45,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{spaces_before_argument: }
        >{normal_text:x}
        >*normal_command@c C1
-        >*line_arg C3
+        >*line_following_arg C3
          >{spaces_before_argument: }
          >{raw:comm}
          >{spaces_after_argument:\\n}
@@ -66,7 +65,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{spaces_before_argument: }
        >{normal_text:x}
        >*normal_command@c C1
-        >*line_arg C2
+        >*line_following_arg C2
          >{raw:@ggg}
          >{spaces_after_argument:\\n}
    {normal_text:Y3\\n}
@@ -86,7 +85,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{normal_text:x}
        >{spaces_after_argument: }
        >*normal_command@c C1
-        >*line_arg C2
+        >*line_following_arg C2
          >{raw:}
          >{spaces_after_argument:\\n}
    {normal_text:Y4\\n}
@@ -106,7 +105,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{normal_text:x}
        >{spaces_after_argument: }
        >*normal_command@c C1
-        >*line_arg C3
+        >*line_following_arg C3
          >{spaces_before_argument: }
          >{raw:comm}
          >{spaces_after_argument:\\n}
@@ -127,7 +126,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{normal_text:x}
        >{spaces_after_argument: }
        >*normal_command@c C1
-        >*line_arg C2
+        >*line_following_arg C2
          >{raw:@ggg}
          >{spaces_after_argument:\\n}
    {normal_text:Y6\\n}

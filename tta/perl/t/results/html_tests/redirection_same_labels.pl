@@ -42,17 +42,17 @@ NodeForward: [U1]
    *menu_comment C1
     *preformatted C3
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:* @"i::}
        {spaces_after_argument:\\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:* @~{@dotless{i}}::}
        {spaces_after_argument:\\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:* @^i::}
        {spaces_after_argument:\\n}

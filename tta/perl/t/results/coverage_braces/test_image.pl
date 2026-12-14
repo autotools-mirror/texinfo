@@ -287,7 +287,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    {normal_text:Insertcopying\\n}
   *normal_command@insertcopying C1 l18
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l20

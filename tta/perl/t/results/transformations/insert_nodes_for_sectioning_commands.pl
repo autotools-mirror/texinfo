@@ -144,7 +144,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {normal_text:sub2}
     {spaces_after_argument: }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
       {spaces_after_argument:\\n}
@@ -228,7 +228,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:}
 ';
 

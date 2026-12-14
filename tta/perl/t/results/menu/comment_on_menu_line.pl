@@ -25,7 +25,7 @@ $result_tree_text{'comment_on_menu_line'} = '*document_root C4
     *block_line_arg C2
      {spaces_before_argument:  }
      *normal_command@c C1
-      *line_arg C2
+      *line_following_arg C2
        {raw:}
        {spaces_after_argument:\\n}
    *menu_entry C4 l4

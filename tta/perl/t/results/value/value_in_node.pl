@@ -11,11 +11,13 @@ use Encode;
 $result_tree_text{'value_in_node'} = '*document_root C6
  *before_node_section C1
   *preamble C2
-   *normal_command@set C1
-   |misc_args:A{node1|Node 1}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:node1 Node 1}
+     {raw:node1}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:Node 1}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
@@ -117,11 +119,13 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     {normal_text:Chapter 1}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
-  *normal_command@set C1
-  |misc_args:A{sec1|Section 1.1}
-   *line_arg C3
+  *normal_command@set C2
+   *line_following_arg C2
     {spaces_before_argument: }
-    {raw:sec1 Section 1.1}
+    {raw:sec1}
+   *line_following_arg C3
+    {spaces_before_argument: }
+    {raw:Section 1.1}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l15

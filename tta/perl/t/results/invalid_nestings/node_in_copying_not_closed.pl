@@ -39,7 +39,7 @@ $result_tree_text{'node_in_copying_not_closed'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@insertcopying C1 l9
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
 ';
 

@@ -41,7 +41,7 @@ $result_tree_text{'caption_not_closed'} = '*document_root C2
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

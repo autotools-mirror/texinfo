@@ -229,7 +229,6 @@ a@sup{h}@sub{l} ahl
 @page
 
 
-
 need 1002
 
 @clicksequence{click @click{} A} click -> A
@@ -1085,7 +1084,6 @@ a@sup{h}@sub{l} ahl
 @sp 2
 
 @page
-
 
 
 need 1002
@@ -1971,7 +1969,6 @@ a@sup{h}@sub{l} ahl
 @page
 
 
-
 need 1002
 
 @clicksequence{click @click{} A} click -> A
@@ -2822,7 +2819,6 @@ a@sup{h}@sub{l} ahl
 @sp 2
 
 @page
-
 
 
 need 1002

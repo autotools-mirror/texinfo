@@ -120,7 +120,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
    {empty_line:\\n}
    *normal_command@contents C1 things_before_setfilename.texi:l32
    |global_command_number:{1}
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
    *normal_command@menu C3 things_before_setfilename.texi:l34

@@ -41,7 +41,7 @@ $result_tree_text{'contents_at_end_document'} = '*document_root C4
   {empty_line:\\n}
   *normal_command@contents C1 l6
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
 ';
 

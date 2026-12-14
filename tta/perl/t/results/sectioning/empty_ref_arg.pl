@@ -61,7 +61,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
     *brace_arg C6
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:aaa}
        {spaces_after_argument:\\n}
@@ -69,19 +69,19 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
      *normal_command@ 
      {spaces_after_argument:\\n}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:ggg}
        {spaces_after_argument:\\n}
     *brace_arg C3
      {spaces_before_argument: }
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:fff}
        {spaces_after_argument:\\n}
      *normal_command@c C1
-      *line_arg C2
+      *line_following_arg C2
        {raw:}
        {spaces_after_argument:\\n}
    {normal_text:\\n}

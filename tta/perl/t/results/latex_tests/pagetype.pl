@@ -12,11 +12,11 @@ $result_tree_text{'pagetype'} = '*document_root C6
  *before_node_section C1
   *preamble C4
    *normal_command@afourpaper C1 l1
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
    *normal_command@afourwide C1 l3
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
@@ -55,7 +55,7 @@ $result_tree_text{'pagetype'} = '*document_root C6
     {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@smallbook C1 l11
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   {spaces_before_paragraph: }
@@ -65,7 +65,7 @@ $result_tree_text{'pagetype'} = '*document_root C6
   *paragraph C2
    {normal_text:In smallbook\\n}
    *normal_command@afourpaper C1 l16
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C1

@@ -30,11 +30,11 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@contents C1 l4
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   *normal_command@shortcontents C1 l5
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {chap@^e}

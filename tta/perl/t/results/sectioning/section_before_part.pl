@@ -34,7 +34,7 @@ $result_tree_text{'section_before_part'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@contents C1 l5
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
 ';
 

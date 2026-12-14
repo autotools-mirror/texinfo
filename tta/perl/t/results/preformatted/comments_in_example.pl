@@ -20,13 +20,13 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
    *preformatted C4
     {normal_text:line }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
       {spaces_after_argument:\\n}
     {normal_text:second line }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
       {spaces_after_argument:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
    *preformatted C2
     {normal_text:line }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
       {spaces_after_argument:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
    *preformatted C4
     {normal_text:line }
     *normal_command@c C1
-     *line_arg C3
+     *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
       {spaces_after_argument:\\n}

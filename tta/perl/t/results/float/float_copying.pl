@@ -130,7 +130,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@insertcopying C1 l29
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l31
@@ -175,11 +175,11 @@ $result_tree_text{'float_copying'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@insertcopying C1 l38
   |global_command_number:{2}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   *normal_command@insertcopying C1 l39
   |global_command_number:{3}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l41

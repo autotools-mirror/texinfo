@@ -84,15 +84,20 @@ sub singular_collect_values($$$)
   my $collected_commands = Texinfo::Common::collect_commands_list_in_tree(
                                                 $tree, \@gathered_commands);
   foreach my $element (@{$collected_commands}) {
-    if (exists($element->{'extra'})
-        and exists($element->{'extra'}->{'misc_args'})) {
-      my $flag = $element->{'extra'}->{'misc_args'}->[0];
-      if (exists($version_values->{$flag})) {
-        my $value = '';
-        if (scalar(@{$element->{'extra'}->{'misc_args'}}) > 1) {
-          $value = $element->{'extra'}->{'misc_args'}->[1];
+    if (exists($element->{'contents'})) {
+      my @flag_value;
+      foreach my $content (@{$element->{'contents'}}) {
+        my ($text, $surplus_arg)
+          = Texinfo::Common::simple_arg_text($content);
+        if (defined($text)) {
+          push @flag_value, $text;
         }
-        $version_values->{$flag} = $value;
+      }
+      if (scalar(@flag_value) == 2) {
+        my ($flag, $value) = @flag_value;
+        if (exists($version_values->{$flag})) {
+          $version_values->{$flag} = $value;
+        }
       }
     }
   }

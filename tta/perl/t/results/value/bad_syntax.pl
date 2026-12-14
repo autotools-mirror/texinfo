@@ -14,44 +14,44 @@ $result_tree_text{'bad_syntax'} = '*document_root C1
    {empty_line:\\n}
   *preamble C11
    *normal_command@set C1
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    *normal_command@set C1
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument: \\n}
    *normal_command@set C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:?}
      {spaces_after_argument:\\n}
    *normal_command@set C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw::-/ hey!}
      {spaces_after_argument:\\n}
    *normal_command@set C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:a@b}
      {spaces_after_argument:\\n}
    *normal_command@set C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw::-" bad}
      {spaces_after_argument:\\n}
    *normal_command@set C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:} no}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@clear C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:aaa ggg}
      {spaces_after_argument:\\n}
    *normal_command@clear C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:and{other}
      {spaces_after_argument:\\n}

@@ -30,7 +30,7 @@ $result_tree_text{'contents_in_document'} = '*document_root C4
   {empty_line:\\n}
   *normal_command@contents C1 l4
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l6 {chap}

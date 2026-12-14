@@ -11,35 +11,41 @@ use Encode;
 $result_tree_text{'value_expansion_in_include'} = '*document_root C3
  *before_node_section C1
   *preamble C9
-   *normal_command@set C1
-   |misc_args:A{testvar|incl-incl.txi}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:testvar incl-incl.txi}
+     {raw:testvar}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:incl-incl.txi}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:test - in the variable name, and concatenation of text after.}
      {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{test-var|incl-incl.tx}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:test-var incl-incl.tx}
+     {raw:test-var}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:incl-incl.tx}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    *normal_command@c C1
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:test - in the variable name, and concatenation of text before and after.}
      {spaces_after_argument:\\n}
-   *normal_command@set C1
-   |misc_args:A{test_var|ncl-incl.tx}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:test_var ncl-incl.tx}
+     {raw:test_var}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:ncl-incl.tx}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
    {empty_line:\\n}

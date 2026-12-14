@@ -314,7 +314,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_arg C3
+   *line_following_arg C3
     {spaces_before_argument: }
     {raw:before 2026 was a reference to the mtexinfo external manual}
     {spaces_after_argument:\\n}
@@ -565,7 +565,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
      {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

@@ -28,7 +28,7 @@ $result_tree_text{'insert_copying_and_paragraph'} = '*document_root C1
    {normal_text:Insertcopying\\n}
   *normal_command@insertcopying C1 l6
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
 ';
 

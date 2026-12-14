@@ -14,8 +14,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
    {empty_line:\\n}
   *preamble C7
    *normal_command@set C1
-   |misc_args:A{a|}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:a}
      {spaces_after_argument:\\n}
@@ -42,8 +41,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
        >{normal_text:a}
        >{spaces_after_argument:\\n}
    *normal_command@unmacro C1
-   |misc_args:A{truc}
-    *line_arg C3
+    *line_following_arg C3
      {spaces_before_argument: }
      {raw:truc}
      {spaces_after_argument:\\n}

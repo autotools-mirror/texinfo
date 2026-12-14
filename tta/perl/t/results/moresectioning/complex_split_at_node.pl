@@ -714,10 +714,10 @@ NodeUp: [U0]
   {empty_line:\\n}
   *normal_command@contents C1 complex_sectioning_case.texi:l84
   |global_command_number:{1}
-   *line_arg C1
+   *line_following_arg C1
     {spaces_before_argument:\\n}
  *normal_command@bye C1
-  *line_arg C1
+  *line_following_arg C1
    {spaces_before_argument:\\n}
 ';
 

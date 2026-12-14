@@ -12,7 +12,7 @@ $result_tree_text{'unknown_node_in_menu_novalidate'} = '*document_root C2
  *before_node_section C1
   *preamble C2
    *normal_command@novalidate C1 l1
-    *line_arg C1
+    *line_following_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C3 l3 {first}

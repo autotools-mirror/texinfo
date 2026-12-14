@@ -20,7 +20,7 @@ $result_tree_text{'multitable_bracketed_prototype_empty_not_closed_comment'} = '
      {spaces_before_argument: }
      *bracketed_arg C1 l2
       *normal_command@comment C1
-       *line_arg C3
+       *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment}
         {spaces_after_argument:\\n}

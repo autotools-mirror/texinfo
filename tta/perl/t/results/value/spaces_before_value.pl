@@ -11,11 +11,13 @@ use Encode;
 $result_tree_text{'spaces_before_value'} = '*document_root C1
  *before_node_section C2
   *preamble C2
-   *normal_command@set C1
-   |misc_args:A{var|val}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:var val}
+     {raw:var}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:val}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
   *paragraph C1

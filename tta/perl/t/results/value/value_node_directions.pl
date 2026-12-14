@@ -11,11 +11,13 @@ use Encode;
 $result_tree_text{'value_node_directions'} = '*document_root C7
  *before_node_section C1
   *preamble C2
-   *normal_command@set C1
-   |misc_args:A{a--foo|bar}
-    *line_arg C3
+   *normal_command@set C2
+    *line_following_arg C2
      {spaces_before_argument: }
-     {raw:a--foo bar}
+     {raw:a--foo}
+    *line_following_arg C3
+     {spaces_before_argument: }
+     {raw:bar}
      {spaces_after_argument:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}

@@ -104,7 +104,7 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
      {spaces_before_argument:  }
      {normal_text:es}
      *normal_command@c C1
-      *line_arg C3
+      *line_following_arg C3
        {spaces_before_argument: }
        {raw:in comment}
        {spaces_after_argument:\\n}

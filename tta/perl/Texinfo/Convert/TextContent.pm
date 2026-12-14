@@ -67,6 +67,7 @@ foreach my $type (
 foreach my $type (
             'after_end',
             'before_beginning',
+            'index_entry_command',
             ) {
   $ignored_types{$type} = 1;
 }
@@ -151,9 +152,8 @@ sub _convert($$) {
                  or ($element->{'cmdname'} eq 'menu'
                      and $self->get_conf('FORMAT_MENU') eq 'nomenu')
              # here ignore most of the line commands
-                 or (exists($element->{'contents'})
-                     and ($element->{'contents'}->[0]->{'type'} eq 'line_arg'
-                          or $element->{'contents'}->[0]->{'type'} eq 'rawline_arg')
+                 or (exists($Texinfo::Commands::line_commands{
+                                          $element->{'cmdname'}})
                      and !exists(
                       $self->{'formatted_line_commands'}->{$data_cmdname})))));
   if (exists($element->{'text'})) {
