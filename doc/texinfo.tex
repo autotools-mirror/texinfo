@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-13.19}
+\def\texinfoversion{2026-12-14.19}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4773,6 +4773,25 @@ $$%
   \advance\havail by -1\multitableindent
   \iftximultitableborders\setmultitablewidth\fi
   %
+  % Hook @headitem and @item to start the \halign.  This avoids starting
+  % an extra row of the alignment with any extra material before the first
+  % row, such as a comment or conditional command.
+  \let\realheaditem\headitem
+  \let\realitem\item
+  \def\headitem{%
+    \let\headitem\realheaditem
+    \let\item\realitem
+    \startmultitablehalign
+    \headitem
+  }%
+  \def\item{%
+    \let\headitem\realheaditem
+    \let\item\realitem
+    \startmultitablehalign
+    \item
+  }%
+}
+\def\startmultitablehalign{%
   % This preamble sets up a generic cell template, which will
   % be used for each cell in the multitable.  \colcount starts at 0
   % at the beginning of a row and is incremented for each column.

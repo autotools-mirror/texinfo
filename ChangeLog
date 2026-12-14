@@ -1,3 +1,21 @@
+2026-12-14  Gavin Smith <gavinsmith0123@gmail.com>
+
+	No extra halign row for @c or @iftex before @headitem or @item
+
+	* doc/texinfo.tex (\domultitable, \startmultitablealign):
+	Break part of macro that starts the \halign into a separate macro
+	and hook @headitem and @item to start this macro.  This avoids an
+	extra row of the halign being started for input like:
+	
+	@multitable {foo} {bar}
+	@iftex
+	@headitem foo @tab bar
+	@end iftex
+	@end multitable
+	
+	TeX would see the first token @iftex and immediately start the
+	template for the first cell in a new row.
+
 2026-12-13  Gavin Smith <gavinsmith0123@gmail.com>
 
 	Correct borders for indented multitable
