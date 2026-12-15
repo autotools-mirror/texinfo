@@ -1546,7 +1546,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |index_entry:I{fn,22}
    |original_def_cmdname:{defun}
     *block_line_arg C11
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1

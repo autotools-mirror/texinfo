@@ -43,7 +43,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
    |omit_def_name_space:{1}
    |original_def_cmdname:{defun}
     *block_line_arg C12
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -71,7 +71,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
    |omit_def_name_space:{1}
    |original_def_cmdname:{defunx}
     *line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1

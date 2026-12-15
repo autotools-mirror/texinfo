@@ -31,7 +31,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
      |index_entry:I{fn,2}
      |original_def_cmdname:{defun}
       *block_line_arg C7
-       (i){spaces_before_argument: }
+       (a){spaces_before_argument: }
        *def_category C1
        |added_for_definition:{1}
         *def_line_arg C1
@@ -51,7 +51,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
      |index_entry:I{fn,3}
      |original_def_cmdname:{defunx}
       *line_arg C7
-       (i){spaces_before_argument: }
+       (a){spaces_before_argument: }
        *def_category C1
        |added_for_definition:{1}
         *def_line_arg C1

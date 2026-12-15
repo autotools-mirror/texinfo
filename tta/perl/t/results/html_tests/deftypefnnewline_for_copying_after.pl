@@ -22,7 +22,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
      |index_entry:I{fn,1}
      |original_def_cmdname:{deftypefun}
       *block_line_arg C9
-       (i){spaces_before_argument: }
+       (a){spaces_before_argument: }
        *def_category C1
        |added_for_definition:{1}
         *def_line_arg C1
@@ -116,7 +116,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
    |index_entry:I{fn,2}
    |original_def_cmdname:{deftypefun}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1

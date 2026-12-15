@@ -374,7 +374,7 @@ sub _print_text_element($$$;$$) {
 
   my $result = '';
   if (exists($element->{'extra_added_for_definition'})) {
-    $result .= '(i)';
+    $result .= '(a)';
   }
 
   my $element_text = _debug_protect_eol($element->{'text'});

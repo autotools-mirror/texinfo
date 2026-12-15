@@ -68,7 +68,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
    |index_entry:I{fn,3}
    |original_def_cmdname:{defun}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -91,7 +91,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
    |index_entry:I{fn,4}
    |original_def_cmdname:{defunx}
     *line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1

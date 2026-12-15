@@ -24,7 +24,7 @@ $result_tree_text{'unknown_documentscript_selection'} = '*document_root C5
      |index_entry:I{vr,1}
      |original_def_cmdname:{defivar}
       *block_line_arg C9
-       (i){spaces_before_argument: }
+       (a){spaces_before_argument: }
        *def_category C1
        |added_for_definition:{1}
         *def_line_arg C1
@@ -114,7 +114,7 @@ $result_tree_text{'unknown_documentscript_selection'} = '*document_root C5
    |index_entry:I{vr,2}
    |original_def_cmdname:{defivar}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1
@@ -156,7 +156,7 @@ $result_tree_text{'unknown_documentscript_selection'} = '*document_root C5
    |index_entry:I{vr,3}
    |original_def_cmdname:{defivar}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1
@@ -206,7 +206,7 @@ $result_tree_text{'unknown_documentscript_selection'} = '*document_root C5
    |index_entry:I{vr,4}
    |original_def_cmdname:{defivar}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1
@@ -250,7 +250,7 @@ $result_tree_text{'unknown_documentscript_selection'} = '*document_root C5
    |index_entry:I{vr,5}
    |original_def_cmdname:{defivar}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1

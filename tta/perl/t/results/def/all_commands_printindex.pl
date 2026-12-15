@@ -521,7 +521,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{fn,9}
    |original_def_cmdname:{defun}
     *block_line_arg C7
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -552,7 +552,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{fn,10}
    |original_def_cmdname:{defmac}
     *block_line_arg C7
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -583,7 +583,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{fn,11}
    |original_def_cmdname:{defspec}
     *block_line_arg C7
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -614,7 +614,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{vr,7}
    |original_def_cmdname:{defvar}
     *block_line_arg C5
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -641,7 +641,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{vr,8}
    |original_def_cmdname:{defvar}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -676,7 +676,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{vr,9}
    |original_def_cmdname:{defopt}
     *block_line_arg C5
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -703,7 +703,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{fn,12}
    |original_def_cmdname:{deftypefun}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -738,7 +738,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{vr,10}
    |original_def_cmdname:{deftypevar}
     *block_line_arg C7
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -769,7 +769,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{vr,11}
    |original_def_cmdname:{defivar}
     *block_line_arg C7
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -800,7 +800,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{vr,12}
    |original_def_cmdname:{deftypeivar}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -835,7 +835,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{fn,13}
    |original_def_cmdname:{defmethod}
     *block_line_arg C9
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -870,7 +870,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
    |index_entry:I{fn,14}
    |original_def_cmdname:{deftypemethod}
     *block_line_arg C11
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1

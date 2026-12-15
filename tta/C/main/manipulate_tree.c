@@ -716,7 +716,7 @@ print_text_element (ELEMENT *element, int level, const char *prepended,
   char *element_text = debug_protect_eol (element->e.text->text);
 
   if (element->flags & EF_added_for_definition)
-    text_append_n (result, "(i)", 3);
+    text_append_n (result, "(a)", 3);
 
   text_printf (result, "{%s:%s}\n", type_data[element->type].name,
                                     element_text);

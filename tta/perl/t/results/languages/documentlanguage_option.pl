@@ -165,7 +165,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypemethod}
     *block_line_arg C11
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1

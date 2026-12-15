@@ -17,7 +17,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypefun}
     *block_line_arg C15
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -60,7 +60,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
    |index_entry:I{fn,2}
    |original_def_cmdname:{defun}
     *block_line_arg C13
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -100,7 +100,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
    |index_entry:I{fn,3}
    |original_def_cmdname:{deftypemethod}
     *block_line_arg C17
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -147,7 +147,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
    |index_entry:I{fn,4}
    |original_def_cmdname:{defmethod}
     *block_line_arg C15
-     (i){spaces_before_argument: }
+     (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
