@@ -5942,8 +5942,8 @@ sub _new_element_at_begin_reloc($$;$) {
   return $new_e;
 }
 
-sub _add_comment_at_end($$$) {
-  my ($line_args, $text_element, $comment_cmd_text) = @_;
+sub _add_comment_at_end($$$$) {
+  my ($line_args, $text_element, $cmdname, $comment_cmd_text) = @_;
 
   chomp($comment_cmd_text);
   my $comment_len = length($comment_cmd_text);
@@ -5955,11 +5955,8 @@ sub _add_comment_at_end($$$) {
     $text_len = length($text_element->{'text'});
   }
 
-  # determine the comment command name and length before the
-  # comment argument.
-  $comment_cmd_text =~ /^(\@(comment|c))((\@|\s+).*)?/;
-  my $cmdname = $2;
-  my $command_len = length($1);
+  # determine the length before the comment argument.
+  my $command_len = length('@'.$cmdname);
 
   my $comment = Texinfo::TreeElement::new({'cmdname' => $cmdname,
                                       'type' => 'normal_command',});
@@ -6108,7 +6105,8 @@ sub _handle_line_command($$$$$$) {
         if ($command ne 'c' and $command ne 'comment'
             and $text_element->{'text'} =~ /(\@(comment|c)((\@|\s+).*)?)$/) {
           $comment_text = $1;
-          _add_comment_at_end($misc_line_args, $text_element, $comment_text);
+          _add_comment_at_end($misc_line_args, $text_element,
+                              $2, $comment_text);
         }
 
         if (defined($comment_text) and $text_element->{'text'} !~ /\S/) {

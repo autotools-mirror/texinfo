@@ -162,6 +162,7 @@ skip_to_comment (const char *text, int *has_comment)
 }
 
 /* Return end of argument before comment and whitespace. */
+/* Unused */
 static const char *
 skip_to_argument_end (const char *text, int *has_comment)
 {
@@ -177,6 +178,7 @@ skip_to_argument_end (const char *text, int *has_comment)
 
 /* Return end of argument before comment and whitespace if the
    line is followed either by whitespaces or a comment. */
+/* Unused */
 const char *
 skip_to_comment_if_comment_or_spaces (const char *after_argument,
                                       int *has_comment)
