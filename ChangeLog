@@ -1,5 +1,12 @@
 2026-12-15  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.tex (\startmultitablehalgin):
+	Avoid adding a \strut at end of table if not in horizontal mode;
+	otherwise we get extra blank vertical space if the user had a blank
+	line in their file before the next @tab or @item.
+
+2026-12-15  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* doc/texinfo.tex (\envdef): Only disable of interline spacing
 	inside \iftximultitableborders condition, and add extra vertical
 	space before the table if this condition is true.  This prevents
