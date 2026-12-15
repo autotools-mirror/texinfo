@@ -1,3 +1,12 @@
+2026-12-15  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/parsetexi/handle_commands.c (add_comment_at_end)
+	(handle_line_command), tta/perl/Texinfo/ParserNonXS.pm
+	(_isolate_leading_trailing, _add_comment_at_end)
+	(_handle_line_command): use isolate_leading_trailing systematically,
+	remove raw_line_command_arg_spaces.  Consider comment on the line for
+	all the commands except for comment commands.  Simplify code.
+
 2026-12-15  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* doc/texinfo.tex (\startmultitablehalgin):

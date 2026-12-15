@@ -52,18 +52,18 @@ $result_tree_text{'documentlanguage_unknown'} = '*document_root C6
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
-     {raw:value, }
-     {spaces_after_argument:\\n}
+     {raw:value,}
+     {spaces_after_argument: \\n}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
-     {raw:1) for the untranslated type, for the prefix of @def* and }
-     {spaces_after_argument:\\n}
+     {raw:1) for the untranslated type, for the prefix of @def* and}
+     {spaces_after_argument: \\n}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
-     {raw:2) for the @def* line commands with added index entries that need to }
-     {spaces_after_argument:\\n}
+     {raw:2) for the @def* line commands with added index entries that need to}
+     {spaces_after_argument: \\n}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument:    }
@@ -77,8 +77,8 @@ $result_tree_text{'documentlanguage_unknown'} = '*document_root C6
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
-     {raw:without using the extra documentlanguage key value, so getting it }
-     {spaces_after_argument:\\n}
+     {raw:without using the extra documentlanguage key value, so getting it}
+     {spaces_after_argument: \\n}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }

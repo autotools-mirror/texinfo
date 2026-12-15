@@ -47,26 +47,23 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
      {spaces_before_argument: }
      {raw:x}
      *normal_command@c C1
-      *line_following_arg C2
-       {raw:}
-       {spaces_after_argument:\\n}
+      *line_following_arg C1
+       {spaces_before_argument:\\n}
    *normal_command@clear C1
     *line_following_arg C4
      {spaces_before_argument: }
      {raw:y}
      {spaces_after_argument: }
      *normal_command@c C1
-      *line_following_arg C2
-       {raw:}
-       {spaces_after_argument:\\n}
+      *line_following_arg C1
+       {spaces_before_argument:\\n}
    *normal_command@clear C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:z g}
      *normal_command@c C1
-      *line_following_arg C2
-       {raw:}
-       {spaces_after_argument:\\n}
+      *line_following_arg C1
+       {spaces_before_argument:\\n}
    *normal_command@clear C1
     *line_following_arg C4
      {spaces_before_argument: }

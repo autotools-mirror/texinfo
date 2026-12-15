@@ -20,9 +20,8 @@ $result_tree_text{'empty_comment'} = '*document_root C1
       *line_arg C2
        {spaces_before_argument: }
        *normal_command@c C1
-        *line_following_arg C2
-         {raw:}
-         {spaces_after_argument:\\n}
+        *line_following_arg C1
+         {spaces_before_argument:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *line_arg C2

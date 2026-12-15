@@ -25,9 +25,8 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{spaces_before_argument: }
        >{normal_text:x}
        >*normal_command@c C1
-        >*line_following_arg C2
-         >{raw:}
-         >{spaces_after_argument:\\n}
+        >*line_following_arg C1
+         >{spaces_before_argument:\\n}
   *paragraph C6
    {normal_text:Y1\\n}
    >SOURCEMARKS
@@ -85,9 +84,8 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{normal_text:x}
        >{spaces_after_argument: }
        >*normal_command@c C1
-        >*line_following_arg C2
-         >{raw:}
-         >{spaces_after_argument:\\n}
+        >*line_following_arg C1
+         >{spaces_before_argument:\\n}
    {normal_text:Y4\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;4><p:3>

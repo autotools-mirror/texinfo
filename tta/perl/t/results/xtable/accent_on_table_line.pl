@@ -78,9 +78,8 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
      {spaces_before_argument: }
      *normal_command@~ l11
      *normal_command@comment C1
-      *line_following_arg C2
-       {raw:}
-       {spaces_after_argument:\\n}
+      *line_following_arg C1
+       {spaces_before_argument:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l12

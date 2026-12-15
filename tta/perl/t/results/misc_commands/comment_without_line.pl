@@ -13,7 +13,7 @@ $result_tree_text{'comment_without_line'} = '*document_root C1
   *preamble C1
    *normal_command@comment C1
     *line_following_arg C1
-     {raw:}
+     {spaces_before_argument:}
 ';
 
 

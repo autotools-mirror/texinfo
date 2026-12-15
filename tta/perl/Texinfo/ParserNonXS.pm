@@ -3341,7 +3341,7 @@ sub _isolate_leading_trailing($$;$) {
           $last_element->{'type'} = 'spaces_after_argument';
         } else {
           print STDERR "NOT ISOLATING SPACES ONLY $i $e_type\n"
-            if ($self->{'conf'}->{'DEBUG'});
+            if (defined($self) and $self->{'conf'}->{'DEBUG'});
         }
       } else {
         my $new_space_element
@@ -5942,23 +5942,6 @@ sub _new_element_at_begin_reloc($$;$) {
   return $new_e;
 }
 
-sub _raw_line_command_arg_spaces($$) {
-  my ($text_element, $line_args) = @_;
-
-  if (chomp($text_element->{'text'})) {
-    my $spaces_after = Texinfo::TreeElement::new({'text' => "\n",
-                                'type' => 'spaces_after_argument'});
-    push @{$line_args->{'contents'}}, $spaces_after;
-  }
-  if ($text_element->{'text'} =~ s/^(\s+)//) {
-    my $spaces_text = $1;
-    my $spaces_before
-      = _new_element_at_begin_reloc($text_element, $spaces_text,
-                                    'spaces_before_argument');
-    unshift @{$line_args->{'contents'}}, $spaces_before;
-  }
-}
-
 sub _add_comment_at_end($$$) {
   my ($line_args, $text_element, $comment_cmd_text) = @_;
 
@@ -6016,7 +5999,7 @@ sub _add_comment_at_end($$$) {
     }
   }
 
-  _raw_line_command_arg_spaces($comment_text_element, $comment_line_args);
+  _isolate_leading_trailing(undef, $comment_line_args);
 
   push @{$line_args->{'contents'}}, $comment;
 }
@@ -6116,32 +6099,24 @@ sub _handle_line_command($$$$$$) {
       $misc_line_args->{'parent'} = $command_e;
       $command_e->{'contents'} = [$misc_line_args];
 
-      if ($command ne 'c' and $command ne 'comment'
-          and $text_element->{'text'} !~ /\S/) {
+      if ($text_element->{'text'} !~ /\S/) {
         # nothing else than spaces.  Reuse the text element as space element.
         $text_element->{'type'} = 'spaces_before_argument';
-      # note the condition on command args number, we only want lineraw
-      # commands with argument handled by _parse_rawline_command
-      # to contain comments.
-      # Currently excludes c/comment and vfill.
-      } elsif ((!$commands_args_number{$command}
-                or $command eq 'set' or $command eq 'clear'
-                or $command eq 'unmacro')
-               and $text_element->{'text'} =~ /(\@(comment|c)((\@|\s+).*)?)$/) {
-        my $comment_text = $1;
-        _add_comment_at_end($misc_line_args, $text_element, $comment_text);
-        if ($text_element->{'text'} !~ /\S/) {
+      } else {
+        my $comment_text;
+
+        if ($command ne 'c' and $command ne 'comment'
+            and $text_element->{'text'} =~ /(\@(comment|c)((\@|\s+).*)?)$/) {
+          $comment_text = $1;
+          _add_comment_at_end($misc_line_args, $text_element, $comment_text);
+        }
+
+        if (defined($comment_text) and $text_element->{'text'} !~ /\S/) {
           # nothing else than spaces after removing the comment.  Reuse the
           # text element as space element kept in info
           $text_element->{'type'} = 'spaces_before_argument';
         } else {
-          if ($command eq 'clear' or $command eq 'unmacro'
-              or $command eq 'set') {
-            _isolate_leading_trailing($self, $misc_line_args);
-          } else {
-            # keep trailing spaces except new line in text
-            _raw_line_command_arg_spaces($text_element, $misc_line_args);
-          }
+          _isolate_leading_trailing($self, $misc_line_args);
 
           if (!$commands_args_number{$command}) {
             # For commands without argument, a bogus argument is in
@@ -6150,21 +6125,6 @@ sub _handle_line_command($$$$$$) {
                          "remaining argument on \@%s line: %s"),
                            $command, $text_element->{'text'}), $source_info);
           }
-        }
-      } else { # no comment or with an argument, possibly bogus
-               # for commands without argument
-        if ($command eq 'clear' or $command eq 'unmacro'
-              or $command eq 'set') {
-          _isolate_leading_trailing($self, $misc_line_args);
-        } else {
-          _raw_line_command_arg_spaces($text_element, $misc_line_args);
-        }
-        if (!$commands_args_number{$command}) {
-          # For commands without argument, a bogus argument is in
-          # text_element.
-          _line_warn($self, sprintf(__(
-                       "remaining argument on \@%s line: %s"),
-                         $command, $text_element->{'text'}), $source_info);
         }
       }
 

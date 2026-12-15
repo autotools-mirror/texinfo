@@ -13,9 +13,10 @@ $result_tree_text{'contents_arg_and_comment'} = '*document_root C1
   *preamble C1
    *normal_command@contents C1 l1
    |global_command_number:{1}
-    *line_following_arg C3
+    *line_following_arg C4
      {spaces_before_argument: }
-     {raw:aa }
+     {raw:aa}
+     {spaces_after_argument: }
      *normal_command@comment C1
       *line_following_arg C3
        {spaces_before_argument: }
@@ -30,8 +31,8 @@ $result_texis{'contents_arg_and_comment'} = '@contents aa @comment v
 
 $result_texts{'contents_arg_and_comment'} = '';
 
-$result_errors{'contents_arg_and_comment'} = '* W l1|remaining argument on @contents line: aa 
- warning: remaining argument on @contents line: aa 
+$result_errors{'contents_arg_and_comment'} = '* W l1|remaining argument on @contents line: aa
+ warning: remaining argument on @contents line: aa
 
 ';
 

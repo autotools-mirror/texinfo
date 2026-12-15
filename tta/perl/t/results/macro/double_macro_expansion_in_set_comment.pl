@@ -57,11 +57,11 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
      *normal_command@comment C1
       *line_following_arg C3
        {spaces_before_argument: }
-       {raw:in  here after }
+       {raw:in  here after}
        >SOURCEMARKS
        >macro_expansion<end;2><p:3>
        >macro_expansion<end;1><p:8>
-       {spaces_after_argument:\\n}
+       {spaces_after_argument: \\n}
 ';
 
 

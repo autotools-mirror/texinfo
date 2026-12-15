@@ -81,9 +81,8 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
        {raw:fff}
        {spaces_after_argument:\\n}
      *normal_command@c C1
-      *line_following_arg C2
-       {raw:}
-       {spaces_after_argument:\\n}
+      *line_following_arg C1
+       {spaces_before_argument:\\n}
    {normal_text:\\n}
 ';
 

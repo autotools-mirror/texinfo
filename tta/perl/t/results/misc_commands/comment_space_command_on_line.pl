@@ -143,8 +143,8 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     *normal_command@c C1
      *line_following_arg C3
       {spaces_before_argument: }
-      {raw:printindex }
-      {spaces_after_argument:\\n}
+      {raw:printindex}
+      {spaces_after_argument: \\n}
   {empty_line:\\n}
   *normal_command@float C3 l19
   |float_number:{1.1}

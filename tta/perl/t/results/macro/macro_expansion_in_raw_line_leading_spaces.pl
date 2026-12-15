@@ -63,9 +63,8 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
      >SOURCEMARKS
      >macro_expansion<end;2>
      *normal_command@c C1
-      *line_following_arg C2
-       {raw:}
-       {spaces_after_argument:\\n}
+      *line_following_arg C1
+       {spaces_before_argument:\\n}
 ';
 
 
