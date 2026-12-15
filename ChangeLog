@@ -1,3 +1,10 @@
+2026-12-15  Gavin Smith <gavinsmith0123@gmail.com>
+
+	* doc/texinfo.tex (\envdef): Only disable of interline spacing
+	inside \iftximultitableborders condition, and add extra vertical
+	space before the table if this condition is true.  This prevents
+	the mulititable being too close to preceding text.
+
 2026-12-14  Patrice Dumas  <pertusus@free.fr>
 
 	* contrib/read_dump_tree/read_texinfo_tree_xml.py (set_attributes):

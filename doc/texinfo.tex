@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-14.21}
+\def\texinfoversion{2026-12-15.20}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -4743,10 +4743,14 @@ $$%
   \overfullrule=0pt
   \multitableindent=\leftskip
   %
-  % Always add 0pt between rows of the table.  This avoids gaps when adding
-  % vertical borders.  The \halign preamble uses \strut so we should have
-  % correct spacing.
-  \lineskip=0pt \lineskiplimit=\maxdimen
+  \iftximultitableborders
+    % Always add 0pt between rows of the table.  This avoids gaps when adding
+    % vertical borders.  The \halign preamble uses \strut so we should have
+    % correct spacing.
+    \lineskip=0pt \lineskiplimit=\maxdimen
+    \vskip4pt
+  \fi
+  %
   \global\colcount=0
   %
   \everycr = {%
