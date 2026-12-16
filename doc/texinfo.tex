@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-15.21}
+\def\texinfoversion{2026-12-16.16}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -159,6 +159,10 @@
 % scratch dimen registers
 \newdimen\dimenA
 \newdimen\dimenB
+
+% scratch box registers
+\newbox\boxA
+\newbox\boxB
 
 % Give the space character the catcode for a space.
 \def\spaceisspace{\catcode`\ =10\relax}
@@ -1030,8 +1034,6 @@ where each line of input produces a line of output.}
 \newtoks\toksB
 \newtoks\toksC
 \newtoks\toksD
-\newbox\boxA
-\newbox\boxB
 \newif\ifpdf
 \newif\ifpdfmakepagedest
 
@@ -10363,7 +10365,7 @@ might help (with 'rm \jobname.?? \jobname.??s')%
   \penalty 1000
   \vskip 0pt plus -5\baselineskip
   %
-  \vtop\bgroup
+  \setbox\boxA=\vtop\bgroup
     \def\floattype{#1}%
     \def\floatlabel{#2}%
     \def\floatloc{#3}% we do nothing with this yet.
@@ -10476,6 +10478,18 @@ might help (with 'rm \jobname.?? \jobname.??s')%
       }%
     \fi
   \egroup  % end of \vtop
+  %
+  % If box with the contents of the float is unlikely to fit on one
+  % page, allow it to split across pages.
+  \dimenA=\ht\boxA
+  \advance\dimenA by\dp\boxA
+  \advance\dimenA by -3\baselineskip
+  %
+  \ifdim\dimenA > \vsize
+    \unvbox\boxA
+  \else
+    \box\boxA
+  \fi
   %
   \checkinserts
 }
