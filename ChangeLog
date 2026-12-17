@@ -1,3 +1,15 @@
+2026-12-17  Gavin Smith <gavinsmith0123@gmail.com>
+
+	En dash and em dash in @verbatim
+
+	* doc/texinfo.tex (\unicodechardefs):
+	Provide alternative outputs for en dash (U+2013) and em dash
+	(U+2014) if in a fixed width font, as the "--" and "---" ligatures
+	don't exist in these fonts.
+	
+	Report from Werner Lemberg, who found that these would display
+	as "--" and "---" respectively in a @verbatim environment.
+
 2026-12-16  Gavin Smith <gavinsmith0123@gmail.com>
 
 	Allow long @float to split across pages

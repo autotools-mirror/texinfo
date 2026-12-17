@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-16.16}
+\def\texinfoversion{2026-12-17.20}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -12077,8 +12077,8 @@ directory should work if nowhere else does.}
   \DeclareUnicodeCharacter{2007}{\hphantom{0}}%
   %
   % Punctuation
-  \DeclareUnicodeCharacter{2013}{--}%
-  \DeclareUnicodeCharacter{2014}{---}%
+  \DeclareUnicodeCharacter{2013}{\ifusingtt{-}{--}}%
+  \DeclareUnicodeCharacter{2014}{\ifusingtt{-}{---}}%
   \DeclareUnicodeCharacter{2018}{\quoteleft\nolig}%
   \DeclareUnicodeCharacter{2019}{\quoteright\nolig}%
   \DeclareUnicodeCharacter{201A}{\quotesinglbase{}}%
