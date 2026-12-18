@@ -1,3 +1,15 @@
+2026-12-18  Gavin Smith <gavinsmith0123@gmail.com>
+
+	Use ActualText feature.
+
+	* doc/texinfo.tex (\pdfactualtext) [pdf, not pdf]:
+	New macro.  In PDF output, use \pdfliteral to output marked content
+	around argument with "ActualText" specified.
+	(\unicodechardefs): Use for en dash (U+2013) and em dash (U+2014)
+	if outputing in fixed-width font.
+	
+	Suggestion from Werner Lemberg.
+
 2026-12-17  Gavin Smith <gavinsmith0123@gmail.com>
 
 	En dash and em dash in @verbatim

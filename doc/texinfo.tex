@@ -3,7 +3,7 @@
 % Load plain if necessary, i.e., if running under initex.
 \expandafter\ifx\csname fmtname\endcsname\relax\input plain\fi
 %
-\def\texinfoversion{2026-12-17.20}
+\def\texinfoversion{2026-12-18.18}
 %
 % Copyright 1985, 1986, 1988, 1990-2026 Free Software Foundation, Inc.
 %
@@ -11462,6 +11462,31 @@ directory should work if nowhere else does.}
   \def\nolig{{}}
 \fi
 
+\ifpdf
+  % Give alternate text for copying to the system clipboard using "ActualText",
+  % which was introduced in PDF version 1.4 (2001).  See PDF Reference 1.7,
+  % section 10.8.3 "Replacement Text".
+  % #1 is the text to display.
+  % #2 is the text for copying.
+  % #2 should be wrapped in ( ... ) to use plain ASCII, <FEFF ... > to use
+  % UTF-16BE hexadecimal.  (See PDF Reference 1.7, section 3.2.3.)
+  % Note we do not output #1 inside \pdfliteral, so we are not responsible
+  % for the exact PDF code used to display the visible text.
+  % In the language of the PDF Reference, BDC begins a "marked-content
+  % sequence" (section 10.5).  BDC takes the Span "tag" and the property
+  % list (enclosed in << ... >>) as arguments.  The "marked content"
+  % is terminated by EMC.
+  \def\pdfactualtext#1#2{%
+    \pdfliteral direct{/Span << /ActualText #2 >> BDC}%
+    #1%
+    \pdfliteral direct{EMC}%
+  }%
+\else
+  \def\pdfactualtext#1#2{%
+    #1%
+  }%
+\fi
+
 % https://en.wikipedia.org/wiki/Plane_(Unicode)#Basic_M
 % U+0000..U+007F = https://en.wikipedia.org/wiki/Basic_Latin_(Unicode_block)
 % U+0080..U+00FF = https://en.wikipedia.org/wiki/Latin-1_Supplement_(Unicode_block)
@@ -12077,8 +12102,8 @@ directory should work if nowhere else does.}
   \DeclareUnicodeCharacter{2007}{\hphantom{0}}%
   %
   % Punctuation
-  \DeclareUnicodeCharacter{2013}{\ifusingtt{-}{--}}%
-  \DeclareUnicodeCharacter{2014}{\ifusingtt{-}{---}}%
+  \DeclareUnicodeCharacter{2013}{\ifusingtt{\pdfactualtext{-}{<FEFF2013>}}{--}}%
+  \DeclareUnicodeCharacter{2014}{\ifusingtt{\pdfactualtext{-}{<FEFF2014>}}{---}}%
   \DeclareUnicodeCharacter{2018}{\quoteleft\nolig}%
   \DeclareUnicodeCharacter{2019}{\quoteright\nolig}%
   \DeclareUnicodeCharacter{201A}{\quotesinglbase{}}%
