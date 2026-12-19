@@ -522,8 +522,8 @@ AC_SUBST([use_shared_txi_libraries])
 #                         default)
 # perl_installvendorlib   Perl installvendorlib directory (default: Perl
 #                         default)
-dnl TODO consider using AC_ARG_VAR for the above variables if with_swig default
-dnl becomes detected.
+dnl TODO consider using AC_ARG_VAR for the above variables now that
+dnl with_swig default is detected.
 
 if test "z$perl_install_mode" != zsite \
     -a "z$perl_install_mode" != zvendor \

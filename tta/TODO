@@ -10,6 +10,68 @@ This is the todo list for texi2any
 Before next release
 ===================
 
+In the CI, for Cygwin32, with --disable-perl-xs, there is a failure in
+linking because shared libraries are empty because
+"-Wl,--enable-auto-import -Wl,--export-all-symbols" are not added
+by libtool.  This only show up if built without XS, as the flags are
+in Perl flags.  tta/C/Makefile.am ADDED_LTLIB_LDFLAGS is there to be able
+to pass such flags.
+It was reported (https://savannah.gnu.org/support/index.php?111465), but
+Bruno Haible answered that no option should be added automatically
+and pointed to https://haible.de/bruno/woe32dll.html
+
+libtool documentation:
+https://www.gnu.org/software/libtool/manual/libtool.html#Windows-DLLs
+
+According to libtool documentation and Bruno experience, on Windows,
+variable objects exported/imported from dll need to be declared, at
+least when they are accessed from one library, which needs not happen
+when they are const:
+https://mail.gnu.org/archive/html/bug-texinfo/2026-02/msg00139.html
+https://mail.gnu.org/archive/html/bug-texinfo/2026-02/msg00150.html
+
+The __declspec (dllimport) decorator and associated defines have been added
+based on the libtool doc Simplified foo.h example for imports.  For exports,
+we let the user add --export-all-symbols on old GNU platforms where this is
+not the default.
+
+It could be good to test --disable-perl-xs and passing --export-all-symbols only
+on Cygwin32 and see if tests still pass.
+
+The list of variable that had the decorator added, which were all
+the variables determined as being relevant in 2026-02, all set in libtexinfo:
+C/main/customization_options.h: txi_base_options, txi_base_sorted_options,
+txi_options_command_map => libtexinfo-convert (converter.c, format_html.c...)
+C/main/document.h: txi_paths_info => libtexinfo-convert (convert_html.c...)
+C/main/translations.h: translation_cache
+  => libtexinfo-convert (converter.c, convert_to_text.c)
+C/main/unicode.h: unicode_character_brace_no_arg_commands
+  => libtexinfo-convert (html_prepare_converter.c)
+C/main/utils.h: output_conversions, input_conversions
+  => libtexinfo-convert (html_prepare_converter.c...),
+     libtexinfo-main (swig_interface.c)
+C/main/utils.h: null_device_names
+  => texi2any.c
+
+Eli and the github CI tests do not fail with XS for msys/mingw.  However,
+ctexi2any on msys/mingw still segfaults in the CI, as they also did in Eli tests
+for the previous alpha release.
+
+Also relevant:
+https://www.gnu.org/software/gnulib/manual/html_node/Exported-Symbols-of-Shared-Libraries.html
+https://sourceware.org/binutils/docs/ld/WIN32.html
+
+
+On Windows, the DLL are not found by texi2any.exe.
+A solution hinted at by Bruno use libtool -bindir option, implemented in
+https://cgit.git.savannah.gnu.org/cgit/texinfo.git/commit/?id=facdf1455f7ff333502ff8348d44ab434455a9c3
+waiting for testing.
+If it does not work, another possibility from Eli could be to copy the DLLs
+into the directory where texi2any.exe is installed (in addition to the
+directory where they are already copied by "make install".  That is, on
+Windows there will be two copies of each DLL installed, not one.
+https://lists.gnu.org/archive/html/bug-texinfo/2026-02/msg00090.html
+
 If svg is added for @image, for INFO_MATH_IMAGES, could be used:
 dvisvgm --page=1- -o tex_info_images/tex_info_math2img%p.svg $encoded_math2img_dvi_basefile
 
@@ -106,60 +168,6 @@ is that there is nothing that corresponds to @anchor in POD (@*ref and
 
 Use SWIG interface in pod2texi, but wait first for the SWIG interface
 to become common.
-
-In the CI, for Cygwin32, with --disable-perl-xs, there is a failure in
-linking because shared libraries are empty because
-"-Wl,--enable-auto-import -Wl,--export-all-symbols" are not added
-by libtool.  This only show up if built without XS, as the flags are
-in Perl flags.  tta/C/Makefile.am ADDED_LTLIB_LDFLAGS is there to be able
-to pass such flags.
-Reported here:
-  https://savannah.gnu.org/support/index.php?111465
-Bruno Haible answered in the bug that none should be added automatically
-and points to https://haible.de/bruno/woe32dll.html
-Also relevant:
-https://www.gnu.org/software/libtool/manual/libtool.html#Windows-DLLs
-https://www.gnu.org/software/gnulib/manual/html_node/Exported-Symbols-of-Shared-Libraries.html
-https://sourceware.org/binutils/docs/ld/WIN32.html
-
-According to libtool documentation and Bruno experience, on Windows,
-variable objects exported/imported from dll need to be declared, at
-least when they are accessed from one library, which needs not happen
-when they are const:
-https://mail.gnu.org/archive/html/bug-texinfo/2026-02/msg00139.html
-https://mail.gnu.org/archive/html/bug-texinfo/2026-02/msg00150.html
-Eli and the github CI tests do not fail with XS for msys/mingw.  However,
-ctexi2any on msys/mingw segfaults in the CI and in Eli tests.
-In 2026-02 the variables that could be relevant are all set in libtexinfo.
-The list:
-C/main/customization_options.h: txi_base_options, txi_base_sorted_options,
-txi_options_command_map => libtexinfo-convert (converter.c, format_html.c...)
-C/main/document.h: txi_paths_info => libtexinfo-convert (convert_html.c...)
-C/main/translations.h: translation_cache
-  => libtexinfo-convert (converter.c, convert_to_text.c)
-C/main/unicode.h: unicode_character_brace_no_arg_commands
-  => libtexinfo-convert (html_prepare_converter.c)
-C/main/utils.h: output_conversions, input_conversions
-  => libtexinfo-convert (html_prepare_converter.c...),
-     libtexinfo-main (swig_interface.c)
-C/main/utils.h: null_device_names
-  => texi2any.c
-
-Proposal (on bug-texinfo): let the user add --export-all-symbols on old GNU platforms
-  where this is not the default
-  Add __declspec (dllimport) for variables (in libtool doc Simplified foo.h)
-
-
-
-On Windows, the DLL are not found by texi2any.exe.
-A solution hinted at by Bruno use libtool -bindir option, implemented in
-https://cgit.git.savannah.gnu.org/cgit/texinfo.git/commit/?id=facdf1455f7ff333502ff8348d44ab434455a9c3
-waiting for testing.
-If it does not work, another possibility from Eli could be to copy the DLLs
-into the directory where texi2any.exe is installed (in addition to the
-directory where they are already copied by "make install".  That is, on
-Windows there will be two copies of each DLL installed, not one.
-https://lists.gnu.org/archive/html/bug-texinfo/2026-02/msg00090.html
 
 
 For pod2texi: add an option to generate sectioning commands only, no
