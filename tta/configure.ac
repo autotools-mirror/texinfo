@@ -345,7 +345,7 @@ gl_INIT
 AM_GNU_GETTEXT_VERSION([0.26])
 AM_GNU_GETTEXT([external])
 
-LT_INIT([disable-static dlopen])
+LT_INIT([disable-static win32-dll dlopen])
 
 dnl Compilation on native Windows and Cygwin needs special Makefile rules,
 dnl because
