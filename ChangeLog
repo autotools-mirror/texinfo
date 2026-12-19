@@ -1,3 +1,15 @@
+2026-12-19  Bruno Haible <bruno@clisp.org>
+
+	Deal with variables inside libtexinfo-main DLL
+
+	* tta/gnulib-local/lib/getopt-core.h.diff: New file, from GNU gettext.
+	* tta/gnulib-local/modules/tta-misc: New file.
+	* tta/Makefile.am (EXTRA_DIST): Add them.
+	* tta/configure.ac (WOE32DLL): New conditional and C macro.
+	(DLL_VARIABLE): New C macro.
+	* tta/gnulib/m4/gnulib-cache.m4: Add gnulib-tool option --local-dir.
+	Import module tta-misc.
+
 2026-12-19  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/Makefile.am (libcallperl_libtexinfo_la_CPPFLAGS)

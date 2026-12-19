@@ -24,6 +24,9 @@ if BUILD_C_CODE
 SUBDIRS += gnulib/lib
 endif
 
+EXTRA_DIST += \
+  gnulib-local/lib/getopt-core.h.diff \
+  gnulib-local/modules/tta-misc
 EXTRA_DIST += gnulib/m4/gnulib-cache.m4
 
 ################### End Gnulib section #########################

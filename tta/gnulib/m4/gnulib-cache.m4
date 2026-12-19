@@ -28,6 +28,7 @@
 
 # Specification in the form of a command-line invocation:
 # gnulib-tool --import \
+#  --local-dir=gnulib-local \
 #  --lib=libgnu \
 #  --source-base=gnulib/lib \
 #  --m4-base=gnulib/m4 \
@@ -49,6 +50,7 @@
 #  strcasestr \
 #  strchrnul \
 #  strndup \
+#  tta-misc \
 #  uchar-h-c23 \
 #  unicase/u8-tolower \
 #  unicase/u8-toupper \
@@ -83,7 +85,7 @@
 #  vasprintf
 
 # Specification in the form of a few gnulib-tool.m4 macro invocations:
-gl_LOCAL_DIR([])
+gl_LOCAL_DIR([gnulib-local])
 gl_MODULES([
   bcp47
   euidaccess
@@ -97,6 +99,7 @@ gl_MODULES([
   strcasestr
   strchrnul
   strndup
+  tta-misc
   uchar-h-c23
   unicase/u8-tolower
   unicase/u8-toupper

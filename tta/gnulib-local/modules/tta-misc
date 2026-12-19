@@ -1,0 +1,17 @@
+Description:
+
+Files:
+
+Depends-on:
+
+configure.ac:
+
+Makefile.am:
+AM_CPPFLAGS += -DIN_LIBGNU
+
+Include:
+
+License:
+LGPLv2+
+
+Maintainer:
