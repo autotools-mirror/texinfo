@@ -1,5 +1,14 @@
 2026-12-19  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/convert/convert_to_plaintext.c
+	(convert_to_plaintext_internal): initialize variable for clearer code,
+	although with a regular tree, it should not matter.
+
+	* tta/C/convert/format_html.c (html_internal_command_name_tree):
+	destroy args.
+
+2026-12-19  Patrice Dumas  <pertusus@free.fr>
+
 	apply tta/gnulib-local/lib/getopt-core.h.diff
 
 	* tta/: call

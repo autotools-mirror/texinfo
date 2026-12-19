@@ -2273,6 +2273,7 @@ html_internal_command_name_tree (CONVERTER *self, const ELEMENT *command,
                   tree->status = tree_added_status_reused_tree;
                   tree->tree = (ELEMENT *)args->list[1];
                 }
+              destroy_const_element_list (args);
             }
         }
 

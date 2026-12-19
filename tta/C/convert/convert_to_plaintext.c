@@ -6112,7 +6112,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
   else if (type == ET_menu_entry)
     {
       int entry_name_seen = 0;
-      const ELEMENT *menu_entry_node;
+      const ELEMENT *menu_entry_node = 0;
       size_t i;
       int warn_special_char
         = (self->conf->INFO_SPECIAL_CHARS_WARNING.o.integer > 0
