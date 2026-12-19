@@ -28,9 +28,9 @@
 #include "document_types.h"
 #include "converter_types.h"
 
-extern OPTIONS txi_base_options;
-extern OPTION *txi_base_sorted_options[TXI_OPTIONS_NR];
-extern COMMAND_OPTION_NUMBER_CMD
+extern LIBTEXINFO_DLL_VARIABLE OPTIONS txi_base_options;
+extern LIBTEXINFO_DLL_VARIABLE OPTION *txi_base_sorted_options[TXI_OPTIONS_NR];
+extern LIBTEXINFO_DLL_VARIABLE COMMAND_OPTION_NUMBER_CMD
          txi_options_command_map[TXI_COMMAND_OPTIONS_NR];
 
 /* in options_init_free.c */

@@ -95,16 +95,6 @@ converter_customization_options, unique_at_command_options.
 Delayed bugs/features
 =====================
 
-In the CI, for Cygwin32, with --disable-perl-xs, there is a failure in
-linking because shared libraries are empty because
-"-Wl,--enable-auto-import -Wl,--export-all-symbols" are not added
-by libtool.  This only show up if built without XS, as the flags are
-in Perl flags.  tta/C/Makefile.am ADDED_LTLIB_LDFLAGS is there to be able
-to pass such flags.
-Reported here:
-  https://savannah.gnu.org/support/index.php?111465
-Nothing more to do, wait for the bug to be fixed in libtool.
-
 GCC use a simple Perl script to convert Texinfo to POD, as an intermediary
 for man pages generation.  There are also special macros and "magic"
 comments, probably mainly to determine the blocks to use.
@@ -116,6 +106,21 @@ is that there is nothing that corresponds to @anchor in POD (@*ref and
 
 Use SWIG interface in pod2texi, but wait first for the SWIG interface
 to become common.
+
+In the CI, for Cygwin32, with --disable-perl-xs, there is a failure in
+linking because shared libraries are empty because
+"-Wl,--enable-auto-import -Wl,--export-all-symbols" are not added
+by libtool.  This only show up if built without XS, as the flags are
+in Perl flags.  tta/C/Makefile.am ADDED_LTLIB_LDFLAGS is there to be able
+to pass such flags.
+Reported here:
+  https://savannah.gnu.org/support/index.php?111465
+Bruno Haible answered in the bug that none should be added automatically
+and points to https://haible.de/bruno/woe32dll.html
+Also relevant:
+https://www.gnu.org/software/libtool/manual/libtool.html#Windows-DLLs
+https://www.gnu.org/software/gnulib/manual/html_node/Exported-Symbols-of-Shared-Libraries.html
+https://sourceware.org/binutils/docs/ld/WIN32.html
 
 According to libtool documentation and Bruno experience, on Windows,
 variable objects exported/imported from dll need to be declared, at
@@ -139,6 +144,12 @@ C/main/utils.h: output_conversions, input_conversions
      libtexinfo-main (swig_interface.c)
 C/main/utils.h: null_device_names
   => texi2any.c
+
+Proposal (on bug-texinfo): let the user add --export-all-symbols on old GNU platforms
+  where this is not the default
+  Add __declspec (dllimport) for variables (in libtool doc Simplified foo.h)
+
+
 
 On Windows, the DLL are not found by texi2any.exe.
 A solution hinted at by Bruno use libtool -bindir option, implemented in

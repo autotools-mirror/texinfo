@@ -86,7 +86,7 @@ typedef struct DIACRITIC_UNICODE {
 
 
 extern const DIACRITIC_UNICODE unicode_diacritics[];
-extern COMMAND_UNICODE
+extern LIBTEXINFO_DLL_VARIABLE COMMAND_UNICODE
   unicode_character_brace_no_arg_commands[BUILTIN_CMD_NUMBER];
 extern const COMMAND_UNICODE_CHARACTER base_unicode_map[];
 extern const COMMAND_UNICODE_CHARACTER extra_unicode_map[];

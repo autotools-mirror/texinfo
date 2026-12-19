@@ -83,8 +83,8 @@ typedef struct ENCODING_CONVERSION_LIST {
     int direction;  /* if > 0 converts from the encodings to UTF-8 */
 } ENCODING_CONVERSION_LIST;
 
-extern ENCODING_CONVERSION_LIST output_conversions;
-extern ENCODING_CONVERSION_LIST input_conversions;
+extern LIBTEXINFO_DLL_VARIABLE ENCODING_CONVERSION_LIST output_conversions;
+extern LIBTEXINFO_DLL_VARIABLE ENCODING_CONVERSION_LIST input_conversions;
 
 typedef struct DEF_ALIAS {
     enum command_id alias;

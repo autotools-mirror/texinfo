@@ -268,12 +268,16 @@ libcallperl_libtexinfo_la_SOURCES += \
 		      main/replace_perl_api_call.c
 endif
 
-libcallperl_libtexinfo_la_CPPFLAGS = -I$(srcdir)/main $(perl_conf_CPPFLAGS)
+libcallperl_libtexinfo_la_CPPFLAGS = -I$(srcdir)/main -DLIBTEXINFO_BUILD $(perl_conf_CPPFLAGS)
 libcallperl_libtexinfo_la_LIBADD = libperlcall_utils.la $(platform_PERL_LIBADD)
 libcallperl_libtexinfo_la_LDFLAGS = $(perl_conf_LIB_LDFLAGS)
 
+# LIBTEXINFO_BUILD to distinguish if the library is being built or a
+# file is built against (eg consumes) the library for shared library Windows
+# decorators.
+# See https://www.gnu.org/software/libtool/manual/libtool.html#Windows-DLLs.
 # locate include files under out-of-source builds.
-libtexinfo_la_CPPFLAGS = -I$(srcdir)/main -I$(srcdir)/parsetexi $(AM_CPPFLAGS) $(GNULIB_CPPFLAGS)
+libtexinfo_la_CPPFLAGS = -I$(srcdir)/main -I$(srcdir)/parsetexi -DLIBTEXINFO_BUILD $(AM_CPPFLAGS) $(GNULIB_CPPFLAGS)
 libtexinfo_la_LIBADD = libcallperl_libtexinfo.la $(platform_PERL_LIBADD)
 # $(LIBPTHREAD) $(LIBTHREAD) and $(PTHREAD_ONCE_LIB) are needed by
 # uchar-h-c23 gnulib module, which is needed by Unicode collation code

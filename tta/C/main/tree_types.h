@@ -25,6 +25,16 @@
 #include "source_mark_types.h"
 #include "list_macros.h"
 
+/* define decorators for non-const variables for code built against
+   (eg consuming) the library for Windows.
+   See https://www.gnu.org/software/libtool/manual/libtool.html#Windows-DLLs
+ */
+#if defined _WIN32 && !defined __GNUC__ && !defined LIBTEXINFO_BUILD
+# define LIBTEXINFO_DLL_VARIABLE __declspec (dllimport)
+#else
+# define LIBTEXINFO_DLL_VARIABLE
+#endif
+
 /* the *_none enums are not necessarily used, they may also
    be there to avoid using 0, for a code easier to debug */
 

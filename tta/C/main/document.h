@@ -29,7 +29,7 @@ typedef struct PATHS_INFORMATION {
     } p;
 } PATHS_INFORMATION;
 
-extern PATHS_INFORMATION txi_paths_info;
+extern LIBTEXINFO_DLL_VARIABLE PATHS_INFORMATION txi_paths_info;
 
 void setup_texinfo_main (int texinfo_uninstalled, const char *datadir,
                  const char *t2a_builddir, const char *t2a_srcdir);

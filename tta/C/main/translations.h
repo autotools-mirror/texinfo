@@ -32,7 +32,7 @@ struct CONVERTER_CACHE_TRANSLATE;
 #define TXI_CONVERT_STRINGS_NR \
   TXI_DOCUMENT_TRANSLATED_STRINGS_NR
 
-extern LANG_TRANSLATION **converters_translation_cache;
+extern LIBTEXINFO_DLL_VARIABLE LANG_TRANSLATION **converters_translation_cache;
 
 void set_output_strings_translate_method (int use_external_translate_string_in);
 void setup_output_strings_translations (const char *localesdir,

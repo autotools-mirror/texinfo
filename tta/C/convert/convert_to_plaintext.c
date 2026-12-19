@@ -13,7 +13,7 @@
    You should have received a copy of the GNU General Public License
    along with this program.  If not, see <https://www.gnu.org/licenses/>. */
 
-/* In sync with Texinfo::Convert::Plaintext.  Very little written yet. */
+/* In sync with Texinfo::Convert::Plaintext */
 
 #include <config.h>
 
