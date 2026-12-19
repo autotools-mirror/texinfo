@@ -56,7 +56,7 @@ $result_headings_list{'node_up_direction_for_top_with_manual'} = '';
 $result_converted{'info'}->{'node_up_direction_for_top_with_manual'} = Encode::encode('utf-8', 'This is , produced from .
 
 
-File: ,  Node: Top,  Up: (dir)Top
+File: ,  Node: Top,  Up: (dir)top
 
 
 Tag Table:

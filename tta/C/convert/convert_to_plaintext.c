@@ -1442,15 +1442,8 @@ plaintext_convert_node_name (CONVERTER *self, const ELEMENT *element,
 
   if (!label_element)
     {
-      /* external node */
-      const INTEGER_LIST *node_content
-         = lookup_extra_integer_list (element, AI_key_node_content);
-      node_content_e = new_element (ET_generic_container);
-      insert_slice_into_contents (node_content_e, 0, element,
-                                  node_content->list[0],
-                                  node_content->list[1] +1);
-
-      add_to_contents_as_array (node_text, node_content_e);
+      /* unexpected node direction to an external node */
+      bug ("plaintext_convert_node_name: unexpected external node");
     }
   else if (command_data[element->e.c->cmd].flags & CF_sectioning_heading)
     {

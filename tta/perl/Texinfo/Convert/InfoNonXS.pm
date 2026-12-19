@@ -1173,8 +1173,11 @@ sub format_node($$;$) {
 
       $self->_stream_output(",  $direction: ");
 
-      # file
+      my $node_text;
+      my $need_quoting;
+      # external node
       if (exists($node_direction->{'extra'}->{'manual_content'})) {
+        # file
         my ($begin_manual, $end_manual)
          = @{$node_direction->{'extra'}->{'manual_content'}};
         my $file_formatted
@@ -1186,40 +1189,63 @@ sub format_node($$;$) {
                                Texinfo::TreeElement::new({'text' => ')',
                                                  'type' => 'normal_text'})]});
         $self->convert_line($file_formatted, undef, 1);
-      }
 
-      if (exists($node_direction->{'extra'}->{'target_identifier'})
-          or exists($node_direction->{'extra'}->{'normalized_target'})) {
-        my $pre_quote = '';
-        my $post_quote = '';
-        my ($node_text, undef) = $self->node_name($node_direction);
+        # node name
+        if (exists($node_direction->{'extra'}->{'normalized_target'})) {
+          my ($begin, $end) = @{$node_direction->{'extra'}->{'node_content'}};
+          my $label_element
+           = Texinfo::TreeElement::new({'type' => 'generic_container',
+           'contents' => [@{$node_direction->{'contents'}}[$begin .. $end]]});
+
+          my ($pending, undef) = $self->convert_line_new_context(
+              Texinfo::TreeElement::new({'type' => '_code',
+                                   'contents' => [$label_element]}),
+                                   0, 1, 1);
+          $node_text = $self->_pending_to_text($pending);
+
+          # no protection of leading ( in node name, as there is already
+          # a (file) that "protects" the node name.
+
+          # Up may not strictly need protection, as it is the last direction,
+          # but we protect consistently
+          if ($node_text =~ /,/) {
+            if ($self->{'info_special_chars_warning'}) {
+              $self->plaintext_line_warn($self, sprintf(__(
+                 "\@node %s name should not contain `,': %s"),
+                                           $direction, $node_text),
+                             $node->{'source_info'});
+            }
+            if ($self->{'info_special_chars_quote'}) {
+              $need_quoting = 1;
+            }
+          }
+        }
+      } elsif (exists($node_direction->{'extra'}->{'target_identifier'})) {
+        # internal node
+        ($node_text, undef) = $self->node_name($node_direction);
 
         if (substr($node_text, 0, 1) eq '('
-            and !exists($node_direction->{'extra'}->{'manual_content'})) {
-          if ($self->{'info_special_chars_quote'}) {
-            $pre_quote = "\x{7f}";
-            $post_quote = $pre_quote;
-          }
+            and $self->{'info_special_chars_quote'}) {
+          $need_quoting = 1;
         }
 
         # Up may not strictly need protection, as it is the last direction,
         # but we protect consistently
-        if ($node_text =~ /,/) {
-          if ($self->{'info_special_chars_warning'}
-              # warn only for external nodes, internal nodes should already
-              # trigger a warning when defined
-              and exists($node_direction->{'extra'}->{'manual_content'})) {
-            $self->plaintext_line_warn($self, sprintf(__(
-                 "\@node %s name should not contain `,': %s"),
-                                           $direction, $node_text),
-                             $node->{'source_info'});
-          }
-          if ($self->{'info_special_chars_quote'}) {
-            $pre_quote = "\x{7f}";
-            $post_quote = $pre_quote;
-          }
+        if ($node_text =~ /,/ and $self->{'info_special_chars_quote'}) {
+          # no warning for internal nodes, which should already trigger a
+          # warning when defined
+          $need_quoting = 1;
         }
-        $self->_stream_output($pre_quote . $node_text . $post_quote);
+      }
+      # external or internal node name
+      if (defined($node_text)) {
+        if ($need_quoting) {
+          $pre_quote = "\x{7f}";
+          $post_quote = $pre_quote;
+          $self->_stream_output($pre_quote . $node_text . $post_quote);
+        } else {
+          $self->_stream_output($node_text);
+        }
       }
     } elsif ($direction eq 'Up'
              and $node->{'extra'}->{'target_identifier'} eq 'Top') {

@@ -1677,16 +1677,19 @@ info_format_node (CONVERTER *self, const ELEMENT *node,
             = node_relations->node_directions[i];
           char *direction_label;
           const INTEGER_LIST *manual_content;
+          TEXT node_text = { 0 };
+          int quoting_required = 0;
 
           xasprintf (&direction_label, ",  %s: ", directions[i]);
           stream_output (self, direction_label);
           free (direction_label);
 
-          /* file */
+          /* external node */
           manual_content
            = lookup_extra_integer_list (node_direction, AI_key_manual_content);
           if (manual_content)
             {
+              /* file */
               ELEMENT *direction_file_code_element = new_element (ET__code);
               ELEMENT *open_parenthese = new_text_element (ET_normal_text);
               text_append_n (open_parenthese->e.text, "(", 1);
@@ -1708,55 +1711,89 @@ info_format_node (CONVERTER *self, const ELEMENT *node,
               destroy_element (open_parenthese);
               destroy_element (close_parenthese);
               destroy_element (direction_file_code_element);
-            }
 
-          const char *extra_identifier
-           = lookup_extra_string (node_direction, AI_key_target_identifier);
-          if (!extra_identifier)
-            extra_identifier
-              = lookup_extra_string (node_direction, AI_key_normalized_target);
-
-          if (extra_identifier)
-            {
-              int quoting_required = 0;
-
-              plaintext_node_name (self, node_direction, &node_name_width);
-
-              if (node_name_width.string.text[0] == '(' && !manual_content)
+              /* node name */
+              const char *normalized_target
+               = lookup_extra_string (node_direction, AI_key_normalized_target);
+              if (normalized_target)
                 {
-                  if (self->conf->INFO_SPECIAL_CHARS_QUOTE.o.integer > 0)
-                    quoting_required = 1;
-                }
+                  const INTEGER_LIST *node_content
+                   = lookup_extra_integer_list (node_direction,
+                                                AI_key_node_content);
+                  ELEMENT *node_content_e = new_element (ET_generic_container);
+                  insert_slice_into_contents (node_content_e, 0, node_direction,
+                                  node_content->list[0],
+                                  node_content->list[1] +1);
 
-              if (warn_special_char
-                  || self->conf->INFO_SPECIAL_CHARS_QUOTE.o.integer > 0)
-                {
-                  const char *check_chars = ",";
-                  const char *p = strpbrk (node_name_width.string.text,
-                                           check_chars);
+                  LINE_WIDTH_PENDING_TEXT node_texts;
+                  ELEMENT *node_code_element = new_element (ET__code);
+                  add_to_contents_as_array (node_code_element,
+                                           (ELEMENT *)node_content_e);
 
-                  if (p)
+                  plaintext_convert_line_new_context (self, node_code_element,
+                                                      0, 1, 1, &node_texts);
+                  destroy_element (node_code_element);
+                  node_text = pending_to_text (node_texts.pending_text);
+
+         /* no protection of leading ( in node name, as there is already
+            a (file) that "protects" the node name. */
+
+                  if (warn_special_char
+                      || self->conf->INFO_SPECIAL_CHARS_QUOTE.o.integer > 0)
                     {
-           /* warn only for external nodes, internal nodes should already
-              trigger a warning when defined */
-                      if (warn_special_char && manual_content)
-                        message_list_command_warn (&self->error_messages,
-                      (self->conf && self->conf->DEBUG.o.integer > 0),
-                                   node, 0,
-                      "@node %s name should not contain `,': %s",
-                           directions[i], node_name_width.string.text);
-                      if (
-                   self->conf->INFO_SPECIAL_CHARS_QUOTE.o.integer > 0)
-                        quoting_required = 1;
+         /* Up may not strictly need protection, as it is the last direction,
+            but we protect consistently */
+                      const char *check_chars = ",";
+                      const char *p = strpbrk (node_text.text, check_chars);
+
+                      if (p)
+                        {
+                          if (warn_special_char)
+                            message_list_command_warn (&self->error_messages,
+                          (self->conf && self->conf->DEBUG.o.integer > 0),
+                                       node, 0,
+                          "@node %s name should not contain `,': %s",
+                               directions[i], node_text.text);
+                          if (
+                       self->conf->INFO_SPECIAL_CHARS_QUOTE.o.integer > 0)
+                            quoting_required = 1;
+                        }
                     }
                 }
+            }
+          else
+            {
+              /* internal node */
+              const char *extra_identifier
+               = lookup_extra_string (node_direction, AI_key_target_identifier);
+
+              if (extra_identifier)
+                {
+                  plaintext_node_name (self, node_direction, &node_name_width);
+                  node_text = node_name_width.string;
+
+                  if (node_text.text[0] == '('
+                      && self->conf->INFO_SPECIAL_CHARS_QUOTE.o.integer > 0)
+                    quoting_required = 1;
+
+         /* Up may not strictly need protection, as it is the last direction,
+            but we protect consistently */
+                  if (self->conf->INFO_SPECIAL_CHARS_QUOTE.o.integer > 0
+                      && strpbrk (node_text.text, ","))
+         /* no warning for internal nodes, which should already trigger a
+            warning when defined */
+                    quoting_required = 1;
+                }
+            }
+          /* external or internal node name */
+          if (node_text.text)
+            {
               if (quoting_required)
                 stream_output_n (self, node_quote, 1);
-              stream_output_n (self, node_name_width.string.text,
-                               node_name_width.string.end);
+              stream_output_n (self, node_text.text, node_text.end);
               if (quoting_required)
                 stream_output_n (self, node_quote, 1);
-              free (node_name_width.string.text);
+              free (node_text.text);
             }
         }
       else if (i == D_up && self->conf->TOP_NODE_UP.o.string)

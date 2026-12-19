@@ -1336,13 +1336,8 @@ sub node_name($$) {
     # converted here, except for nodes dynamically added for footnotes.
     my $label_element = Texinfo::Common::get_label_element($node);
     if (!defined($label_element)) {
-      # FIXME it would be better not to go there if there is an external
-      # manual, but use the full tree element, check the code
-      # node direction to an external node
-      my ($begin, $end) = @{$node->{'extra'}->{'node_content'}};
-      $label_element
-        = Texinfo::TreeElement::new({'type' => 'generic_container',
-              'contents' => [@{$node->{'contents'}}[$begin .. $end]]});
+      # unexpected node direction to an external node
+      confess("BUG: plaintext_convert_node_name: unexpected external node");
     } elsif (exists($Texinfo::Commands::sectioning_heading_commands{
                                                   $node->{'cmdname'}})) {
       # @ref is accepted in section name, not in @node and similar.  It would
