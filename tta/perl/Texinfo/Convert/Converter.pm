@@ -973,7 +973,7 @@ sub converter_index_content_element($$;$) {
   my ($converter, $element, $prefer_reference_element) = @_;
 
   # get index element for cases that use tree element elements
-  # and do not need translation, as well as and copied elements relevant
+  # and do not need translation and copied elements relevant
   # for the case needing translation handled just below.
   my ($index_element, $name_copy, $class_copy)
    = Texinfo::Indices::get_index_content_info_element($element,
@@ -1102,17 +1102,7 @@ sub index_entry_first_letter_text_or_command($$) {
       $ignore_chars = quotemeta($index_entry_element->{'extra'}
                                             ->{'index_ignore_chars'});
     }
-    my $parsed_element;
-    # FIXME strange code needs a comment
-    if (!exists($entry_tree_element->{'contents'})) {
-      $parsed_element
-        = Texinfo::TreeElement::new({'type' => 'generic_container',
-                                     'contents' => [$entry_tree_element]});
-    } else {
-      $parsed_element = $entry_tree_element;
-    }
-
-    my ($text, $command) = _idx_leading_text_or_command($parsed_element,
+    my ($text, $command) = _idx_leading_text_or_command($entry_tree_element,
                                                         $ignore_chars);
     return ($text, $command);
   }

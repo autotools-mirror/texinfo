@@ -1360,7 +1360,10 @@ sub node_name($$) {
     push @{$self->{'count_context'}}, {'lines' => 0,
                                      'pending_text' => [['']]};
     if (!defined($node_names_formatter)) {
-      # FIXME $self could affect the result through frenchspacing
+      # NOTE $self could affect the paragraph formatter initialization
+      # through frenchspacing.  However, the formatting of node names
+      # is always done within a _code container, which sets frenchspacing
+      # on explicitly, so it should not matter.
       $node_names_formatter = new_line_formatter($self, 0);
       $node_names_formatter->{'suppress_styles'} = 1;
       $node_names_formatter->{'no_added_eol'} = 1;

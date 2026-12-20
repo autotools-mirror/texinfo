@@ -62,7 +62,6 @@ our $VERSION = '7.3dev';
 # The methods that are usefully called directly (outside of tests) are:
 # index_entry_element_sort_string
 # setup_index_entry_keys_formatting
-# index_entry_first_letter_text_or_command
 
 BEGIN {
   Texinfo::XSLoader::init (

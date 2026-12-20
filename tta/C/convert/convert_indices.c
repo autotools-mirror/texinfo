@@ -246,19 +246,11 @@ index_entry_first_letter_text_or_command (const INDEX_ENTRY *index_entry,
          = converter_index_content_element (index_entry_element, converter, 0);
       char *index_ignore_chars = lookup_extra_string (index_entry_element,
                                                   AI_key_index_ignore_chars);
-      ELEMENT *parsed_element;
 
-      if (entry_tree_element->e.c->contents.number <= 0)
-        {
-          parsed_element = new_element (ET_generic_container);
-          add_to_contents_as_array (parsed_element, index_entry_element);
-        }
-      else
-        parsed_element = entry_tree_element;
+      result = idx_leading_text_or_command (entry_tree_element,
+                                            index_ignore_chars);
 
-      result = idx_leading_text_or_command (parsed_element, index_ignore_chars);
-
-      destroy_element_and_children (parsed_element);
+      destroy_element_and_children (entry_tree_element);
 
       return result;
     }
