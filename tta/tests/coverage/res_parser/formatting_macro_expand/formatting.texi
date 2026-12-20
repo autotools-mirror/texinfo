@@ -6087,6 +6087,7 @@ tp
 @printindex tp
 
 @inlinefmtifelse {html,if html,else html}.
+@inlinefmtifelse {plaintext,if plaintext,else plaintext}.
 @inlinefmt{plaintext, plaintext ``},
 @inlineraw{latex, raw $\frac{a < b @code{tex \hbox{ code }}}{b}$ ``}
 

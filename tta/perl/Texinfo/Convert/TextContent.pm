@@ -26,6 +26,8 @@ use warnings;
 # To check if there is no erroneous autovivification
 #no autovivification qw(fetch delete exists store strict);
 
+use Carp qw(confess cluck);
+
 use Texinfo::Commands;
 use Texinfo::CommandsValues;
 use Texinfo::Convert::Utils;

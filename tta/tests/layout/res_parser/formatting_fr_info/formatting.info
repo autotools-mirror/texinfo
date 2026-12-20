@@ -3356,7 +3356,7 @@ with empty xrefname.
 * d--eftp_name <1>:                      chapter.            (line 1088)
 * d--eftp_name <2>:                      chapter.            (line 1924)
 
-   else html.  ,
+   else html.  else plaintext.  ,
 
    (8)
 
@@ -3752,25 +3752,25 @@ Ref: Index: codeidx82820
 Ref: Index: cp82925
 Ref: Index: fn91132
 Ref: Index: tp103449
-Ref: chapter-Footnote-1103833
-Ref: chapter-Footnote-2103853
-Ref: chapter-Footnote-3103874
-Ref: chapter-Footnote-4103894
-Ref: chapter-Footnote-5103915
-Ref: chapter-Footnote-6103935
-Ref: chapter-Footnote-7103956
-Ref: chapter-Footnote-8103994
-Node: s--ect,ion104014
-Node: subsection104217
-Ref: anchor104398
-Node: subsubsection ``simple-double--104398
-Node: node with xrefname104598
-Node: subsubsection three---four----''104681
-Node: chapter2104853
-Ref: Index: cp105007
-Ref: Index: fn113207
-Node: (parenthesis::some co) mma, and . N node with xrefname125496
-Node: node with empty xrefname125773
+Ref: chapter-Footnote-1103850
+Ref: chapter-Footnote-2103870
+Ref: chapter-Footnote-3103891
+Ref: chapter-Footnote-4103911
+Ref: chapter-Footnote-5103932
+Ref: chapter-Footnote-6103952
+Ref: chapter-Footnote-7103973
+Ref: chapter-Footnote-8104011
+Node: s--ect,ion104031
+Node: subsection104234
+Ref: anchor104415
+Node: subsubsection ``simple-double--104415
+Node: node with xrefname104615
+Node: subsubsection three---four----''104698
+Node: chapter2104870
+Ref: Index: cp105024
+Ref: Index: fn113224
+Node: (parenthesis::some co) mma, and . N node with xrefname125513
+Node: node with empty xrefname125790
 
 End Tag Table
 

@@ -2604,7 +2604,7 @@ empty xrefname.
 * d--eftp_name <1>:                      chapter.            (line 1083)
 * d--eftp_name <2>:                      chapter.            (line 1912)
 
-   else html.  plaintext ",
+   else html.  if plaintext.  plaintext ",
 
    (8)
 

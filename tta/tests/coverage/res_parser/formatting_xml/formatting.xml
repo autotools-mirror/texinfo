@@ -6079,6 +6079,7 @@ Various deff lines
 </para><printindex value="tp" line=" tp"></printindex>
 
 <para><inlinefmtifelse><inlinefmtifelseformat> </inlinefmtifelseformat><inlinefmtifelsecontentif>html</inlinefmtifelsecontentif><inlinefmtifelsecontentelse>if html</inlinefmtifelsecontentelse></inlinefmtifelse>.
+<inlinefmtifelse><inlinefmtifelseformat> </inlinefmtifelseformat><inlinefmtifelsecontentif>plaintext</inlinefmtifelsecontentif><inlinefmtifelsecontentelse>if plaintext</inlinefmtifelsecontentelse></inlinefmtifelse>.
 <inlinefmt><inlinefmtformat>plaintext</inlinefmtformat><inlinefmtcontent> plaintext ``</inlinefmtcontent></inlinefmt>,
 <inlineraw><inlinerawformat>latex</inlinerawformat><inlinerawcontent> raw $\frac{a &lt; b @code{tex \hbox{ code }}}{b}$ ``</inlinerawcontent></inlineraw>
 </para>
