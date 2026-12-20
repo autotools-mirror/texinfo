@@ -59,6 +59,7 @@ foreach my $type (
             'space_at_end_menu_node',
             'spaces_before_paragraph',
             'spaces_after_close_brace',
+            'spaces_after_cmd_before_arg',
             'spaces_before_argument',
             'spaces_after_argument',
             'verb_delimiter',
@@ -191,14 +192,12 @@ sub _convert($$) {
     my $contents_nr = scalar(@{$element->{'contents'}});
 
     my $start = 0;
-    $start++ if ($element->{'contents'}->[0]->{'type'}
-                     eq 'ignorable_spaces_after_command');
     if ($start < $contents_nr and exists($element->{'cmdname'})
         and exists($Texinfo::Commands::brace_commands{$element->{'cmdname'}})
         and $Texinfo::Commands::brace_commands{$element->{'cmdname'}} eq 'inline') {
       if (exists($Texinfo::Commands::inline_format_commands{$element->{'cmdname'}})) {
-        # past first argument
-        $start++;
+        $start++ if ($element->{'contents'}->[0]->{'type'}
+                                           eq 'spaces_after_cmd_before_arg');
         my $format;
         my $format_arg = $element->{'contents'}->[$start];
         if (exists($format_arg->{'contents'})) {
@@ -210,6 +209,8 @@ sub _convert($$) {
             }
           }
         }
+        # past first argument
+        $start++;
         if (defined($format)
             and $self->{'expanded_formats'}->{$format}) {
           if ($element->{'cmdname'} eq 'inlinefmtifelse'

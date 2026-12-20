@@ -1,5 +1,13 @@
 2026-12-20  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/Convert/TextContent.pm (%ignored_types): add
+	spaces_after_cmd_before_arg.
+
+	* tta/perl/Texinfo/Convert/TextContent.pm (_convert): fix getting
+	@inline* format name and handling spaces after command before braces.
+
+2026-12-20  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/tests/coverage/formatting.texi: add another @inlinefmtifelse
 	with another format.
 

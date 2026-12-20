@@ -5722,9 +5722,11 @@ foreach my $type (
             # may be better not to ignore spaces when a : is postpended
             # and the user really wants a space
             #'space_at_end_menu_node',
-            'spaces_after_close_brace',
-            'spaces_before_argument',
             'spaces_after_argument',
+            'spaces_after_close_brace',
+            # not needed since it is already ignored
+            #'spaces_after_cmd_before_arg',
+            'spaces_before_argument',
             'verb_delimiter',
     ) {
   $default_types_conversion{$type} = undef;
