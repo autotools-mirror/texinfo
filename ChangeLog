@@ -1,5 +1,10 @@
 2026-12-20  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/tests/coverage/formatting.texi: add a command with spaces after
+	command before braces.
+
+2026-12-20  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Texinfo/Convert/TextContent.pm (%ignored_types): add
 	spaces_after_cmd_before_arg.
 

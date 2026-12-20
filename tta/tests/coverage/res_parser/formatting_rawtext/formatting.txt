@@ -1807,6 +1807,8 @@ else plaintext.
 
 
 
+space before strong brace
+
 * s--ect,ion:: s-ect,ion
 
 Menu comment

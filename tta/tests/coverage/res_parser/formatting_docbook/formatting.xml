@@ -3833,6 +3833,8 @@ else plaintext.
 </para>
 <para><footnote><para>in footnote</para></footnote>
 </para>
+<para><emphasis role="bold">space before strong brace</emphasis>
+</para>
 
 <sect1 label="1.1" id="s_002d_002dect_002cion">
 <title>A section</title>

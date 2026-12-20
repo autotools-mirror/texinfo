@@ -3360,6 +3360,8 @@ with empty xrefname.
 
    (8)
 
+   *space before strong brace*
+
 * Menu:
 
 * s--ect,ion:: s-ect,ion
@@ -3462,7 +3464,7 @@ chapter 2
 * b <1>:                                 chapter.            (line 1230)
 * b <2>:                                 chapter.            (line 2066)
 * b--b, c--c:                            chapter.            (line 2297)
-* counting entry:                        chapter.            (line 2655)
+* counting entry:                        chapter.            (line 2657)
 * d--dd, e--ee, f--ff:                   chapter.            (line 2297)
 * d--efcv_name de c--lass:               chapter.            (line  369)
 * d--efcv_name de c--lass <1>:           chapter.            (line  372)
@@ -3515,7 +3517,7 @@ chapter 2
 * index entry between item and itemx <3>: chapter.           (line 1365)
 * index entry between item and itemx <4>: chapter.           (line 2070)
 * index entry between item and itemx <5>: chapter.           (line 2233)
-* index entry in footnote:               chapter.            (line 2649)
+* index entry in footnote:               chapter.            (line 2651)
 * index entry within deffn:              chapter.            (line  320)
 * index entry within deffn <1>:          chapter.            (line 1021)
 * index entry within deffn <2>:          chapter.            (line 1855)
@@ -3752,25 +3754,25 @@ Ref: Index: codeidx82820
 Ref: Index: cp82925
 Ref: Index: fn91132
 Ref: Index: tp103449
-Ref: chapter-Footnote-1103850
-Ref: chapter-Footnote-2103870
-Ref: chapter-Footnote-3103891
-Ref: chapter-Footnote-4103911
-Ref: chapter-Footnote-5103932
-Ref: chapter-Footnote-6103952
-Ref: chapter-Footnote-7103973
-Ref: chapter-Footnote-8104011
-Node: s--ect,ion104031
-Node: subsection104234
-Ref: anchor104415
-Node: subsubsection ``simple-double--104415
-Node: node with xrefname104615
-Node: subsubsection three---four----''104698
-Node: chapter2104870
-Ref: Index: cp105024
-Ref: Index: fn113224
-Node: (parenthesis::some co) mma, and . N node with xrefname125513
-Node: node with empty xrefname125790
+Ref: chapter-Footnote-1103882
+Ref: chapter-Footnote-2103902
+Ref: chapter-Footnote-3103923
+Ref: chapter-Footnote-4103943
+Ref: chapter-Footnote-5103964
+Ref: chapter-Footnote-6103984
+Ref: chapter-Footnote-7104005
+Ref: chapter-Footnote-8104043
+Node: s--ect,ion104063
+Node: subsection104266
+Ref: anchor104447
+Node: subsubsection ``simple-double--104447
+Node: node with xrefname104647
+Node: subsubsection three---four----''104730
+Node: chapter2104902
+Ref: Index: cp105056
+Ref: Index: fn113256
+Node: (parenthesis::some co) mma, and . N node with xrefname125545
+Node: node with empty xrefname125822
 
 End Tag Table
 

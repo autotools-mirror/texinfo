@@ -196,6 +196,8 @@ tp
 
 @footnote{in footnote}
 
+@strong {space before strong brace}
+
 @format
 @menu 
 * s--ect@comma{}ion:: s--ect@comma{}ion
