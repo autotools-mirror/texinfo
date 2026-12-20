@@ -1306,6 +1306,7 @@ t/results/indices/encoding_index_utf8_no_use_unicode/res_info/encoding_index_utf
 t/results/indices/encoding_index_utf8_no_use_unicode/res_plaintext/encoding_index_utf8_no_use_unicode.txt
 t/results/indices/explicit_sort_key.pl
 t/results/indices/ftable_vtable.pl
+t/results/indices/ignored_sort_char_def.pl
 t/results/indices/ignored_sort_char_empty_entries.pl
 t/results/indices/image_lines_count.pl
 t/results/indices/image_text_lines_count.pl

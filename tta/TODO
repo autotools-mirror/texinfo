@@ -10,9 +10,6 @@ This is the todo list for texi2any
 Before next release
 ===================
 
-Pass index_ignore_chars through converter_index_content_element when
-the element is based on a translation + test.
-
 In the CI, for Cygwin32, with --disable-perl-xs, there is a failure in
 linking because shared libraries are empty because
 "-Wl,--enable-auto-import -Wl,--export-all-symbols" are not added

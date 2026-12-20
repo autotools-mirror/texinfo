@@ -701,6 +701,22 @@ in a reuglar para @sortas{foo}. @code{inside another @sortas{command}}.
 
 @printindex fn
 '],
+['ignored_sort_char_def',
+'@set txiindexhyphenignore
+
+@node Top
+@top
+
+@node chap
+
+@defcv -catb -cnamb -namb arg
+@end defcv
+
+@defcv catad cnamad namad arg
+@end defcv
+
+@printindex fn
+'],
 ['subentries',
 '@node Top
 @top
