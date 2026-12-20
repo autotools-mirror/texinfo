@@ -6086,7 +6086,9 @@ pg
 tp
 @printindex tp
 
-
+@inlinefmtifelse {html,if html,else html}.
+@inlinefmt{plaintext, plaintext ``},
+@inlineraw{latex, raw $\frac{a < b @code{tex \hbox{ code }}}{b}$ ``}
 
 @footnote{in footnote}
 

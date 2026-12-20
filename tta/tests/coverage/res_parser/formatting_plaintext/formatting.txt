@@ -2604,6 +2604,8 @@ empty xrefname.
 * d--eftp_name <1>:                      chapter.            (line 1083)
 * d--eftp_name <2>:                      chapter.            (line 1912)
 
+   else html.  plaintext ",
+
    (8)
 
    ---------- Footnotes ----------
@@ -2667,7 +2669,7 @@ chapter 2
 * b <1>:                                 chapter.            (line 1220)
 * b <2>:                                 chapter.            (line 2054)
 * b--b, c--c:                            chapter.            (line 2285)
-* counting entry:                        chapter.            (line 2628)
+* counting entry:                        chapter.            (line 2630)
 * d--dd, e--ee, f--ff:                   chapter.            (line 2285)
 * d--efcv_name of c--lass:               chapter.            (line  371)
 * d--efcv_name of c--lass <1>:           chapter.            (line  374)
@@ -2720,7 +2722,7 @@ chapter 2
 * index entry between item and itemx <3>: chapter.           (line 1355)
 * index entry between item and itemx <4>: chapter.           (line 2058)
 * index entry between item and itemx <5>: chapter.           (line 2221)
-* index entry in footnote:               chapter.            (line 2622)
+* index entry in footnote:               chapter.            (line 2624)
 * index entry within deffn:              chapter.            (line  322)
 * index entry within deffn <1>:          chapter.            (line 1016)
 * index entry within deffn <2>:          chapter.            (line 1843)

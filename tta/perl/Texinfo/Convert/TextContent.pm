@@ -194,7 +194,6 @@ sub _convert($$) {
     if ($start < $contents_nr and exists($element->{'cmdname'})
         and exists($Texinfo::Commands::brace_commands{$element->{'cmdname'}})
         and $Texinfo::Commands::brace_commands{$element->{'cmdname'}} eq 'inline') {
-      # TODO there are no tests for that code
       if (exists($Texinfo::Commands::inline_format_commands{$element->{'cmdname'}})) {
         # past first argument
         $start++;
