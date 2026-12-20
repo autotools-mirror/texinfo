@@ -805,6 +805,8 @@ sub format_anchor($$) {
   }
 }
 
+my $node_quote = "\x{7f}";
+
 sub format_ref($$$$) {
   my ($self, $cmdname, $element, $args) = @_;
 
@@ -917,14 +919,12 @@ sub format_ref($$$$) {
     }
 
     # do the actual output of name
-    my $quote = "\x{7f}";
-
     if ($quoting_required) {
-      $self->_stream_output_add_text($quote);
+      $self->_stream_output_add_text($node_quote);
     }
     $self->_convert($name);
     if ($quoting_required) {
-      $self->_stream_output_add_text($quote);
+      $self->_stream_output_add_text($node_quote);
     }
     $self->_stream_output_add_text(": ");
   }
@@ -1021,12 +1021,9 @@ sub format_ref($$$$) {
       }
     }
 
-    my $pre_quote = $quoting_required ? "\x{7f}" : '';
-    my $post_quote = $pre_quote;
-
     # node name
-    $self->_stream_output_add_next($pre_quote)
-           if ($pre_quote);
+    $self->_stream_output_add_next($node_quote)
+           if ($quoting_required);
 
     $self->{'formatters'}->[-1]->{'suppress_styles'} = 1;
     $self->_convert(Texinfo::TreeElement::new({
@@ -1036,8 +1033,8 @@ sub format_ref($$$$) {
                       'contents' => [$label_element]})]}));
     delete $self->{'formatters'}->[-1]->{'suppress_styles'};
 
-    $self->_stream_output_add_next($post_quote)
-         if ($pre_quote);
+    $self->_stream_output_add_next($node_quote)
+         if ($quoting_required);
   }
 
   if (!defined($name)) {
@@ -1138,15 +1135,16 @@ sub format_node($$;$) {
     }
   }
   if ($file_need_quotes) {
-    my $quote = "\x{7f}";
-    $self->_stream_output($quote . $output_filename .$quote);
-  } else {
-    $self->_stream_output($output_filename);
+    $self->_stream_output($node_quote);
   }
+  $self->_stream_output($output_filename);
+  if ($file_need_quotes) {
+    $self->_stream_output($node_quote);
+  }
+
   $self->_stream_output(',  Node: ');
 
-  my $pre_quote = '';
-  my $post_quote = '';
+  my $quoting_required;
   if ($node_text =~ /,/) {
     if ($self->{'info_special_chars_warning'}) {
       $self->plaintext_line_warn($self, sprintf(__(
@@ -1154,12 +1152,17 @@ sub format_node($$;$) {
                      $node_text), $node->{'source_info'});
     }
     if ($self->{'info_special_chars_quote'}) {
-      $pre_quote = "\x{7f}";
-      $post_quote = $pre_quote;
+      $quoting_required = 1;
     }
   }
 
-  $self->_stream_output($pre_quote . $node_text . $post_quote);
+  if ($quoting_required) {
+    $self->_stream_output($node_quote);
+  }
+  $self->_stream_output($node_text);
+  if ($quoting_required) {
+    $self->_stream_output($node_quote);
+  }
 
   if (!defined($node_relations)) {
     my $nodes_list = $self->{'document'}->nodes_list();
@@ -1240,11 +1243,11 @@ sub format_node($$;$) {
       # external or internal node name
       if (defined($node_text)) {
         if ($need_quoting) {
-          $pre_quote = "\x{7f}";
-          $post_quote = $pre_quote;
-          $self->_stream_output($pre_quote . $node_text . $post_quote);
-        } else {
-          $self->_stream_output($node_text);
+          $self->_stream_output($node_quote);
+        }
+        $self->_stream_output($node_text);
+        if ($need_quoting) {
+          $self->_stream_output($node_quote);
         }
       }
     } elsif ($direction eq 'Up'

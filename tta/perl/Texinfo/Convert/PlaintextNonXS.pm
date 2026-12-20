@@ -1813,6 +1813,8 @@ sub _menu($$) {
   return;
 }
 
+my $node_quote = "\x{7f}";
+
 my $index_length_to_node = 41;
 
 sub process_printindex($$;$) {
@@ -2126,11 +2128,12 @@ sub process_printindex($$;$) {
         $need_quoting = 1;
       }
       if ($need_quoting) {
-        my $pre_quote = "\x{7f}";
-        my $post_quote = $pre_quote;
-        $node_name = $pre_quote . $node_name . $post_quote;
+        _stream_output($self, $node_quote);
       }
       _stream_output($self, $node_name);
+      if ($need_quoting) {
+        _stream_output($self, $node_quote);
+      }
       $line_width += $width;
     }
     _stream_output($self, '.');
@@ -4167,13 +4170,15 @@ sub _convert($$) {
           }
         }
         if ($need_quoting) {
-          my $node_quote = "\x{7f}";
-          my $added_new_line = '';
+          _stream_output($self, $node_quote);
           if (chomp($node_text)) {
-            $added_new_line = "\n";
+            _stream_output($self, $node_text);
+            _stream_output($self, $node_quote);
+            _stream_output($self, "\n");
+          } else {
+            _stream_output($self, $node_text);
+            _stream_output($self, $node_quote);
           }
-          _stream_output($self, $node_quote.$node_text.$node_quote
-                                .$added_new_line);
         } else {
           _stream_output($self, $node_text);
         }
@@ -4196,7 +4201,7 @@ sub _convert($$) {
         delete $self->{'formatters'}->[-1]->{'no_added_eol'};
 
         $entry_name_seen = 1;
-        $pre_quote = $post_quote = '';
+        my $name_quoting_required;
         if ($entry_name =~ /:/) {
           if ($self->{'info_special_chars_warning'}) {
             $self->plaintext_line_warn($self, __(
@@ -4204,10 +4209,16 @@ sub _convert($$) {
                              $element->{'source_info'});
           }
           if ($self->{'info_special_chars_quote'}) {
-            $pre_quote = $post_quote = "\x{7f}";
+            $name_quoting_required = 1;
           }
         }
-        _stream_output($self, $pre_quote.$entry_name.$post_quote);
+        if ($name_quoting_required) {
+          _stream_output($self, $node_quote);
+        }
+        _stream_output($self, $entry_name);
+        if ($name_quoting_required) {
+          _stream_output($self, $node_quote);
+        }
       # empty description
       } elsif ($content->{'type'} eq 'menu_entry_description'
                and (not exists($content->{'contents'})
