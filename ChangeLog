@@ -1,5 +1,9 @@
 2026-12-20  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* NEWS: update
+
+2026-12-20  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* doc/texinfo.texi (HTML Output Description): Move node to end
 	of chapter.
 

@@ -11,6 +11,8 @@ See the manual for detailed information.
 
 X.Y ()
 * Language
+  . sectioning commands such as @chapter create linkable cross-reference
+    targets without the need for an extra @node command.
   . new commands @ifepub, @ifnotepub for EPUB.
   . the @clickstyle command has been removed.
   . @xml, @ifxml and @ifnotxml are deprecated.
@@ -57,8 +59,31 @@ X.Y ()
       . C converters.
       . partial redesign of conversion.
 
+* texinfo.tex
+  . change auxiliary file to allow texindex to process multibyte UTF-8
+    sequences even if the system locale encoding is not UTF-8.
+  . the argument to a sectioning command is now treated similarly to the
+    argument to @node.  this may lead to errors if unsupported commands
+    are used in the argument, for example if special definitions are made
+    with \gdef inside @tex blocks.  (the TeX error looks like "Missing
+    @endcsname inserted.".)
+  . for @mulititable @columnfractions, calculate column widths as fraction
+    of available space, not including padding between columns.  this means
+    equal columnfractions produce equal column widths - previously, all
+    columns had padding included in the width apart from the first. use
+    "@set txioldcolumnfractions" to use the previous scheme.
+  . @math in the argument to a sectioning command works correctly if it
+    contains escape sequences (such as \nabla) - previously, the backslash
+    would be typeset as a backslash.
+  . @raisesections/@lowersections affects heading commands such as
+    @heading or @majorheading.
+
 * install-info
   . Deprecate --align and --calign and make these options do nothing.
+
+* texindex
+  . texindex is now a plain awk program, based on the awk output from
+    the prevous "literate programming" implemention with TexiWeb Jr.
 
 * Distribution
   . Remove --enable-refcounts-checks, --enable-perl-api-texi-build
