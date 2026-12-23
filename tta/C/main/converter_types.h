@@ -25,19 +25,16 @@
 #include "element_types.h"
 #include "command_ids.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "option_types.h"
 #include "options_data.h"
 #include "list_macros.h"
 
-/* for interdependency with convert_to_text.h */
-struct TEXT_OPTIONS;
-
-struct C_HASHMAP;
-
-struct PLAINTEXT_CONVERTER_STATE;
-
-struct HTML_CONVERTER_STATE;
+/* for interdependency with convert_to_text.h the following types
+   are not complete in this file and use struct :
+HTML_CONVERTER_STATE, PLAINTEXT_CONVERTER_STATE and TEXT_OPTIONS
+ */
 
 /* formatting context flags */
 #define CTXF_string     0x0001

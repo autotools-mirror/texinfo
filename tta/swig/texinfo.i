@@ -31,6 +31,7 @@
 %{
 #include <stddef.h>
 #include <stdlib.h>
+#include <stdint.h>
 /* not necessarily used, but could be for debugging */
 #include <stdio.h>
 
@@ -38,6 +39,7 @@
 #include "element_types.h"
 #include "types_data.h"
 #include "tree_types.h"
+#include "document_types.h"
 #include "reader_types.h"
 #include "translations.h"
 #include "parser_api.h"
@@ -72,12 +74,6 @@
 
 // Initialization
 
-%init %{
-general_output_strings_setup ();
-
-reset_parser (0);
-%}
-
 %rename(setup) txi_ext_inline_setup;
 // TODO consider removing the paths arguments, there is no clear use case
 // which would require setting a different path than the one
@@ -96,6 +92,10 @@ txi_ext_inline_setup (int texinfo_uninstalled, const char *datadir_in,
   char *t2a_srcdir = 0;
   char *t2a_builddir = 0;
   const char *datadir;
+
+  general_output_strings_setup ();
+
+  reset_parser (0);
 
   if (datadir_in)
     datadir = datadir_in;
@@ -138,6 +138,10 @@ txi_ext_inline_setup (int texinfo_uninstalled, const char *datadir_in,
 }
 %}
 
+%include "list_macros.h"
+// for SOURCE_MARK
+%include "source_mark_types.h"
+%include "tree_types.h"
 
 // Access to lists used in different places
 
@@ -194,12 +198,13 @@ txi_ext_inline_destroy_integer_list (INTEGER_LIST *integer_list)
 
 // error messages lists
 
-// swig_error_messages_types.h
-// Only fields with currently used getters
-typedef struct FORMATTED_ERROR_MESSAGE {
-    int continuation;
-    char *formatted;
-} FORMATTED_ERROR_MESSAGE;
+%include "swig_error_messages_types.h"
+
+// types and fields that should acually be used:
+//typedef struct FORMATTED_ERROR_MESSAGE {
+//    int continuation;
+//    char *formatted;
+//} FORMATTED_ERROR_MESSAGE;
 
 // swig_interface.h
 %rename(messages_list_messages_number) txi_ext_messages_list_messages_number;
@@ -394,11 +399,6 @@ txi_ext_inline_document_register_internal_reference (DOCUMENT *document,
 // Floats
 
 // listoffloats
-// tree_types.h
-typedef struct {
-    ELEMENT *float_element;
-    const SECTION_RELATIONS *float_section;
-} FLOAT_INFORMATION;
 
 // get
 // swig_interface.h
@@ -482,21 +482,12 @@ void txi_ext_document_set_global_uniq_command (DOCUMENT *document,
 
 // tree_types.h
 // without the index entries
-typedef struct INDEX {
-    char *name;
-    int in_code;
+//typedef struct INDEX {
+//    char *name;
+//    int in_code;
 
-    struct INDEX *merged_in; /* Index this index is merged into, if any. */
-} INDEX;
-
-typedef struct INDEX_ENTRY {
-    char *index_name; /* kept with the entry as the indices may be merged */
-    int number; /* position in the original index.  May be different in
-                   merged index */
-    ELEMENT *entry_element;
-    ELEMENT *entry_associated_element; /* set if the entry is reassociated to
-                                          another element */
-} INDEX_ENTRY;
+//    struct INDEX *merged_in;
+//} INDEX;
 
 // swig_interface.h
 %rename(sorted_index_entries_by_index) txi_ext_sorted_index_entries_by_index;
@@ -644,16 +635,6 @@ TXI_TY_FLAGS_LIST
 const char *txi_ext_element_command_data_name (const ELEMENT *element);
 
 // Access to tree element information
-
-// tree_types.h
-typedef struct SOURCE_INFO {
-    int line_nr;
-    char *file_name;
-    char *macro;
-} SOURCE_INFO;
-
-// for SOURCE_MARK
-%include "source_mark_types.h"
 
 // swig_interface.h
 %rename(element_type) txi_ext_element_type;
@@ -853,43 +834,6 @@ SECTION_RELATIONS *txi_ext_section_relation_list_section_relation_by_index (
 %rename(section_relation_list_section_relations_number) txi_ext_section_relation_list_section_relations_number;
 int txi_ext_section_relation_list_section_relations_number (
                            SECTION_RELATIONS_LIST *section_relation_list);
-
-// tree_types.h
-typedef struct NODE_RELATIONS {
-    ELEMENT *element;
-    const SECTION_RELATIONS *associated_section;
-    /* it can be associated to an heading or a section relations
-       so we prefer the element although relations structures
-       would have been more consistent */
-    const ELEMENT *associated_title_command;
-    const SECTION_RELATIONS *node_preceding_part;
-    CONST_ELEMENT_LIST *node_descriptions;
-    CONST_ELEMENT_LIST *node_long_descriptions;
-    CONST_ELEMENT_LIST *menus;
-     /*
-    const struct ELEMENT **menu_directions;
-    const struct ELEMENT **node_directions;
-      */
-} NODE_RELATIONS;
-
-typedef struct HEADING_RELATIONS {
-    const ELEMENT *element;
-    const NODE_RELATIONS *associated_anchor_command;
-} HEADING_RELATIONS;
-
-typedef struct SECTION_RELATIONS {
-    const ELEMENT *element;
-    const NODE_RELATIONS *associated_anchor_command;
-    const NODE_RELATIONS *associated_node;
-    const SECTION_RELATIONS *associated_part;
-    const SECTION_RELATIONS *part_associated_section;
-    const NODE_RELATIONS *part_following_node;
-     /*
-    const struct SECTION_RELATIONS **section_directions;
-    const struct SECTION_RELATIONS **toplevel_directions;
-      */
-    SECTION_RELATIONS_LIST *section_children;
-} SECTION_RELATIONS;
 
 // Getting relation lists information
 
@@ -1103,7 +1047,7 @@ char *print_headings_list (DOCUMENT *document);
 // What about API stability for those functions?
 
 // utils.h
-ELEMENT *get_label_element (const ELEMENT *e);
+const ELEMENT *get_label_element (const ELEMENT *e);
 // TODO add a wrapper around utils.c informative_command_value?
 // or let it be re-implemented in the diverse languages?
 

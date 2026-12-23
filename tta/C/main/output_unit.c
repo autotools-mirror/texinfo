@@ -21,12 +21,11 @@
 #include <stdlib.h>
 #include <string.h>
 #include <stdio.h>
-#include <inttypes.h>
 
 #include "text.h"
 #include "command_ids.h"
-#include "element_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "list_macros.h"
 /* for fatal */
@@ -34,7 +33,6 @@
 #include "tree.h"
 #include "builtin_commands.h"
 #include "extra.h"
-#include "command_stack.h"
 /* for xasprintf */
 #include "utils.h"
 #include "debug.h"

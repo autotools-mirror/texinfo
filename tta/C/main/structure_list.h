@@ -5,6 +5,7 @@
 #include <stddef.h>
 
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "list_macros.h"
 

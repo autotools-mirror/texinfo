@@ -14,7 +14,7 @@
    along with this program.  If not, see <https://www.gnu.org/licenses/>. */
 
 #include <stdio.h>
-#include <stdlib.h>
+#include <stddef.h>
 #include <string.h>
 
 /* Avoid namespace conflicts. */

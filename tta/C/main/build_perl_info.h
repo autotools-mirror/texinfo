@@ -8,12 +8,10 @@
 #include "perl.h"
 
 #include "tree_types.h"
+#include "base_types.h"
 #include "option_types.h"
 #include "document_types.h"
 #include "converter_types.h"
-
-/* to avoid a dependency on "convert_to_text.h" */
-struct TEXT_OPTIONS;
 
 void perl_only_free (void *ptr);
 void *perl_only_malloc (size_t size);

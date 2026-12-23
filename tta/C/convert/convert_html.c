@@ -22,8 +22,6 @@
 #include <stdlib.h>
 #include <stdio.h>
 #include <errno.h>
-/* for _O_BINARY */
-#include <fcntl.h>
 
 #include "text.h"
 #include "element_types.h"

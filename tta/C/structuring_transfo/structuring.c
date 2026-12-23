@@ -21,10 +21,12 @@
 #include <stdlib.h>
 #include <stdio.h>
 #include <stddef.h>
+#include <stdint.h>
 
 #include "text.h"
 #include "element_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "global_commands_types.h"
 #include "options_data.h"
 #include "document_types.h"

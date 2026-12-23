@@ -16,8 +16,6 @@
  */
 #include "converter_types.h"
 
-struct TEXT_OPTIONS;
-
 SV *build_sv_converter_info_from_converter_initialization_info (
                              const CONVERTER_INITIALIZATION_INFO *conf);
 

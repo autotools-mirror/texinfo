@@ -4,7 +4,9 @@
 
 #include <stddef.h>
 
+#include "text.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 
 /* avoid #include "converter_types.h" */

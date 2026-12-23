@@ -36,6 +36,7 @@
 #include "option_types.h"
 #include "types_data.h"
 #include "html_converter_types.h"
+#include "list_macros.h"
 #include "html_prepare_converter.h"
 /* fatal isascii_alnum isascii_alpha isascii_digit isascii_lower */
 #include "base_utils.h"

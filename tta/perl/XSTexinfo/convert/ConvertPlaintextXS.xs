@@ -25,17 +25,17 @@
 #undef context
 
 #include "text.h"
+#include "document_types.h"
 #include "converter_types.h"
-/* for bug */
+/* for bug
 #include "base_utils.h"
+ */
 /* for non_perl_* */
 #include "xs_utils.h"
 /* for xasprintf */
 #include "utils.h"
-#include "converter.h"
 #include "convert_to_plaintext.h"
 #include "build_perl_info.h"
-#include "get_perl_info.h"
 #include "build_converter_perl_info.h"
 #include "get_converter_perl_info.h"
 

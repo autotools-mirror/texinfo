@@ -5,6 +5,7 @@
 #include <stddef.h>
 
 #include "tree_types.h"
+#include "base_types.h"
 #include "option_types.h"
 #include "options_data.h"
 #include "document_types.h"

@@ -29,7 +29,6 @@
 #include "tree_types.h"
 #include "converter_types.h"
 #include "options_data.h"
-#include "option_types.h"
 #include "types_data.h"
 #include "tree.h"
 #include "extra.h"

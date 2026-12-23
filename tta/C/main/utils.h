@@ -25,7 +25,9 @@
 
 #include "text.h"
 #include "command_ids.h"
+#include "source_mark_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "global_commands_types.h"
 #include "option_types.h"
 #include "options_data.h"

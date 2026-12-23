@@ -10,11 +10,9 @@
 #include "command_ids.h"
 #include "option_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "converter_types.h"
-
-/* to avoid a dependency on convert_to_text.h */
-struct TEXT_OPTIONS;
 
 /* piece of code that can be inlined in text parsing codes */
 #define OTXI_PROTECT_XML_CASES(var) \

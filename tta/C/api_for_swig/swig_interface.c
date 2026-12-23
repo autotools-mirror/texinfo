@@ -31,13 +31,14 @@
 #include <stdlib.h>
 #include <string.h>
 
-#include "element_types.h"
 #include "types_data.h"
+#include "text.h"
 #include "source_mark_types.h"
 #include "tree_types.h"
 #include "document_types.h"
 #include "swig_error_messages_types.h"
-#include "text.h"
+#include "global_commands_types.h"
+#include "list_macros.h"
 /* for fatal */
 #include "base_utils.h"
 #include "tree.h"
@@ -48,8 +49,6 @@
 #include "errors.h"
 /* add_source_mark */
 #include "manipulate_tree.h"
-/* register_label_in_list */
-#include "targets.h"
 #include "document.h"
 #include "convert_to_text.h"
 #include "swig_element_data.h"

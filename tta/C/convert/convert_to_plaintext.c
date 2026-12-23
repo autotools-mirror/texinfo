@@ -42,7 +42,6 @@
 #include "converter_types.h"
 #include "plaintext_converter_state.h"
 #include "types_data.h"
-#include "option_types.h"
 #include "base_utils.h"
 #include "hashmap.h"
 #include "tree.h"

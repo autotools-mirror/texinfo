@@ -31,6 +31,7 @@
 #include "tree_types.h"
  */
 #include "document_types.h"
+#include "xs_utils.h"
 #include "base_utils.h"
 #include "utils.h"
 /* CONVERTER CONVERTER_INITIALIZATION_INFO enum converter_format */
@@ -227,7 +228,7 @@ build_format_converter_default (SV *converter_in, SV *conf_sv)
           xasprintf (&message, "unexpected converter %p: %s",
                      converter_hv, class_name);
           bug (message);
-          free (message);
+          non_perl_free (message);
         }
       else
         class_name = SvPV_nolen (converter_in);

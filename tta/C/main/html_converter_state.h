@@ -27,6 +27,7 @@
 #include "option_types.h"
 #include "text.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "list_macros.h"
 #include "converter_types.h"
@@ -398,8 +399,9 @@ typedef struct CSS_SELECTOR_STYLE {
 def_list_type(CSS_SELECTOR_STYLE_LIST, CSS_SELECTOR_STYLE);
 
 /* we have a circular reference with TYPE_CONVERSION_FUNCTION
-   and CONVERTER and with COMMAND_CONVERSION_FUNCTION and CONVERTER */
+   and CONVERTER and with COMMAND_CONVERSION_FUNCTION and CONVERTER
 struct CONVERTER;
+ */
 
 typedef struct TYPE_CONVERSION_FUNCTION {
     enum formatting_reference_status status;

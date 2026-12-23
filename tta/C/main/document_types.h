@@ -23,6 +23,7 @@
 
 #include "command_ids.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "option_types.h"
 #include "global_commands_types.h"
 /* RUD_DIRECTIONS_TYPES_LIST RUD_FILE_DIRECTIONS_TYPES */
@@ -34,12 +35,10 @@
  */
 
 /* to avoid interdependency with options_types.h, including for
-   other include files */
-struct OPTIONS;
-/* same with convert_to_text.h */
-struct TEXT_OPTIONS;
-
-struct C_HASHMAP;
+   other include files, use incomplete type with struct
+   for OPTIONS */
+/* same with convert_to_text.h
+   for TEXT_OPTIONS */
 
 #define F_DOCM_tree                      0x0001
 #define F_DOCM_index_names               0x0002

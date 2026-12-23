@@ -101,6 +101,7 @@ endif
 # the other way around.
 # No include of Perl headers for the files in C_libtexinfo_sources.
 C_libtexinfo_sources = \
+		      main/base_types.h \
 		      main/tree_types.h \
 		      main/document_types.h \
 		      main/source_mark_types.h \

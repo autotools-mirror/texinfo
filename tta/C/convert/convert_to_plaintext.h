@@ -2,9 +2,12 @@
 #ifndef CONVERT_TO_PLAINTEXT_H
 #define CONVERT_TO_PLAINTEXT_H
 
+#include <stddef.h>
+
 #include "text.h"
 #include "command_ids.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "converter_types.h"
 #include "plaintext_converter_state.h"

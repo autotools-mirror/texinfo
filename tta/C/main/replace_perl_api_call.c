@@ -18,11 +18,10 @@
 
 #include <config.h>
 
-#include <stdlib.h>
 #include <string.h>
 #include <stdio.h>
 
-#include "tree.h"
+#include "text.h"
 #include "document_types.h"
 #include "api_to_perl.h"
 #include "call_perl_function.h"

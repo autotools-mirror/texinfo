@@ -158,7 +158,7 @@ const DEF_ALIAS def_aliases[] = {
   {0, 0, 0, 0}
 };
 
-/* to keep synchronized with enum directions in tree_types.h */
+/* to keep synchronized with enum directions in base_types.h */
 const char *direction_names[] = {"next", "prev", "up"};
 const char *direction_texts[] = {"Next", "Prev", "Up"};
 const size_t directions_length = sizeof (direction_names) / sizeof (direction_names[0]);

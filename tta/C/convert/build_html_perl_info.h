@@ -5,7 +5,8 @@
 #include "EXTERN.h"
 #include "perl.h"
 
-#include "tree_types.h"
+/* NAMED_STRING_ELEMENT_LIST */
+#include "base_types.h"
 #include "converter_types.h"
 /* for HTMLXREF_MANUAL_LIST FILE_SOURCE_INFO_LIST ... */
 #include "html_converter_state.h"

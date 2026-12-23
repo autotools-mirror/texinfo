@@ -21,6 +21,7 @@
 #include "element_types.h"
 #include "command_ids.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "text.h"
 #include "types_data.h"
 /* for bug */

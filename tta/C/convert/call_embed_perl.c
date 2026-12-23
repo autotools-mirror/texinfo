@@ -27,6 +27,8 @@ Uses pTHX_
  */
 #include "ppport.h"
 
+/* for NULL */
+#include <stddef.h>
 #include <stdio.h>
 
 /* following is used to embed a Perl interpreter */

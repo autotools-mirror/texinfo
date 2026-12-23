@@ -17,7 +17,7 @@
    along with this program.  If not, see <https://www.gnu.org/licenses/>. */
 
 #include "command_ids.h"
-#include "tree_types.h"
+#include "base_types.h"
 
 enum context {
    ct_base,

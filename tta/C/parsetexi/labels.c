@@ -21,14 +21,7 @@
 
 #include "tree_types.h"
 #include "document_types.h"
-/* fatal */
-#include "base_utils.h"
-#include "tree.h"
-#include "extra.h"
-/* for element_command_name */
-#include "builtin_commands.h"
-#include "hashmap.h"
-/* for whitespace_chars count_multibyte empty_spaces_argument */
+/* for empty_spaces_argument */
 #include "utils.h"
 /* for register_label_in_list */
 #include "targets.h"

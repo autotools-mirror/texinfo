@@ -18,6 +18,7 @@
    along with this program.  If not, see <https://www.gnu.org/licenses/>. */
 
 #include "tree_types.h"
+#include "base_types.h"
 
 char *parse_float_type (ELEMENT *current, ELEMENT *element);
 LISTOFFLOATS_TYPE *add_to_listoffloats_list (

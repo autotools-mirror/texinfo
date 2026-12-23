@@ -5,9 +5,9 @@
 #include "text.h"
 #include "command_ids.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "converter_types.h"
-#include "list_macros.h"
 
 CONVERTER_INITIALIZATION_INFO *info_converter_defaults
                                 (enum converter_format format,

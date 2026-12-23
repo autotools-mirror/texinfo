@@ -2,8 +2,7 @@
 #ifndef CALL_PERL_FUNCTION_H
 #define CALL_PERL_FUNCTION_H
 
-/* for BYTES_STRING */
-#include "document_types.h"
+#include "text.h"
 
 void call_eval_use_module (const char *module_name);
 

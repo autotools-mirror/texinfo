@@ -18,13 +18,11 @@
 #include <stdlib.h>
 
 #include "command_ids.h"
-#include "tree_types.h"
 #include "list_macros.h"
 /* for fatal */
 #include "base_utils.h"
 #include "command_stack.h"
 #include "commands.h"
-#include "debug_parser.h"
 #include "context_stack.h"
 
 def_list_type(PARSER_CONTEXT_STACK, enum context);

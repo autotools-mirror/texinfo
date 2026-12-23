@@ -4,6 +4,7 @@
 
 #include "options_data.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 
 /* avoid a dependence on converter_types.h */

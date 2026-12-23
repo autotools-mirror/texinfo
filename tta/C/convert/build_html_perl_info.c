@@ -26,10 +26,12 @@
 
 #undef context
 
-#include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "converter_types.h"
+/*
 #include "option_types.h"
+ */
 /* bug */
 #include "base_utils.h"
 /* non_perl_free */
@@ -45,15 +47,14 @@
  */
 /* also for perl_only_* wrappers */
 #include "build_perl_info.h"
-/* for pass_converter_text_options */
-#include "build_html_perl_info.h"
 /* for no_arg_formatted_cmd htmlxref_split_type_names
    html_nr_string_directions */
 #include "html_prepare_converter.h"
 /* for html_conversion_context_type_names */
 #include "convert_html.h"
-/* to debug refcounts */
+/* to debug refcounts
 #include "api_to_perl.h"
+ */
 /* pass_converter_text_options */
 #include "build_converter_perl_info.h"
 #include "build_html_perl_info.h"

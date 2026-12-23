@@ -25,26 +25,8 @@
 #include "source_mark_types.h"
 #include "list_macros.h"
 
-/* define decorators for non-const variables for code built against
-   (eg consuming) the library for Windows.
-   See https://www.gnu.org/software/libtool/manual/libtool.html#Windows-DLLs
- */
-#if defined _WIN32 && !defined __GNUC__ && !defined LIBTEXINFO_BUILD
-# define LIBTEXINFO_DLL_VARIABLE __declspec (dllimport)
-#else
-# define LIBTEXINFO_DLL_VARIABLE
-#endif
-
 /* the *_none enums are not necessarily used, they may also
    be there to avoid using 0, for a code easier to debug */
-
-/* Indices into array returned by new_directions in main/tree.c. */
-/* need to be in the same order as explicit nodes directions */
-enum directions {
-   D_next,
-   D_prev,
-   D_up,
-};
 
 enum extra_type {
  /* used to compare to 0 for found key */
@@ -59,24 +41,6 @@ enum extra_type {
    /* ELEMENT flags */
    extra_flag,
 };
-
-/* tree element flags */
-/* for text, is extra_added_for_definition in Perl */
-#define EF_added_for_definition          0x0001
-/* in extra in Perl */
-#define EF_kbd_code                      0x0002
-#define EF_omit_def_name_space           0x0004
-#define EF_not_after_command             0x0008
-#define EF_command_as_argument_kbd_code  0x0010
-#define EF_paragraph_indent              0x0020
-#define EF_paragraph_noindent            0x0040
-#define EF_node_isindex                  0x0080
-/* either a @def* line command or a def_line type
-   Not in Perl */
-#define EF_def_line                      0x0100
-/* an added element, not in the initial tree.  Not systematically set,
-   only when useful */
-#define EF_added_element                 0x0200
 
 /* @node: node_isindex, added_element
    def_line for block/line for @def*x: omit_def_name_space
@@ -162,18 +126,6 @@ enum ai_key_name {
   #undef ai_flag
 };
 
-typedef struct ASSOCIATED_INFO_DATA {
-    enum ai_key_name key;
-    enum extra_type type;
-    const char *name;
-    uint16_t data;
-} ASSOCIATED_INFO_DATA;
-
-def_list_type(ELEMENT_LIST, struct ELEMENT *);
-
-/* not used in parser */
-def_list_type(CONST_ELEMENT_LIST, const struct ELEMENT *);
-
 typedef struct INDEX_ENTRY_LOCATION {
     char *index_name;
     size_t number; /* position in the original index.  May be different in
@@ -210,8 +162,11 @@ typedef struct ASSOCIATED_INFO {
 
 def_list_type(SOURCE_MARK_LIST, SOURCE_MARK *);
 
-/* Defined fully in main/document_types.h */
+/* Defined fully in main/document_types.h, use incomplete type
 struct OUTPUT_UNIT;
+ */
+
+def_list_type(ELEMENT_LIST, struct ELEMENT *);
 
 typedef struct CONTAINER {
     struct ELEMENT *parent;
@@ -243,6 +198,28 @@ typedef struct ELEMENT {
 
 } ELEMENT;
 
+#ifndef SWIG
+/* tree element flags */
+/* for text, is extra_added_for_definition in Perl */
+#define EF_added_for_definition          0x0001
+/* in extra in Perl */
+#define EF_kbd_code                      0x0002
+#define EF_omit_def_name_space           0x0004
+#define EF_not_after_command             0x0008
+#define EF_command_as_argument_kbd_code  0x0010
+#define EF_paragraph_indent              0x0020
+#define EF_paragraph_noindent            0x0040
+#define EF_node_isindex                  0x0080
+/* either a @def* line command or a def_line type
+   Not in Perl */
+#define EF_def_line                      0x0100
+/* an added element, not in the initial tree.  Not systematically set,
+   only when useful */
+#define EF_added_element                 0x0200
+#endif
+
+def_list_type(CONST_ELEMENT_LIST, const struct ELEMENT *);
+
 typedef struct NODE_RELATIONS {
     /* NOTE it could have been good to have the element be const, as
        node relations associated to node elements are not supposed to
@@ -266,9 +243,6 @@ typedef struct NODE_RELATIONS {
        but we don't want to include the Perl headers everywhere; */
     void *hv;
 } NODE_RELATIONS;
-
-def_list_type(NODE_RELATIONS_LIST, struct NODE_RELATIONS *);
-def_list_type(CONST_NODE_RELATIONS_LIST, const struct NODE_RELATIONS *);
 
 typedef struct HEADING_RELATIONS {
     const ELEMENT *element;
@@ -299,17 +273,6 @@ typedef struct SECTION_RELATIONS {
 
 def_list_type(SECTION_RELATIONS_LIST, struct SECTION_RELATIONS *);
 
-typedef struct NODE_RELATIONS_LABEL {
-    NODE_RELATIONS *node;
-    const char *normalized;
-} NODE_RELATIONS_LABEL;
-
-/* not used in parser */
-typedef struct SECTIONING_ROOT {
-    int section_root_level;
-    SECTION_RELATIONS_LIST section_children;
-} SECTIONING_ROOT;
-
 typedef struct IGNORED_CHARS {
     int backslash;
     int hyphen;
@@ -337,132 +300,9 @@ typedef struct INDEX {
     size_t entries_space;
 } INDEX;
 
-/* not used in parser */
-typedef struct INDEX_ENTRY_AND_INDEX {
-    INDEX *index;
-    INDEX_ENTRY *index_entry;
-    int entry_number;
-} INDEX_ENTRY_AND_INDEX;
-
-/* See parse_node_manual function. */
-typedef struct {
-    INTEGER_LIST *manual_content;
-    INTEGER_LIST *node_content;
-} NODE_SPEC_EXTRA;
-
-typedef struct {
-    size_t label_number;
-    char *identifier;
- /* cannot be const because target_identifier is added */
-    ELEMENT *element;
- /* for label that is a duplicate, points to the element used in links */
-    const ELEMENT *reference;
-} LABEL;
-
-def_list_type(LABEL_LIST, LABEL);
-
 typedef struct {
     ELEMENT *float_element;
     const SECTION_RELATIONS *float_section;
 } FLOAT_INFORMATION;
-
-def_list_type(FLOAT_INFORMATION_LIST, FLOAT_INFORMATION);
-
-/* The float elements are reference to tree elements, but they are not const
-   because in number_floats they are found through the listoffloats list */
-typedef struct {
-    char *type;
-    FLOAT_INFORMATION_LIST float_list;
-} LISTOFFLOATS_TYPE;
-
-def_list_type(LISTOFFLOATS_TYPE_LIST, LISTOFFLOATS_TYPE);
-
-def_list_type(COMMAND_STACK, enum command_id);
-
-enum tree_added_elements_status {
-   tree_added_status_none,
-   tree_added_status_elements_added,
-   tree_added_status_new_tree,
-   tree_added_status_reused_tree,
-   tree_added_status_no_tree,
-};
-
-/* not used in parser */
-typedef struct TREE_ADDED_ELEMENTS {
-    ELEMENT *tree;
-    ELEMENT_LIST added; /* list of added elements in tree that are not in the
-                           document Texinfo tree */
-    int in_code;
-    enum tree_added_elements_status status;
-} TREE_ADDED_ELEMENTS;
-
-/* not used in parser, used in diverse codes */
-typedef struct NAME_NUMBER {
-    size_t number;
-    const char *name;
-} NAME_NUMBER;
-
-typedef struct NAME_NUMBER_LIST {
-    size_t number;
-    NAME_NUMBER *list;
-} NAME_NUMBER_LIST;
-
-typedef struct COMMENT_OR_END_LINE {
-    const ELEMENT *comment;
-    const char *end_line;
-} COMMENT_OR_END_LINE;
-
-typedef struct ARGUMENT_COMMENT_END_LINE {
-    const ELEMENT *argument;
-    COMMENT_OR_END_LINE comment_end_line;
-} ARGUMENT_COMMENT_END_LINE;
-
-/* not used in parser, here because it is used in translations */
-typedef struct TRANSLATION_TREE {
-    char *translated;
-    TEXT translation;
-    ELEMENT *tree;
-} TRANSLATION_TREE;
-
-typedef struct LANG_TRANSLATION_TREE_LIST {
-    size_t number;
-    size_t space;
-    TRANSLATION_TREE **list;
-    void *hash;
-} LANG_TRANSLATION_TREE_LIST;
-
-typedef struct DOCUMENT_LANG_INFO {
-    char *bcp47_locale;
-    char *lang;
-    char *region;
-    char *script;
-    STRING_LIST variants;
-} DOCUMENT_LANG_INFO;
-
-typedef struct LANG_TRANSLATION {
-    DOCUMENT_LANG_INFO *info;
-    char *language_env;
-    LANG_TRANSLATION_TREE_LIST *translations;
-} LANG_TRANSLATION;
-
-/* element or string may not always be present */
-typedef struct NAMED_STRING_ELEMENT {
-    const char *name;
-    ELEMENT *element; /* actually const until added to tree */
-    char *string; /* const in gdt_string, but used temporarily in gdt_tree */
-} NAMED_STRING_ELEMENT;
-
-def_list_type(NAMED_STRING_ELEMENT_LIST, NAMED_STRING_ELEMENT);
-
-/* used for targets */
-struct BUCKET;
-struct BUCKET_ARENA;
-typedef struct C_HASHMAP {
-  struct BUCKET **bucket;
-  size_t num_buckets;
-  size_t count;
-
-  struct BUCKET_ARENA *arena;
-} C_HASHMAP;
 
 #endif

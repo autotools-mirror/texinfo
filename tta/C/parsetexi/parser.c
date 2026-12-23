@@ -18,6 +18,7 @@
 #include <string.h>
 #include <stdlib.h>
 #include <stdio.h>
+#include <stdint.h>
 
 #include "text.h"
 #include "element_types.h"
@@ -36,8 +37,6 @@
    parse_line_directive, count_multibyte */
 #include "utils.h"
 #include "command_stack.h"
-/* for float_list_to_listoffloats_list */
-#include "floats.h"
 /* for relocate_source_marks */
 #include "manipulate_tree.h"
 /* for global_parser_conf */

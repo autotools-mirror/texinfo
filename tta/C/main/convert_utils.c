@@ -30,7 +30,6 @@
 #include "element_types.h"
 #include "tree_types.h"
 #include "options_data.h"
-#include "option_types.h"
 #include "types_data.h"
 #include "builtin_commands.h"
 #include "tree.h"
@@ -41,7 +40,9 @@
 #include "utils.h"
 #include "manipulate_tree.h"
 #include "translations.h"
+/*
 #include "convert_to_texinfo.h"
+ */
 #include "convert_utils.h"
 
 char *convert_utils_month_name[12] = {

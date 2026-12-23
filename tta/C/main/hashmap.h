@@ -19,7 +19,7 @@
 
 #include <stddef.h>
 
-#include "tree_types.h"
+#include "base_types.h"
 
 struct BUCKET_ARENA_ITERATOR;
 

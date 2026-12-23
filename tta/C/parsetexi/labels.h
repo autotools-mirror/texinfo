@@ -16,8 +16,6 @@
    You should have received a copy of the GNU General Public License
    along with this program.  If not, see <https://www.gnu.org/licenses/>. */
 
-#include <stddef.h>
-
 #include "tree_types.h"
 
 char *check_register_target_element_label (ELEMENT *label_element,

@@ -5,6 +5,7 @@
 #include <stddef.h>
 
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 
 enum units_split_type {

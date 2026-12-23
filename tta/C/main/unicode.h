@@ -7,6 +7,7 @@
 
 #include "command_ids.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "converter_types.h"
 
 typedef struct ENCODING_CODEPOINTS {

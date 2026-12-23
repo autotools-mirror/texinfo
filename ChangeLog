@@ -1,3 +1,24 @@
+2026-12-23  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/convert/build_converter_perl_info.c
+	(build_format_converter_default): use non_perl_free.
+
+	* tta/C/Makefile.am (C_libtexinfo_sources), tta/C/main/base_types.h,
+	tta/C/main/tree_types.h: move types not directly related to elements
+	and structuring information from tree_types.h to the new base_types.h
+	file.  Update includes, remove useless struct declarations.
+
+	* tta/C/main/tree_types.h, tta/swig/perl/Makefile.am
+	(SWIG_header_dependencies), tta/swig/python/Makefile.am
+	(SWIG_header_dependencies), tta/swig/texinfo.i: include tree_types.h.
+	Add a SWIG conditional for the defines not needed in SWIG.
+
+	* tta/swig/texinfo.i (txi_ext_inline_setup): move initialization to
+	txi_ext_inline_setup, since some languages may not have the
+	possibility to run code outside of a function.
+
+	* tta/swig/texinfo.i (get_label_element): add missing const.
+
 2026-12-20  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/tests/coverage/formatting.texi: add a command with spaces after

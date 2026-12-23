@@ -26,6 +26,7 @@ BUILT_SOURCES = perl_texinfo_wrap.c Texinfo.pm
 
 SWIG_header_dependencies = \
                  $(txi_libs_srcdir)/main/source_mark_types.h \
+                 $(txi_libs_srcdir)/main/tree_types.h \
                  $(txi_libs_srcdir)/api_for_swig/swig_element_types.h \
                  $(txi_libs_srcdir)/api_for_swig/swig_element_data.h \
                  $(txi_libs_srcdir)/api_for_swig/swig_text_options.h \

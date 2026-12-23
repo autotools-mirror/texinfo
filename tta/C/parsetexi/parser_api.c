@@ -32,6 +32,7 @@
 /* reset_command_stack */
 #include "command_stack.h"
 #include "errors.h"
+#include "builtin_commands.h"
 /* new_document */
 #include "document.h"
 /* for global_parser_conf */

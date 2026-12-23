@@ -20,6 +20,7 @@
 #include "command_ids.h"
 #include "text.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "converter_types.h"
 #include "html_converter_state.h"
 

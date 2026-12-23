@@ -23,6 +23,7 @@
 #include "element_types.h"
 #include "source_mark_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 
 ELEMENT *copy_element_tree (ELEMENT *current);

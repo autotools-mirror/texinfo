@@ -15,6 +15,7 @@
 
 #include <config.h>
 #include <stdio.h>
+#include <stddef.h>
 
 #include "command_ids.h"
 #include "element_types.h"

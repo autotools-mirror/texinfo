@@ -22,6 +22,7 @@
 #include <sys/types.h>
 #include <errno.h>
 
+#include "text.h"
 #include "source_mark_types.h"
 #include "tree_types.h"
 #include "document_types.h"

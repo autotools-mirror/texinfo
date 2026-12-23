@@ -5,6 +5,7 @@
 #include <stddef.h>
 
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 
 void set_labels_identifiers_target (const LABEL_LIST *labels,

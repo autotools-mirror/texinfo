@@ -26,6 +26,7 @@
 #include "tree_types.h"
 #include "options_data.h"
 #include "document_types.h"
+#include "list_macros.h"
 /* fatal */
 #include "base_utils.h"
 /* also for library initialization for setup_ai_key_name_index */
@@ -40,7 +41,6 @@
 /* for library initialization, not for document code.
    set_element_type_name_info */
 #include "builtin_commands.h"
-#include "targets.h"
 #include "floats.h"
 #include "manipulate_indices.h"
 #include "convert_to_text.h"

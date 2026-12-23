@@ -6,10 +6,9 @@
 
 #include "source_mark_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "swig_error_messages_types.h"
-
-struct TEXT_OPTIONS;
 
 const char *txi_ext_element_command_data_name (const ELEMENT *element);
 

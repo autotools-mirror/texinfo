@@ -28,13 +28,10 @@
 #include "command_ids.h"
 #include "element_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "types_data.h"
-#include "option_types.h"
 #include "options_data.h"
-/* fatal */
-#include "base_utils.h"
-#include "hashmap.h"
 #include "tree.h"
 #include "extra.h"
 #include "structure_list.h"
@@ -56,7 +53,6 @@
 /* find_identifier_target */
 #include "targets.h"
 #include "unicode.h"
-#include "node_name_normalization.h"
 #include "structuring.h"
 #include "transformations.h"
 

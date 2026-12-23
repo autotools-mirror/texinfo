@@ -28,6 +28,8 @@
 
 #include "element_types.h"
 #include "command_ids.h"
+#include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "converter_types.h"
 #include "html_converter_state.h"

@@ -8,6 +8,7 @@
 #include "command_ids.h"
 #include "list_macros.h"
 #include "tree_types.h"
+#include "base_types.h"
 
 /* Array of "associated info" key names, extra type and data. */
 extern const ASSOCIATED_INFO_DATA associated_info_table[];

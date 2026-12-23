@@ -52,10 +52,9 @@
 #undef context
 
 #include "command_ids.h"
-#include "element_types.h"
+#include "text.h"
 #include "types_data.h"
 #include "source_mark_types.h"
-#include "text.h"
 #include "tree_types.h"
 #include "global_commands_types.h"
 #include "option_types.h"
@@ -88,8 +87,6 @@
 #include "convert_to_texinfo.h"
 #include "document.h"
 #include "output_unit.h"
-/* for TEXT_OPTIONS */
-#include "convert_to_text.h"
 /* also button_function_type_string */
 #include "get_perl_info.h"
 #include "build_perl_info.h"

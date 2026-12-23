@@ -19,6 +19,7 @@
 #include "command_ids.h"
 #include "element_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "converter_types.h"
 #include "list_macros.h"
 /* ELEMENT_REFERENCE_STACK HTML_DOCUMENT_CONTEXT HTML_FORMATTING_CONTEXT

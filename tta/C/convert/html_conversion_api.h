@@ -20,6 +20,7 @@
 /* HTML functions that are needed to implement converter_initialize()
    and conversion with output() or convert() */
 
+#include "text.h"
 #include "option_types.h"
 #include "options_data.h"
 #include "tree_types.h"

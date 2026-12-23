@@ -7,6 +7,7 @@
  
 #include "reader_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 
 typedef struct READER_CONTEXT {
     ssize_t index;

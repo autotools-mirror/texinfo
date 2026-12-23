@@ -25,7 +25,8 @@
 
 #undef context
 
-#include "tree_types.h"
+#include "text.h"
+#include "base_types.h"
 /*
 #include "xs_utils.h"
  */

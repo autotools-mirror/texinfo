@@ -19,7 +19,7 @@
 #include <stdio.h>
 #include <string.h>
 
-#include "tree_types.h"
+#include "base_types.h"
 
 #include "hashmap.h"
 

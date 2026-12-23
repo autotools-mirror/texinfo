@@ -25,10 +25,7 @@
 
 #undef context
 
-#include "tree_types.h"
 #include "document_types.h"
-/* destroy_list */
-#include "tree.h"
 #include "transformations.h"
 #include "get_perl_info.h"
 

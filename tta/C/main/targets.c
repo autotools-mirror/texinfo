@@ -21,10 +21,9 @@
 
 #include "tree_types.h"
 #include "document_types.h"
-#include "option_types.h"
 #include "options_data.h"
 #include "list_macros.h"
-/* fatal */
+/* for fatal called from def_list_fns */
 #include "base_utils.h"
 #include "errors.h"
 #include "debug.h"

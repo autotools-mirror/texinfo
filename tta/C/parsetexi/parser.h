@@ -25,8 +25,10 @@
 #include "command_ids.h"
 #include "source_mark_types.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "counter.h"
+#include "list_macros.h"
 
 
 /* Not set currently.

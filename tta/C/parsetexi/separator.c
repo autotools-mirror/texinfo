@@ -21,8 +21,9 @@
 
 #include "element_types.h"
 #include "command_ids.h"
-#include "tree_types.h"
 #include "text.h"
+#include "tree_types.h"
+#include "document_types.h"
 #include "types_data.h"
 #include "list_macros.h"
 /* for bug */
@@ -33,8 +34,6 @@
 #include "command_stack.h"
 /* for empty_spaces_argument */
 #include "utils.h"
-/* for parse_node_manual */
-#include "manipulate_tree.h"
 #include "convert_to_texinfo.h"
 #include "counter.h"
 /* for close_preformatted_command command_name ... */

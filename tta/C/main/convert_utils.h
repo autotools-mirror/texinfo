@@ -5,17 +5,14 @@
 #include <stdio.h>
 
 #include "text.h"
-#include "element_types.h"
 #include "command_ids.h"
 #include "options_data.h"
 #include "tree_types.h"
+#include "base_types.h"
 #include "document_types.h"
 #include "converter_types.h"
 /* for NAMED_STRING_ELEMENT_LIST */
 /* #include "translations.h" */
-
-/* avoid a dependence on translations.h */
-struct NAMED_STRING_ELEMENT_LIST;
 
 extern char *convert_utils_month_name[12];
 
