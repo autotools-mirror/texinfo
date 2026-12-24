@@ -1,5 +1,10 @@
 2026-12-24  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.texi (HTML Output Description): Use a slightly
+	shorter example of the data-manual attribute.
+
+2026-12-24  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* doc/texinfo.texi (HTML Output Description): Remove TODO about
 	checking use of <a rel="index"> in info.js.  Add info about output
 	splitting.  Edit.

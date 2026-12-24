@@ -20266,16 +20266,15 @@ in the @code{data-manual} attribute.@c
 the @code{NO_CUSTOM_HTML_ATTRIBUTE} variable is set.  @xref{HTML Features
 Customization}.}
 
-For example, here is a possible link to the @samp{What information is
-listed} node within the @samp{coreutils} manual:
+For example, here is a possible link to the @samp{Job Control} node
+within the @samp{bash} manual:
 
 @example
-<a data-manual="coreutils"
-href="https://www.gnu.org/software/coreutils/manual/coreutils#What-information-is-listed">
-Verbose listing
-</a>
+<a data-manual="bash" href="https://www.gnu.org/software/bash/
+manual/html_node/Job-Control.html#Job-Control">Job Control</a>
 @end example
-(@strong{FIXME:} use a shorter example that fits in the page width)
+
+@noindent (This would all appear on a single line in the actual output.)
 
 The value of the @code{data-manual} attribute could be used by a help
 browsing program to search for the manual on the user's computer, rather
@@ -20288,7 +20287,7 @@ program.
 The node name (or anchor name) comes from the end of the address in
 the @code{href} value.
 (@strong{FIXME:} check if we should use the fragment
-@samp{#What-information-is-listed} or if we need a file name from a
+@samp{#Job-Control} or if we need a file name from a
 reference to a manual split by node.)
 
 @subheading Indices
