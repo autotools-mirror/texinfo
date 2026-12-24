@@ -20213,18 +20213,14 @@ browser.
 However, in this section, we attempt to describe some aspects of the
 @command{texi2any} HTML output that would potentially be useful for a
 more specialized program used for browsing HTML documentation, especially
-one installed locally on a user's computer.
+one installed locally on a user's computer.  We expect to make these
+aspects into requirements for @command{texi2any} that should be held
+to in future Texinfo releases.  Some of these aspects are intended to
+allow replicating the benefits of the Info format (@pxref{Info Files})
+while getting the full benefits of HTML.
 
-We expect to make these aspects into requirements for @command{texi2any}
-that should be held to in future Texinfo releases.
 
-@cartouche Warning
-This is a draft section and details could change.
-Please feel free to email @email{bug-texinfo@@gnu.org} with any feedback
-that you feel could be helpful.
-@end cartouche
-
-Computer code that avails itself of these aspects of the HTML output
+Some computer code that relies on these aspects of the HTML output
 includes @samp{info.js}, the augmented browsing interface implemented in
 JavaScript that is output with the @code{INFO_JS_DIR} variable
 (@pxref{JavaScript Interface and Licenses}), and the
@@ -20236,15 +20232,28 @@ of these further, and widespread adoption of either appears extremely
 unlikely at this stage.
 
 We document these aspects here in the hope that they may be used more
-widely in programs reading locally installed HTML documentation.
+widely in programs reading locally installed HTML documentation.@c
 @footnote{In our opinion, the benefits of locally installed documentation
 are often ignored.  It is reliable, does not depend on an Internet
 connection, respects the user's privacy, and matches the version of
 software a user has installed.}
 
-Some of these aspects are intended to allow replicating the benefits
-of the Info format (@pxref{Info Files}) while getting the full benefits
-of HTML:
+@cartouche Warning
+This is a draft section and details could change.
+Please feel free to email @email{bug-texinfo@@gnu.org} with any feedback
+that you feel could be helpful.
+@end cartouche
+
+@subheading Manual structure
+
+If you are writing a program to read locally installed HTML files
+converted from Texinfo, for simplicity you may want to limit this to
+output that is ``split by node'', with one HTML file per Texinfo node.
+This is the default for @samp{texi2any --html}.
+
+When splitting by node, @command{texi2any} bases names of output HTML
+files on Texinfo node names in a predictable way.
+@xref{HTML Splitting} and @ref{HTML Xref} for more information.
 
 @subheading Cross-references to other Texinfo manuals
 
@@ -20285,8 +20294,8 @@ reference to a manual split by node.)
 @subheading Indices
 
 In the main table of contents (in the @samp{Top} node in @code{index.html}),
-links to the nodes containing indices are annotated with the @code{rel}
-attribute.  For example:
+links to the nodes containing indices are in @code{<a>} elements with the
+the @code{rel} attribute set to @samp{index}.  For example:
 
 @example
 <a id="toc-Index-of-Command-Line-Options-1"
@@ -20301,8 +20310,6 @@ a @code{class} attribute equal to @samp{contents}.
 
 This aids in identifying index nodes, which can be used to provide an
 index search function to users.
-
-(@strong{FIXME:} @file{info.js} doesn't seem to check @code{rel} attribute?)
 
 Within each index node, each index entry occurs as an @code{<a>} element
 inside an element with a class of @samp{printindex-index-entry}.  For

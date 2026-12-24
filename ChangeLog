@@ -1,5 +1,11 @@
 2026-12-24  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.texi (HTML Output Description): Remove TODO about
+	checking use of <a rel="index"> in info.js.  Add info about output
+	splitting.  Edit.
+
+2026-12-24  Gavin Smith <gavinsmith0123@gmail.com>
+
 	js: support indices with names that do not contain the word "index"
 
 	* js/info.js (linkid_contains_index): Remove function that was used
