@@ -2792,7 +2792,7 @@ On DOS/Windows only, the @kbd{Shift-@key{TAB}} key is an alias for
 @end table
 
 
-@node Flamingo
+@node Index
 @nodedescription Global index.
 @appendix Index
 
