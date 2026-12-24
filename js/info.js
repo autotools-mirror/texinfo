@@ -904,8 +904,6 @@ init_index_page ()
     div.setAttribute ("hidden", "true");
     this.ids.push (pageid);
     this.element.appendChild (div);
-    if (linkid_contains_index (pageid))
-      load_page (pageid);
     return div;
   };
 
@@ -920,7 +918,14 @@ init_index_page ()
           .reduce (function (acc, id) {
             return ((acc.includes (id)) ? acc : acc.concat ([id]));
           }, [])
-          .forEach (function (id) { return that.add_div (id); });
+          .forEach (function (id) {
+             that.add_div (id);
+             if (state.loaded_nodes[id].isindex == 1) {
+               load_page (id);
+               var msg = { message_kind: "load-index-node" };
+               post_message (id, msg);
+             }
+          });
 
     /* Blur pages if help screen is on.  */
     this.element.classList[(state.help) ? "add" : "remove"] ("blurred");
@@ -1350,7 +1355,7 @@ init_sidebar ()
   }
 
   /* Build the global dictionary containing navigation links from NAV.  NAV
-     must be an 'ul' DOM element containing the table of content of the
+     must be an 'ul' DOM element containing the table of contents of the
      manual.  */
   function
   create_link_dict (nav)
@@ -1362,13 +1367,15 @@ init_sidebar ()
     add_link (elem)
     {
       let href;
-        if (elem.matches ("a") && (href = link_href(elem)))
+      if (elem.matches ("a") && (href = link_href(elem)))
         {
           var id = href_hash (href);
           links[prev_id] =
             Object.assign ({}, links[prev_id], { forward: id });
           links[id] = Object.assign ({}, links[id], { backward: prev_id });
           prev_id = id;
+          if (elem.rel == "index")
+            links[id] = Object.assign ({}, links[id], { isindex: 1 });
         }
     }
 
@@ -1432,7 +1439,7 @@ init_sidebar ()
 
     scan_toc (toc_div, config.TOP_NAME);
 
-    /* Get 'backward' and 'forward' link attributes.  */
+    /* Scan the table of contents. */
     var dict = create_link_dict (toc_div.querySelector ("nav.contents ul"));
     store.dispatch (actions.cache_links (dict));
   }
@@ -1456,7 +1463,7 @@ init_sidebar ()
         var pageid = linkid_split (data.selected).pageid;
         debug ("sidebar - " + pageid);
 
-        /* Highlight the current LINKID in the table of content.  */
+        /* Highlight the current LINKID in the table of contents.  */
         var elem = scan_toc (toc_div, pageid, data.section_hash);
         if (elem)
           elem.scrollIntoView (true);
@@ -1491,45 +1498,6 @@ init_iframe ()
     store.dispatch (actions.cache_links (links));
     if (document.title)
       store.dispatch (actions.window_title_of_linkid (document.title, linkid));
-
-    if (linkid_contains_index (linkid))
-      {
-        /* Scan links that should be added to the index.  */
-        var index_entries = document.querySelectorAll
-          ("td.printindex-index-entry"
-           + ", td.printindex-index-subentry-level-1"
-           + ", td.printindex-index-subentry-level-2");
-
-        var dict = {};
-        var text0 = "", text1 = ""; // for subentries
-        for (var i = 0; i < index_entries.length; i += 1)
-          {
-            var entry = index_entries[i];
-            var entry_cl = entry.classList;
-            var text = entry.textContent;
-            if (entry_cl.contains("printindex-index-subentry-level-2"))
-              {
-                text = text0 + "; " + text1 + "; " + text;
-              }
-            else if (entry_cl.contains("printindex-index-subentry-level-1"))
-              {
-                text1 = text;
-                text = text0 + "; " + text;
-              }
-            else
-              {
-                text0 = text;
-              }
-
-            var link = entry.firstChild;
-            if (link && link.nodeName == 'A')
-              {
-                dict[text] = href_hash (link_href (link));
-              }
-          }
-
-        store.dispatch (actions.cache_index_links (dict));
-      }
 
     add_icons ();
 
@@ -1593,6 +1561,45 @@ init_iframe ()
         else
           window.scroll (0, 0);
       }
+    else if (data.message_kind === "load-index-node")
+      {
+        /* Scan links that should be added to the index.  */
+        var index_entries = document.querySelectorAll
+          ("td.printindex-index-entry"
+           + ", td.printindex-index-subentry-level-1"
+           + ", td.printindex-index-subentry-level-2");
+
+        var dict = {};
+        var text0 = "", text1 = ""; // for subentries
+        for (var i = 0; i < index_entries.length; i += 1)
+          {
+            var entry = index_entries[i];
+            var entry_cl = entry.classList;
+            var text = entry.textContent;
+            if (entry_cl.contains("printindex-index-subentry-level-2"))
+              {
+                text = text0 + "; " + text1 + "; " + text;
+              }
+            else if (entry_cl.contains("printindex-index-subentry-level-1"))
+              {
+                text1 = text;
+                text = text0 + "; " + text;
+              }
+            else
+              {
+                text0 = text;
+              }
+
+            var link = entry.firstChild;
+            if (link && link.nodeName == 'A')
+              {
+                dict[text] = href_hash (link_href (link));
+              }
+          }
+
+        store.dispatch (actions.cache_index_links (dict));
+      }
+
   }
 
   return {
@@ -2024,13 +2031,6 @@ href_hash (href)
     return "";
 }
 
-/** Check if LINKID corresponds to a page containing index links.  */
-function
-linkid_contains_index (linkid)
-{
-  return linkid.match (/^.*-index$/i) || linkid.match (/^Index$/);
-}
-
 /** Retrieve PREV, NEXT, and UP links, and local menu from CONTENT and
     return an object containing references to those links.  CONTENT must be
     an object implementing the ParentNode interface (Element,
@@ -2054,7 +2054,7 @@ navigation_links (content)
           else
             res[nav_id] = href_hash (href);
         }
-      else /* this link is part of local table of content. */
+      else /* this link is part of local table of contents. */
         {
           res.TI_menu = res.TI_menu || {};
           res.TI_menu[link.text] = href_hash (link_href (link));

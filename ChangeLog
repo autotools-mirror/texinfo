@@ -1,3 +1,25 @@
+2026-12-24  Gavin Smith <gavinsmith0123@gmail.com>
+
+	js: support indices with names that do not contain the word "index"
+
+	* js/info.js (linkid_contains_index): Remove function that was used
+	to check if the id of a node was for an index node.
+	(create_link_dict): If link in table of contents looked like
+	<a rel="index" ...> then set "isindex" flag on returned data
+	structure.  This is used for the state.loaded_nodes array.
+	(Pages.prototype.add_div): Do not try to load index nodes.
+	(Pages.prototype.render): In code calling add_div, check for
+	"isindex" flag in state.loaded_nodes for node, and if set, load
+	the page.  Send a "load-index-node" message to the page with
+	"post_message".
+	(init_iframe) <on_load>: Remove call to linkid_contains_index
+	and code saving index entries.
+	(init_iframe) <on_message>: Save index entries here instead,
+	in code handling the "load-index-node" message.
+
+	(create_link_dict, init_sidebar, navigation_links):
+	Change "table of content" to "table of contents" in comments.
+
 2026-12-23  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/convert/build_converter_perl_info.c
