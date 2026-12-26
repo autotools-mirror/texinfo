@@ -58,9 +58,11 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
      >*linemacro_arg C2
       >{spaces_before_argument: }
       >{raw:@mymac}
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:aa}
+      >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
       >{raw:@mymac {bb}}
@@ -106,9 +108,11 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
     >*linemacro_arg C2
      >{spaces_before_argument: }
      >{raw:@mylinemac}
-    >*linemacro_arg C2
+    >*linemacro_arg C4
      >{spaces_before_argument: }
+     >{ignorable_delimiter:{}
      >{bracketed_linemacro_arg:Fun}
+     >{ignorable_delimiter:}}
     >*linemacro_arg C2
      >{spaces_before_argument: }
      >{raw:{other} and remaining}

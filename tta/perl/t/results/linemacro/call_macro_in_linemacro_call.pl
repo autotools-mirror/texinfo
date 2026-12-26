@@ -43,9 +43,11 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@lm C2
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:aa\\n  @mymacro{@emph ,\\n   ggg} }
+      >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
       >{raw:jj @var{T}}

@@ -284,11 +284,6 @@ sub _text($$$;$) {
 
   $from = 0 if (!defined($from));
 
-  if ($type eq 'bracketed_linemacro_arg') {
-    # recreate the text the source marks are relative too
-    $text = '{'.$text.'}';
-  }
-
   my $length;
   if (defined($to)) {
     $length = $to - $from;

@@ -1263,7 +1263,8 @@ simple_arg_text (const ELEMENT *element, int *surplus_arg)
           if (type_data[content->type].flags & TF_text)
             {
               if (content->type == ET_spaces_before_argument
-                  || content->type == ET_spaces_after_argument)
+                  || content->type == ET_spaces_after_argument
+                  || content->type == ET_ignorable_delimiter)
                 continue;
               else if (result == 0)
                 result = content->e.text;
@@ -1300,7 +1301,8 @@ get_non_empty_brace_args (const ELEMENT *element)
   for (i = 0; i < element->e.c->contents.number; i++)
     {
       const ELEMENT *arg = element->e.c->contents.list[i];
-      if (arg->type == ET_spaces_after_cmd_before_arg)
+      if (arg->type == ET_spaces_after_cmd_before_arg
+          || arg->type == ET_ignorable_delimiter)
         continue;
       if (empty_spaces_argument (arg))
         add_(const_element) (args, 0);

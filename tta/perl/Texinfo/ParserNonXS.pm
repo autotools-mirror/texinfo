@@ -3029,7 +3029,9 @@ sub _expand_linemacro_arguments($$$$$) {
   foreach my $argument (@{$current->{'contents'}}) {
     my $argument_content;
     # find the argument after separator spaces
-    foreach my $content (@{$argument->{'contents'}}) {
+    my $j;
+    for ($j = 0; $j < scalar(@{$argument->{'contents'}}); $j++) {
+      my $content = $argument->{'contents'}->[$j];
       if ($content->{'type'} ne 'spaces_before_argument') {
         $argument_content = $content;
         last;
@@ -3051,6 +3053,12 @@ sub _expand_linemacro_arguments($$$$$) {
             if ($self->{'conf'}->{'DEBUG'});
         $argument_content->{'text'} = $1;
         $argument_content->{'type'} = 'bracketed_linemacro_arg';
+        my $opening_brace = Texinfo::TreeElement::new({'text' => '{',
+                                     'type' => 'ignorable_delimiter'});
+        splice(@{$argument->{'contents'}}, $j, 0, $opening_brace);
+        my $closing_brace = Texinfo::TreeElement::new({'text' => '}',
+                                     'type' => 'ignorable_delimiter'});
+        splice(@{$argument->{'contents'}}, $j+2, 0, $closing_brace);
       }
     }
     $arg_idx++;

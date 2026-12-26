@@ -28,17 +28,21 @@ $result_tree_text{'recursive_linemacro_in_body'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@anorecurse C2
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:aa}
+      >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
       >{raw:b c}
    >linemacro_expansion<2>
     >*linemacro_call@anorecurse C2
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:aa}
+      >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
       >{raw:d b c}

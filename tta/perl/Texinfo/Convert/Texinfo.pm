@@ -221,13 +221,7 @@ sub _convert_to_texinfo($) {
 
   if (exists($element->{'text'})) {
     return '' if (exists($element->{'extra_added_for_definition'}));
-    if ($element->{'type'} eq 'bracketed_linemacro_arg') {
-      $result .= '{';
-    }
     $result .= $element->{'text'};
-    if ($element->{'type'} eq 'bracketed_linemacro_arg') {
-      $result .= '}';
-    }
   } else {
     if (exists($element->{'cmdname'})) {
       my $cmdname = $element->{'cmdname'};

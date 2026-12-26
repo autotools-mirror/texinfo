@@ -50,9 +50,11 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
       >{raw:@lm {a} @c in comment}
    >linemacro_expansion<start;1><p:6>
     >*linemacro_call@lm C2
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:a}
+      >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
       >{raw:}

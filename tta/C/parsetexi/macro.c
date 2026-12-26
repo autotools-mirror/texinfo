@@ -33,6 +33,7 @@
 /* for whitespace_chars store_value clear_value wipe_values */
 #include "utils.h"
 #include "convert_to_texinfo.h"
+#include "manipulate_tree.h"
 /* for global_parser_conf */
 #include "parser_conf.h"
 #include "counter.h"
@@ -631,7 +632,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
  funexit:
   for (i = 0; i < current->e.c->contents.number; i++)
     {
-      const ELEMENT *argument = current->e.c->contents.list[i];
+      ELEMENT *argument = current->e.c->contents.list[i];
       /* If argument_content is not explicitly initialized,
          compiler may warn that argument_content may be used uninitialized,
          but we know that it is not possible, as there is textual
@@ -667,6 +668,14 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
                              braced_text+1, text_len -2);
               free (braced_text);
               argument_content->type = ET_bracketed_linemacro_arg;
+              ELEMENT *opening_brace
+                = new_text_element (ET_ignorable_delimiter);
+              text_append_n (opening_brace->e.text, "{", 1);
+              insert_into_contents_as_array (argument, opening_brace, j);
+              ELEMENT *closing_brace
+                = new_text_element (ET_ignorable_delimiter);
+              text_append_n (closing_brace->e.text, "}", 1);
+              insert_into_contents_as_array (argument, closing_brace, j+2);
             }
         }
     }

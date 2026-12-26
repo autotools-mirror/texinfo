@@ -29,15 +29,21 @@ $result_tree_text{'spaces_in_args'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mylinecommand C3
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:  a }
-     >*linemacro_arg C2
+      >{ignorable_delimiter:}}
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg: d  }
-     >*linemacro_arg C2
+      >{ignorable_delimiter:}}
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:   rest}
+      >{ignorable_delimiter:}}
   *normal_command@defblock C3 l7:@mylinecommand
    *arguments_line C1
     *block_line_arg C1

@@ -1,5 +1,19 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/utils.c (simple_arg_text, get_non_empty_brace_args),
+	tta/C/parsetexi/macro.c (expand_linemacro_arguments),
+	tta/perl/Texinfo/Common.pm (simple_arg_text)
+	(get_non_empty_brace_args), tta/perl/Texinfo/ParserNonXS.pm
+	(_expand_linemacro_arguments): keep the bracketed_linemacro_arg braces
+	in the tree, as ignorable_delimiter type.  Ignore ignorable_delimiter
+	in simple_arg_text and get_non_empty_brace_args.
+
+	* tta/perl/Texinfo/Convert/Texinfo.pm (_convert_to_texinfo),
+	tta/C/main/convert_to_texinfo.c (convert_to_texinfo_internal),
+	tta/swig/perl/parse_refold.pl (_text): update for change in tree.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	rename verb_delimiter type as ignorable_delimiter
 
 	* tta/C/main/element_types.txt (ignorable_delimiter),

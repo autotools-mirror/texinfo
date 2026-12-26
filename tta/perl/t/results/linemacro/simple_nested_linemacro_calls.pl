@@ -53,12 +53,16 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@outside C3
-      >*linemacro_arg C2
+      >*linemacro_arg C4
        >{spaces_before_argument: }
+       >{ignorable_delimiter:{}
        >{bracketed_linemacro_arg:type}
-      >*linemacro_arg C2
+       >{ignorable_delimiter:}}
+      >*linemacro_arg C4
        >{spaces_before_argument: }
+       >{ignorable_delimiter:{}
        >{bracketed_linemacro_arg:a function}
+       >{ignorable_delimiter:}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{raw:@inside {X} {Y} ( remaining, type typed )}
@@ -79,12 +83,16 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
      >SOURCEMARKS
      >linemacro_expansion<start;2><p:1>
       >*linemacro_call@inside C3
-       >*linemacro_arg C2
+       >*linemacro_arg C4
         >{spaces_before_argument: }
+        >{ignorable_delimiter:{}
         >{bracketed_linemacro_arg:X}
-       >*linemacro_arg C2
+        >{ignorable_delimiter:}}
+       >*linemacro_arg C4
         >{spaces_before_argument: }
+        >{ignorable_delimiter:{}
         >{bracketed_linemacro_arg:Y}
+        >{ignorable_delimiter:}}
        >*linemacro_arg C2
         >{spaces_before_argument: }
         >{raw:( remaining, type typed )}

@@ -37,9 +37,11 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:text\\n  @end ifclear}
+      >{ignorable_delimiter:}}
    {normal_text:  }
    >SOURCEMARKS
    >expanded_conditional_command<end;1><p:2>

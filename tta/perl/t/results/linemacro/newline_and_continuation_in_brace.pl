@@ -35,9 +35,11 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{raw:a@code{b c}d}
-      >*linemacro_arg C2
+      >*linemacro_arg C4
        >{spaces_before_argument: }
+       >{ignorable_delimiter:{}
        >{bracketed_linemacro_arg:some arg @\\n   b}
+       >{ignorable_delimiter:}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{raw:{next @\\n   last} line}

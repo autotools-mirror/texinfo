@@ -48,9 +48,11 @@ $result_tree_text{'no_arguments'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;3>
     >*linemacro_call@noarg C1
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:in brace}
+      >{ignorable_delimiter:}}
    >linemacro_expansion<end;3><p:5>
 ';
 

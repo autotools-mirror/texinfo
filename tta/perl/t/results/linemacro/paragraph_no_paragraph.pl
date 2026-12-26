@@ -56,9 +56,11 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;2><p:10>
     >*linemacro_call@mycommand C3
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:a\\n  protected}
+      >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
       >{raw:in}

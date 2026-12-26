@@ -31,9 +31,11 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@defbuiltin C2
-      >*linemacro_arg C2
+      >*linemacro_arg C4
        >{spaces_before_argument: }
+       >{ignorable_delimiter:{}
        >{bracketed_linemacro_arg:my foo}
+       >{ignorable_delimiter:}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{raw:a last {} arg{ument}}
@@ -101,9 +103,11 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;2><p:1>
      >*linemacro_call@defbuiltin C2
-      >*linemacro_arg C2
+      >*linemacro_arg C4
        >{spaces_before_argument: }
+       >{ignorable_delimiter:{}
        >{bracketed_linemacro_arg:my foo}
+       >{ignorable_delimiter:}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{raw:{} {}}
@@ -158,9 +162,11 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;3><p:1>
      >*linemacro_call@defbuiltin C2
-      >*linemacro_arg C2
+      >*linemacro_arg C4
        >{spaces_before_argument: }
+       >{ignorable_delimiter:{}
        >{bracketed_linemacro_arg:my foo}
+       >{ignorable_delimiter:}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{raw:{second arg} remaining on {line}}

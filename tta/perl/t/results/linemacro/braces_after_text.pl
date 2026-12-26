@@ -36,9 +36,11 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{raw:rest{in paren}}
-      >*linemacro_arg C2
+      >*linemacro_arg C4
        >{spaces_before_argument: }
+       >{ignorable_delimiter:{}
        >{bracketed_linemacro_arg:}
+       >{ignorable_delimiter:}}
      {spaces_before_argument:\\n}
    *normal_command@defline C1 l6:@mymacro
    |def_command:{defline}

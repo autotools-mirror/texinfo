@@ -29,9 +29,11 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:\\n@ifset}
+      >{ignorable_delimiter:}}
    >ignored_conditional_block<1><p:3>
     >*normal_command@ifset C3 l6:@lm
      >*arguments_line C1
@@ -54,9 +56,11 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;2>
     >*linemacro_call@lm C1
-     >*linemacro_arg C2
+     >*linemacro_arg C4
       >{spaces_before_argument: }
+      >{ignorable_delimiter:{}
       >{bracketed_linemacro_arg:\\n@ifclear}
+      >{ignorable_delimiter:}}
    >expanded_conditional_command<start;1><p:3>
     >*normal_command@ifclear C1 l11:@lm
      >*arguments_line C1

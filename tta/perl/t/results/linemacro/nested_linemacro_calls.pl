@@ -44,12 +44,16 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@outside C3
-      >*linemacro_arg C2
+      >*linemacro_arg C4
        >{spaces_before_argument: }
+       >{ignorable_delimiter:{}
        >{bracketed_linemacro_arg:type}
-      >*linemacro_arg C2
+       >{ignorable_delimiter:}}
+      >*linemacro_arg C4
        >{spaces_before_argument: }
+       >{ignorable_delimiter:{}
        >{bracketed_linemacro_arg:@inside {X} {Y}}
+       >{ignorable_delimiter:}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{raw:( remaining, type typed )}
@@ -69,9 +73,11 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
        >SOURCEMARKS
        >linemacro_expansion<start;2>
         >*linemacro_call@inside C2
-         >*linemacro_arg C2
+         >*linemacro_arg C4
           >{spaces_before_argument: }
+          >{ignorable_delimiter:{}
           >{bracketed_linemacro_arg:X}
+          >{ignorable_delimiter:}}
          >*linemacro_arg C2
           >{spaces_before_argument: }
           >{raw:{Y}} ( remaining, type typed )}
@@ -103,14 +109,18 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;3><p:1>
        >*linemacro_call@inside C2
-        >*linemacro_arg C2
+        >*linemacro_arg C4
          >{spaces_before_argument: }
+         >{ignorable_delimiter:{}
          >{bracketed_linemacro_arg:X}
-        >*linemacro_arg C2
+         >{ignorable_delimiter:}}
+        >*linemacro_arg C4
          >{spaces_before_argument: }
+         >{ignorable_delimiter:{}
          >{bracketed_linemacro_arg:Y}
          >>SOURCEMARKS
          >>linemacro_expansion<end;1><p:3>
+         >{ignorable_delimiter:}}
       {normal_text:inside X operator Y}
       >SOURCEMARKS
       >linemacro_expansion<end;3><p:19>

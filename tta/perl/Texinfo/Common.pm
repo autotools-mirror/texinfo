@@ -1056,7 +1056,8 @@ sub simple_arg_text($) {
     foreach my $content (@{$element->{'contents'}}) {
       if (exists($content->{'text'})) {
         if ($content->{'type'} eq 'spaces_before_argument'
-            or $content->{'type'} eq 'spaces_after_argument') {
+            or $content->{'type'} eq 'spaces_after_argument'
+            or $content->{'type'} eq 'ignorable_delimiter') {
           next;
         } elsif (!defined($result)) {
           $result = $content->{'text'};
@@ -1117,7 +1118,8 @@ sub get_non_empty_brace_args($) {
 
   my @args;
   foreach my $arg (@{$element->{'contents'}}) {
-    next if ($arg->{'type'} eq 'spaces_after_cmd_before_arg');
+    next if ($arg->{'type'} eq 'spaces_after_cmd_before_arg'
+             or $arg->{'type'} eq 'ignorable_delimiter');
     if (empty_spaces_argument($arg)) {
       push @args, undef;
     } else {
