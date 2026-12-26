@@ -32,19 +32,19 @@ $result_tree_text{'verbatim_in_multitable_in_example'} = '*document_root C1
       *normal_command@item C1 l3
       |cell_number:{1}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:in item\\n}
       *normal_command@tab C1 l4
       |cell_number:{2}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:in tab\\n}
      *row C2
      |row_number:{2}
       *normal_command@item C2 l5
       |cell_number:{1}
        *preformatted C1
-        {ignorable_spaces_after_command:\\n}
+        {spaces_before_argument:\\n}
        *normal_command@verbatim C3 l6
         *arguments_line C1
          *line_arg C1
@@ -59,7 +59,7 @@ $result_tree_text{'verbatim_in_multitable_in_example'} = '*document_root C1
       *normal_command@tab C2 l9
       |cell_number:{2}
        *preformatted C1
-        {ignorable_spaces_after_command:\\n}
+        {spaces_before_argument:\\n}
        *normal_command@verbatiminclude C1 l10
        |input_encoding_name:{utf-8}
        |text_arg:{inc_file.texi}

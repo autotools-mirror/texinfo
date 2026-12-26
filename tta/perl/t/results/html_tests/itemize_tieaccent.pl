@@ -21,7 +21,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l2
@@ -49,7 +49,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l6
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l6
@@ -79,7 +79,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l10
@@ -108,7 +108,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l14
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l14
@@ -135,7 +135,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l18
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l18
@@ -161,7 +161,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l22
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l22

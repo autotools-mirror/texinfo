@@ -67,7 +67,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
       {spaces_after_argument:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:e--mph item\\n}
    *normal_command@end C1 l11
@@ -93,12 +93,12 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
       {spaces_after_argument:\\n}
    *normal_command@item C2 l15
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:i--tem 1\\n}
    *normal_command@item C3 l16
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *index_entry_command@cindex C1 l16
     |element_node:{chapter}
     |index_entry:I{cp,3}
@@ -138,7 +138,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
        {spaces_after_argument:\\n}
    *normal_command@item C2 l24
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:bullet item\\n}
    *normal_command@end C1 l25

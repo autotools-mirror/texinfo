@@ -263,9 +263,7 @@ sub _convert_element($$) {
   my @contents = @{$element->{'contents'}};
   while (scalar(@contents) > 0
          and exists($contents[0]->{'type'})
-         # ignorable_spaces_after_command cannot actually happen with
-         # @example
-         and ($contents[0]->{'type'} eq 'ignorable_spaces_after_command'
+         and ($contents[0]->{'type'} eq 'spaces_before_argument'
               or $contents[0]->{'type'} eq 'arguments_line')) {
     shift @contents;
   }

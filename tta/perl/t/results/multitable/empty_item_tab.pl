@@ -27,25 +27,25 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       {empty_line:\\n}
     *row C1
     |row_number:{2}
      *normal_command@item C1 l4
      |cell_number:{1}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
     *row C1
     |row_number:{3}
      *normal_command@item C2 l5
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:text\\n}
     *row C1
     |row_number:{4}
      *normal_command@item C1 l6
      |cell_number:{1}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
    *normal_command@end C1 l7
    |text_arg:{multitable}
     *line_arg C3
@@ -69,18 +69,18 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l10
      |cell_number:{1}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       {empty_line:\\n}
     *row C1
     |row_number:{2}
      *normal_command@item C1 l12
      |cell_number:{1}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
     *row C1
     |row_number:{3}
      *normal_command@item C3 l13
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:only item\\n}
       {empty_line:\\n}
@@ -88,50 +88,50 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
     |row_number:{4}
      *normal_command@item C2 l15
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:item text }
      *normal_command@tab C1 l15
      |cell_number:{2}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
     *row C2
     |row_number:{5}
      *normal_command@item C2 l16
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:item new line\\n}
      *normal_command@tab C2 l17
      |cell_number:{2}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       {empty_line:\\n}
     *row C2
     |row_number:{6}
      *normal_command@item C1 l19
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
      *normal_command@tab C1 l19
      |cell_number:{2}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
     *row C2
     |row_number:{7}
      *normal_command@item C1 l20
      |cell_number:{1}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
      *normal_command@tab C2 l21
      |cell_number:{2}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       {empty_line:\\n}
     *row C2
     |row_number:{8}
      *normal_command@item C2 l23
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:not empty }
      *normal_command@tab C2 l23
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:tab not empty\\n}
    *normal_command@end C1 l24

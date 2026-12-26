@@ -22,7 +22,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:itemize it\\n}
    *normal_command@end C1 l3
@@ -45,7 +45,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C2 l6
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:itemize xit\\n}
    *normal_command@end C1 l7
@@ -68,7 +68,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:itemize bulletit\\n}
    *normal_command@end C1 l11
@@ -92,7 +92,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C2 l14
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:itemize bullet with braces\\n}
    *normal_command@end C1 l15
@@ -113,7 +113,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C2 l18
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:en\\n}
    *normal_command@end C1 l19
@@ -136,7 +136,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C2 l22
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:aen\\n}
    *normal_command@end C1 l23
@@ -365,12 +365,12 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l62
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:a }
      *normal_command@tab C2 l62
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:b\\n}
    *normal_command@end C1 l63
@@ -401,12 +401,12 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l66
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:aaa }
      *normal_command@tab C2 l66
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:bbb\\n}
    *normal_command@end C1 l67

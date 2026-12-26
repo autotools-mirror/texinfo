@@ -52,13 +52,13 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
      {spaces_before_argument:\\n}
    *normal_command@item C3 l8
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:first item\\n}
     {empty_line:\\n}
    *normal_command@item C3 l11
    |item_number:{2}
-    {ignorable_spaces_after_command: \\n}
+    {spaces_before_argument: \\n}
     *index_entry_command@cindex C1 l10
     |element_node:{Chap}
     |index_entry:I{cp,1}

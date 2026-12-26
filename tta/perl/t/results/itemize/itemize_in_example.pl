@@ -24,7 +24,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
     *normal_command@item C1 l3
     |item_number:{1}
      *preformatted C4
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:first\\n}
       {empty_line:\\n}
       {normal_text:more.\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
     *normal_command@item C1 l9
     |item_number:{1}
      *preformatted C2
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:as is\\n}
     *normal_command@end C1 l10
     |text_arg:{itemize}
@@ -64,7 +64,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
     *normal_command@item C1 l13
     |item_number:{1}
      *preformatted C2
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:item +\\n}
     *normal_command@end C1 l14
     |text_arg:{itemize}
@@ -83,7 +83,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
     *normal_command@item C1 l17
     |item_number:{1}
      *preformatted C2
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:with m--n\\n}
     *normal_command@end C1 l18
     |text_arg:{itemize}
@@ -104,7 +104,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
     *normal_command@item C1 l21
     |item_number:{1}
      *preformatted C2
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:in an itemize line\\n}
     *normal_command@end C1 l22
     |text_arg:{itemize}

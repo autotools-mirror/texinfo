@@ -24,12 +24,12 @@ $result_tree_text{'enumerate_in_example'} = '*document_root C1
     *normal_command@item C1 l4
     |item_number:{1}
      *preformatted C2
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:first item\\n}
     *normal_command@item C1 l5
     |item_number:{2}
      *preformatted C4
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:second  item\\n}
       {empty_line:\\n}
       {normal_text:still second\\n}

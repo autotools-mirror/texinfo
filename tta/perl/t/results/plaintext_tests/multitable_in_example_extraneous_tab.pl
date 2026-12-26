@@ -29,20 +29,20 @@ $result_tree_text{'multitable_in_example_extraneous_tab'} = '*document_root C1
       *normal_command@item C2 l3
       |cell_number:{1}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:ita }
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:tmp\\n}
      *row C1
      |row_number:{2}
       *normal_command@item C2 l4
       |cell_number:{1}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:secit }
        *preformatted C1
-        {ignorable_spaces_after_command:\\n}
+        {spaces_before_argument:\\n}
     *normal_command@end C1 l5
     |text_arg:{multitable}
      *line_arg C3

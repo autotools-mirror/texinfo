@@ -27,7 +27,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C3 l2
      |cell_number:{1}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       *normal_command@flushright C8 l3
        *arguments_line C1
         *line_arg C1
@@ -94,7 +94,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
       {empty_line:\\n}
      *normal_command@tab C8 l13
      |cell_number:{2}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       *normal_command@center C1 l14
        *line_arg C4
         {spaces_before_argument: }
@@ -153,7 +153,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
     |row_number:{2}
      *normal_command@item C2 l22
      |cell_number:{1}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       *normal_command@flushright C8 l23
        *arguments_line C1
         *line_arg C1
@@ -192,7 +192,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
          {spaces_after_argument:\\n}
      *normal_command@tab C2 l30
      |cell_number:{2}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       *normal_command@flushleft C8 l31
        *arguments_line C1
         *line_arg C1

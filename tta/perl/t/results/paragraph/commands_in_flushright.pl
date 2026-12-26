@@ -50,13 +50,13 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
       {spaces_before_argument:\\n}
     *normal_command@item C3 l12
     |item_number:{1}
-     {ignorable_spaces_after_command: }
+     {spaces_before_argument: }
      *paragraph C1
       {normal_text:item\\n}
      {empty_line:\\n}
     *normal_command@item C2 l14
     |item_number:{2}
-     {ignorable_spaces_after_command: }
+     {spaces_before_argument: }
      *paragraph C1
       {normal_text:other item\\n}
     *normal_command@end C1 l15
@@ -113,19 +113,19 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      |row_number:{1}
       *normal_command@item C2 l26
       |cell_number:{1}
-       {ignorable_spaces_after_command: }
+       {spaces_before_argument: }
        *paragraph C1
         {normal_text:col1 }
       *normal_command@tab C2 l26
       |cell_number:{2}
-       {ignorable_spaces_after_command: }
+       {spaces_before_argument: }
        *paragraph C1
         {normal_text:col2\\n}
      *row C2
      |row_number:{2}
       *normal_command@item C4 l27
       |cell_number:{1}
-       {ignorable_spaces_after_command: }
+       {spaces_before_argument: }
        *paragraph C1
         {normal_text:text\\n}
        {empty_line:\\n}
@@ -133,7 +133,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
         {normal_text:in multitable\\n}
       *normal_command@tab C3 l30
       |cell_number:{2}
-       {ignorable_spaces_after_command: \\n}
+       {spaces_before_argument: \\n}
        {empty_line:\\n}
        *paragraph C1
         {normal_text:text col2\\n}

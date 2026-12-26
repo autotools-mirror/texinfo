@@ -30,7 +30,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       *paragraph C6
        {normal_text:aaa aà aaa aa aaa aa\\n}
        {normal_text:aaa aà aaa aa aaa aa\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
        {normal_text:aaa aà aaa aa aaa aa\\n}
      *normal_command@tab C2 l9
      |cell_number:{2}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       *paragraph C6
        {normal_text:aaa aà aaa aa aaa aa\\n}
        {normal_text:aaa aà aaa aa aaa aa\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
        {normal_text:aaa aà aaa aa aaa aa\\n}
      *normal_command@tab C2 l16
      |cell_number:{3}
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       *paragraph C6
        {normal_text:aaa aà aaa aa aaa aa\\n}
        {normal_text:aaa aà aaa aa aaa aa\\n}

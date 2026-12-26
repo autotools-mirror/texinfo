@@ -23,7 +23,7 @@ $result_tree_text{'enumerate_in_style_command'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l3
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item\\n}
    *normal_command@end C1 l4

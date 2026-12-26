@@ -468,7 +468,7 @@ move_selected_element_index_entries_after_items (ELEMENT *current,
 
               if (item_container->e.c->contents.number
                   && item_container->e.c->contents.list[0]->type
-                          == ET_ignorable_spaces_after_command)
+                          == ET_spaces_before_argument)
                 {
                   TEXT *t = item_container->e.c->contents.list[0]->e.text;
                   /*

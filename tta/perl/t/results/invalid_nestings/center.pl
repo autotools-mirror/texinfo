@@ -15,7 +15,7 @@ $result_tree_text{'center'} = '*document_root C1
    *line_arg C8
     {spaces_before_argument: }
     *normal_command@indent l1
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *normal_command@titlefont C1 l1
     |global_command_number:{1}
      *brace_container C1
@@ -106,7 +106,7 @@ $result_tree_text{'center'} = '*document_root C1
      *line_arg C5
       {spaces_before_argument: }
       {normal_text:centered line with item }
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:first item on center line}
       {spaces_after_argument:\\n}
    *normal_command@end C1 l23
@@ -134,7 +134,7 @@ $result_tree_text{'center'} = '*document_root C1
       *line_arg C5
        {spaces_before_argument: }
        {normal_text:centered line with item }
-       {ignorable_spaces_after_command: }
+       {spaces_before_argument: }
        {normal_text:second item on center line}
        {spaces_after_argument:\\n}
    *normal_command@end C1 l28
@@ -196,12 +196,12 @@ $result_tree_text{'center'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l40
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:truc }
      *normal_command@tab C4 l40
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:bidule\\n}
       *normal_command@center C1 l41
@@ -209,7 +209,7 @@ $result_tree_text{'center'} = '*document_root C1
         {spaces_before_argument: }
         {spaces_before_argument: }
         {normal_text:ctruc }
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:cbidule}
         {spaces_after_argument:\\n}
       *normal_command@center C1 l42
@@ -235,11 +235,11 @@ $result_tree_text{'center'} = '*document_root C1
        {spaces_before_argument: }
        *normal_command@asis l45
        {spaces_after_argument:\\n}
-  {ignorable_spaces_after_command: }
+  {spaces_before_argument: }
   *paragraph C2
    {normal_text:item in center\\n}
    {normal_text:Line in center\\n}
-  {ignorable_spaces_after_command: }
+  {spaces_before_argument: }
   *paragraph C1
    {normal_text:second item\\n}
   {empty_line:\\n}

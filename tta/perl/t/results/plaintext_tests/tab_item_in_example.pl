@@ -16,10 +16,10 @@ $result_tree_text{'tab_item_in_example'} = '*document_root C1
     *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     {normal_text:in tab\\n}
    *preformatted C2
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     {normal_text:in item\\n}
    *normal_command@end C1 l4
    |text_arg:{example}

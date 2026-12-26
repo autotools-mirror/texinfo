@@ -545,10 +545,10 @@ handle_other_command (ELEMENT *current, const char **line_inout,
             }
         }
 
-      /* Add an "ET_ignorable_spaces_after_command" element containing the
+      /* Add an "ET_spaces_before_argument" element containing the
          whitespace at the beginning of the rest of the line after skipspaces
          commands, if COMMAND is 0. */
-      ignorable_spaces = new_text_element (ET_ignorable_spaces_after_command);
+      ignorable_spaces = new_text_element (ET_spaces_before_argument);
       add_to_contents_as_array (current, ignorable_spaces);
 
       len = strspn (line, whitespace_chars_except_newline);

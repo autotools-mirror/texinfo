@@ -207,7 +207,6 @@ static const enum command_id informative_global_commands[]
 
 static enum element_type ignored_types[] = {
     ET_arguments_line,
-    ET_ignorable_spaces_after_command,
     ET_after_end,
     ET_before_beginning,
     ET_spaces_before_paragraph,

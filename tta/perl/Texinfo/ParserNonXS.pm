@@ -370,7 +370,7 @@ foreach my $type ('brace_arg', 'brace_container') {
 
 # To keep in sync with XS main/element_types.txt leading_space flag
 my %leading_space_types;
-foreach my $type ('empty_line', 'ignorable_spaces_after_command',
+foreach my $type ('empty_line',
         'spaces_before_argument',
         'spaces_after_close_brace') {
   $leading_space_types{$type} = 1;
@@ -5914,14 +5914,14 @@ sub _handle_other_command($$$$$) {
                           $source_info);
       }
     }
-    # Add an "ignorable_spaces_after_command" element containing the
+    # Add an "spaces_before_argument" element containing the
     # whitespace at the beginning of the rest of the line after skipspaces
     # commands.
 
     # based on whitespace_chars_except_newline in XS parser
     $line =~ s/^([ \t\cK\f]*)//;
     my $spaces_after_command
-      = Texinfo::TreeElement::new({'type' => 'ignorable_spaces_after_command',
+      = Texinfo::TreeElement::new({'type' => 'spaces_before_argument',
                                    'text' => $1,});
     push @{$current->{'contents'}}, $spaces_after_command;
   }

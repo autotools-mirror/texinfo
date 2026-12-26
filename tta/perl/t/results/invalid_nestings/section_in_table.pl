@@ -37,7 +37,7 @@ $result_tree_text{'section_in_table'} = '*document_root C2
     {normal_text:Subsection}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
-  {ignorable_spaces_after_command: }
+  {spaces_before_argument: }
   *paragraph C1
    {normal_text:After\\n}
   {empty_line:\\n}

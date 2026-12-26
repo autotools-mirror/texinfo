@@ -23,7 +23,7 @@ $result_tree_text{'tab_in_table_in_example'} = '*document_root C1
       {spaces_after_argument:\\n}
     *before_item C1
      *preformatted C2
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:in tab\\n}
     *table_entry C2
      *table_term C1
@@ -36,7 +36,7 @@ $result_tree_text{'tab_in_table_in_example'} = '*document_root C1
       *preformatted C1
        {normal_text:T\\n}
       *preformatted C2
-       {ignorable_spaces_after_command: }
+       {spaces_before_argument: }
        {normal_text:other tab\\n}
     *normal_command@end C1 l7
     |text_arg:{table}

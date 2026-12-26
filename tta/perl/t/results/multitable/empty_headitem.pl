@@ -27,15 +27,15 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
     |row_number:{1}
      *normal_command@headitem C1 l2
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:Index }
      *normal_command@tab C2 l2
      |cell_number:{3}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:Value\\n}
    *multitable_body C1
@@ -43,10 +43,10 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
     |row_number:{2}
      *normal_command@item C1 l3
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
      *normal_command@tab C2 l3
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C2
        *normal_command@code C1 l3
         *brace_container C1
@@ -54,7 +54,7 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
        {normal_text: }
      *normal_command@tab C2 l3
      |cell_number:{3}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C2
        *normal_command@code C1 l3
         *brace_container C1

@@ -87,7 +87,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
       {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@indent l9
-  {ignorable_spaces_after_command: }
+  {spaces_before_argument: }
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }

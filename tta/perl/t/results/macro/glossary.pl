@@ -340,7 +340,7 @@ $result_tree_text{'glossary'} = '*document_root C5
   >macro_expansion<7>
    >*macro_call@glossarytext C1
     >*brace_arg
-  {ignorable_spaces_after_command: }
+  {spaces_before_argument: }
   *paragraph C4
   >SOURCEMARKS
   >macro_expansion<end;5>

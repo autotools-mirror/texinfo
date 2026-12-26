@@ -22,7 +22,7 @@ $result_tree_text{'comment_first_on_itemize_line'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:first\\n}
    *normal_command@end C1 l3

@@ -21,7 +21,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l3
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item ---\\n}
    *normal_command@end C1 l4
@@ -39,7 +39,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l7
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item a\'\'b\'c\\n}
    *normal_command@end C1 l8
@@ -59,7 +59,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l11
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item code }
      *normal_command@code C1 l11
@@ -81,7 +81,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l15
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item a``b`c\\n}
    *normal_command@end C1 l16
@@ -99,7 +99,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l19
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item a\'"\\n}
    *normal_command@end C1 l20
@@ -117,7 +117,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l23
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item b\\<&\\n}
    *normal_command@end C1 l24
@@ -135,7 +135,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l27
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item today }
      *normal_command@today C1 l27
@@ -162,7 +162,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l31
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C5
      {normal_text:item aa }
      *normal_command@aa C1 l31
@@ -189,7 +189,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l35
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item tie }
      *normal_command@tie C1 l35
@@ -212,7 +212,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l39
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item tie }
      *normal_command@tie C1 l39
@@ -233,7 +233,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l43
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item atchar\\n}
    *normal_command@end C1 l44
@@ -253,7 +253,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l47
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item atchar }
      *normal_command@atchar C1 l47
@@ -274,7 +274,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l51
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item * }
      *normal_command@*
@@ -294,7 +294,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l55
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@{
@@ -314,7 +314,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l59
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@&
@@ -334,7 +334,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l63
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@ampchar C1 l63
@@ -356,7 +356,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l67
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@&
@@ -378,7 +378,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l71
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item }
      *normal_command@ampchar C1 l71
@@ -400,7 +400,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l75
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item registeredsymbol }
      *normal_command@registeredsymbol C1 l75
@@ -423,7 +423,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l79
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item registeredsymbol }
      *normal_command@registeredsymbol C1 l79
@@ -445,7 +445,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l83
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item dots }
      *normal_command@enddots C1 l83
@@ -468,7 +468,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l87
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item dots }
      *normal_command@enddots C1 l87
@@ -497,7 +497,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l91
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C5
      {normal_text:item e }
      *normal_command@^ C1 l91
@@ -533,7 +533,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l95
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C5
      {normal_text:item E }
      *normal_command@^ C1 l95
@@ -581,7 +581,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l99
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C7
      {normal_text:item dotless }
      *normal_command@~ C1 l99
@@ -641,7 +641,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l103
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C7
      {normal_text:item complex a }
      *normal_command@udotaccent C1 l103
@@ -698,7 +698,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l107
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C5
      {normal_text:item complex n }
      *normal_command@= C1 l107
@@ -735,7 +735,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l111
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item asis }
      *normal_command@asis C1 l111
@@ -757,7 +757,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l115
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item click }
      *normal_command@click C1 l115
@@ -780,7 +780,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l119
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item click }
      *normal_command@click C1 l119
@@ -802,7 +802,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l123
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item error }
      *normal_command@error C1 l123
@@ -825,7 +825,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l127
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item error }
      *normal_command@error C1 l127
@@ -854,7 +854,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l132
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item fr error }
      *normal_command@error C1 l132
@@ -877,7 +877,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l136
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:item fr error }
      *normal_command@error C1 l136

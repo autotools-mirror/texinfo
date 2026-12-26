@@ -4036,10 +4036,10 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
           return;
         }
       /* %ignorable_space_types in Plaintext.pm */
-      else if (type == ET_ignorable_spaces_after_command
+      else if (
                /* not ignored as menu manual formatting is kept as is */
                /* || type == ET_space_at_end_menu_node */
-               || type == ET_spaces_after_close_brace
+               type == ET_spaces_after_close_brace
                || type == ET_spaces_before_argument
                || type == ET_spaces_after_argument
                || type == ET_ignorable_delimiter

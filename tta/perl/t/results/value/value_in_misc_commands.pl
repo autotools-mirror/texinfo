@@ -846,7 +846,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >*brace_container C1
      >{normal_text:noindent_macro}
   *normal_command@noindent l120
-  {ignorable_spaces_after_command:     }
+  {spaces_before_argument:     }
   >SOURCEMARKS
   >value_expansion<end;34>
   *paragraph C8
@@ -858,7 +858,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      >*brace_container C1
       >{normal_text:noindent_macro}
    *normal_command@noindent l121
-   {ignorable_spaces_after_command:\\n}
+   {spaces_before_argument:\\n}
    >SOURCEMARKS
    >value_expansion<end;35>
    {normal_text:noindent on the preceding line\\n}
@@ -869,7 +869,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      >*brace_container C1
       >{normal_text:noindent_macro}
    *normal_command@noindent l123
-   {ignorable_spaces_after_command:    }
+   {spaces_before_argument:    }
    >SOURCEMARKS
    >value_expansion<end;36>
    {normal_text:noindent after space at beginning of line\\n}

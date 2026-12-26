@@ -29,7 +29,7 @@ $result_tree_text{'east_asian_in_w'} = '*document_root C1
    {normal_text:).\\n}
   {empty_line:\\n}
   *normal_command@noindent east_asian_in_w.texi:l6
-  {ignorable_spaces_after_command:\\n}
+  {spaces_before_argument:\\n}
   *paragraph C2
   |paragraph_noindent:{1}
    {normal_text:This option overrides an include file name section and aaaaa aaaa\\n}

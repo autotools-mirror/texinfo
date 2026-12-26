@@ -27,12 +27,12 @@ $result_tree_text{'multitable_with_empty_item_tab'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:1-1 }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:1-2 }
     *row C2
@@ -45,12 +45,12 @@ $result_tree_text{'multitable_with_empty_item_tab'} = '*document_root C1
     |row_number:{3}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:3-1 }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:3-2\\n}
    *normal_command@end C1 l3

@@ -559,12 +559,6 @@ surrounding texts during the parsing phase.
 
 An empty line (possibly containing whitespace characters only).
 
-=item ignorable_spaces_after_command
-
-Spaces appearing after an @-command without braces that does not
-take argument on the line, but which is followed by ignorable
-spaces, such as C<@item> in C<@itemize> or C<@multitable>, or C<@noindent>.
-
 =item macro_line
 
 Text appearing on a C<@macro>, C<@linemacro> or C<@rmacro> line after
@@ -599,8 +593,10 @@ or before the opening brace.
 
 Spaces following the opening brace of some @-commands with braces and
 bracketed content type, spaces following @-commands for line commands and block
-command taking Texinfo as argument, and spaces following comma delimited
-arguments.
+command taking Texinfo as argument, spaces following comma delimited
+arguments and spaces appearing after an @-command without braces that does not
+take argument on the line, but which is followed by ignorable
+spaces, such as C<@item> in C<@itemize> or C<@multitable>, or C<@noindent>.
 
 =item spaces_before_paragraph
 

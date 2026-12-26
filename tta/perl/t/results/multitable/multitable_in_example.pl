@@ -32,19 +32,19 @@ $result_tree_text{'multitable_in_example'} = '*document_root C1
       *normal_command@item C1 l3
       |cell_number:{1}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:truc }
       *normal_command@tab C1 l3
       |cell_number:{2}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:bidule example\\n}
      *row C2
      |row_number:{2}
       *normal_command@item C1 l4
       |cell_number:{1}
        *preformatted C5
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:begin item example\\n}
         {empty_line:\\n}
         {normal_text:new paragraph in item. example\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'multitable_in_example'} = '*document_root C1
       *normal_command@tab C1 l8
       |cell_number:{2}
        *preformatted C4
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:begin tab example\\n}
         {empty_line:\\n}
         {normal_text:new paragraph in tab. example\\n}

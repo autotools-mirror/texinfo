@@ -54,7 +54,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
      {spaces_after_argument:\\n}
    *normal_command@item C2 l8
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:Inlineraw\\n}
    *normal_command@end C1 l9
@@ -72,12 +72,12 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
      {spaces_after_argument:\\n}
    *normal_command@item C2 l12
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:Image\\n}
    *normal_command@item C2 l13
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:Second\\n}
    *normal_command@end C1 l14
@@ -95,12 +95,12 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
      {spaces_after_argument:\\n}
    *normal_command@item C2 l17
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:aa\\n}
    *normal_command@item C5 l18
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C2
      {normal_text:F2\\n}
      {normal_text:aa\\n}
@@ -123,7 +123,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
      {spaces_after_argument:\\n}
    *normal_command@item C2 l26
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:Caption\\n}
    *normal_command@end C1 l27
@@ -141,12 +141,12 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
      {spaces_after_argument:\\n}
    *normal_command@item C2 l30
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:a + b\\n}
    *normal_command@item C5 l31
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      {normal_text:a}
      *normal_command@sup C1 l31
@@ -172,12 +172,12 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
      {spaces_after_argument:\\n}
    *normal_command@item C2 l38
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:anchor 1\\n}
    *normal_command@item C2 l39
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:anchor 2\\n}
    *normal_command@end C1 l40
@@ -195,7 +195,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
      {spaces_after_argument:\\n}
    *normal_command@item C2 l43
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text::uu:\\n}
    *normal_command@end C1 l44

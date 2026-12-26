@@ -32,7 +32,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C3 l2
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *normal_command@titlefont C1 l2
       |global_command_number:{2}
        *brace_container C1
@@ -50,7 +50,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
     *line_arg C9
      {spaces_before_argument: }
      *normal_command@indent l5
-     {ignorable_spaces_after_command: }
+     {spaces_before_argument: }
      *normal_command@titlefont C1 l5
      |global_command_number:{3}
       *brace_container C1

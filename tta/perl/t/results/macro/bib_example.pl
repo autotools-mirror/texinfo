@@ -1241,7 +1241,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
         >{spaces_after_argument:\\n}
    *normal_command@item C4 bib-example.texi:l51:@mybibitem
    |item_number:{1}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@anchor C1 bib-example.texi:l51:@mybibitem
     |target_identifier:{LaTeX2e}
      *brace_arg C1

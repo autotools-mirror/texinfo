@@ -18,7 +18,7 @@ $result_tree_text{'headitem_in_table'} = '*document_root C1
      *normal_command@strong l1
      {spaces_after_argument:\\n}
    *before_item C5
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:headitem in table\\n}
     {empty_line:\\n}

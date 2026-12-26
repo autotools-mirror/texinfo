@@ -14,7 +14,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    {empty_line:\\n}
   *preamble C2
    *normal_command@indent l2
-   {ignorable_spaces_after_command:\\n}
+   {spaces_before_argument:\\n}
   *normal_command@author C1 l3
   |global_command_number:{1}
    *line_arg C3

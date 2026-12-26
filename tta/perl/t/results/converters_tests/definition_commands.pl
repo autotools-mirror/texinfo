@@ -2035,7 +2035,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {spaces_after_argument:\\n}
   {empty_line:\\n}
   *normal_command@noindent l78
-  {ignorable_spaces_after_command: }
+  {spaces_before_argument: }
   *paragraph C1
   |paragraph_noindent:{1}
    {normal_text:produces:\\n}

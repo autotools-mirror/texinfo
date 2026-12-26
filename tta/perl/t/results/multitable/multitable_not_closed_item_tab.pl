@@ -27,12 +27,12 @@ $result_tree_text{'multitable_not_closed_item_tab'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:rt }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:ds\\n}
 ';

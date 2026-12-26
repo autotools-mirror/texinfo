@@ -238,14 +238,14 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
      {spaces_before_argument:\\n}
    *normal_command@item C3 sample_utf8.texi:l54
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C2
      {normal_text:第\\n}
      {normal_text:This is the first item.\\n}
     {empty_line:\\n}
    *normal_command@item C2 sample_utf8.texi:l57
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C2
      {normal_text:ĄĘ\\n}
      {normal_text:This is the second item.\\n}

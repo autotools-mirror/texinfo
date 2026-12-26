@@ -19,7 +19,7 @@ $result_tree_text{'empty_multitable_in_itemize'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C5 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:in macro\\n}
     {empty_line:\\n}

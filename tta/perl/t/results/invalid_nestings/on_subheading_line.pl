@@ -17,7 +17,7 @@ $result_tree_text{'on_subheading_line'} = '*document_root C1
    *line_arg C10
     {spaces_before_argument: }
     *normal_command@noindent l1
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     {normal_text:Text }
     *normal_command@titlefont C1 l1
     |global_command_number:{1}

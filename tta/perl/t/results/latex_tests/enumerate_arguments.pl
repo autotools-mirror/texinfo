@@ -19,12 +19,12 @@ $result_tree_text{'enumerate_arguments'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l3
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l4
@@ -42,12 +42,12 @@ $result_tree_text{'enumerate_arguments'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l7
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l8
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l9
@@ -65,12 +65,12 @@ $result_tree_text{'enumerate_arguments'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l12
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l13
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l14
@@ -88,12 +88,12 @@ $result_tree_text{'enumerate_arguments'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l17
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l18
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l19
@@ -111,12 +111,12 @@ $result_tree_text{'enumerate_arguments'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l22
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l23
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l24
@@ -134,12 +134,12 @@ $result_tree_text{'enumerate_arguments'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l27
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l28
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l29

@@ -16,7 +16,7 @@ $result_tree_text{'on_itemize_line'} = '*document_root C1
     *line_arg C9
      {spaces_before_argument: }
      *normal_command@indent l1
-     {ignorable_spaces_after_command: }
+     {spaces_before_argument: }
      *normal_command@titlefont C1 l1
      |global_command_number:{1}
       *brace_container C1
@@ -39,7 +39,7 @@ $result_tree_text{'on_itemize_line'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:in item.\\n}
    *normal_command@end C1 l3
@@ -54,7 +54,7 @@ $result_tree_text{'on_itemize_line'} = '*document_root C1
     *line_arg C5
      {spaces_before_argument: }
      {normal_text:on line }
-     {ignorable_spaces_after_command: }
+     {spaces_before_argument: }
      {normal_text:in item}
      {spaces_after_argument:\\n}
    *normal_command@end C1 l6

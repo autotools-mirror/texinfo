@@ -19,12 +19,12 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:first item\\n}
    *normal_command@item C2 l3
    |item_number:{2}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@example C3 l4
      *arguments_line C1
       *line_arg C1
@@ -41,13 +41,13 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C3 l9
    |item_number:{3}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:empty line.\\n}
    *normal_command@item C5 l12
    |item_number:{4}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     {empty_line:\\n}
     *normal_command@example C3 l14
      *arguments_line C1
@@ -76,7 +76,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
     {empty_line:\\n}
    *normal_command@item C3 l21
    |item_number:{5}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     {empty_line:\\n}
     *normal_command@quotation C3 l23
      *arguments_line C1
@@ -103,12 +103,12 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
      {spaces_before_argument:\\n}
    *normal_command@item C2 l29
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:first item\\n}
    *normal_command@item C2 l30
    |item_number:{2}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@example C3 l31
      *arguments_line C1
       *line_arg C1
@@ -125,13 +125,13 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C3 l36
    |item_number:{3}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:empty line.\\n}
    *normal_command@item C3 l39
    |item_number:{4}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     {empty_line:\\n}
     *normal_command@example C3 l41
      *arguments_line C1
@@ -147,7 +147,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C3 l44
    |item_number:{5}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@quotation C3 l45
      *arguments_line C1
       *line_arg C1
@@ -163,7 +163,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
     {empty_line:\\n}
    *normal_command@item C3 l49
    |item_number:{6}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     {empty_line:\\n}
     *normal_command@quotation C3 l51
      *arguments_line C1
@@ -194,7 +194,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l58
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C2
      {normal_text:truc \\n}
      {normal_text:line\\n}
@@ -218,7 +218,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C4 l66
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C2
      {normal_text:truc \\n}
      {normal_text:line\\n}
@@ -230,7 +230,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
        {spaces_after_argument:\\n}
      *normal_command@item C2 l69
      |item_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:in nested itemize\\n}
      *normal_command@end C1 l70
@@ -258,17 +258,17 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l76
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:the version number of Texinfo and the program(s) or manual(s) involved.\\n}
    *normal_command@item C2 l77
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:hardware and operating system names and versions.\\n}
    *normal_command@item C2 l78
    |item_number:{3}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C2
      {normal_text:something aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaa\\n}
      {normal_text:b b bbbbbbbbbbbbbbbbbbbbbbb.\\n}

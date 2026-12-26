@@ -17,16 +17,16 @@ $result_tree_text{'empty_multitable_with_cells'} = '*document_root C1
     *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C8
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item in empty multitable }
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:tab in empty m }
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:second tab in empty m\\n}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item in empty m\\n}
    *normal_command@end C1 l4

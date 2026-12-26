@@ -45,7 +45,7 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C3
      *normal_command@email C1 l10
       *brace_arg C3

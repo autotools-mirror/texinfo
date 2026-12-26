@@ -663,7 +663,7 @@ begin_paragraph (ELEMENT *current)
               && child->e.c->cmd
               && parsed_command_data(child->e.c->cmd).flags & CF_close_paragraph)
             break;
-          /* after an indent there are ignorable_spaces_after_command
+          /* after an indent there are spaces_before_argument
              skip through spaces only text element that could be there */
           if (type_data[child->type].flags & TF_text) {}
           else if (child->e.c->cmd == CM_indent
@@ -831,8 +831,7 @@ merge_text (ELEMENT *current, const char *text, size_t len_text,
   /* Is there a non-whitespace character in the line? */
   if (leading_spaces < len_text)
     {
-      /* empty_line, ignorable_spaces_after_command, internal_spaces_*,
-         spaces_after_close_brace */
+      /* empty_line, spaces_before_argument, spaces_after_close_brace */
       if (type_data[last_elt_type].flags & TF_leading_space)
         {
           if (leading_spaces)
@@ -963,8 +962,7 @@ abort_empty_line (ELEMENT *current)
   ELEMENT *last_child = last_contents_child (current);
 
   if (last_child
-      /* empty_line, ignorable_spaces_after_command, internal_spaces_*,
-         spaces_after_close_brace */
+      /* empty_line, spaces_after_close_brace */
       && type_data[last_child->type].flags & TF_leading_space)
     {
       do_abort_empty_line (current, last_child);

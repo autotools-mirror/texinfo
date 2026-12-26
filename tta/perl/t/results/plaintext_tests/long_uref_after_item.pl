@@ -17,7 +17,7 @@ $result_tree_text{'long_uref_after_item'} = '*document_root C1
      {spaces_before_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     *paragraph C2
      *normal_command@uref C1 l3
       *brace_arg C1

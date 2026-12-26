@@ -63,7 +63,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       {spaces_after_argument:\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l12
    |item_number:{1}
-    {ignorable_spaces_after_command: \\n}
+    {spaces_before_argument: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l11
     |element_node:{chapter}
     |index_entry:I{cp,1}
@@ -89,7 +89,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *before_item
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l17
    |item_number:{1}
-    {ignorable_spaces_after_command: \\n}
+    {spaces_before_argument: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l16
     |element_node:{chapter}
     |index_entry:I{cp,2}
@@ -101,7 +101,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      {normal_text:i--tem 1\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l18
    |item_number:{2}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l18
     |element_node:{chapter}
     |index_entry:I{cp,3}
@@ -134,7 +134,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      {normal_text:T--ext before items.\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l26
    |item_number:{1}
-    {ignorable_spaces_after_command: \\n}
+    {spaces_before_argument: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l25
     |element_node:{chapter}
     |index_entry:I{cp,4}
@@ -164,7 +164,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       {spaces_after_argument:\\n}
    *normal_command@item C2 indices_in_begin_tables_lists.texi:l32
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:e--numerate\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l33
@@ -190,7 +190,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     {empty_line:\\n}
    *normal_command@item C2 indices_in_begin_tables_lists.texi:l39
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:enumerate item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l40
@@ -208,7 +208,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     {empty_line:\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l45
    |item_number:{1}
-    {ignorable_spaces_after_command: \\n}
+    {spaces_before_argument: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l44
     |element_node:{chapter}
     |index_entry:I{cp,6}
@@ -240,7 +240,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     {empty_line:\\n}
    *normal_command@item C2 indices_in_begin_tables_lists.texi:l51
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:enumerate item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l52
@@ -259,7 +259,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      {normal_text:Title\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l57
    |item_number:{1}
-    {ignorable_spaces_after_command: \\n}
+    {spaces_before_argument: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l56
     |element_node:{chapter}
     |index_entry:I{cp,8}
@@ -283,7 +283,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *before_item
    *normal_command@item C6 indices_in_begin_tables_lists.texi:l65
    |item_number:{1}
-    {ignorable_spaces_after_command: \\n}
+    {spaces_before_argument: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l61
     |element_node:{chapter}
     |index_entry:I{cp,9}
@@ -341,14 +341,14 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l73
     |item_number:{1}
      *preformatted C4
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:first item\\n}
       {empty_line:\\n}
       {normal_text:Something\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l78
     |item_number:{2}
      *preformatted C5
-      {ignorable_spaces_after_command: \\n}
+      {spaces_before_argument: \\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l76
       |element_node:{chapter}
       |index_entry:I{cp,13}
@@ -368,7 +368,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l81
     |item_number:{3}
      *preformatted C3
-      {ignorable_spaces_after_command:\\n}
+      {spaces_before_argument:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l80
       |element_node:{chapter}
       |index_entry:I{cp,15}
@@ -380,7 +380,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l86
     |item_number:{4}
      *preformatted C6
-      {ignorable_spaces_after_command: \\n}
+      {spaces_before_argument: \\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l83
       |element_node:{chapter}
       |index_entry:I{cp,16}
@@ -405,7 +405,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l90
     |item_number:{5}
      *preformatted C7
-      {ignorable_spaces_after_command: \\n}
+      {spaces_before_argument: \\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l88
       |element_node:{chapter}
       |index_entry:I{cp,18}
@@ -431,7 +431,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l94
     |item_number:{6}
      *preformatted C6
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:more item\\n}
       {empty_line:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l96
@@ -450,16 +450,16 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l99
     |item_number:{7}
      *preformatted C2
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       {normal_text:another one item\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l100
     |item_number:{8}
      *preformatted C1
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l101
     |item_number:{9}
      *preformatted C3
-      {ignorable_spaces_after_command: \\n}
+      {spaces_before_argument: \\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l100
       |element_node:{chapter}
       |index_entry:I{cp,21}

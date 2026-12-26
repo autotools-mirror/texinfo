@@ -68,19 +68,19 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
     {spaces_after_argument:  \\n}
   {empty_line:\\n}
   *normal_command@indent l11
-  {ignorable_spaces_after_command:  }
+  {spaces_before_argument:  }
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:after indent.\\n}
   {empty_line:\\n}
   *normal_command@indent l13
-  {ignorable_spaces_after_command:\\n}
+  {spaces_before_argument:\\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:line after indent\\n}
   {empty_line:\\n}
   *normal_command@indent l16
-  {ignorable_spaces_after_command:  \\n}
+  {spaces_before_argument:  \\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:endof line with spaces line after indent\\n}

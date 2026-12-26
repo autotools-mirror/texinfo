@@ -19,12 +19,12 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
      {spaces_after_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item one\\n}
    *normal_command@item C2 l3
    |item_number:{2}
-    {ignorable_spaces_after_command:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@table C4 l4
      *arguments_line C1
       *line_arg C3
@@ -65,7 +65,7 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
        {spaces_after_argument:\\n}
    *normal_command@item C2 l14
    |item_number:{3}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item three\\n}
    *normal_command@end C1 l15

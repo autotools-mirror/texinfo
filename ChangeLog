@@ -1,5 +1,18 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/element_types.txt, tta/C/parsetexi/handle_commands.c
+	(handle_other_command), tta/C/structuring_transfo/transformations.c
+	(move_selected_element_index_entries_after_items),
+	tta/perl/Texinfo/ManipulateTreeNonXS.pm
+	(_move_selected_element_index_entries_after_items),
+	tta/perl/Texinfo/ParserNonXS.pm (%leading_space_types)
+	(_handle_other_command): replace ignorable_spaces_after_command by
+	spaces_before_argument, which is very similar.  Remove
+	ignorable_spaces_after_command.  Update converter ignored text
+	elements lists.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/element_types.txt, tta/C/parsetexi/end_line.c (end_line),
 	tta/C/structuring_transfo/structuring.c
 	(new_complete_menu_master_menu),

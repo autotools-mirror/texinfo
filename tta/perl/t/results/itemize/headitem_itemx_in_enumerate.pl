@@ -17,7 +17,7 @@ $result_tree_text{'headitem_itemx_in_enumerate'} = '*document_root C1
      {spaces_before_argument:\\n}
    *normal_command@item C5 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item enumerate\\n}
     *normal_command@itemx C1 l3
@@ -25,7 +25,7 @@ $result_tree_text{'headitem_itemx_in_enumerate'} = '*document_root C1
       {spaces_before_argument: }
       {normal_text:itemx enumerate}
       {spaces_after_argument:\\n}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:headitem enumerate\\n}
    *normal_command@end C1 l5

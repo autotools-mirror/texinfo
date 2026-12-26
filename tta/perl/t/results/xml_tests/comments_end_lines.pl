@@ -17,7 +17,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
      {spaces_before_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:itemize it\\n}
    *normal_command@end C1 l3
@@ -143,12 +143,12 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l25
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:a }
      *normal_command@tab C2 l25
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:b\\n}
    *normal_command@end C1 l26

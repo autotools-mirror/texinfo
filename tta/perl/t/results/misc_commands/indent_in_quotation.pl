@@ -16,7 +16,7 @@ $result_tree_text{'indent_in_quotation'} = '*document_root C1
     *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@indent l2
-   {ignorable_spaces_after_command:\\n}
+   {spaces_before_argument:\\n}
    *paragraph C1
    |paragraph_indent:{1}
     {normal_text:indent in quotation\\n}

@@ -50,7 +50,7 @@ $result_tree_text{'menu'} = '*document_root C3
       *normal_command@item C1 l8
       |item_number:{1}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:idescr\\n}
       *normal_command@end C1 l9
       |text_arg:{itemize}
@@ -84,7 +84,7 @@ $result_tree_text{'menu'} = '*document_root C3
      *normal_command@item C1 l18
      |item_number:{1}
       *preformatted C2
-       {ignorable_spaces_after_command: }
+       {spaces_before_argument: }
        {normal_text:iaa\\n}
      *normal_command@end C1 l19
      |text_arg:{itemize}
@@ -116,7 +116,7 @@ $result_tree_text{'menu'} = '*document_root C3
      *normal_command@item C1 l28
      |item_number:{1}
       *preformatted C2
-       {ignorable_spaces_after_command: }
+       {spaces_before_argument: }
        {normal_text:ibb\\n}
      *normal_command@end C1 l29
      |text_arg:{itemize}
@@ -189,7 +189,7 @@ $result_tree_text{'menu'} = '*document_root C3
        *normal_command@item C1 l41
        |item_number:{1}
         *preformatted C2
-         {ignorable_spaces_after_command: }
+         {spaces_before_argument: }
          {normal_text:idetaildescr\\n}
        *normal_command@end C1 l42
        |text_arg:{itemize}
@@ -223,7 +223,7 @@ $result_tree_text{'menu'} = '*document_root C3
       *normal_command@item C1 l51
       |item_number:{1}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:detailiaa\\n}
       *normal_command@end C1 l52
       |text_arg:{itemize}
@@ -255,7 +255,7 @@ $result_tree_text{'menu'} = '*document_root C3
       *normal_command@item C1 l61
       |item_number:{1}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:detailibb\\n}
       *normal_command@end C1 l62
       |text_arg:{itemize}

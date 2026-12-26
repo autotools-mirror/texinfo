@@ -59,7 +59,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
       {spaces_after_argument:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:e--numerate\\n}
    *normal_command@end C1 l11
@@ -85,7 +85,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
     {empty_line:\\n}
    *normal_command@item C2 l17
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:enumerate item\\n}
    *normal_command@end C1 l18
@@ -110,7 +110,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
       {spaces_after_argument:\\n}
    *normal_command@item C2 l23
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:enumerate item\\n}
    *normal_command@end C1 l24
@@ -135,7 +135,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
     {empty_line:\\n}
    *normal_command@item C2 l29
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:enumerate item\\n}
    *normal_command@end C1 l30
@@ -161,7 +161,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
        {spaces_after_argument:\\n}
    *normal_command@item C2 l35
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:enum\\n}
    *normal_command@end C1 l36
@@ -204,7 +204,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
       {spaces_after_argument:\\n}
    *normal_command@item C2 l43
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:enum\\n}
    *normal_command@end C1 l44

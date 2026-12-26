@@ -107,7 +107,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
       *normal_command@item C1 l26
       |item_number:{1}
        *preformatted C2
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:e--numerate\\n}
       *normal_command@end C1 l27
       |text_arg:{enumerate}

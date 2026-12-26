@@ -27,29 +27,29 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:In contents            }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:In contents                  }
      *normal_command@tab C2 l2
      |cell_number:{3}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:In contents           }
      *normal_command@tab C2 l2
      |cell_number:{4}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:Not in contents\\n}
     *row C4
     |row_number:{2}
      *normal_command@item C2 l3
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C2
        *normal_command@code C1 l3
         *brace_container C2
@@ -58,7 +58,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
        {normal_text:       }
      *normal_command@tab C2 l3
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C2
        *normal_command@code C1 l3
         *brace_container C2
@@ -67,7 +67,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
        {normal_text:          }
      *normal_command@tab C2 l3
      |cell_number:{3}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C2
        *normal_command@code C1 l3
         *brace_container C2
@@ -76,7 +76,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
        {normal_text: }
      *normal_command@tab C2 l3
      |cell_number:{4}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C2
        *normal_command@code C1 l3
         *brace_container C2

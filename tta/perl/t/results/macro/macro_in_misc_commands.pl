@@ -857,7 +857,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >*macro_call@noindentmacro C1
      >*brace_arg
    *normal_command@noindent l163:@noindentmacro
-   {ignorable_spaces_after_command: }
+   {spaces_before_argument: }
    >SOURCEMARKS
    >macro_expansion<end;34>
    *normal_command@@
@@ -876,7 +876,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    >*macro_call@noindentmacro C1
     >*brace_arg
   *normal_command@noindent l165:@noindentmacro
-  {ignorable_spaces_after_command:     }
+  {spaces_before_argument:     }
   >SOURCEMARKS
   >macro_expansion<end;36>
   *paragraph C8
@@ -887,7 +887,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >*macro_call@noindentmacro C1
      >*brace_arg
    *normal_command@noindent l166:@noindentmacro
-   {ignorable_spaces_after_command:\\n}
+   {spaces_before_argument:\\n}
    >SOURCEMARKS
    >macro_expansion<end;37>
    {normal_text:noindent on the preceding line\\n}
@@ -897,7 +897,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >*macro_call@noindentmacro C1
      >*brace_arg
    *normal_command@noindent l168:@noindentmacro
-   {ignorable_spaces_after_command:    }
+   {spaces_before_argument:    }
    >SOURCEMARKS
    >macro_expansion<end;38>
    {normal_text:noindent after space at beginning of line\\n}
@@ -945,7 +945,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >*macro_call@noindentmacro C1
      >*brace_arg
    *normal_command@noindent l174:@noindentmacro
-   {ignorable_spaces_after_command:    }
+   {spaces_before_argument:    }
    >SOURCEMARKS
    >macro_expansion<end;42>
    *normal_command@@

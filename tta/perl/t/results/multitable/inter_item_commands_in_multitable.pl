@@ -31,7 +31,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C5 l4
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:truc\\n}
       {empty_line:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
     |row_number:{2}
      *normal_command@item C2 l8
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C2
        {normal_text:trouc\\n}
        *normal_command@c C1
@@ -77,12 +77,12 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
     |row_number:{1}
      *normal_command@headitem C2 l13
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:mu--ltitable headitem }
      *normal_command@tab C2 l13
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:another tab\\n}
    *multitable_body C3
@@ -90,12 +90,12 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
     |row_number:{2}
      *normal_command@item C2 l14
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:mu--ltitable item }
      *normal_command@tab C2 l14
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C2
        {normal_text:multitable tab\\n}
        *normal_command@c C1
@@ -107,12 +107,12 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
     |row_number:{3}
      *normal_command@item C2 l16
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:mu--ltitable item 2 }
      *normal_command@tab C2 l16
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C2
        {normal_text:multitable tab 2\\n}
        *index_entry_command@cindex C1 l17
@@ -125,7 +125,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
     |row_number:{4}
      *normal_command@item C2 l18
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:lone mu--ltitable item\\n}
    *normal_command@end C1 l19
@@ -157,7 +157,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l24
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:thing\\n}
    *normal_command@end C1 l25

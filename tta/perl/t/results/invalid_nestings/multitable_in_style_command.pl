@@ -32,12 +32,12 @@ $result_tree_text{'multitable_in_style_command'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l4
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:truc }
      *normal_command@tab C2 l4
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:machin\\n}
    *normal_command@end C1 l5

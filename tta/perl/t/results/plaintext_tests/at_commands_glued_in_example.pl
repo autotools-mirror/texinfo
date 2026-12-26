@@ -75,7 +75,7 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
     {normal_text:star.\\n}
     {normal_text:noindent}
     *normal_command@noindent l12
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     {normal_text:after noindent\\n}
     {normal_text:sp}
     *normal_command@sp C1 l13

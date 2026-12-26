@@ -20,7 +20,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
      {normal_text:before first itemize\\n}
    *normal_command@item C2 l3
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:item\\n}
    *normal_command@end C1 l4
@@ -39,7 +39,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
      {normal_text:before first enumerate\\n}
    *normal_command@item C2 l8
    |item_number:{1}
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:enum\\n}
    *normal_command@end C1 l9
@@ -115,12 +115,12 @@ $result_tree_text{'formats_titles'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l23
      |cell_number:{1}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:item multit }
      *normal_command@tab C2 l23
      |cell_number:{2}
-      {ignorable_spaces_after_command: }
+      {spaces_before_argument: }
       *paragraph C1
        {normal_text:tab multit\\n}
    *normal_command@end C1 l24

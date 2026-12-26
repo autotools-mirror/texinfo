@@ -19,10 +19,10 @@ $result_tree_text{'not_letters_in_prototype'} = '*document_root C1
      {normal_text:1.3  5-6}
      {spaces_after_argument:\\n}
    *before_item C4
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:1.3 }
-    {ignorable_spaces_after_command: }
+    {spaces_before_argument: }
     *paragraph C1
      {normal_text:5-6\\n}
    *normal_command@end C1 l3

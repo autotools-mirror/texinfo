@@ -22,22 +22,22 @@ $result_tree_text{'also_not_line'} = '*document_root C1
   *paragraph C6
    {normal_text:noindent }
    *normal_command@noindent l4
-   {ignorable_spaces_after_command: }
+   {spaces_before_argument: }
    {normal_text:refill }
    *normal_command@refill
    {normal_text: something\\n}
   {empty_line:\\n}
   *normal_command@noindent l6
-  {ignorable_spaces_after_command:     }
+  {spaces_before_argument:     }
   *paragraph C8
   |paragraph_noindent:{1}
    {normal_text:noindent at beginning of line\\n}
    *normal_command@noindent l7
-   {ignorable_spaces_after_command:  \\n}
+   {spaces_before_argument:  \\n}
    {normal_text:noindent on the preceding line\\n}
    {normal_text:  }
    *normal_command@noindent l9
-   {ignorable_spaces_after_command:    }
+   {spaces_before_argument:    }
    {normal_text:noindent after space at beginning of line\\n}
   *normal_command@page C1
    *line_following_arg C3
@@ -58,7 +58,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
   *paragraph C8
    {normal_text:noindent }
    *normal_command@noindent l15
-   {ignorable_spaces_after_command:    }
+   {spaces_before_argument:    }
    {normal_text:refill }
    *normal_command@refill
    {normal_text: \\n}

@@ -53,7 +53,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
       *normal_command@item C1 l8
       |item_number:{1}
        *preformatted C3
-        {ignorable_spaces_after_command: }
+        {spaces_before_argument: }
         {normal_text:in item\\n}
         {empty_line:\\n}
       *normal_command@end C1 l10
