@@ -48,7 +48,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{Unn}
      {normal_text:Unn}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{Sec}
      {normal_text:Sec}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

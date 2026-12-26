@@ -38,7 +38,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{1}
      {normal_text:1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{3}
      {normal_text:3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

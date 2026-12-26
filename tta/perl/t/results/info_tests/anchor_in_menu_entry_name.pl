@@ -34,12 +34,12 @@ $result_tree_text{'anchor_in_menu_entry_name'} = '*document_root C3
        {normal_text:point}
      {spaces_after_close_brace: }
      {normal_text:after anchor}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{first}
      {normal_text:first}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

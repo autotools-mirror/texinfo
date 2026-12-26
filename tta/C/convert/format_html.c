@@ -12329,7 +12329,7 @@ html_convert_menu_entry_type (CONVERTER *self, const enum element_type type,
         name_entry = arg;
       else if (arg->type == ET_menu_entry_description)
         menu_description = arg;
-      else if (arg->type == ET_menu_entry_separator)
+      else if (arg->type == ET_normal_text)
         {
           menu_entry_separators[entry_separators_nr] = arg;
           entry_separators_nr++;

@@ -141,7 +141,7 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
     |node_content:A{0|0}
     |normalized_target:{Section}
      {normal_text:Section}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -180,7 +180,7 @@ $result_tree_text{'custom_heading_with_include'} = '*document_root C25
     |node_content:A{0|0}
     |normalized_target:{Subsection}
      {normal_text:Subsection}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

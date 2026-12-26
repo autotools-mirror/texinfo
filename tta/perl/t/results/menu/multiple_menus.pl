@@ -34,7 +34,7 @@ $result_tree_text{'multiple_menus'} = '*document_root C2
      {normal_text:a}
      {normal_text:)}
      {normal_text:a}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'multiple_menus'} = '*document_root C2
      {normal_text:b}
      {normal_text:)}
      {normal_text:b}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

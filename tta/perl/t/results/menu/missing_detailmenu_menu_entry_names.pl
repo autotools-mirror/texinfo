@@ -59,7 +59,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
     |node_content:A{0|0}
     |normalized_target:{C1-Sec1}
      {normal_text:C1 Sec1}
-    {menu_entry_separator:::   }
+    {normal_text:::   }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:desc 1\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
     |node_content:A{0|0}
     |normalized_target:{C1-Sec2}
      {normal_text:C1 Sec2}
-    {menu_entry_separator:::   }
+    {normal_text:::   }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:desc 2\\n}
@@ -145,12 +145,12 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:Sec1}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{C2-Sec1}
      {normal_text:C2 Sec1}
-    {menu_entry_separator:.   }
+    {normal_text:.   }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:dont re-use this entry for master menu\\n}
@@ -160,7 +160,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
     |node_content:A{0|0}
     |normalized_target:{C2-Sec2}
      {normal_text:C2 Sec2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -589,8 +589,8 @@ $result_converted{'xml'}->{'missing_detailmenu_menu_entry_names'} = '<node ident
 <chapter><sectiontitle> C1</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>C1 Sec1</menunode><menuseparator>::   </menuseparator><menudescription><pre xml:space="preserve">desc 1
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>C1 Sec2</menunode><menuseparator>::   </menuseparator><menudescription><pre xml:space="preserve">desc 2
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>C1 Sec1</menunode>::   <menudescription><pre xml:space="preserve">desc 1
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>C1 Sec2</menunode>::   <menudescription><pre xml:space="preserve">desc 2
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre></menucomment></menu>
 
@@ -607,8 +607,8 @@ $result_converted{'xml'}->{'missing_detailmenu_menu_entry_names'} = '<node ident
 <chapter><sectiontitle> C2</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle>Sec1</menutitle><menuseparator>: </menuseparator><menunode>C2 Sec1</menunode><menuseparator>.   </menuseparator><menudescription><pre xml:space="preserve">dont re-use this entry for master menu
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>C2 Sec2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menutitle>Sec1</menutitle>: <menunode>C2 Sec1</menunode>.   <menudescription><pre xml:space="preserve">dont re-use this entry for master menu
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>C2 Sec2</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre></menucomment></menu>
 

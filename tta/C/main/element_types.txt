@@ -88,7 +88,6 @@ linemacro_arg                              container
 menu_entry                                 container
 menu_entry_leading_text                    text
 menu_entry_name                            container
-menu_entry_separator                       text
 menu_entry_node                            container
 menu_entry_description                     container
 menu_comment                               container

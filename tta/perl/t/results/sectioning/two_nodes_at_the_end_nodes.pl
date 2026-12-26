@@ -38,7 +38,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
     |node_content:A{0|0}
     |normalized_target:{chapter-1}
      {normal_text:chapter 1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
     |node_content:A{0|0}
     |normalized_target:{node-after-chapter-1}
      {normal_text:node after chapter 1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
     |node_content:A{0|0}
     |normalized_target:{last-node-in-chapter-1}
      {normal_text:last node in chapter 1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

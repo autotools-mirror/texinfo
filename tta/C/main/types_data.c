@@ -42,7 +42,6 @@ const TYPE_DATA type_data[] = {
 {"menu_entry", TF_container, CM_NONE},
 {"menu_entry_leading_text", TF_text, CM_NONE},
 {"menu_entry_name", TF_container, CM_NONE},
-{"menu_entry_separator", TF_text, CM_NONE},
 {"menu_entry_node", TF_container, CM_NONE},
 {"menu_entry_description", TF_container, CM_NONE},
 {"menu_comment", TF_container, CM_NONE},

@@ -46,7 +46,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{chapter-node}
      {normal_text:chapter node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -56,7 +56,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{part-chapter-node}
      {normal_text:part chapter node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -398,8 +398,8 @@ $result_converted{'xml'}->{'node_part_chapter_after_chapter'} = '<node identifie
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter node</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>part chapter node</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter node</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>part chapter node</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

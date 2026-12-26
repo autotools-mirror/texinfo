@@ -38,7 +38,7 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     |node_content:A{0|0}
     |normalized_target:{n-c2}
      {normal_text:n c2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     |node_content:A{0|0}
     |normalized_target:{n-c3}
      {normal_text:n c3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     |node_content:A{0|0}
     |normalized_target:{n-c3-s1-s2}
      {normal_text:n c3 s1 s2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -152,7 +152,7 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
     |node_content:A{0|0}
     |normalized_target:{n-c3-s-2}
      {normal_text:n c3 s 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -729,9 +729,9 @@ $result_converted{'xml'}->{'more_sections_than_nodes'} = '<node identifier="Top"
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>n c2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>n c3</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>n c3 s1 s2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>n c2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>n c3</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>n c3 s1 s2</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>
@@ -749,7 +749,7 @@ $result_converted{'xml'}->{'more_sections_than_nodes'} = '<node identifier="Top"
 <chapter><sectiontitle> c3</sectiontitle>
 
 <menu endspaces=" "> 
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>n c3 s 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>n c3 s 2</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <section><sectiontitle> C3 s1</sectiontitle>

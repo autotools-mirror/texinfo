@@ -50,7 +50,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix_nomenu'} = '*document_roo
     |node_content:A{0|0}
     |normalized_target:{Additional}
      {normal_text:Additional}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

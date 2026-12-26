@@ -291,10 +291,10 @@ sub new_node_menu_entry($;$) {
                               'type' => 'menu_entry_leading_text'}),
         $menu_entry_name,
         Texinfo::TreeElement::new({'text' => ': ',
-                                   'type' => 'menu_entry_separator'}),
+                                   'type' => 'normal_text'}),
         $menu_entry_node,
         Texinfo::TreeElement::new({'text' => '.',
-                                   'type' => 'menu_entry_separator'}),
+                                   'type' => 'normal_text'}),
         $description];
     $menu_entry_name->{'parent'} = $entry;
   } else {
@@ -303,7 +303,7 @@ sub new_node_menu_entry($;$) {
                                    'type' => 'menu_entry_leading_text'}),
         $menu_entry_node,
         Texinfo::TreeElement::new({'text' => '::',
-                                   'type' => 'menu_entry_separator'}),
+                                   'type' => 'normal_text'}),
         $description];
   }
 

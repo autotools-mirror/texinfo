@@ -28,7 +28,7 @@ $result_tree_text{'menu_node_unterminated'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:Example}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{Examples-of-Login-Verification-Functions}

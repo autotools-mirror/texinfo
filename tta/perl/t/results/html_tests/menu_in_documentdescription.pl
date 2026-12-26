@@ -46,7 +46,7 @@ $result_tree_text{'menu_in_documentdescription'} = '*document_root C3
       {normal_text:f}
       {normal_text:)}
       {normal_text:b}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}

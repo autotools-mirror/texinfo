@@ -41,13 +41,13 @@ $result_tree_text{'direntry_dircategory_after_first_node'} = '*document_root C3
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:in text}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
      {normal_text:in_text}
      {normal_text:)}
-    {menu_entry_separator:. }
+    {normal_text:. }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:in text\\n}

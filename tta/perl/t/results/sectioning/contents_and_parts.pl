@@ -38,7 +38,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{chapter-1-node}
      {normal_text:chapter 1 node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{chapter-2-node}
      {normal_text:chapter 2 node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{chapter-3-node}
      {normal_text:chapter 3 node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

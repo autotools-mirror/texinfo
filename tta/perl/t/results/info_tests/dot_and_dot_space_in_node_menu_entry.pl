@@ -28,7 +28,7 @@ $result_tree_text{'dot_and_dot_space_in_node_menu_entry'} = '*document_root C3
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:name}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C4
     |node_content:A{0|3}
     |normalized_target:{aa_002ebb_002e-c}

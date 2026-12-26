@@ -274,7 +274,6 @@ foreach my $text_type (
 my %ignored_types;
 foreach my $type (
             'menu_entry_leading_text',
-            'menu_entry_separator',
             'after_end',
             'before_beginning',
             #'arguments_line',

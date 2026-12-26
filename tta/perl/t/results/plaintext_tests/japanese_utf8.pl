@@ -103,7 +103,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{Preface}
      {normal_text:Preface}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{Introduction}
      {normal_text:Introduction}
-    {menu_entry_separator:::                   }
+    {normal_text:::                   }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:LilyPond とは何なのか、なぜ LilyPond を使うのか、どうやって LilyPond を使うのか\\n}

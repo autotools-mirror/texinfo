@@ -33,7 +33,7 @@ $result_tree_text{'reference_to_external_manual'} = '*document_root C2
      {normal_text:(}
      {normal_text:info}
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -127,7 +127,7 @@ $result_converted{'xml'}->{'reference_to_external_manual'} = '<preamblebeforebeg
 </preamblebeforebeginning><node identifier="first"><nodename> first</nodename></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(info)</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>(info)</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 ';
 

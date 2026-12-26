@@ -68,7 +68,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{node-in-menu-before-top}
      {normal_text:node in menu before top}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -181,7 +181,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{chap-first}
      {normal_text:chap first}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -253,7 +253,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{second}
      {normal_text:second}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -289,7 +289,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{a-node}
      {normal_text:a node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -299,7 +299,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{another}
      {normal_text:another}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

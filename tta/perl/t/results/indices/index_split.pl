@@ -76,7 +76,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{Top}
      {normal_text:Top}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:back to the current top node\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{first}
      {normal_text:first}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{second-chapter}
      {normal_text:second chapter}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -213,7 +213,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{section-1}
      {normal_text:section 1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -223,7 +223,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{section-2}
      {normal_text:section 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -233,7 +233,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{section-3}
      {normal_text:section 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -243,7 +243,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{node-in-section-3}
      {normal_text:node in section 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -253,7 +253,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{node-2-in-section-3}
      {normal_text:node 2 in section 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -263,7 +263,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{node-3-in-section-3}
      {normal_text:node 3 in section 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -311,7 +311,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{subsection-1}
      {normal_text:subsection 1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -321,7 +321,7 @@ $result_tree_text{'index_split'} = '*document_root C21
     |node_content:A{0|0}
     |normalized_target:{subsection-2}
      {normal_text:subsection 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

@@ -39,7 +39,7 @@ $result_tree_text{'menu'} = '*document_root C3
      {normal_text:(}
      {normal_text:ggg}
      {normal_text:)}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C3
      *preformatted C1
       {normal_text:description\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'menu'} = '*document_root C3
      {normal_text:(}
      {normal_text:manual}
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -147,7 +147,7 @@ $result_tree_text{'menu'} = '*document_root C3
      {normal_text:(}
      {normal_text:after_comment}
      {normal_text:)}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C2
       {normal_text:description\\n}
@@ -159,7 +159,7 @@ $result_tree_text{'menu'} = '*document_root C3
      {normal_text:(}
      {normal_text:after_description}
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -178,7 +178,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:(}
       {normal_text:detailggg}
       {normal_text:)}
-     {menu_entry_separator::: }
+     {normal_text::: }
      *menu_entry_description C3
       *preformatted C1
        {normal_text:detaildescription\\n}
@@ -270,7 +270,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:(}
       {normal_text:detailmanual}
       {normal_text:)}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}
@@ -286,7 +286,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:(}
       {normal_text:detailafter_comment}
       {normal_text:)}
-     {menu_entry_separator::: }
+     {normal_text::: }
      *menu_entry_description C1
       *preformatted C2
        {normal_text:detaildescription\\n}
@@ -298,7 +298,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:(}
       {normal_text:detailafter_description}
       {normal_text:)}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}

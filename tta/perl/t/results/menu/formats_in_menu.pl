@@ -31,7 +31,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
      {normal_text:(}
      {normal_text:gcc}
      {normal_text:)}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C2
      *preformatted C1
       {normal_text:text\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
      {normal_text:(}
      {normal_text:info}
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C2
      *preformatted C1
       {normal_text:\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
      {normal_text:(}
      {normal_text:manual2}
      {normal_text:)}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C3
       {normal_text:%\\n}
@@ -115,7 +115,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
      {normal_text:(}
      {normal_text:truc}
      {normal_text:)}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C2
       *normal_command@acronym C1 l21
@@ -317,24 +317,24 @@ $result_converted_errors{'html'}->{'formats_in_menu'} = '* W |must specify a tit
 $result_converted{'xml'}->{'formats_in_menu'} = '<node identifier="first"><nodename> first</nodename></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(gcc)</menunode><menuseparator>:: </menuseparator><menudescription><pre xml:space="preserve">text
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>(gcc)</menunode>:: <menudescription><pre xml:space="preserve">text
 </pre><table commandarg="asis" endspaces=" ">
 <tableentry><tableterm><item><itemformat command="asis"> item</itemformat></item>
 </tableterm><tableitem><pre xml:space="preserve">* table line::
 </pre></tableitem></tableentry></table>
 </menudescription></menuentry><menucomment><pre xml:space="preserve">
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>(info)</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>(info)</menunode>::<menudescription><pre xml:space="preserve">
 </pre><verbatim xml:space="preserve" endspaces=" ">
 some @ verb{x atim
 * texinfo:: in @ verbatim
 </verbatim>
-</menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual2)</menunode><menuseparator>:: </menuseparator><menudescription><pre xml:space="preserve">%
+</menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual2)</menunode>:: <menudescription><pre xml:space="preserve">%
 <html endspaces=" ">
 
 &lt;i&gt;&lt;/i&gt;
 </html>
 Log$
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(truc)</menunode><menuseparator>:: </menuseparator><menudescription><pre xml:space="preserve"><acronym><acronymword>description
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(truc)</menunode>:: <menudescription><pre xml:space="preserve"><acronym><acronymword>description
 * acronym::</acronymword></acronym>
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre><example endspaces=" ">

@@ -45,7 +45,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{node-to-avoid-DocBook-or-LaTeX-ignored}
      {normal_text:node to avoid DocBook or LaTeX ignored}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -55,7 +55,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{other-nodes}
      {normal_text:other nodes}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -257,7 +257,7 @@ NodeBack: [U1]
     |node_content:A{0|0}
     |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
      {normal_text:!_"#$%&\'()*+-.}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -267,7 +267,7 @@ NodeBack: [U1]
     |node_content:A{0|0}
     |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
      {normal_text:/;<=>?[\\]^_`|~}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -277,7 +277,7 @@ NodeBack: [U1]
     |node_content:A{0|0}
     |normalized_target:{local-node}
      {normal_text:local node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

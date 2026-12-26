@@ -38,7 +38,7 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{a-node}
      {normal_text:a node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

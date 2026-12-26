@@ -48,7 +48,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{chapter}
      {normal_text:chapter}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumbered}
      {normal_text:unnumbered}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{chapter-2}
      {normal_text:chapter 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{chapter-3}
      {normal_text:chapter 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumbered-4}
      {normal_text:unnumbered 4}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -127,7 +127,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{section-in-chapter}
      {normal_text:section in chapter}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -183,7 +183,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{section-in-unnumbered}
      {normal_text:section in unnumbered}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -239,7 +239,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumberedsec-2}
      {normal_text:unnumberedsec 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -249,7 +249,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumberedsec-2_002d1}
      {normal_text:unnumberedsec 2-1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -287,7 +287,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub-2}
      {normal_text:unnumbered sub 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -297,7 +297,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{numbered-sub-2}
      {normal_text:numbered sub 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -307,7 +307,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub2-2}
      {normal_text:unnumbered sub2 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -317,7 +317,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{numbered-sub2-2}
      {normal_text:numbered sub2 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -423,7 +423,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{numbered-sub-2_002d1}
      {normal_text:numbered sub 2-1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -480,7 +480,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumberedsec-3}
      {normal_text:unnumberedsec 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -490,7 +490,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{section-3_002d1}
      {normal_text:section 3-1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -500,7 +500,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumberedsec-3_002d2}
      {normal_text:unnumberedsec 3-2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -510,7 +510,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{section-3_002d3}
      {normal_text:section 3-3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -520,7 +520,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumberedsec-3_002d4}
      {normal_text:unnumberedsec 3-4}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -558,7 +558,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub-3}
      {normal_text:unnumbered sub 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -568,7 +568,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{numbered-sub-3}
      {normal_text:numbered sub 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -578,7 +578,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub2-3}
      {normal_text:unnumbered sub2 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -588,7 +588,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{numbered-sub2-3}
      {normal_text:numbered sub2 3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -712,7 +712,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{numbered-sub-3_002d2}
      {normal_text:numbered sub 3-2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -768,7 +768,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{subsection-3_002d3}
      {normal_text:subsection 3-3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -824,7 +824,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{numbered-sub-3_002d4}
      {normal_text:numbered sub 3-4}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -879,7 +879,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumberedsec-4}
      {normal_text:unnumberedsec 4}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -917,7 +917,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub-4}
      {normal_text:unnumbered sub 4}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -927,7 +927,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{numbered-sub-4}
      {normal_text:numbered sub 4}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -937,7 +937,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub2-4}
      {normal_text:unnumbered sub2 4}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -947,7 +947,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
     |node_content:A{0|0}
     |normalized_target:{numbered-sub2-4}
      {normal_text:numbered sub2 4}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -2390,11 +2390,11 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <para>Menu:
 </para>
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter 3</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered 4</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter 2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter 3</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered 4</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>
@@ -2402,7 +2402,7 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <chapter><sectiontitle> chapter</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>section in chapter</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>section in chapter</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="section-in-chapter"><nodename> section in chapter</nodename><nodeup automatic="on"> chapter</nodeup></node>
@@ -2414,7 +2414,7 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <unnumbered><sectiontitle> unnumbered</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>section in unnumbered</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>section in unnumbered</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="section-in-unnumbered"><nodename> section in unnumbered</nodename><nodeup automatic="on"> unnumbered</nodeup></node>
@@ -2426,18 +2426,18 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <chapter><sectiontitle> chapter 2</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 2-1</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 2-1</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="unnumberedsec-2"><nodename> unnumberedsec 2</nodename><nodenext automatic="on"> unnumberedsec 2-1</nodenext><nodeup automatic="on"> chapter 2</nodeup></node>
 <unnumberedsec><sectiontitle> unnumbered section 2</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub2 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub2 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub 2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub2 2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub2 2</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="unnumbered-sub-2"><nodename> unnumbered sub 2</nodename><nodenext automatic="on"> numbered sub 2</nodenext><nodeup automatic="on"> unnumberedsec 2</nodeup></node>
@@ -2461,7 +2461,7 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <unnumberedsec><sectiontitle> unnumberedsec 2-1</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 2-1</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 2-1</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="numbered-sub-2_002d1"><nodename> numbered sub 2-1</nodename><nodeup automatic="on"> unnumberedsec 2-1</nodeup></node>
@@ -2475,21 +2475,21 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <chapter><sectiontitle> chapter 3</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 3</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>section 3-1</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 3-2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>section 3-3</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 3-4</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 3</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>section 3-1</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 3-2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>section 3-3</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 3-4</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="unnumberedsec-3"><nodename> unnumberedsec 3</nodename><nodenext automatic="on"> section 3-1</nodenext><nodeup automatic="on"> chapter 3</nodeup></node>
 <unnumberedsec><sectiontitle> unnumbered section 3</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub 3</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 3</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub2 3</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub2 3</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub 3</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 3</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub2 3</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub2 3</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="unnumbered-sub-3"><nodename> unnumbered sub 3</nodename><nodenext automatic="on"> numbered sub 3</nodenext><nodeup automatic="on"> unnumberedsec 3</nodeup></node>
@@ -2517,7 +2517,7 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <unnumberedsec><sectiontitle> unnumberedsec 3-2</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 3-2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 3-2</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="numbered-sub-3_002d2"><nodename> numbered sub 3-2</nodename><nodeup automatic="on"> unnumberedsec 3-2</nodeup></node>
@@ -2529,7 +2529,7 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <section><sectiontitle> section 3-3</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>subsection 3-3</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>subsection 3-3</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="subsection-3_002d3"><nodename> subsection 3-3</nodename><nodeup automatic="on"> section 3-3</nodeup></node>
@@ -2541,7 +2541,7 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <unnumberedsec><sectiontitle> unnumberedsec 3-4</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 3-4</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 3-4</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="numbered-sub-3_002d4"><nodename> numbered sub 3-4</nodename><nodeup automatic="on"> unnumberedsec 3-4</nodeup></node>
@@ -2554,17 +2554,17 @@ $result_converted{'xml'}->{'section_in_unnumbered_plaintext'} = '<preamblebefore
 <unnumbered><sectiontitle> unnumbered  4</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 4</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec 4</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="unnumberedsec-4"><nodename> unnumberedsec 4</nodename><nodeup automatic="on"> unnumbered 4</nodeup></node>
 <unnumberedsec><sectiontitle> unnumbered section 4</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub 4</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 4</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub2 4</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub2 4</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub 4</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub 4</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sub2 4</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>numbered sub2 4</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="unnumbered-sub-4"><nodename> unnumbered sub 4</nodename><nodenext automatic="on"> numbered sub 4</nodenext><nodeup automatic="on"> unnumberedsec 4</nodeup></node>

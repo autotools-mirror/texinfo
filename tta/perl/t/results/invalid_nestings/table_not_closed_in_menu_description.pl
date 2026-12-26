@@ -22,7 +22,7 @@ $result_tree_text{'table_not_closed_in_menu_description'} = '*document_root C1
      {normal_text:(}
      {normal_text:gcc}
      {normal_text:)}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C2
      *preformatted C1
       {normal_text:text }

@@ -30,7 +30,7 @@ $result_tree_text{'top_node_no_menu_direction'} = '*document_root C3
     |node_content:A{0|0}
     |normalized_target:{chap-node}
      {normal_text:chap node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'top_node_no_menu_direction'} = '*document_root C3
     |node_content:A{0|0}
     |normalized_target:{Top}
      {normal_text:TOP}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:myself\\n}

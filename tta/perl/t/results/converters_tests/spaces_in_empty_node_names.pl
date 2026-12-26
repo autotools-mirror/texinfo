@@ -31,7 +31,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
     |normalized_target:{-}
      *normal_command@ 
      *normal_command@ 
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
        {ignorable_delimiter::}
        {raw:  }
        {ignorable_delimiter::}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{-}
      *normal_command@ 
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -238,9 +238,9 @@ $result_converted{'html_text'}->{'spaces_in_empty_node_names'} = '<h1 class="nod
 $result_converted{'xml'}->{'spaces_in_empty_node_names'} = '<node identifier="Top"><nodename> Top</nodename></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode><spacecmd type="spc"/><spacecmd type="spc"/></menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode><verb delimiter=":">  </verb></menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode><spacecmd type="spc"/></menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode><spacecmd type="spc"/><spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode><verb delimiter=":">  </verb></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode><spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier=""><nodename></nodename></node>

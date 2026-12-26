@@ -59,7 +59,7 @@ $result_tree_text{'top_node_up_explicit'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{Chap}
      {normal_text:Chap}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

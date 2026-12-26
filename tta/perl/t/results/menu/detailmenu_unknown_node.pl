@@ -35,7 +35,7 @@ $result_tree_text{'detailmenu_unknown_node'} = '*document_root C2
      |node_content:A{0|0}
      |normalized_target:{unknown}
       {normal_text:unknown}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}
@@ -138,7 +138,7 @@ $result_converted{'xml'}->{'detailmenu_unknown_node'} = '<node identifier="Top">
 
 <menu endspaces=" ">
 <detailmenu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>unknown</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>unknown</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></detailmenu>
 </menu>
 ';

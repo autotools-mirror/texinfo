@@ -40,7 +40,7 @@ $result_tree_text{'index_table'} = '*document_root C12
     |node_content:A{0|0}
     |normalized_target:{node-with-ftable-and-vtable}
      {normal_text:node with ftable and vtable}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'index_table'} = '*document_root C12
     |node_content:A{0|0}
     |normalized_target:{node-with-printindex}
      {normal_text:node with printindex}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'index_table'} = '*document_root C12
     |node_content:A{0|0}
     |normalized_target:{indices-refs}
      {normal_text:indices refs}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -256,7 +256,7 @@ $result_tree_text{'index_table'} = '*document_root C12
     |node_content:A{0|0}
     |normalized_target:{node}
      {normal_text:node}
-    {menu_entry_separator:::       }
+    {normal_text:::       }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:node \\n}

@@ -59,7 +59,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     |node_content:A{0|0}
     |normalized_target:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c-LINE-TABULATION_007c-_007c}
      {normal_text:CHARACTER TABULATION|\\t| FORM FEED|\\f| LINE TABULATION||}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     |node_content:A{0|0}
     |normalized_target:{CARRIAGE-RETURN_007c-_007c}
      {normal_text:CARRIAGE RETURN|'."\r".'|}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     |node_content:A{0|0}
     |normalized_target:{NEXT-LINE-_0028NEL_0029_007c_0085_007c-NO_002dBREAK-SPACE_007c_00a0_007c-OGHAM-SPACE-MARK_007c_1680_007c}
      {normal_text:NEXT LINE (NEL)|| NO-BREAK SPACE| | OGHAM SPACE MARK| |}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     |node_content:A{0|0}
     |normalized_target:{MONGOLIAN-VOWEL-SEPARATOR_007c_180e_007c-EM-SPACE_007c_2003_007c}
      {normal_text:MONGOLIAN VOWEL SEPARATOR|᠎| EM SPACE| |}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     |node_content:A{0|0}
     |normalized_target:{THREE_002dPER_002dEM-SPACE_007c_2004_007c-FOUR_002dPER_002dEM-SPACE_007c_2005_007c-SIX_002dPER_002dEM-SPACE_007c_2006_007c}
      {normal_text:THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| |}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -109,7 +109,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     |node_content:A{0|0}
     |normalized_target:{FIGURE-SPACE_007c_2007_007c-PUNCTUATION-SPACE_007c_2008_007c-THIN-SPACE_007c_2009_007c}
      {normal_text:FIGURE SPACE| | PUNCTUATION SPACE| | THIN SPACE| |}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -119,7 +119,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     |node_content:A{0|0}
     |normalized_target:{HAIR-SPACE_007c_200a_007c-LINE-SEPARATOR_007c_2028_007c-PARAGRAPH-SEPARATOR_007c_2029_007c}
      {normal_text:HAIR SPACE| | LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -129,7 +129,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     |node_content:A{0|0}
     |normalized_target:{NARROW-NO_002dBREAK-SPACE_007c_202f_007c-MEDIUM-MATHEMATICAL-SPACE_007c_205f_007c-IDEOGRAPHIC-SPACE_007c_3000_007c}
      {normal_text:NARROW NO-BREAK SPACE| | MEDIUM MATHEMATICAL SPACE| | IDEOGRAPHIC SPACE|　|}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

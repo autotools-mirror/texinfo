@@ -38,7 +38,7 @@ $result_tree_text{'semi_auto'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{Chap1}
      {normal_text:Chap1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'semi_auto'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{Section-non-auto}
      {normal_text:Section non auto}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'semi_auto'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{Sec-in-chapter}
      {normal_text:Sec in chapter}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

@@ -31,7 +31,7 @@ $result_tree_text{'node_nested_parentheses'} = '*document_root C2
      {normal_text:(}
      {normal_text:(some) file}
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'node_nested_parentheses'} = '*document_root C2
      {normal_text:other (file)}
      {normal_text:)}
      {normal_text:node name}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'node_nested_parentheses'} = '*document_root C2
      {normal_text:)}
      {normal_text: }
      {normal_text:close)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'node_nested_parentheses'} = '*document_root C2
       *brace_container C1
        {normal_text:)))}
      {normal_text: error}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

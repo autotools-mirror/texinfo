@@ -180,7 +180,7 @@ $result_tree_text{'test_index'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{name}
      {normal_text:name}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -190,7 +190,7 @@ $result_tree_text{'test_index'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
      {normal_text:name1 looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

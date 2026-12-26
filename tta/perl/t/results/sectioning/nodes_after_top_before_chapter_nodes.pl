@@ -37,7 +37,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{second-node}
      {normal_text:second node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -47,7 +47,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{third-node}
      {normal_text:third node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -286,8 +286,8 @@ $result_converted_errors{'html'}->{'nodes_after_top_before_chapter_nodes'} = '* 
 $result_converted{'xml'}->{'nodes_after_top_before_chapter_nodes'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"> second node</nodenext></node>
 <para>Top node
 </para><menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>second node</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>third node</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>second node</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>third node</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="second-node"><nodename> second node</nodename><nodenext> third node</nodenext><nodeprev>Top</nodeprev><nodeup>Top</nodeup></node>

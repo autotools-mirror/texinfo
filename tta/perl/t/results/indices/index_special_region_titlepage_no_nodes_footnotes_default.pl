@@ -255,7 +255,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
     |node_content:A{0|0}
     |normalized_target:{Copying-and-indices}
      {normal_text:Copying and indices}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

@@ -36,7 +36,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{chap-first}
      {normal_text:chap first}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -175,7 +175,7 @@ $result_converted_errors{'html'}->{'node_up_external_node'} = '* W |must specify
 $result_converted{'xml'}->{'node_up_external_node'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"> chap first</nodenext></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap first</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap first</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="chap-first"><nodename> chap first</nodename><nodenext> (manual1)</nodenext><nodeprev> (manual2)</nodeprev><nodeup> (manual3)</nodeup></node>

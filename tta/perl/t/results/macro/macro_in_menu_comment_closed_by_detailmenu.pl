@@ -45,7 +45,7 @@ $result_tree_text{'macro_in_menu_comment_closed_by_detailmenu'} = '*document_roo
      |node_content:A{0|0}
      |normalized_target:{second}
       {normal_text:second}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}

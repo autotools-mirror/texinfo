@@ -6120,7 +6120,7 @@ sub _convert_menu_entry_type($$$) {
       $name_entry = $arg;
     } elsif ($arg->{'type'} eq 'menu_entry_description') {
       $menu_description = $arg;
-    } elsif ($arg->{'type'} eq 'menu_entry_separator') {
+    } elsif ($arg->{'type'} eq 'normal_text') {
       push @menu_entry_separators, $arg;
     } elsif ($arg->{'type'} eq 'menu_entry_node') {
       $menu_entry_node = $arg;

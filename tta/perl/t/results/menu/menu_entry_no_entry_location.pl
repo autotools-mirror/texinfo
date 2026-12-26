@@ -22,7 +22,7 @@ $result_tree_text{'menu_entry_no_entry_location'} = '*document_root C1
      {normal_text:(}
      {normal_text:manual}
      {normal_text:)}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C2
       {normal_text:begin description\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'menu_entry_no_entry_location'} = '*document_root C1
      {normal_text:(}
      {normal_text:manual}
      {normal_text:)}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C4
       {normal_text:an entry\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'menu_entry_no_entry_location'} = '*document_root C1
      {normal_text:(}
      {normal_text:last manual}
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -153,13 +153,13 @@ $result_converted_errors{'html'}->{'menu_entry_no_entry_location'} = '* W |must 
 
 
 $result_converted{'xml'}->{'menu_entry_no_entry_location'} = '<menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode><menuseparator>:: </menuseparator><menudescription><pre xml:space="preserve">begin description
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode>:: <menudescription><pre xml:space="preserve">begin description
 * not an entry ?
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode><menuseparator>:: </menuseparator><menudescription><pre xml:space="preserve">an entry
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode>:: <menudescription><pre xml:space="preserve">an entry
   in description
 * and here ?
 with text.
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(last manual)</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(last manual)</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 ';
 

@@ -52,7 +52,7 @@ $result_tree_text{'menu_in_deffn'} = '*document_root C2
        {normal_text:(}
        {normal_text:mynode}
        {normal_text:)}
-      {menu_entry_separator:::}
+      {normal_text:::}
       *menu_entry_description C1
        *preformatted C1
         {normal_text:\\n}

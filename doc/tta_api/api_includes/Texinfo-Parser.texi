@@ -592,12 +592,6 @@ the @@-command, including the leading space and the newline.  In the
 
 Contains the star and following spaces at the beginning of a menu entry.
 
-@item menu_entry_separator
-@anchor{Texinfo@asis{::}Parser menu_entry_separator}
-
-Contains the text between a menu entry node and a menu entry name, and text
-between a menu entry node or a menu entry name and a menu entry description, 
-
 @item normal_text
 @anchor{Texinfo@asis{::}Parser normal_text}
 
@@ -952,7 +946,7 @@ The different elements of the menu entry are in the @emph{menu_entry} @code{cont
 
 @emph{menu_entry_leading_text} text element contains the star and following spaces.
 @emph{menu_entry_name} contains the menu entry name (if present), @emph{menu_entry_node}
-corresponds to the node in the menu entry, @emph{menu_entry_separator} holds
+corresponds to the node in the menu entry, @emph{normal_text} holds
 the text after the node and before the description, in most cases
 @code{::   }.  Lastly, @emph{menu_entry_description} contains the menu entry description.
 

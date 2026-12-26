@@ -40,21 +40,21 @@ $result_tree_text{'in_menu_only_special_spaces_node'} = '*document_root C16
     |node_content:A{0|0}
     |normalized_target:{_2002_2003_2002}
      {normal_text:   }
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l7
     {menu_entry_leading_text:* \\t\\f}
     *menu_entry_node
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l8
     {menu_entry_leading_text:* '."\r".'}
     *menu_entry_node
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'in_menu_only_special_spaces_node'} = '*document_root C16
     |node_content:A{0|0}
     |normalized_target:{_0085_00a0_1680}
      {normal_text:  }
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'in_menu_only_special_spaces_node'} = '*document_root C16
     |node_content:A{0|0}
     |normalized_target:{_180e_2003}
      {normal_text:᠎ }
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'in_menu_only_special_spaces_node'} = '*document_root C16
     |node_content:A{0|0}
     |normalized_target:{_2004_2005_2006_2007_2008_2009_200a_202f_205f_3000}
      {normal_text:         　}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C2
       {normal_text:\\n}
@@ -617,12 +617,12 @@ $result_converted{'xml'}->{'in_menu_only_special_spaces_node'} = '<preamblebefor
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>   </menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* 	&formfeed;&verticaltab;</menuleadingtext><menunode></menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* '."\r".'</menuleadingtext><menunode></menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>  </menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>᠎ </menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>         　</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>   </menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* 	&formfeed;&verticaltab;</menuleadingtext><menunode></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* '."\r".'</menuleadingtext><menunode></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>  </menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>᠎ </menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>         　</menunode>::<menudescription><pre xml:space="preserve">
 <!-- c *   :: -->
 </pre></menudescription></menuentry></menu>
 

@@ -45,7 +45,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{guide1}
      {normal_text:guide1}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:the easy way\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{guide2}
      {normal_text:guide2}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:the perillous way\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{topic1}
      {normal_text:topic1}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:topic1 description\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{topic2}
      {normal_text:topic2}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:topic2 description\\n}
@@ -117,7 +117,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{topic5}
      {normal_text:topic5}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:topic5 description\\n}
@@ -166,7 +166,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{guide1}
      {normal_text:guide1}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:guide 1\\n}
@@ -220,7 +220,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{guide1}
      {normal_text:guide1}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:guide 1\\n}
@@ -308,7 +308,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{guide2}
      {normal_text:guide2}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:guide 2\\n}
@@ -359,7 +359,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{guide1}
      {normal_text:guide1}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:guide 1\\n}
@@ -369,7 +369,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{guide2}
      {normal_text:guide2}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:guide 2\\n}
@@ -411,7 +411,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{topic5}
      {normal_text:topic5}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:topic5 description\\n}
@@ -421,7 +421,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{topic4}
      {normal_text:topic4}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:topic4 description\\n}

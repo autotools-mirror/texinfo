@@ -32,7 +32,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{Chap-first-here}
      {normal_text:Chap    first here}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -40,12 +40,12 @@ $result_tree_text{'space_in_node'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:Test    title   }
-    {menu_entry_separator::}
+    {normal_text::}
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Test-title}
      {normal_text:Test   title}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
     |normalized_target:{Last-with-spaces}
      {normal_text:Last with spaces}
      {space_at_end_menu_node:    }
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -249,9 +249,9 @@ $result_converted{'xml'}->{'space_in_node'} = '<preamblebeforebeginning>
 </preamblebeforebeginning><node identifier="Top"><nodename> Top</nodename><nodenext automatic="on">  Chap first  here</nodenext></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>Chap    first here</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>Test    title   </menutitle><menuseparator>:</menuseparator><menunode>Test   title</menunode><menuseparator>.</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>*   </menuleadingtext><menunode>Last with spaces    </menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>Chap    first here</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>Test    title   </menutitle>:<menunode>Test   title</menunode>.<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>*   </menuleadingtext><menunode>Last with spaces    </menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="Chap-first-here"><nodename>  Chap first  here</nodename><nodenext automatic="on"> Test               title</nodenext><nodeprev automatic="on"> Top</nodeprev><nodeup automatic="on"> Top</nodeup></node>

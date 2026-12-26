@@ -1,3 +1,17 @@
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/parsetexi/menus.c (handle_menu_entry_separators),
+	tta/perl/Texinfo/ParserNonXS.pm (_handle_menu_entry_separators): check
+	that the current element is a menu entry to consider that we are after
+	a menu separator.
+
+	* tta/C/main/element_types.txt, tta/C/parsetexi/menus.c
+	(handle_menu_entry_separators, end_line_menu_entry),
+	tta/C/structuring_transfo/structuring.c (new_node_menu_entry),
+	tta/perl/Texinfo/ParserNonXS.pm (_handle_menu_entry_separators),
+	tta/perl/Texinfo/Structuring.pm (new_node_menu_entry): replace
+	menu_entry_separator type by normal_text, remove menu_entry_separator.
+
 2026-12-26  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* doc/texinfo.texi (HTML Splitting): Update to account for the

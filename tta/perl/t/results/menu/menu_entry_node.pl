@@ -25,7 +25,7 @@ $result_tree_text{'menu_entry_node'} = '*document_root C1
      {normal_text:f}
      {normal_text:)}
      {normal_text:a1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'menu_entry_node'} = '*document_root C1
      {normal_text:f}
      {normal_text:)}
      {normal_text:a2}
-    {menu_entry_separator:::  }
+    {normal_text:::  }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'menu_entry_node'} = '*document_root C1
      {normal_text:f}
      {normal_text:)}
      {normal_text:a3}
-    {menu_entry_separator:::         }
+    {normal_text:::         }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:d\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'menu_entry_node'} = '*document_root C1
      *normal_command@@
      {normal_text:a}
      *normal_command@:
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -163,10 +163,10 @@ $result_converted_errors{'html'}->{'menu_entry_node'} = '* W |must specify a tit
 
 
 $result_converted{'xml'}->{'menu_entry_node'} = '<menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a1</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a2</menunode><menuseparator>::  </menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a3</menunode><menuseparator>::         </menuseparator><menudescription><pre xml:space="preserve">d
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)&arobase;a&noeos;</menunode><menuseparator>:: </menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a1</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a2</menunode>::  <menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a3</menunode>::         <menudescription><pre xml:space="preserve">d
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)&arobase;a&noeos;</menunode>:: <menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 ';
 

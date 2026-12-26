@@ -105,7 +105,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >macro_expansion<end;1><p:1>
      {normal_text:a_man}
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -122,7 +122,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<end;2><p:5>
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -142,7 +142,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >macro_expansion<end;3><p:5>
      {normal_text:)}
      {normal_text:the node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -163,7 +163,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
        >*brace_arg
      >macro_expansion<end;5><p:9>
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -184,7 +184,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >macro_expansion<end;6><p:1>
      {normal_text: }
      {normal_text:distant}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -211,7 +211,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      {normal_text:)}
      >SOURCEMARKS
      >macro_expansion<end;8><p:1>
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -232,7 +232,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<end;9><p:3>
      {normal_text:thenode}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -253,7 +253,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      {normal_text:mynodeand after}
      >SOURCEMARKS
      >macro_expansion<end;10><p:6>
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

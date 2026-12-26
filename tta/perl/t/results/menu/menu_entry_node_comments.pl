@@ -25,7 +25,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
      {normal_text:f}
      {normal_text:)}
      {normal_text:a1c}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       *normal_command@c C1
@@ -43,7 +43,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
      {normal_text:f}
      {normal_text:)}
      {normal_text:a2c}
-    {menu_entry_separator:::  }
+    {normal_text:::  }
     *menu_entry_description C1
      *preformatted C1
       *normal_command@c C1
@@ -61,7 +61,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
      {normal_text:f}
      {normal_text:)}
      {normal_text:a3c}
-    {menu_entry_separator:::         }
+    {normal_text:::         }
     *menu_entry_description C1
      *preformatted C2
       {normal_text:d}
@@ -82,7 +82,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
      {normal_text: }
      {normal_text:a4}
      {space_at_end_menu_node: }
-    {menu_entry_separator:::   }
+    {normal_text:::   }
     *menu_entry_description C1
      *preformatted C1
       *normal_command@c C1
@@ -176,10 +176,10 @@ $result_converted_errors{'html'}->{'menu_entry_node_comments'} = '* W |must spec
 
 
 $result_converted{'xml'}->{'menu_entry_node_comments'} = '<menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a1c</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve"><!-- c c -->
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a2c</menunode><menuseparator>::  </menuseparator><menudescription><pre xml:space="preserve"><!-- c c -->
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a3c</menunode><menuseparator>::         </menuseparator><menudescription><pre xml:space="preserve">d<!-- c c -->
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f) a4 </menunode><menuseparator>::   </menuseparator><menudescription><pre xml:space="preserve"><!-- c c -->
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a1c</menunode>::<menudescription><pre xml:space="preserve"><!-- c c -->
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a2c</menunode>::  <menudescription><pre xml:space="preserve"><!-- c c -->
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)a3c</menunode>::         <menudescription><pre xml:space="preserve">d<!-- c c -->
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f) a4 </menunode>::   <menudescription><pre xml:space="preserve"><!-- c c -->
 </pre></menudescription></menuentry></menu>
 ';
 

@@ -578,11 +578,6 @@ I<arguments_line> container @-command.
 
 Contains the star and following spaces at the beginning of a menu entry.
 
-=item menu_entry_separator
-
-Contains the text between a menu entry node and a menu entry name, and text
-between a menu entry node or a menu entry name and a menu entry description, 
-
 =item normal_text
 
 The default type for text elements.  Used when a more specific type is not
@@ -879,7 +874,7 @@ The different elements of the menu entry are in the I<menu_entry> C<contents>.
 
 I<menu_entry_leading_text> text element contains the star and following spaces.
 I<menu_entry_name> contains the menu entry name (if present), I<menu_entry_node>
-corresponds to the node in the menu entry, I<menu_entry_separator> holds
+corresponds to the node in the menu entry, I<normal_text> holds
 the text after the node and before the description, in most cases
 C<::   >.  Lastly, I<menu_entry_description> contains the menu entry description.
 

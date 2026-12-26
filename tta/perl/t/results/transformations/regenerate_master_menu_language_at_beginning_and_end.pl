@@ -61,7 +61,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
     |node_content:A{0|0}
     |normalized_target:{chap}
      {normal_text:chap}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
      |node_content:A{0|0}
      |normalized_target:{sec}
       {normal_text:sec}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
     |node_content:A{0|0}
     |normalized_target:{sec}
      {normal_text:sec}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

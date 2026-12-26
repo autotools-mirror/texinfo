@@ -41,7 +41,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
      *normal_command@\' C1 node_footnote.texi:l8
       *following_arg C1
        {normal_text:a}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
      *normal_command@^ C1 node_footnote.texi:l9
       *following_arg C1
        {normal_text:a}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{chapter}
      {normal_text:chapter}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
      *normal_command@` C1 node_footnote.texi:l11
       *following_arg C1
        {normal_text:a}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -172,7 +172,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
      *normal_command@` C1 node_footnote.texi:l28
       *following_arg C1
        {normal_text:a}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

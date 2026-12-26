@@ -40,7 +40,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{section-node}
      {normal_text:section node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -306,7 +306,7 @@ $result_converted{'xml'}->{'chapter_between_nodes'} = '<node identifier="Top"><n
 <para>Top node
 </para>
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>section node</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>section node</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

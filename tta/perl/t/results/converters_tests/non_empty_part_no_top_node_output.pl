@@ -51,7 +51,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
     |node_content:A{0|0}
     |normalized_target:{chapter-node}
      {normal_text:chapter node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
     |node_content:A{0|0}
     |normalized_target:{part-chapter-node}
      {normal_text:part chapter node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

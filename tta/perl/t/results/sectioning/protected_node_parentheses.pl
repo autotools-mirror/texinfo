@@ -43,7 +43,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
       *brace_container C1
        {normal_text:(}
      {normal_text:manual) name}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

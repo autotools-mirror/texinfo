@@ -38,7 +38,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     |node_content:A{0|0}
     |normalized_target:{toto}
      {normal_text:toto}
-    {menu_entry_separator:::   }
+    {normal_text:::   }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     |node_content:A{0|0}
     |normalized_target:{titi}
      {normal_text:titi}
-    {menu_entry_separator:::  }
+    {normal_text:::  }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:desc of titi\\n}
@@ -56,12 +56,12 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:name of other}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{other}
      {normal_text:other}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -72,12 +72,12 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:name of last}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{last}
      {normal_text:last}
-    {menu_entry_separator:. }
+    {normal_text:. }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:desc of last\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     |node_content:A{0|0}
     |normalized_target:{a-somewhat-long-node-without-description-nor-following-space}
      {normal_text:a somewhat long node without description nor following space}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     |node_content:A{0|0}
     |normalized_target:{a-very-long-node-without-description-with-very-little-space-left-for}
      {normal_text:a very long node without description with very little space left for}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     |node_content:A{0|0}
     |normalized_target:{very-very-long-node-extending-past-the-max-columns-and-without-description}
      {normal_text:very very long node extending past the max columns and without description}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -735,14 +735,14 @@ $result_converted{'xml'}->{'nodedescription_descriptions'} = '<node identifier="
 <top><sectiontitle> test of nodedescription used in menu</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>toto</menunode><menuseparator>::   </menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>titi</menunode><menuseparator>::  </menuseparator><menudescription><pre xml:space="preserve">desc of titi
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name of other</menutitle><menuseparator>: </menuseparator><menunode>other</menunode><menuseparator>.</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>toto</menunode>::   <menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>titi</menunode>::  <menudescription><pre xml:space="preserve">desc of titi
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name of other</menutitle>: <menunode>other</menunode>.<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name of last</menutitle><menuseparator>: </menuseparator><menunode>last</menunode><menuseparator>. </menuseparator><menudescription><pre xml:space="preserve">desc of last
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>a somewhat long node without description nor following space</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>a very long node without description with very little space left for</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>very very long node extending past the max columns and without description</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name of last</menutitle>: <menunode>last</menunode>. <menudescription><pre xml:space="preserve">desc of last
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>a somewhat long node without description nor following space</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>a very long node without description with very little space left for</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>very very long node extending past the max columns and without description</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

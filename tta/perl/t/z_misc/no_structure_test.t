@@ -306,7 +306,7 @@ is($texinfoxml_text, '<contents></contents>
 <para><xref label="point"><xrefnodename>point</xrefnodename></xref>.
 </para>
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </appendix>

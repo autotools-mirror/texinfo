@@ -39,7 +39,7 @@ $result_tree_text{'example_in_menu_description'} = '*document_root C3
      {normal_text:(}
      {normal_text:manual}
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C2
      *preformatted C1
       {normal_text:\\n}
@@ -184,7 +184,7 @@ $result_converted{'xml'}->{'example_in_menu_description'} = '<node identifier="f
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode>::<menudescription><pre xml:space="preserve">
 </pre><example endspaces=" ">
 <pre xml:space="preserve">in 
 

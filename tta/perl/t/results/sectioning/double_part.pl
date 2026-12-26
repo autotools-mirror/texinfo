@@ -46,7 +46,7 @@ NodeForward: [U2]
     |node_content:A{0|0}
     |normalized_target:{node-chapter}
      {normal_text:node chapter}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -299,7 +299,7 @@ $result_converted{'xml'}->{'double_part'} = '<node identifier="Top"><nodename> T
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>node chapter</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>node chapter</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

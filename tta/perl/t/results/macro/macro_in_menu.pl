@@ -110,7 +110,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      >macro_expansion<start;2><p:10>
       >*macro_call@twocolon C1
        >*brace_arg
-    {menu_entry_separator::: }
+    {normal_text::: }
     >SOURCEMARKS
     >macro_expansion<end;2><p:2>
     *menu_entry_description C1
@@ -136,7 +136,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     |node_content:A{0|0}
     |normalized_target:{node}
      {normal_text:node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -156,7 +156,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      {normal_text:other node}
      >SOURCEMARKS
      >macro_expansion<end;6>
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -170,7 +170,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      >macro_expansion<start;7><p:16>
       >*macro_call@acolon C1
        >*brace_arg
-    {menu_entry_separator::: }
+    {normal_text::: }
     >SOURCEMARKS
     >macro_expansion<end;7><p:1>
     >macro_expansion<start;8><p:1>
@@ -188,12 +188,12 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:3rd node}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{entry}
      {normal_text:entry}
-    {menu_entry_separator:. }
+    {normal_text:. }
     >SOURCEMARKS
     >macro_expansion<start;10><p:1>
      >*macro_call@aspace C1

@@ -61,7 +61,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
     |node_content:A{0|0}
     |normalized_target:{Location}
      {normal_text:Location}
-    {menu_entry_separator:::          }
+    {normal_text:::          }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:Where to find\\n}

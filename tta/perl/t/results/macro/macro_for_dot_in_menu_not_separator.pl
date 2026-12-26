@@ -32,7 +32,7 @@ $result_tree_text{'macro_for_dot_in_menu_not_separator'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:ref}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{name_002eafter}
@@ -45,7 +45,7 @@ $result_tree_text{'macro_for_dot_in_menu_not_separator'} = '*document_root C1
      >macro_expansion<start;2><p:10>
       >*macro_call@macrodot C1
        >*brace_arg
-    {menu_entry_separator:. }
+    {normal_text:. }
     >SOURCEMARKS
     >macro_expansion<end;2><p:1>
     *menu_entry_description C1

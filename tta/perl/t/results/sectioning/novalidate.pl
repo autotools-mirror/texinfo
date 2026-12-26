@@ -41,7 +41,7 @@ $result_tree_text{'novalidate'} = '*document_root C2
     |node_content:A{0|0}
     |normalized_target:{not-a-node}
      {normal_text:not a node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

@@ -39,7 +39,7 @@ $result_tree_text{'macro_in_empty_menu_comment'} = '*document_root C1
     |node_content:A{0|0}
     |normalized_target:{Copying-Conditions}
      {normal_text:Copying Conditions}
-    {menu_entry_separator:::          }
+    {normal_text:::          }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:Your rights.\\n}

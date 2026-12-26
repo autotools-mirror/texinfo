@@ -159,7 +159,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      |input_encoding_name:{utf-8}
       *brace_arg C1
        {normal_text:node_image}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C2
       *normal_command@image C1 l35
@@ -174,7 +174,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      |input_encoding_name:{utf-8}
       *brace_arg C1
        {normal_text:in_menu_entry_name}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
@@ -186,7 +186,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      |input_encoding_name:{utf-8}
       *brace_arg C1
        {normal_text:extnode}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -493,8 +493,8 @@ T
 </tableitem></tableentry></table>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode><image where="inline"><imagefile>node_image</imagefile></image></menunode><menuseparator>:: </menuseparator><menudescription><pre xml:space="preserve"><image where="inline"><imagefile>image_in_description</imagefile></image>
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle><image where="inline"><imagefile>in_menu_entry_name</imagefile></image></menutitle><menuseparator>: </menuseparator><menunode>(somewhere)<image where="inline"><imagefile>extnode</imagefile></image></menunode><menuseparator>.</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode><image where="inline"><imagefile>node_image</imagefile></image></menunode>:: <menudescription><pre xml:space="preserve"><image where="inline"><imagefile>image_in_description</imagefile></image>
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle><image where="inline"><imagefile>in_menu_entry_name</imagefile></image></menutitle>: <menunode>(somewhere)<image where="inline"><imagefile>extnode</imagefile></image></menunode>.<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 <image where="inline"><imagefile>in_menu_comment</imagefile></image>
 </pre></menucomment></menu>

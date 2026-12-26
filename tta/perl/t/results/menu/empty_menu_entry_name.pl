@@ -27,25 +27,25 @@ $result_tree_text{'empty_menu_entry_name'} = '*document_root C3
    *menu_entry C6 l4
     {menu_entry_leading_text:* }
     *menu_entry_name
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
      {normal_text:vvv}
      {normal_text:)}
-    {menu_entry_separator:. }
+    {normal_text:. }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:fff\\n}
    *menu_entry C6 l5
     {menu_entry_leading_text:* }
     *menu_entry_name
-    {menu_entry_separator::}
+    {normal_text::}
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{aaa}
      {normal_text:aaa}
-    {menu_entry_separator:,}
+    {normal_text:,}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

@@ -42,7 +42,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      {normal_text: f     nl Something? }
      *normal_command@*
      {normal_text: After punct}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     |node_content:A{0|0}
     |normalized_target:{new-n}
      {normal_text:new n}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -186,7 +186,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      {normal_text:ankh }
      *normal_command@*
      {normal_text: p}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -196,14 +196,14 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      {normal_text:what }
      *normal_command@*
      {normal_text: is}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{ankh-p}
      {normal_text:ankh }
      *normal_command@*
      {normal_text: p}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -213,12 +213,12 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      {normal_text:what }
      *normal_command@*
      {normal_text: is}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{ankh-p}
      {normal_text:ankh p}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

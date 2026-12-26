@@ -62,7 +62,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{umlaut}
      {normal_text:umlaut}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -72,7 +72,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{circumflex}
      {normal_text:circumflex}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -128,7 +128,7 @@ NodeBack: [U0]
      *normal_command@" C1 l16
       *following_arg C1
        {normal_text:i}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -142,7 +142,7 @@ NodeBack: [U0]
        *normal_command@dotless C1 l17
         *brace_container C1
          {normal_text:i}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -219,7 +219,7 @@ NodeBack: [U2]
      *normal_command@^ C1 l28
       *following_arg C1
        {normal_text:i}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

@@ -38,13 +38,13 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      {menu_entry_leading_text:* }
      *menu_entry_name C1
       {normal_text:foo}
-     {menu_entry_separator:: }
+     {normal_text:: }
      *menu_entry_node C3
      |manual_content:A{1|1}
       {normal_text:(}
       {normal_text:foo}
       {normal_text:)}
-     {menu_entry_separator:.   }
+     {normal_text:.   }
      *menu_entry_description C1
       *preformatted C3
        {normal_text:``hello---}
@@ -75,7 +75,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      |normalized_target:{aaa}
       {normal_text:aaa}
       {space_at_end_menu_node: }
-     {menu_entry_separator:::               }
+     {normal_text:::               }
      *menu_entry_description C1
       *preformatted C2
        {normal_text:aaaa\\n}
@@ -124,13 +124,13 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:in text}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
      {normal_text:in_text}
      {normal_text:)}
-    {menu_entry_separator:. }
+    {normal_text:. }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:in text\\n}
@@ -151,7 +151,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{chapter}
      {normal_text:chapter}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

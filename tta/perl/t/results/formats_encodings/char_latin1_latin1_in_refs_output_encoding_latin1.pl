@@ -59,7 +59,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
     |node_content:A{0|0}
     |normalized_target:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
      {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
     |node_content:A{0|0}
     |normalized_target:{_00e9}
      {normal_text:é}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
     |node_content:A{0|0}
     |normalized_target:{_00e0-_00e8-_00f9}
      {normal_text:à è ù}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
     |node_content:A{0|0}
     |normalized_target:{_00e2-_00ea-_00ee-_00f4-_00fb-_00c2-_00ca-_00ce-_00d4-_00db}
      {normal_text:â ê î ô û Â Ê Î Ô Û}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
     |node_content:A{0|0}
     |normalized_target:{_00e7}
      {normal_text:ç}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

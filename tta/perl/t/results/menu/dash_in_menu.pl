@@ -21,7 +21,7 @@ $result_tree_text{'dash_in_menu'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:entry---in}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
@@ -30,7 +30,7 @@ $result_tree_text{'dash_in_menu'} = '*document_root C1
      {normal_text:manual}
      {normal_text:)}
      {normal_text:n---ode}
-    {menu_entry_separator:.         }
+    {normal_text:.         }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:description --- in.\\n}
@@ -126,7 +126,7 @@ $result_converted_errors{'html'}->{'dash_in_menu'} = '* W |must specify a title 
 
 $result_converted{'xml'}->{'dash_in_menu'} = '<preamblebeforebeginning>
 </preamblebeforebeginning><menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle>entry&textmdash;in</menutitle><menuseparator>: </menuseparator><menunode>(manual)n---ode</menunode><menuseparator>.         </menuseparator><menudescription><pre xml:space="preserve">description &textmdash; in.
+<menuentry><menuleadingtext>* </menuleadingtext><menutitle>entry&textmdash;in</menutitle>: <menunode>(manual)n---ode</menunode>.         <menudescription><pre xml:space="preserve">description &textmdash; in.
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 comment &textmdash; in.
 </pre></menucomment></menu>

@@ -32,7 +32,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{chap-node}
      {normal_text:chap node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{node-following-second}
      {normal_text:node following second}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{other-node}
      {normal_text:other node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{chap-node}
      {normal_text:chap node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -127,7 +127,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{other-node}
      {normal_text:other node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -162,7 +162,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{node-following-second}
      {normal_text:node following second}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -203,7 +203,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{node-up-node-following-second}
      {normal_text:node up node following second}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

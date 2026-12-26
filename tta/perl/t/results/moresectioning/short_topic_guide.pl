@@ -59,7 +59,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{topic1}
      {normal_text:topic1}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:topic1 description\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{topic3}
      {normal_text:topic3}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:topic3 description\\n}
@@ -115,7 +115,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{guide1}
      {normal_text:guide1}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:guide 1\\n}
@@ -163,7 +163,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{guide1}
      {normal_text:guide1}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:guide 1\\n}
@@ -173,7 +173,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{guide2}
      {normal_text:guide2}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:guide 2\\n}
@@ -217,7 +217,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{guide2}
      {normal_text:guide2}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:guide 2\\n}
@@ -256,7 +256,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{topic3}
      {normal_text:topic3}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:topic3 description\\n}
@@ -266,7 +266,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{topic4}
      {normal_text:topic4}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:topic4 description\\n}

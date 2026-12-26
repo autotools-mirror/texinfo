@@ -32,7 +32,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
      *normal_command@asis C1 l5
       *brace_container C1
        {normal_text:truc:}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{nodename_002e-a}
@@ -44,7 +44,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:machin}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{node_002ccomma}
@@ -52,7 +52,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
      *normal_command@comma C1 l6
       *brace_container
      {normal_text:comma}
-    {menu_entry_separator:, }
+    {normal_text:, }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:def\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
      *normal_command@asis C1 l7
       *brace_container C1
        {normal_text:bidule:}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

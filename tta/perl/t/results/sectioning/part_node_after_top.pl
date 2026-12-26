@@ -47,7 +47,7 @@ NodeBack: [U0]
     |node_content:A{0|0}
     |normalized_target:{chap-part-node-after-top}
      {normal_text:chap part node after top}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -225,7 +225,7 @@ $result_converted{'xml'}->{'part_node_after_top'} = '<node identifier="Top"><nod
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap part node after top</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap part node after top</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

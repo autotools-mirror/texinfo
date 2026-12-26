@@ -38,7 +38,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{Node-_0028with-parentheses_0029}
      {normal_text:Node (with parentheses)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
     |node_content:A{0|0}
     |normalized_target:{Other-node}
      {normal_text:Other node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
      {normal_text:manual}
      {normal_text:)}
      {normal_text:node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

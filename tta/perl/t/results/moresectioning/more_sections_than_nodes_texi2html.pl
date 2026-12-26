@@ -38,7 +38,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
     |node_content:A{0|0}
     |normalized_target:{n-c2}
      {normal_text:n c2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
     |node_content:A{0|0}
     |normalized_target:{n-c3}
      {normal_text:n c3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
     |node_content:A{0|0}
     |normalized_target:{n-c3-s1-s2}
      {normal_text:n c3 s1 s2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -152,7 +152,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
     |node_content:A{0|0}
     |normalized_target:{n-c3-s-2}
      {normal_text:n c3 s 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

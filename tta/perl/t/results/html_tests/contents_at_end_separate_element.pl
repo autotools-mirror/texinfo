@@ -44,7 +44,7 @@ $result_tree_text{'contents_at_end_separate_element'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{chapter}
      {normal_text:chapter}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

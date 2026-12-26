@@ -55,7 +55,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{An-anchor}
      {normal_text:An anchor}
-    {menu_entry_separator:::                }
+    {normal_text:::                }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:menu entry pointing to the anchor.\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{chap}
      {normal_text:chap}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{_0021Named_0021}
      {normal_text:!Named!}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -271,9 +271,9 @@ $result_converted{'xml'}->{'menu_pointing_to_anchor_nodes'} = '<node identifier=
 <namedanchor><anchoridentifier identifier="_0021Named_0021">!Named!</anchoridentifier><anchorname> named title</anchorname></namedanchor>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>An anchor</menunode><menuseparator>::                </menuseparator><menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>!Named!</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>An anchor</menunode>::                <menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>!Named!</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

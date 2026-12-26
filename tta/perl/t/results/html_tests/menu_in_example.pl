@@ -35,7 +35,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
       {normal_text:(}
       {normal_text:entry}
       {normal_text:)}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C2
       *preformatted C1
        {normal_text:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
       {normal_text:)}
       {normal_text: }
       {normal_text:menu}
-     {menu_entry_separator:::      }
+     {normal_text:::      }
      *menu_entry_description C1
       *preformatted C1
        {normal_text:a node in menu\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
      {menu_entry_leading_text:* }
      *menu_entry_name C1
       {normal_text:a menu name}
-     {menu_entry_separator::}
+     {normal_text::}
      *menu_entry_node C5
      |manual_content:A{1|1}
      |node_content:A{4|4}
@@ -97,7 +97,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
       {normal_text:)}
       {normal_text: }
       {normal_text:node}
-     {menu_entry_separator:.}
+     {normal_text:.}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}

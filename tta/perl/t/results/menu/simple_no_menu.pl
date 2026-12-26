@@ -27,12 +27,12 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:menu entry name }
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node}
      {normal_text:node}
-    {menu_entry_separator:.    }
+    {normal_text:.    }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:description\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     |node_content:A{0|0}
     |normalized_target:{node-name}
      {normal_text:node name}
-    {menu_entry_separator:::                }
+    {normal_text:::                }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:description new\\n}
@@ -50,12 +50,12 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:other entry}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node}
      {normal_text:node}
-    {menu_entry_separator:,    }
+    {normal_text:,    }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     |node_content:A{0|0}
     |normalized_target:{last}
      {normal_text:last}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C3
       {normal_text:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     |normalized_target:{last-node-entry}
      {normal_text:last node entry}
      {space_at_end_menu_node: }
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -191,15 +191,15 @@ $result_converted{'xml'}->{'simple_no_menu'} = '<preamblebeforebeginning>
 </para>
 <menu endspaces=" ">
 <menucomment><pre xml:space="preserve">comment
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menutitle>menu entry name </menutitle><menuseparator>: </menuseparator><menunode>node</menunode><menuseparator>.    </menuseparator><menudescription><pre xml:space="preserve">description
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>node name</menunode><menuseparator>::                </menuseparator><menudescription><pre xml:space="preserve">description new
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>other entry</menutitle><menuseparator>: </menuseparator><menunode>node</menunode><menuseparator>,    </menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>last</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menutitle>menu entry name </menutitle>: <menunode>node</menunode>.    <menudescription><pre xml:space="preserve">description
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>node name</menunode>::                <menudescription><pre xml:space="preserve">description new
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>other entry</menutitle>: <menunode>node</menunode>,    <menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>last</menunode>::<menudescription><pre xml:space="preserve">
                  description next line
                  still description
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 new comment
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>last node entry </menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>last node entry </menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <para>After menu.

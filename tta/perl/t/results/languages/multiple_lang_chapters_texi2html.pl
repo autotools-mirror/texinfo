@@ -80,7 +80,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{chapter-ja}
      {normal_text:chapter ja}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{chapter-en}
      {normal_text:chapter en}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -100,7 +100,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{chapter-fr_005fFR}
      {normal_text:chapter fr_FR}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -110,7 +110,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{chapter-de}
      {normal_text:chapter de}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -120,7 +120,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{chapter-pt_005fBR}
      {normal_text:chapter pt_BR}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

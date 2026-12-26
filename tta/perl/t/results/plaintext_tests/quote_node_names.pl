@@ -236,7 +236,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
       *brace_container C1
        {normal_text::}
      {normal_text:blah}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -244,7 +244,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:the topic}
-    {menu_entry_separator::}
+    {normal_text::}
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{blumpty_002efump}
@@ -253,7 +253,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
       *brace_container C1
        {normal_text:.}
      {normal_text:fump}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -263,7 +263,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     |node_content:A{0|0}
     |normalized_target:{normal-node}
      {normal_text:normal node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -275,14 +275,14 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
       *brace_container C1
        {normal_text::}
      {normal_text:label}
-    {menu_entry_separator::}
+    {normal_text::}
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{secret_002cnode}
      *normal_command@asis C1 nodequote.texi:l37
       *brace_container C1
        {normal_text:secret,node}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -290,7 +290,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:(man}
-    {menu_entry_separator::}
+    {normal_text::}
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{u_002eal_0029ext_003a_003a}

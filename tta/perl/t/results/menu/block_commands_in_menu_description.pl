@@ -39,7 +39,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
      {normal_text:(}
      {normal_text:manual}
      {normal_text:)}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C5
      *preformatted C1
       {normal_text:\\n}
@@ -279,7 +279,7 @@ $result_converted{'xml'}->{'block_commands_in_menu_description'} = '<node identi
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode>::<menudescription><pre xml:space="preserve">
 </pre><itemize endspaces=" ">
 <beforefirstitem><pre xml:space="preserve">
 </pre></beforefirstitem><listitem><prepend>&bullet;</prepend><pre xml:space="preserve"> in item

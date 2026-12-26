@@ -37,7 +37,7 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
      *normal_command@comma C1 l4
       *brace_container
      {normal_text: with entries.}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
     |node_content:A{0|0}
     |normalized_target:{Concept-Index}
      {normal_text:Concept Index}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

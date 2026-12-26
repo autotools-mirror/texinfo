@@ -32,7 +32,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
      {normal_text:chap}
      *normal_command@ 
      *normal_command@ 
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
        {ignorable_delimiter::}
        {raw:  }
        {ignorable_delimiter::}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     |normalized_target:{c-}
      {normal_text:c}
      *normal_command@ 
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -251,9 +251,9 @@ $result_converted{'html_text'}->{'spaces_in_node_names'} = '<h1 class="node" id=
 $result_converted{'xml'}->{'spaces_in_node_names'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"> chap<spacecmd type="spc"/><spacecmd type="spc"/></nodenext></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap<spacecmd type="spc"/><spacecmd type="spc"/></menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>b<verb delimiter=":">  </verb></menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>c<spacecmd type="spc"/></menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap<spacecmd type="spc"/><spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>b<verb delimiter=":">  </verb></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>c<spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="chap-"><nodename> chap<spacecmd type="spc"/><spacecmd type="spc"/></nodename><nodenext automatic="on"> b<verb delimiter=":">  </verb></nodenext><nodeprev automatic="on"> Top</nodeprev><nodeup automatic="on"> Top</nodeup></node>

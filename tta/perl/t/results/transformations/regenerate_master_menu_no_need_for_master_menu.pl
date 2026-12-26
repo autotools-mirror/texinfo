@@ -38,7 +38,7 @@ $result_tree_text{'regenerate_master_menu_no_need_for_master_menu'} = '*document
     |node_content:A{0|0}
     |normalized_target:{chap}
      {normal_text:chap}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

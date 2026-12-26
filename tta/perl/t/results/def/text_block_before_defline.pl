@@ -84,7 +84,7 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
        {normal_text:(}
        {normal_text:other_manual}
        {normal_text:)}
-      {menu_entry_separator:::}
+      {normal_text:::}
       *menu_entry_description C1
        *preformatted C1
         {normal_text:\\n}
@@ -450,7 +450,7 @@ $result_converted{'xml'}->{'text_block_before_defline'} = '<node identifier="Top
 </pre></example>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(other_manual)</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>(other_manual)</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </beforefirstdefline><defline><definitionterm> <defcategory>a</defcategory> <defsymbol>b</defsymbol> <defparam>c</defparam> <defparam>d</defparam></definitionterm></defline>

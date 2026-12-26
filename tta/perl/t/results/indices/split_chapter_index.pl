@@ -59,7 +59,7 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
     |node_content:A{0|0}
     |normalized_target:{first}
      {normal_text:first}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -168,7 +168,7 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
     |node_content:A{0|0}
     |normalized_target:{section-1}
      {normal_text:section 1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -207,7 +207,7 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
     |node_content:A{0|0}
     |normalized_target:{subsection-1}
      {normal_text:subsection 1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

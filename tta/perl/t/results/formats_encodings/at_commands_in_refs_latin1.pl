@@ -57,7 +57,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@{
      {normal_text: }
      *normal_command@}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@?
      {normal_text: }
      *normal_command@@
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -106,7 +106,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {normal_text: }
      *normal_command@hashchar C1 l10
       *brace_container
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -129,7 +129,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {normal_text: }
      *normal_command@enddots C1 l11
       *brace_container
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -146,7 +146,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {normal_text: }
      *normal_command@exclamdown C1 l12
       *brace_container
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -163,7 +163,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {normal_text: }
      *normal_command@questiondown C1 l13
       *brace_container
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -181,7 +181,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {normal_text: }
      *normal_command@aa C1 l14
       *brace_container
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -228,7 +228,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {normal_text: }
      *normal_command@th C1 l15
       *brace_container
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -282,7 +282,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@ogonek C1 l16
       *brace_container C1
        {normal_text:e}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -318,7 +318,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@tieaccent C1 l17
       *brace_container C1
        {normal_text:ee}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -342,7 +342,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        *normal_command@\' C1 l18
         *following_arg C1
          {normal_text:C}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -368,7 +368,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {normal_text: }
      *normal_command@quotesinglbase C1 l19
       *brace_container
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -394,7 +394,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      {normal_text: }
      *normal_command@guilsinglright C1 l20
       *brace_container
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -404,7 +404,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|0}
     |normalized_target:{_0060_0060-_0027_0027-_002d_002d_002d-_002d_002d-_0060-_0027}
      {normal_text:`` \'\' --- -- ` \'}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -427,7 +427,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@acronym C1 l22
       *brace_arg C1
        {normal_text:BBB}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -450,7 +450,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@abbr C1 l23
       *brace_arg C1
        {normal_text:DDD}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -473,7 +473,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        {normal_text:no_explain}
        *normal_command@@
        {normal_text:there}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -499,7 +499,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        {normal_text:alt}
       *brace_arg C1
        {normal_text:e--xt}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -513,7 +513,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        {ignorable_delimiter:.}
        {raw: @ {} . }
        {ignorable_delimiter:.}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -565,7 +565,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@i C1 l27
       *brace_container C1
        {normal_text:i}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -604,7 +604,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        *normal_command@key C1 l28
         *brace_container C1
          {normal_text:ESC}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -617,7 +617,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@dmn C1 l29
       *brace_container C1
        {normal_text:in}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -633,7 +633,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@slanted C1 l30
       *brace_container C1
        {normal_text:slanted}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -645,7 +645,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@indicateurl C1 l31
       *brace_container C1
        {normal_text:indicateurl}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -661,7 +661,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *normal_command@sup C1 l32
       *brace_container C1
        {normal_text:rd}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -687,7 +687,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg
       *brace_arg C1
        {normal_text:ls}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

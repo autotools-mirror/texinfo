@@ -38,7 +38,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
     |node_content:A{0|0}
     |normalized_target:{chap}
      {normal_text:chap}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
      |node_content:A{0|0}
      |normalized_target:{sec}
       {normal_text:sec}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}

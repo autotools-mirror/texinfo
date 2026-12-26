@@ -38,7 +38,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     |node_content:A{0|0}
     |normalized_target:{node1}
      {normal_text:node1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     |node_content:A{0|0}
     |normalized_target:{node2}
      {normal_text:node2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -213,7 +213,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     |node_content:A{0|0}
     |normalized_target:{node1}
      {normal_text:node1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -579,8 +579,8 @@ $result_converted{'xml'}->{'commands_in_nodedescriptionblock'} = '<node identifi
 <top><sectiontitle> test commands in nodedescriptionblock</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>node1</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>node2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>node1</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>node2</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <para><ref label="in-nodescription"><xrefnodename>in nodescription</xrefnodename></ref>, <ref label="f1"><xrefnodename>f1</xrefnodename></ref>.
@@ -612,7 +612,7 @@ where the max column could be. <w>in w</w>.
 </para>
 <!-- c node1 again to test two nodescription expansions -->
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>node1</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>node1</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <printindex value="cp" line=" cp"></printindex>

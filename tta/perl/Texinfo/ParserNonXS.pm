@@ -5668,11 +5668,12 @@ sub _handle_menu_entry_separators($$$$$$) {
     substr($$line_ref, 0, 1) = '';
     $current = $current->{'parent'};
     push @{$current->{'contents'}},
-         Texinfo::TreeElement::new({ 'type' => 'menu_entry_separator',
+         Texinfo::TreeElement::new({ 'type' => 'normal_text',
                                      'text' => $menu_separator,});
   # after a separator in menu
-  } elsif (defined($last_element)
-           and $last_element->{'type'} eq 'menu_entry_separator') {
+  } elsif ($current->{'type'} eq 'menu_entry'
+           and defined($last_element)
+           and $last_element->{'type'} eq 'normal_text') {
     my $separator = $last_element->{'text'};
     print STDERR "AFTER menu_entry_separator $separator\n"
        if ($self->{'conf'}->{'DEBUG'});

@@ -35,14 +35,14 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node'} = '*document_root C7
    *menu_entry C4 in_menu_only_special_ascii_spaces_node.texi:l5
     {menu_entry_leading_text:* '."\r".'}
     *menu_entry_node
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 in_menu_only_special_ascii_spaces_node.texi:l6
     {menu_entry_leading_text:* \\t\\f}
     *menu_entry_node
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

@@ -265,7 +265,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     |node_content:A{0|0}
     |normalized_target:{_0104-_0105-_02db-_0118-_0119}
      {normal_text:Ą ą ˛ Ę ę}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

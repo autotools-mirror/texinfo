@@ -1052,7 +1052,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
       >*macro_call@text C1
        >*brace_arg
      >macro_expansion<end;47><p:10>
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

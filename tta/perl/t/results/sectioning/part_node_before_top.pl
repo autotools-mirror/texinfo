@@ -71,7 +71,7 @@ NodeBack: [U0]
     |node_content:A{0|0}
     |normalized_target:{part-node-before-top}
      {normal_text:part node before top}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -232,7 +232,7 @@ $result_converted{'xml'}->{'part_node_before_top'} = '<node identifier="part-nod
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>part node before top</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>part node before top</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 </top>
 ';

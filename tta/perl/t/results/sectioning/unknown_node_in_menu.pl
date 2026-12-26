@@ -30,7 +30,7 @@ $result_tree_text{'unknown_node_in_menu'} = '*document_root C2
     |node_content:A{0|0}
     |normalized_target:{unknown}
      {normal_text:unknown}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

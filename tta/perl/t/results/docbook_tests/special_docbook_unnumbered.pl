@@ -41,7 +41,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{Dedication}
      {normal_text:Dedication}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{preface}
      {normal_text:preface}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{colophon}
      {normal_text:colophon}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
     |node_content:A{0|0}
     |normalized_target:{acknowledgements}
      {normal_text:acknowledgements}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

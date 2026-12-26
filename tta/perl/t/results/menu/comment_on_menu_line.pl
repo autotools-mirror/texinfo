@@ -33,7 +33,7 @@ $result_tree_text{'comment_on_menu_line'} = '*document_root C4
     |node_content:A{0|0}
     |normalized_target:{first}
      {normal_text:first}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -176,7 +176,7 @@ $result_converted_errors{'html'}->{'comment_on_menu_line'} = '* W |must specify 
 $result_converted{'xml'}->{'comment_on_menu_line'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"> first</nodenext></node>
 
 <menu endspaces=" ">  <!-- c -->
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>first</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>first</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <chapter><sectiontitle> first</sectiontitle>

@@ -32,14 +32,14 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
      *normal_command@sc C1 l5
       *brace_container C1
        {normal_text:value}
-    {menu_entry_separator::}
+    {normal_text::}
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node}
      *normal_command@sc C1 l5
       *brace_container C1
        {normal_text:node}
-    {menu_entry_separator:.   }
+    {normal_text:.   }
     *menu_entry_description C1
      *preformatted C2
       *normal_command@sc C1 l5
@@ -115,7 +115,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
       *normal_command@sc C1 l20
        *brace_container C1
         {normal_text:example value}
-     {menu_entry_separator::}
+     {normal_text::}
      *menu_entry_node C4
      |manual_content:A{1|1}
      |node_content:A{3|3}
@@ -126,7 +126,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
       *normal_command@sc C1 l20
        *brace_container C1
         {normal_text:example node}
-     {menu_entry_separator:.   }
+     {normal_text:.   }
      *menu_entry_description C1
       *preformatted C2
        *normal_command@sc C1 l20
@@ -319,7 +319,7 @@ $result_converted{'xml'}->{'sc_in_menu'} = '<preamblebeforebeginning>
 </preamblebeforebeginning><node identifier="first"><nodename> first</nodename></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle><sc>value</sc></menutitle><menuseparator>:</menuseparator><menunode><sc>node</sc></menunode><menuseparator>.   </menuseparator><menudescription><pre xml:space="preserve"><sc>descrip tion</sc>
+<menuentry><menuleadingtext>* </menuleadingtext><menutitle><sc>value</sc></menutitle>:<menunode><sc>node</sc></menunode>.   <menudescription><pre xml:space="preserve"><sc>descrip tion</sc>
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 <sc>menu comment</sc>
 
@@ -334,7 +334,7 @@ $result_converted{'xml'}->{'sc_in_menu'} = '<preamblebeforebeginning>
 
 <example endspaces=" ">
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle><sc>example value</sc></menutitle><menuseparator>:</menuseparator><menunode>(dir)<sc>example node</sc></menunode><menuseparator>.   </menuseparator><menudescription><pre xml:space="preserve"><sc>example descrip tion</sc>
+<menuentry><menuleadingtext>* </menuleadingtext><menutitle><sc>example value</sc></menutitle>:<menunode>(dir)<sc>example node</sc></menunode>.   <menudescription><pre xml:space="preserve"><sc>example descrip tion</sc>
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 <sc>example comment</sc>
 </pre></menucomment></menu>

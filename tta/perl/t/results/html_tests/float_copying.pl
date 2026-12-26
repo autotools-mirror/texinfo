@@ -179,7 +179,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{Copying-and-floats}
      {normal_text:Copying and floats}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

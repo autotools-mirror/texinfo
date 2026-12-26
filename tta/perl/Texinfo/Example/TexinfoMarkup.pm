@@ -242,7 +242,6 @@ my %type_elements = (
   'menu_entry' => 'menuentry',
   'menu_entry_leading_text' => 'menuleadingtext',
   'menu_entry_node' => 'menunode',
-  'menu_entry_separator' => 'menuseparator',
   'menu_comment' => 'menucomment',
   'menu_entry_description' => 'menudescription',
   'menu_entry_name' => 'menutitle',

@@ -38,7 +38,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{chapter}
      {normal_text:chapter}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{chapter-2}
      {normal_text:chapter 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
      |node_content:A{0|0}
      |normalized_target:{section}
       {normal_text:section}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
      |node_content:A{0|0}
      |normalized_target:{section-chap-2}
       {normal_text:section chap 2}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}
@@ -104,7 +104,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
      |node_content:A{0|0}
      |normalized_target:{unnumberedsec}
       {normal_text:unnumberedsec}
-     {menu_entry_separator:::}
+     {normal_text:::}
      *menu_entry_description C1
       *preformatted C1
        {normal_text:\\n}
@@ -149,7 +149,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{section}
      {normal_text:section}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -206,7 +206,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{section-chap-2}
      {normal_text:section chap 2}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -216,7 +216,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{unnumberedsec}
      {normal_text:unnumberedsec}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -601,18 +601,18 @@ $result_converted{'xml'}->{'detailmenu_on_subnodes'} = '<node identifier="Top"><
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter 2</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre></menucomment><detailmenu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>section</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>section</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></detailmenu>
 <menucomment><pre xml:space="preserve">
 </pre></menucomment><detailmenu endspaces=" ">
 <menucomment><pre xml:space="preserve">Chap 2
 
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>section chap 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>section chap 2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></detailmenu>
 </menu>
 
@@ -621,7 +621,7 @@ $result_converted{'xml'}->{'detailmenu_on_subnodes'} = '<node identifier="Top"><
 <chapter><sectiontitle> chapter</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>section</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>section</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="section"><nodename> section</nodename><nodeup automatic="on"> chapter</nodeup></node>
@@ -633,8 +633,8 @@ $result_converted{'xml'}->{'detailmenu_on_subnodes'} = '<node identifier="Top"><
 <chapter><sectiontitle> chapter 2</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>section chap 2</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>section chap 2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumberedsec</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="section-chap-2"><nodename> section chap 2</nodename><nodenext automatic="on"> unnumberedsec</nodenext><nodeup automatic="on"> chapter 2</nodeup></node>

@@ -46,7 +46,7 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{Ch1}
      {normal_text:Ch1}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

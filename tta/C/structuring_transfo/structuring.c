@@ -3077,8 +3077,8 @@ new_node_menu_entry (const NODE_RELATIONS *node_relations, int use_sections)
 
   if (use_sections)
     {
-      ELEMENT *menu_entry_separator = new_text_element (ET_menu_entry_separator);
-      ELEMENT *menu_entry_after_node = new_text_element (ET_menu_entry_separator);
+      ELEMENT *menu_entry_separator = new_text_element (ET_normal_text);
+      ELEMENT *menu_entry_after_node = new_text_element (ET_normal_text);
       text_append (menu_entry_separator->e.text, ": ");
       text_append (menu_entry_after_node->e.text, ".");
       add_to_element_contents (entry, menu_entry_name);
@@ -3088,7 +3088,7 @@ new_node_menu_entry (const NODE_RELATIONS *node_relations, int use_sections)
     }
   else
     {
-      ELEMENT *menu_entry_separator = new_text_element (ET_menu_entry_separator);
+      ELEMENT *menu_entry_separator = new_text_element (ET_normal_text);
       add_to_element_contents (entry, menu_entry_node);
       text_append (menu_entry_separator->e.text, "::");
       add_to_contents_as_array (entry, menu_entry_separator);

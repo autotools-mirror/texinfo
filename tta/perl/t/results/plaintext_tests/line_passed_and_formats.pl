@@ -436,7 +436,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      {normal_text:manual}
      {normal_text:)}
      {normal_text:node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

@@ -45,7 +45,7 @@ $result_tree_text{'anchor_in_menu_on_sectioning_command_line'} = '*document_root
     |node_content:A{0|0}
     |normalized_target:{ggg}
      {normal_text:ggg}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

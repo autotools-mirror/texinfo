@@ -213,7 +213,7 @@ handle_menu_entry_separators (ELEMENT **current_inout, const char **line_inout)
       line++;
 
       current = current->e.c->parent;
-      e = new_text_element (ET_menu_entry_separator);
+      e = new_text_element (ET_normal_text);
       text_append_n (e->e.text, &menu_separator, 1);
       add_to_contents_as_array (current, e);
 
@@ -221,8 +221,9 @@ handle_menu_entry_separators (ELEMENT **current_inout, const char **line_inout)
          done here below. */
     }
   /* After a separator in a menu */
-  else if (last_element
-           && last_element->type == ET_menu_entry_separator)
+  else if (current->type == ET_menu_entry
+           && last_element
+           && last_element->type == ET_normal_text)
     {
       char *separator;
 
@@ -403,7 +404,7 @@ end_line_menu_entry (ELEMENT *current)
         {
           ELEMENT *arg = menu_entry->e.c->contents.list[i];
           if (arg->type == ET_menu_entry_leading_text
-              || arg->type == ET_menu_entry_separator)
+              || arg->type == ET_normal_text)
             current = merge_text (current, arg->e.text->text,
                                   arg->e.text->end, arg);
           else

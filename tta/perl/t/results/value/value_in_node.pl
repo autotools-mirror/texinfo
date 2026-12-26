@@ -72,7 +72,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
         >{normal_text:node1}
      >value_expansion<end;1><p:6>
      {space_at_end_menu_node:  }
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -144,7 +144,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
        >*brace_container C1
         >{normal_text:sec1}
      >value_expansion<end;3><p:11>
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

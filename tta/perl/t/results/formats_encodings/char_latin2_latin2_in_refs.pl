@@ -72,7 +72,7 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{_0104-_0105-_0118-_0119}
      {normal_text:Ą ą Ę ę}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

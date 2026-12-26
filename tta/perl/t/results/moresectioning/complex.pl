@@ -52,7 +52,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{First-node}
      {normal_text:First node}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -62,7 +62,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{between-node}
      {normal_text:between node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -72,7 +72,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{Second-node}
      {normal_text:Second node}
-    {menu_entry_separator:::   }
+    {normal_text:::   }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:node 2\\n}
@@ -82,7 +82,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{Third-node-unnumbered}
      {normal_text:Third node unnumbered}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:unnumbered in Top menu\\n}
@@ -92,7 +92,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{continuity}
      {normal_text:continuity}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -102,7 +102,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{Last-node-no-description}
      {normal_text:Last node no description}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -166,7 +166,7 @@ NodeBack: [U0]
     |node_content:A{0|0}
     |normalized_target:{unnumbered}
      {normal_text:unnumbered}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:un\\n}
@@ -176,7 +176,7 @@ NodeBack: [U0]
     |node_content:A{0|0}
     |normalized_target:{unnumbered2}
      {normal_text:unnumbered2}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:un2\\n}
@@ -186,7 +186,7 @@ NodeBack: [U0]
     |node_content:A{0|0}
     |normalized_target:{numbered}
      {normal_text:numbered}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:nu\\n}
@@ -241,7 +241,7 @@ NodeBack: [U1]
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub}
      {normal_text:unnumbered sub}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:un\\n}
@@ -251,7 +251,7 @@ NodeBack: [U1]
     |node_content:A{0|0}
     |normalized_target:{numbered-sub}
      {normal_text:numbered sub}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:nu\\n}
@@ -261,7 +261,7 @@ NodeBack: [U1]
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub2}
      {normal_text:unnumbered sub2}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:un2\\n}
@@ -271,7 +271,7 @@ NodeBack: [U1]
     |node_content:A{0|0}
     |normalized_target:{numbered-sub2}
      {normal_text:numbered sub2}
-    {menu_entry_separator::: }
+    {normal_text::: }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:nu2\\n}
@@ -453,7 +453,7 @@ NodeBack: [U6]
     |node_content:A{0|0}
     |normalized_target:{numbered-sub3}
      {normal_text:numbered sub3}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

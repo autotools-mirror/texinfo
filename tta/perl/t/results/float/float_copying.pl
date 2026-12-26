@@ -143,7 +143,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{Copying-and-floats}
      {normal_text:Copying and floats}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -728,7 +728,7 @@ the author abandon his copyright.
 <insertcopying></insertcopying>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>Copying and floats</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>Copying and floats</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

@@ -36,7 +36,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      *normal_command@asis C1 l4
       *brace_container C1
        {normal_text:a:}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      *normal_command@asis C1 l5
       *brace_container C1
        {normal_text:name:}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
@@ -55,7 +55,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      {normal_text:f}
      {normal_text:)}
      {normal_text:node}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:name}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
@@ -74,7 +74,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      *normal_command@asis C1 l6
       *brace_container C1
        {normal_text:node. }
-    {menu_entry_separator:. }
+    {normal_text:. }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:d\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:name}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
@@ -93,7 +93,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      *normal_command@asis C1 l7
       *brace_container C1
        {normal_text:node,n}
-    {menu_entry_separator:. }
+    {normal_text:. }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:d2\\n}
@@ -101,7 +101,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:name}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
@@ -112,7 +112,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      *normal_command@asis C1 l8
       *brace_container C1
        {normal_text:node\\tn}
-    {menu_entry_separator:. }
+    {normal_text:. }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:d3\\n}
@@ -230,11 +230,11 @@ $result_converted_errors{'html'}->{'invalid_info_menu_entry'} = '* W |must speci
 $result_converted{'xml'}->{'invalid_info_menu_entry'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"></nodenext></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)<asis>a:</asis></menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle><asis>name:</asis></menutitle><menuseparator>: </menuseparator><menunode>(f)node</menunode><menuseparator>.</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name</menutitle><menuseparator>: </menuseparator><menunode>(f)<asis>node. </asis></menunode><menuseparator>. </menuseparator><menudescription><pre xml:space="preserve">d
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name</menutitle><menuseparator>: </menuseparator><menunode>(f)<asis>node,n</asis></menunode><menuseparator>. </menuseparator><menudescription><pre xml:space="preserve">d2
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name</menutitle><menuseparator>: </menuseparator><menunode>(f)<asis>node	n</asis></menunode><menuseparator>. </menuseparator><menudescription><pre xml:space="preserve">d3
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)<asis>a:</asis></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle><asis>name:</asis></menutitle>: <menunode>(f)node</menunode>.<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name</menutitle>: <menunode>(f)<asis>node. </asis></menunode>. <menudescription><pre xml:space="preserve">d
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name</menutitle>: <menunode>(f)<asis>node,n</asis></menunode>. <menudescription><pre xml:space="preserve">d2
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name</menutitle>: <menunode>(f)<asis>node	n</asis></menunode>. <menudescription><pre xml:space="preserve">d3
 </pre></menudescription></menuentry></menu>
 ';
 

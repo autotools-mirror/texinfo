@@ -105,7 +105,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{glossary}
      {normal_text:glossary}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

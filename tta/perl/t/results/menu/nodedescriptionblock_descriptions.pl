@@ -38,7 +38,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{toto}
      {normal_text:toto}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{titi}
      {normal_text:titi}
-    {menu_entry_separator:::  }
+    {normal_text:::  }
     *menu_entry_description C1
      *preformatted C1
       {normal_text:desc of titi\\n}
@@ -56,12 +56,12 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     {menu_entry_leading_text:* }
     *menu_entry_name C1
      {normal_text:name of other}
-    {menu_entry_separator:: }
+    {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{other}
      {normal_text:other}
-    {menu_entry_separator:.}
+    {normal_text:.}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{a-somewhat-long-node-without-description-nor-following-space}
      {normal_text:a somewhat long node without description nor following space}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     |node_content:A{0|0}
     |normalized_target:{node-double-nodedescriptionblock}
      {normal_text:node double nodedescriptionblock}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -698,12 +698,12 @@ $result_converted{'xml'}->{'nodedescriptionblock_descriptions'} = '<node identif
 <top><sectiontitle> test of nodedescriptionblock used in menu</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>toto</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>titi</menunode><menuseparator>::  </menuseparator><menudescription><pre xml:space="preserve">desc of titi
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name of other</menutitle><menuseparator>: </menuseparator><menunode>other</menunode><menuseparator>.</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>toto</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>titi</menunode>::  <menudescription><pre xml:space="preserve">desc of titi
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name of other</menutitle>: <menunode>other</menunode>.<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>a somewhat long node without description nor following space</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>node double nodedescriptionblock</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>a somewhat long node without description nor following space</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>node double nodedescriptionblock</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

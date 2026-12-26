@@ -21,7 +21,7 @@ $result_tree_text{'example_in_menu_comment'} = '*document_root C1
     |node_content:A{0|0}
     |normalized_target:{entry}
      {normal_text:entry}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -158,7 +158,7 @@ $result_converted_errors{'html'}->{'example_in_menu_comment'} = '* W |must speci
 
 
 $result_converted{'xml'}->{'example_in_menu_comment'} = '<menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>entry</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>entry</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre><example endspaces=" ">
 <pre xml:space="preserve">in 

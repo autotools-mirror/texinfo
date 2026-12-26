@@ -133,7 +133,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
      |node_content:A{0|0}
      |normalized_target:{An-anchor}
       {normal_text:An anchor}
-     {menu_entry_separator:::                }
+     {normal_text:::                }
      *menu_entry_description C1
       *preformatted C1
        {normal_text:menu entry pointing to the anchor.\\n}
@@ -482,7 +482,7 @@ $result_converted{'xml'}->{'things_before_setfilename'} = '<preamblebeforebeginn
 <contents></contents>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>An anchor</menunode><menuseparator>::                </menuseparator><menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>An anchor</menunode>::                <menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
 </pre></menudescription></menuentry></menu>
 
 <cindex index="cp"> <indexterm index="cp" number="1">index entry</indexterm></cindex>

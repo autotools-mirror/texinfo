@@ -39,7 +39,7 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
      *normal_command@strong C1 l4
       *brace_container C1
        {normal_text:node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}

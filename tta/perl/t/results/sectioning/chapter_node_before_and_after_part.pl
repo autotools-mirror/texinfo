@@ -41,7 +41,7 @@ $result_tree_text{'chapter_node_before_and_after_part'} = '*document_root C6
     |node_content:A{0|0}
     |normalized_target:{after}
      {normal_text:after}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -290,7 +290,7 @@ $result_converted{'xml'}->{'chapter_node_before_and_after_part'} = '<preamblebef
 <chapter><sectiontitle> chapter</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>after</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>after</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </chapter>

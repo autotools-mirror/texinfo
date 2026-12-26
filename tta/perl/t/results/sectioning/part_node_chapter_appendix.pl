@@ -46,7 +46,7 @@ NodeForward: [U1]
     |node_content:A{0|0}
     |normalized_target:{chapter-node}
      {normal_text:chapter node}
-    {menu_entry_separator:::}
+    {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -304,7 +304,7 @@ $result_converted{'xml'}->{'part_node_chapter_appendix'} = '<node identifier="To
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter node</menunode><menuseparator>::</menuseparator><menudescription><pre xml:space="preserve">
+<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter node</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>
