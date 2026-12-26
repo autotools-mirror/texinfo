@@ -17882,7 +17882,7 @@ dropped@dots{}).
 
 When splitting output at nodes (which is the default),
 @command{texi2any} writes HTML output into (basically) one output file
-per Texinfo source @code{@@node}.
+per Texinfo source node (@pxref{Nodes}).
 
 Each output file name is the node name with spaces replaced by
 @samp{-}'s and special characters changed to @samp{_} followed by

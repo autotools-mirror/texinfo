@@ -1,5 +1,11 @@
 2026-12-26  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* doc/texinfo.texi (HTML Splitting): Update to account for the
+	possibility that a node is defined other than with the @node
+	command.
+
+2026-12-26  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* doc/texinfo.texi (HTML Output Description):
 	Mention that there may be more than one @printindex within a node.
 	Discuss the need for stripping HTML tags from an index entry.
