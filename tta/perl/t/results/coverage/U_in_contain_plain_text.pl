@@ -70,7 +70,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
    *line_arg C5
     {spaces_before_argument: }
     {normal_text:aa}
-    {spaces_at_end: }
+    {spaces_after_argument: }
     *normal_command@sortas C1 l9
      *brace_arg C5
       *normal_command@U C1 l9

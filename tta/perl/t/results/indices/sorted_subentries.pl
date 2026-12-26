@@ -289,7 +289,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
        *line_arg C5
         {spaces_before_argument: }
         {normal_text:lll}
-        {spaces_at_end: }
+        {spaces_after_argument: }
         *normal_command@sortas C1 l27
          *brace_arg C1
           {normal_text:A}

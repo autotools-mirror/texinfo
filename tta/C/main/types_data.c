@@ -12,7 +12,6 @@ const TYPE_DATA type_data[] = {
 {"empty_line", TF_text | TF_leading_space, CM_NONE},
 {"raw", TF_text, CM_NONE},
 {"ignorable_spaces_after_command", TF_text | TF_leading_space | TF_ignorable_text, CM_NONE},
-{"spaces_at_end", TF_text | TF_ignorable_text, CM_NONE},
 {"spaces_after_close_brace", TF_text | TF_leading_space | TF_ignorable_text, CM_NONE},
 {"spaces_before_paragraph", TF_text, CM_NONE},
 {"normal_text", TF_text, CM_NONE},

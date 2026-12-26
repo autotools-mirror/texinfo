@@ -2511,7 +2511,7 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
           else
                /* an internal and temporary space type that is converted to
                   a normal space if followed by text or a
-                  "spaces_at_end" if followed by spaces only when the
+                  "spaces_after_argument" if followed by spaces only when the
                   index or subentry command is done. */
             isolate_trailing_space (current,
                                 ET_internal_spaces_before_brace_in_index);

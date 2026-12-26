@@ -61,7 +61,7 @@ $result_tree_text{'seeentry_no_braces'} = '*document_root C5
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:aa}
-    {spaces_at_end: }
+    {spaces_after_argument: }
     *normal_command@seeentry l9
 ';
 

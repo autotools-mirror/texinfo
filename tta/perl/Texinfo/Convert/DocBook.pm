@@ -238,7 +238,6 @@ foreach my $text_type (
             'ignorable_spaces_after_command',
             'spaces_after_close_brace',
             'spaces_before_paragraph',
-            'spaces_at_end',
             'spaces_before_argument',
             'spaces_after_argument',
             'ignorable_delimiter',

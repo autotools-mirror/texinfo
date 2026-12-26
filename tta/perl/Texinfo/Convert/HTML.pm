@@ -5717,7 +5717,6 @@ sub default_type_open($$) {
 # Ignored commands
 foreach my $type (
             'ignorable_spaces_after_command',
-            'spaces_at_end',
             'spaces_before_paragraph',
             # may be better not to ignore spaces when a : is postpended
             # and the user really wants a space

@@ -588,7 +588,10 @@ this space should be ignorable (like C<@caption> or C<@sortas>).
 
 Spaces after @-command arguments before a comma, a closing brace or at end of
 line.  Spaces appearing before an @-command that are ignorable (spaces
-appearing before a C<@subentry> on an index command line).
+appearing before a C<@subentry> on an index command line) and spaces within an
+index @-command before an @-command interrupting the
+index command, when there are only spaces after the interrupting
+@-command.
 
 =item spaces_after_cmd_before_arg text
 
@@ -615,12 +618,6 @@ C<@set>, C<@unmacro>, C<@comment>.
 
 Also macro and linemacro call arguments texts.  In that case, not directly in
 the tree, as the macro calls are replaced by the expansion of the macro bodies.
-
-=item spaces_at_end
-
-Space within an index @-command before an @-command interrupting the
-index command, when there are only spaces after the interrupting
-@-command.
 
 =item untranslated
 

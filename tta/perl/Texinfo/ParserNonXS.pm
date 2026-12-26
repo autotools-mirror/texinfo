@@ -2480,7 +2480,7 @@ sub _merge_text($$$;$) {
         $text =~ s/^(\s+)//;
       } elsif ($last_element->{'text'} eq '') {
         # empty special space.  Reuse it as normal text element.
-        # This is different from calling do_abort_empty_line and
+        # This is different from calling _abort_empty_line and
         # afterwards adding a new element if there are source marks:
         # we avoid an empty element being added by reusing.
         # Note that $popped_element is the same as $last_element.
@@ -3154,8 +3154,8 @@ sub _set_non_ignored_space_in_index_before_command($) {
   my $pending_spaces_element;
   foreach my $element (@{$content->{'contents'}}) {
     if ($element->{'type'} eq 'internal_spaces_before_brace_in_index') {
-      # set to "spaces_at_end" in case there are only spaces after
-      $element->{'type'} = 'spaces_at_end';
+      # set to "spaces_after_argument" in case there are only spaces after
+      $element->{'type'} = 'spaces_after_argument';
       $pending_spaces_element = $element;
     } elsif (defined($pending_spaces_element)
              and not ((exists($element->{'cmdname'})
@@ -3165,6 +3165,7 @@ sub _set_non_ignored_space_in_index_before_command($) {
       $pending_spaces_element->{'type'} = 'normal_text';
       $pending_spaces_element = undef;
     }
+    # recurse in subentry
     if (exists($element->{'cmdname'})
         and $element->{'cmdname'} eq 'subentry'
         and exists($element->{'contents'})) {
@@ -7776,8 +7777,8 @@ sub _process_remaining_on_line($$$$) {
         _isolate_trailing_space($current, 'spaces_after_argument');
       } else {
         # an internal and temporary space type that is converted to
-        # a normal space without type if followed by text or a
-        # "spaces_at_end" if followed by spaces only when the
+        # a normal space if followed by text or a
+        # "spaces_after_argument" if followed by spaces only when the
         # index or subentry command is done.
         _isolate_trailing_space($current,
                                 'internal_spaces_before_brace_in_index');

@@ -627,7 +627,6 @@ my $non_floating_float_environment = 'Texinfononfloatingfloat';
 my %ignorable_space_types;
 foreach my $type (
             'ignorable_spaces_after_command',
-            'spaces_at_end',
             #'space_at_end_menu_node',
             'spaces_after_close_brace',
             'spaces_before_argument',

@@ -160,7 +160,7 @@ $result_tree_text{'indices'} = '*document_root C5
       *normal_command@" C1 l17
        *brace_container C1
         {normal_text:o}
-      {spaces_at_end: }
+      {spaces_after_argument: }
       *normal_command@seealso C1 l17
        *brace_arg C7
         *normal_command@math C1 l17
@@ -195,7 +195,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *line_arg C5
     {spaces_before_argument: }
     {normal_text:totocmd}
-    {spaces_at_end: }
+    {spaces_after_argument: }
     *normal_command@sortas C1 l19
      *brace_arg C1
       {normal_text:\\cmd}
