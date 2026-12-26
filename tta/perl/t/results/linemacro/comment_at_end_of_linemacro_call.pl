@@ -36,7 +36,7 @@ $result_tree_text{'comment_at_end_of_linemacro_call'} = '*document_root C1
        >*linemacro_arg C4
         >{spaces_before_argument: }
         >{ignorable_delimiter:{}
-        >{bracketed_linemacro_arg:something protected}
+        >{raw:something protected}
         >{ignorable_delimiter:}}
        >*linemacro_arg C2
         >{spaces_before_argument: }

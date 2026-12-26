@@ -659,15 +659,16 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
           if (argument_content->e.text->text[0] == '{'
               && argument_content->e.text->text[text_len -1] == '}')
             {
+         /* separate braces from the text within braces and put them in ignored
+            text elements */
               char *braced_text = strdup (argument_content->e.text->text);
-              debug_nonl ("C|TURN to bracketed %d ", i);
+              debug_nonl ("C|REMOVE braces %d ", i);
               debug_parser_print_element (argument_content, 0); debug ("");
 
               text_reset (argument_content->e.text);
               text_append_n (argument_content->e.text,
                              braced_text+1, text_len -2);
               free (braced_text);
-              argument_content->type = ET_bracketed_linemacro_arg;
               ELEMENT *opening_brace
                 = new_text_element (ET_ignorable_delimiter);
               text_append_n (opening_brace->e.text, "{", 1);

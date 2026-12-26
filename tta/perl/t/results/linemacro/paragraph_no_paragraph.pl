@@ -59,7 +59,7 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:a\\n  protected}
+      >{raw:a\\n  protected}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }

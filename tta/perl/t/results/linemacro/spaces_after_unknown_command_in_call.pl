@@ -35,7 +35,7 @@ $result_tree_text{'spaces_after_unknown_command_in_call'} = '*document_root C1
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:d}
+      >{raw:d}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }

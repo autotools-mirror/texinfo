@@ -3041,18 +3041,14 @@ sub _expand_linemacro_arguments($$$$$) {
         and defined($argument_content->{'extra'}->{'toplevel_braces_nr'})) {
       my $toplevel_braces_nr = $argument_content->{'extra'}->{'toplevel_braces_nr'};
       delete $argument_content->{'extra'};
-      # this is not the same as bracketed_arg type, as bracketed_arg type
-      # is a container that contains other elements.  The
-      # bracketed_linemacro_arg contains text directly.  In
-      # bracketed_linemacro_arg, source mark locations are relative to the
-      # beginning of the string with an opening brace prepended.
       if ($toplevel_braces_nr == 1
           and $argument_content->{'text'} =~ /^\{(.*)\}$/s) {
-        print STDERR "TURN to bracketed $arg_idx "
+        # separate braces from the text within braces and put them in ignored
+        # text elements
+        print STDERR "REMOVE braces $arg_idx "
           .Texinfo::Common::debug_print_element($argument_content)."\n"
             if ($self->{'conf'}->{'DEBUG'});
         $argument_content->{'text'} = $1;
-        $argument_content->{'type'} = 'bracketed_linemacro_arg';
         my $opening_brace = Texinfo::TreeElement::new({'text' => '{',
                                      'type' => 'ignorable_delimiter'});
         splice(@{$argument->{'contents'}}, $j, 0, $opening_brace);

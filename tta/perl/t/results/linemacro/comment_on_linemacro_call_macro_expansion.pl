@@ -53,7 +53,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:a}
+      >{raw:a}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }

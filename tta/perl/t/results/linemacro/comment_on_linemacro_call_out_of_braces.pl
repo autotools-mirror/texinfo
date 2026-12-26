@@ -34,7 +34,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:something protected}
+      >{raw:something protected}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
@@ -74,7 +74,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:aaa\\n  }
+      >{raw:aaa\\n  }
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }

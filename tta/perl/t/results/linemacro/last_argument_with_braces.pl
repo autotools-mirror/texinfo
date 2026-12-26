@@ -34,7 +34,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
       >*linemacro_arg C4
        >{spaces_before_argument: }
        >{ignorable_delimiter:{}
-       >{bracketed_linemacro_arg:my foo}
+       >{raw:my foo}
        >{ignorable_delimiter:}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
@@ -106,7 +106,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
       >*linemacro_arg C4
        >{spaces_before_argument: }
        >{ignorable_delimiter:{}
-       >{bracketed_linemacro_arg:my foo}
+       >{raw:my foo}
        >{ignorable_delimiter:}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
@@ -165,7 +165,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
       >*linemacro_arg C4
        >{spaces_before_argument: }
        >{ignorable_delimiter:{}
-       >{bracketed_linemacro_arg:my foo}
+       >{raw:my foo}
        >{ignorable_delimiter:}}
       >*linemacro_arg C2
        >{spaces_before_argument: }

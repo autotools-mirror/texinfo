@@ -47,12 +47,12 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:something}
+      >{raw:something}
       >{ignorable_delimiter:}}
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:gg , yy \\n  zz}
+      >{raw:gg , yy \\n  zz}
       >{ignorable_delimiter:}}
    >macro_expansion<start;1><p:1>
     >*macro_call@mymacro C2

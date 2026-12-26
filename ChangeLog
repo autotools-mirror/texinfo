@@ -1,5 +1,12 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/parsetexi/macro.c (expand_linemacro_arguments),
+	tta/perl/Texinfo/ParserNonXS.pm (_expand_linemacro_arguments),
+	tta/C/main/element_types.txt: do not set bracketed_linemacro_arg type
+	for linemacro argument text.  Remove bracketed_linemacro_arg type.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/utils.c (simple_arg_text, get_non_empty_brace_args),
 	tta/C/parsetexi/macro.c (expand_linemacro_arguments),
 	tta/perl/Texinfo/Common.pm (simple_arg_text)

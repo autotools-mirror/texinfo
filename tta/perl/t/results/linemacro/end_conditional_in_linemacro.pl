@@ -40,7 +40,7 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:text\\n  @end ifclear}
+      >{raw:text\\n  @end ifclear}
       >{ignorable_delimiter:}}
    {normal_text:  }
    >SOURCEMARKS

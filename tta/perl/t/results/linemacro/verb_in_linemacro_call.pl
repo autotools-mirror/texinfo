@@ -40,7 +40,7 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
        >*linemacro_arg C4
         >{spaces_before_argument: }
         >{ignorable_delimiter:{}
-        >{bracketed_linemacro_arg:Name}
+        >{raw:Name}
         >{ignorable_delimiter:}}
        >*linemacro_arg C2
         >{spaces_before_argument: }
@@ -48,7 +48,7 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
        >*linemacro_arg C4
         >{spaces_before_argument: }
         >{ignorable_delimiter:{}
-        >{bracketed_linemacro_arg:A @verb{| in bracketed |} }
+        >{raw:A @verb{| in bracketed |} }
         >{ignorable_delimiter:}}
        >*linemacro_arg C2
         >{spaces_before_argument: }

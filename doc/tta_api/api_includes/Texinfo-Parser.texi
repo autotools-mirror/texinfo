@@ -580,13 +580,6 @@ Spaces appearing after an @@-command without braces that does not
 take argument on the line, but which is followed by ignorable
 spaces, such as @code{@@item} in @code{@@itemize} or @code{@@multitable}, or @code{@@noindent}.
 
-@item bracketed_linemacro_arg
-@anchor{Texinfo@asis{::}Parser bracketed_linemacro_arg}
-
-Text of the argument of a user defined linemacro call in bracket.  It does not
-contain the braces.  It should not appear directly in the tree as the user
-defined linemacro call is replaced by the linemacro body.
-
 @item macro_line
 @anchor{Texinfo@asis{::}Parser macro_line}
 
@@ -651,9 +644,8 @@ Text in an environment where it should be kept as is (in @code{@@verbatim},
 whose arguments aren't subject to the usual macro expansion.  For example
 @code{@@set}, @code{@@unmacro}, @code{@@comment}.
 
-Also macro call arguments texts and linemacro call arguments when the
-arguments are not bracketed.  In that case, not directly in the tree,
-as the macro calls are replaced by the expansion of the macro bodies.
+Also macro and linemacro call arguments texts.  In that case, not directly in
+the tree, as the macro calls are replaced by the expansion of the macro bodies.
 
 @item spaces_at_end
 @anchor{Texinfo@asis{::}Parser spaces_at_end}

@@ -568,12 +568,6 @@ Spaces appearing after an @-command without braces that does not
 take argument on the line, but which is followed by ignorable
 spaces, such as C<@item> in C<@itemize> or C<@multitable>, or C<@noindent>.
 
-=item bracketed_linemacro_arg
-
-Text of the argument of a user defined linemacro call in bracket.  It does not
-contain the braces.  It should not appear directly in the tree as the user
-defined linemacro call is replaced by the linemacro body.
-
 =item macro_line
 
 Text appearing on a C<@macro>, C<@linemacro> or C<@rmacro> line after
@@ -628,9 +622,8 @@ C<@verb>, C<@macro> body) and in argument to some special line commands
 whose arguments aren't subject to the usual macro expansion.  For example
 C<@set>, C<@unmacro>, C<@comment>.
 
-Also macro call arguments texts and linemacro call arguments when the
-arguments are not bracketed.  In that case, not directly in the tree,
-as the macro calls are replaced by the expansion of the macro bodies.
+Also macro and linemacro call arguments texts.  In that case, not directly in
+the tree, as the macro calls are replaced by the expansion of the macro bodies.
 
 =item spaces_at_end
 

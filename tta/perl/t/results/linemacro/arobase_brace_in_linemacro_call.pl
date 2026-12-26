@@ -32,12 +32,12 @@ $result_tree_text{'arobase_brace_in_linemacro_call'} = '*document_root C1
     >*linemacro_call@simplemac C2
      >*linemacro_arg C3
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg: @{ }
+      >{raw: @{ }
       >{ignorable_delimiter:}}
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg: @} }
+      >{raw: @} }
       >{ignorable_delimiter:}}
    *normal_command@{
    {normal_text: |\\n}
@@ -54,12 +54,12 @@ $result_tree_text{'arobase_brace_in_linemacro_call'} = '*document_root C1
     >*linemacro_call@simplemac C2
      >*linemacro_arg C3
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg: @} }
+      >{raw: @} }
       >{ignorable_delimiter:}}
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg: @{ }
+      >{raw: @{ }
       >{ignorable_delimiter:}}
    *normal_command@}
    {normal_text: |\\n}

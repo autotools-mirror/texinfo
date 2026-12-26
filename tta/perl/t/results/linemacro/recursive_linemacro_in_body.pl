@@ -31,7 +31,7 @@ $result_tree_text{'recursive_linemacro_in_body'} = '*document_root C1
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:aa}
+      >{raw:aa}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
@@ -41,7 +41,7 @@ $result_tree_text{'recursive_linemacro_in_body'} = '*document_root C1
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:aa}
+      >{raw:aa}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
       >{spaces_before_argument: }

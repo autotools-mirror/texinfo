@@ -32,17 +32,17 @@ $result_tree_text{'spaces_in_args'} = '*document_root C1
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:  a }
+      >{raw:  a }
       >{ignorable_delimiter:}}
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg: d  }
+      >{raw: d  }
       >{ignorable_delimiter:}}
      >*linemacro_arg C4
       >{spaces_before_argument: }
       >{ignorable_delimiter:{}
-      >{bracketed_linemacro_arg:   rest}
+      >{raw:   rest}
       >{ignorable_delimiter:}}
   *normal_command@defblock C3 l7:@mylinecommand
    *arguments_line C1

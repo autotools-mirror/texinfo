@@ -43,7 +43,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
       >*linemacro_arg C4
        >{spaces_before_argument: }
        >{ignorable_delimiter:{}
-       >{bracketed_linemacro_arg:}
+       >{raw:}
        >{ignorable_delimiter:}}
      {spaces_before_argument:\\n}
    *before_defline C1
@@ -108,7 +108,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
       >*linemacro_arg C4
        >{spaces_before_argument: }
        >{ignorable_delimiter:{}
-       >{bracketed_linemacro_arg:{}}
+       >{raw:{}}
        >{ignorable_delimiter:}}
     *index_entry_command@BIindex C1 l12:@defbuiltin
     |index_entry:I{BI,3}
