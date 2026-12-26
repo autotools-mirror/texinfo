@@ -51,9 +51,9 @@ $result_tree_text{'test_image'} = '*document_root C3
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
         *brace_container C3
-         {verb_delimiter::}
+         {ignorable_delimiter::}
          {raw:  < & @ % " }
-         {verb_delimiter::}
+         {ignorable_delimiter::}
        {spaces_after_argument: }
       *brace_arg
       *brace_arg
@@ -71,9 +71,9 @@ $result_tree_text{'test_image'} = '*document_root C3
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
         *brace_container C3
-         {verb_delimiter::}
+         {ignorable_delimiter::}
          {raw:  < & @ % " }
-         {verb_delimiter::}
+         {ignorable_delimiter::}
      {normal_text:\\n}
     {empty_line:\\n}
     *paragraph C3
@@ -93,9 +93,9 @@ $result_tree_text{'test_image'} = '*document_root C3
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
         *brace_container C3
-         {verb_delimiter::}
+         {ignorable_delimiter::}
          {raw:  < & @ % " }
-         {verb_delimiter::}
+         {ignorable_delimiter::}
        {spaces_after_argument: }
       *brace_arg C1
        {normal_text:1in}
@@ -122,9 +122,9 @@ $result_tree_text{'test_image'} = '*document_root C3
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
         *brace_container C3
-         {verb_delimiter::}
+         {ignorable_delimiter::}
          {raw:  < & @ % " }
-         {verb_delimiter::}
+         {ignorable_delimiter::}
        {spaces_after_argument:  }
       *brace_arg C11
        {normal_text:.ext}
@@ -139,9 +139,9 @@ $result_tree_text{'test_image'} = '*document_root C3
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
         *brace_container C3
-         {verb_delimiter::}
+         {ignorable_delimiter::}
          {raw:  < & @ % " }
-         {verb_delimiter::}
+         {ignorable_delimiter::}
      {normal_text:.\\n}
      >SOURCEMARKS
      >macro_expansion<end;1><p:1>
@@ -188,9 +188,9 @@ $result_tree_text{'test_image'} = '*document_root C3
     *normal_command@@
     *normal_command@verb C1 l15:@files-char
      *brace_container C3
-      {verb_delimiter::}
+      {ignorable_delimiter::}
       {raw:  < & @ % " }
-      {verb_delimiter::}
+      {ignorable_delimiter::}
     {spaces_after_argument: }
    *brace_arg
    *brace_arg
@@ -208,9 +208,9 @@ $result_tree_text{'test_image'} = '*document_root C3
     *normal_command@@
     *normal_command@verb C1 l15:@files-char
      *brace_container C3
-      {verb_delimiter::}
+      {ignorable_delimiter::}
       {raw:  < & @ % " }
-      {verb_delimiter::}
+      {ignorable_delimiter::}
   {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
@@ -230,9 +230,9 @@ $result_tree_text{'test_image'} = '*document_root C3
      *normal_command@@
      *normal_command@verb C1 l15:@files-char
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw:  < & @ % " }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
      {spaces_after_argument: }
     *brace_arg C1
      {normal_text:1in}
@@ -259,9 +259,9 @@ $result_tree_text{'test_image'} = '*document_root C3
      *normal_command@@
      *normal_command@verb C1 l15:@files-char
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw:  < & @ % " }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
      {spaces_after_argument:  }
     *brace_arg C11
      {normal_text:.ext}
@@ -276,9 +276,9 @@ $result_tree_text{'test_image'} = '*document_root C3
      *normal_command@@
      *normal_command@verb C1 l15:@files-char
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw:  < & @ % " }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
    {normal_text:.\\n}
    >SOURCEMARKS
    >macro_expansion<end;2><p:1>
@@ -315,9 +315,9 @@ $result_tree_text{'test_image'} = '*document_root C3
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
        *brace_container C3
-        {verb_delimiter::}
+        {ignorable_delimiter::}
         {raw:  < & @ % " }
-        {verb_delimiter::}
+        {ignorable_delimiter::}
       {spaces_after_argument: }
      *brace_arg
      *brace_arg
@@ -335,9 +335,9 @@ $result_tree_text{'test_image'} = '*document_root C3
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
        *brace_container C3
-        {verb_delimiter::}
+        {ignorable_delimiter::}
         {raw:  < & @ % " }
-        {verb_delimiter::}
+        {ignorable_delimiter::}
     {normal_text:\\n}
     {empty_line:\\n}
     {normal_text:In text }
@@ -356,9 +356,9 @@ $result_tree_text{'test_image'} = '*document_root C3
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
        *brace_container C3
-        {verb_delimiter::}
+        {ignorable_delimiter::}
         {raw:  < & @ % " }
-        {verb_delimiter::}
+        {ignorable_delimiter::}
       {spaces_after_argument: }
      *brace_arg C1
       {normal_text:1in}
@@ -385,9 +385,9 @@ $result_tree_text{'test_image'} = '*document_root C3
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
        *brace_container C3
-        {verb_delimiter::}
+        {ignorable_delimiter::}
         {raw:  < & @ % " }
-        {verb_delimiter::}
+        {ignorable_delimiter::}
       {spaces_after_argument:  }
      *brace_arg C11
       {normal_text:.ext}
@@ -402,9 +402,9 @@ $result_tree_text{'test_image'} = '*document_root C3
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
        *brace_container C3
-        {verb_delimiter::}
+        {ignorable_delimiter::}
         {raw:  < & @ % " }
-        {verb_delimiter::}
+        {ignorable_delimiter::}
     {normal_text:.\\n}
     >SOURCEMARKS
     >macro_expansion<end;3><p:1>
@@ -447,9 +447,9 @@ $result_tree_text{'test_image'} = '*document_root C3
      *normal_command@@
      *normal_command@verb C1 l25:@files-char
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw:  < & @ % " }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
      {spaces_after_argument: }
     *brace_arg
     *brace_arg
@@ -467,9 +467,9 @@ $result_tree_text{'test_image'} = '*document_root C3
      *normal_command@@
      *normal_command@verb C1 l25:@files-char
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw:  < & @ % " }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
    {normal_text:\\n}
    {empty_line:\\n}
    *paragraph C3
@@ -489,9 +489,9 @@ $result_tree_text{'test_image'} = '*document_root C3
       *normal_command@@
       *normal_command@verb C1 l25:@files-char
        *brace_container C3
-        {verb_delimiter::}
+        {ignorable_delimiter::}
         {raw:  < & @ % " }
-        {verb_delimiter::}
+        {ignorable_delimiter::}
       {spaces_after_argument: }
      *brace_arg C1
       {normal_text:1in}
@@ -518,9 +518,9 @@ $result_tree_text{'test_image'} = '*document_root C3
       *normal_command@@
       *normal_command@verb C1 l25:@files-char
        *brace_container C3
-        {verb_delimiter::}
+        {ignorable_delimiter::}
         {raw:  < & @ % " }
-        {verb_delimiter::}
+        {ignorable_delimiter::}
       {spaces_after_argument:  }
      *brace_arg C11
       {normal_text:.ext}
@@ -535,9 +535,9 @@ $result_tree_text{'test_image'} = '*document_root C3
       *normal_command@@
       *normal_command@verb C1 l25:@files-char
        *brace_container C3
-        {verb_delimiter::}
+        {ignorable_delimiter::}
         {raw:  < & @ % " }
-        {verb_delimiter::}
+        {ignorable_delimiter::}
     {normal_text:.\\n}
     >SOURCEMARKS
     >macro_expansion<end;4><p:1>
@@ -564,9 +564,9 @@ $result_tree_text{'test_image'} = '*document_root C3
        *normal_command@@
        *normal_command@verb C1 l27:@files-char
         *brace_container C3
-         {verb_delimiter::}
+         {ignorable_delimiter::}
          {raw:  < & @ % " }
-         {verb_delimiter::}
+         {ignorable_delimiter::}
        {spaces_after_argument: }
       *brace_arg
       *brace_arg
@@ -584,9 +584,9 @@ $result_tree_text{'test_image'} = '*document_root C3
        *normal_command@@
        *normal_command@verb C1 l27:@files-char
         *brace_container C3
-         {verb_delimiter::}
+         {ignorable_delimiter::}
          {raw:  < & @ % " }
-         {verb_delimiter::}
+         {ignorable_delimiter::}
      {normal_text:\\n}
      {empty_line:\\n}
      *paragraph C3
@@ -606,9 +606,9 @@ $result_tree_text{'test_image'} = '*document_root C3
         *normal_command@@
         *normal_command@verb C1 l27:@files-char
          *brace_container C3
-          {verb_delimiter::}
+          {ignorable_delimiter::}
           {raw:  < & @ % " }
-          {verb_delimiter::}
+          {ignorable_delimiter::}
         {spaces_after_argument: }
        *brace_arg C1
         {normal_text:1in}
@@ -635,9 +635,9 @@ $result_tree_text{'test_image'} = '*document_root C3
         *normal_command@@
         *normal_command@verb C1 l27:@files-char
          *brace_container C3
-          {verb_delimiter::}
+          {ignorable_delimiter::}
           {raw:  < & @ % " }
-          {verb_delimiter::}
+          {ignorable_delimiter::}
         {spaces_after_argument:  }
        *brace_arg C11
         {normal_text:.ext}
@@ -652,9 +652,9 @@ $result_tree_text{'test_image'} = '*document_root C3
         *normal_command@@
         *normal_command@verb C1 l27:@files-char
          *brace_container C3
-          {verb_delimiter::}
+          {ignorable_delimiter::}
           {raw:  < & @ % " }
-          {verb_delimiter::}
+          {ignorable_delimiter::}
       {normal_text:.}
       >SOURCEMARKS
       >macro_expansion<end;5><p:1>

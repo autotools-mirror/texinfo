@@ -149,9 +149,9 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {normal_text: and }
     *normal_command@verb C1 l18
      *brace_container C3
-      {verb_delimiter::}
+      {ignorable_delimiter::}
       {raw:vv somewhat}
-      {verb_delimiter::}
+      {ignorable_delimiter::}
     {normal_text: }
     *normal_command@ringaccent C2 l18
      {spaces_after_cmd_before_arg: }

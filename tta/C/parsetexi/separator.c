@@ -90,7 +90,8 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
             }
           else
             {
-              ELEMENT *verb_delimiter_e = new_text_element (ET_verb_delimiter);
+              ELEMENT *verb_delimiter_e
+                = new_text_element (ET_ignorable_delimiter);
               /* Count any UTF-8 continuation bytes. */
               int char_len = 1;
               while ((line[char_len] & 0xC0) == 0x80)

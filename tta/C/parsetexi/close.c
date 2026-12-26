@@ -96,7 +96,7 @@ close_brace_command (ELEMENT *current,
               if (content->type == ET_brace_container)
                 {
                   ELEMENT *verb_delimiter_e
-                    = new_text_element (ET_verb_delimiter);
+                    = new_text_element (ET_ignorable_delimiter);
                   text_append_n (verb_delimiter_e->e.text,
                                  verb_delimiter->text,
                                  verb_delimiter->end);

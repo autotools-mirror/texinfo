@@ -211,9 +211,9 @@ $result_tree_text{'complex_float'} = '*document_root C5
     {normal_text: }
     *normal_command@verb C1 l49
      *brace_container C3
-      {verb_delimiter:!}
+      {ignorable_delimiter:!}
       {raw:it is @verb}
-      {verb_delimiter:!}
+      {ignorable_delimiter:!}
     {normal_text: }
     *normal_command@ 
     {normal_text:a wo}
@@ -399,9 +399,9 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text: }
       *normal_command@verb C1 l84
        *brace_container C3
-        {verb_delimiter:!}
+        {ignorable_delimiter:!}
         {raw:it is @verb}
-        {verb_delimiter:!}
+        {ignorable_delimiter:!}
       {normal_text: }
       *normal_command@ 
       {normal_text:a wo}
@@ -444,9 +444,9 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text: }
       *normal_command@verb C1 l87
        *brace_container C3
-        {verb_delimiter:!}
+        {ignorable_delimiter:!}
         {raw:it is @verb}
-        {verb_delimiter:!}
+        {ignorable_delimiter:!}
       {normal_text: }
       *normal_command@ 
       {normal_text:a wo}
@@ -675,9 +675,9 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text: }
       *normal_command@verb C1 l131
        *brace_container C3
-        {verb_delimiter:!}
+        {ignorable_delimiter:!}
         {raw:it is @verb}
-        {verb_delimiter:!}
+        {ignorable_delimiter:!}
       {normal_text: }
       *normal_command@ 
       {normal_text:a wo}

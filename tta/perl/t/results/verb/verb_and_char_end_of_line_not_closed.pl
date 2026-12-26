@@ -15,11 +15,11 @@ $result_tree_text{'verb_and_char_end_of_line_not_closed'} = '*document_root C1
    {normal_text:verb, not  closed }
    *normal_command@verb C1 l1
     *brace_container C5
-     {verb_delimiter:*}
+     {ignorable_delimiter:*}
      {raw:\\n}
      {raw:\\n}
      {raw:@bye\\n}
-     {verb_delimiter:*}
+     {ignorable_delimiter:*}
 ';
 
 

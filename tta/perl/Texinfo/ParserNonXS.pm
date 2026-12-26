@@ -1629,7 +1629,7 @@ sub _close_brace_command($$$;$$$) {
         if ($content->{'type'} eq 'brace_container') {
           push @{$content->{'contents'}},
             Texinfo::TreeElement::new({'text' => $verb_delimiter,
-                                    'type' => 'verb_delimiter'});
+                                    'type' => 'ignorable_delimiter'});
         }
       }
 
@@ -6580,7 +6580,7 @@ sub _handle_open_brace($$$$) {
       } else {
         $line =~ s/^(.)//;
         my $delimiter_element = Texinfo::TreeElement::new({'text' => $1,
-                                            'type' => 'verb_delimiter'});
+                                       'type' => 'ignorable_delimiter'});
         # if there is already an element it can only be an element added
         # by _next_text for source mark.
         if (exists($current->{'contents'})) {
@@ -7834,7 +7834,7 @@ sub _process_remaining_on_line($$$$) {
       my $verb_delimiter;
       my $char;
       if (exists($current->{'contents'})
-          and $current->{'contents'}->[0]->{'type'} eq 'verb_delimiter') {
+          and $current->{'contents'}->[0]->{'type'} eq 'ignorable_delimiter') {
         $verb_delimiter = $current->{'contents'}->[0]->{'text'};
         $char = quotemeta($verb_delimiter);
       } else {
@@ -7848,7 +7848,7 @@ sub _process_remaining_on_line($$$$) {
           if (defined($verb_delimiter)) {
             push @{$current->{'contents'}},
               Texinfo::TreeElement::new({'text' => $verb_delimiter,
-                                         'type' => 'verb_delimiter'});
+                                         'type' => 'ignorable_delimiter'});
           }
           print STDERR "END VERB\n" if ($self->{'conf'}->{'DEBUG'});
           last;

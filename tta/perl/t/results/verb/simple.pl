@@ -14,9 +14,9 @@ $result_tree_text{'simple'} = '*document_root C1
   *paragraph C1
    *normal_command@verb C1 l1
     *brace_container C3
-     {verb_delimiter:.}
+     {ignorable_delimiter:.}
      {raw:  }   .  }
-     {verb_delimiter:.}
+     {ignorable_delimiter:.}
 ';
 
 

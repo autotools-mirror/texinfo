@@ -42,9 +42,9 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
     |normalized_target:{-}
      *normal_command@verb C1 l5
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw:  }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
     {menu_entry_separator:::}
     *menu_entry_description C1
      *preformatted C1
@@ -80,9 +80,9 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
     {spaces_before_argument: }
     *normal_command@verb C1 l11
      *brace_container C3
-      {verb_delimiter::}
+      {ignorable_delimiter::}
       {raw:  }
-      {verb_delimiter::}
+      {ignorable_delimiter::}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C7 l13 {@w{  }}
@@ -110,9 +110,9 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
     |normalized_target:{-}
      *normal_command@verb C1 l17
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw:  }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2

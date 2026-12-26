@@ -14,10 +14,10 @@ $result_tree_text{'comments'} = '*document_root C1
   *paragraph C2
    *normal_command@verb C1 l1
     *brace_container C4
-     {verb_delimiter:a}
+     {ignorable_delimiter:a}
      {raw: comment @c comment\\n}
      {raw:in a verb }
-     {verb_delimiter:a}
+     {ignorable_delimiter:a}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
@@ -28,9 +28,9 @@ $result_tree_text{'comments'} = '*document_root C1
    {normal_text:something }
    *normal_command@verb C1 l4
     *brace_container C3
-     {verb_delimiter:,}
+     {ignorable_delimiter:,}
      {raw: in verb}
-     {verb_delimiter:,}
+     {ignorable_delimiter:,}
    {normal_text: }
    *normal_command@c C1
     *line_following_arg C2

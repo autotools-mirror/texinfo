@@ -44,9 +44,9 @@ $result_tree_text{'setfilename'} = '*document_root C1
      *normal_command@ 
      *normal_command@verb C1 l4
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw: name }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
      *normal_command@ 
      {spaces_after_argument:\\n}
    {empty_line:\\n}

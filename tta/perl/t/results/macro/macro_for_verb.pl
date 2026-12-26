@@ -31,13 +31,13 @@ $result_tree_text{'macro_for_verb'} = '*document_root C1
   *paragraph C2
    *normal_command@verb C1 l5:@verbopen
     *brace_container C5
-     {verb_delimiter:@}
+     {ignorable_delimiter:@}
      >SOURCEMARKS
      >macro_expansion<end;1>
      {raw: some text\\n}
      {raw:\\n}
      {raw:@code\\n}
-     {verb_delimiter:@}
+     {ignorable_delimiter:@}
    {normal_text:\\n}
 ';
 

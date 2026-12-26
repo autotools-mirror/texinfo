@@ -59,9 +59,9 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
     {normal_text: and }
     *normal_command@verb C1 l7
      *brace_container C3
-      {verb_delimiter::}
+      {ignorable_delimiter::}
       {raw:vv somewhat}
-      {verb_delimiter::}
+      {ignorable_delimiter::}
     {normal_text: }
     *normal_command@ringaccent C2 l7
      {spaces_after_cmd_before_arg: }

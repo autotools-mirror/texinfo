@@ -63,9 +63,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l12
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw: a  node }
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text: }
    *normal_command@ref C4 test_refs.texi:l12
     *brace_arg C3
@@ -97,9 +97,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l18
     *brace_container C3
-     {verb_delimiter:;}
+     {ignorable_delimiter:;}
      {raw::}
-     {verb_delimiter:;}
+     {ignorable_delimiter:;}
    {normal_text: }
    *normal_command@ref C4 test_refs.texi:l18
     *brace_arg C1
@@ -127,9 +127,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l24
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw:Top}
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text: }
    *normal_command@ref C4 test_refs.texi:l24
     *brace_arg C3
@@ -169,9 +169,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l32
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw:../manual/doc.texi}
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text: }
    *normal_command@ref C4 test_refs.texi:l32
     *brace_arg C1
@@ -209,9 +209,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l40
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw:!_"#$%&\'()*+-.}
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l40
     *brace_arg C1
@@ -235,9 +235,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l45
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw:/;<=>?[\\]^_`|~}
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l45
     *brace_arg C1
@@ -262,9 +262,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l50
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw:Top}
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l50
     *brace_arg C2
@@ -289,9 +289,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l55
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw: local   node}
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l55
     *brace_arg C2
@@ -321,9 +321,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l61
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw:(mtexinfo)Cross References}
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l61
     *brace_arg C1
@@ -399,9 +399,9 @@ $result_tree_text{'htmlxref_only_split_nodes'} = '*document_root C9
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l75
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw:Top}
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l75
     *brace_arg C2

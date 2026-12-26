@@ -17,9 +17,9 @@ $result_tree_text{'space_in_setfilename'} = '*document_root C2
      *normal_command@ 
      *normal_command@verb C1 l1
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw: name }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
      *normal_command@ 
      {spaces_after_argument:\\n}
    {empty_line:\\n}

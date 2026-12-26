@@ -644,7 +644,7 @@ English text added by the parser that may need to be translated
 during conversion.  Happens for definition line @-commands aliases that
 leads to prepending text such as ``Function''.
 
-=item verb_delimiter
+=item ignorable_delimiter
 
 Delimiter character used to quote C<@verb> argument.
 

@@ -1323,7 +1323,7 @@ get_verb_delimiter (const ELEMENT *element)
       const ELEMENT *content = element->e.c->contents.list[i];
       if (content->type == ET_brace_container
           && content->e.c->contents.number > 0
-          && content->e.c->contents.list[0]->type == ET_verb_delimiter)
+          && content->e.c->contents.list[0]->type == ET_ignorable_delimiter)
         return content->e.c->contents.list[0]->e.text;
     }
   return 0;

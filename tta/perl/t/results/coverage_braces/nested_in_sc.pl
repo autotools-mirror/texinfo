@@ -47,9 +47,9 @@ $result_tree_text{'nested_in_sc'} = '*document_root C1
        {normal_text:, \\n}
        *normal_command@verb C1 l2
         *brace_container C3
-         {verb_delimiter::}
+         {ignorable_delimiter::}
          {raw:in verb}
-         {verb_delimiter::}
+         {ignorable_delimiter::}
    {normal_text:\\n}
 ';
 

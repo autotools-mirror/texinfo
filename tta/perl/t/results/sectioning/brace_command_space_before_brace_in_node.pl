@@ -196,9 +196,9 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     *normal_command@verb C2 l9
      {spaces_after_cmd_before_arg: }
      *brace_container C3
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
       {raw: @ {} . }
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
     {normal_text: }
     *normal_command@code C2 l9
      {spaces_after_cmd_before_arg: }
@@ -233,9 +233,9 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     *normal_command@verb C2 l10
      {spaces_after_cmd_before_arg: }
      *brace_container C3
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
       {raw: @ {} . }
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
     {normal_text: }
     *normal_command@code C2 l10
      {spaces_after_cmd_before_arg: }
@@ -272,9 +272,9 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     *normal_command@verb C2
      {spaces_after_cmd_before_arg: }
      *brace_container C3
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
       {raw: @ {} . }
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
     {normal_text: }
     *normal_command@code C2
      {spaces_after_cmd_before_arg: }
@@ -314,9 +314,9 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     *normal_command@verb C2 l12
      {spaces_after_cmd_before_arg: }
      *brace_container C3
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
       {raw: @ {} . }
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
     {normal_text: }
     *normal_command@code C2 l12
      {spaces_after_cmd_before_arg: }
@@ -391,9 +391,9 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       *normal_command@verb C2 l14
        {spaces_after_cmd_before_arg: }
        *brace_container C3
-        {verb_delimiter:.}
+        {ignorable_delimiter:.}
         {raw: @ {} . }
-        {verb_delimiter:.}
+        {ignorable_delimiter:.}
       {normal_text: }
       *normal_command@code C2 l14
        {spaces_after_cmd_before_arg: }
@@ -468,9 +468,9 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       *normal_command@verb C2 l15
        {spaces_after_cmd_before_arg: }
        *brace_container C3
-        {verb_delimiter:.}
+        {ignorable_delimiter:.}
         {raw: @ {} . }
-        {verb_delimiter:.}
+        {ignorable_delimiter:.}
       {normal_text: }
       *normal_command@code C2 l15
        {spaces_after_cmd_before_arg: }
@@ -539,9 +539,9 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      *normal_command@verb C2
       {spaces_after_cmd_before_arg: }
       *brace_container C3
-       {verb_delimiter:.}
+       {ignorable_delimiter:.}
        {raw: @ {} . }
-       {verb_delimiter:.}
+       {ignorable_delimiter:.}
      {normal_text: }
      *normal_command@code C2
       {spaces_after_cmd_before_arg: }
@@ -621,9 +621,9 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       *normal_command@verb C2 l17
        {spaces_after_cmd_before_arg: }
        *brace_container C3
-        {verb_delimiter:.}
+        {ignorable_delimiter:.}
         {raw: @ {} . }
-        {verb_delimiter:.}
+        {ignorable_delimiter:.}
       {normal_text: }
       *normal_command@code C2 l17
        {spaces_after_cmd_before_arg: }

@@ -17,9 +17,9 @@ $result_tree_text{'nested'} = '*document_root C1
      {normal_text:in b }
      *normal_command@verb C1 l1
       *brace_container C3
-       {verb_delimiter:/}
+       {ignorable_delimiter:/}
        {raw: in verb { } }
-       {verb_delimiter:/}
+       {ignorable_delimiter:/}
      {normal_text: in b end}
 ';
 

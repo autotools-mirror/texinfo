@@ -1833,7 +1833,7 @@ process_verb_contents (ELEMENT *current, const char **line_inout)
   const char *line = *line_inout;
 
   if (current->e.c->contents.number > 0
-      && current->e.c->contents.list[0]->type == ET_verb_delimiter)
+      && current->e.c->contents.list[0]->type == ET_ignorable_delimiter)
     delimiter = current->e.c->contents.list[0]->e.text;
 
   while (1)
@@ -1871,7 +1871,8 @@ process_verb_contents (ELEMENT *current, const char **line_inout)
           if (delimiter)
             {
               line += delimiter->end;
-              ELEMENT *verb_delimiter_e = new_text_element (ET_verb_delimiter);
+              ELEMENT *verb_delimiter_e
+                = new_text_element (ET_ignorable_delimiter);
               text_append_n (verb_delimiter_e->e.text, delimiter->text,
                              delimiter->end);
               add_to_contents_as_array (current, verb_delimiter_e);

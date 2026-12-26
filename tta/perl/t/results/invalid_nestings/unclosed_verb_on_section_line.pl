@@ -25,11 +25,11 @@ T}}
     {normal_text:in section }
     *normal_command@verb C1 l1
      *brace_container C5
-      {verb_delimiter:T}
+      {ignorable_delimiter:T}
       {raw:ruc\\n}
       {raw:\\n}
       {raw:Now text.\\n}
-      {verb_delimiter:T}
+      {ignorable_delimiter:T}
 ';
 
 

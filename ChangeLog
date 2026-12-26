@@ -1,5 +1,18 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	rename verb_delimiter type as ignorable_delimiter
+
+	* tta/C/main/element_types.txt (ignorable_delimiter),
+	tta/C/parsetexi/close.c (close_brace_command),
+	tta/C/parsetexi/parser.c (process_verb_contents),
+	tta/C/parsetexi/separator.c (handle_open_brace),
+	tta/perl/Texinfo/ParserNonXS.pm (_close_brace_command)
+	(_handle_open_brace, _process_remaining_on_line): rename
+	verb_delimiter as ignorable_delimiter to be able to use it for other
+	ignorable delimiters.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/element_types.txt, tta/C/parsetexi/macro.c
 	(expand_macro_arguments, expand_linemacro_arguments),
 	tta/perl/Texinfo/ParserNonXS.pm (_expand_macro_arguments)

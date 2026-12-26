@@ -631,7 +631,7 @@ sub _convert($$;$) {
       if (defined($type_elements{$element->{'type'}})) {
         $text_element = $type_elements{$element->{'type'}};
         $result .= $self->txi_markup_open_element($text_element);
-      } elsif ($element->{'type'} eq 'verb_delimiter') {
+      } elsif ($element->{'type'} eq 'ignorable_delimiter') {
         return $result;
       }
     }

@@ -52,16 +52,16 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
      {normal_text:second }
      *normal_command@verb C1 l9:@mycommand
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw: in verb }
-       {verb_delimiter::}
+       {ignorable_delimiter::}
      {normal_text:\\n}
      {normal_text:third A }
      *normal_command@verb C1 l9:@mycommand
       *brace_container C3
-       {verb_delimiter:|}
+       {ignorable_delimiter:|}
        {raw: in bracketed }
-       {verb_delimiter:|}
+       {ignorable_delimiter:|}
      {normal_text: \\n}
    *normal_command@defline C1 l9:@mycommand
    |def_command:{defline}

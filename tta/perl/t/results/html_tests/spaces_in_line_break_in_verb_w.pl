@@ -21,10 +21,10 @@ $result_tree_text{'spaces_in_line_break_in_verb_w'} = '*document_root C1
   *paragraph C2
    *normal_command@verb C1 l4
     *brace_container C4
-     {verb_delimiter:|}
+     {ignorable_delimiter:|}
      {raw:aaa  bb\\n}
      {raw:ccc}
-     {verb_delimiter:|}
+     {ignorable_delimiter:|}
    {normal_text:\\n}
 ';
 

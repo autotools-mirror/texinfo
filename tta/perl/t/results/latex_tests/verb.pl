@@ -14,34 +14,34 @@ $result_tree_text{'verb'} = '*document_root C1
   *paragraph C2
    *normal_command@verb C1 l1
     *brace_container C3
-     {verb_delimiter:!}
+     {ignorable_delimiter:!}
      {raw:a}
-     {verb_delimiter:!}
+     {ignorable_delimiter:!}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l3
     *brace_container C3
-     {verb_delimiter:!}
+     {ignorable_delimiter:!}
      {raw:a!a}
-     {verb_delimiter:!}
+     {ignorable_delimiter:!}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l5
     *brace_container C4
-     {verb_delimiter:!}
+     {ignorable_delimiter:!}
      {raw:a\\n}
      {raw:b}
-     {verb_delimiter:!}
+     {ignorable_delimiter:!}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l8
     *brace_container C3
-     {verb_delimiter:%}
+     {ignorable_delimiter:%}
      {raw:a%|!:@b}
-     {verb_delimiter:%}
+     {ignorable_delimiter:%}
    {normal_text:\\n}
 ';
 

@@ -5727,7 +5727,7 @@ foreach my $type (
             # not needed since it is already ignored
             #'spaces_after_cmd_before_arg',
             'spaces_before_argument',
-            'verb_delimiter',
+            'ignorable_delimiter',
     ) {
   $default_types_conversion{$type} = undef;
 }

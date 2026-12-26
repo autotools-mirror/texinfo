@@ -4043,7 +4043,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                || type == ET_spaces_after_close_brace
                || type == ET_spaces_before_argument
                || type == ET_spaces_after_argument
-               || type == ET_verb_delimiter
+               || type == ET_ignorable_delimiter
               )
         {
           if (type == ET_spaces_after_close_brace

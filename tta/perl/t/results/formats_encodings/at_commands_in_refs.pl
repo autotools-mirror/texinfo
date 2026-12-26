@@ -495,9 +495,9 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     |normalized_target:{-_0040-_007b_007d-_002e-}
      *normal_command@verb C1 l23
       *brace_container C3
-       {verb_delimiter:.}
+       {ignorable_delimiter:.}
        {raw: @ {} . }
-       {verb_delimiter:.}
+       {ignorable_delimiter:.}
     {menu_entry_separator:::}
     *menu_entry_description C1
      *preformatted C1
@@ -1601,9 +1601,9 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {spaces_before_argument: }
     *normal_command@verb C1 l91
      *brace_container C3
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
       {raw: @ {} . }
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
     {spaces_after_argument:\\n}
  *normal_command@chapter C2 l93 {@verb{. @ {} . .}}
  |section_heading_number:{19}
@@ -1622,9 +1622,9 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     {spaces_before_argument: }
     *normal_command@verb C1 l93
      *brace_container C3
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
       {raw: @ {} . }
-      {verb_delimiter:.}
+      {ignorable_delimiter:.}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l96 {@cite{cite @asis{asis}} @w{in @@w @b{b}} @r{in r} @sc{sc} @strong{str} @t{t} @var{var} @dfn{dfn} @i{i}}
@@ -2408,9 +2408,9 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     |normalized_target:{-_0040-_007b_007d-_002e-}
      *normal_command@verb C1 l156
       *brace_container C3
-       {verb_delimiter:.}
+       {ignorable_delimiter:.}
        {raw: @ {} . }
-       {verb_delimiter:.}
+       {ignorable_delimiter:.}
    {normal_text:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;5><p:1>

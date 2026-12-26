@@ -88,10 +88,10 @@ $result_tree_text{'end_ifset_in_format'} = '*document_root C1
   *paragraph C2
    *normal_command@verb C1 l18
     *brace_container C4
-     {verb_delimiter:%}
+     {ignorable_delimiter:%}
      {raw:\\n}
      {raw:@end ifset\\n}
-     {verb_delimiter:%}
+     {ignorable_delimiter:%}
    {normal_text:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;3><p:1>

@@ -39,9 +39,9 @@ $result_tree_text{'definfoenclose_texinfo_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@verb C1 l6
     *brace_container C3
-     {verb_delimiter:*}
+     {ignorable_delimiter:*}
      {raw:aaa}
-     {verb_delimiter:*}
+     {ignorable_delimiter:*}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C4

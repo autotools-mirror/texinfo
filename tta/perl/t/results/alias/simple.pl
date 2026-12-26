@@ -43,9 +43,9 @@ $result_tree_text{'simple'} = '*document_root C1
    *normal_command@verb C1 l7
    |alias_of:{o-theralias}
     *brace_container C3
-     {verb_delimiter:!}
+     {ignorable_delimiter:!}
      {raw:verb}
-     {verb_delimiter:!}
+     {ignorable_delimiter:!}
    {normal_text:\\n}
 ';
 

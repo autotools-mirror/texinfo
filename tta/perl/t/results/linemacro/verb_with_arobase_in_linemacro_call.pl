@@ -33,9 +33,9 @@ $result_tree_text{'verb_with_arobase_in_linemacro_call'} = '*document_root C1
   *paragraph C3
    *normal_command@verb C1 l5:@mycommand
     *brace_container C3
-     {verb_delimiter:@}
+     {ignorable_delimiter:@}
      {raw: in verb }
-     {verb_delimiter:@}
+     {ignorable_delimiter:@}
    {normal_text: and next\\n}
    {normal_text:,  }
    >SOURCEMARKS

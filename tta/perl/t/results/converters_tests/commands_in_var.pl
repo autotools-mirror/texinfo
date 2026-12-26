@@ -96,9 +96,9 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
       *brace_arg C1
        *normal_command@verb C1 l8
         *brace_container C3
-         {verb_delimiter:!}
+         {ignorable_delimiter:!}
          {raw:inverb}
-         {verb_delimiter:!}
+         {ignorable_delimiter:!}
      {normal_text: }
      *normal_command@anchor C1 l8
      |target_identifier:{inanchor}

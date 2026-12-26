@@ -18,9 +18,9 @@ $result_tree_text{'unclosed_verb_on_misc_line'} = '*document_root C1
      {normal_text:name }
      *normal_command@verb C1 l1
       *brace_container C3
-       {verb_delimiter:f}
+       {ignorable_delimiter:f}
        {raw:ile.texi}
-       {verb_delimiter:f}
+       {ignorable_delimiter:f}
 ';
 
 

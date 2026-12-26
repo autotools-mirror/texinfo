@@ -51,9 +51,9 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
    {normal_text: }
    *normal_command@verb C1 l3
     *brace_container C3
-     {verb_delimiter::}
+     {ignorable_delimiter::}
      {raw: verb }
-     {verb_delimiter::}
+     {ignorable_delimiter::}
    {normal_text:.\\n}
    *normal_command@^ C1 l4
     *brace_container C1

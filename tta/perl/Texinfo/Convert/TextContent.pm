@@ -62,7 +62,7 @@ foreach my $type (
             'spaces_after_cmd_before_arg',
             'spaces_before_argument',
             'spaces_after_argument',
-            'verb_delimiter',
+            'ignorable_delimiter',
     ) {
   $ignored_types{$type} = 1;
 }

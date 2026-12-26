@@ -52,7 +52,7 @@ normal_text                               text
 spaces_after_argument                     text,ignorable_text
 spaces_before_argument                    text,leading_space,ignorable_text
 spaces_after_cmd_before_arg               text,ignorable_text
-verb_delimiter                            text,ignorable_text
+ignorable_delimiter                       text,ignorable_text
 
 # Containers
 document_root                        container

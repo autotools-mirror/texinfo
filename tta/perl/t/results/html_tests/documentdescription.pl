@@ -29,9 +29,9 @@ $result_tree_text{'documentdescription'} = '*document_root C2
      {normal_text: }
      *normal_command@verb C1 l2
       *brace_container C3
-       {verb_delimiter::}
+       {ignorable_delimiter::}
        {raw:"verb}
-       {verb_delimiter::}
+       {ignorable_delimiter::}
      {normal_text: }
      *normal_command@aa C1 l2
       *brace_container

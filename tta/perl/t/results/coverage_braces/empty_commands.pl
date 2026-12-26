@@ -40,8 +40,8 @@ $result_tree_text{'empty_commands'} = '*document_root C1
    {normal_text: }
    *normal_command@verb C1 l3
     *brace_container C2
-     {verb_delimiter:;}
-     {verb_delimiter:;}
+     {ignorable_delimiter:;}
+     {ignorable_delimiter:;}
    {normal_text:\\n}
 ';
 
