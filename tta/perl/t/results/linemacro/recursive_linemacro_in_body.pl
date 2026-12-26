@@ -33,7 +33,7 @@ $result_tree_text{'recursive_linemacro_in_body'} = '*document_root C1
       >{bracketed_linemacro_arg:aa}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:b c}
+      >{raw:b c}
    >linemacro_expansion<2>
     >*linemacro_call@anorecurse C2
      >*linemacro_arg C2
@@ -41,7 +41,7 @@ $result_tree_text{'recursive_linemacro_in_body'} = '*document_root C1
       >{bracketed_linemacro_arg:aa}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:d b c}
+      >{raw:d b c}
       >>SOURCEMARKS
       >>linemacro_expansion<end;1><p:5>
 ';

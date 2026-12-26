@@ -48,7 +48,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
       >{bracketed_linemacro_arg:aa\\n  @mymacro{@emph ,\\n   ggg} }
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:jj @var{T}}
+      >{raw:jj @var{T}}
   *normal_command@quotation C7 l14:@lm
    *arguments_line C1
     *block_line_arg C3
@@ -60,10 +60,10 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
    >macro_expansion<start;1><p:2>
     >*macro_call@mymacro C2
      >*brace_arg C1
-      >{macro_call_arg_text:@emph }
+      >{raw:@emph }
      >*brace_arg C2
       >{spaces_before_argument:\\n}
-      >{macro_call_arg_text:   ggg}
+      >{raw:   ggg}
    *normal_command@table C3 l14:@mymacro
     *arguments_line C1
      *block_line_arg C3

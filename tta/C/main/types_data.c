@@ -81,7 +81,6 @@ const TYPE_DATA type_data[] = {
 {"macro_call_line", TF_command, CM_macro_call_line_command},
 {"rmacro_call_line", TF_command, CM_rmacro_call_line_command},
 {"linemacro_call", TF_command, CM_linemacro_call_command},
-{"macro_call_arg_text", TF_text, CM_NONE},
 {"bracketed_linemacro_arg", TF_text, CM_NONE},
 {"text", TF_text, CM_NONE},
 {"_converted", TF_text, CM_NONE},

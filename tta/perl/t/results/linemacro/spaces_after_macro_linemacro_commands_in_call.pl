@@ -57,13 +57,13 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
     >*linemacro_call@mylinecommand C3
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@mymac}
+      >{raw:@mymac}
      >*linemacro_arg C2
       >{spaces_before_argument: }
       >{bracketed_linemacro_arg:aa}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@mymac {bb}}
+      >{raw:@mymac {bb}}
   *normal_command@defblock C3 l15:@mylinecommand
    *arguments_line C1
     *block_line_arg C1
@@ -105,13 +105,13 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
    >*linemacro_call@mylinecommand C3
     >*linemacro_arg C2
      >{spaces_before_argument: }
-     >{macro_call_arg_text:@mylinemac}
+     >{raw:@mylinemac}
     >*linemacro_arg C2
      >{spaces_before_argument: }
      >{bracketed_linemacro_arg:Fun}
     >*linemacro_arg C2
      >{spaces_before_argument: }
-     >{macro_call_arg_text:{other} and remaining}
+     >{raw:{other} and remaining}
   *normal_command@defblock C3 l17:@mylinecommand
    *arguments_line C1
     *block_line_arg C1
@@ -132,10 +132,10 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
        >linemacro_expansion<start;3>
         >*linemacro_call@mylinemac C2
          >*linemacro_arg C1
-          >{macro_call_arg_text:}}
+          >{raw:}}
          >*linemacro_arg C2
           >{spaces_before_argument: }
-          >{macro_call_arg_text:A Fun B {other} and remaining}
+          >{raw:A Fun B {other} and remaining}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

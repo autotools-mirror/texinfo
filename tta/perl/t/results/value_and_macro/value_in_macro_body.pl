@@ -39,7 +39,7 @@ $result_tree_text{'value_in_macro_body'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@testvaluebody C1
      >*brace_arg C1
-      >{macro_call_arg_text:macro_arg1}
+      >{raw:macro_arg1}
    *normal_command@emph C1 l7:@testvaluebody
    >SOURCEMARKS
    >macro_expansion<end;1>

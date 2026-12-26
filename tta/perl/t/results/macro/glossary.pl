@@ -122,13 +122,13 @@ $result_tree_text{'glossary'} = '*document_root C5
    >macro_expansion<start;1><p:4>
     >*macro_call@gentry C3
      >*brace_arg C1
-      >{macro_call_arg_text:id1}
+      >{raw:id1}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:name1}
+      >{raw:name1}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:text1, arg1 }
+      >{raw:text1, arg1 }
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<1><p:5>
    >expanded_conditional_command<start;1><p:4>
@@ -177,7 +177,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     >*macro_call@expandglossary C2
      >{spaces_after_cmd_before_arg: }
      >*brace_arg C1
-      >{macro_call_arg_text:@glossarytext{}}
+      >{raw:@glossarytext{}}
     *arguments_line C1
      {macro_line: expandglossary{glossary}\\n}
     {raw:@unmacro glossarytext\\n}
@@ -220,13 +220,13 @@ $result_tree_text{'glossary'} = '*document_root C5
    >macro_expansion<start;3><p:29>
     >*macro_call@gentry C3
      >*brace_arg C1
-      >{macro_call_arg_text:id2}
+      >{raw:id2}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:name2}
+      >{raw:name2}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:text2}
+      >{raw:text2}
    >expanded_conditional_command<start;2><p:29>
     >*normal_command@ifhtml C1 glossary.texi:l43:@gentry
      >*arguments_line C1
@@ -273,7 +273,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     >*macro_call@expandglossary C2
      >{spaces_after_cmd_before_arg: }
      >*brace_arg C1
-      >{macro_call_arg_text:@glossarytext{}}
+      >{raw:@glossarytext{}}
     *arguments_line C1
      {macro_line: expandglossary{glossary}\\n}
     {raw:@unmacro glossarytext\\n}

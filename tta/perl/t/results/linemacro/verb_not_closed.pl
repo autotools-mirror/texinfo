@@ -29,7 +29,7 @@ $result_tree_text{'verb_not_closed'} = '*document_root C1
     >*linemacro_call@mycommand C1
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@verb{: in verb\\n\\n}
+      >{raw:@verb{: in verb\\n\\n}
   *paragraph C1
    *normal_command@verb C1 l6:@mycommand
     *brace_container C5

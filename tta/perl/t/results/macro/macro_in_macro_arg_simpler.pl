@@ -44,7 +44,7 @@ $result_tree_text{'macro_in_macro_arg_simpler'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@macrothree C1
      >*brace_arg C1
-      >{macro_call_arg_text:@macrooneone{}text for macro2}
+      >{raw:@macrooneone{}text for macro2}
    >macro_expansion<start;2>
     >*macro_call@macrooneone C1
      >*brace_arg

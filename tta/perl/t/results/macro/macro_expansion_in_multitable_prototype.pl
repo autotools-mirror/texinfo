@@ -78,7 +78,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >macro_expansion<start;4><p:2>
        >*macro_call@endbrace C1
         >*brace_arg C1
-         >{macro_call_arg_text:@code{l}}
+         >{raw:@code{l}}
       *normal_command@code C1 l9:@endbrace
        *brace_container C1
         {normal_text:l}
@@ -92,7 +92,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >macro_expansion<start;5><p:2>
        >*macro_call@endbrace C1
         >*brace_arg C1
-         >{macro_call_arg_text:T}
+         >{raw:T}
      {spaces_after_argument:\\n}
    *multitable_body C1
     *row C5

@@ -84,7 +84,7 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    >macro_expansion<start;3><p:1>
     >*macro_call@numberfileflag C1
      >*brace_arg C1
-      >{macro_call_arg_text:900}
+      >{raw:900}
    >macro_expansion<end;3><p:16>
   {empty_line:\\n}
   *normal_command@set C2

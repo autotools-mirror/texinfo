@@ -41,11 +41,11 @@ $result_tree_text{'double_macro_expansion_in_set_arg_comment'} = '*document_root
    >macro_expansion<start;1><p:1>
     >*macro_call@callmymac C1
      >*brace_arg C1
-      >{macro_call_arg_text:flag}
+      >{raw:flag}
    >macro_expansion<start;2><p:1>
     >*macro_call@mymac C1
      >*brace_arg C1
-      >{macro_call_arg_text:flag}
+      >{raw:flag}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }

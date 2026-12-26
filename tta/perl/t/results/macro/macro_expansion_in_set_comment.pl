@@ -28,7 +28,7 @@ $result_tree_text{'macro_expansion_in_set_comment'} = '*document_root C1
    >macro_expansion<start;1><p:1>
     >*macro_call@mymac C1
      >*brace_arg C1
-      >{macro_call_arg_text:v}
+      >{raw:v}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }

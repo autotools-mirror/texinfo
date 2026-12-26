@@ -69,7 +69,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    >macro_expansion<start;1>
     >*macro_call@testallowcodebreakspara C1
      >*brace_arg C1
-      >{macro_call_arg_text:0}
+      >{raw:0}
    *normal_command@code C1 l21:@testallowcodebreakspara
     *brace_container C1
      {normal_text:1aaa}
@@ -165,7 +165,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    >macro_expansion<start;3>
     >*macro_call@testallowcodebreakspara C1
      >*brace_arg C1
-      >{macro_call_arg_text:1}
+      >{raw:1}
    *normal_command@code C1 l26:@testallowcodebreakspara
     *brace_container C1
      {normal_text:1aaa}
@@ -256,7 +256,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      >macro_expansion<start;5>
       >*macro_call@testallowcodebreakspara C1
        >*brace_arg C1
-        >{macro_call_arg_text:w}
+        >{raw:w}
      *normal_command@code C1 l30:@testallowcodebreakspara
       *brace_container C1
        {normal_text:1aaa}
@@ -349,7 +349,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    >macro_expansion<start;6>
     >*macro_call@testallowcodebreakspara C1
      >*brace_arg C1
-      >{macro_call_arg_text:2}
+      >{raw:2}
    *normal_command@code C1 l39:@testallowcodebreakspara
     *brace_container C1
      {normal_text:1aaa}

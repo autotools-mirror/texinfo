@@ -31,10 +31,10 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
     >*linemacro_call@test C2
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:foo}
+      >{raw:foo}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:(bar, baz)@\\n continuation line}
+      >{raw:(bar, baz)@\\n continuation line}
   *normal_command@deffn C3 l8:@test
    *def_line C1 l8:@test
    |def_command:{deffn}
@@ -88,10 +88,10 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    >*linemacro_call@test C2
     >*linemacro_arg C2
      >{spaces_before_argument: }
-     >{macro_call_arg_text:foo@ b}
+     >{raw:foo@ b}
     >*linemacro_arg C2
      >{spaces_before_argument: }
-     >{macro_call_arg_text:(bar, baz) rest@ and more}
+     >{raw:(bar, baz) rest@ and more}
   *normal_command@deffn C3 l10:@test
    *def_line C1 l10:@test
    |def_command:{deffn}
@@ -151,10 +151,10 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    >*linemacro_call@test C2
     >*linemacro_arg C2
      >{spaces_before_argument: }
-     >{macro_call_arg_text:foo}
+     >{raw:foo}
     >*linemacro_arg C2
      >{spaces_before_argument: }
-     >{macro_call_arg_text:(bar, baz)@@}
+     >{raw:(bar, baz)@@}
   *normal_command@deffn C3 l12:@test
    *def_line C1 l12:@test
    |def_command:{deffn}

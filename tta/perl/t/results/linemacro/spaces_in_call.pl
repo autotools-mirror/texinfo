@@ -30,7 +30,7 @@ $result_tree_text{'spaces_in_call'} = '*document_root C1
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mylinecommand C1
      >*linemacro_arg C1
-      >{macro_call_arg_text:{a b}{c d}{rest}}
+      >{raw:{a b}{c d}{rest}}
   *normal_command@defblock C3 l7:@mylinecommand
    *arguments_line C1
     *block_line_arg C1

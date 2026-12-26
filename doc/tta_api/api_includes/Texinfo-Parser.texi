@@ -587,14 +587,6 @@ Text of the argument of a user defined linemacro call in bracket.  It does not
 contain the braces.  It should not appear directly in the tree as the user
 defined linemacro call is replaced by the linemacro body.
 
-@item macro_call_arg_text
-@anchor{Texinfo@asis{::}Parser macro_call_arg_text}
-
-Macro call arguments texts.  Linemacro call arguments when the
-arguments are not bracketed.  These elements should not
-appear directly in the tree, as the macro calls are replaced by the
-expansion of the macro bodies.
-
 @item macro_line
 @anchor{Texinfo@asis{::}Parser macro_line}
 
@@ -658,6 +650,10 @@ Text in an environment where it should be kept as is (in @code{@@verbatim},
 @code{@@verb}, @code{@@macro} body) and in argument to some special line commands
 whose arguments aren't subject to the usual macro expansion.  For example
 @code{@@set}, @code{@@unmacro}, @code{@@comment}.
+
+Also macro call arguments texts and linemacro call arguments when the
+arguments are not bracketed.  In that case, not directly in the tree,
+as the macro calls are replaced by the expansion of the macro bodies.
 
 @item spaces_at_end
 @anchor{Texinfo@asis{::}Parser spaces_at_end}

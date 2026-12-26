@@ -32,10 +32,10 @@ $result_tree_text{'comment_in_linemacro_call'} = '*document_root C1
     >*linemacro_call@lm C2
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@code{\\nsomething @comment in}}
+      >{raw:@code{\\nsomething @comment in}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:out}
+      >{raw:out}
    *normal_command@code C1 l7:@lm
     *brace_container C4
      {normal_text:\\n}

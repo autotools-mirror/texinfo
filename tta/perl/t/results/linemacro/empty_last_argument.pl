@@ -39,7 +39,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
      >*linemacro_call@defbuiltin C2
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:foo}
+       >{raw:foo}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{bracketed_linemacro_arg:}
@@ -73,7 +73,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
      >*linemacro_call@defbuiltin C1
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:foo}
+       >{raw:foo}
     *index_entry_command@BIindex C1 l10:@defbuiltin
     |index_entry:I{BI,2}
      *line_arg C3
@@ -102,7 +102,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
      >*linemacro_call@defbuiltin C2
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:foo}
+       >{raw:foo}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{bracketed_linemacro_arg:{}}

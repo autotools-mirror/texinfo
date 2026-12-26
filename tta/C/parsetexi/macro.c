@@ -315,7 +315,7 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
   size_t args_nr = 1;
   int whitespaces_len;
   ELEMENT *argument = new_element (ET_brace_arg);
-  ELEMENT *argument_content = new_text_element (ET_macro_call_arg_text);
+  ELEMENT *argument_content = new_text_element (ET_raw);
   const STRING_LIST *formal_args_list = lookup_extra_string_list (macro,
                                                        AI_key_formal_args);
 
@@ -414,8 +414,7 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
 
                   /* new argument */
                   argument = new_element (ET_brace_arg);
-                  argument_content
-                    = new_text_element (ET_macro_call_arg_text);
+                  argument_content = new_text_element (ET_raw);
                   add_to_element_contents (current, argument);
                   args_nr++;
                   arg = argument_content->e.text;
@@ -471,7 +470,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
   int spaces_nr;
   size_t i;
   ELEMENT *argument = new_element (ET_linemacro_arg);
-  ELEMENT *argument_content = new_text_element (ET_macro_call_arg_text);
+  ELEMENT *argument_content = new_text_element (ET_raw);
   const STRING_LIST *formal_args_list = lookup_extra_string_list (macro,
                                                        AI_key_formal_args);
 
@@ -612,8 +611,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
                 = new_text_element (ET_spaces_before_argument);
 
               argument = new_element (ET_linemacro_arg);
-              argument_content
-                = new_text_element (ET_macro_call_arg_text);
+              argument_content = new_text_element (ET_raw);
               counter_push (&argument_brace_groups, argument_content, 0);
 
               add_to_element_contents (current, argument);

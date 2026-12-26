@@ -30,10 +30,10 @@ $result_tree_text{'macro_name_with_hyphen'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@macro-one C2
      >*brace_arg C1
-      >{macro_call_arg_text:blah}
+      >{raw:blah}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@code{bli-bli}}
+      >{raw:@code{bli-bli}}
    *normal_command@code C1 l5:@macro-one
     *brace_container C1
      {normal_text:bli-bli}

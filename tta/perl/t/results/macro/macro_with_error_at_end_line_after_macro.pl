@@ -28,7 +28,7 @@ $result_tree_text{'macro_with_error_at_end_line_after_macro'} = '*document_root 
    >macro_expansion<start;1><p:1>
     >*macro_call@witherror C1
      >*brace_arg C1
-      >{macro_call_arg_text:aaa}
+      >{raw:aaa}
   *normal_command@center C1 l5:@witherror
    *line_arg C1
     {spaces_before_argument:\\n}

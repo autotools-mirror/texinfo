@@ -45,10 +45,10 @@ $result_tree_text{'form_feeds'} = '*document_root C1
      >{spaces_after_cmd_before_arg:  \\f}
      >*brace_arg C2
       >{spaces_before_argument: \\f }
-      >{macro_call_arg_text:arg1\\f}
+      >{raw:arg1\\f}
      >*brace_arg C2
       >{spaces_before_argument:\\f }
-      >{macro_call_arg_text:arg2}
+      >{raw:arg2}
   {empty_line:\\f}
   {spaces_before_paragraph: }
   *paragraph C1

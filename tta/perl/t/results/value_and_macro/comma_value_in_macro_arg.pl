@@ -41,7 +41,7 @@ $result_tree_text{'comma_value_in_macro_arg'} = '*document_root C1
      >{spaces_after_cmd_before_arg: }
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:arg1 @value{comma} arg2 }
+      >{raw:arg1 @value{comma} arg2 }
    *normal_command@emph C1 l7:@macro1
     *brace_container C1
      {normal_text:arg1 , arg2 }

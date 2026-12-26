@@ -31,13 +31,13 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
     >*linemacro_call@mycommand C3
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@anchor{aa}}
+      >{raw:@anchor{aa}}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:definite}
+      >{raw:definite}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:and @code{more}}
+      >{raw:and @code{more}}
   *normal_command@anchor C1 l5:@mycommand
   |target_identifier:{aa}
    *brace_arg C1
@@ -61,10 +61,10 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
       >{bracketed_linemacro_arg:a\\n  protected}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:in}
+      >{raw:in}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@var{the\\n call}}
+      >{raw:@var{the\\n call}}
    {normal_text:  protected, in }
    *normal_command@var C1 l9:@mycommand
    >SOURCEMARKS

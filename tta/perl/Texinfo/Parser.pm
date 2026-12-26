@@ -574,13 +574,6 @@ Text of the argument of a user defined linemacro call in bracket.  It does not
 contain the braces.  It should not appear directly in the tree as the user
 defined linemacro call is replaced by the linemacro body.
 
-=item macro_call_arg_text
-
-Macro call arguments texts.  Linemacro call arguments when the
-arguments are not bracketed.  These elements should not
-appear directly in the tree, as the macro calls are replaced by the
-expansion of the macro bodies.
-
 =item macro_line
 
 Text appearing on a C<@macro>, C<@linemacro> or C<@rmacro> line after
@@ -634,6 +627,10 @@ Text in an environment where it should be kept as is (in C<@verbatim>,
 C<@verb>, C<@macro> body) and in argument to some special line commands
 whose arguments aren't subject to the usual macro expansion.  For example
 C<@set>, C<@unmacro>, C<@comment>.
+
+Also macro call arguments texts and linemacro call arguments when the
+arguments are not bracketed.  In that case, not directly in the tree,
+as the macro calls are replaced by the expansion of the macro bodies.
 
 =item spaces_at_end
 

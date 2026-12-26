@@ -31,7 +31,7 @@ $result_tree_text{'ifset_in_macro'} = '*document_root C1
     >*macro_call@note C1
      >*brace_arg C2
       >{spaces_before_argument:\\n}
-      >{macro_call_arg_text:arg\\n}
+      >{raw:arg\\n}
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifset C4 l9:@note
      >*arguments_line C1

@@ -30,7 +30,7 @@ $result_tree_text{'recursive_call_in_argument'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@anorecurse C1
      >*brace_arg C1
-      >{macro_call_arg_text:@anorecurse{}}
+      >{raw:@anorecurse{}}
    >macro_expansion<end;1><p:1>
 ';
 

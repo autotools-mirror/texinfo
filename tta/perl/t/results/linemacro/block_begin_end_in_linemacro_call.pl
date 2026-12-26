@@ -166,10 +166,10 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
      >macro_expansion<start;1>
       >*macro_call@mymac C2
        >*brace_arg C1
-        >{macro_call_arg_text:arg1}
+        >{raw:arg1}
        >*brace_arg C2
         >{spaces_before_argument: }
-        >{macro_call_arg_text:arg2}
+        >{raw:arg2}
    *normal_command@defline C1 l38:@mymac
    |def_command:{defline}
    |original_def_cmdname:{defline}
@@ -180,7 +180,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
       >*linemacro_call@lm C1
        >*linemacro_arg C2
         >{spaces_before_argument: }
-        >{macro_call_arg_text:{arg1} {arg2}}
+        >{raw:{arg1} {arg2}}
      *def_category C1
       *def_line_arg C1
        {normal_text:b}

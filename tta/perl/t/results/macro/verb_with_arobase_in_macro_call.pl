@@ -31,10 +31,10 @@ $result_tree_text{'verb_with_arobase_in_macro_call'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@showarg C2
      >*brace_arg C1
-      >{macro_call_arg_text:@verb{, commas ,}}
+      >{raw:@verb{, commas ,}}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@verb{@ arobase @}}
+      >{raw:@verb{@ arobase @}}
    *normal_command@verb C1 l6:@showarg
     *brace_container C3
      {verb_delimiter:,}

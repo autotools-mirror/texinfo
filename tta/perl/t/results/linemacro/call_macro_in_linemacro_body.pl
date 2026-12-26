@@ -53,10 +53,10 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
    >macro_expansion<start;1><p:1>
     >*macro_call@mymacro C2
      >*brace_arg C1
-      >{macro_call_arg_text:@code{}\\n@var{something}\\nnow second arg: gg }
+      >{raw:@code{}\\n@var{something}\\nnow second arg: gg }
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:yy \\n  zz}
+      >{raw:yy \\n  zz}
   *normal_command@table C4 l14:@mymacro
    *arguments_line C1
     *block_line_arg C3

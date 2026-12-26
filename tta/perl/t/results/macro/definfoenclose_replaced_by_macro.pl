@@ -37,7 +37,7 @@ $result_tree_text{'definfoenclose_replaced_by_macro'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@phoo C1
      >*brace_arg C1
-      >{macro_call_arg_text:aa}
+      >{raw:aa}
    >macro_expansion<end;1><p:6>
 ';
 

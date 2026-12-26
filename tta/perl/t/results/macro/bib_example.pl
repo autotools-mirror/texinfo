@@ -968,7 +968,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >macro_expansion<start;1>
     >*macro_call@mybibuselist C1
      >*brace_arg C1
-      >{macro_call_arg_text:References}
+      >{raw:References}
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:%% my-bib-macros.texi ends here}
@@ -992,7 +992,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >macro_expansion<start;2>
     >*macro_call@mybibsetrefnode C1
      >*brace_arg C1
-      >{macro_call_arg_text:References}
+      >{raw:References}
     *line_following_arg C2
      {spaces_before_argument: }
      {raw:mybiblist}
@@ -1104,7 +1104,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >macro_expansion<start;4><p:33>
     >*macro_call@mybibcite C1
      >*brace_arg C1
-      >{macro_call_arg_text:LaTeX2e}
+      >{raw:LaTeX2e}
    >ignored_conditional_block<2><p:33>
     >*normal_command@ifclear C3 bib-example.texi:l43:@mybibcite
      >*arguments_line C1
@@ -1137,10 +1137,10 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >macro_expansion<start;5>
     >*macro_call@mybibmakeref C2
      >*brace_arg C1
-      >{macro_call_arg_text:@mybibnode{}}
+      >{raw:@mybibnode{}}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:LaTeX2e}
+      >{raw:LaTeX2e}
    *normal_command@ref C2 bib-example.texi:l43:@mybibmakeref
     *brace_arg C1
     |node_content:A{0|0}
@@ -1215,7 +1215,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     >macro_expansion<start;8><p:1>
      >*macro_call@mybibitem C1
       >*brace_arg C1
-       >{macro_call_arg_text:LaTeX2e}
+       >{raw:LaTeX2e}
     >ignored_conditional_block<3><p:1>
      >*normal_command@ifclear C5 bib-example.texi:l51:@mybibitem
       >*arguments_line C1

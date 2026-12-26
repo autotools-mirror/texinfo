@@ -65,7 +65,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    >macro_expansion<start;1>
     >*macro_call@phooindex C1
      >*brace_arg C1
-      >{macro_call_arg_text:maa}
+      >{raw:maa}
    >macro_expansion<end;1><p:7>
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l12
@@ -253,7 +253,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    >macro_expansion<start;4>
     >*macro_call@phooindex C1
      >*brace_arg C1
-      >{macro_call_arg_text:mmm}
+      >{raw:mmm}
    >macro_expansion<end;4><p:7>
   {empty_line:\\n}
   *normal_command@printindex C1 l54

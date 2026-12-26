@@ -38,7 +38,7 @@ $result_tree_text{'texinfo_command_alias'} = '*document_root C1
     >*macro_call@mystrong C1
     >|alias_of:{strong}
      >*brace_arg C1
-      >{macro_call_arg_text:aa}
+      >{raw:aa}
    >macro_expansion<end;1><p:6>
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l9

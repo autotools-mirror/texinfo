@@ -36,7 +36,7 @@ $result_tree_text{'macro_expands_to_empty'} = '*document_root C1
    >macro_expansion<start;2>
     >*macro_call@foo C1
      >*brace_arg C1
-      >{macro_call_arg_text:aa}
+      >{raw:aa}
    >macro_expansion<end;2><p:2>
 ';
 

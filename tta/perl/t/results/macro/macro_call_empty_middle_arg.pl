@@ -32,13 +32,13 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@threea C3
      >*brace_arg C1
-      >{macro_call_arg_text:j}
+      >{raw:j}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:k}
+      >{raw:k}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:l}
+      >{raw:l}
    {normal_text:second k,\\n}
    {normal_text:third l,\\n}
    >SOURCEMARKS
@@ -50,12 +50,12 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    >macro_expansion<start;2>
     >*macro_call@threea C3
      >*brace_arg C1
-      >{macro_call_arg_text:m}
+      >{raw:m}
      >*brace_arg C1
       >{spaces_before_argument: }
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:n}
+      >{raw:n}
    {normal_text:second ,\\n}
    {normal_text:third n,\\n}
    >SOURCEMARKS
@@ -67,10 +67,10 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    >macro_expansion<start;3>
     >*macro_call@threea C3
      >*brace_arg C1
-      >{macro_call_arg_text:o}
+      >{raw:o}
      >*brace_arg
      >*brace_arg C1
-      >{macro_call_arg_text:p}
+      >{raw:p}
    {normal_text:second ,\\n}
    {normal_text:third p,\\n}
    >SOURCEMARKS

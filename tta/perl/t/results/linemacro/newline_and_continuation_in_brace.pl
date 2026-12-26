@@ -34,13 +34,13 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
      >*linemacro_call@mylinecommand C3
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:a@code{b c}d}
+       >{raw:a@code{b c}d}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{bracketed_linemacro_arg:some arg @\\n   b}
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:{next @\\n   last} line}
+       >{raw:{next @\\n   last} line}
      {spaces_before_argument:\\n}
    *normal_command@defline C1 l9:@mylinecommand
    |def_command:{defline}

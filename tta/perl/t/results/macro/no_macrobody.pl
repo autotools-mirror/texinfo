@@ -38,7 +38,7 @@ $result_tree_text{'no_macrobody'} = '*document_root C1
    >macro_expansion<start;2>
     >*macro_call@nomacrobody C1
      >*brace_arg C1
-      >{macro_call_arg_text:arg brace}
+      >{raw:arg brace}
    >macro_expansion<end;2>
 ';
 

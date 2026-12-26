@@ -51,7 +51,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
      >macro_expansion<start;2><p:13>
       >*macro_call@end-file-name C1
        >*brace_arg C1
-        >{macro_call_arg_text:info}
+        >{raw:info}
      >macro_expansion<end;2><p:31>
      {spaces_after_argument:\\n}
    {empty_line:\\n}
@@ -198,7 +198,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    >macro_expansion<start;7>
     >*macro_call@end-file-name C1
      >*brace_arg C1
-      >{macro_call_arg_text:info}
+      >{raw:info}
    >macro_expansion<end;7><p:18>
 ';
 

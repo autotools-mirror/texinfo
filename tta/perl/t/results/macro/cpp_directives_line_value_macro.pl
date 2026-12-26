@@ -74,7 +74,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    >macro_expansion<start;3><p:2>
     >*macro_call@numberfileflag C1
      >*brace_arg C1
-      >{macro_call_arg_text:900}
+      >{raw:900}
    >macro_expansion<end;3><p:17>
   {empty_line:\\n}
   *normal_command@set C2

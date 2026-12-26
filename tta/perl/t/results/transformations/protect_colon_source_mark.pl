@@ -30,7 +30,7 @@ $result_tree_text{'protect_colon_source_mark'} = '*document_root C1
    >macro_expansion<start;1><p:9>
     >*macro_call@klm C1
      >*brace_arg C1
-      >{macro_call_arg_text:nop}
+      >{raw:nop}
    *normal_command@asis C1
     *brace_container C1
      {normal_text::}

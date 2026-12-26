@@ -52,7 +52,7 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
        >{bracketed_linemacro_arg:@inside {X} {Y}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:( remaining, type typed )}
+       >{raw:( remaining, type typed )}
      {spaces_before_argument:\\n}
    *normal_command@defline C1 l11:@outside
    |def_command:{defline}
@@ -74,7 +74,7 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
           >{bracketed_linemacro_arg:X}
          >*linemacro_arg C2
           >{spaces_before_argument: }
-          >{macro_call_arg_text:{Y}} ( remaining, type typed )}
+          >{raw:{Y}} ( remaining, type typed )}
      {spaces: }
      {delimiter:(}
      {spaces: }

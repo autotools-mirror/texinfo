@@ -36,7 +36,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
       >{bracketed_linemacro_arg:something protected}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:}
+      >{raw:}
    {normal_text:second ||\\n}
    {normal_text:third ||}
    >SOURCEMARKS
@@ -53,7 +53,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    >linemacro_expansion<start;2>
     >*linemacro_call@lm C1
      >*linemacro_arg C1
-      >{macro_call_arg_text:}
+      >{raw:}
    {normal_text:second ||\\n}
    {normal_text:third ||}
    >SOURCEMARKS
@@ -74,10 +74,10 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
       >{bracketed_linemacro_arg:aaa\\n  }
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:rest}
+      >{raw:rest}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:}
+      >{raw:}
    {normal_text:  |\\n}
    {normal_text:second |rest|\\n}
    {normal_text:third ||}

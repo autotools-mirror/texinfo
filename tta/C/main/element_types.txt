@@ -40,6 +40,8 @@ normal_command                       command
 after_menu_description_line               text
 space_at_end_menu_node                    text
 empty_line                                text,leading_space
+# macro body, ignored inline and block arg, lineraw command arg, verb,
+# macro and linemacro (if not bracketed) call arguments texts
 raw                                       text
 ignorable_spaces_after_command            text,leading_space,ignorable_text
 spaces_at_end                             text,ignorable_text
@@ -147,8 +149,7 @@ macro_call_line                           command    macro_call_line_command
 rmacro_call_line                          command    rmacro_call_line_command
 linemacro_call                            command    linemacro_call_command
 
-# macro and linemacro (if not bracketed) call arguments texts
-macro_call_arg_text                       text
+# implicit braces
 bracketed_linemacro_arg                    text
 
 # virtual type not corresponding to a specific element in tree, but

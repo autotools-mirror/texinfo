@@ -29,7 +29,7 @@ $result_tree_text{'verb_with_arobase_in_linemacro_call'} = '*document_root C1
     >*linemacro_call@mycommand C1
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@verb{@ in verb @} and next\\n}
+      >{raw:@verb{@ in verb @} and next\\n}
   *paragraph C3
    *normal_command@verb C1 l5:@mycommand
     *brace_container C3

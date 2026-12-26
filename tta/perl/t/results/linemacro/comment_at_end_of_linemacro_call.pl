@@ -38,7 +38,7 @@ $result_tree_text{'comment_at_end_of_linemacro_call'} = '*document_root C1
         >{bracketed_linemacro_arg:something protected}
        >*linemacro_arg C2
         >{spaces_before_argument: }
-        >{macro_call_arg_text:something }
+        >{raw:something }
      {normal_text:something}
      {spaces_after_argument: }
      >SOURCEMARKS

@@ -30,7 +30,7 @@ $result_tree_text{'no_arguments'} = '*document_root C1
    >linemacro_expansion<start;1>
     >*linemacro_call@noarg C1
      >*linemacro_arg C1
-      >{macro_call_arg_text:}
+      >{raw:}
    >linemacro_expansion<end;1><p:5>
   {empty_line:\\n}
   *paragraph C1
@@ -40,7 +40,7 @@ $result_tree_text{'no_arguments'} = '*document_root C1
     >*linemacro_call@noarg C1
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:A B}
+      >{raw:A B}
    >linemacro_expansion<end;2><p:5>
   {empty_line:\\n}
   *paragraph C1

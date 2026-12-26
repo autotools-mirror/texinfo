@@ -125,10 +125,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        >*linemacro_call@param C2
         >*linemacro_arg C2
          >{spaces_before_argument: }
-         >{macro_call_arg_text:a}
+         >{raw:a}
         >*linemacro_arg C2
          >{spaces_before_argument: }
-         >{macro_call_arg_text:array_like}
+         >{raw:array_like}
        {spaces_before_argument:\\n}
      *normal_command@defline C1 l19:@param
      |def_command:{defline}
@@ -163,10 +163,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        >*linemacro_call@param C2
         >*linemacro_arg C2
          >{spaces_before_argument: }
-         >{macro_call_arg_text:n}
+         >{raw:n}
         >*linemacro_arg C2
          >{spaces_before_argument: }
-         >{macro_call_arg_text:int, optional}
+         >{raw:int, optional}
      *normal_command@defline C1 l22:@param
      |def_command:{defline}
      |omit_def_name_space:{1}
@@ -205,10 +205,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        >*linemacro_call@param C2
         >*linemacro_arg C2
          >{spaces_before_argument: }
-         >{macro_call_arg_text:axis}
+         >{raw:axis}
         >*linemacro_arg C2
          >{spaces_before_argument: }
-         >{macro_call_arg_text:int, optional}
+         >{raw:int, optional}
      *normal_command@defline C1 l26:@param
      |def_command:{defline}
      |omit_def_name_space:{1}
@@ -242,10 +242,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        >*linemacro_call@returns C2
         >*linemacro_arg C2
          >{spaces_before_argument: }
-         >{macro_call_arg_text:out}
+         >{raw:out}
         >*linemacro_arg C2
          >{spaces_before_argument: }
-         >{macro_call_arg_text:complex ndarray}
+         >{raw:complex ndarray}
      *normal_command@defline C1 l29:@returns
      |def_command:{defline}
      |omit_def_name_space:{1}
@@ -279,7 +279,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        >*linemacro_call@raises C1
         >*linemacro_arg C2
          >{spaces_before_argument: }
-         >{macro_call_arg_text:IndexError}
+         >{raw:IndexError}
      *normal_command@defline C1 l32:@raises
      |def_command:{defline}
      |omit_def_name_space:{1}

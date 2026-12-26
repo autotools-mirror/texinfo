@@ -29,13 +29,13 @@ $result_tree_text{'verb_with_brace_in_linemacro_call'} = '*document_root C1
     >*linemacro_call@mycommand C3
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@verb{: in }}
+      >{raw:@verb{: in }}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:verb}
+      >{raw:verb}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text::} other last}
+      >{raw::} other last}
   *paragraph C2
    *normal_command@verb C1 l5:@mycommand
     *brace_container C3

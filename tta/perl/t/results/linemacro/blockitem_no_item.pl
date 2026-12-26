@@ -37,13 +37,13 @@ $result_tree_text{'blockitem_no_item'} = '*document_root C1
       >*linemacro_call@mycommand C3
        >*linemacro_arg C2
         >{spaces_before_argument: }
-        >{macro_call_arg_text:d}
+        >{raw:d}
        >*linemacro_arg C2
         >{spaces_before_argument: }
-        >{macro_call_arg_text:e}
+        >{raw:e}
        >*linemacro_arg C2
         >{spaces_before_argument: }
-        >{macro_call_arg_text:f @\\n@end itemize}
+        >{raw:f @\\n@end itemize}
      *normal_command@\\n
    *normal_command@end C1 l8:@mycommand
    |text_arg:{itemize}

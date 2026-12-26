@@ -32,7 +32,7 @@ $result_tree_text{'protect_in_body_one_arg'} = '*document_root C1
      >{spaces_after_cmd_before_arg: }
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@samp{f\\irst arg}}
+      >{raw:@samp{f\\irst arg}}
    *normal_command@emph C1 l5:@macroone
     *brace_container C1
      *normal_command@samp C1 l5:@macroone

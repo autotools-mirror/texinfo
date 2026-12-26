@@ -106,7 +106,7 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
     >*macro_call@mymacrowithargs C2
      >{spaces_after_cmd_before_arg: }
      >*brace_arg C1
-      >{macro_call_arg_text:an\\narg\\n\\nin macro}
+      >{raw:an\\narg\\n\\nin macro}
    {normal_text:now the arg an\\n}
    {normal_text:arg\\n}
   {empty_line:\\n}

@@ -1,5 +1,13 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/element_types.txt, tta/C/parsetexi/macro.c
+	(expand_macro_arguments, expand_linemacro_arguments),
+	tta/perl/Texinfo/ParserNonXS.pm (_expand_macro_arguments)
+	(_expand_linemacro_arguments): use 'raw' type for
+	'macro_call_arg_text' and remove macro_call_arg_text.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/api_for_swig/swig_element_types.h,
 	tta/C/main/element_types.txt, tta/C/main/types_data.h,
 	tta/C/parsetexi/parser.c (isolate_leading_trailing),

@@ -2801,7 +2801,7 @@ sub _expand_macro_arguments($$$$$) {
   push @{$current->{'contents'}}, $argument;
   my $argument_content
     = Texinfo::TreeElement::new({'text' => '',
-                                 'type' => 'macro_call_arg_text'});
+                                 'type' => 'raw'});
 
   my $args_total = scalar(@{$macro->{'extra'}->{'formal_args'}});
   my $name = $macro->{'extra'}->{'macro_name'};
@@ -2855,7 +2855,7 @@ sub _expand_macro_arguments($$$$$) {
             $args_nr++;
             $argument_content
               = Texinfo::TreeElement::new({'text' => '',
-                                           'type' => 'macro_call_arg_text'});
+                                           'type' => 'raw'});
             $line =~ s/^(\s*)//;
             if ($1 ne '') {
               push @{$argument->{'contents'}},
@@ -2921,7 +2921,7 @@ sub _expand_linemacro_arguments($$$$$) {
   push @{$current->{'contents'}}, $argument;
   my $argument_content
     = Texinfo::TreeElement::new({'text' => '',
-                                 'type' => 'macro_call_arg_text',});
+                                 'type' => 'raw',});
   # based on whitespace_chars_except_newline in XS parser
   if ($line =~ s/^([ \t\cK\f]+)//) {
     push @{$argument->{'contents'}},
@@ -2984,7 +2984,7 @@ sub _expand_linemacro_arguments($$$$$) {
           push @{$current->{'contents'}}, $argument;
           $argument_content
             = Texinfo::TreeElement::new({'text' => '',
-                                         'type' => 'macro_call_arg_text',});
+                                         'type' => 'raw',});
           push @{$argument->{'contents'}},
                 Texinfo::TreeElement::new({'text' => $separator,
                                  'type' => 'spaces_before_argument'});

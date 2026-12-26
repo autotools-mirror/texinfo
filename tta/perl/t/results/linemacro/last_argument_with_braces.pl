@@ -36,7 +36,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
        >{bracketed_linemacro_arg:my foo}
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:a last {} arg{ument}}
+       >{raw:a last {} arg{ument}}
      {spaces_before_argument:\\n}
    *normal_command@defline C1 l7:@defbuiltin
    |def_command:{defline}
@@ -106,7 +106,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
        >{bracketed_linemacro_arg:my foo}
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:{} {}}
+       >{raw:{} {}}
    *normal_command@defline C1 l9:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
@@ -163,7 +163,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
        >{bracketed_linemacro_arg:my foo}
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:{second arg} remaining on {line}}
+       >{raw:{second arg} remaining on {line}}
    *normal_command@defline C1 l11:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}

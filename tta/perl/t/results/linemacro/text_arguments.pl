@@ -31,13 +31,13 @@ $result_tree_text{'text_arguments'} = '*document_root C1
     >*linemacro_call@nospace C3
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:X}
+      >{raw:X}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:Y}
+      >{raw:Y}
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:Z}
+      >{raw:Z}
    *normal_command@bullet C1 l5:@nospace
     *brace_container
    {normal_text:Y}

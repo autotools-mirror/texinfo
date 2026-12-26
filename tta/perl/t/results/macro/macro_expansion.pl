@@ -36,10 +36,10 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
     >*macro_call@macroone C3
      >{spaces_after_cmd_before_arg: }
      >*brace_arg C1
-      >{macro_call_arg_text:first arg}
+      >{raw:first arg}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:second arg}
+      >{raw:second arg}
   *normal_command@verbatim C3 l9:@macroone
    *arguments_line C1
     *block_line_arg C1
@@ -60,7 +60,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >macro_expansion<start;2><p:18>
     >*macro_call@macroone C1
      >*brace_arg C1
-      >{macro_call_arg_text:aaa @samp{a macro , } bbb}
+      >{raw:aaa @samp{a macro , } bbb}
    *normal_command@samp C1 l11:@macroone
     *brace_container C1
      {normal_text:a macro , }
@@ -104,10 +104,10 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >macro_expansion<start;4><p:16>
     >*macro_call@macroone C2
      >*brace_arg C1
-      >{macro_call_arg_text:first arg}
+      >{raw:first arg}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@macroone{nested second arg}}
+      >{raw:@macroone{nested second arg}}
   *normal_command@verbatim C3 l15:@macroone
    *arguments_line C1
     *block_line_arg C1
@@ -128,12 +128,12 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >macro_expansion<start;5><p:15>
     >*macro_call@macroone C2
      >*brace_arg C1
-      >{macro_call_arg_text:first , arg}
+      >{raw:first , arg}
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<1><p:6>
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:{} \\ }
+      >{raw:{} \\ }
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<2>
       >>macro_arg_escape_backslash<3><p:1>
@@ -158,10 +158,10 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >macro_expansion<start;6><p:16>
     >*macro_call@macroone C2
      >*brace_arg C1
-      >{macro_call_arg_text:arg 1\\n\\nnow}
+      >{raw:arg 1\\n\\nnow}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:arg3\\n\\n}
+      >{raw:arg3\\n\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:now and \\n}

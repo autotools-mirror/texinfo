@@ -30,44 +30,44 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
    >macro_expansion<start;1>
     >*rmacro_call@cat C2
      >*brace_arg C1
-      >{macro_call_arg_text:@cat{@cat{@cat{@cat{@cat{na, to}, po}, co}, tu}, oto}}
+      >{raw:@cat{@cat{@cat{@cat{@cat{na, to}, po}, co}, tu}, oto}}
      >*brace_arg C1
-      >{macro_call_arg_text:tam}
+      >{raw:tam}
    >macro_expansion<start;2>
     >*rmacro_call@cat C2
      >*brace_arg C1
-      >{macro_call_arg_text:@cat{@cat{@cat{@cat{na, to}, po}, co}, tu}}
+      >{raw:@cat{@cat{@cat{@cat{na, to}, po}, co}, tu}}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:oto}
+      >{raw:oto}
    >macro_expansion<start;3>
     >*rmacro_call@cat C2
      >*brace_arg C1
-      >{macro_call_arg_text:@cat{@cat{@cat{na, to}, po}, co}}
+      >{raw:@cat{@cat{@cat{na, to}, po}, co}}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:tu}
+      >{raw:tu}
    >macro_expansion<start;4>
     >*rmacro_call@cat C2
      >*brace_arg C1
-      >{macro_call_arg_text:@cat{@cat{na, to}, po}}
+      >{raw:@cat{@cat{na, to}, po}}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:co}
+      >{raw:co}
    >macro_expansion<start;5>
     >*rmacro_call@cat C2
      >*brace_arg C1
-      >{macro_call_arg_text:@cat{na, to}}
+      >{raw:@cat{na, to}}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:po}
+      >{raw:po}
    >macro_expansion<start;6>
     >*rmacro_call@cat C2
      >*brace_arg C1
-      >{macro_call_arg_text:na}
+      >{raw:na}
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:to}
+      >{raw:to}
    >macro_expansion<end;6><p:4>
    >macro_expansion<end;5><p:6>
    >macro_expansion<end;4><p:8>

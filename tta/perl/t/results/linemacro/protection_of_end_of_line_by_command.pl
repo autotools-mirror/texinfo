@@ -29,7 +29,7 @@ $result_tree_text{'protection_of_end_of_line_by_command'} = '*document_root C1
     >*linemacro_call@lm C1
      >*linemacro_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@\\n}
+      >{raw:@\\n}
   *paragraph C2
    *normal_command@\\n
    {normal_text:bullet\\n}

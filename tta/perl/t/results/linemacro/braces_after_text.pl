@@ -32,10 +32,10 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
      >*linemacro_call@mymacro C3
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:text{in paren}}
+       >{raw:text{in paren}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
-       >{macro_call_arg_text:rest{in paren}}
+       >{raw:rest{in paren}}
       >*linemacro_arg C2
        >{spaces_before_argument: }
        >{bracketed_linemacro_arg:}

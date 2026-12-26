@@ -31,7 +31,7 @@ $result_tree_text{'arg_not_closed'} = '*document_root C1
     >*macro_call@foo C1
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:something\\n}
+      >{raw:something\\n}
    >macro_expansion<end;1><p:8>
 ';
 

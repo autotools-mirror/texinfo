@@ -45,7 +45,7 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
     >*macro_call@mymacro C1
      >*brace_arg C2
       >{spaces_before_argument:  }
-      >{macro_call_arg_text:x}
+      >{raw:x}
    >macro_expansion<end;4><p:19>
   {empty_line:\\n}
   *normal_command@macro C3 l7
@@ -82,7 +82,7 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
     >*macro_call@mytwo C1
      >*brace_arg C2
       >{spaces_before_argument:  }
-      >{macro_call_arg_text:x}
+      >{raw:x}
    >macro_expansion<end;8><p:12>
 ';
 

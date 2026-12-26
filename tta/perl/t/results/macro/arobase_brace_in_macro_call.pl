@@ -32,7 +32,7 @@ $result_tree_text{'arobase_brace_in_macro_call'} = '*document_root C1
     >*macro_call@simplemac C1
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@{ , @} }
+      >{raw:@{ , @} }
    *normal_command@{
    {normal_text: , }
    *normal_command@}
@@ -48,7 +48,7 @@ $result_tree_text{'arobase_brace_in_macro_call'} = '*document_root C1
     >*macro_call@simplemac C1
      >*brace_arg C2
       >{spaces_before_argument: }
-      >{macro_call_arg_text:@}
+      >{raw:@}
    *normal_command@|
    {normal_text:\\n}
    {normal_text:second: | , }
