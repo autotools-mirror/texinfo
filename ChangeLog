@@ -1,3 +1,11 @@
+2026-12-24  Gavin Smith <gavinsmith0123@gmail.com>
+
+	* doc/texinfo.texi (HTML Output Description):
+	Add more description of @contents, use CSS selectors to
+	describe where elements are found, add alternate @example
+	with longer lines for HTML output, add "css" or "html" arguments
+	to @example blocks.
+
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/parsetexi/macro.c (expand_linemacro_arguments),

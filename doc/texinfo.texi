@@ -20244,7 +20244,16 @@ Please feel free to email @email{bug-texinfo@@gnu.org} with any feedback
 that you feel could be helpful.
 @end cartouche
 
+Below, we use CSS element selector syntax to describe aspects of the
+structure of the HTML output; see
+@uref{https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors,
+CSS Selectors (MDN)} for a reference.
+
 @subheading Manual structure
+
+@ifnothtml
+@set narrowexamples
+@end ifnothtml
 
 If you are writing a program to read locally installed HTML files
 converted from Texinfo, for simplicity you may want to limit this to
@@ -20255,9 +20264,42 @@ When splitting by node, @command{texi2any} bases names of output HTML
 files on Texinfo node names in a predictable way.
 @xref{HTML Splitting} and @ref{HTML Xref} for more information.
 
+The Texinfo input file should use the @code{@@contents} command to output
+the table of contents and define a @samp{Top} node using the @code{@@top}
+command.  In the default split output, this leads the table of contents
+to be output in a file named @samp{index.html}.
+
+The table of contents is contained with a @code{<div>} element with
+an @code{id} attribute equal to @samp{SEC_Contents}, which in turn contains
+a @code{<div>} element with a class of @samp{contents}.  This means the
+links in the table of contents match the selector:
+
+@example css
+div#SEC_Contents div.contents a
+@end example
+
+A viewing program could extract these links to provide additional
+navigation features for the user, such as a navigation sidebar.
+
+Within each node, there is a navigation header containing links
+to nearby nodes in the document tree structure.  These links match the
+selector:
+
+@example css
+.nav-panel .nav-link a[rel]
+@end example
+
+The value of the @code{rel} attribute is one of @samp{next}, @samp{prev},
+@samp{up}, @samp{contents} or @samp{index}.  The @samp{contents} link is
+to the top-level table of contents, and the @samp{index} link is to the
+first index that occurs in the document.
+
 @subheading Cross-references to other Texinfo manuals
 
-Links to other Texinfo manuals are made with the @code{<a>} tag,
+@c TODO: discuss same-manual xrefs as well.  which part of the href should
+@c you use to get the node/anchor name?
+
+Links to other Texinfo manuals are made with the @code{<a>} element,
 with the web location of the target in the @code{href} attribute,
 and the name of the target Texinfo manual (corresponding to the fourth
 argument to @code{@@xref}; see @ref{Four and Five Arguments}) is placed
@@ -20269,12 +20311,19 @@ Customization}.}
 For example, here is a possible link to the @samp{Job Control} node
 within the @samp{bash} manual:
 
-@example
+@ifclear narrowexamples
+@example html
+<a data-manual="bash" href="https://www.gnu.org/software/bash/manual/html_node/Job-Control.html#Job-Control">Job Control</a>
+@end example
+@end ifclear
+@ifset narrowexamples
+@example html
 <a data-manual="bash" href="https://www.gnu.org/software/bash/
 manual/html_node/Job-Control.html#Job-Control">Job Control</a>
 @end example
 
 @noindent (This would all appear on a single line in the actual output.)
+@end ifset
 
 The value of the @code{data-manual} attribute could be used by a help
 browsing program to search for the manual on the user's computer, rather
@@ -20294,9 +20343,16 @@ reference to a manual split by node.)
 
 In the main table of contents (in the @samp{Top} node in @code{index.html}),
 links to the nodes containing indices are in @code{<a>} elements with the
-the @code{rel} attribute set to @samp{index}.  For example:
+the @code{rel} attribute set to @samp{index}.  This means the index
+links match the selector:
 
-@example
+@example css
+div.contents a[rel="index"]
+@end example
+
+For example:
+
+@example html
 <a id="toc-Index-of-Command-Line-Options-1"
    href="#Index-of-Command-Line-Options"
    rel="index">
@@ -20304,22 +20360,34 @@ Appendix H Index of Command Line Options
 </a>
 @end example
 
-The table of contents is contained with a @code{<div>} element with
-a @code{class} attribute equal to @samp{contents}.
 
-This aids in identifying index nodes, which can be used to provide an
-index search function to users.
+A viewing program could provide an index search function to users.  It
+could load all the HTML files containing indices when the manual is first
+loaded, or when the user starts to perform an index search.
 
-Within each index node, each index entry occurs as an @code{<a>} element
-inside an element with a class of @samp{printindex-index-entry}.  For
-example:
+Within each HTML file containing an index, entries for a single index
+are containing within a @code{<div>} element with class @samp{printindex}.
+Each index entry occurs as an @code{<a>} element
+inside an element with a class of @samp{printindex-index-entry}.
 
-@example
+This means the index entries match the selector:
+
+@example css
+div.printindex .printindex-index-entry a
+@end example
+
+Here is a simplified example of an index containing one entry:
+
+@example html
+<div class="printindex cp-index">
+<table class="index-entries-printindex cp-entries-printindex">
 <td class="printindex-index-entry">
 <a href="A4-Paper.html#index-A4-paper_002c-printing-on">
 A4 paper, printing on
 </a>
 </td>
+</table>
+</div>
 @end example
 
 Secondary or tertiary index entries appear as @code{<a>} elements inside
@@ -20330,7 +20398,7 @@ For example, the following shows a primary entry, followed by a secondary
 entry, followed by a tertiary entry.  In this example, only the tertiary
 entry has a link:
 
-@example
+@example html
 <tr>
   <td class="printindex-index-entry">
   asterisk (<code class="code">*?</code>)
