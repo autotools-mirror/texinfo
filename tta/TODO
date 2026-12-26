@@ -89,9 +89,6 @@ Revisit tests and CRLF?
 https://lists.gnu.org/archive/html/bug-texinfo/2026-10/msg00022.html
 
 
-Add shadow target/automatic nodes for sections without nodes to NEWS
-
-
 Document LATEX_TAGGED_PDF + NEWS, change variable name if needed in code
 and tests.
 To document LaTeX customization variable to get accessible PDF.  This adds

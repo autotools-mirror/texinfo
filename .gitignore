@@ -169,6 +169,7 @@ doc/short-sample-zh.log
 doc/short-sample-zh.toc
 doc/stamp-1
 doc/stamp-2
+doc/stamp-3
 doc/stamp-vti
 doc/texi2any_api.??
 doc/texi2any_api.??s
@@ -191,6 +192,7 @@ doc/texput.log
 doc/version.texi
 doc/version-stnd.texi
 doc/version-texi2any_api.texi
+doc/version-texinfo_swig.texi
 doc/wwwtemp
 
 doc/tta_api/*.t2p

@@ -1,0 +1,2005 @@
+\input texinfo.tex    @c -*-texinfo-*-
+
+@include version-texinfo_swig.texi
+
+@settitle GNU Texinfo @command{texi2any} SWIG module
+
+@copying
+This manual is for the GNU @code{Texinfo} SWIG module based
+on @command{texi2any} code (interface version 1, @value{UPDATED}).
+
+Copyright @copyright{} 2026 Free Software Foundation, Inc.
+
+@quotation
+Permission is granted to copy, distribute and/or modify this document
+under the terms of the GNU Free Documentation License, Version 1.3
+or any later version published by the Free Software Foundation;
+with no Invariant Sections, no Front-Cover Texts, and no Back-Cover
+Texts.  A copy of the license is included in the section entitled
+``GNU Free Documentation License'' in the Texinfo manual.
+@end quotation
+@end copying
+
+@dircategory Texinfo documentation system
+@direntry
+* Texinfo SWIG interface: (texinfo_swig).
+               SWIG module based on @command{texi2any} code
+@end direntry
+
+@syncodeindex vr fn
+
+@documentinfo
+@title GNU Texinfo SWIG interface
+@subtitle SWIG module based on @command{texi2any} code
+
+@author Patrice Dumas
+@end documentinfo
+
+@maketitle
+
+@summarycontents
+@contents
+
+
+@top Texinfo @command{texi2any} SWIG module
+
+This manual is for GNU Texinfo SWIG module based on @command{texi2any}
+code (interface version 1, @value{UPDATED}).
+
+
+@chapter Overview
+
+The Texinfo SWIG module interface provides access to selected code used
+internally by @command{texi2any}.  The interface allows to parse Texinfo into
+a tree representing the document, gather information on the document structure,
+access and create Texinfo tree elements and setup associated structuring
+information.  The module also provides a pull-parser interface to the Texinfo
+tree and conversion of the tree to a few specific formats of general use (and
+miscellaneous undocumented functions).
+
+Using an interface to @command{texi2any} code ensures compatibility with a
+reference implementation for parsing and structuring Texinfo input.  The
+interface hides the complexity of Texinfo code by providing data easier
+to manipulate, such as a parse tree, a list of nodes and many more.  Being tied
+to @command{texi2any} implementation, however, means that some changes are to
+be expected over time both in the interface and in the data.
+
+@url{https://www.swig.org/, SWIG} connects the C @command{texi2any} code to
+high-level languages.  Currently Perl and Python modules are implemented.
+Feel free to propose other languages among those supported by SWIG on
+@email{bug-texinfo@@gnu.org} if you are interested by the interface.
+
+This manual assumes some knowledge about the Texinfo format (@pxref{,,,
+texinfo, GNU Texinfo}).
+@c The parse tree is documented in details another manual. @c (@pxref{})
+Some knowledge of SWIG interfaces is required, namely
+how to use accessors automatically set up for structure fields.  In the
+manual, the fields are described, not the accessors as they are language
+dependant; examples, however, show how to use the accessors.
+
+Optional arguments of functions are denoted by @samp{@var{variable}=@var{default_value}}
+in function prototypes, meaning that @var{variable} is optional and default value is
+@var{default_value}.
+
+A distinct interface for @command{texi2any} HTML output customization
+also exists, quite different on many levels, described in its own manual
+(@pxref{,,, texi2any_api, GNU Texinfo @command{texi2any} Output
+Customization}).  
+
+
+@chapter Interface initialization and version
+
+The SWIG module is called @samp{Texinfo}.  Assuming that software is installed
+correctly, you import the module in a script or program using the usual language
+syntax, for example for Perl:
+
+@example Perl
+use Texinfo;
+@end example
+
+@findex setup
+You initialize the interface by calling the @code{setup} function.  The
+function has four optional argument that you should not set, or set
+to some kind of undefined value (@code{nil}, @code{undef}, @code{NULL},
+@code{None}...). For example, in Python:
+
+@example Python
+Texinfo.setup()
+@end example
+
+You get the interface version by accessing the @code{interface_version}
+variable, for example, in Perl:
+
+@vindex interface_version
+@example Perl
+BEGIN @{
+  if ($Texinfo::interface_version < 1) @{
+    die("Texinfo module is too old, update");
+  @}
+@}
+@end example
+
+
+@part Parsing a Texinfo document
+
+
+@chapter Parsing Texinfo input
+
+Texinfo code is parsed into a parse tree representing the input code,
+with text, @@-commands and other containers tree elements.  In addition,
+a @dfn{parsed document} is setup, which holds additional structuring, node
+labels, indices and other information.  It is referred to more simply as a
+@dfn{document} in the following.
+
+@c Further structuring information, for instance on the sectioning and node trees
+@c can be determined right after getting the document, and predefined
+@c transformations of the tree applied.
+
+
+@section Parser creation and configuration
+
+
+@subsection Parser creation
+
+A parser is created by calling the @code{parser} function:
+@deftypefun {parser =} parser ()
+Setup and return a parser of Texinfo code.
+@end deftypefun
+
+For example, in python:
+@example Python
+parser = Texinfo.parser()
+@end example
+
+
+@subsection Directories, formats, values and menus configuration
+
+In the default case, the include directories where @code{@@include}
+files are searched for are the current directory and, if different,
+the Texinfo document input file directory.  To set the include directories, you
+can clear and add include directories:
+
+@defun parser_conf_clear_INCLUDE_DIRECTORIES (parser)
+Clear the @var{parser} list of include directories.
+@end defun
+
+@defun parser_conf_add_include_directory (parser, directory)
+Append @var{directory} to the @var{parser} include directories list.
+@end defun
+
+Example, in Perl:
+@example Perl
+Texinfo::parser_conf_clear_INCLUDE_DIRECTORIES($parser);
+foreach my $dir (@@include_dirs) @{
+  Texinfo::parser_conf_add_include_directory($parser, $dir);
+@}
+@end example
+
+You clear and set the formats for conditional inclusion of Texinfo code
+with @code{@@if@var{format}}, @code{@@inlinefmt}, @code{@@@var{format}} and
+similar @@-commands with @code{parser_conf_clear_expanded_formats} and
+@code{parser_conf_add_expanded_format}.  Note that, in the default case, no
+format is expanded, so @code{parser_conf_clear_expanded_formats} does not
+necessarily need to be called.
+
+@defun parser_conf_clear_expanded_formats (parser)
+Clear the list of @var{parser} expanded formats.
+@end defun
+
+@defun parser_conf_add_expanded_format (parser, format)
+Add @var{format} to the list of conditionally included formats in
+@var{parser}.
+@end defun
+
+For example, to set @samp{html} and @samp{tex} conditional inclusion,
+in Python:
+@example Python
+for format in ('html', 'tex'):
+    Texinfo.parser_conf_add_expanded_format(parser, format)
+@end example
+
+Note that a representation of the Texinfo code not set for conditional
+inclusion is still present in the tree, in so-called ``source marks''
+that hold information from input Texinfo code that is not directly in the
+parse tree.
+
+To ignore menus when parsing Texinfo code, you can call
+@code{parser_conf_set_show_menu}:
+@defun parser_conf_set_show_menu (parser, value)
+If @var{value} is 0, ignore menus in @var{parser} when parsing Texinfo input.
+Default is 1.
+@end defun
+
+If you want to clear or set flags expanded with @code{@@value} in Texinfo
+code and used by @code{@@ifset} conditionals, you can call
+@code{parser_conf_reset_values} and @code{parser_conf_add_value}.
+By default the @code{txicommandconditionals} flag is the only flag
+set, and it is set to 1.  You should set this flag by yourself
+if you clear the flags, and there is no good reason to set it to 0.
+
+@defun parser_conf_reset_values (parser)
+Reset any flag value set in @var{parser}.
+@end defun
+
+@defun parser_conf_add_value (parser, flag, value)
+Set @var{flag} to @var{value} in @var{parser}.  The @var{value}
+can be an empty string, which also means that the @var{flag} is set.
+@end defun
+
+
+@subsection Other parser configuration
+
+The other parser configuration setting functions correspond to
+string or boolean/integer Texinfo customization variables.  The
+name of the function is based on the customization variable
+name appended to @samp{parser_conf_set_}.  For example, you 
+call @code{parser_conf_set_CPP_LINE_DIRECTIVES} to set the
+@code{CPP_LINE_DIRECTIVES} variable value.
+The explanations of the variables
+values effects are in the Texinfo manual (@pxref{Global Customization
+Variables,,, texinfo, GNU Texinfo}).
+
+The function call would be, for the variable @var{VARIABLE_NAME}:
+@defun parser_conf_set_@var{VARIABLE_NAME} (parser, value)
+Set @var{VARIABLE_NAME} value to @var{value} in @var{parser}.
+@end defun
+
+You can set the following string variables:
+@example
+documentlanguage            documentscript
+COMMAND_LINE_ENCODING       INPUT_FILE_NAME_ENCODING
+LOCALE_ENCODING
+@end example
+
+You can set the following integer or boolean variables:
+@example
+CPP_LINE_DIRECTIVES             DEBUG
+IGNORE_SPACE_AFTER_BRACED_COMMAND_NAME
+MAX_MACRO_CALL_NESTING          NO_INDEX
+NO_USER_COMMANDS                DOC_ENCODING_FOR_INPUT_FILE_NAME
+@end example
+
+In general, you should set @code{COMMAND_LINE_ENCODING}, and you could set
+@code{DEBUG} if needed, but otherwise the defaults should be right.
+
+For example, in Perl:
+@example
+Texinfo::parser_conf_set_DEBUG($parser, 3);
+@end example
+
+
+@section Parsing Texinfo
+
+You can call @code{parse_file} to parse a Texinfo file, and three
+other functions to parse a string of Texinfo code.
+
+@deftypefun {document, status =} parse_file (parser, file)
+Parse Texinfo file @var{file} with @var{parser}.  Return a parsed
+@var{document} and @var{status}.  If @var{status} is non-zero,
+parsing could not proceed; in that case a @var{document} is still
+returned, in particular to be able to gather errors.
+@end deftypefun
+
+@deftypefun {document =} parse_text (parser, string, line_nr=1)
+@deftypefunx {document =} parse_piece (parser, string, line_nr=1)
+@deftypefunx {document =} parse_string (parser, string, line_nr=1)
+Parse Texinfo code in @var{string} with @var{parser}.  @var{line_nr}
+is the line number of the first line in @var{string}.  Return a parsed
+@var{document}.
+
+@code{parse_text} should be used for full documents, @code{parse_piece}
+for Texinfo code fragments and @code{parse_string} for a small fragment
+(a line) of Texinfo code.
+@end deftypefun
+
+When @code{parse_string} is used, the Texinfo tree associated to the
+document is rooted at a @code{root_line} tree element.  Otherwise,
+the resulting tree should be rooted at a @code{document_root} type
+tree element container.
+
+@xref{Texinfo parse tree} on getting the parsed document parse tree.
+
+For example, in Perl:
+@example
+my $parser = Texinfo::parser();
+my $document = Texinfo::parse_file($parser, 'texinfo.texi');
+@end example
+
+
+@section Parser destruction
+
+The document returned by the parser is independent from the parser.
+The document holds the error messages gathered when parsing, not the parser.
+A parser can be reused to parse another file or string.
+
+To release the parser and associated memory, call @code{destroy_parser}:
+@defun destroy_parser (parser)
+Release @var{parser} and associated memory.
+@end defun
+
+
+@section Document parse errors
+
+The error and warning messages gathered during parsing are kept
+in the document returned by the parser and retrieved
+by calling @code{get_parser_error_messages}:
+@deftypefun {error_messages_list, error_number =} get_parser_error_messages (document, @
+   message_encoding=0, no_warn=0, use_filename=0)
+Return the list of errors @var{error_messages_list} gathered during parsing
+@var{document}.  @var{message_encoding} is an optional encoding used to
+encode the message.  If @var{no_warn} is set, warning messages are not gathered,
+only error messages.  If @var{use_filename} is set, the directory information
+in file paths is removed.
+
+Also return the number of error messages in @var{error_number}.
+
+The function clears the parse error messages list in the @var{document}.
+@end deftypefun
+
+@anchor{Error messages}
+The individual messages in the list returned
+by @code{get_parser_error_messages} are retrieved by calling
+@code{messages_list_messages_number}, which returns the number of messages,
+and the @code{messages_list_message_by_index} function, which retrieves a
+specific message:
+
+@deftypefun {messages_number =} messages_list_messages_number (error_messages_list)
+Returns the number of messages in @var{error_messages_list}.
+@end deftypefun
+
+@deftypefun {message =} messages_list_message_by_index (error_messages_list, index)
+Return the message of @var{error_messages_list} at @var{index}.
+@end deftypefun
+
+The message information is available as SWIG structure fields for each
+message returned by @code{messages_list_message_by_index}.  Two fields
+are of importance:
+@table @code
+@item formatted
+The warning or error message formatted and translated.
+
+@item continuation
+Set if the message is a continuation of another message giving
+additional information, and not a new message.
+@end table
+
+After use, the messages list returned by @code{get_parser_error_messages}
+should be destroyed by calling @code{destroy_error_messages_list}:
+@defun destroy_error_messages_list (error_messages_list)
+Release memory held by @var{error_messages_list}.
+@end defun
+
+A full example, in Perl:
+
+@example Perl
+my ($messages, $count) = Texinfo::get_parser_error_messages($document);
+
+for (my $i = 0;
+     $i < Texinfo::messages_list_messages_number($messages); $i++) @{
+  my $message = Texinfo::messages_list_message_by_index($messages, $i);
+  my $formatted_msg = $message->swig_formatted_get();
+  if ($message->swig_continuation_get()) @{
+    warn("  $formatted_msg");
+  @} else @{
+    warn("* $formatted_msg");
+  @}
+@}
+
+Texinfo::destroy_error_messages_list($messages);
+@end example
+
+
+@chapter Completing and retrieving document information
+
+The document obtained by parsing Texinfo code and its associated tree
+can be enough for some uses.  For example, if the aim of a program is
+to select some Texinfo code in the Texinfo input based on a selection
+of @@-command names, there is no need for additional information.  In
+that case you can skip to @ref{Getting parsed document information}.
+
+However, if the parsed document is used for conversion to an output format,
+information derived from the tree on section and node structuring,
+list of floats, node identifiers and other derived information
+should be helpful.  This chapter describes how to add structuring
+information to the document and how to access this information.
+
+
+@section Structuring and tree transformations
+
+
+@subsection Document structuring configuration
+
+Before calling the function that add structuring information
+you can call @code{set_document_options} to set customization variables
+relevant for structuring in document based on the parsed Texinfo input.
+For example, document language, @code{@@novalidate} and output encoding
+would be set if you call the function.
+
+@defun set_document_options (document, ignored=0, ignored=0, ignored=0)
+Set customization options (@pxref{Customization Variables,,, texinfo, GNU
+Texinfo}) based on document information.
+@end defun
+
+
+@subsection Complete document and apply transformations
+
+You complete the structuring information in document and apply some
+transformations by calling @code{complete_transform_document}, passing
+flags to select optional modifications:
+
+@defun complete_transform_document (document, flags, fill_gap_heading_texi=0)
+Complete @var{document} structuring information.  Cross-reference target
+labels, sectioning structure and targets and internal references associations
+with cross-reference targets are always done.
+
+Optional changes are selected by the following flags in @var{flags}.
+The first flags correspond to
+@code{TREE_TRANSFORMATIONS} also described in the Texinfo manual (@pxref{Global
+Customization Variables,,, texinfo, GNU Texinfo}).
+@c in sync with the Texinfo manual
+@table @code
+@item STTF_complete_tree_nodes_menus
+Add menu entries or whole menus for nodes associated with sections of
+any level, based on the sectioning tree.
+
+@item STTF_complete_tree_nodes_missing_menu
+Add whole menus for nodes associated with sections without menu.  The
+menus are based on the sectioning tree.
+
+@item STTF_fill_gaps_in_sectioning
+Adds @code{@@unnumbered...} sections in a tree to fill gaps in
+sectioning.  For example, an @code{@@unnumberedsec} will be inserted
+if a @code{@@chapter} is followed by a @code{@@subsection}.  The optional
+@var{fill_gap_heading_texi} argument is used in the autogenerated
+section names, otherwise the section names are empty.
+
+@item STTF_move_index_entries_after_items
+In @code{@@enumerate} and @code{@@itemize}, move index entries
+appearing just before an @code{@@item} to just after the
+@code{@@item}.  Comment lines between index entries are moved too.
+
+@item STTF_regenerate_master_menu
+Update the Top node master menu, either replacing the (first)
+@code{@@detailmenu} in the Top node menu, or creating it at the end of
+the Top node menu.
+
+@item STTF_relate_index_entries_to_table_items
+In @code{@@table}, @code{@@vtable} and @code{@@ftable},
+reassociate the index entry information from an index @@-command
+appearing right after an @code{@@item} line with the first element of
+the @code{@@item}.  Remove the index @@-command from the tree.
+
+@item STTF_auto_section_node
+If set, insert nodes for sectioning commands lacking a corresponding node.
+The node name is based on the section title if the section title is unique.
+For the @code{@@top} sectioning command, as an exception, the inserted node
+is always named @samp{Top}. (@code{AUTO_SECTION_NODE} customization variable).
+
+@item STTF_floats
+Setup list of floats and add float number attributes to the @code{@@float}
+tree elements.
+
+@item STTF_no_warn_non_empty_parts
+If set, do not warn about empty @code{@@part}.
+
+@item STTF_warn_multiple_node_descriptions
+Warn if several @code{@@nodedescription} or several
+@code{@@nodedescriptionblock} @@-commands are associated to the same node.
+
+@item STTF_nodes_tree
+Setup the node tree based on associated sectioning commands tree.
+
+@item STTF_no_warn_duplicate_section_target
+When inserting nodes for sectioning commands or adding sectioning commands
+targets, warn if two sections not already associated to a node have the same
+name.
+
+@item STTF_format_menu
+If the @samp{nodes_tree} is setup, check that the menu structure follows the
+sectioning commands structure, complete the node tree with menu relations, and
+check that all the nodes are referenced in node directions, cross-references or
+menus.
+
+@item STTF_complete_menus_use_sections
+If set, modifies the effect of other flags by using sections names as
+menu entry names when completing menus.  For @samp{complete_tree_nodes_menus},
+@samp{complete_tree_nodes_missing_menu} and @samp{regenerate_master_menu}.
+
+@end table
+@end defun
+
+For example, in Perl:
+@example
+Texinfo::set_document_options($document);
+Texinfo::complete_transform_document($document,
+  $Texinfo::STTF_complete_tree_nodes_missing_menu
+  | $Texinfo::STTF_move_index_entries_after_items
+  | $Texinfo::STTF_floats
+  | $Texinfo::STTF_nodes_tree);
+@end example
+
+
+@subsection Structuring errors 
+
+You get the errors gathered by a call to @code{complete_transform_document}
+by calling @code{get_document_error_messages}:
+
+@deftypefun {error_messages_list, error_number =} get_document_error_messages (document, @
+               message_encoding=0, no_warn=0, use_filename=0)
+Return the list of errors @var{error_messages_list} gathered in structuring information
+gathering and transformations applications on @var{document}.
+@var{message_encoding} is an optional encoding used to encode the message.  If
+@var{no_warn} is set, warning messages are not gathered, only error messages.
+If @var{use_filename} is set, the directory information in file paths is
+removed.
+
+Also return the number of error messages in @var{error_number}.
+
+The function clears the document error messages list in the @var{document}.
+@end deftypefun
+
+@xref{Error messages} for the handling of the returned @code{error_messages_list}.
+
+
+@section Getting parsed document information
+
+
+@subsection Texinfo parse tree
+
+You get the root tree element of a document parse tree  by calling
+@code{document_tree}:
+@deftypefun {tree_root =} document_tree (document)
+Return the tree element at the root of the @var{document}
+parse tree.
+@end deftypefun
+
+@subsection Global document information
+
+Information about files and encoding is available as @dfn{global information}
+in the document.  You call @code{document_global_information} to get the
+structure holding this information and then access the fields of
+this structure.
+
+@deftypefun {global_info =} document_global_information (document)
+Return an structure holding global @var{document} information.
+The fields of the @var{global_info} structure are:
+
+@table @code
+@item input_file_name
+File name of the Texinfo input document.
+@item input_directory
+Directory part of the Texinfo input document.
+@item input_encoding_name
+Input document encoding name based on @code{@@documentencoding}.
+@item included_files
+List of file path included as @code{@@include} or
+@code{@@verbatiminclude}.
+@end table
+@end deftypefun
+
+@anchor{String list}
+The individual strings in the @code{included_files} field list are retrieved by
+calling the @code{string_list_strings_number} function, which return their
+number, and the @code{string_list_string_by_index} function, which retrieve a
+specific string:
+
+@deftypefun {strings_number =} string_list_strings_number (string_list)
+Return the number of string in @var{string_list}.
+@end deftypefun
+
+@deftypefun {string =} string_list_string_by_index (string_list, index)
+Return the string of @var{string_list} at @var{index}.
+@end deftypefun
+
+An example, in Python:
+@example
+global_info = Texinfo.document_global_information(document)
+file_name = global_info.input_file_name
+included_files = global_info.included_files
+for i in range(0, Texinfo.string_list_strings_number(included_files)):
+    included_file = \
+      Texinfo.string_list_string_by_index(included_files, i)
+@end example
+
+@subsection Node identifier target element
+
+The Texinfo manual specify identifiers for cross-reference targets
+for HTML to ensure that cross-references from external manuals
+work (@pxref{HTML Xref,,, texinfo, GNU Texinfo}).  These identifiers can also
+be used for internal cross-references in a document to find cross-reference
+target elements based on internal element target identifier by calling
+@code{get_element_by_identifier}:
+
+@deftypefun {element =} get_element_by_identifier (document, identifier)
+Return the tree element from the @var{document} tree with the @var{identifier}
+identifier, if it exists, or undefined.
+@end deftypefun
+
+@xref{Conversion to node identifier} on how to obtain identifier based on
+tree element contents.
+
+@subsection List of floats
+
+Floats with a first argument have a type associated (@pxref{@code{@@float},,,
+texinfo, GNU Texinfo}).  The float type is normalized both for @code{@@float}
+elements and @code{@@listoffloat} elements.  This normalized float type can be
+used to retrieve the list of associated floats and additional information, by
+calling @code{get_float_type_floats_information}:
+
+@deftypefun {float_information_list =} get_float_type_floats_information (document, float_type)
+Return the list of float information for floats with @var{float_type} type
+in @var{document}.
+@end deftypefun
+
+The individual float information in the list returned by
+@code{get_float_type_floats_information} are retrieved by calling the
+@code{float_list_floats_number} function, which return their number, and the
+@code{float_list_float_by_index} function, which retrieve a specific float
+information:
+
+@deftypefun {floats_number =} float_list_floats_number (float_information_list)
+Return the number of float information in @var{float_information_list}.
+@end deftypefun
+
+@deftypefun {float_information =} float_list_float_by_index (float_information_list, index)
+Return the float information of @var{float_information_list} at @var{index}.
+@end deftypefun
+
+The float information data is available as SWIG structure fields
+for each of the float information returned by @code{float_list_float_by_index}.
+Two fields are available:
+@table @code
+@item float_element
+The tree element associated with the float.
+
+@item float_section
+the section relations associated with the sectioning command the float appears
+in (@pxref{Nodes@comma{} sections and headings relations}).
+@end table
+
+The @code{get_float_type_floats_information} function could be interesting to
+format the @code{@@listoffloat} command.  The @code{@@listoffloat} tree element
+normalized float type is indeed available in the @code{float_type}
+attribute (@pxref{Tree element attributes}).
+
+@subsection Global @@-commands
+
+A selection of @@-commands with an overall effect on the document are
+gathered during parsing.  @@-commands such as @code{@@allowcodebreaks},
+@code{@@footnotestyle}.  These commands are split in two groups, @@-commands
+that are supposed to appear only once, @dfn{unique} global commands
+(@code{@@afivepaper}, @code{@@novalidate}...), and @dfn{multiple}
+global commands.
+
+@deftypefun {element =} document_global_unique_command (document, cmdname)
+Return the @var{cmdname} tree element appearing in the @var{document}, which
+should be unique in the document.
+@end deftypefun
+
+@deftypefun {element_list =} document_global_command_list (document, cmdname)
+Return the list of @var{cmdname} tree element from the @var{document}.
+@end deftypefun
+
+@anchor{Element list}
+The individual element in the list returned by
+@code{document_global_command_list} are retrieved by calling the
+@code{element_list_elements_number} function, which return their number, and
+the @code{element_list_element_by_index} function, which retrieve a specific
+element:
+
+@deftypefun {elements_number =} element_list_elements_number (element_list)
+Return the number of element in @var{element_list}.
+@end deftypefun
+
+@deftypefun {element =} element_list_element_by_index (element_list, index)
+Return the element of @var{element_list} at @var{index}.
+@end deftypefun
+
+
+@subsection Indices and sorted indices
+
+@cartouche Warning
+Unclear that we want to give access to sorted indices or indices.
+@end cartouche
+
+
+@chapter Tree element and relations information
+
+There are three main categories of tree element:
+@itemize
+@item Tree elements associated with an @@-command.
+@item Tree elements corresponding to text fragments.
+@item Containers, for all the other elements.
+@end itemize
+
+All the tree elements have a @dfn{type}.  They can have an associated command
+name, if associated with an @@-command and a text string for text elements.
+They can have attributes too, associating an attribute name to a value.  A text
+element cannot have children, while elements of other categories can.
+
+@ignore
+Detailed information on the possibility for the tree types, attributes
+and nesting of tree elements are described in the tree description manual.
+Here we only describe the functions in the SWIG interface for getting the tree
+elements information.
+@end ignore
+
+For tree elements associated with @@-commands that have a role in the
+structure of a Texinfo document, such as @code{@@node}, sectioning or
+heading commands, a separate relations information structure holds
+information on the structure, such as next or up directions, associated
+nodes or sectioning commands, or list of children in the specific structure
+tree.  This data is normally setup both during Texinfo input code parsing and
+structuring information gathering (@pxref{Complete document and apply
+transformations}).
+
+
+@section Tree element information
+
+
+@subsection Tree element base information
+
+The tree element type is retrieved by calling @code{element_type}:
+@deftypefun {type =} element_type (element)
+Return the @var{type} of @var{element} as string.
+@end deftypefun
+
+The tree element command name is retrieved by calling @code{element_cmdname}:
+@deftypefun {command_name =} element_cmdname (element)
+Return the @@-command @var{command_name} associated to the @var{element} if 
+there is one, or @code{undef} or @code{None} if there is none.
+@end deftypefun
+
+The tree element text if retrieved by calling @code{element_text}:
+@deftypefun {text =} element_text (element)
+Return the text of a text element, @code{undef} or @code{None} for
+other categories of elements.
+@end deftypefun
+
+To access element children, call @code{element_children_number} to
+get the number of children, and @code{element_get_child} to retrieve
+the child at a given index:
+@deftypefun {elements_number =} element_children_number (element)
+Return the number of children of the @var{element}.
+@end deftypefun
+
+@deftypefun {child =} element_get_child (element, index)
+Return the @var{element} child at index @var{index}.
+@end deftypefun
+
+Element parent can be retrieved with @code{element_parent}, except for
+text elements that do not have their parent element set:
+@deftypefun {parent =} element_parent (element)
+Return the @var{element} parent element if there is one, @code{undef} or
+@code{None} otherwise.
+@end deftypefun
+
+
+@subsection Information on @@-commands and types
+
+You can use classifications of @@-commands and element types to help
+with determining characteristics of commands and element types.
+A function exists for each characteristic, named
+@samp{element_command_is_@var{characteristic}}, returning true if
+the command has a given characteristic.  For example, @code{element_command_is_brace}
+returns true for a brace @@-command.  For element types, the name is
+@samp{element_type_is_@var{characteristic}}.
+
+The following characteristics may be tested for @@-commands:
+
+@table @code
+@item line
+Line command.
+
+@item root
+Command appearing at the root of a Texinfo parse tree; @code{@@node}
+and sectioning commands, such as @code{@@chapter}.
+
+@item sectioning_heading
+@@-command having a heading as argument, both heading commands such as
+@code{@@heading} and sectioning commands such as @code{@@chapter}.
+
+@item brace
+Brace command.
+
+@item math
+Math command.
+
+@item variadic
+@@-command with an unlimited number of arguments, such as @code{@@example}.
+
+@item ref
+Cross-reference command such as @code{@@xref}.
+
+@item block
+Block command.
+
+@item global
+Global multiple command (@pxref{Global @@-commands}).
+
+@item def
+Definition command, such as @code{@@deffn}.
+
+@item def_alias
+Definition command with a preset category, alias of a command without
+preset category.  For example @code{@@defun} is an alias of @code{@@deffn}.
+
+@item preformatted
+@itemx preformatted_code
+Command whose content should not be filled, such as @code{@@example}
+or @code{@@display}.  If the command is meant for code, it is also
+@code{preformatted_code}, @code{@@example}, for example.
+
+@item no_paragraph
+Command that does not start a paragraph.
+
+@item nobrace
+Command that does not take braces, does not have an argument on its line and
+is not a block commands either.  For example @code{@@@@} or @code{@@tab}.
+
+@item blockitem
+Block command containing @code{@@item}.
+
+@item index_entry_command
+Index command, such as @code{@@cindex}.
+
+@item global_unique
+Global unique command (@pxref{Global @@-commands}).
+
+@item letter_no_arg
+@@-commands with braces but no argument corresponding to letters, like @code{@@AA}.
+
+@item inline_format
+@itemx inline_conditional
+Inline conditional commands, like @code{@@inlineifclear}, and inline format command
+like @code{@@inlineraw} or @code{@@inlinefmt}.
+
+@item in_index
+@@-command only valid in index entries, such as @code{@@sortas} or @code{@@subentry}.
+
+@item brace_code
+Brace command which argument is in code style such as @code{@@code}.
+
+@item explained
+@@-commands whose second argument explain first argument and further @@-command
+call without first argument, such as @code{@@abbr}.
+
+@item formatted_line
+Line command which argument may be formatted as text, such as
+@code{@@author}, @code{@@section}, @code{@@item} in @code{@@table}.
+
+@item formatted_nobrace
+Command not taking brace formatted as text or with text in the main document
+body, corresponding to symbol commands such as @code{@@@@} or @code{@@:} and commands
+such as @code{@@item}.
+
+@item formattable_line
+Line command which may be formatted as text that requires constructing
+some replacement text.  For example @code{@@printindex}.
+
+@item non_formatted_block
+Block command not formatted as text, such as @code{@@ignore} or @code{@@macro}.
+
+@item non_formatted_brace
+Brace command that is not immediately formatted as text, such as @code{@@anchor},
+@code{@@caption}, @code{@@errormsg} and others.
+
+@item appendix
+Sectioning command in the appendix series.
+
+@item unnumbered
+Unnumbered sectioning command.
+
+@item metadata
+@@-command with document metadata information such as @code{@@title}.
+@end table
+
+The following characteristics may be tested for element types:
+@table @code
+@item text
+Text element type
+
+@item command
+Element type associated with an @@-command.
+
+@item container
+Container type
+
+@item leading_space
+Text type of elements holding ignorable leading spaces.
+
+@item trailing_space
+Text type of elements holding ignorable trailing spaces.
+@end table
+
+Builtin @@-commands (not user-defined macros) have a unique @dfn{command data
+name}, which allows to group together similar @@-commands.  For example,
+@code{@@@@} data command name is @samp{symbol}, while @code{@@comment}
+data command name is @samp{lineraw}.
+
+@deftypefun {command_data_name =} element_command_data_name (element)
+Return the command data name of an @@-command element if there is one
+or @code{undef} or @code{None}.
+@end deftypefun
+
+
+@subsection Tree element attributes
+
+Tree element attributes associate an attribute name to a value for a tree element.
+Tree element attributes have an @dfn{attribute type}, that can be determined by
+calling @code{get_attribute_type}, and can be used to determine which function to
+use to get a tree element attribute:
+
+@deftypefun {attribute_type =} get_attribute_type (attribute_name)
+Return the attribute type of the attribute named @var{attribute_name}.
+
+The possible attribute types are SWIG enumerate values, which are
+module scope variables (for example @samp{Texinfo.att_type_string}):
+@table @code
+@item att_type_none
+Not an attribute.
+
+@item att_type_string
+A string.
+
+@item att_type_string_list
+A list of string.
+
+@item att_type_integer
+An integer (or a boolean).
+
+@item att_type_integer_list
+A list of integer
+
+@item att_type_index_entry
+An index entry specification, with and index name and the position
+of the index entry in the index in input document order.
+@end table
+@end deftypefun
+
+Attributes of an element are enumerated with @code{enumerate_element_attributes}:
+
+@deftypefun {attribute_names_list =} enumerate_element_attributes (element)
+Return a list of attribute names associated with the @var{element} as strings.
+The order of the attributes returned should be the same when called twice on
+the same element for a use of the interface.
+@end deftypefun
+
+A function to get the attribute value is defined for each string or integer
+attribute type:
+
+@deftypefun {integer, status =} element_attribute_integer (element, attribute)
+@deftypefunx {string =} element_attribute_string (element, attribute)
+@deftypefunx {string_list =} element_attribute_string_list (element, attribute)
+@deftypefunx {integer_list =} element_attribute_integer_list (element, attribute)
+Return the @var{element} @var{attribute} name value.  For
+@code{element_attribute_integer}, also return @var{status}, which should be 0
+for a defined attribute.  Return @code{undef} or @code{None} for the other
+functions if the attribute is not defined.
+@end deftypefun
+
+There is no way to get an index entry attribute.  Instead, if there is
+an index entry attribute for an element, @code{element_index_entry}
+returns an index entry structure when called on the element:
+
+@anchor{Index entry structure}
+@deftypefun {index_entry =} element_index_entry (document, element)
+Return the @var{index_entry} structure of @var{element} in @var{document}.
+
+The @var{index_entry} structure has SWIG accessors for the following fields:
+@table @code
+@item index_name
+Index name of the entry.  Even if the index is merged in another index,
+the original index name is kept with the index entry.
+
+@item number
+Position of the index entry in the original index.  May be different in
+a merged index.
+
+@item entry_element
+Original tree element of the index entry.
+
+@item entry_associated_element
+Set if the entry was reassociated to another tree element.
+@end table
+@end deftypefun
+
+Information on the index originally associated to an index entry
+is available by calling @code{index_entry_index_info} on an index entry:
+
+@deftypefun {index_info =} index_entry_index_info (document, index_entry)
+Return the index information structure originally associated to the
+@var{index_entry} in @var{document}.
+
+The @var{index_info} structure has accessors for the following fields:
+@table @code
+@item name
+Index name.
+
+@item in_code
+True if the index should be formatted in code style.  For indices such as
+@code{fn}, indices defined with @code{@@defcodeindex} or merged with
+@code{@@syncodeindex}.
+
+@item merged_in
+Index info structure of the index this index is merged into, if any.
+@end table
+@end deftypefun
+
+@anchor{Integer list}
+The individual integers in the attributes integer lists are retrieved by calling
+the @code{integer_list_integers_number} function, which return their number,
+and the @code{integer_list_integer_by_index} function, which retrieve a
+specific integer:
+
+@deftypefun {integers_number =} integer_list_integers_number (integer_list)
+Return the number of integer in @var{integer_list}.
+@end deftypefun
+
+@deftypefun {integer =} integer_list_integer_by_index (integer_list, index)
+Return the integer of @var{integer_list} at @var{index}.
+@end deftypefun
+
+Example, in Python:
+@example Python
+attributes_string_list = Texinfo.enumerate_element_attributes(element)
+attributes = [Texinfo.integer_list_integer_by_index(list_input, i)
+  for i in range(0, Texinfo.integer_list_integers_number(attributes_string_list)]
+for attribute in attributes:
+    attribute_type = Texinfo.get_attribute_type(attribute)
+    if attribute_type == Texinfo.att_type_string:
+        value = Texinfo.element_attribute_string(element, attribute)
+    elif attribute_type == Texinfo.att_type_index_entry:
+        index_entry = Texinfo.element_index_entry(document, element)
+        values = [index_entry.index_name, str(index_entry.number)]
+    elif attribute_type == Texinfo.att_type_string_list:
+        string_list = Texinfo.element_attribute_string_list(element, attribute)
+        values = [Texinfo.string_list_string_by_index(string_list, i)
+         for i in range(0, Texinfo.string_list_strings_number(string_list)]
+@end example
+
+
+@subsection Source info 
+
+The position of an element in the Texinfo input code, the file and
+@code{@@macro} expansion it appeared in (if any) are available in the
+@dfn{souce info} element information.  It should mainly be available for
+@@-command elements, and only for @@-commands that are considered to be complex
+enough that the location in the input is needed, for example to prepare an
+error message.
+
+Call @code{element_source_info} to get an element source info and get information
+from the returned structure fields:
+@deftypefun {source_info =}  element_source_info (element)
+Return the source info structure of @var{element} if there is one.
+
+The following fields are possibly present in a @var{source_info} structure:
+@table @code
+@item line_nr
+The line number in the Texinfo input of the code corresponding to the element.
+
+@item file_name
+The file name of the Texinfo input where the element @@-command appeared, if any.
+
+@item macro
+The user-defined macro name the element @@-command was expanded from, if any.
+@end table
+@end deftypefun
+
+
+@subsection Source marks
+
+Source marks registered in a tree element correspond to the Texinfo code
+that does not end up in the tree elements, but that was in the Texinfo input.
+For example a @code{@@value}, once expanded is not kept directly in the tree,
+same for the call of a user-defined macro or line macro (defined with
+@code{@@macro} or @code{@@linemacro}).
+A block command such as @code{@@ifinfo} is either ignored, in which case
+it does not appear in the tree, or expanded, in which case its content
+appears in the tree, but not the @code{@@ifinfo} line itself, nor the
+@code{@@end ifinfo}.  An @code{@@} followed by a new line on the @code{@@defun}
+line does not end up in the tree either, as its sole purpose is to mean that
+the end of line should become a space.  All those constructs, and others end up
+as source marks in the tree, associated to tree elements directly present in the
+tree.
+
+When associated to an element associated with an @@-command, the
+source marks are necessarily right after the command, while source marks
+associated to text tree elements have a position to retrieve where
+they were in the original Texinfo input code that ended up in the text element.
+Often source marks are in pairs, one at the begining of an expansion, the
+other at the end.
+
+The list of source marks associated to an element is obtained by
+calling @code{element_source_marks_number} to get the number of source marks,
+and @code{element_get_source_mark} to retrieve a source mark at a given index:
+
+@deftypefun {source_marks_number =} element_source_marks_number (element)
+Return the number of source marks in @var{element}.
+@end deftypefun
+
+@deftypefun {source_mark =} element_get_source_mark (element, index)
+Return the source mark in @var{element} source marks list at @var{index}.
+@end deftypefun
+
+Two functions should be called to get a source mark information,
+otherwise the structure fields can be used.
+
+@deftypefun {type =} source_mark_get_type (source_mark)
+Return the @var{source_mark} type as a string.  Here are the possible types:
+
+@table @code
+@item include
+@code{@@include} @@-command.
+
+@item setfilename
+@code{@@setfilename} @@-command in an include file, where it is ignored.
+
+@item delcomment
+Corresponds to a comment after the @kbd{DEL} character (@pxref{Comments,,,
+texinfo, GNU Texinfo}).
+
+@item defline_continuation
+@code{@@} on a definition command line, where it acts as a line continuation.
+
+@item macro_expansion
+@itemx linemacro_expansion
+@itemx value_expansion
+macro, line macro and value before their expansion.
+
+@item ignored_conditional_block
+A whole ignored @@-command block, with @@-command line, contents, and
+@code{@@end} line.
+
+@item macro_arg_escape_backslash
+A backslash in a macro argument escapes the following character, such a
+backslash is not in the output, which is itself part of a user-defined
+macro expansion also in a source mark.
+
+@item expanded_conditional_command
+the @@-command line and @code{@@end} line of an expanded conditional @@-command.
+@end table
+@end deftypefun
+
+@deftypefun {status =} source_mark_get_status (source_mark)
+Return the @var{source_mark} status as a string.  Here are the possible statuses:
+
+@table @code
+@item start
+Status of the first part of a source mark that comes in pair, such
+as a macro expansion or an include file beginning; status of a source mark
+that does not come in pair, such as a definition line continuation.
+
+@item end
+Status of the ending part of a source mark that comes in pair.
+@end table
+@end deftypefun
+
+The following fields are directly available by using the SWIG source mark
+structure accessors:
+
+@table @code
+@item position
+The position in text, counted in number of characters (not bytes).
+
+@item counter
+The counter of a pair of source mark, or of a source mark that does not come
+in pair.  Among source marks of the same type.
+
+@item element
+A texinfo tree elements associated to the source mark.  The user-defined braced
+element or line @@-command element for macro expansion (the @@-command, in that
+case, is the user-defined command); an @code{@@include} or @code{@@setfilename}
+@@-command element; the block @@-command element of an expanded or ignored
+block command.
+
+@item line
+The line associated to the source mark, for @kbd{DEL} comments (the @kbd{DEL}
+character itself is not on the line).  The line holds the flag name for a value
+expansion, which has both an associated element and an associated line.
+@end table
+
+
+@section Nodes, sections and headings relations
+
+Information on nodes, sections and headings relations are not in the document
+tree, but in separate relations information associated to each of the
+nodes, section commands and heading commands elements.
+
+@deftypefun {node_relations =} get_node_relations (element, document)
+@deftypefunx {section_relations =} get_section_relations (element, document)
+@deftypefunx {heading_relations =} get_heading_relations (element, document)
+Return the relations structure associated to @var{element} in @var{document}.  The
+elements @@-command should match the function called, a @code{@@node}
+@@-command for @code{get_node_relations} for example.
+@end deftypefun
+
+@subsection Node relations
+
+A node relations structure has the following fields, that can be accessed
+through SWIG accessors:
+@table @code
+@item element
+The @code{@@node} tree element associated to the node relations.
+
+@item associated_section
+The section relations associated to the node relations @code{@@node}.  The
+section relations of the sectioning command (except @code{@@part})
+following the @code{@@node}, if any.
+
+@item associated_title_command
+An heading command or section command element whose argument should be
+considered as the node relations @code{@@node} heading.  Should be the
+preceding heading or section command element.
+
+@item node_preceding_part
+The section relations of the @code{@@part} element preceding the node
+relations @code{@@node}, if any.
+
+@item node_descriptions
+The list of @code{@@nodedescription} elements associated to the node
+relations @code{@@node}.
+
+@item node_long_descriptions
+The list of @code{@@nodedescriptionblock} elements associated to the node
+relations @code{@@node}.
+
+@item menus
+The list of @code{@@menu} elements in the node relations @code{@@node}.
+@end table
+
+@anchor{Const element list}
+The @code{node_descriptions}, @code{node_long_descriptions} and @code{menus}
+fields lists are lists of ``read-only'' elements, called @dfn{const} element
+lists.  
+
+The individual elements in those lists are retrieved by calling the
+@code{const_element_list_elements_number} function, which return their number,
+and the @code{const_element_list_element_by_index} function, which retrieve a
+specific element:
+
+@deftypefun {elements_number =} const_element_list_elements_number (element_list)
+Return the number of element in @var{element_list}.
+@end deftypefun
+
+@deftypefun {element =} const_element_list_element_by_index (element_list, index)
+Return the element of @var{element_list} at @var{index}.
+@end deftypefun
+
+Node relations in directions based on the node relations tree are also available:
+@deftypefun {node_relations_in_direction =} node_relation_node_direction (node_relations, direction)
+Retrieve the @var{node_relations} @var{direction} node relations
+@var{node_relations_in_direction}, if there is such a node relations.
+@var{direction} can be @samp{next}, @samp{prev} or @samp{up}.
+@end deftypefun
+
+
+@subsection Section relations
+
+A section relation structure has the following fields, that can be accessed
+through SWIG accessors:
+@table @code
+@item element
+The sectioning @@-command tree element associated to the section relations.
+
+@item associated_anchor_command
+If the section relations sectioning @@-command is the title command of
+a node, the associated node relations.
+
+@item associated_node
+If there is a preceding associated node, the corresponding node relations.
+
+@item associated_part
+Not for @code{@@part}.  The preceding @code{@@part} section relations, if any.
+
+@item part_associated_section
+Only for @code{@@part}.  The section relations of the sectioning command
+associated to the @code{@@part}.
+
+@item part_following_node
+Only for @code{@@part}.  The node relations of the @code{@@node} associated to
+the @code{@@part}.
+
+@item section_children
+The section relations list of sectioning command children in the sectioning
+tree.
+@end table
+
+The individual section relations in the @code{section_children} field list are
+retrieved by calling the @code{section_relation_list_section_relations_number}
+function, which return their number, and the
+@code{section_relation_list_section_relation_by_index} function, which retrieve
+a specific section relations:
+
+@deftypefun {section_relations_number =} section_relation_list_section_relations_number (section_relations_list)
+Return the number of section relations in @var{section_relations_list}.
+@end deftypefun
+
+@deftypefun {section_relations =} section_relation_list_section_relation_by_index (section_relations_list, index)
+Return the section relations of @var{section_relations_list} at @var{index}.
+@end deftypefun
+
+Section relations in directions based on the section relations tree are also available:
+@deftypefun {section_relations_in_direction =} section_relation_section_direction (section_relations, direction)
+@deftypefunx {section_relations_in_direction =} section_relation_toplevel_direction (section_relations, direction)
+Retrieve the @var{section_relations} @var{direction} section relations
+@var{section_relations_in_direction}, if there is such a node relations.
+For @code{section_relation_toplevel_direction}, the directions are only set
+for top-level sectioning relations of @@-commands like @code{@@top},
+@code{@@chapter}, @code{@@appendix}, not taking into account @code{@@part} elements.
+@var{direction} can be @samp{next}, @samp{prev} or @samp{up}.
+@end deftypefun
+
+The list of top-level sectioning relations is also available:
+@deftypefun {section_relations_list =} sectioning_root_children (document)
+Return the top-level section relations list.
+@end deftypefun
+
+
+@subsection Heading relations
+
+A heading relation structure has the following fields, that can be accessed
+through SWIG accessors:
+@table @code
+@item element
+The heading @@-command tree element associated to the heading relations.
+
+@item associated_anchor_command
+If the heading relations sectioning @@-command is the title command of
+a node, the associated node relations.
+@end table
+
+
+@part Conversion
+
+
+@chapter Pull-parser tree reader
+
+The pull-parser tree reader offers an interface to a Texinfo tree.
+This interface is based on a stream of tokens associated
+to tree elements.  This interface is conceptually similar to the interface of the 
+@url{https://gnome.pages.gitlab.gnome.org/libxml2/html/xmlreader_8h.html, libxml2 reader}
+or @url{https://perldoc.perl.org/Pod::Simple::PullParser, @code{Pod::Simple::PullParser}}.
+
+The Reader acts as a cursor going forward on the Texinfo tree and stopping
+at each element on the way, providing with a new token.  The user's code keeps
+control of the progress and simply calls the @code{reader_read} function repeatedly to
+progress to the next token in the Texinfo document order.
+
+@deftypefun {reader =} new_reader (tree, document)
+Initialize a reader starting at the @var{tree} Texinfo tree element
+in @var{document}.
+@end deftypefun
+
+@deftypefun {reader_token =} reader_read (reader)
+Returns the next reader token structure or @code{undef} or @code{None} at the
+end of the tree.
+
+The reader token structure has two fields that can be accessed with
+SWIG accessors:
+@table @code
+@item element
+The Texinfo tree element.
+
+@item category
+The reader token category.
+@end table
+@end deftypefun
+
+The reader categories are the following SWIG enum:
+@table @code
+@item TXI_READ_ELEMENT_START
+Start of the tree element, before getting the element contents.
+
+@item TXI_READ_ELEMENT_END
+End of the tree element after having read the contents (after a closing
+brace, an @code{@@end}, at the end of a container).
+
+@item TXI_READ_TEXT
+Text element.
+
+@item TXI_READ_IGNORABLE_TEXT
+Text element supposed to be ignored, such as spaces appearing after
+an opening brace or around a comma delimiting arguments.
+
+@item TXI_READ_EMPTY
+A tree element which is not a text tree element and does not hold content.  For
+Texinfo @@-commands without braces nor line argument such as @code{@@@@} and for empty
+arguments.  For example the @code{brace_container} argument container of @code{@@TeX}
+is empty.  Also for invalid constructs such as brace @@-commands without braces.
+@end table
+
+Call @code{reader_skip_children} to skip sub-trees:
+@deftypefun {reader_token =} reader_skip_children (reader, element)
+Skip the remaining of the contents currently being processed.
+Return a token with the @code{TXI_READ_ELEMENT_END} category, or @code{undef}
+or @code{None} at the end of the tree.
+
+If the @code{element} argument is defined, a fatal error is emitted if
+it does not match with the parent element of the skipped contents.
+@end deftypefun
+
+
+For example, in Python:
+
+@example Python
+reader = Texinfo.new_reader(tree, document)
+
+while True:
+    next_token = Texinfo.reader_read(reader)
+    if not next_token:
+        break
+
+    element = next_token.element
+    token_category = next_token.category
+    texinfo_type = Texinfo.element_type(element)
+
+    if (token_category == Texinfo.TXI_READ_ELEMENT_START
+        or token_category == Texinfo.TXI_READ_EMPTY):
+       command_name = Texinfo.element_cmdname(element)
+       if command_name is None:
+          command_name = ''
+       print("start "+texinfo_type+": "+command_name+"\n")
+    elif token_category == Texinfo.TXI_READ_TEXT:
+       print("text "+Texinfo.element_text(element)+"\n")
+@end example
+
+A example of use of the reader to dump a Document Object Model representation
+of the Texinfo tree as @url{https://www.w3.org/TR/2006/REC-xml11-20060816/,
+XML} is in the Texinfo source version control system in
+@file{contrib/read_dump_tree/dump_texinfo_tree_xml.py}.
+
+
+@chapter Conversions to specific output
+
+The SWIG interface proposes conversion to specific output that
+can be useful in various contexts, in particular for Texinfo code extraction
+and in converters.
+
+
+@section Conversion to node identifier
+
+An element content is converted to an identifier following the
+specification described in the Texinfo manual (@pxref{HTML Xref,,,
+texinfo, GNU Texinfo}), by calling
+@code{convert_to_identifier} or @code{convert_to_node_identifier}:
+
+@deftypefun {identifier =} convert_to_identifier (element)
+@deftypefunx {identifier =} convert_to_node_identifier (element)
+Convert @var{element} tree element to an identifier following the
+Texinfo manual external reference specification.
+
+@code{convert_to_node_identifier} does the same as @code{convert_to_identifier}
+and additionally normalize the top node name.
+@end deftypefun
+
+These functions are useful to determine identifiers for cross-reference
+target elements (@pxref{Registering nodes and internal references}).  You
+can also use these functions to determine the cross-reference target
+of cross-reference source elements, such as @code{@@menu} entry node names
+or @code{@@xref} first argument by first determining the identifier, and
+then calling @code{get_element_by_identifier} to get the associated
+element (@pxref{Node identifier target element}).
+
+For example, in Python:
+@example
+normalized = Texinfo.convert_to_node_identifier(element)
+if normalized is not None:
+    target_element = Texinfo.get_element_by_identifier(document,
+                                                       normalized)
+@end example
+
+
+@section Conversion to Texinfo
+
+You call @code{convert_to_texinfo} and @code{convert_contents_to_texinfo}
+to convert a Texinfo tree to Texinfo code:
+
+@deftypefun {texinfo_code =} convert_to_texinfo (element)
+@deftypefunx {texinfo_code =} convert_contents_to_texinfo (element)
+Convert @var{element} to Texinfo code.  @code{convert_contents_to_texinfo}
+first copy the @var{element} contents to a generic container element
+used temporarily for the conversion.
+@end deftypefun
+
+
+@section Conversion to raw text
+
+Conversion to raw text can be useful for some specific elements, such as
+element with file name as argument, or @code{@@copying} content when it
+should be output in comments.
+
+
+@subsection Raw text conversion configuration
+
+First, you should create a text options structure based on the document:
+
+@deftypefun {text_options =} document_text_options (document)
+Create text options based on the @var{document} customization variables values.
+@end deftypefun
+
+Some explicit configuration of the raw text conversion text options is possible.
+
+The encoding is set by calling @code{text_options_set_encoding}:
+@defun text_options_set_encoding (text_options, encoding)
+Set @var{text_options} encoding name to @var{encoding}.
+@end defun
+
+The encoding can also be reset to the previous value:
+@defun text_reset_options_encoding (text_options)
+Reset the encoding in @var{text_options} to the value it had before the
+last @code{text_options_set_encoding} call.
+@end defun 
+
+Some configuration correspond to string or boolean/integer
+Texinfo customization variables (@pxref{Global Customization
+Variables,,, texinfo, GNU Texinfo}).  They are set by calling
+functions with name based on the customization
+variable name appended to @samp{text_options_set_}.  For example,
+you call @code{text_options_set_ASCII_GLYPH} to set the @code{ASCII_GLYPH}
+customization variable value.
+
+The function call would be, for the variable @var{VARIABLE_NAME}:
+@defun text_options_set_@var{VARIABLE_NAME} (text_options, value)
+Set @var{VARIABLE_NAME} value to @var{value} in @var{text_options}.
+@end defun
+
+You can set the following variables:
+@example
+ASCII_GLYPH                               DEBUG
+DOC_ENCODING_FOR_INPUT_FILE_NAME          NUMBER_SECTIONS
+TEST
+@end example
+
+You clear and set the formats for conditional inclusion of Texinfo code
+by calling @code{text_options_clear_expanded_formats}
+and @code{text_options_add_expanded_format}.
+
+@defun text_options_clear_expanded_formats (text_options)
+Clear @var{text_options} expanded formats list.
+@end defun
+
+@defun text_options_add_expanded_format (text_options, format)
+Add @var{format} to the list of conditionally included formats in @var{text_options}.
+@end defun
+
+@subsection Converting to raw text
+
+You call @code{convert_to_text} to convert a Texinfo tree to raw text:
+@deftypefun {text =} convert_to_text (element, text_options)
+Convert @var{element} to raw text using the configuration stored in
+@var{text_options}.
+@end deftypefun
+
+
+@part Creating a document and a tree
+
+
+@chapter Creating a new document with a tree
+
+The SWIG interface allows to create a parsed document and a
+tree with function calls instead of Texinfo input parsing.
+Since starting from Texinfo input is more natural,
+this part of the interface is likely to be of more limited use.
+
+It can be used to load a Document Object Model representation of
+the Texinfo tree, recreate the tree and the document information.
+You can see an example of such a code in the Texinfo source version control
+system in @file{contrib/read_dump_tree/read_texinfo_tree_xml.py}.
+
+
+@section Creating a document
+
+You create a new document by calling @code{new_document}:
+@deftypefun {document =} new_document ()
+@end deftypefun
+
+
+@section Creating and destroying a tree element
+
+
+@subsection Element base creation
+
+A tree element is created by @code{new_element}:
+@deftypefun {element =} new_element (type_name, command_name)
+Create an element with type @var{type_name} and @@-command name
+@var{command_name}.  @var{command_name} may be @code{undef} (or
+@code{None}).
+@end deftypefun
+
+The text of a text element is reset by calling @code{element_reset_text}
+and appended to by calling @code{element_append_text}:
+@defun element_reset_text (element)
+Reset the @var{element} text to an empty string.  @var{element}
+should be a text element.
+@end defun
+
+@defun element_append_text (element, text)
+Append @var{text} to the @var{element} text.  @var{element}
+should be a text element.
+@end defun
+
+
+@subsection Setting the source info and adding source marks
+
+In general, the file name and expanded macro name of an element source
+information (@pxref{Source info}) are common to many elements.
+The line number tend to be different for different elements.  Therefore, to
+set elements source information a source info should be created with a file
+name and macro expansion name shared among elements.
+The line number of the source info is set by using a SWIG accessor and the
+source info is then associated to an element.  The created source info should
+be destroyed by the user.
+
+@deftypefun {source_info =} new_source_info (file_name, macro_name, document)
+Create a source info structure for @var{file_name} and @var{macro_name},
+both being possibly undefined.  The @var{file_name} and @var{macro_name}
+strings, if defined, are registered in the @var{document}.
+
+The @var{source_info} should be reused
+for all the elements within the same  @var{file_name} and @var{macro_name}.
+@end deftypefun
+
+The source info line number is set by using the SWIG accessor.
+For Perl:
+
+@example Perl
+$source_info->swig_line_nr_set($line_nr);
+@end example
+
+For Python:
+@example Python
+source_info.line_nr = int(line_nr)
+@end example
+
+The source info can then be associated to an element:
+@defun set_element_source_info (element, source_info)
+Set the @var{element} source info to @var{source_info}.
+@end defun
+
+When the source info is not useful anymore, it can be destroyed:
+@defun destroy_source_info (source_info)
+Destroy the @var{source_info}.  Destroying the source info does not
+destroy the file name and macro name strings shared by the elements
+which got the destroyed @var{source_info}.  The strings are only
+destroyed when the document is destroyed (@pxref{Document destruction}).
+@end defun
+
+A source mark is added to an element by calling @code{element_add_source_mark}:
+@defun element_add_source_mark (element, type, status, position, counter, line, @
+           source_mark_element)
+Add a new @var{type} source mark to @var{element}, with @var{status} status, @var{position}
+and @var{counter}.  The @var{line} and @var{source_mark_element} are also set in
+the source mark if defined.  @xref{Source marks} for the argument values.
+@end defun
+
+
+@subsection Setting element attributes
+
+A function to set an attribute value is defined for each string or integer attribute type:
+@defun {status =} set_element_attribute_integer (element, attribute, value)
+@defunx {status =} set_element_attribute_string (element, attribute, value)
+@defunx {status =} set_element_attribute_integer_list (element, attribute, value)
+@defunx {status =} set_element_attribute_string_list (element, attribute, value)
+Set @var{element} @var{attribute} to @var{value}.
+Returned @var{status} is set to 1 if setting the attribute succeeded, to 0
+otherwise.
+@end defun
+
+@xref{String list creation} for the functions used to create and fill a list of string
+for @code{set_element_attribute_string_list}.
+
+An integer list can be created, filled and destroyed with the following functions:
+
+@anchor{Integer list creation}
+@deftypefun {integer_list =} new_integer_list ()
+Return a new empty list of integer.
+@end deftypefun
+
+@defun add_integer (integer_list, integer)
+Append @var{integer} to the end of @var{integer_list}.
+@end defun
+
+@defun destroy_integer_list (integer_list)
+Unallocate @var{integer_list} memory.
+@end defun
+
+The integer list and string list used for attributes should not be destroyed,
+they will be destroyed when the element is destroyed.
+
+The index entry attribute is set by calling @code{element_add_index_entry}:
+@defun {status =} element_add_index_entry (document, element, index_name, entry_number)
+Set @var{element} index entry attribute to the index entry at position @var{entry_number}
+in index @var{index_name}.  @xref{Index entry structure}.
+Returned @var{status} is set to 1 if setting the attribute succeeded, to 0
+otherwise.
+@end defun
+
+
+@subsection Element destruction
+
+Call @code{destroy_element} to destroy a tree element you created:
+
+@defun destroy_element (element)
+Destroy @var{element} and its children.
+
+Should only be called on elements added outside of the main document tree, the
+document tree elements should be destroyed by destroying the document
+(@pxref{Document destruction}).
+@end defun
+
+
+@section From tree element to document tree
+
+A tree elements tree is built by adding elements to a parent element:
+@defun add_element_to_element_contents (parent, element)
+Add @var{element} to @var{parent} element children list.  Also sets
+the parent of @var{element} if needed.
+@end defun
+
+When the tree is ready, you can set a document tree to a
+root element tree by calling @code{set_document_root}:
+
+@defun set_document_root (document, tree_root)
+Set the @var{document} parse tree to the tree rooted at the
+@var{tree_root} Texinfo tree element.
+@end defun
+
+
+@section Creating nodes, sections and headings relations
+
+Node, section and heading relations are created by placing the element
+in the relations list:
+
+@deftypefun {node_relations =} place_document_node_in_list (document, element)
+@deftypefunx {section_relations =} place_document_section_in_list (document, element)
+@deftypefunx {heading_relations =} place_document_heading_in_list (document, element)
+Place @var{element} in the @var{document} relations list for each category of element; based on the
+@code{node_number} attribute for a node element for @code{place_document_node_in_list};
+based on the @code{section_number} attribute for a sectioning command element for
+@code{place_document_section_in_list}; based on the @code{heading_number}
+attribute for a heading element for @code{place_document_heading_in_list}.
+Return a newly created relations structure.
+@end deftypefun
+
+Some newly created relation structure fields should be set by using SWIG accessors.
+The remaining field values should be set by calling @code{complete_transform_document}
+(@pxref{Complete document and apply transformations}).
+
+The node relations fields that can be set are:
+@table @code
+@item associated_section
+@itemx node_preceding_part
+@itemx associated_title_command
+@itemx node_descriptions
+@itemx node_long_descriptions
+@itemx menus
+@end table
+
+For @code{node_descriptions}, @code{node_long_descriptions} and @code{menus},
+the const element lists should be created by calling @code{new_const_element_list}:
+@deftypefun {const_element_list =} new_const_element_list ()
+@end deftypefun
+
+The elements should be added by calling:
+@defun add_to_const_element_list (const_element_list, element)
+Append @var{element} to @var{const_element_list}.
+@end defun
+
+@xref{Node relations} for the description of the fields.
+
+The section relations fields that can be set are:
+@table @code
+@item associated_node
+@itemx associated_part
+@itemx associated_anchor_command
+Except for @code{@@part}.
+
+@item part_associated_section
+@itemx part_following_node
+For @code{@@part}.
+@end table
+
+@xref{Section relations} for the description of the fields.
+
+The heading relations fields that can be set are:
+@table @code
+@item associated_anchor_command
+@end table
+
+@xref{Heading relations} for the description of the fields.
+
+The relations should be created and the fields set before calling
+@code{complete_transform_document} as the information they set is used in this function
+(@pxref{Complete document and apply transformations}).
+
+
+@section Miscellaneous tree transformations
+
+The main transformations of the document tree are applied when calling
+@code{complete_transform_document} (@pxref{Complete document and apply
+transformations}).  You can apply other specific transformations for the
+document tree, or trees rooted at other elements.
+
+@deftypefun {result =} protect_comma_in_tree (tree)
+Replace commas in text elements in the Texinfo tree rooted at @var{tree}
+by @code{@@comma} @@-command; usually such that they do not separate arguments.
+Return the resulting tree, in the (unusual) case the @var{tree} element itself
+is removed.
+@end deftypefun
+
+@deftypefun {result =} protect_colon_in_tree (tree)
+Replace colons in text elements in the Texinfo tree rooted at @var{tree}
+by @samp{@@asis@{:@}}.  This can be useful for node names menu entry names.
+Return the resulting tree, in the (unusual) case the @var{tree} element itself
+is removed.
+@end deftypefun
+
+@deftypefun {result =} reference_to_arg_in_tree (tree, document)
+Transform a reference @@-command in @var{tree} to simple text using one of the
+arguments.  This usually is used to remove reference @@-command from
+constructed node names trees, as node names cannot contain
+reference @@-command while there could be some in the tree used in
+input for the node name tree.
+The optional @var{document} is used to modify the internal references list.
+Return the resulting tree, in the (unusual) case the @var{tree} element itself
+is removed.
+@end deftypefun
+
+@deftypefun {result =} protect_hashchar_at_line_beginning (tree, document)
+Protect a hash character (#) at line begining in @var{tree} by replacing by
+an @code{@@hashchar} @@-command element.  Relevant if a line starting with
+a hash character should not be interpreted as external processor line
+directive (@pxref{External Macro Processors,,, texinfo, GNU Texinfo}).
+@end deftypefun
+
+@defun protect_first_parenthesis_in_targets (tree)
+Replace an opening parenthesis appearing first in an @@-command that can be
+the target of cross-references in @var{tree} by @samp{@@asis@{(@}}.
+@end defun
+
+
+@chapter Filling structuring information
+
+Parsing Texinfo input does not only build the Texinfo parse tree,
+but also sets additional information in the parsed document.
+When the document is created from scratch and
+not from Texinfo input, this information need to be registered
+especially.  The functions described in this chapter do that.
+
+In general, these functions should be called before calling
+@code{complete_transform_document} as the information they set is used
+in this function (@pxref{Complete document and apply transformations}).
+
+@section Setting global information
+
+Call @code{document_set_global_information} to set document global
+information:
+
+@defun document_set_global_information (document, input_file_name, @
+      input_directory, input_encoding_name, included_files)
+Set global information for @var{document} using
+@var{input_file_name}, @var{input_directory}, @var{input_encoding_name}
+and @var{included_files} arguments.
+
+@xref{Global document information} for the description of the arguments set.
+@end defun
+
+The string list passed for include files can be created, filled and destroyed
+with the following functions:
+
+@anchor{String list creation}
+@deftypefun {string_list =} new_string_list ()
+Return a new empty list of string.
+@end deftypefun
+
+@defun add_string (string_list, string)
+Append @var{string} to the end of @var{string_list}.
+@end defun
+
+@defun destroy_string_list (string_list)
+Unallocate @var{string_list} memory.
+@end defun
+
+
+@section Registering nodes and internal references
+
+An element that can be a target of cross references is registered
+with @code{document_register_label_in_list}:
+
+@defun document_register_label_in_list (document, element, normalized)
+Add @var{element} to the list of cross-reference target in @var{document},
+with the @var{normalized} identifier.
+
+Valid @var{element} to register are @code{@@node}, @code{@@anchor},
+@code{@@namedanchor}, @code{@@float} with two arguments and sectioning
+commands used as cross-reference targets.
+
+When parsing Texinfo input the document order is used, it could a good
+thing to follow the same convention here.
+@end defun
+
+An element that can be the source of a cross-reference is registered
+with @code{document_register_internal_reference}:
+@defun document_register_internal_reference (document, element)
+Register @var{element} as a cross-reference source in @var{document}
+when the cross-reference target is in the same document.
+@end defun
+
+
+@section Registering floats and their sectioning commands
+
+Float information associates a float to a sectioning command (@pxref{List of floats}).
+This association is registered by the parser in the float apparition order
+in parsed Texinfo input.  To register the float and the associated
+sectioning relations information you should call @code{add_to_document_listoffloats}:
+
+@defun add_to_document_listoffloats (document, element, section_relations)
+Add the @var{element} float element to the associated normalized float type list
+in @var{document} and associate the float to @var{section_relations}.
+@end defun
+
+The normalized type of a float element is available in the @code{float_type}
+attribute (@xref{Tree element attributes}).
+
+
+@section Registering global commands
+
+You add global commands to a document by calling two functions,
+@code{document_set_global_uniq_command} for @emph{unique} global commands, and
+@code{document_add_global_multi_command} for @emph{multiple} global commands
+(@pxref{Global @@-commands}):
+
+@defun document_set_global_uniq_command (document, element)
+Register @var{element} as the element command name global unique command in
+@var{document}.
+@end defun
+
+@defun document_add_global_multi_command (document, element)
+Add @var{element} to the list of the element command name global multiple
+command list in @var{document}.
+@end defun
+
+
+@section Merge indices and set code style
+
+Indices can be merged with @code{@@synindex} and @code{@@syncodeindex} and
+can be defined in code style by @code{@@defcodeindex}.  This information
+is not directly in the tree, but can be registered with the indices
+information (@pxref{Indices and sorted indices}), by
+calling @code{document_set_merged_index} and @code{document_set_index_in_code}:
+
+@defun document_set_merged_index (document, from_index, to_index)
+Specify that the index with name @var{from_index} is merged in the index with
+name @code{to_index} in @var{document}.
+@end defun
+
+@defun document_set_index_in_code (document, index_name, in_code)
+Set index with @var{index_name} code style based on @var{in_code} value
+in @var{document}.
+@end defun
+
+If the merged indices form a chain, it may be relevant to determine
+in which index each index is ultimately merged in.  This is what
+@code{document_resolve_indices_merged_in} does, if called after
+@code{document_set_merged_index}:
+
+@defun document_set_merged_index (document)
+Determine in which index indices are ultimately merged in in @var{document}.
+Only effective if @code{document_set_merged_index} was called.
+@end defun
+
+@chapter Document destruction
+
+You destroy a document by calling @code{destroy_document}:
+@defun destroy_document (document)
+Destroy document @var{document}.  @var{document} could have been created by
+@code{new_document} (@pxref{Creating a document}) or by parsing Texinfo input
+(@pxref{Parsing Texinfo}).
+@end defun
+
+@appendix Indices
+
+@printindex fn
+
+@bye
