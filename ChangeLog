@@ -1,3 +1,8 @@
+2026-12-26  Gavin Smith <gavinsmith0123@gmail.com>
+
+	* doc/texinfo.texi (HTML Output Description):
+	More on internal xrefs.
+
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/main/element_types.txt, tta/C/parsetexi/close.c (line_arg_cmd)

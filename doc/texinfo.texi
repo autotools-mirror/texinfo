@@ -20294,19 +20294,27 @@ The value of the @code{rel} attribute is one of @samp{next}, @samp{prev},
 to the top-level table of contents, and the @samp{index} link is to the
 first index that occurs in the document.
 
-@subheading Cross-references to other Texinfo manuals
+@subheading Cross-references
 
-@c TODO: discuss same-manual xrefs as well.  which part of the href should
-@c you use to get the node/anchor name?
+Texinfo manuals may contain cross-references to other parts of the same
+manual (internal links), or to other Texinfo manuals (external links).
+Viewing programs may treat these differently to other hyperlinks (i.e.@:
+to URLs to web pages not generated from Texinfo.)
+
+In split output, internal links look like
+@samp{<a href="@var{node}.html">@var{...}</a>} or
+@samp{<a href="@var{node}.html#@var{anchor}">@var{...}</a>}, with
+no directory names in the @code{href} value.  (A viewing program
+may also recognize @samp{.htm} or @samp{.xhtml} as the file extension.)
 
 Links to other Texinfo manuals are made with the @code{<a>} element,
-with the web location of the target in the @code{href} attribute,
-and the name of the target Texinfo manual (corresponding to the fourth
-argument to @code{@@xref}; see @ref{Four and Five Arguments}) is placed
-in the @code{data-manual} attribute.@c
+with the @code{data-manual} attribute set to the name of the target
+Texinfo manual (corresponding to the fourth argument to @code{@@xref};
+see @ref{Four and Five Arguments}).@c
 @footnote{Exception: the @code{data-manual} attribute is not output if
 the @code{NO_CUSTOM_HTML_ATTRIBUTE} variable is set.  @xref{HTML Features
 Customization}.}
+The web location of the target is the @code{href} attribute as usual.
 
 For example, here is a possible link to the @samp{Job Control} node
 within the @samp{bash} manual:
@@ -20325,13 +20333,27 @@ manual/html_node/Job-Control.html#Job-Control">Job Control</a>
 @noindent (This would all appear on a single line in the actual output.)
 @end ifset
 
-The value of the @code{data-manual} attribute could be used by a help
-browsing program to search for the manual on the user's computer, rather
-than using the target in @code{href}.  This would allow for manuals to
-installed in multiple locations and for a search path to be used, similar
-to @env{INFOPATH} in the @command{info} program (@pxref{Invoking Info,,,
-info-stnd, Stand-alone GNU Info}) or @env{MANPATH} used by the @command{man}
-program.
+Viewing programs for locally installed documentation would normally
+only use the file name and fragment identifier from the @code{href} value 
+to allow locating the node or anchor within a manual
+(i.e.@: in the example above, only @samp{Job-Control.html#Job-Control}
+would be kept).
+The rest of the @code{href} value, giving the online location of the
+manual on the Web, would be discarded
+(@samp{https://www.gnu.org/software/bash/manual/html_node/} in our example).
+
+Instead, the viewing program should use the value of the
+@code{data-manual} attribute to search for the manual on the user's
+computer, rather than using the target in @code{href}.  This would allow
+for manuals to installed in multiple locations and for a search path to
+be used, similar to @env{INFOPATH} in the @command{info} program
+(@pxref{Invoking Info,,, info-stnd, Stand-alone GNU Info}) or
+@env{MANPATH} used by the @command{man} program.
+
+@c NB info.js doesn't implement support for the data-manual attribute,
+@c and can't, as JavaScript code can't go looking through files on a
+@c user's hard disk.  We tried to implement it with infog (WebKitGTK)
+@c only.
 
 The node name (or anchor name) comes from the end of the address in
 the @code{href} value.
@@ -20352,14 +20374,17 @@ div.contents a[rel="index"]
 
 For example:
 
+@ifclear narrowexamples
 @example html
-<a id="toc-Index-of-Command-Line-Options-1"
-   href="#Index-of-Command-Line-Options"
-   rel="index">
-Appendix H Index of Command Line Options
-</a>
+<a id="toc-Command-Index" href="Command-Index.html" rel="index">Command Index</a>
 @end example
-
+@end ifclear
+@ifset narrowexamples
+@example html
+<a id="toc-Command-Index" href="Command-Index.html" rel="index">
+Command Index</a>
+@end example
+@end ifset
 
 A viewing program could provide an index search function to users.  It
 could load all the HTML files containing indices when the manual is first
@@ -20380,7 +20405,7 @@ div.printindex .printindex-index-entry a
 The value of the @code{href} attribute of the @code{<a>} element is a
 link are to the output file and anchor (with a name beginning with
 @samp{index-}) containing the target of the index entry.  The contents
-of the element (between @code{<a @dots{}>} and @code{</a>}) is the
+of the element (between @code{<a @var{...}>} and @code{</a>}) is the
 text of the index entry.  Note that this text may itself contain HTML
 tags, and so may need more processing before a viewing program displays
 it to the user in a UI element (for example, stripping out any HTML tags).
