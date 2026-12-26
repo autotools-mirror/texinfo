@@ -20366,15 +20366,25 @@ could load all the HTML files containing indices when the manual is first
 loaded, or when the user starts to perform an index search.
 
 Within each HTML file containing an index, entries for a single index
-are containing within a @code{<div>} element with class @samp{printindex}.
-Each index entry occurs as an @code{<a>} element
-inside an element with a class of @samp{printindex-index-entry}.
-
-This means the index entries match the selector:
+are contained within a @code{<div>} element with class @samp{printindex}.
+(There may be more than one such @code{<div>} if several @code{@@printindex}
+commands appeared in the same node.)  Each index entry occurs as an
+@code{<a>} element inside an element with a class of
+@samp{printindex-index-entry}.  This means the index entries match
+the selector:
 
 @example css
 div.printindex .printindex-index-entry a
 @end example
+
+The value of the @code{href} attribute of the @code{<a>} element is a
+link are to the output file and anchor (with a name beginning with
+@samp{index-}) containing the target of the index entry.  The contents
+of the element (between @code{<a @dots{}>} and @code{</a>}) is the
+text of the index entry.  Note that this text may itself contain HTML
+tags, and so may need more processing before a viewing program displays
+it to the user in a UI element (for example, stripping out any HTML tags).
+
 
 Here is a simplified example of an index containing one entry:
 
@@ -20431,10 +20441,6 @@ entry has a link:
 @end example
 
 (@strong{FIXME:} use shorter examples that fit in the page width)
-
-The index @code{<a>} links are to the output file and anchor (with
-a name beginning with @samp{index-}) containing the target of the index
-entry.
 
 (@strong{FIXME:} check since what version of Texinfo these classes have
 been used.)
