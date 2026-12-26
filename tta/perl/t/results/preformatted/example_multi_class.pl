@@ -13,17 +13,17 @@ $result_tree_text{'example_multi_class'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C4
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:C++}
      {spaces_after_argument: }
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:gothic}
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:purple}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:embed}
      {spaces_after_argument:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: \\n}
    *normal_command@author C1 l4
    |global_command_number:{1}
@@ -38,7 +38,7 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@smallquotation C4 l10
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@author C1 l11
    |global_command_number:{2}
@@ -57,7 +57,7 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l15
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Note}
      {spaces_after_argument:\\n}

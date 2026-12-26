@@ -60,7 +60,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
    {empty_line:\\n}
    *normal_command@copying C13 l30
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C30
      {normal_text:``simple-double--three---four----\'\' `simple\' quotedblleft: }
@@ -126,7 +126,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
     {empty_line:\\n}
     *normal_command@example C3 l31:@allquotes
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *preformatted C4
       *normal_command@@
@@ -208,7 +208,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
     {empty_line:\\n}
     *normal_command@example C3 l31:@allquotes
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *preformatted C4
       *normal_command@@
@@ -302,7 +302,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
       {spaces_after_argument:\\n}
    *normal_command@titlepage C4 l33
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:Titlepage\\n}
@@ -417,7 +417,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@example C3 l45:@allquotes
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C4
     *normal_command@@
@@ -499,7 +499,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@example C3 l45:@allquotes
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C4
     *normal_command@@
@@ -588,7 +588,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@example C7 l47
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C31
     {normal_text:``simple-double--three---four----\'\' `simple\' quotedblleft: }
@@ -654,7 +654,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
     {empty_line:\\n}
    *normal_command@example C3 l48:@allquotes
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C4
      *normal_command@@
@@ -736,7 +736,7 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
     {empty_line:\\n}
    *normal_command@example C3 l48:@allquotes
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C4
      *normal_command@@

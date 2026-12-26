@@ -16,7 +16,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
   *preamble C4
    *normal_command@copying C14 index_special_region_no_insertcopying.texi:l3
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument: \\n}
     {empty_line:\\n}
     *index_entry_command@cindex C1 index_special_region_no_insertcopying.texi:l5
@@ -90,7 +90,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    {empty_line:\\n}
    *normal_command@titlepage C10 index_special_region_no_insertcopying.texi:l22
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *index_entry_command@cindex C1 index_special_region_no_insertcopying.texi:l24
@@ -202,7 +202,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *def_line C1 index_special_region_no_insertcopying.texi:l48
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *block_line_arg C4
+    *line_arg C4
      *def_category C1
       *bracketed_arg C1 index_special_region_no_insertcopying.texi:l48
        {normal_text:truc}
@@ -238,7 +238,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
   {empty_line:\\n}
   *normal_command@ftable C4 index_special_region_no_insertcopying.texi:l53
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *table_entry C1
     *table_term C1
@@ -263,7 +263,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
   {empty_line:\\n}
   *normal_command@menu C3 index_special_region_no_insertcopying.texi:l58
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_special_region_no_insertcopying.texi:l59
     {normal_text:* }

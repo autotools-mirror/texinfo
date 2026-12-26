@@ -37,7 +37,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C4 topic_guide.texi:l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 topic_guide.texi:l10
     {normal_text:* }
@@ -89,7 +89,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C5 topic_guide.texi:l19
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 topic_guide.texi:l20
     {normal_text:* }
@@ -154,7 +154,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C4 topic_guide.texi:l30
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C2
@@ -208,7 +208,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C4 topic_guide.texi:l41
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C2
@@ -262,7 +262,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C3 topic_guide.texi:l52
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C2
@@ -296,7 +296,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C4 topic_guide.texi:l62
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C2
@@ -347,7 +347,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C5 topic_guide.texi:l73
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C2
@@ -403,7 +403,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C4 topic_guide.texi:l85
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 topic_guide.texi:l86
     {normal_text:* }

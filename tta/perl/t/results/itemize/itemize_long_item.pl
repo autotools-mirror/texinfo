@@ -13,7 +13,7 @@ $result_tree_text{'itemize_long_item'} = '*document_root C1
   *preamble
   *normal_command@itemize C8 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:youhou itemize very long item aaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbb cccccccccccc}
      {spaces_after_argument:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'itemize_long_item'} = '*document_root C1
     {ignorable_spaces_after_command:\\n}
     *normal_command@example C3 l4
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *preformatted C3
       {normal_text:In example\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'itemize_long_item'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@example C3 l14
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *preformatted C1
       {normal_text:In second example\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'itemize_long_item'} = '*document_root C1
     {ignorable_spaces_after_command:\\n}
     *normal_command@quotation C3 l18
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *paragraph C1
       {normal_text:Quotation\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'itemize_long_item'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@quotation C3 l24
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *paragraph C1
       {normal_text:quotation after a blank line\\n}

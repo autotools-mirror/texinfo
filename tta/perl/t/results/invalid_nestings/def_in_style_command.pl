@@ -20,7 +20,7 @@ $result_tree_text{'def_in_style_command'} = '*document_root C1
    |def_command:{defun}
    |index_entry:I{fn,1}
    |original_def_cmdname:{defun}
-    *block_line_arg C7
+    *line_arg C7
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

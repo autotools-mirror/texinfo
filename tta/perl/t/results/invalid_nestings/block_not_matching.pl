@@ -13,7 +13,7 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
   *preamble
   *normal_command@quotation C2 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:A quotation\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l5
@@ -43,7 +43,7 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C2 l9
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l9
      {spaces_after_argument:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C2 l14
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l14
      {spaces_after_argument:\\n}
@@ -74,35 +74,35 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
     *table_definition C1
      *normal_command@example C2 l16
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *preformatted C1
        {normal_text:example\\n}
   {empty_line:\\n}
   *normal_command@group C2 l21
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:in group\\n}
   {empty_line:\\n}
   *normal_command@group C2 l25
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:in group 2\\n}
   {empty_line:\\n}
   *normal_command@cartouche C2 l29
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:cartouche\\n}
   {empty_line:\\n}
   *normal_command@cartouche C2 l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:carouche\\n}

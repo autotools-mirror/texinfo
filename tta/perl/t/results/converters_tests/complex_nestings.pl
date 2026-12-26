@@ -48,7 +48,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@example C5 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:deffs\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
     |element_node:{chap}
     |index_entry:I{fn,1}
     |original_def_cmdname:{defun}
-     *block_line_arg C11
+     *line_arg C11
       (a){spaces_before_argument: }
       *def_category C1
       |added_for_definition:{1}
@@ -115,7 +115,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
       |element_node:{chap}
       |index_entry:I{fn,3}
       |original_def_cmdname:{deffn}
-       *block_line_arg C13
+       *line_arg C13
         {spaces_before_argument: }
         *def_category C1
          *bracketed_arg C1 l11
@@ -148,7 +148,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
         |element_node:{chap}
         |index_entry:I{vr,1}
         |original_def_cmdname:{defvar}
-         *block_line_arg C7
+         *line_arg C7
           (a){spaces_before_argument: }
           *def_category C1
           |added_for_definition:{1}
@@ -193,7 +193,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
           {normal_text:A table within the def\\n}
          *normal_command@table C4 l18
           *arguments_line C1
-           *block_line_arg C3
+           *line_arg C3
             {spaces_before_argument: }
             *normal_command@asis l18
             {spaces_after_argument:\\n}

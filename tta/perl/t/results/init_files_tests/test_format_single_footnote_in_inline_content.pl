@@ -68,7 +68,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
      {empty_line:\\n}
      *normal_command@example C3 l11
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *preformatted C1
        {normal_text:in    example\\n}
@@ -98,7 +98,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
      {spaces_before_argument:\\n}
      *normal_command@quotation C4 l21
       *arguments_line C1
-       *block_line_arg C3
+       *line_arg C3
         {spaces_before_argument: }
         {normal_text:qtitle}
         {spaces_after_argument:\\n}

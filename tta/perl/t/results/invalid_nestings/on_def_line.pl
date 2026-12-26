@@ -16,7 +16,7 @@ $result_tree_text{'on_def_line'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C8
+    *line_arg C8
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l1

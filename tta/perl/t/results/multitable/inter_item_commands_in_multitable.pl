@@ -14,7 +14,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
   *normal_command@multitable C4 l1
   |max_columns:{1}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *bracketed_arg C1 l1
       {normal_text:truc}
@@ -64,7 +64,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
   *normal_command@multitable C4 l12
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l12
      |misc_args:A{0.6|0.4}
@@ -138,7 +138,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
   *normal_command@multitable C4 l21
   |max_columns:{1}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *bracketed_arg C1 l21
       {normal_text:thing}

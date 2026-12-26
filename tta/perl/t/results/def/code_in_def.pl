@@ -16,7 +16,7 @@ $result_tree_text{'code_in_def'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

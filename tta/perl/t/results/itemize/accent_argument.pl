@@ -13,7 +13,7 @@ $result_tree_text{'accent_argument'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ C1 l1
       *following_arg C1
@@ -33,7 +33,7 @@ $result_tree_text{'accent_argument'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ C1 l5
       *brace_container C1
@@ -53,7 +53,7 @@ $result_tree_text{'accent_argument'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@ringaccent C2 l9
       {spaces_after_cmd_before_arg: }

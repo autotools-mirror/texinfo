@@ -33,7 +33,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@table C3 l5
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l5
      {spaces_after_argument:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@quotation C4 l9
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation arg! After punc}
      {spaces_after_argument:\\n}
@@ -77,10 +77,10 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |global_command_number:{1}
   |target_identifier:{float-label_0021-After-punc}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:float type! After punc}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:float label! After punc}
      {spaces_after_argument:\\n}
@@ -104,10 +104,10 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |global_command_number:{2}
   |target_identifier:{label-with-caption}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:float type! After punc}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:label with caption}
      {spaces_after_argument:\\n}

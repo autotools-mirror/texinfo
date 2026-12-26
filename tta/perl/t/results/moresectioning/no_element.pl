@@ -79,9 +79,9 @@ $result_tree_text{'no_element'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{float-anchor}
    *arguments_line C2
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:float anchor}
      {spaces_after_argument:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'no_element'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@menu C3 l28
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l29
     {normal_text:* }

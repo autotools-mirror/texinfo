@@ -36,7 +36,7 @@ $result_tree_text{'contents_in_middle_section'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C3 contents_in_middle_section.texi:l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: \\n}
    *menu_entry C4 contents_in_middle_section.texi:l9
     {normal_text:* }
@@ -76,7 +76,7 @@ $result_tree_text{'contents_in_middle_section'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C4 contents_in_middle_section.texi:l16
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 contents_in_middle_section.texi:l17
     {normal_text:* }

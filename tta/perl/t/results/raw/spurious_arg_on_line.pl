@@ -15,7 +15,7 @@ $result_tree_text{'spurious_arg_on_line'} = '*document_root C1
   *preamble C2
    *normal_command@tex C3 l2
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:argt}
       {spaces_after_argument:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'spurious_arg_on_line'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@verbatim C3 l6
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:argverbatim}
      {spaces_after_argument:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'spurious_arg_on_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@html C3 l10
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:argh}
      {spaces_after_argument:\\n}

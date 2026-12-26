@@ -15,7 +15,7 @@ $result_tree_text{'comment_in_quotation'} = '*document_root C1
   *preamble
   *normal_command@quotation C3 l2
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C2
     {normal_text:Quotation }
@@ -31,7 +31,7 @@ $result_tree_text{'comment_in_quotation'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C2
     {normal_text:Quotation no space}

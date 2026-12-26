@@ -13,11 +13,11 @@ $result_tree_text{'cartouche_in_example_with_title'} = '*document_root C1
   *preamble
   *normal_command@example C5 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@cartouche C3 l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C1
      {normal_text:first no heading\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'cartouche_in_example_with_title'} = '*document_root C1
     {empty_line:\\n}
    *normal_command@cartouche C3 l6
     *arguments_line C1
-     *block_line_arg C4
+     *line_arg C4
       {spaces_before_argument: }
       {normal_text:Tit--le }
       *normal_command@emph C1 l6

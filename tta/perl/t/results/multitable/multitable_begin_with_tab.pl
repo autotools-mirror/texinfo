@@ -14,7 +14,7 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l1
       {normal_text:a}
@@ -36,7 +36,7 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
   *normal_command@multitable C4 l5
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l5
       {normal_text:c}

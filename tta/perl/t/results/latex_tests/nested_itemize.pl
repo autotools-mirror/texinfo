@@ -13,7 +13,7 @@ $result_tree_text{'nested_itemize'} = '*document_root C1
   *preamble
   *normal_command@itemize C5 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C1
     {spaces_before_paragraph:   }
@@ -30,7 +30,7 @@ $result_tree_text{'nested_itemize'} = '*document_root C1
      {normal_text:First level item\\n}
     *normal_command@itemize C5 l4
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *before_item C1
       {spaces_before_paragraph:     }
@@ -47,7 +47,7 @@ $result_tree_text{'nested_itemize'} = '*document_root C1
        {normal_text:Second level item\\n}
       *normal_command@itemize C5 l7
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *before_item C1
         {spaces_before_paragraph:       }
@@ -64,7 +64,7 @@ $result_tree_text{'nested_itemize'} = '*document_root C1
          {normal_text:Third level item\\n}
         *normal_command@itemize C5 l10
          *arguments_line C1
-          *block_line_arg C1
+          *line_arg C1
            {spaces_before_argument:\\n}
          *before_item C1
           {spaces_before_paragraph:         }

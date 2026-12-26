@@ -50,7 +50,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@menu C3 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l10
     {normal_text:* }

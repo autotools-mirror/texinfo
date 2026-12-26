@@ -13,7 +13,7 @@ $result_tree_text{'empty_accent_argument'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ l1
      *normal_command@comment C1
@@ -33,7 +33,7 @@ $result_tree_text{'empty_accent_argument'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ l5
      {spaces_after_argument:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'empty_accent_argument'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ C1 l9
       *brace_container
@@ -70,7 +70,7 @@ $result_tree_text{'empty_accent_argument'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l13
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ l13
      {spaces_after_argument: \\n}

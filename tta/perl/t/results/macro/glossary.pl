@@ -97,7 +97,7 @@ $result_tree_text{'glossary'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@menu C3 glossary.texi:l38
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: \\n}
    *menu_entry C4 glossary.texi:l39
     {normal_text:* }
@@ -134,7 +134,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >expanded_conditional_command<start;1><p:4>
     >*normal_command@ifhtml C1 glossary.texi:l42:@gentry
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
    *normal_command@ref C2 glossary.texi:l42:@gentry
     *brace_arg C1
@@ -155,7 +155,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifnothtml C3 glossary.texi:l42:@gentry
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
      >{raw:name1 (@pxref{id1})\\n}
      >*normal_command@end C1 glossary.texi:l42:@gentry
@@ -230,7 +230,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >expanded_conditional_command<start;2><p:29>
     >*normal_command@ifhtml C1 glossary.texi:l43:@gentry
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
    *normal_command@ref C2 glossary.texi:l43:@gentry
     *brace_arg C1
@@ -251,7 +251,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >ignored_conditional_block<2><p:1>
     >*normal_command@ifnothtml C3 glossary.texi:l43:@gentry
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
      >{raw:name2 (@pxref{id2})\\n}
      >*normal_command@end C1 glossary.texi:l43:@gentry

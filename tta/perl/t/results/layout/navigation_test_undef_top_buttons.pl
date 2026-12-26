@@ -33,7 +33,7 @@ $result_tree_text{'navigation_test_undef_top_buttons'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C3 navigation.texi:l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 navigation.texi:l7
     {normal_text:* }
@@ -72,7 +72,7 @@ $result_tree_text{'navigation_test_undef_top_buttons'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C3 navigation.texi:l13
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 navigation.texi:l14
     {normal_text:* }
@@ -151,7 +151,7 @@ $result_tree_text{'navigation_test_undef_top_buttons'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C3 navigation.texi:l47
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 navigation.texi:l48
     {normal_text:* }

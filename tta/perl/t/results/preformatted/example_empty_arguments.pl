@@ -13,14 +13,14 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C7
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg
-    *block_line_arg
-    *block_line_arg
-    *block_line_arg
-    *block_line_arg
-    *block_line_arg C1
+    *line_arg
+    *line_arg
+    *line_arg
+    *line_arg
+    *line_arg
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:example with empty args\\n}
@@ -33,16 +33,16 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l5
    *arguments_line C7
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg
-    *block_line_arg C1
+    *line_arg
+    *line_arg C1
      {spaces_before_argument:  }
-    *block_line_arg
-    *block_line_arg
-    *block_line_arg C1
+    *line_arg
+    *line_arg
+    *line_arg C1
      {spaces_before_argument: \\n}
    *preformatted C1
     {normal_text:example with empty args with spaces\\n}
@@ -55,15 +55,15 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C7
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg
-    *block_line_arg
-    *block_line_arg C1
+    *line_arg
+    *line_arg
+    *line_arg C1
      {normal_text:nonempty}
-    *block_line_arg
-    *block_line_arg
-    *block_line_arg C1
+    *line_arg
+    *line_arg
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:example with empty and non empty args mix\\n}

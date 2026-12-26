@@ -15,7 +15,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    {normal_text:Simple\\n}
   *normal_command@displaymath C7 l2
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {normal_text:--}
    *balanced_braces C1 l3
@@ -37,7 +37,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    {normal_text:-command\\n}
   *normal_command@displaymath C8 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@code C1 l8
     *brace_container C1
@@ -62,7 +62,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    {normal_text:Complex\\n}
   *normal_command@displaymath C10 l12
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {normal_text: \\underline}
    *balanced_braces C3 l13
@@ -95,7 +95,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    {normal_text:With a comment\\n}
   *normal_command@displaymath C4 l17
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@c C1
     *line_following_arg C3

@@ -60,7 +60,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
    {normal_text:in first node\\n}
   *normal_command@menu C3 nodes_before_top.texi:l10
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top.texi:l11
     {normal_text:* }
@@ -173,7 +173,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@menu C3 nodes_before_top.texi:l34
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top.texi:l35
     {normal_text:* }
@@ -245,7 +245,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@menu C3 nodes_before_top.texi:l46
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top.texi:l47
     {normal_text:* }
@@ -281,7 +281,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     {spaces_after_argument:\\n}
   *normal_command@menu C4 nodes_before_top.texi:l51
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top.texi:l52
     {normal_text:* }

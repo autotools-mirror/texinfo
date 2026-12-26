@@ -61,7 +61,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@defblock C4 l14
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@defline C1 l15
    |def_command:{defline}
@@ -119,7 +119,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@defblock C12 l18
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
       >SOURCEMARKS
       >linemacro_expansion<start;1>
        >*linemacro_call@param C2

@@ -30,7 +30,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -45,7 +45,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
       {normal_text:\\n}
      *normal_command@itemize C4 l6
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *before_item C1
        *preformatted C1
@@ -64,7 +64,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
         {spaces_after_argument:\\n}
      *normal_command@table C4 l11
       *arguments_line C1
-       *block_line_arg C3
+       *line_arg C3
         {spaces_before_argument: }
         *normal_command@asis l11
         {spaces_after_argument:\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
      *preformatted C1
       *normal_command@html C3 l18
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *rawpreformatted C3
         {empty_line:\\n}
@@ -106,7 +106,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
          {spaces_after_argument:\\n}
      *normal_command@verbatim C3 l23
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       {raw:\\n}
       *normal_command@end C1 l25

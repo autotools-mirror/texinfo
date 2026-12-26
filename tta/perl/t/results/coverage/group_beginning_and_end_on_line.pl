@@ -13,7 +13,7 @@ $result_tree_text{'group_beginning_and_end_on_line'} = '*document_root C1
   *preamble
   *normal_command@group C2 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:within}
      {spaces_after_argument: }

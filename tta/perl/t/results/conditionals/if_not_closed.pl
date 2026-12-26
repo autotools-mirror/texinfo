@@ -16,7 +16,7 @@ $result_tree_text{'if_not_closed'} = '*document_root C1
    >ignored_conditional_block<1>
     >*normal_command@iftex C1 l1
      >*arguments_line C1
-      >*block_line_arg
+      >*line_arg
 ';
 
 

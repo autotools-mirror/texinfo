@@ -149,11 +149,11 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@indentedblock C3 l22
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@example C3 l23
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C10
      *normal_command@sansserif C1 l24
@@ -189,7 +189,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@display C3 l29
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     *normal_command@email C1 l30
@@ -207,7 +207,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@displaymath C9 l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {normal_text:\\frac}
    *balanced_braces C1 l34

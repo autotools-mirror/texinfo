@@ -13,7 +13,7 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
   *preamble
   *normal_command@itemize C1 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@minus C1 l1
       *brace_container
@@ -31,7 +31,7 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C1 l3
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      *normal_command@minus C1 l3
       *brace_container
@@ -50,7 +50,7 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C1 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
  *normal_command@section C3 l5 {third}
  |section_heading_number:{3}
@@ -65,7 +65,7 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C1 l7
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@ringaccent C1 l7
       {spaces_after_cmd_before_arg: }

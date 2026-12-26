@@ -19,9 +19,9 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{label1}
    *arguments_line C2
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:label1}
      {spaces_after_argument:\\n}
@@ -40,9 +40,9 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
   |global_command_number:{2}
   |target_identifier:{label2}
    *arguments_line C2
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:label2}
      {spaces_after_argument:\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
   |float_type:{}
   |global_command_number:{3}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:no label no caption\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
   |float_type:{}
   |global_command_number:{4}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:no label caption\\n}

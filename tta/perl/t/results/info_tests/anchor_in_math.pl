@@ -33,7 +33,7 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@displaymath C11 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {normal_text:f(x) = }
    *normal_command@anchor C1 l6

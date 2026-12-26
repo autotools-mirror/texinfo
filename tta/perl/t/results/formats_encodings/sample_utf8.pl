@@ -45,7 +45,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    {empty_line:\\n}
    *normal_command@copying C5 sample_utf8.texi:l8
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:This is a short example of a complete Texinfo file.\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    {empty_line:\\n}
    *normal_command@titlepage C6 sample_utf8.texi:l15
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@title C1 sample_utf8.texi:l16
      *line_arg C3
@@ -104,7 +104,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifnottex C1 sample_utf8.texi:l26
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
  *normal_command@node C1 sample_utf8.texi:l27 {Top}
  |node_number:{1}
@@ -138,7 +138,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C5 sample_utf8.texi:l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sample_utf8.texi:l34
     {normal_text:* }
@@ -234,7 +234,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@enumerate C4 sample_utf8.texi:l53
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@item C3 sample_utf8.texi:l54
    |item_number:{1}

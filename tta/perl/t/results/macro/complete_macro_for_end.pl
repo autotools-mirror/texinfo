@@ -26,7 +26,7 @@ $result_tree_text{'complete_macro_for_end'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@cartouche C2 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
     >SOURCEMARKS
     >macro_expansion<start;1>
      >*macro_call@theend C1

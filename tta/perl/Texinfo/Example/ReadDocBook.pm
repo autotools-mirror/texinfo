@@ -206,7 +206,7 @@ my %docbook_no_warn_empty_types;
 # do not warn for empty brace commands and bracketed arguments and
 # for a few containers.
 foreach my $type ('brace_container', 'bracketed_arg', 'brace_command_context',
-                  'preformatted', 'before_item', 'line_arg', 'block_line_arg',
+                  'preformatted', 'before_item', 'line_arg',
                   'preamble', 'before_node_section') {
   $docbook_no_warn_empty_types{$type} = 1;
 }
@@ -2229,7 +2229,7 @@ sub _convert($$)
               = _parse_attribute($element_attribute);
             $$output_ref .= "</$element>";
           }
-        } elsif ($e_type eq 'block_line_arg') {
+        } elsif ($e_type eq 'line_arg') {
           my $top_cartouche_title
             = $self->{'document_context'}->[-1]->{'cartouche_title'};
           if ($top_cartouche_title) {

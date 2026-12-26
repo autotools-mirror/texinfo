@@ -26,7 +26,7 @@ $result_tree_text{'menu_in_deffn'} = '*document_root C2
    |element_node:{first}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -43,7 +43,7 @@ $result_tree_text{'menu_in_deffn'} = '*document_root C2
    *def_item C1
     *normal_command@menu C3 l4
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *menu_entry C4 l5
       {normal_text:* }

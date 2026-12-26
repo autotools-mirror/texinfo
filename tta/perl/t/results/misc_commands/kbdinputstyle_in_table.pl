@@ -59,7 +59,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   *normal_command@table C3 l25:@codekbdmacro
   |command_as_argument_kbd_code:{1}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd l25:@codekbdmacro
      |kbd_code:{1}
@@ -81,7 +81,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   *normal_command@table C3 l25:@codekbdmacro
   |command_as_argument_kbd_code:{1}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd C1 l25:@codekbdmacro
      |kbd_code:{1}
@@ -105,12 +105,12 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
    {normal_text:in example\\n}
   *normal_command@example C4 l25:@codekbdmacro
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@table C3 l25:@codekbdmacro
    |command_as_argument_kbd_code:{1}
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@kbd l25:@codekbdmacro
       |kbd_code:{1}
@@ -131,7 +131,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
    *normal_command@table C3 l25:@codekbdmacro
    |command_as_argument_kbd_code:{1}
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@kbd C1 l25:@codekbdmacro
       |kbd_code:{1}
@@ -178,7 +178,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   *normal_command@table C3 l31:@codekbdmacro
   |command_as_argument_kbd_code:{1}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd l31:@codekbdmacro
      |kbd_code:{1}
@@ -200,7 +200,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   *normal_command@table C3 l31:@codekbdmacro
   |command_as_argument_kbd_code:{1}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd C1 l31:@codekbdmacro
      |kbd_code:{1}
@@ -224,11 +224,11 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
    {normal_text:in example\\n}
   *normal_command@example C4 l31:@codekbdmacro
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@table C3 l31:@codekbdmacro
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@kbd l31:@codekbdmacro
       {spaces_after_argument:\\n}
@@ -247,7 +247,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
       {spaces_after_argument:\\n}
    *normal_command@table C3 l31:@codekbdmacro
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@kbd C1 l31:@codekbdmacro
        *brace_container
@@ -292,7 +292,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
     >*brace_arg
   *normal_command@table C3 l37:@codekbdmacro
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd l37:@codekbdmacro
      {spaces_after_argument:\\n}
@@ -312,7 +312,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l37:@codekbdmacro
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@kbd C1 l37:@codekbdmacro
       *brace_container
@@ -335,11 +335,11 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
    {normal_text:in example\\n}
   *normal_command@example C4 l37:@codekbdmacro
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@table C3 l37:@codekbdmacro
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@kbd l37:@codekbdmacro
       {spaces_after_argument:\\n}
@@ -358,7 +358,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
       {spaces_after_argument:\\n}
    *normal_command@table C3 l37:@codekbdmacro
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@kbd C1 l37:@codekbdmacro
        *brace_container

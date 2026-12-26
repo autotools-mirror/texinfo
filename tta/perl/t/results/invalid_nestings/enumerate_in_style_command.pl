@@ -17,7 +17,7 @@ $result_tree_text{'enumerate_in_style_command'} = '*document_root C1
      {normal_text:\\n}
   *normal_command@enumerate C3 l2
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:1}
      {spaces_after_argument:\\n}

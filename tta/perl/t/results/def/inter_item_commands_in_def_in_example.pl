@@ -13,14 +13,14 @@ $result_tree_text{'inter_item_commands_in_def_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@deffn C7 l2
     *def_line C1 l2
     |def_command:{deffn}
     |index_entry:I{fn,1}
     |original_def_cmdname:{deffn}
-     *block_line_arg C9
+     *line_arg C9
       {spaces_before_argument: }
       *def_category C1
        *def_line_arg C1

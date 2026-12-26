@@ -17,10 +17,10 @@ $result_tree_text{'simple'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{Label}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Type}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Label}
      {spaces_after_argument:\\n}

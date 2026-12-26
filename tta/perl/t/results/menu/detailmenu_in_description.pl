@@ -15,7 +15,7 @@ $result_tree_text{'detailmenu_in_description'} = '*document_root C1
   *preamble
   *normal_command@menu C4 l2
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l3
     {normal_text:* }
@@ -30,7 +30,7 @@ $result_tree_text{'detailmenu_in_description'} = '*document_root C1
    *normal_command@detailmenu C3 l4
    |global_command_number:{1}
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l5
      {normal_text:* }

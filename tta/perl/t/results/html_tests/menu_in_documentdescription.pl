@@ -30,11 +30,11 @@ $result_tree_text{'menu_in_documentdescription'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@documentdescription C3 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@menu C3 l5
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l6
      {normal_text:* }

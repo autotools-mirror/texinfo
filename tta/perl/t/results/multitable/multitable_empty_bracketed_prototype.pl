@@ -16,7 +16,7 @@ $result_tree_text{'multitable_empty_bracketed_prototype'} = '*document_root C1
   *normal_command@multitable C2 l2
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg l2
      {normal_text: }

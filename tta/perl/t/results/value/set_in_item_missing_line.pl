@@ -13,7 +13,7 @@ $result_tree_text{'set_in_item_missing_line'} = '*document_root C1
   *preamble
   *normal_command@table C4 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l1
      {spaces_after_argument:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'set_in_item_missing_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C4 l6
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l6
      {spaces_after_argument:\\n}

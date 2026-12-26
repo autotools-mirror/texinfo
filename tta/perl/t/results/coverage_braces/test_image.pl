@@ -28,7 +28,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    {empty_line:\\n}
    *normal_command@copying C5 l7
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C3
      {normal_text:Text in copying.\\n}
@@ -292,7 +292,7 @@ $result_tree_text{'test_image'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C7
     {normal_text:}
@@ -421,10 +421,10 @@ $result_tree_text{'test_image'} = '*document_root C3
   |global_command_number:{1}
   |target_identifier:{Image-with-commands}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Image}
-    *block_line_arg C3
+    *line_arg C3
     >SOURCEMARKS
     >macro_expansion<start;4>
      >*macro_call@files-char C1

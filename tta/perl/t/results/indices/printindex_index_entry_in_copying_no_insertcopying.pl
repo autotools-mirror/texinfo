@@ -13,7 +13,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
   *preamble C2
    *normal_command@copying C11 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *index_entry_command@findex C1 l3
@@ -30,7 +30,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
      |element_region:{copying}
      |index_entry:I{fn,2}
      |original_def_cmdname:{defun}
-      *block_line_arg C7
+      *line_arg C7
        (a){spaces_before_argument: }
        *def_category C1
        |added_for_definition:{1}
@@ -77,7 +77,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
     {empty_line:\\n}
     *normal_command@ftable C3 l10
      *arguments_line C1
-      *block_line_arg C3
+      *line_arg C3
        {spaces_before_argument: }
        *normal_command@asis l10
        {spaces_after_argument:\\n}
@@ -141,7 +141,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
   {empty_line:\\n}
   *normal_command@menu C3 l24
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l25
     {normal_text:* }

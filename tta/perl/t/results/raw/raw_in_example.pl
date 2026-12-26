@@ -13,12 +13,12 @@ $result_tree_text{'raw_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     *normal_command@html C3 l2
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *rawpreformatted C1
       {normal_text:in html\\n}
@@ -37,13 +37,13 @@ $result_tree_text{'raw_in_example'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C5
     {empty_line:\\n}
     *normal_command@html C3 l9
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *rawpreformatted C3
       {empty_line:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'raw_in_example'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@tex C3 l15
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *rawpreformatted C7
       {empty_line:\\n}

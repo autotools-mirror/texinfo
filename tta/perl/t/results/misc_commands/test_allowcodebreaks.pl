@@ -135,7 +135,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
     >*brace_arg
   *normal_command@example C3 l22:@testallowcodebreaksexample
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     *normal_command@code C1 l22:@testallowcodebreaksexample
@@ -231,7 +231,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
     >*brace_arg
   *normal_command@example C3 l27:@testallowcodebreaksexample
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     *normal_command@code C1 l27:@testallowcodebreaksexample
@@ -319,7 +319,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@example C3 l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     *normal_command@w C1 l34
@@ -415,7 +415,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
     >*brace_arg
   *normal_command@example C3 l40:@testallowcodebreaksexample
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     *normal_command@code C1 l40:@testallowcodebreaksexample

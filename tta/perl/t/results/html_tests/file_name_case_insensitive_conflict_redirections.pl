@@ -41,7 +41,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
   {empty_line:\\n}
   *normal_command@table C5 l6
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp l6
      {spaces_after_argument:\\n}

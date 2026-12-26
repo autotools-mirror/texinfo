@@ -15,7 +15,7 @@ $result_tree_text{'beginning_and_end_on_line'} = '*document_root C1
   *preamble C2
    *normal_command@tex C2 l2
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:in tex}
       {spaces_after_argument: }
@@ -28,7 +28,7 @@ $result_tree_text{'beginning_and_end_on_line'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@verbatim C2 l4
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:in verbatim}
      {spaces_after_argument: }
@@ -41,7 +41,7 @@ $result_tree_text{'beginning_and_end_on_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@html C2 l6
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:in html}
      {spaces_after_argument: }

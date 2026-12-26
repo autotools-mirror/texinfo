@@ -42,7 +42,7 @@ $result_tree_text{'split_test_before_first_node_no_empty_line'} = '*document_roo
   {empty_line:\\n}
   *normal_command@menu C3 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l10
     {normal_text:* }

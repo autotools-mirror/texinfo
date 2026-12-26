@@ -13,7 +13,7 @@ $result_tree_text{'section_on_enumerate_line'} = '*document_root C3
   *preamble
   *normal_command@enumerate C1 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:something}
      {spaces_after_argument: }
@@ -30,7 +30,7 @@ $result_tree_text{'section_on_enumerate_line'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@enumerate C1 l3
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:4}
      {spaces_after_argument: }

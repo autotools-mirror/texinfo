@@ -26,10 +26,10 @@ $result_tree_text{'float_without_type'} = '*document_root C2
   |float_type:{a}
   |global_command_number:{1}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:a}
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:aa\\n}

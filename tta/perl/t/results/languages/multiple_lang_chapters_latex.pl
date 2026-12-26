@@ -27,7 +27,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    >ignored_conditional_block<1>
     >*normal_command@iftex C3 l5
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
      >{raw:@documentlanguage ja\\n}
      >*normal_command@end C1 l7
@@ -39,7 +39,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    >expanded_conditional_command<start;1>
     >*normal_command@iflatex C1 l8
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
     *line_following_arg C3
      {spaces_before_argument: }
@@ -80,7 +80,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C7 l15
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l16
     {normal_text:* }
@@ -179,7 +179,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    |element_node:{chapter-ja}
    |index_entry:I{vr,1}
    |original_def_cmdname:{defivar}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
@@ -247,7 +247,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    |element_node:{chapter-en}
    |index_entry:I{vr,2}
    |original_def_cmdname:{defivar}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
@@ -307,7 +307,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    |element_node:{chapter-fr_005fFR}
    |index_entry:I{vr,3}
    |original_def_cmdname:{defivar}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

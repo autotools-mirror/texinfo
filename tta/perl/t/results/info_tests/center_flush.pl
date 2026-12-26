@@ -19,7 +19,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@flushleft C10 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C2
     {normal_text:left and\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@flushright C10 l18
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C2
     {normal_text:right and\\n}

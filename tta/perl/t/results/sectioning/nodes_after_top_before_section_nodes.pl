@@ -29,7 +29,7 @@ NodeForward: [U1]
    {normal_text:Top node\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
     {normal_text:* }

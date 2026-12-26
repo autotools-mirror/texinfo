@@ -28,7 +28,7 @@ $result_tree_text{'quotation_in_ref'} = '*document_root C2
      {spaces_before_argument:\\n}
   *normal_command@quotation C3 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:quotation in ref\\n}

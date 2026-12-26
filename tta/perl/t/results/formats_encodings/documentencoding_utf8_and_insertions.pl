@@ -33,7 +33,7 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C5
     {normal_text:-- --- \'\' `` ` \' }

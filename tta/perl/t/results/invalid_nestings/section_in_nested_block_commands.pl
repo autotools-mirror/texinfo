@@ -13,7 +13,7 @@ $result_tree_text{'section_in_nested_block_commands'} = '*document_root C2
   *preamble
   *normal_command@table C2 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@strong l1
      {spaces_after_argument:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'section_in_nested_block_commands'} = '*document_root C2
      {empty_line:\\n}
      *normal_command@quotation C4 l5
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       {empty_line:\\n}
       *paragraph C1

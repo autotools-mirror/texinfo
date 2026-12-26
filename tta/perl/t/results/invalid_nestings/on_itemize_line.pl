@@ -13,7 +13,7 @@ $result_tree_text{'on_itemize_line'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *normal_command@indent l1
      {ignorable_spaces_after_command: }
@@ -51,7 +51,7 @@ $result_tree_text{'on_itemize_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C2 l5
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      {normal_text:on line }
      {ignorable_spaces_after_command: }

@@ -24,7 +24,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    {empty_line:\\n}
    *normal_command@copying C3 multiple_include_encodings.texi:l4
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:Télé.\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    >SOURCEMARKS
    >include<end;1>
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:Sample 示例 \\n}
@@ -257,7 +257,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     {spaces_after_argument:\\n}
   *normal_command@menu C3 chapter_char_latin2_latin2_in_refs.texi:l11
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 chapter_char_latin2_latin2_in_refs.texi:l12
     {normal_text:* }

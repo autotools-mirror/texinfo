@@ -15,7 +15,7 @@ $result_tree_text{'noindent_after_smallexample'} = '*document_root C1
    {normal_text:To obtain.\\n}
   *normal_command@smallexample C3 l2
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:$ wget \'http://savannah.gnu.org/cgi-bin/viewcvs/config/config/config.guess?rev=HEAD&content-type=text/plain\'\\n}

@@ -198,7 +198,7 @@ empty_line[T: \\n]|1
 }
 normal_text[T: bullet\\n]|1
  0: c:1; s:2; p:6|
-block_line_arg|1
+line_arg|1
  0: c:2; s:1; p:0|{@defbuiltin {my foo} a last {} arg{ument}}
 bracketed_arg|1
  0: c:2; s:2; p:0|

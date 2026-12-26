@@ -14,7 +14,7 @@ $result_tree_text{'empty_multitable_with_cells'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{0}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C8
     {ignorable_spaces_after_command: }

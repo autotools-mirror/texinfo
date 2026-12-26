@@ -13,7 +13,7 @@ $result_tree_text{'bad_enumerate_arguments'} = '*document_root C1
   *preamble
   *normal_command@enumerate C2 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:a b}
      {spaces_after_argument:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'bad_enumerate_arguments'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@enumerate C2 l4
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:!}
      {spaces_after_argument:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'bad_enumerate_arguments'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@enumerate C2 l7
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code C1 l7
       *brace_container C1
@@ -54,7 +54,7 @@ $result_tree_text{'bad_enumerate_arguments'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@enumerate C2 l10
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:a}
      *normal_command@@
@@ -68,7 +68,7 @@ $result_tree_text{'bad_enumerate_arguments'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@enumerate C2 l13
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:a0}
      {spaces_after_argument:\\n}

@@ -22,12 +22,12 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
   {empty_line:\\n}
   *normal_command@menu C8 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@detailmenu C3 l4
    |global_command_number:{1}
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l5
      {normal_text:* }
@@ -66,7 +66,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
    *normal_command@detailmenu C3 l12
    |global_command_number:{2}
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l13
      {normal_text:* }

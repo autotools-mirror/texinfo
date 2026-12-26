@@ -32,7 +32,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifset C4 l6:@beginifsetcontent
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
        >{spaces_after_argument:\\n}

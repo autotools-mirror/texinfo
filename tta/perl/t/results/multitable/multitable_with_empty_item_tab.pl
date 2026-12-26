@@ -14,7 +14,7 @@ $result_tree_text{'multitable_with_empty_item_tab'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{0.3|0.7}

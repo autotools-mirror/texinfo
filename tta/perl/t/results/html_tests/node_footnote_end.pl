@@ -31,7 +31,7 @@ $result_tree_text{'node_footnote_end'} = '*document_root C8
   {empty_line:\\n}
   *normal_command@menu C6 node_footnote.texi:l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 node_footnote.texi:l8
     {normal_text:* }
@@ -162,7 +162,7 @@ $result_tree_text{'node_footnote_end'} = '*document_root C8
   {empty_line:\\n}
   *normal_command@menu C3 node_footnote.texi:l27
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 node_footnote.texi:l28
     {normal_text:* }

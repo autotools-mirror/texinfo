@@ -13,7 +13,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_chap'} = '*document_root C5
   *preamble C2
    *normal_command@copying C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C3
      {normal_text:Cop. }

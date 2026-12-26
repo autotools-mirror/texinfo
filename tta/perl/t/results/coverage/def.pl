@@ -18,7 +18,7 @@ $result_tree_text{'def'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l2
@@ -47,7 +47,7 @@ $result_tree_text{'def'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
-    *block_line_arg C19
+    *line_arg C19
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -102,7 +102,7 @@ $result_tree_text{'def'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffn}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

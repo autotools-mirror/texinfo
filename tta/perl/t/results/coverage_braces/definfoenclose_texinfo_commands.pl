@@ -57,7 +57,7 @@ $result_tree_text{'definfoenclose_texinfo_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l10
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:important}
      {spaces_after_argument:\\n}

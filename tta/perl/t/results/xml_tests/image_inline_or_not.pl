@@ -58,7 +58,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@example C3 l12
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C7
     {empty_line:\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@quotation C4 l20
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@image C1 l20
      |input_encoding_name:{utf-8}
@@ -104,7 +104,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C3 l24
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l24
      {spaces_after_argument:\\n}
@@ -148,7 +148,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@menu C5 l34
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l35
     {normal_text:* }
@@ -265,10 +265,10 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   |global_command_number:{1}
   |target_identifier:{g}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:F}
-    *block_line_arg C2
+    *line_arg C2
      {normal_text:g}
      {spaces_after_argument:\\n}
    {empty_line:\\n}

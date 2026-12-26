@@ -288,7 +288,7 @@ turn contains the specific definition line containers such as @emph{def_category
 The first element of block command @code{contents} is an @emph{arguments_line}
 container holding the command arguments appearing on the @@-command line,
 similar to node and sectioning command elements.  The @emph{arguments_line} holds
-@emph{block_line_arg} containers for each of the arguments separated by commas,
+@emph{line_arg} containers for each of the arguments separated by commas,
 similar to line commands.  Definition block commands such as @code{@@deffn} do not
 follow the same rule and do not have an @emph{arguments_line} container.
 @code{@@defblock} command element, however, is like regular block commands, with an
@@ -320,7 +320,7 @@ as first @code{contents}, may contain an @emph{inter_def_item} container, also c
 contents of the definition command.  The @code{@@defblock} commands @code{contents} may
 hold a @emph{before_defline} element after the line arguments, also contains
 line @@-commands such as @code{@@defline} and a @emph{def_item} container.  The
-@emph{def_line} container contains a @emph{block_line_arg} container,
+@emph{def_line} container contains a @emph{line_arg} container,
 which, in turn contains the specific definition line containers such as
 @emph{def_category}, @emph{def_arg} and some special text elements such as @emph{space}.
 
@@ -418,7 +418,7 @@ The type of element considered.  For built-in Texinfo @@-commands
 the type is @emph{normal_command}.  Otherwise, for elements that are not text
 elements, the type is in general a container.  Frequent types encountered are
 @emph{paragraph} for a paragraph container, @emph{brace_container} for the container
-holding a brace @@-commands content, @emph{line_arg} and @emph{block_line_arg} contain
+holding a brace @@-commands content, @emph{line_arg} contain
 the arguments appearing on the line of @@-commands.  Text fragments may have a
 type to give an information of the kind of text fragment, for example
 @emph{spaces_before_paragraph} is associated to spaces appearing before a paragraph
@@ -758,9 +758,6 @@ with items (@code{@@table}, @code{@@multitable}, @code{@@enumerate}...).
 @item line_following_arg
 @anchor{Texinfo@asis{::}Parser line_following_arg}
 
-@item block_line_arg
-@anchor{Texinfo@asis{::}Parser block_line_arg}
-
 @item following_arg
 @anchor{Texinfo@asis{::}Parser following_arg}
 
@@ -776,10 +773,9 @@ commas (@code{@@image}, @code{@@url}, @code{@@ref}).  @emph{brace_command_contex
 
 @emph{line_arg} is used for commands that take the texinfo code on the rest of the
 line as their argument, such as @code{@@settitle}, or for @code{@@node}, @code{@@section}
-@emph{arguments_line} container.  @emph{block_line_arg} is similar but is used for
-@emph{arguments_line} container of commands that start a new block (which is to be
-ended with @code{@@end}).  If there are several arguments separated by commas, each
-argument is in one @emph{line_arg} or @emph{block_line_arg} container.
+@emph{arguments_line} container and for @emph{arguments_line} container of commands
+that start a new block (which is to be ended with @code{@@end}).  If there are several
+arguments separated by commas, each argument is in one @emph{line_arg} container.
 
 @emph{line_following_arg} is used for raw line commands that take the code
 on the rest of the line as their argument.  If there are several arguments
@@ -846,7 +842,7 @@ definition line command.  Contains one @code{bracketed_arg}, @code{def_line_arg}
 @anchor{Texinfo@asis{::}Parser inter_def_item}
 
 The @emph{def_line} type is associated with a container within a block definition
-command.  It holds the definition line arguments in @emph{block_line_arg}.
+command.  It holds the definition line arguments in @emph{line_arg}.
 A @code{@@def*} @@-command line command such as @code{@@deffnx} or @code{@@defline}
 also holds the definition line arguments, in @emph{line_arg}.
 The type of each definition line arguments element describes the meaning of the

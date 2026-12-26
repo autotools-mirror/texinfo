@@ -13,7 +13,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
   *preamble C3
    *normal_command@html C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }
@@ -34,7 +34,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@tex C3 l5
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }

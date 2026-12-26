@@ -124,6 +124,18 @@ sub convert($$) {
   return $self->_convert($root);
 }
 
+sub _item_line_parent($) {
+  my $current = shift;
+
+  if ($current->{'type'} eq 'before_item' and exists($current->{'parent'})) {
+    $current = $current->{'parent'};
+  }
+  return $current if (exists($current->{'cmdname'})
+    and exists($Texinfo::Commands::block_commands{$current->{'cmdname'}})
+    and $Texinfo::Commands::block_commands{$current->{'cmdname'}} eq 'item_line');
+  return undef;
+}
+
 sub _convert($$);
 
 sub _convert($$) {
@@ -133,8 +145,7 @@ sub _convert($$) {
   my $data_cmdname;
   if (exists($element->{'cmdname'})) {
     if ($element->{'cmdname'} eq 'item'
-        and exists($element->{'contents'})
-        and $element->{'contents'}->[0]->{'type'} eq 'line_arg') {
+        and _item_line_parent($element)) {
       $data_cmdname = 'item_LINE';
     } else {
       $data_cmdname = $element->{'cmdname'};
@@ -230,8 +241,7 @@ sub _convert($$) {
     for (my $i = $start; $i < $contents_nr; $i++) {
       my $content = $element->{'contents'}->[$i];
       $result .= _convert($self, $content);
-      if (($content->{'type'} eq 'block_line_arg'
-           or $content->{'type'} eq 'line_arg')
+      if ($content->{'type'} eq 'line_arg'
           and $result =~ /\S/) {
         my ($end_spaces, $end_line, $end_comment)
            = $self->comment_end_line_end_space($content);

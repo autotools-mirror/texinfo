@@ -13,7 +13,7 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C3
-    *block_line_arg C14
+    *line_arg C14
      {spaces_before_argument: }
      {normal_text:some  thing }
      *normal_command@^ C1 l1
@@ -36,9 +36,9 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
      *normal_command@ 
      *normal_command@comma C1 l1
       *brace_container
-    *block_line_arg C1
+    *line_arg C1
      *normal_command@@
-    *block_line_arg C2
+    *line_arg C2
      {normal_text:0}
      {spaces_after_argument:\\n}
    *preformatted C3

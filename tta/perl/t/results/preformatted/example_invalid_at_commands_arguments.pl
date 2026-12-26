@@ -13,7 +13,7 @@ $result_tree_text{'example_invalid_at_commands_arguments'} = '*document_root C1
   *preamble
   *normal_command@example C2 l1
    *arguments_line C3
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@ref C4 l1
       *brace_arg C1
@@ -26,7 +26,7 @@ $result_tree_text{'example_invalid_at_commands_arguments'} = '*document_root C1
       *brace_arg C1
        {normal_text:d}
      {normal_text: fa}
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      *normal_command@anchor C1 l1
      |target_identifier:{an-anchor}
@@ -34,7 +34,7 @@ $result_tree_text{'example_invalid_at_commands_arguments'} = '*document_root C1
        {normal_text:an anchor}
      {spaces_after_close_brace: }
      {normal_text:on example line}
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@center C1 l1
       *line_arg C3

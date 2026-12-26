@@ -16,7 +16,7 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
    >expanded_conditional_command<start;1>
     >*normal_command@ifset C1 l1
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:txicommandconditionals}
        >{spaces_after_argument:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
   >ignored_conditional_block<1><p:1>
    >*normal_command@ifcommanddefined C3 l5
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:nodexyz}
       >{spaces_after_argument:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifcommandnotdefined C1 l8
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:nodexyz}
       >{spaces_after_argument:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
   >expanded_conditional_command<start;3><p:1>
    >*normal_command@ifcommanddefined C1 l12
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:node}
       >{spaces_after_argument:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
    >ignored_conditional_block<2><p:17>
     >*normal_command@ifcommandnotdefined C3 l15
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:node}
        >{spaces_after_argument:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
   >ignored_conditional_block<3><p:1>
    >*normal_command@ifcommanddefined C3 l19
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:mathcode}
       >{spaces_after_argument:\\n}
@@ -119,7 +119,7 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
   >expanded_conditional_command<start;4><p:1>
    >*normal_command@ifcommandnotdefined C1 l22
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:mathcode}
       >{spaces_after_argument:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
    {normal_text:Example with comments 2 lines\\n}
   *normal_command@example C3 l2
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: \\n}
    *preformatted C4
     {normal_text:line }
@@ -41,7 +41,7 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
    {normal_text:Example with comments 1 line\\n}
   *normal_command@example C3 l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:line }
@@ -61,7 +61,7 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
    {normal_text:Example with newline after comment\\n}
   *normal_command@example C3 l13
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C4
     {normal_text:line }

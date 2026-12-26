@@ -15,7 +15,7 @@ $result_tree_text{'table'} = '*document_root C1
   *preamble
   *normal_command@table C3 l2
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l2
      {spaces_after_argument:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'table'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@vtable C4 l9
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp l9
      *normal_command@c C1
@@ -107,7 +107,7 @@ $result_tree_text{'table'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l20
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@strong l20
      {spaces_after_argument:\\n}

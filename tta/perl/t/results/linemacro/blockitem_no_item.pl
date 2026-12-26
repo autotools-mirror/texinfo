@@ -26,7 +26,7 @@ $result_tree_text{'blockitem_no_item'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C1
     *paragraph C3

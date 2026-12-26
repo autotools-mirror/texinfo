@@ -13,11 +13,11 @@ $result_tree_text{'verbatim_in_smallformat'} = '*document_root C1
   *preamble
   *normal_command@smallformat C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@verbatim C3 l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {raw:... still verbatim, but in a smaller font ...\\n}
     *normal_command@end C1 l4

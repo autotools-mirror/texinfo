@@ -40,7 +40,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C7 section_in_unnumbered_text.texi:l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l10
     {normal_text:* }
@@ -119,7 +119,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l20
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l21
     {normal_text:* }
@@ -175,7 +175,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l30
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l31
     {normal_text:* }
@@ -231,7 +231,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C4 section_in_unnumbered_text.texi:l40
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l41
     {normal_text:* }
@@ -279,7 +279,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C6 section_in_unnumbered_text.texi:l48
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l49
     {normal_text:* }
@@ -415,7 +415,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l70
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l71
     {normal_text:* }
@@ -472,7 +472,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C7 section_in_unnumbered_text.texi:l81
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l82
     {normal_text:* }
@@ -550,7 +550,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C6 section_in_unnumbered_text.texi:l92
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l93
     {normal_text:* }
@@ -704,7 +704,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l117
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l118
     {normal_text:* }
@@ -760,7 +760,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l127
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l128
     {normal_text:* }
@@ -816,7 +816,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l137
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l138
     {normal_text:* }
@@ -871,7 +871,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l147
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l148
     {normal_text:* }
@@ -909,7 +909,7 @@ $result_tree_text{'section_in_unnumbered_info'} = '*document_root C65
   {empty_line:\\n}
   *normal_command@menu C6 section_in_unnumbered_text.texi:l154
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l155
     {normal_text:* }

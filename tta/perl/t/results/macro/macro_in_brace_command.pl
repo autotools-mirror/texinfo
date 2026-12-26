@@ -39,7 +39,7 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet l9
      {spaces_after_argument:\\n}

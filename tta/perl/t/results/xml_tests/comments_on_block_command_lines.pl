@@ -13,7 +13,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3
@@ -34,7 +34,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:x}
      {spaces_after_argument: }
@@ -57,7 +57,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      *normal_command@bullet l9
      {spaces_after_argument: }
@@ -80,7 +80,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l13
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      *normal_command@bullet C1 l13
       *brace_container
@@ -104,7 +104,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@enumerate C3 l17
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3
@@ -125,7 +125,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@enumerate C3 l21
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:a}
      {spaces_after_argument: }
@@ -148,7 +148,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l25
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      *normal_command@asis l25
      {spaces_after_argument: }
@@ -173,7 +173,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l29
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3
@@ -191,7 +191,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l33
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:quotarg}
      {spaces_after_argument: }
@@ -211,7 +211,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C3 l37
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3
@@ -229,7 +229,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l41
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3
@@ -247,14 +247,14 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l45
    *arguments_line C2
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:in }
      *normal_command@code C1 l45
       *brace_container C1
        {normal_text:first}
      {normal_text: arg}
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:second arg}
      {spaces_after_argument: }
@@ -274,13 +274,13 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l49
    *arguments_line C3
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:first}
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:second}
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:third}
      {spaces_after_argument: }
@@ -300,15 +300,15 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l53
    *arguments_line C4
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:first}
-    *block_line_arg C1
+    *line_arg C1
      {normal_text:second}
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:third}
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:fourth}
      {spaces_after_argument: }
@@ -328,7 +328,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@display C3 l57
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3
@@ -347,7 +347,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   *normal_command@multitable C3 l61
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l61
      |misc_args:A{0.4|0.6}
@@ -383,7 +383,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   *normal_command@multitable C3 l65
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C6
+    *line_arg C6
      {spaces_before_argument: }
      *bracketed_arg C1 l65
       {normal_text:aaa}
@@ -422,10 +422,10 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{g}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:f}
-    *block_line_arg C3
+    *line_arg C3
      {normal_text:g}
      {spaces_after_argument: }
      *normal_command@c C1
@@ -444,7 +444,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@flushright C3 l73
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3
@@ -462,7 +462,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@raggedright C3 l77
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3

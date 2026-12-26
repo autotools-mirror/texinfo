@@ -13,7 +13,7 @@ $result_tree_text{'second_level_lone_braces_in_html_not_expanded'} = '*document_
   *preamble C3
    *normal_command@html C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *elided_rawpreformatted C2
      {raw:{a@code{{\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'second_level_lone_braces_in_html_not_expanded'} = '*document_
    {empty_line:\\n}
    *normal_command@html C3 l6
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *elided_rawpreformatted C3
      {raw:{b@code{\\n}

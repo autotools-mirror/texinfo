@@ -107,7 +107,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@tex C3 l24
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *elided_rawpreformatted C1
     {raw:tex format raw\\n}
@@ -120,7 +120,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@ignore C3 l28
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:in ignore\\n}
    *normal_command@end C1 l30
@@ -134,7 +134,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   >ignored_conditional_block<1><p:1>
    >*normal_command@iftex C3 l32
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
     >{raw:in iftex\\n}
     >*normal_command@end C1 l34
@@ -183,7 +183,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@quotation C3 l46
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:in quotation\\n}
@@ -213,7 +213,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@html C3 l54
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *rawpreformatted C1
     {normal_text:in html\\n}
@@ -267,7 +267,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C3 l68
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l69
     {normal_text:* }

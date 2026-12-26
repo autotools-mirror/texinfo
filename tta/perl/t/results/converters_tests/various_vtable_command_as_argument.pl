@@ -48,7 +48,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@vtable C5 l7
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@inlineraw l7
      {spaces_after_argument:\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@vtable C3 l13
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@image l13
      {spaces_after_argument:\\n}
@@ -117,7 +117,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@vtable C3 l18
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@footnote l18
      {spaces_after_argument:\\n}
@@ -146,7 +146,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@vtable C3 l23
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@caption l23
      {spaces_after_argument:\\n}
@@ -175,7 +175,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@vtable C4 l28
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@math l28
      {spaces_after_argument:\\n}
@@ -209,7 +209,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@vtable C3 l33
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@anchor l33
      {spaces_after_argument:\\n}
@@ -238,7 +238,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@vtable C3 l38
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@verb l38
      {spaces_after_argument:\\n}

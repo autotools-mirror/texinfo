@@ -21,7 +21,7 @@ $result_tree_text{'exampleindent_zero'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@example C3 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:EXAMPLE INDENT asis\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'exampleindent_zero'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:EXAMPLE INDENT 0\\n}

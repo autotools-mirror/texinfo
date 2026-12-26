@@ -13,7 +13,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
   *preamble
   *normal_command@quotation C4 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C2
     {normal_text:In quotation\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@quotation C4 l5
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C2
      {normal_text:In quotation\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@quotation C4 l9
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *paragraph C2
       {normal_text:In quotation\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
      {empty_line:\\n}
      *normal_command@quotation C10 l13
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *paragraph C2
        {normal_text:In quotation\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
       {empty_line:\\n}
       *normal_command@quotation C3 l17
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *paragraph C1
         {normal_text:In quotation\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
       {empty_line:\\n}
       *normal_command@quotation C3 l21
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *paragraph C1
         {normal_text:In quotation\\n}
@@ -108,7 +108,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
       {empty_line:\\n}
       *normal_command@quotation C3 l25
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *paragraph C1
         {normal_text:In quotation\\n}
@@ -124,7 +124,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
       {empty_line:\\n}
       *normal_command@verbatim C3 l29
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        {raw:In verbatim\\n}
        {raw:@end verb@code{a}tim\\n}

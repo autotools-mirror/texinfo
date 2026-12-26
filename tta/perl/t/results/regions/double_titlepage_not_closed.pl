@@ -13,7 +13,7 @@ $result_tree_text{'double_titlepage_not_closed'} = '*document_root C1
   *preamble C1
    *normal_command@titlepage C6 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *paragraph C1
@@ -22,7 +22,7 @@ $result_tree_text{'double_titlepage_not_closed'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@titlepage C3 l6
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      {empty_line:\\n}
      *paragraph C1

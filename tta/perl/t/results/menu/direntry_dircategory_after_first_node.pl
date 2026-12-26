@@ -35,7 +35,7 @@ $result_tree_text{'direntry_dircategory_after_first_node'} = '*document_root C3
     {spaces_after_argument:\\n}
   *normal_command@direntry C3 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C6 l6
     {normal_text:* }

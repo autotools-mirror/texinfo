@@ -15,7 +15,7 @@ $result_tree_text{'empty_type_float_empty_line_with_noindent'} = '*document_root
   |float_type:{}
   |global_command_number:{1}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:toto\\n}

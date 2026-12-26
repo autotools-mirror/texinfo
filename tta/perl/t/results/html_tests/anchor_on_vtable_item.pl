@@ -48,7 +48,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@vtable C6 l7
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l7
      {spaces_after_argument:\\n}

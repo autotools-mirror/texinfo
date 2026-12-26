@@ -30,7 +30,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C8 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -58,7 +58,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
    *normal_command@detailmenu C3 l8
    |global_command_number:{1}
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l9
      {normal_text:* }
@@ -82,7 +82,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
    *normal_command@detailmenu C5 l12
    |global_command_number:{2}
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_comment C1
      *preformatted C2
@@ -141,7 +141,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C3 l23
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l24
     {normal_text:* }
@@ -198,7 +198,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C4 l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l34
     {normal_text:* }

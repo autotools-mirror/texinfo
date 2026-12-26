@@ -15,7 +15,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
   *preamble C5
    *normal_command@copying C3 l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@defivar C2 l3
      *def_line C1 l3
@@ -23,7 +23,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
      |element_region:{copying}
      |index_entry:I{vr,1}
      |original_def_cmdname:{defivar}
-      *block_line_arg C9
+      *line_arg C9
        (a){spaces_before_argument: }
        *def_category C1
        |added_for_definition:{1}
@@ -131,7 +131,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{vr,2}
    |original_def_cmdname:{defivar}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
@@ -173,7 +173,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{vr,3}
    |original_def_cmdname:{defivar}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
@@ -260,7 +260,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{vr,4}
    |original_def_cmdname:{defivar}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

@@ -53,7 +53,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
       >{raw:jj @var{T}}
   *normal_command@quotation C7 l14:@lm
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:aa}
      {spaces_after_argument:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
       >{raw:   ggg}
    *normal_command@table C3 l14:@mymacro
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@emph l14:@mymacro
       {spaces_after_argument: \\n}

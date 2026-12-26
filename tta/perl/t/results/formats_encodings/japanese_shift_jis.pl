@@ -60,7 +60,7 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
   {empty_line:\\n}
   *normal_command@copying C7 japanese_shift_jis.texi:l11
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C3
     {normal_text:Copyright }
@@ -95,7 +95,7 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
   {empty_line:\\n}
   *normal_command@menu C4 japanese_shift_jis.texi:l25
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 japanese_shift_jis.texi:l26
     {normal_text:* }

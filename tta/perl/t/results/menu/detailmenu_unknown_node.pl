@@ -22,12 +22,12 @@ $result_tree_text{'detailmenu_unknown_node'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@detailmenu C3 l4
    |global_command_number:{1}
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l5
      {normal_text:* }

@@ -13,12 +13,12 @@ $result_tree_text{'verbatim_in_multitable_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@multitable C3 l2
    |max_columns:{2}
     *arguments_line C1
-     *block_line_arg C2
+     *line_arg C2
       {spaces_before_argument: }
       *normal_command@columnfractions C1 l2
       |misc_args:A{0.5|0.5}
@@ -47,7 +47,7 @@ $result_tree_text{'verbatim_in_multitable_in_example'} = '*document_root C1
         {ignorable_spaces_after_command:\\n}
        *normal_command@verbatim C3 l6
         *arguments_line C1
-         *block_line_arg C1
+         *line_arg C1
           {spaces_before_argument:\\n}
         {raw:in first column, verbatim\\n}
         *normal_command@end C1 l8

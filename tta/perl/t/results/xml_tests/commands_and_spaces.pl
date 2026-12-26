@@ -126,7 +126,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@quotation C3 l24
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument:  }
      {normal_text:Note}
      {spaces_after_argument:  \\n}
@@ -145,11 +145,11 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   |global_command_number:{1}
   |target_identifier:{b}
    *arguments_line C2
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument:  }
      {normal_text:ff}
      {spaces_after_argument: }
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:b}
      {spaces_after_argument:   \\n}
@@ -179,7 +179,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   *normal_command@multitable C2 l34
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument:  }
      *normal_command@columnfractions C1 l34
      |misc_args:A{0.4|0.6}
@@ -197,7 +197,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   *normal_command@multitable C2 l37
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C8
+    *line_arg C8
      {spaces_before_argument:  }
      *bracketed_arg C1 l37
       {normal_text:aa b}
@@ -219,7 +219,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@verbatim C3 l40
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:  \\n}
    {raw:in verbatim @g \\n}
    *normal_command@end C1 l42
@@ -231,7 +231,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@tex C3 l44
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:  \\n}
    *rawpreformatted C1
     {normal_text:in tex\\n}
@@ -244,7 +244,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@example C3 l48
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:  \\n}
    *preformatted C1
     {normal_text:in example\\n}
@@ -257,7 +257,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@table C3 l52
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument:  }
      *normal_command@strong l52
      {spaces_after_argument:  \\n}
@@ -308,7 +308,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    |element_node:{a}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C3 l62

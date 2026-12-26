@@ -13,13 +13,13 @@ $result_tree_text{'formats_not_closed_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C4 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@table C2 l3
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@asis l3
       {spaces_after_argument:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'formats_not_closed_in_example'} = '*document_root C1
        {normal_text:Some text.\\n}
       *normal_command@enumerate C4 l8
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *before_item C1
         *preformatted C1

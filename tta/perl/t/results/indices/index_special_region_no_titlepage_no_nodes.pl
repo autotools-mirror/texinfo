@@ -16,7 +16,7 @@ $result_tree_text{'index_special_region_no_titlepage_no_nodes'} = '*document_roo
   *preamble C4
    *normal_command@copying C11 index_special_region.texi:l3
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument: \\n}
     {empty_line:\\n}
     *index_entry_command@cindex C1 index_special_region.texi:l5
@@ -75,7 +75,7 @@ $result_tree_text{'index_special_region_no_titlepage_no_nodes'} = '*document_roo
    {empty_line:\\n}
    *normal_command@titlepage C10 index_special_region.texi:l19
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *index_entry_command@cindex C1 index_special_region.texi:l21
@@ -186,7 +186,7 @@ $result_tree_text{'index_special_region_no_titlepage_no_nodes'} = '*document_roo
    *def_line C1 index_special_region.texi:l45
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *block_line_arg C4
+    *line_arg C4
      *def_category C1
       *bracketed_arg C1 index_special_region.texi:l45
        {normal_text:truc}
@@ -222,7 +222,7 @@ $result_tree_text{'index_special_region_no_titlepage_no_nodes'} = '*document_roo
   {empty_line:\\n}
   *normal_command@ftable C4 index_special_region.texi:l50
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *table_entry C1
     *table_term C1
@@ -247,7 +247,7 @@ $result_tree_text{'index_special_region_no_titlepage_no_nodes'} = '*document_roo
   {empty_line:\\n}
   *normal_command@menu C3 index_special_region.texi:l55
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_special_region.texi:l56
     {normal_text:* }

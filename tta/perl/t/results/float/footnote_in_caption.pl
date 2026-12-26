@@ -42,10 +42,10 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
   |global_command_number:{1}
   |target_identifier:{label}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:fl}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:label}
      {spaces_after_argument:\\n}

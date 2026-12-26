@@ -13,7 +13,7 @@ $result_tree_text{'space_before_end'} = '*document_root C1
   *preamble C2
    *normal_command@tex C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C2
      {normal_text:in tex\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'space_before_end'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@verbatim C4 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:in verbatim\\n}
    {raw:    }
@@ -40,7 +40,7 @@ $result_tree_text{'space_before_end'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@html C4 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *elided_rawpreformatted C1
     {raw:in html\\n}

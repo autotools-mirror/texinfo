@@ -27,7 +27,7 @@ $result_tree_text{'setchapternewpage_on_odd_titlepage_set_headings'} = '*documen
    {empty_line:\\n}
    *normal_command@titlepage C3 l5
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in titlepage\\n}

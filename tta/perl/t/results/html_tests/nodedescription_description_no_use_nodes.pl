@@ -72,7 +72,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:Block along line node description for toto\\n}
@@ -103,7 +103,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l16
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:description of titi in block\\n}

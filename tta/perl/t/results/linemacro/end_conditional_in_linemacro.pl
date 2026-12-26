@@ -28,7 +28,7 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifclear C1 l5
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:aa}
        >{spaces_after_argument:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
   >ignored_conditional_block<1><p:1>
    >*normal_command@ifset C3 l9
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:b}
       >{spaces_after_argument:\\n}

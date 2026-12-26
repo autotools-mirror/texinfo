@@ -40,7 +40,7 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@defblock C4 l10
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@outside C3

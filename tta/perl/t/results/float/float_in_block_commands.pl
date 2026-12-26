@@ -13,7 +13,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@float C5 l2
    |float_number:{1}
@@ -21,10 +21,10 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
    |global_command_number:{1}
    |target_identifier:{in-example}
     *arguments_line C2
-     *block_line_arg C2
+     *line_arg C2
       {spaces_before_argument: }
       {normal_text:Text}
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:in example}
       {spaces_after_argument:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@float C4 l8
    |float_number:{2}
@@ -58,10 +58,10 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
    |global_command_number:{2}
    |target_identifier:{in-quotation}
     *arguments_line C2
-     *block_line_arg C2
+     *line_arg C2
       {spaces_before_argument: }
       {normal_text:Text}
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:in quotation}
       {spaces_after_argument:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@cartouche C3 l13
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@float C4 l14
    |float_number:{3}
@@ -93,10 +93,10 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
    |global_command_number:{3}
    |target_identifier:{in-cartouche}
     *arguments_line C2
-     *block_line_arg C2
+     *line_arg C2
       {spaces_before_argument: }
       {normal_text:Text}
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:in cartouche}
       {spaces_after_argument:\\n}

@@ -63,7 +63,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
       >{raw:yy \\n  zz}
   *normal_command@table C4 l14:@mymacro
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code C1 l14:@mymacro
       *brace_container

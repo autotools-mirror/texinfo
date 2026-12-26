@@ -15,7 +15,7 @@ $result_tree_text{'plaintext_ifinfo'} = '*document_root C1
   >expanded_conditional_command<start;1>
    >*normal_command@ifinfo C1 l2
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
    {empty_line:\\n}
   *preamble

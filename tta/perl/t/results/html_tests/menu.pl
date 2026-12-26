@@ -30,7 +30,7 @@ $result_tree_text{'menu'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@menu C10 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l6
     {normal_text:* }
@@ -45,7 +45,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:description\\n}
      *normal_command@itemize C3 l7
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *normal_command@item C1 l8
       |item_number:{1}
@@ -61,7 +61,7 @@ $result_tree_text{'menu'} = '*document_root C3
      *preformatted C2
       *normal_command@html C3 l10
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *rawpreformatted C1
         {normal_text:in html\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'menu'} = '*document_root C3
      {empty_line:\\n}
     *normal_command@itemize C3 l17
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *normal_command@item C1 l18
      |item_number:{1}
@@ -96,7 +96,7 @@ $result_tree_text{'menu'} = '*document_root C3
      {empty_line:\\n}
      *normal_command@html C3 l21
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *rawpreformatted C1
        {normal_text:in html title\\n}
@@ -111,7 +111,7 @@ $result_tree_text{'menu'} = '*document_root C3
      {empty_line:\\n}
     *normal_command@itemize C3 l27
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *normal_command@item C1 l28
      |item_number:{1}
@@ -169,7 +169,7 @@ $result_tree_text{'menu'} = '*document_root C3
    *normal_command@detailmenu C9 l38
    |global_command_number:{1}
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l39
      {normal_text:* }
@@ -184,7 +184,7 @@ $result_tree_text{'menu'} = '*document_root C3
        {normal_text:detaildescription\\n}
       *normal_command@itemize C3 l40
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *normal_command@item C1 l41
        |item_number:{1}
@@ -200,7 +200,7 @@ $result_tree_text{'menu'} = '*document_root C3
       *preformatted C2
        *normal_command@html C3 l43
         *arguments_line C1
-         *block_line_arg C1
+         *line_arg C1
           {spaces_before_argument:\\n}
         *rawpreformatted C1
          {normal_text:detailin detailhtml\\n}
@@ -218,7 +218,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {empty_line:\\n}
      *normal_command@itemize C3 l50
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *normal_command@item C1 l51
       |item_number:{1}
@@ -235,7 +235,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {empty_line:\\n}
       *normal_command@html C3 l54
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *rawpreformatted C1
         {normal_text:detailin html detailtitle\\n}
@@ -250,7 +250,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {empty_line:\\n}
      *normal_command@itemize C3 l60
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *normal_command@item C1 l61
       |item_number:{1}

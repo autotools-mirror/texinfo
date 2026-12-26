@@ -48,7 +48,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C7 l7
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l7
      {spaces_after_argument:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
     *table_definition C1
      *normal_command@example C3 l14
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *preformatted C3
        {normal_text:In example\\n}
@@ -112,7 +112,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
     *table_definition C2
      *normal_command@quotation C3 l23
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *paragraph C1
        {normal_text:Quotation\\n}
@@ -134,7 +134,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
      {empty_line:\\n}
      *normal_command@quotation C3 l29
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *paragraph C1
        {normal_text:quotation after a blank line\\n}
@@ -153,7 +153,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@vtable C3 l34
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@strong l34
      {spaces_after_argument:\\n}
@@ -198,7 +198,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
      {spaces_after_argument:\\n}
   *normal_command@vtable C3 l42
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@r l42
      {spaces_after_argument:\\n}
@@ -236,7 +236,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    {normal_text:Something.\\n}
   *normal_command@table C4 l52
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l52
      {spaces_after_argument:\\n}

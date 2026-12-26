@@ -13,7 +13,7 @@ $result_tree_text{'documentdescription'} = '*document_root C2
   *preamble C2
    *normal_command@documentdescription C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C15
      {normal_text:in }

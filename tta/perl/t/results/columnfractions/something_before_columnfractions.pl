@@ -14,7 +14,7 @@ $result_tree_text{'something_before_columnfractions'} = '*document_root C1
   *normal_command@multitable C2 l1
   |max_columns:{0}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:aaa }
      *normal_command@columnfractions C1 l1

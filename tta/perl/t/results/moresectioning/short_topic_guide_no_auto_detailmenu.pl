@@ -51,7 +51,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 short_topic_guide.texi:l10
     {normal_text:* }
@@ -103,7 +103,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l17
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C2
@@ -151,7 +151,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@menu C5 short_topic_guide.texi:l26
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C2
@@ -205,7 +205,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l38
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C2
@@ -248,7 +248,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l47
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 short_topic_guide.texi:l48
     {normal_text:* }

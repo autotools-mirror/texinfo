@@ -28,10 +28,10 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
   |global_command_number:{1}
   |target_identifier:{label}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Text}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:label}
      {spaces_after_argument:\\n}

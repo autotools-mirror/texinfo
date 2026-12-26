@@ -14,7 +14,7 @@ $result_tree_text{'multitable_one_column_too_much_cells'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{1}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *bracketed_arg C1 l1
       {normal_text:a}

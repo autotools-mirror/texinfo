@@ -14,7 +14,7 @@ $result_tree_text{'prototype_no_brace'} = '*document_root C1
   *normal_command@multitable C2 l1
   |max_columns:{0}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      {normal_text:aa}
      *normal_command@var C1 l1

@@ -312,7 +312,7 @@ I<def_arg> and some special text elements such as I<space>.
 The first element of block command C<contents> is an I<arguments_line>
 container holding the command arguments appearing on the @-command line,
 similar to node and sectioning command elements.  The I<arguments_line> holds
-I<block_line_arg> containers for each of the arguments separated by commas,
+I<line_arg> containers for each of the arguments separated by commas,
 similar to line commands.  Definition block commands such as C<@deffn> do not
 follow the same rule and do not have an I<arguments_line> container.
 C<@defblock> command element, however, is like regular block commands, with an
@@ -344,7 +344,7 @@ C<@deffnx> line commands, and ends with a I<def_item> container for the main
 contents of the definition command.  The C<@defblock> commands C<contents> may
 hold a I<before_defline> element after the line arguments, also contains
 line @-commands such as C<@defline> and a I<def_item> container.  The
-I<def_line> container contains a I<block_line_arg> container,
+I<def_line> container contains a I<line_arg> container,
 which, in turn contains the specific definition line containers such as
 I<def_category>, I<def_arg> and some special text elements such as I<space>.
 
@@ -430,7 +430,7 @@ The type of element considered.  For built-in Texinfo @-commands
 the type is I<normal_command>.  Otherwise, for elements that are not text
 elements, the type is in general a container.  Frequent types encountered are
 I<paragraph> for a paragraph container, I<brace_container> for the container
-holding a brace @-commands content, I<line_arg> and I<block_line_arg> contain
+holding a brace @-commands content, I<line_arg> contain
 the arguments appearing on the line of @-commands.  Text fragments may have a
 type to give an information of the kind of text fragment, for example
 I<spaces_before_paragraph> is associated to spaces appearing before a paragraph
@@ -721,8 +721,6 @@ with items (C<@table>, C<@multitable>, C<@enumerate>...).
 
 =item line_following_arg
 
-=item block_line_arg
-
 =item following_arg
 
 Those containers occur within the C<contents> array of @-commands taking an
@@ -737,10 +735,9 @@ C<@footnote> and C<@caption> (these commands start a new formatting context).
 
 I<line_arg> is used for commands that take the texinfo code on the rest of the
 line as their argument, such as C<@settitle>, or for C<@node>, C<@section>
-I<arguments_line> container.  I<block_line_arg> is similar but is used for
-I<arguments_line> container of commands that start a new block (which is to be
-ended with C<@end>).  If there are several arguments separated by commas, each
-argument is in one I<line_arg> or I<block_line_arg> container.
+I<arguments_line> container and for I<arguments_line> container of commands
+that start a new block (which is to be ended with C<@end>).  If there are several
+arguments separated by commas, each argument is in one I<line_arg> container.
 
 I<line_following_arg> is used for raw line commands that take the code
 on the rest of the line as their argument.  If there are several arguments
@@ -791,7 +788,7 @@ C<untranslated_def_line_arg> container.
 =item inter_def_item
 
 The I<def_line> type is associated with a container within a block definition
-command.  It holds the definition line arguments in I<block_line_arg>.
+command.  It holds the definition line arguments in I<line_arg>.
 A C<@def*> @-command line command such as C<@deffnx> or C<@defline>
 also holds the definition line arguments, in I<line_arg>.
 The type of each definition line arguments element describes the meaning of the

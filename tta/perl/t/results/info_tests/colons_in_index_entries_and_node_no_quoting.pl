@@ -22,7 +22,7 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
     {normal_text:* }
@@ -98,7 +98,7 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
   {empty_line:\\n}
   *normal_command@example C3 l14
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:some example just to have text\\n}

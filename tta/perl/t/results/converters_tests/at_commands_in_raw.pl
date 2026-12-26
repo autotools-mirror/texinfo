@@ -62,7 +62,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@html C3 l11
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *rawpreformatted C5
     {normal_text:<b>in b}
@@ -96,7 +96,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@tex C3 l17
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *elided_rawpreformatted C43
     {raw:@kbdinputstyle code\\n}

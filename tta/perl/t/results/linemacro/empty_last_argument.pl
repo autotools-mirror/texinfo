@@ -33,7 +33,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@defblock C8 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@defbuiltin C2

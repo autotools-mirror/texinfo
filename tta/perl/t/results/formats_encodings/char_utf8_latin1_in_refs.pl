@@ -51,7 +51,7 @@ $result_tree_text{'char_utf8_latin1_in_refs'} = '*document_root C14
   {empty_line:\\n}
   *normal_command@menu C7 char_utf8_latin1_in_refs.texi:l10
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 char_utf8_latin1_in_refs.texi:l11
     {normal_text:* }

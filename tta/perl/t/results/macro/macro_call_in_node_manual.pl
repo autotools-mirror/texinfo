@@ -91,7 +91,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@menu C10 l25
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l26
     {normal_text:* }

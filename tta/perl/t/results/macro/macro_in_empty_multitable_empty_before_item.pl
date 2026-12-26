@@ -26,7 +26,7 @@ $result_tree_text{'macro_in_empty_multitable_empty_before_item'} = '*document_ro
   *normal_command@multitable C3 l4
   |max_columns:{3}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l4
      |misc_args:A{0.4|.6|5.}

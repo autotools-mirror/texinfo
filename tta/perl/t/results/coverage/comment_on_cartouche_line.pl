@@ -13,7 +13,7 @@ $result_tree_text{'comment_on_cartouche_line'} = '*document_root C1
   *preamble
   *normal_command@cartouche C3 l1
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3
@@ -31,7 +31,7 @@ $result_tree_text{'comment_on_cartouche_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@cartouche C3 l5
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      *normal_command@emph C1 l5
       *brace_container C1

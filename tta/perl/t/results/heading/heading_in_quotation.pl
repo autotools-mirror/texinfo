@@ -13,7 +13,7 @@ $result_tree_text{'heading_in_quotation'} = '*document_root C1
   *preamble
   *normal_command@quotation C5 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
    *normal_command@heading C1 l3

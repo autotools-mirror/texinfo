@@ -13,7 +13,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   *preamble C4
    *normal_command@html C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C1
      {normal_text:In html\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@html C3 l5
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C1
      {normal_text:In html\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@verbatim C3 l11
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:In verbatim\\n}
    *normal_command@end C1 l13
@@ -56,7 +56,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@verbatim C3 l15
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:In verbatim\\n}
    *normal_command@end C1 l17
@@ -72,7 +72,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l21
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l21
      {spaces_after_argument:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l26
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l26
      {spaces_after_argument:\\n}
@@ -122,7 +122,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l33
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet l33
      {spaces_after_argument:\\n}
@@ -140,7 +140,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l37
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet l37
      {spaces_after_argument:\\n}
@@ -163,7 +163,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   *normal_command@multitable C4 l43
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l43
      |misc_args:A{6|7}
@@ -207,7 +207,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   *normal_command@multitable C4 l48
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l48
      |misc_args:A{6|7}
@@ -254,7 +254,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@flushleft C3 l55
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:flushleft\\n}
@@ -267,7 +267,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@flushleft C3 l59
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:flushleft\\n}
@@ -284,7 +284,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@copying C3 l65
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:Copying\\n}
@@ -297,7 +297,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@copying C3 l69
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:Copying\\n}

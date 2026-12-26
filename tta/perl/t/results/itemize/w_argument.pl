@@ -13,7 +13,7 @@ $result_tree_text{'w_argument'} = '*document_root C1
   *preamble
   *normal_command@itemize C4 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@w C1 l1
       *brace_container

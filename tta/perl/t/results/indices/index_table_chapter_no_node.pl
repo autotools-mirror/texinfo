@@ -32,7 +32,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
     {spaces_after_argument:\\n}
   *normal_command@menu C5 index_table.texi:l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_table.texi:l6
     {normal_text:* }
@@ -111,7 +111,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   {empty_line:\\n}
   *normal_command@vtable C3 index_table.texi:l21
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet index_table.texi:l21
      {spaces_after_argument:\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
    {normal_text:an ftable \\n}
   *normal_command@ftable C4 index_table.texi:l28
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet index_table.texi:l28
      {spaces_after_argument:\\n}
@@ -248,7 +248,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
     {spaces_after_argument:\\n}
   *normal_command@menu C3 index_table.texi:l45
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_table.texi:l46
     {normal_text:* }

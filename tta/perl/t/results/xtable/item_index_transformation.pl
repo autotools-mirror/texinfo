@@ -31,7 +31,7 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@table C4 l4
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l4
      {spaces_after_argument:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@table C4 l16
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l16
      {spaces_after_argument:\\n}
@@ -154,7 +154,7 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@table C4 l27
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l27
      {spaces_after_argument:\\n}
@@ -207,7 +207,7 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@table C4 l37
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l37
      {spaces_after_argument:\\n}

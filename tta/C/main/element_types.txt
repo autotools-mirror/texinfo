@@ -76,7 +76,6 @@ brace_command_context                container
 brace_container                      container
 # with leading spaces, and trailing (if not in inline)
 brace_arg                            container
-block_line_arg                       container
 line_arg                             container
 following_arg                        container
 # line arguments not separated by commas (@set)

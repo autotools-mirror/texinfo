@@ -64,7 +64,7 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
     {spaces_after_argument:\\n}
   *normal_command@menu C3 char_latin2_latin2_in_refs.texi:l13
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 char_latin2_latin2_in_refs.texi:l14
     {normal_text:* }

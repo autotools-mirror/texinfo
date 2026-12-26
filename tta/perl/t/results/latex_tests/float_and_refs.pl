@@ -52,9 +52,9 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |global_command_number:{1}
   |target_identifier:{no-type}
    *arguments_line C2
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:no type}
      {spaces_after_argument:\\n}
@@ -83,10 +83,10 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |global_command_number:{2}
   |target_identifier:{with-type}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Thing}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:with type}
      {spaces_after_argument:\\n}
@@ -115,10 +115,10 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |global_command_number:{3}
   |target_identifier:{my-figure}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Figure}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:my figure}
      {spaces_after_argument:\\n}

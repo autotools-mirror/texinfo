@@ -15,7 +15,7 @@ $result_tree_text{'misc_raw_comments'} = '*document_root C1
   *preamble C4
    *normal_command@html C3 l2
     *arguments_line C1
-     *block_line_arg C2
+     *line_arg C2
       {spaces_before_argument: }
       *normal_command@c C1
        *line_following_arg C3
@@ -37,7 +37,7 @@ $result_tree_text{'misc_raw_comments'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@tex C2 l5
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:in tex}
       {spaces_after_argument:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'misc_raw_comments'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@verbatim C4 l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:in verbatim @c in verbatim\\n}
    {raw:in verbatim2\\n}

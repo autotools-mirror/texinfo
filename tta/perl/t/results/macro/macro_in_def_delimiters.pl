@@ -29,7 +29,7 @@ $result_tree_text{'macro_in_def_delimiters'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C40
+    *line_arg C40
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

@@ -100,7 +100,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >expanded_conditional_command<start;1><p:1>
    >*normal_command@ifnottex C1 l16
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *normal_command@pagesizes C1 l17
   >SOURCEMARKS
@@ -179,7 +179,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifnottex C1 l26
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *normal_command@need C1 l27
   |misc_args:A{0.1}
@@ -245,7 +245,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >expanded_conditional_command<start;3>
    >*normal_command@ifnottex C1 l36
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
    *line_following_arg C3
     {spaces_before_argument: }
@@ -411,7 +411,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@example C3 l63
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     *normal_command@kbd C1 l64

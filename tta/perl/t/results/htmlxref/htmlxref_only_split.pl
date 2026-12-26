@@ -33,7 +33,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@menu C3 test_refs.texi:l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 test_refs.texi:l7
     {normal_text:* }
@@ -82,7 +82,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l13
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:mono : manual.html#a-node\\n}
@@ -112,7 +112,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l19
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:mono : manual.html#_003a\\n}
@@ -146,7 +146,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text: \\n}
   *normal_command@example C3 test_refs.texi:l25
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:mono : manual.html#Top\\n}
@@ -186,7 +186,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:mono : doc.html#node\\n}
@@ -221,7 +221,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l41
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:target: #_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e\\n}
@@ -248,7 +248,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l46
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:target: #_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e\\n}
@@ -275,7 +275,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l51
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:target: #Top\\n}
@@ -302,7 +302,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l56
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:target: #local-node\\n}
@@ -333,7 +333,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l62
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:target: #_0028mtexinfo_0029Cross-References\\n}
@@ -385,7 +385,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@example C3 test_refs.texi:l71
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:id: other-nodes\\n}
@@ -412,7 +412,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l76
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:target: #Top\\n}
@@ -425,7 +425,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@menu C5 test_refs.texi:l80
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 test_refs.texi:l81
     {normal_text:* }
@@ -489,7 +489,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
     {spaces_after_argument:\\n}
   *normal_command@example C3 test_refs.texi:l87
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:id: _0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e\\n}
@@ -523,7 +523,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
     {spaces_after_argument:\\n}
   *normal_command@example C3 test_refs.texi:l92
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:id: 002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e\\n}
@@ -553,7 +553,7 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
     {spaces_after_argument:\\n}
   *normal_command@example C3 test_refs.texi:l97
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:id: local-node\\n}

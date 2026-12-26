@@ -15,7 +15,7 @@ $result_tree_text{'index_command_before_end_table'} = '*document_root C1
   *preamble
   *normal_command@table C3 l2
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l2
      {spaces_after_argument:\\n}

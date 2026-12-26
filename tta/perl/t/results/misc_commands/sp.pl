@@ -41,7 +41,7 @@ $result_tree_text{'sp'} = '*document_root C1
    >expanded_conditional_command<start;1><p:50>
     >*normal_command@ifnottex C1 l6
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
   *normal_command@sp C1 l7
   >SOURCEMARKS

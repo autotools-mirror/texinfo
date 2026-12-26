@@ -66,9 +66,9 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
    |global_command_number:{1}
    |target_identifier:{float-anchor}
     *arguments_line C2
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument: }
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:float anchor}
       {spaces_after_argument:\\n}
@@ -96,10 +96,10 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
    |global_command_number:{2}
    |target_identifier:{ta}
     *arguments_line C2
-     *block_line_arg C2
+     *line_arg C2
       {spaces_before_argument: }
       {normal_text:Text}
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:ta}
       {spaces_after_argument:\\n}
@@ -125,7 +125,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@menu C3 things_before_setfilename_no_element.texi:l34
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 things_before_setfilename_no_element.texi:l35
      {normal_text:* }

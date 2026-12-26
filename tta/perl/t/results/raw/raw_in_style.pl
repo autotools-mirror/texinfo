@@ -17,7 +17,7 @@ $result_tree_text{'raw_in_style'} = '*document_root C1
      {normal_text:\\n}
      *normal_command@html C3 l2
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *rawpreformatted C1
        {normal_text:in html\\n}

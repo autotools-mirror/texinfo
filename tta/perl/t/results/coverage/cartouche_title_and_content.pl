@@ -13,7 +13,7 @@ $result_tree_text{'cartouche_title_and_content'} = '*document_root C1
   *preamble
   *normal_command@cartouche C3 l1
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:Box title on }
      *normal_command@emph C1 l1

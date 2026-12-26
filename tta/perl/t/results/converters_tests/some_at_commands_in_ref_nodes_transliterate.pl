@@ -32,7 +32,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes_transliterate'} = '*document_ro
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l6
     {normal_text:* }

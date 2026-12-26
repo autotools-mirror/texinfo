@@ -13,7 +13,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
   *preamble C3
    *normal_command@documentdescription C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument: \\n}
     *paragraph C3
      {normal_text:a document }
@@ -92,7 +92,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C3 l16
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@strong l16
      {spaces_after_argument:\\n}
@@ -137,7 +137,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@quotation C3 l22
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      {normal_text:Q}
      *normal_command@*
@@ -154,7 +154,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@example C3 l26
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C3
     {normal_text:in }
@@ -169,7 +169,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@flushright C5 l30
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C3
     {normal_text:in }

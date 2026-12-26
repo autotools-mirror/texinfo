@@ -193,7 +193,7 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
    |element_node:{Top}
    |index_entry:I{vr,1}
    |original_def_cmdname:{defivar}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

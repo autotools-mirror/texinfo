@@ -13,13 +13,13 @@ $result_tree_text{'cartouche_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C5 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:In example\\n}
    *normal_command@cartouche C3 l3
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C1
      {normal_text:In cartouche in example\\n}

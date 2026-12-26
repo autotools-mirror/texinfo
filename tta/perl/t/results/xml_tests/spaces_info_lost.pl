@@ -13,7 +13,7 @@ $result_tree_text{'spaces_info_lost'} = '*document_root C1
   *preamble
   *normal_command@display C3 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument:  }
      {normal_text:text on display line}
      {spaces_after_argument: \\n}
@@ -28,7 +28,7 @@ $result_tree_text{'spaces_info_lost'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@verbatim C3 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:  \\n}
    {raw:in verbatim @g \\n}
    *normal_command@end C1 l7

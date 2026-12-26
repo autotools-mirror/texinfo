@@ -17,10 +17,10 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{B}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:A}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:B}
      {spaces_after_argument:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
      {spaces_before_argument:\\n}
      *normal_command@tex C3 l4
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *rawpreformatted C1
        {normal_text:aa\\n}

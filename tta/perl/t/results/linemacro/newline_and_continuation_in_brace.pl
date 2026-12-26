@@ -28,7 +28,7 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@defblock C3 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@mylinecommand C3

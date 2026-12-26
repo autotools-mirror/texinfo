@@ -48,7 +48,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
    {normal_text:Quotation\\n}
   *normal_command@quotation C7 l26
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
     >SOURCEMARKS
     >macro_expansion<start;1>
      >*macro_call@myvtable C1
@@ -56,7 +56,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
      {spaces_before_argument:\\n}
    *normal_command@vtable C5 l27:@myvtable
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@asis l27:@myvtable
       {spaces_after_argument:\\n}
@@ -111,7 +111,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
     {normal_text:Something.\\n}
    *normal_command@table C4 l27:@myvtable
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@emph l27:@myvtable
       {spaces_after_argument:\\n}
@@ -156,7 +156,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
    {normal_text:Example\\n}
   *normal_command@example C7 l31
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted
    >SOURCEMARKS
@@ -165,7 +165,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
      >*brace_arg
    *normal_command@vtable C5 l32:@myvtable
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@asis l32:@myvtable
       {spaces_after_argument:\\n}
@@ -220,7 +220,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
     {normal_text:Something.\\n}
    *normal_command@table C4 l32:@myvtable
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@emph l32:@myvtable
       {spaces_after_argument:\\n}
@@ -265,11 +265,11 @@ $result_tree_text{'table_nested'} = '*document_root C1
    {normal_text:Double quotation\\n}
   *normal_command@quotation C3 l36
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@quotation C7 l37
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
      >SOURCEMARKS
      >macro_expansion<start;3>
       >*macro_call@myvtable C1
@@ -277,7 +277,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
       {spaces_before_argument:\\n}
     *normal_command@vtable C5 l38:@myvtable
      *arguments_line C1
-      *block_line_arg C3
+      *line_arg C3
        {spaces_before_argument: }
        *normal_command@asis l38:@myvtable
        {spaces_after_argument:\\n}
@@ -332,7 +332,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
      {normal_text:Something.\\n}
     *normal_command@table C4 l38:@myvtable
      *arguments_line C1
-      *block_line_arg C3
+      *line_arg C3
        {spaces_before_argument: }
        *normal_command@emph l38:@myvtable
        {spaces_after_argument:\\n}

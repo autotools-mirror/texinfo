@@ -13,7 +13,7 @@ $result_tree_text{'table_not_closed_in_menu_description'} = '*document_root C1
   *preamble
   *normal_command@menu C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l2
     {normal_text:* }
@@ -28,7 +28,7 @@ $result_tree_text{'table_not_closed_in_menu_description'} = '*document_root C1
       {normal_text:text }
      *normal_command@table C2 l2
       *arguments_line C1
-       *block_line_arg C3
+       *line_arg C3
         {spaces_before_argument: }
         *normal_command@asis l2
         {spaces_after_argument:\\n}

@@ -62,7 +62,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    |element_node:{Chapter}
    |index_entry:I{vr,1}
    |original_def_cmdname:{defcv}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -89,7 +89,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    |element_node:{Chapter}
    |index_entry:I{fn,1}
    |original_def_cmdname:{defop}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -142,7 +142,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    |element_node:{Chapter-fr}
    |index_entry:I{vr,2}
    |original_def_cmdname:{defcv}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -170,7 +170,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    |element_node:{Chapter-fr}
    |index_entry:I{fn,2}
    |original_def_cmdname:{defop}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -241,7 +241,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    |element_node:{Chapter-de}
    |index_entry:I{vr,3}
    |original_def_cmdname:{defcv}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -269,7 +269,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    |element_node:{Chapter-de}
    |index_entry:I{fn,3}
    |original_def_cmdname:{defop}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -322,7 +322,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    |element_node:{Chapter-de_005fAT}
    |index_entry:I{vr,4}
    |original_def_cmdname:{defcv}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -350,7 +350,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    |element_node:{Chapter-de_005fAT}
    |index_entry:I{fn,4}
    |original_def_cmdname:{defop}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

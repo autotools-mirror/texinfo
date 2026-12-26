@@ -49,7 +49,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifcommanddefined C1 l11
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:truc}
        >{spaces_after_argument:\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
    >ignored_conditional_block<1><p:23>
     >*normal_command@ifcommandnotdefined C3 l14
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:truc}
        >{spaces_after_argument:\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifcommanddefined C1 l18
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:authindex}
       >{spaces_after_argument:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
    >ignored_conditional_block<2><p:22>
     >*normal_command@ifcommandnotdefined C3 l21
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:authindex}
        >{spaces_after_argument:\\n}
@@ -118,7 +118,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
   >expanded_conditional_command<start;3><p:1>
    >*normal_command@ifcommanddefined C1 l25
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:infoencl}
       >{spaces_after_argument:\\n}
@@ -137,7 +137,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
    >ignored_conditional_block<3><p:21>
     >*normal_command@ifcommandnotdefined C3 l28
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:infoencl}
        >{spaces_after_argument:\\n}
@@ -153,7 +153,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
   >expanded_conditional_command<start;4><p:1>
    >*normal_command@ifcommanddefined C1 l32
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:strongalias}
       >{spaces_after_argument:\\n}
@@ -172,7 +172,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
    >ignored_conditional_block<4><p:18>
     >*normal_command@ifcommandnotdefined C3 l35
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:strongalias}
        >{spaces_after_argument:\\n}

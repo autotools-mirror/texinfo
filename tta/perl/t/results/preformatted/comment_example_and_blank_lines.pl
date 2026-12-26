@@ -16,7 +16,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:comment, blank after }
@@ -37,7 +37,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:comment, no blank after }
@@ -57,7 +57,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l14
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:no comment, blank after\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:no comment, no blank after\\n}

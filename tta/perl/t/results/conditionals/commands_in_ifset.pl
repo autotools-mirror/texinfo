@@ -15,7 +15,7 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
   >ignored_conditional_block<1>
    >*normal_command@ifset C6 l2
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:notset}
       >{spaces_after_argument:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
    >ignored_conditional_block<2><p:1>
     >*normal_command@ifset C7 l9
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:notset}
        >{spaces_after_argument:\\n}

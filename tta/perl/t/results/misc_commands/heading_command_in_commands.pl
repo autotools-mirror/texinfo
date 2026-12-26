@@ -26,7 +26,7 @@ $result_tree_text{'heading_command_in_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     *normal_command@everyheading C1 l7
@@ -43,7 +43,7 @@ $result_tree_text{'heading_command_in_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l10
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@everyheading C1 l11
     *line_arg C3

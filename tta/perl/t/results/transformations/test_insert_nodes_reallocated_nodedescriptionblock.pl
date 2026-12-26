@@ -66,7 +66,7 @@ $result_tree_text{'test_insert_nodes_reallocated_nodedescriptionblock'} = '*docu
     {spaces_after_argument:\\n}
   *normal_command@nodedescriptionblock C3 l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:D1\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'test_insert_nodes_reallocated_nodedescriptionblock'} = '*docu
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l12
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:D2\\n}

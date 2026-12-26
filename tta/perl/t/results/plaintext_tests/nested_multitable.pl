@@ -16,7 +16,7 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
   *normal_command@multitable C3 l2
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C3 l2
       {normal_text:truc AAAA }
@@ -35,7 +35,7 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
       *normal_command@multitable C3 l4
       |max_columns:{2}
        *arguments_line C1
-        *block_line_arg C5
+        *line_arg C5
          {spaces_before_argument: }
          *bracketed_arg C1 l4
           {normal_text:AAAA}

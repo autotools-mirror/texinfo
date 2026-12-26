@@ -22,7 +22,7 @@ $result_tree_text{'empty_menu_description'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C5 l4
     {normal_text:* }

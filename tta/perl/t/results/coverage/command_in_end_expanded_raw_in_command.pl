@@ -13,7 +13,7 @@ $result_tree_text{'command_in_end_expanded_raw_in_command'} = '*document_root C1
   *preamble C1
    *normal_command@tex C2 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C2
      {normal_text:In TeX\\n}

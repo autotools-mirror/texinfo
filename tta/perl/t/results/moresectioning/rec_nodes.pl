@@ -24,7 +24,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -73,7 +73,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C4 l11
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l12
     {normal_text:* }
@@ -119,7 +119,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C3 l18
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: \\n}
    *menu_entry C4 l19
     {normal_text:* }
@@ -154,7 +154,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     {spaces_after_argument:\\n}
   *normal_command@menu C3 l23
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l24
     {normal_text:* }
@@ -195,7 +195,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    {normal_text:in node following second\\n}
   *normal_command@menu C3 l32
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l33
     {normal_text:* }

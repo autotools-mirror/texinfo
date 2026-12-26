@@ -1196,7 +1196,7 @@ kbd_formatted_as_code (void)
 int
 parent_of_command_as_argument (ELEMENT *current)
 {
-  return current->type == ET_block_line_arg
+  return current->type == ET_line_arg
     && current->e.c->parent->e.c->parent
     && (current->e.c->parent->e.c->parent->e.c->cmd == CM_itemize
         || parsed_command_data(current->e.c->parent->e.c->parent->e.c->cmd).data
@@ -1308,7 +1308,7 @@ check_valid_nesting (ELEMENT *current, enum command_id cmd)
   if (outer_flags & CF_root && current->type != ET_line_arg)
     ok = 1;
   else if (outer_flags & CF_block
-           && current->type != ET_block_line_arg)
+           && current->type != ET_line_arg)
     ok = 1;
   else if ((outer == CM_item
            || outer == CM_itemx)

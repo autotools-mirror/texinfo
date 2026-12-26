@@ -29,7 +29,7 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@defblock C4 l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_defline C1
     *paragraph C7

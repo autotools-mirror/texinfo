@@ -48,7 +48,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C3 l7
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@inlineraw l7
      {spaces_after_argument:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C4 l11
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@image l11
      {spaces_after_argument:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C4 l16
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@footnote l16
      {spaces_after_argument:\\n}
@@ -117,7 +117,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C3 l25
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@caption l25
      {spaces_after_argument:\\n}
@@ -135,7 +135,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C4 l29
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@math l29
      {spaces_after_argument:\\n}
@@ -166,7 +166,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C4 l37
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@anchor l37
      {spaces_after_argument:\\n}
@@ -189,7 +189,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C3 l42
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@verb l42
      {spaces_after_argument:\\n}

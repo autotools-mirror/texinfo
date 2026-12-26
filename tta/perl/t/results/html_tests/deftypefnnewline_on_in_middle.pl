@@ -52,7 +52,7 @@ $result_tree_text{'deftypefnnewline_on_in_middle'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypefun}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
@@ -95,7 +95,7 @@ $result_tree_text{'deftypefnnewline_on_in_middle'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deftypefun}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

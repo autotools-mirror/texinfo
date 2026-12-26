@@ -29,7 +29,7 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
     {normal_text:* }

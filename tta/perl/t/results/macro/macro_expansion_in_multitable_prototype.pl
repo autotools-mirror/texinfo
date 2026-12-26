@@ -40,7 +40,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
   *normal_command@multitable C3 l9
   |max_columns:{5}
    *arguments_line C1
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *bracketed_arg C1 l9
       {normal_text:h ab i}

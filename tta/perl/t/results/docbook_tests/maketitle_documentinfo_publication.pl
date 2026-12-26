@@ -15,7 +15,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
   *preamble C8
    *normal_command@publication C3 maketitle_documentinfo_publication.texi:l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:C\'est toto\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    {empty_line: \\n}
    *normal_command@documentinfo C8 maketitle_documentinfo_publication.texi:l6
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@author C1 maketitle_documentinfo_publication.texi:l7
     |global_command_number:{1}
@@ -70,7 +70,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    {empty_line:\\n}
    *normal_command@copying C3 maketitle_documentinfo_publication.texi:l15
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:You shoukd\\n}

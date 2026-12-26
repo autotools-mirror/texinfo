@@ -26,7 +26,7 @@ $result_tree_text{'protect_spaces_on_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@exdent C1 l5
     *line_arg C7

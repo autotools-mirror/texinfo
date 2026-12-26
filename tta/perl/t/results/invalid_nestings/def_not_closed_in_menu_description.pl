@@ -13,7 +13,7 @@ $result_tree_text{'def_not_closed_in_menu_description'} = '*document_root C1
   *preamble
   *normal_command@menu C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l2
     {normal_text:* }
@@ -31,7 +31,7 @@ $result_tree_text{'def_not_closed_in_menu_description'} = '*document_root C1
       |def_command:{deffn}
       |index_entry:I{fn,1}
       |original_def_cmdname:{deffn}
-       *block_line_arg C7
+       *line_arg C7
         {spaces_before_argument: }
         *def_category C1
          *def_line_arg C1

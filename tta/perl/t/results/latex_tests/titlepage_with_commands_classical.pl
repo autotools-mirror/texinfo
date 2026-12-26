@@ -13,7 +13,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
   *preamble C4
    *normal_command@copying C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in Copying\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
    {empty_line:\\n}
    *normal_command@titlepage C12 l5
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@title C1 l6
      *line_arg C5
@@ -77,7 +77,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
          {normal_text:Something about the life. \\n}
         *normal_command@displaymath C6 l14
          *arguments_line C1
-          *block_line_arg C1
+          *line_arg C1
            {spaces_before_argument:\\n}
          {normal_text:\\frac}
          *balanced_braces C1 l15

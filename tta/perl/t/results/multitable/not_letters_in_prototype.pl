@@ -14,7 +14,7 @@ $result_tree_text{'not_letters_in_prototype'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{0}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument:  }
      {normal_text:1.3  5-6}
      {spaces_after_argument:\\n}

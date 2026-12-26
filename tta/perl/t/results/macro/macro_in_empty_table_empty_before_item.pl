@@ -25,7 +25,7 @@ $result_tree_text{'macro_in_empty_table_empty_before_item'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@table C3 l4
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l4
      {spaces_after_argument:\\n}

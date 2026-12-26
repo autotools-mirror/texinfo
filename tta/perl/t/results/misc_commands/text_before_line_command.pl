@@ -50,7 +50,7 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@quotation C3 l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C3
     {normal_text:aaa }

@@ -241,7 +241,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@example C3 l18
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C36
     *normal_command@code C1 l19

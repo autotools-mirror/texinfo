@@ -15,7 +15,7 @@ $result_tree_text{'caption_not_closed'} = '*document_root C2
   |float_type:{Text}
   |global_command_number:{1}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Text}
      {spaces_after_argument:\\n}

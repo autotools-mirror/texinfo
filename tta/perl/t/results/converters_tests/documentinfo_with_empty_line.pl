@@ -15,7 +15,7 @@ $result_tree_text{'documentinfo_with_empty_line'} = '*document_root C5
   *preamble C2
    *normal_command@documentinfo C5 l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@title C1 l3
      *line_arg C3

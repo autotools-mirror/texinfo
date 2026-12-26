@@ -22,7 +22,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
    {empty_line:\\n}
    *normal_command@copying C3 l4
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C3
      {normal_text:Copying\\n}
@@ -96,10 +96,10 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   |global_command_number:{1}
   |target_identifier:{My-Flist}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:list}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:My Flist}
      {spaces_after_argument:\\n}
@@ -216,10 +216,10 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   |global_command_number:{2}
   |target_identifier:{Main-Flist}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:list}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Main Flist}
      {spaces_after_argument:\\n}

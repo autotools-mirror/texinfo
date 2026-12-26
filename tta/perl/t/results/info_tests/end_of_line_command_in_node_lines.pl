@@ -30,7 +30,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -176,7 +176,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C5 l29
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l30
     {normal_text:* }

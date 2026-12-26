@@ -13,7 +13,7 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
   *preamble
   *normal_command@quotation C3 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Note}
      {spaces_after_argument:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l5
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:note}
      {spaces_after_argument:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l9
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Caution}
      {spaces_after_argument:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l13
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Important}
      {spaces_after_argument:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l17
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Tip}
      {spaces_after_argument:\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l21
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Warning}
      {spaces_after_argument:\\n}

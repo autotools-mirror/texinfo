@@ -22,7 +22,7 @@ $result_tree_text{'multiple_menus'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
     {normal_text:* }
@@ -47,7 +47,7 @@ $result_tree_text{'multiple_menus'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l8
     {normal_text:* }

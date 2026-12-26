@@ -23,7 +23,7 @@ $result_tree_text{'nodes_after_top_before_chapter_texi2html_use_nodes_chapter'} 
    {normal_text:Top node\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
     {normal_text:* }

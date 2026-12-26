@@ -68,7 +68,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
   {empty_line:\\n}
   *normal_command@menu C5 index_split.texi:l15
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_split.texi:l16
     {normal_text:* }
@@ -205,7 +205,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
   {empty_line:\\n}
   *normal_command@menu C8 index_split.texi:l40
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_split.texi:l41
     {normal_text:* }
@@ -303,7 +303,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
   {empty_line:\\n}
   *normal_command@menu C4 index_split.texi:l54
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: \\n}
    *menu_entry C4 index_split.texi:l55
     {normal_text:* }

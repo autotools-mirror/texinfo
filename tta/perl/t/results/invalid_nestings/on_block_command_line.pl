@@ -14,7 +14,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{1}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l1
       *normal_command@anchor C1 l1
@@ -47,7 +47,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C2 l5
    *arguments_line C1
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *normal_command@indent l5
      {ignorable_spaces_after_command: }

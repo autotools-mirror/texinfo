@@ -13,7 +13,7 @@ $result_tree_text{'mathjax_with_texinfo'} = '*document_root C1
   *preamble
   *normal_command@displaymath C7 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {normal_text:a}
    *normal_command@sup C1 l2

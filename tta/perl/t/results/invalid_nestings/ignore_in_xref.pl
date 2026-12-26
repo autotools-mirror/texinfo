@@ -30,7 +30,7 @@ $result_tree_text{'ignore_in_xref'} = '*document_root C2
      {spaces_before_argument:\\n}
      *normal_command@ignore C3 l4
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       {raw:ignore me\\n}
       *normal_command@end C1 l6

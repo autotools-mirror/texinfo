@@ -33,7 +33,7 @@ $result_tree_text{'in_table'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@table C2 l5
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@xref l5
      {spaces_after_argument:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'in_table'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@table C6 l8
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l8
      {spaces_after_argument:\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'in_table'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@vtable C4 l17
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l17
      {spaces_after_argument:\\n}

@@ -13,7 +13,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   *preamble
   *normal_command@example C5 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C8
     {normal_text: Example   Hoho. }
@@ -42,7 +42,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C6 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@exdent C1 l10
     *line_arg C3
@@ -70,7 +70,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l18
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C2
     {normal_text:qsddsqkdsqkkmljsqjsqodmmdsqdsmqj dqs sdq sqd sdq dsq sdq sqd sqd sdq sdq \\n}
@@ -93,7 +93,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l29
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C2
     {normal_text:quotation1\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C5 l34
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:quotation para 1\\n}
@@ -123,13 +123,13 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C4 l40
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:Example   Hoho.\\n}
    *normal_command@example C4 l42
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C1
      {normal_text:Nested Other line\\n}
@@ -153,7 +153,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l48
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@exdent C1 l49
     *line_arg C3
@@ -169,7 +169,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l52
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:Not exdented followed by exdented\\n}
@@ -187,7 +187,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l57
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@exdent C1 l58
     *line_arg C3
@@ -205,7 +205,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l62
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@exdent C1 l63
     *line_arg C3
@@ -226,7 +226,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l67
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@exdent C1 l68
     *line_arg C3
@@ -247,7 +247,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l72
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:quotation line oidfjslsd aez a aze azaz aeae za eaz az zelef  aaa\\n}
@@ -265,7 +265,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l77
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@exdent C1 l78
     *line_arg C3

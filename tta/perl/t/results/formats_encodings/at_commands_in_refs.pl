@@ -30,7 +30,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
   {empty_line:\\n}
   *normal_command@menu C28 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -1430,7 +1430,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    >expanded_conditional_command<start;1>
     >*normal_command@ifnottex C1 l79
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
     {spaces_before_argument: }
     *normal_command@abbr C2 l78
@@ -1532,7 +1532,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    >expanded_conditional_command<start;2>
     >*normal_command@ifnottex C1 l87
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
     {spaces_before_argument: }
     *normal_command@image C1 l86
@@ -1596,7 +1596,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    >expanded_conditional_command<start;3>
     >*normal_command@ifnottex C1 l92
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
     {spaces_before_argument: }
     *normal_command@verb C1 l91
@@ -2319,7 +2319,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
   >expanded_conditional_command<start;4><p:1>
    >*normal_command@ifnottex C1 l147
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *paragraph C2
    *normal_command@ref C1 l148
@@ -2375,7 +2375,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
   >expanded_conditional_command<start;5><p:1>
    >*normal_command@ifnottex C1 l153
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *paragraph C2
    *normal_command@ref C1 l154
@@ -2653,7 +2653,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
   {empty_line:\\n}
   *normal_command@menu C6 l182
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l183
     {normal_text:* }

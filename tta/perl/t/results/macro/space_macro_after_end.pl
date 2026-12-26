@@ -26,7 +26,7 @@ $result_tree_text{'space_macro_after_end'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@html C3 l5
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C1
      {normal_text:in html\\n}

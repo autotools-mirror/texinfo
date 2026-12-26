@@ -40,7 +40,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@ftable C3 l6
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l6
      {spaces_after_argument:\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
    |element_node:{chap}
    |index_entry:I{fn,3}
    |original_def_cmdname:{defun}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

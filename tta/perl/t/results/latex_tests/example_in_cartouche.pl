@@ -13,7 +13,7 @@ $result_tree_text{'example_in_cartouche'} = '*document_root C1
   *preamble
   *normal_command@cartouche C5 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:Normal cartouche\\n}
@@ -29,11 +29,11 @@ $result_tree_text{'example_in_cartouche'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@cartouche C3 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@example C3 l8
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C2
      {normal_text:% pwd\\n}

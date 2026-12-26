@@ -37,7 +37,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >ignored_conditional_block<1><p:3>
     >*normal_command@ifset C3 l6:@lm
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
        >>SOURCEMARKS
@@ -64,7 +64,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >expanded_conditional_command<start;1><p:3>
     >*normal_command@ifclear C1 l11:@lm
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
        >>SOURCEMARKS

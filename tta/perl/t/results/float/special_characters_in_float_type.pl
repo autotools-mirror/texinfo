@@ -52,7 +52,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
   |global_command_number:{1}
   |target_identifier:{L-_003c-_0022-_0060_0060-_0060-_0027-_0027-_005caaa-_002e-_002d_002d_002d-in-var}
    *arguments_line C2
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      {normal_text:A < " `` ` \' \' \\aaa }
      *normal_command@.
@@ -60,7 +60,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
      *normal_command@var C1 l7
       *brace_container C1
        {normal_text:in var}
-    *block_line_arg C6
+    *line_arg C6
      {spaces_before_argument: }
      {normal_text:L < " `` ` \' \' \\aaa }
      *normal_command@.

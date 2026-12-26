@@ -16,7 +16,7 @@ $result_tree_text{'multitable'} = '*document_root C1
   *normal_command@multitable C4 l2
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l2
      |misc_args:A{0.6|0.4}
@@ -90,7 +90,7 @@ $result_tree_text{'multitable'} = '*document_root C1
   *normal_command@multitable C3 l11
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l11
       {normal_text:truc}

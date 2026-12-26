@@ -48,7 +48,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@enumerate C4 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C2
     {empty_line:\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@enumerate C4 l13
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C3
     {empty_line:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@enumerate C4 l20
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C2
     {empty_line:\\n}
@@ -122,7 +122,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@enumerate C4 l26
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C2
     *index_entry_command@cindex C1 l27
@@ -147,7 +147,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@enumerate C4 l32
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C1
     *paragraph C2
@@ -173,7 +173,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@enumerate C4 l38
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C4
     *index_entry_command@cindex C1 l39

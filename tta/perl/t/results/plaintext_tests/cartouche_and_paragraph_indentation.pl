@@ -54,7 +54,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@cartouche C7 l11
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:toto}
      {spaces_after_argument:\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@cartouche C7 l22
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:titi}
      {spaces_after_argument:\\n}

@@ -52,10 +52,10 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   |global_command_number:{1}
   |target_identifier:{b}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:a}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:b}
      {spaces_after_argument:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   |float_type:{a}
   |global_command_number:{2}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:a}
      {spaces_after_argument:\\n}
@@ -103,9 +103,9 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   |global_command_number:{3}
   |target_identifier:{clab}
    *arguments_line C2
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:clab}
      {spaces_after_argument:\\n}
@@ -128,7 +128,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   |float_type:{}
   |global_command_number:{4}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: \\n}
    *paragraph C1
     {normal_text:JJ\\n}

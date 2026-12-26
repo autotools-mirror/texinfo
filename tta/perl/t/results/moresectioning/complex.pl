@@ -44,7 +44,7 @@ NodeForward: [U1]
     {spaces_before_argument:\\n}
   *normal_command@menu C8 complex_sectioning_case.texi:l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l4
     {normal_text:* }
@@ -158,7 +158,7 @@ NodeBack: [U0]
    {normal_text:first node chapter text\\n}
   *normal_command@menu C6 complex_sectioning_case.texi:l16
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l17
     {normal_text:* }
@@ -233,7 +233,7 @@ NodeBack: [U1]
   {empty_line:\\n}
   *normal_command@menu C6 complex_sectioning_case.texi:l26
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l27
     {normal_text:* }
@@ -445,7 +445,7 @@ NodeBack: [U6]
   {empty_line:\\n}
   *normal_command@menu C3 complex_sectioning_case.texi:l48
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l49
     {normal_text:*  }

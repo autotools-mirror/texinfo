@@ -13,7 +13,7 @@ $result_tree_text{'long_uref_after_item'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}

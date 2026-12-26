@@ -525,13 +525,13 @@ sub _convert($$$;$) {
         if ($type eq 'brace_arg' or $type eq 'elided_brace_command_arg'
             or $type eq 'brace_command_context'
             or $type eq 'brace_container' or $type eq 'line_following_arg'
-            or $type eq 'line_arg' or $type eq 'block_line_arg') {
+            or $type eq 'line_arg') {
           $args_stack->[-1]++;
           if (!defined($current_smark)) {
             if ($type ne 'line_following_arg') {
               if ($args_stack->[-1] > 1) {
                 $$result .= ',';
-              } elsif ($type ne 'line_arg' and $type ne 'block_line_arg') {
+              } elsif ($type ne 'line_arg') {
                 $$result .= '{';
               }
             }

@@ -13,7 +13,7 @@ $result_tree_text{'xml_protected_in_verb'} = '*document_root C1
   *preamble
   *normal_command@verbatim C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:<a>\\n}
    *normal_command@end C1 l3

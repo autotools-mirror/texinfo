@@ -61,7 +61,7 @@ $result_tree_text{'translation_in_parser_in_translation'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

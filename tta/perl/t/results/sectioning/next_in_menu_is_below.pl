@@ -30,7 +30,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -69,7 +69,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@menu C4 l11
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l12
     {normal_text:* }
@@ -118,7 +118,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@menu C3 l19
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l20
     {normal_text:* }

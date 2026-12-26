@@ -34,11 +34,11 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
   |global_command_number:{1}
   |target_identifier:{label-}
    *arguments_line C2
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Text }
      *normal_command@ 
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:label }
      *normal_command@ 

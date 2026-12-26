@@ -14,7 +14,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
   *normal_command@multitable C1 l1
   |max_columns:{0}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
  *normal_command@section C3 l1 {first}
  |section_heading_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
   *normal_command@multitable C1 l3
   |max_columns:{0}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code C1 l3
       *brace_container C1
@@ -50,7 +50,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
   *normal_command@multitable C1 l5
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l5
       {normal_text:aaa}

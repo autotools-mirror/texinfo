@@ -13,7 +13,7 @@ $result_tree_text{'space_at_commands_end_quotation_line'} = '*document_root C1
   *preamble
   *normal_command@quotation C3 l1
    *arguments_line C1
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      *normal_command@@
      {normal_text: at the end of line }
@@ -33,7 +33,7 @@ $result_tree_text{'space_at_commands_end_quotation_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l5
    *arguments_line C1
-    *block_line_arg C6
+    *line_arg C6
      {spaces_before_argument: }
      *normal_command@@
      *normal_command@ 

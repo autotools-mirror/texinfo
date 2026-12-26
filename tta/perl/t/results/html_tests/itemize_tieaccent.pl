@@ -13,7 +13,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@tieaccent C1 l1
       *brace_container C1
@@ -37,7 +37,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@tieaccent C1 l5
       *brace_container C2
@@ -69,7 +69,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@tieaccent C1 l9
       *brace_container C2
@@ -97,7 +97,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l13
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@tieaccent C1 l13
       *brace_container C2
@@ -127,7 +127,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l17
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@tieaccent C1 l17
       *brace_container C1
@@ -151,7 +151,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l21
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@tieaccent C1 l21
       *brace_container C1

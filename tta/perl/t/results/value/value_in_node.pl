@@ -57,7 +57,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C3 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l7
     {normal_text:* }
@@ -130,7 +130,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C3 l15
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l16
     {normal_text:* }

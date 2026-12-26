@@ -41,7 +41,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C5 no_master_menu_fr.texi:l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 no_master_menu_fr.texi:l9
     {normal_text:* }
@@ -58,7 +58,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
      {after_menu_description_line:\\n}
    *normal_command@detailmenu C4
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_comment C1
      *preformatted C12
@@ -122,7 +122,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C3 no_master_menu_fr.texi:l15
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 no_master_menu_fr.texi:l16
     {normal_text:* }

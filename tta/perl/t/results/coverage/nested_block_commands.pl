@@ -13,13 +13,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   *preamble
   *normal_command@group C4 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:In group\\n}
    *normal_command@quotation C3 l3
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
@@ -38,11 +38,11 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C3 l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@quotation C3 l9
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
@@ -61,13 +61,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C5 l14
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:In group\\n}
    *normal_command@quotation C3 l16
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
@@ -88,14 +88,14 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C5 l22
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:In group sp b\\n}
    *normal_command@quotation C3 l25
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
@@ -114,7 +114,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C6 l30
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
    *paragraph C1
@@ -122,7 +122,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@quotation C3 l34
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
@@ -141,14 +141,14 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C5 l39
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:In group sp a\\n}
    {empty_line:\\n}
    *normal_command@quotation C3 l42
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
@@ -167,11 +167,11 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C3 l47
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@quotation C4 l48
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *paragraph C1
@@ -191,11 +191,11 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C3 l54
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@quotation C5 l55
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *paragraph C1
@@ -216,11 +216,11 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C3 l62
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@quotation C4 l63
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation sp a\\n}
@@ -240,11 +240,11 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C5 l69
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@quotation C3 l70
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
@@ -266,11 +266,11 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C5 l77
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@quotation C3 l78
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
@@ -292,11 +292,11 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C6 l85
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@quotation C3 l86
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}

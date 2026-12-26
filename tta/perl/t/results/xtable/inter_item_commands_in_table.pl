@@ -48,7 +48,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@vtable C3 l7
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l7
      {spaces_after_argument:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@vtable C3 l13
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l13
      {spaces_after_argument:\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@ftable C4 l20
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@var l20
      {spaces_after_argument:\\n}
@@ -197,7 +197,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@ftable C3 l36
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l36
      {spaces_after_argument:\\n}
@@ -237,7 +237,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C3 l43
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l43
      {spaces_after_argument:\\n}
@@ -272,7 +272,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C4 l50
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l50
      {spaces_after_argument:\\n}
@@ -302,7 +302,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C3 l56
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp l56
      {spaces_after_argument:\\n}
@@ -337,7 +337,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C4 l63
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp l63
      {spaces_after_argument:\\n}
@@ -367,7 +367,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C4 l69
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp l69
      {spaces_after_argument: \\n}
@@ -397,7 +397,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C4 l76
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp l76
      {spaces_after_argument: \\n}
@@ -426,7 +426,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C4 l82
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp l82
      {spaces_after_argument: \\n}
@@ -455,7 +455,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C3 l88
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp l88
      {spaces_after_argument: \\n}

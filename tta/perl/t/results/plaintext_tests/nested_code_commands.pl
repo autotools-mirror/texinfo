@@ -71,7 +71,7 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l10
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C18
     *normal_command@code C1 l11
@@ -140,7 +140,7 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@display C3 l22
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C16
     *normal_command@kbd C1 l23

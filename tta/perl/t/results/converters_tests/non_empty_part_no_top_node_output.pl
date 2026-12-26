@@ -43,7 +43,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
   {empty_line:\\n}
   *normal_command@menu C4 l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l9
     {normal_text:* }

@@ -41,7 +41,7 @@ $result_tree_text{'double_contents_separate_element_section'} = '*document_root 
   {empty_line:\\n}
   *normal_command@menu C3 double_contents.texi:l10
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: \\n}
    *menu_entry C4 double_contents.texi:l11
     {normal_text:* }
@@ -87,7 +87,7 @@ $result_tree_text{'double_contents_separate_element_section'} = '*document_root 
   {empty_line:\\n}
   *normal_command@menu C3 double_contents.texi:l20
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 double_contents.texi:l21
     {normal_text:* }

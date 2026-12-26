@@ -49,7 +49,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l8
     {normal_text:* }
@@ -87,7 +87,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C3 l14
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l15
     {normal_text:* }

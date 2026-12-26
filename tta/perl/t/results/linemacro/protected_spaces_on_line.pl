@@ -40,7 +40,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C16
+    *line_arg C16
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -97,7 +97,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
-    *block_line_arg C18
+    *line_arg C18
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -160,7 +160,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffn}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

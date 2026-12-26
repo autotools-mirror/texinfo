@@ -15,7 +15,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
   *preamble C9
    *normal_command@html C3 l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C1
      {normal_text:<blink>html</blink> ``}\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@xml C3 l6
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C1
      {normal_text:<para>xml</para> ``}\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@docbook C3 l10
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C1
      {normal_text:<emphasis>docbook</emphasis> ``}\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@tex C3 l14
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C3
      {normal_text:$\\underline{a < b }
@@ -73,7 +73,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@latex C3 l18
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C3
      {normal_text:$\\frac{a < b }

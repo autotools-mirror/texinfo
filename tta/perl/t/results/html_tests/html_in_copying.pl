@@ -15,14 +15,14 @@ $result_tree_text{'html_in_copying'} = '*document_root C3
   *preamble C2
    *normal_command@copying C5 l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:Copying\\n}
     {empty_line:\\n}
     *normal_command@html C3 l5
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *rawpreformatted C1
       {normal_text:in <b>html</b> in copying `` \\n}

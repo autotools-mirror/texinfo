@@ -15,7 +15,7 @@ $result_tree_text{'quote_dash_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C3 l2
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:and now -- yes---now and ``so\'\'.\\n}

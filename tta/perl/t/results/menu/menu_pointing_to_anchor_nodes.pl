@@ -47,7 +47,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@menu C5 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l10
     {normal_text:* }

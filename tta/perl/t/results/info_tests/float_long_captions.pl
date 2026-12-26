@@ -26,10 +26,10 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
   |global_command_number:{1}
   |target_identifier:{text1}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Text}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:text1}
      {spaces_after_argument:\\n}
@@ -51,10 +51,10 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
   |global_command_number:{2}
   |target_identifier:{text2}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Text}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:text2}
      {spaces_after_argument:\\n}

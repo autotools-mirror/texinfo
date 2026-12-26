@@ -16,7 +16,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -41,7 +41,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
    *def_line C1 l4
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C2
@@ -62,7 +62,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C2

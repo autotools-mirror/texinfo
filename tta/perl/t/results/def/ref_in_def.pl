@@ -28,7 +28,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
    |element_node:{first}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

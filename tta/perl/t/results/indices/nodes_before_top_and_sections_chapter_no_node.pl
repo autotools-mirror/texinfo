@@ -65,7 +65,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter_no_node'} = '*document_
    {normal_text:after second printindex in first node\\n}
   *normal_command@menu C3 nodes_before_top_and_sections.texi:l11
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l12
     {normal_text:* }
@@ -200,7 +200,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter_no_node'} = '*document_
   {empty_line:\\n}
   *normal_command@menu C5 nodes_before_top_and_sections.texi:l41
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l42
     {normal_text:* }
@@ -292,7 +292,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter_no_node'} = '*document_
   {empty_line:\\n}
   *normal_command@menu C3 nodes_before_top_and_sections.texi:l55
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l56
     {normal_text:* }
@@ -328,7 +328,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter_no_node'} = '*document_
     {spaces_after_argument:\\n}
   *normal_command@menu C4 nodes_before_top_and_sections.texi:l60
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l61
     {normal_text:* }

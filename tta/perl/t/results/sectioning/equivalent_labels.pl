@@ -35,10 +35,10 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
   |global_command_number:{1}
   |target_identifier:{floa}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:truc}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:floa}
      {spaces_after_argument:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@menu C4 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l10
     {normal_text:* }

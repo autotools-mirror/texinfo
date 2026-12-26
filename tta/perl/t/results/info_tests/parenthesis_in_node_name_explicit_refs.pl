@@ -31,7 +31,7 @@ $result_tree_text{'parenthesis_in_node_name_explicit_refs'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C4 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l7
     {normal_text:* }

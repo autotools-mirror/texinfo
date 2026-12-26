@@ -978,7 +978,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >ignored_conditional_block<1>
     >*normal_command@ifset C3 bib-example.texi:l26:@mybibuselist
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:mybibtable}
        >{spaces_after_argument:\\n}
@@ -1037,7 +1037,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@menu C5 bib-example.texi:l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 bib-example.texi:l34
     {normal_text:* }
@@ -1108,7 +1108,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >ignored_conditional_block<2><p:33>
     >*normal_command@ifclear C3 bib-example.texi:l43:@mybibcite
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:mybibrefnode}
        >{spaces_after_argument:\\n}
@@ -1124,7 +1124,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >expanded_conditional_command<start;1>
     >*normal_command@ifset C1 bib-example.texi:l43:@mybibcite
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:mybibrefnode}
        >{spaces_after_argument:\\n}
@@ -1204,7 +1204,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@itemize C4 bib-example.texi:l49
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@w C1 bib-example.texi:l49
       *brace_container
@@ -1219,7 +1219,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     >ignored_conditional_block<3><p:1>
      >*normal_command@ifclear C5 bib-example.texi:l51:@mybibitem
       >*arguments_line C1
-       >*block_line_arg C3
+       >*line_arg C3
         >{spaces_before_argument: }
         >{normal_text:mybiblist}
         >{spaces_after_argument:\\n}
@@ -1235,7 +1235,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     >expanded_conditional_command<start;2><p:1>
      >*normal_command@ifset C1 bib-example.texi:l51:@mybibitem
       >*arguments_line C1
-       >*block_line_arg C3
+       >*line_arg C3
         >{spaces_before_argument: }
         >{normal_text:mybiblist}
         >{spaces_after_argument:\\n}
@@ -1261,7 +1261,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
      >ignored_conditional_block<4>
       >*normal_command@ifset C3 bib-example.texi:l51:@mybibitem
        >*arguments_line C1
-        >*block_line_arg C3
+        >*line_arg C3
          >{spaces_before_argument: }
          >{normal_text:mybibtable}
          >{spaces_after_argument:\\n}

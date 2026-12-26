@@ -13,7 +13,7 @@ $result_tree_text{'style_not_closed_in_block_command'} = '*document_root C1
   *preamble
   *normal_command@cartouche C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C2
     {normal_text:cartouche }

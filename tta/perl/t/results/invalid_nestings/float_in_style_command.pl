@@ -21,10 +21,10 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{B}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:A}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:B}
      {spaces_after_argument:\\n}

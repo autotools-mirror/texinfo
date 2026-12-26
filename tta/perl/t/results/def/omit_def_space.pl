@@ -42,7 +42,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
    |index_entry:I{fn,1}
    |omit_def_name_space:{1}
    |original_def_cmdname:{defun}
-    *block_line_arg C12
+    *line_arg C12
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

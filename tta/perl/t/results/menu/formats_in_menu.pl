@@ -22,7 +22,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@menu C8 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
     {normal_text:* }
@@ -37,7 +37,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
       {normal_text:text\\n}
      *normal_command@table C3 l5
       *arguments_line C1
-       *block_line_arg C3
+       *line_arg C3
         {spaces_before_argument: }
         *normal_command@asis l5
         {spaces_after_argument:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
       {normal_text:\\n}
      *normal_command@verbatim C4 l11
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       {raw:some @ verb{x atim\\n}
       {raw:* texinfo:: in @ verbatim\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
       {normal_text:%\\n}
       *normal_command@html C3 l16
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *rawpreformatted C2
         {empty_line:\\n}
@@ -128,7 +128,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
      {after_menu_description_line:\\n}
     *normal_command@example C3 l24
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *preformatted C2
       {normal_text:* subsubsection::\\n}

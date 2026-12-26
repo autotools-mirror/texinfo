@@ -53,7 +53,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
   {empty_line:\\n}
   *normal_command@menu C5 no_detailmenu_lang_at_begin_end.texi:l10
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 no_detailmenu_lang_at_begin_end.texi:l11
     {normal_text:* }
@@ -70,7 +70,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
      {after_menu_description_line:\\n}
    *normal_command@detailmenu C4
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_comment C1
      *preformatted C6
@@ -123,7 +123,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
   {empty_line:\\n}
   *normal_command@menu C3 no_detailmenu_lang_at_begin_end.texi:l17
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 no_detailmenu_lang_at_begin_end.texi:l18
     {normal_text:* }

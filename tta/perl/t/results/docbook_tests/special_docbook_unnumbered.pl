@@ -33,7 +33,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@menu C6 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l7
     {normal_text:* }

@@ -13,7 +13,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
   *preamble
   *normal_command@itemize C4 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C1
     *paragraph C1
@@ -32,7 +32,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@enumerate C4 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C1
     *paragraph C1
@@ -51,7 +51,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C4 l11
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l11
      {spaces_after_argument:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@vtable C4 l16
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l16
      {spaces_after_argument:\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
   *normal_command@multitable C4 l21
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l21
      |misc_args:A{0.5|0.5}

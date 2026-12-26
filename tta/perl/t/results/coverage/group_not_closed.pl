@@ -13,7 +13,7 @@ $result_tree_text{'group_not_closed'} = '*document_root C1
   *preamble
   *normal_command@group C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
    *paragraph C1

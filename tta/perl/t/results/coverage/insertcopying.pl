@@ -13,14 +13,14 @@ $result_tree_text{'insertcopying'} = '*document_root C1
   *preamble C2
    *normal_command@copying C5 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:License.\\n}
     {empty_line:\\n}
     *normal_command@quotation C3 l4
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument: \\n}
      *paragraph C1
       {normal_text:You are not allowed.\\n}

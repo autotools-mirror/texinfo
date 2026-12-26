@@ -13,7 +13,7 @@ $result_tree_text{'only_comment_on_quotation_line'} = '*document_root C1
   *preamble
   *normal_command@quotation C3 l1
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3

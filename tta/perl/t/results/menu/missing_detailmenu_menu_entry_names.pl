@@ -51,7 +51,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
   {empty_line:\\n}
   *normal_command@menu C5 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l10
     {normal_text:* }
@@ -139,7 +139,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
   {empty_line:\\n}
   *normal_command@menu C5 l24
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C6 l25
     {normal_text:* }

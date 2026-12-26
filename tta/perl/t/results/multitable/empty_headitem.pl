@@ -14,7 +14,7 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
   *normal_command@multitable C4 l1
   |max_columns:{3}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{.1|.1|.1}

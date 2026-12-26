@@ -21,7 +21,7 @@ $result_tree_text{'block_command_alias'} = '*document_root C1
   *normal_command@lisp C2 l3
   |alias_of:{lang}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     {normal_text:in lang\\n}

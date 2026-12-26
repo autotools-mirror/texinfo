@@ -1,5 +1,24 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/element_types.txt, tta/C/parsetexi/close.c (line_arg_cmd)
+	(close_current), tta/C/parsetexi/end_line.c (end_line),
+	tta/C/parsetexi/handle_commands.c (handle_block_command),
+	tta/C/parsetexi/parser.c (parent_of_command_as_argument)
+	(check_valid_nesting), tta/C/structuring_transfo/structuring.c
+	(new_block_command), tta/perl/Texinfo/ParserNonXS.pm
+	(_line_arg_cmdname, _close_current, _end_line_misc_line, _end_line)
+	(_parent_of_command_as_argument, _handle_block_command),
+	tta/perl/Texinfo/Structuring.pm (new_block_command): add line_arg_cmd
+	to determine the command name of command id of a line_arg type.  Use
+	that information to determine if a line command or a block command is
+	being closed.  Replace block_line_arg by line_arg for block commands.
+	Remove block_line_arg.
+
+	* tta/perl/Texinfo/Common.pm, tta/perl/Texinfo/Convert/TextContent.pm
+	(_item_line_parent, _convert): update for change in tree.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Texinfo/Convert/TextContent.pm (_convert): handle block and
 	line command the same for end of line and comments.  Replace a comment
 	by an end of line if comments are not converted.

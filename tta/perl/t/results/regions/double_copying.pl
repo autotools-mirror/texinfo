@@ -13,7 +13,7 @@ $result_tree_text{'double_copying'} = '*document_root C1
   *preamble C1
    *normal_command@copying C6 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *paragraph C1
@@ -21,7 +21,7 @@ $result_tree_text{'double_copying'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@copying C3 l5
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *paragraph C1
       {normal_text:And a second one (?)\\n}

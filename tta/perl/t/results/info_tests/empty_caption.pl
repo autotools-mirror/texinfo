@@ -28,10 +28,10 @@ $result_tree_text{'empty_caption'} = '*document_root C2
   |global_command_number:{1}
   |target_identifier:{b}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:a}
-    *block_line_arg C2
+    *line_arg C2
      {normal_text:b}
      {spaces_after_argument:\\n}
    *paragraph C1

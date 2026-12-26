@@ -42,7 +42,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
       >{raw:second arg}
   *normal_command@verbatim C3 l9:@macroone
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:second arg\\n}
    *normal_command@end C1 l9:@macroone
@@ -67,7 +67,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    {normal_text: bbb and \\n}
   *normal_command@verbatim C3 l11:@macroone
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:\\n}
    *normal_command@end C1 l11:@macroone
@@ -86,7 +86,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
     >*macro_call@macroone
   *normal_command@verbatim C3 l13:@macroone
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:\\n}
    *normal_command@end C1 l13:@macroone
@@ -110,7 +110,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
       >{raw:@macroone{nested second arg}}
   *normal_command@verbatim C3 l15:@macroone
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:@macroone{nested second arg}\\n}
    *normal_command@end C1 l15:@macroone
@@ -140,7 +140,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
       >>macro_arg_escape_backslash<4><p:3>
   *normal_command@verbatim C3 l17:@macroone
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:{} \\ \\n}
    *normal_command@end C1 l17:@macroone
@@ -167,7 +167,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    {normal_text:now and \\n}
   *normal_command@verbatim C5 l23:@macroone
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:arg3\\n}
    {raw:\\n}

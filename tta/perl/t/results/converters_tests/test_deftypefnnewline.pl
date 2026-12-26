@@ -67,7 +67,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypefun}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
@@ -102,7 +102,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -132,7 +132,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -170,7 +170,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,4}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -204,7 +204,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{vr,1}
    |original_def_cmdname:{deftypecv}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -238,7 +238,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{vr,2}
    |original_def_cmdname:{deftypecv}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -276,7 +276,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,5}
    |original_def_cmdname:{deffn}
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -310,7 +310,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,6}
    |original_def_cmdname:{deftypefun}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
@@ -345,7 +345,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,7}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -375,7 +375,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,8}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -413,7 +413,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,9}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -447,7 +447,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{vr,3}
    |original_def_cmdname:{deftypecv}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -481,7 +481,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{vr,4}
    |original_def_cmdname:{deftypecv}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -519,7 +519,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,10}
    |original_def_cmdname:{deffn}
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

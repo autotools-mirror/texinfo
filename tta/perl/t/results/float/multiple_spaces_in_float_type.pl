@@ -17,10 +17,10 @@ $result_tree_text{'multiple_spaces_in_float_type'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{myfloat}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Type  of  \\f  Float}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:myfloat}
      {spaces_after_argument:\\n}

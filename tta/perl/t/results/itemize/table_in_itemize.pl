@@ -13,7 +13,7 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
   *preamble
   *normal_command@itemize C5 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet l1
      {spaces_after_argument:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
     {ignorable_spaces_after_command:\\n}
     *normal_command@table C4 l4
      *arguments_line C1
-      *block_line_arg C3
+      *line_arg C3
        {spaces_before_argument: }
        *normal_command@asis l4
        {spaces_after_argument:\\n}

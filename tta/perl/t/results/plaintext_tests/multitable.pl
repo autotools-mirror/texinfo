@@ -14,7 +14,7 @@ $result_tree_text{'multitable'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l1
       {normal_text:truc}
@@ -57,7 +57,7 @@ $result_tree_text{'multitable'} = '*document_root C1
   *normal_command@multitable C4 l6
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l6
       {normal_text:t}
@@ -245,7 +245,7 @@ $result_tree_text{'multitable'} = '*document_root C1
   *normal_command@multitable C3 l23
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l23
       {normal_text:AA}
@@ -300,7 +300,7 @@ $result_tree_text{'multitable'} = '*document_root C1
   *normal_command@multitable C3 l29
   |max_columns:{1}
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *bracketed_arg C1 l29
       {normal_text:A}
@@ -331,7 +331,7 @@ $result_tree_text{'multitable'} = '*document_root C1
   *normal_command@multitable C3 l35
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l35
       {normal_text:A}

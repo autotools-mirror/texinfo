@@ -54,7 +54,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@flushright C3 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C5
     {normal_text:before\\n}

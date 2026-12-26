@@ -13,7 +13,7 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
   *preamble C2
    *normal_command@copying C7 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *normal_command@heading C1 l3

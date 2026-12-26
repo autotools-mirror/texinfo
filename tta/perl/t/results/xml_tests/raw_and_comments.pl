@@ -13,7 +13,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
   *preamble C2
    *normal_command@tex C3 l1
     *arguments_line C1
-     *block_line_arg C2
+     *line_arg C2
       {spaces_before_argument:  }
       *normal_command@c C1
        *line_following_arg C3
@@ -38,7 +38,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
    {normal_text:Para\\n}
    *normal_command@xml C3 l6
     *arguments_line C1
-     *block_line_arg C2
+     *line_arg C2
       {spaces_before_argument: }
       *normal_command@c C1
        *line_following_arg C3

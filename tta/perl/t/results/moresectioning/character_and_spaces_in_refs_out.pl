@@ -37,7 +37,7 @@ NodeForward: [U1]
   {empty_line:\\n}
   *normal_command@menu C4 character_and_spaces_in_refs_text.texi:l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 character_and_spaces_in_refs_text.texi:l5
     {normal_text:* }
@@ -249,7 +249,7 @@ NodeBack: [U1]
   {empty_line:\\n}
   *normal_command@menu C5 character_and_spaces_in_refs_text.texi:l32
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 character_and_spaces_in_refs_text.texi:l33
     {normal_text:* }

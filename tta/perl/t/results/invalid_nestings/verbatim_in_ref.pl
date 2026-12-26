@@ -28,7 +28,7 @@ $result_tree_text{'verbatim_in_ref'} = '*document_root C2
      {spaces_before_argument: \\n}
   *normal_command@verbatim C3 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:verbat text\\n}
    *normal_command@end C1 l6

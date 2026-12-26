@@ -164,7 +164,7 @@ $result_tree_text{'documentlanguage_unknown'} = '*document_root C6
    |element_node:{chapter}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypemethod}
-    *block_line_arg C11
+    *line_arg C11
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

@@ -17,7 +17,7 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{label}
    *arguments_line C2
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      {normal_text:A }
      *normal_command@tieaccent C1 l1
@@ -34,7 +34,7 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
         *following_arg C1
          {normal_text:e}
        {normal_text:一 and text}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:label}
      {spaces_after_argument:\\n}

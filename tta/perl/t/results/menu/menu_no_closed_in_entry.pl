@@ -13,7 +13,7 @@ $result_tree_text{'menu_no_closed_in_entry'} = '*document_root C1
   *preamble
   *normal_command@menu C2 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C3
     {normal_text:* }

@@ -26,7 +26,7 @@ $result_tree_text{'commands_in_alt'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C2
     *normal_command@image C4 l4

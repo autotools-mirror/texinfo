@@ -71,7 +71,7 @@ $result_tree_text{'reassociation_of_def_index_entries'} = '*document_root C9
    |element_node:{no-node}
    |index_entry:I{fn,1}
    |original_def_cmdname:{defun}
-    *block_line_arg C9
+    *line_arg C9
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

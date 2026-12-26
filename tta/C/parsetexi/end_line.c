@@ -2039,14 +2039,14 @@ end_line (ELEMENT *current)
     {
       current = end_line_menu_entry (current);
     }
-  /* End of a line starting a block. */
-  else if (current->type == ET_block_line_arg)
-    {
-      current = end_line_starting_block (current);
-    }
+  /* End of a line or block command. */
   else if (current->type == ET_line_arg)
     {
-      current = end_line_misc_line (current);
+      enum command_id cmd = line_arg_cmd (current);
+      if (parsed_command_data(cmd).flags & CF_block)
+        current = end_line_starting_block (current);
+      else
+        current = end_line_misc_line (current);
     }
 
   /* 'line' or 'def' at top of "context stack" - this happens when
@@ -2081,8 +2081,7 @@ end_line (ELEMENT *current)
       else
         {
           while (current->e.c->parent
-                 && current->type != ET_line_arg
-                 && current->type != ET_block_line_arg)
+                 && current->type != ET_line_arg)
             {
               current = close_current (current, 0, 0);
             }

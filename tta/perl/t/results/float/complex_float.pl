@@ -42,7 +42,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
    {normal_text:After the listoffloats.\\n}
   *normal_command@menu C3 l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l9
     {normal_text:* }
@@ -67,10 +67,10 @@ $result_tree_text{'complex_float'} = '*document_root C5
   |global_command_number:{1}
   |target_identifier:{text-with-a-lot-of-features}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Text}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:text with a lot of features}
      {spaces_after_argument:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
    >ignored_conditional_block<1>
     >*normal_command@ifset C12 l16
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:texi2html}
        >{spaces_after_argument:\\n}
@@ -124,7 +124,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     {normal_text:A table.\\n}
    *normal_command@table C3 l33
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@emph l33
       {spaces_after_argument:\\n}
@@ -149,7 +149,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     {normal_text:An itemize.\\n}
    *normal_command@itemize C3 l39
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@minus l39
       {spaces_after_argument:\\n}
@@ -237,7 +237,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:An example.\\n}
      *normal_command@example C3 l53
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument: \\n}
       *preformatted C1
        {normal_text:example\\n}
@@ -258,7 +258,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:A table.\\n}
      *normal_command@table C3 l60
       *arguments_line C1
-       *block_line_arg C3
+       *line_arg C3
         {spaces_before_argument: }
         *normal_command@emph l60
         {spaces_after_argument:\\n}
@@ -284,7 +284,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *normal_command@multitable C3 l66
      |max_columns:{2}
       *arguments_line C1
-       *block_line_arg C5
+       *line_arg C5
         {spaces_before_argument: }
         *bracketed_arg C1 l66
          {normal_text:truc}
@@ -337,7 +337,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:An itemize.\\n}
      *normal_command@itemize C3 l74
       *arguments_line C1
-       *block_line_arg C3
+       *line_arg C3
         {spaces_before_argument: }
         *normal_command@minus l74
         {spaces_after_argument:\\n}
@@ -491,10 +491,10 @@ $result_tree_text{'complex_float'} = '*document_root C5
   |global_command_number:{2}
   |target_identifier:{float-with-a-lot-of-features-and-no-shortcaption}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Text}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:float with a lot of features and no shortcaption}
      {spaces_after_argument:\\n}
@@ -513,7 +513,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:An example 2.\\n}
      *normal_command@example C3 l100
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument: \\n}
       *preformatted C1
        {normal_text:example 2\\n}
@@ -528,7 +528,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:A table 2.\\n}
      *normal_command@table C3 l105
       *arguments_line C1
-       *block_line_arg C3
+       *line_arg C3
         {spaces_before_argument: }
         *normal_command@emph l105
         {spaces_after_argument:\\n}
@@ -554,7 +554,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *normal_command@multitable C3 l111
      |max_columns:{2}
       *arguments_line C1
-       *block_line_arg C5
+       *line_arg C5
         {spaces_before_argument: }
         *bracketed_arg C1 l111
          {normal_text:truc}
@@ -607,7 +607,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:An itemize 2.\\n}
      *normal_command@itemize C3 l119
       *arguments_line C1
-       *block_line_arg C3
+       *line_arg C3
         {spaces_before_argument: }
         *normal_command@minus l119
         {spaces_after_argument:\\n}

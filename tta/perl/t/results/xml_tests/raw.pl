@@ -13,7 +13,7 @@ $result_tree_text{'raw'} = '*document_root C1
   *preamble C2
    *normal_command@tex C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C1
      {normal_text:in <tex>\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'raw'} = '*document_root C1
    {normal_text:Para\\n}
    *normal_command@xml C3 l6
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C1
      {normal_text:<in />\\n}

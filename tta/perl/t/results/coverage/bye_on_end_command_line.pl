@@ -13,7 +13,7 @@ $result_tree_text{'bye_on_end_command_line'} = '*document_root C2
   *preamble
   *normal_command@cartouche C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:in cartouche.\\n}

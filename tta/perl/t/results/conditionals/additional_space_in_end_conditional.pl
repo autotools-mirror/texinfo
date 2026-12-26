@@ -16,7 +16,7 @@ $result_tree_text{'additional_space_in_end_conditional'} = '*document_root C1
    >ignored_conditional_block<1>
     >*normal_command@ifnothtml C3 l1
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
      >{raw:not html\\n}
      >*normal_command@end C1 l3

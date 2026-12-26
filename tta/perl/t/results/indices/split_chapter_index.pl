@@ -51,7 +51,7 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C3 split_chapter_index.texi:l12
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 split_chapter_index.texi:l13
     {normal_text:* }
@@ -160,7 +160,7 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C3 split_chapter_index.texi:l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 split_chapter_index.texi:l34
     {normal_text:* }
@@ -199,7 +199,7 @@ $result_tree_text{'split_chapter_index'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C3 split_chapter_index.texi:l40
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 split_chapter_index.texi:l41
     {normal_text:*  }

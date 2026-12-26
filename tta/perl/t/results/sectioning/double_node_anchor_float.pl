@@ -51,10 +51,10 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   |float_type:{Text}
   |global_command_number:{1}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Text}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:node1}
      {spaces_after_argument:\\n}
@@ -69,10 +69,10 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   |float_type:{Text}
   |global_command_number:{2}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Text}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:anchor1}
      {spaces_after_argument:\\n}
@@ -89,10 +89,10 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   |global_command_number:{3}
   |target_identifier:{float1}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Text}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:float1}
      {spaces_after_argument:\\n}

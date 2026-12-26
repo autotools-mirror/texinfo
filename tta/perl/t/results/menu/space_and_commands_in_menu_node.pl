@@ -30,7 +30,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@menu C11 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }

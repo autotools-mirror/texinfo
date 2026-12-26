@@ -1997,7 +1997,7 @@ sub is_content_empty($;$) {
 
 # if in this container, we are 'inline', within a running text
 my @inline_types = ('def_line', 'paragraph', 'preformatted',
-  'line_arg', 'block_line_arg', 'menu_entry_name', 'menu_entry_node');
+  'line_arg', 'menu_entry_name', 'menu_entry_node');
 
 my %inline_types;
 foreach my $type (@inline_types) {

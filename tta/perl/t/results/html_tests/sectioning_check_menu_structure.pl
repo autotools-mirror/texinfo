@@ -39,7 +39,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     {spaces_before_argument:\\n}
   *normal_command@menu C11 sectioning.texi:l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sectioning.texi:l6
     {normal_text:* }
@@ -163,7 +163,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    {normal_text:first node chapter text\\n}
   *normal_command@menu C6 sectioning.texi:l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sectioning.texi:l34
     {normal_text:* }
@@ -224,7 +224,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
   {empty_line:\\n}
   *normal_command@menu C6 sectioning.texi:l43
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sectioning.texi:l44
     {normal_text:* }
@@ -360,7 +360,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
   {empty_line:\\n}
   *normal_command@menu C3 sectioning.texi:l65
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sectioning.texi:l66
     {normal_text:*  }

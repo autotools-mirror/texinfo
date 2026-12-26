@@ -23,7 +23,7 @@ $result_tree_text{'ignored_text'} = '*document_root C2
     >ignored_conditional_block<1><p:1>
      >*normal_command@ifinfo C1 l1
       >*arguments_line C1
-       >*block_line_arg C1
+       >*line_arg C1
         >{spaces_before_argument:\\n}
   *paragraph C1
    {normal_text:in ifinfo\\n}

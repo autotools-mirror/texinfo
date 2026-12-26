@@ -13,7 +13,7 @@ $result_tree_text{'command_in_end_ignored_raw_two_char_before_command'} = '*docu
   *preamble C1
    *normal_command@html C2 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *elided_rawpreformatted C2
      {raw:In html\\n}

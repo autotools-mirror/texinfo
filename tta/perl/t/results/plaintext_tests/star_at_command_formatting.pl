@@ -101,7 +101,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l18
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C50
     {normal_text:Example\\n}
@@ -175,7 +175,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C5 l23
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C9
     {normal_text:Quotation\\n}

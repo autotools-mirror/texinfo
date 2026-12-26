@@ -13,7 +13,7 @@ $result_tree_text{'defblock_no_defline'} = '*document_root C1
   *preamble
   *normal_command@defblock C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_defline C1
     *paragraph C1

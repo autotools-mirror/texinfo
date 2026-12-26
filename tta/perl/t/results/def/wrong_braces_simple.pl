@@ -16,7 +16,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -50,7 +50,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -88,7 +88,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffn}
-    *block_line_arg C12
+    *line_arg C12
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -125,7 +125,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,4}
    |original_def_cmdname:{deffn}
-    *block_line_arg C12
+    *line_arg C12
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -164,7 +164,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,5}
    |original_def_cmdname:{deffn}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

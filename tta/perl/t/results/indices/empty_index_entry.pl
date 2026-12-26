@@ -34,7 +34,7 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
    *def_line C1 l5
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg l5

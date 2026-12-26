@@ -48,7 +48,7 @@ $result_tree_text{'center'} = '*document_root C1
     {spaces_before_argument: }
     *normal_command@quotation C1 l5
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
   *paragraph C1
    {normal_text:in quotation\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'center'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l21
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l21
      {spaces_after_argument:\\n}
@@ -118,7 +118,7 @@ $result_tree_text{'center'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l25
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l25
      {spaces_after_argument:\\n}
@@ -183,7 +183,7 @@ $result_tree_text{'center'} = '*document_root C1
   *normal_command@multitable C3 l39
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C5
+    *line_arg C5
      {spaces_before_argument: }
      *bracketed_arg C1 l39
       {normal_text:AAA}
@@ -231,7 +231,7 @@ $result_tree_text{'center'} = '*document_root C1
     {normal_text:before the table }
     *normal_command@table C1 l45
      *arguments_line C1
-      *block_line_arg C3
+      *line_arg C3
        {spaces_before_argument: }
        *normal_command@asis l45
        {spaces_after_argument:\\n}

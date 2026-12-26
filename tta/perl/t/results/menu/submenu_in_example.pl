@@ -22,7 +22,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@example C4 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C3
     {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
     {empty_line:\\n}
    *normal_command@menu C9 l7
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_comment C1
      *preformatted C2
@@ -38,7 +38,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
       {empty_line:\\n}
     *normal_command@menu C2 l10
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *normal_command@end C1 l11
      |text_arg:{menu}
@@ -51,7 +51,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
       {empty_line:\\n}
     *normal_command@menu C3 l13
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *menu_comment C1
       *preformatted C1
@@ -67,12 +67,12 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
       {empty_line:\\n}
     *normal_command@menu C3 l17
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *menu_comment C1
       *normal_command@quotation C3 l18
        *arguments_line C1
-        *block_line_arg C1
+        *line_arg C1
          {spaces_before_argument:\\n}
        *preformatted C1
         {normal_text:A quot---ation in submenu\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
       {empty_line:\\n}
      *normal_command@enumerate C3 l25
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *normal_command@item C1 l26
       |item_number:{1}

@@ -22,7 +22,7 @@ $result_tree_text{'menu_title_before_entries'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C1

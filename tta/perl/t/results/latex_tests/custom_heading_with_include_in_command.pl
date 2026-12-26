@@ -98,7 +98,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   >ignored_conditional_block<1><p:1>
    >*normal_command@ifclear C8 section_file.texi:l3
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:do-top}
       >{spaces_after_argument:\\n}
@@ -135,7 +135,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@menu C3 section_file.texi:l15
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_file.texi:l16
     {normal_text:* }
@@ -174,7 +174,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@menu C3 section_file.texi:l22
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_file.texi:l23
     {normal_text:* }
@@ -215,7 +215,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   >ignored_conditional_block<2><p:1>
    >*normal_command@ifset C8 section_file.texi:l29
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
       >{spaces_after_argument:\\n}
@@ -236,7 +236,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   >ignored_conditional_block<3><p:1>
    >*normal_command@ifclear C4 section_file.texi:l38
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:do-top}
       >{spaces_after_argument:\\n}
@@ -293,7 +293,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   >ignored_conditional_block<4><p:1>
    >*normal_command@ifset C3 section_file_no_node.texi:l8
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
       >{spaces_after_argument:\\n}
@@ -354,7 +354,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   >ignored_conditional_block<5><p:1>
    >*normal_command@ifset C3 section_file_no_node_include.texi:l8
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
       >{spaces_after_argument:\\n}
@@ -412,7 +412,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   >ignored_conditional_block<6><p:1>
    >*normal_command@ifset C3 section_file_no_node.texi:l8
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
       >{spaces_after_argument:\\n}
@@ -473,7 +473,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   >ignored_conditional_block<7><p:1>
    >*normal_command@ifset C3 section_file_no_node.texi:l8
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
       >{spaces_after_argument:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'empty_main_def_arguments'} = '*document_root C1
    *def_line C1 l1
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

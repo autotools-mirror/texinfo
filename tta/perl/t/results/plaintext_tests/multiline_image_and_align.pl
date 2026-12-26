@@ -53,7 +53,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@flushright C7 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C3
     {normal_text:AAA\\n}

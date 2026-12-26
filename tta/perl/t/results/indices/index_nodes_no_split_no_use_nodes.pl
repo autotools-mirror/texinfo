@@ -60,7 +60,7 @@ $result_tree_text{'index_nodes_no_split_no_use_nodes'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C3 index_nodes.texi:l14
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_nodes.texi:l15
     {normal_text:* }
@@ -139,7 +139,7 @@ $result_tree_text{'index_nodes_no_split_no_use_nodes'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C3 index_nodes.texi:l27
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_nodes.texi:l28
     {normal_text:* }
@@ -175,7 +175,7 @@ $result_tree_text{'index_nodes_no_split_no_use_nodes'} = '*document_root C7
     {spaces_after_argument:\\n}
   *normal_command@menu C4 index_nodes.texi:l32
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_nodes.texi:l33
     {normal_text:* }

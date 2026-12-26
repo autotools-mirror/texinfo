@@ -15,7 +15,7 @@ $result_tree_text{'block_commands'} = '*document_root C1
   *preamble
   *normal_command@group C3 l2
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:in group\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'block_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l6
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:warning}
      {spaces_after_argument:\\n}
@@ -47,10 +47,10 @@ $result_tree_text{'block_commands'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{b-float}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:a float}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:b float}
      {spaces_after_argument:\\n}

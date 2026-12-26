@@ -106,7 +106,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    >macro_expansion<end;3><p:1>
   *normal_command@verbatim C3 l38:@macrothree
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:@macrotwo\\n}
    *normal_command@end C1 l38:@macrothree
@@ -117,7 +117,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
      {spaces_after_argument:\\n}
   *normal_command@ignore C3 l38:@macrothree
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:@macrofour\\n}
    *normal_command@end C1 l38:@macrothree
@@ -144,7 +144,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    >ignored_conditional_block<1><p:19>
     >*normal_command@ifinfo C3 l38:@macrothree
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
      >{raw:@macrofour\\n}
      >*normal_command@end C1 l38:@macrothree
@@ -156,7 +156,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    >ignored_conditional_block<2><p:19>
     >*normal_command@iftex C3 l38:@macrothree
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
      >{raw:@macrotwo{aa,bb}\\n}
      >*normal_command@end C1 l38:@macrothree

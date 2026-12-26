@@ -15,7 +15,7 @@ $result_tree_text{'item_container'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l2
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:+}
      {spaces_after_argument:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'item_container'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l6
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet l6
      {spaces_after_argument:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'item_container'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l11
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@item C2 l12
    |item_number:{1}

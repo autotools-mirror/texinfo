@@ -1257,7 +1257,7 @@ handle_block_command (ELEMENT *current, const char **line_inout,
   block->e.c->source_info = current_source_info;
   add_to_element_contents (current, block);
 
-  bla_element = new_element (ET_block_line_arg);
+  bla_element = new_element (ET_line_arg);
   if (!(parsed_command_data(cmd).flags & CF_def))
     {
       ELEMENT *arguments = new_element (ET_arguments_line);

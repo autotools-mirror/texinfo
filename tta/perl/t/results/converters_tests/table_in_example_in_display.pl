@@ -18,19 +18,19 @@ $result_tree_text{'table_in_example_in_display'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@display C4 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:Disp\\n}
    *normal_command@example C4 l6
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C1
      {normal_text:Ex\\n}
     *normal_command@table C3 l8
      *arguments_line C1
-      *block_line_arg C3
+      *line_arg C3
        {spaces_before_argument: }
        *normal_command@asis l8
        {spaces_after_argument:\\n}

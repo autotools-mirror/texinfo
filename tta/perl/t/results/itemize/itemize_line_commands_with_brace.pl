@@ -13,7 +13,7 @@ $result_tree_text{'itemize_line_commands_with_brace'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet C1 l1
       *brace_container
@@ -32,7 +32,7 @@ $result_tree_text{'itemize_line_commands_with_brace'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@minus C1 l5
       *brace_container

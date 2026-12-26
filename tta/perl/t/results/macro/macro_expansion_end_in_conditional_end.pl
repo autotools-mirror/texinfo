@@ -42,7 +42,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_end'} = '*document_root C1
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l9:@beginendcond
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:flag}
        >{spaces_after_argument:\\n}

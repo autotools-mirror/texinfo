@@ -46,14 +46,14 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
    >expanded_conditional_command<start;1>
     >*normal_command@ifset C1 l15:@conditionals
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:somevar}
        >{spaces_after_argument:\\n}
    >expanded_conditional_command<start;2>
     >*normal_command@ifset C1 l15:@conditionals
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:anothervar}
        >{spaces_after_argument:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
    >ignored_conditional_block<1><p:37>
     >*normal_command@ifclear C3 l15:@conditionals
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:anothervar}
        >{spaces_after_argument:\\n}
@@ -108,14 +108,14 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
   >expanded_conditional_command<start;3>
    >*normal_command@ifset C1 l19:@conditionals
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:somevar}
       >{spaces_after_argument:\\n}
   >ignored_conditional_block<2>
    >*normal_command@ifset C3 l19:@conditionals
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:anothervar}
       >{spaces_after_argument:\\n}
@@ -129,7 +129,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
   >expanded_conditional_command<start;4>
    >*normal_command@ifclear C1 l19:@conditionals
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:anothervar}
       >{spaces_after_argument:\\n}
@@ -170,7 +170,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
   >ignored_conditional_block<3>
    >*normal_command@ifset C8 l23:@conditionals
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:somevar}
       >{spaces_after_argument:\\n}
@@ -206,7 +206,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
   >ignored_conditional_block<4>
    >*normal_command@ifset C8 l27:@conditionals
     >*arguments_line C1
-     >*block_line_arg C3
+     >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:somevar}
       >{spaces_after_argument:\\n}

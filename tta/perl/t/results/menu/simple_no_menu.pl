@@ -18,7 +18,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@menu C9 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_comment C1
     *preformatted C1

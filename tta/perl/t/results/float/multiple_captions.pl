@@ -52,10 +52,10 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
   |global_command_number:{1}
   |target_identifier:{b}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:a}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:b}
      {spaces_after_argument:\\n}
@@ -82,10 +82,10 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
   |global_command_number:{2}
   |target_identifier:{d}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:c}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:d}
      {spaces_after_argument:\\n}

@@ -13,14 +13,14 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
   *preamble C2
    *normal_command@documentinfo C4 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@title C1 l2
     >SOURCEMARKS
     >ignored_conditional_block<1>
      >*normal_command@ifepub C3 l3
       >*arguments_line C1
-       >*block_line_arg C1
+       >*line_arg C1
         >{spaces_before_argument:\\n}
       >{raw:@subtitle A book\\n}
       >*normal_command@end C1 l5
@@ -32,7 +32,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
     >expanded_conditional_command<start;1>
      >*normal_command@ifnotepub C1 l6
       >*arguments_line C1
-       >*block_line_arg C1
+       >*line_arg C1
         >{spaces_before_argument:\\n}
      *line_arg C3
       {spaces_before_argument: }
@@ -102,7 +102,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
   >ignored_conditional_block<2><p:1>
    >*normal_command@ifepub C5 l19
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
     >{raw:@html\\n}
     >{raw:<section role="doc-part" aria-labelledby="p1">\\n}
@@ -121,7 +121,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
   >ignored_conditional_block<3><p:1>
    >*normal_command@ifepub C5 l27
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
     >{raw:@html\\n}
     >{raw:</section>\\n}

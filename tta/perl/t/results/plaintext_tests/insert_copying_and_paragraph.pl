@@ -13,7 +13,7 @@ $result_tree_text{'insert_copying_and_paragraph'} = '*document_root C1
   *preamble C2
    *normal_command@copying C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:In copying.\\n}

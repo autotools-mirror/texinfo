@@ -13,14 +13,14 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
   *preamble C2
    *normal_command@documentinfo C5 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@title C1 l2
     >SOURCEMARKS
     >ignored_conditional_block<1>
      >*normal_command@ifepub C15 l3
       >*arguments_line C1
-       >*block_line_arg C1
+       >*line_arg C1
         >{spaces_before_argument:\\n}
       >{raw:@html\\n}
       >{raw:   <dc:creator\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
     >expanded_conditional_command<start;1>
      >*normal_command@ifnotepub C1 l18
       >*arguments_line C1
-       >*block_line_arg C1
+       >*line_arg C1
         >{spaces_before_argument:\\n}
      *line_arg C3
       {spaces_before_argument: }
@@ -60,7 +60,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
        >{normal_text:ifnotepub}
        >{spaces_after_argument:\\n}
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *rawpreformatted C1
       {normal_text:<meta name="creator" content="Some Body" />\\n}
@@ -72,7 +72,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
        {spaces_after_argument:\\n}
     *normal_command@docbook C3 l23
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *rawpreformatted C25
       {normal_text:<authorgroup>\\n}

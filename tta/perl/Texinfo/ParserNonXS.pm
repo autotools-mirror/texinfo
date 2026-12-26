@@ -2272,6 +2272,19 @@ sub _close_ignored_block_conditional($$) {
   _register_source_mark($self, $parent, $source_mark);
 }
 
+sub _line_arg_cmdname($) {
+  my $current = shift;
+
+  my $cmdname;
+  if (exists($current->{'parent'}->{'cmdname'})) {
+    return $current->{'parent'}->{'cmdname'};
+  } elsif (exists($current->{'parent'}->{'parent'})
+          and exists($current->{'parent'}->{'parent'}->{'cmdname'})) {
+    return $current->{'parent'}->{'parent'}->{'cmdname'};
+  }
+  return '';
+}
+
 # close the current command, with error messages and give the parent.
 # If the last argument is given it is the command being closed if
 # hadn't there be an error, currently only block command, used for a
@@ -2338,9 +2351,12 @@ sub _close_current($$$;$$) {
       push @{$current->{'contents'}}, $close_brace;
       $current = $current->{'parent'};
     } elsif ($current->{'type'} eq 'line_arg') {
-      $current = _end_line_misc_line($self, $current, $source_info);
-    } elsif ($current->{'type'} eq 'block_line_arg') {
-      $current = _end_line_starting_block($self, $current, $source_info);
+      my $cmdname = _line_arg_cmdname($current);
+      if (exists($block_commands{$cmdname})) {
+        $current = _end_line_starting_block($self, $current, $source_info);
+      } else {
+        $current = _end_line_misc_line($self, $current, $source_info);
+      }
     } else {
       $current = _close_container($self, $current, $source_info);
     }
@@ -3854,7 +3870,8 @@ sub _end_line_misc_line($$$) {
   my $document = $self->{'document'};
 
   my $command_element;
-  my $line_arg;
+  # $line_arg is $current only if there is only one argument
+  my $line_arg = $current;
   if ($current->{'parent'}->{'type'} eq 'arguments_line') {
     $command_element = $current->{'parent'}->{'parent'};
     my $arguments_line = $command_element->{'contents'}->[0];
@@ -4964,13 +4981,15 @@ sub _end_line($$$) {
            or $current->{'type'} eq 'menu_entry_node') {
     $current = _end_line_menu_entry($self, $current, $source_info);
   # block command lines
-  } elsif ($current->{'type'} eq 'block_line_arg') {
-    $current = _end_line_starting_block($self, $current, $source_info);
-
-  # misc command line arguments
-  # Never go here if lineraw/noarg/...
   } elsif ($current->{'type'} eq 'line_arg') {
-    $current = _end_line_misc_line($self, $current, $source_info);
+    my $cmdname = _line_arg_cmdname($current);
+    if (exists($block_commands{$cmdname})) {
+      $current = _end_line_starting_block($self, $current, $source_info);
+    } else {
+      # misc command line arguments
+      # Never go here if lineraw/noarg/...
+      $current = _end_line_misc_line($self, $current, $source_info);
+    }
   }
 
   # this happens if there is a nesting of @-commands on a line, for
@@ -5003,8 +5022,7 @@ sub _end_line($$$) {
       }
     } else {
       while (exists($current->{'parent'})
-             and !($current->{'type'} eq 'block_line_arg'
-                   or $current->{'type'} eq 'line_arg')) {
+             and !($current->{'type'} eq 'line_arg')) {
         $current = _close_current($self, $current, $source_info);
       }
     }
@@ -5149,7 +5167,7 @@ sub _parent_of_command_as_argument($) {
   my $current = shift;
 
   return (defined($current)
-      and $current->{'type'} eq 'block_line_arg'
+      and $current->{'type'} eq 'line_arg'
       and exists($current->{'parent'})
       and exists($current->{'parent'}->{'parent'})
       and exists($current->{'parent'}->{'parent'}->{'cmdname'})
@@ -5282,7 +5300,7 @@ sub _check_valid_nesting($$$$) {
           # we make sure that we are on a block @-command line and
           # not in contents
           and (!defined($block_commands{$parent_command->{'cmdname'}})
-               or $current->{'type'} eq 'block_line_arg')
+               or $current->{'type'} eq 'line_arg')
           # we make sure that we are on an @item/@itemx line and
           # not in an @enumerate, @multitable or @itemize @item.
           and (($parent_command->{'cmdname'} ne 'itemx'
@@ -6490,11 +6508,11 @@ sub _handle_block_command($$$$$) {
       = Texinfo::TreeElement::new({'type' => 'arguments_line',
                                    'parent' => $block_line_e});
     $block_line_e->{'contents'} = [$arguments];
-    $bla_element = Texinfo::TreeElement::new({'type' => 'block_line_arg',
+    $bla_element = Texinfo::TreeElement::new({'type' => 'line_arg',
                                                'parent' => $arguments});
     $arguments->{'contents'} = [$bla_element];
   } else {
-    $bla_element = Texinfo::TreeElement::new({'type' => 'block_line_arg',
+    $bla_element = Texinfo::TreeElement::new({'type' => 'line_arg',
                                               'parent' => $block_line_e});
 
     $block_line_e->{'contents'} = [$bla_element];
@@ -6965,7 +6983,6 @@ sub _handle_comma($$$$) {
   #my $type = $current->{'type'};
   #die ("type: $type\n") if ($type ne 'brace_container'
   #                          and $type ne 'brace_arg'
-  #                          and $type ne 'block_line_arg'
   #                          and $type ne 'line_arg');
   my $command_element;
   my $argument = $current->{'parent'};
@@ -7988,8 +8005,8 @@ sub _parse_texi($$) {
       print STDERR "NEXT_LINE NO MORE\n" if ($self->{'conf'}->{'DEBUG'});
       last;
     }
-    #print STDERR "@{$self->{'nesting_context'}->{'basic_inline_stack_on_line'}}|$line"
-    #if ($self->{'nesting_context'} and $self->{'nesting_context'}->{'basic_inline_stack_on_line'});
+    #print STDERR "NCTX @{$self->{'nesting_context'}->{'basic_inline_stack_on_line'}}|$line"
+    #  if ($self->{'nesting_context'} and $self->{'nesting_context'}->{'basic_inline_stack_on_line'});
 
     if ($self->{'conf'}->{'DEBUG'}) {
       my $additional_debug = '';

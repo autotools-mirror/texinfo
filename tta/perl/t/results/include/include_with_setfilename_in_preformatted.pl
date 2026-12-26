@@ -13,7 +13,7 @@ $result_tree_text{'include_with_setfilename_in_preformatted'} = '*document_root 
   *preamble
   *normal_command@example C4 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted
    >SOURCEMARKS

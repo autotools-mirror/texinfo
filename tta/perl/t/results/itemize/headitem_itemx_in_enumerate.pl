@@ -13,7 +13,7 @@ $result_tree_text{'headitem_itemx_in_enumerate'} = '*document_root C1
   *preamble
   *normal_command@enumerate C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@item C5 l2
    |item_number:{1}

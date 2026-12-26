@@ -13,7 +13,7 @@ $result_tree_text{'section_in_flushright'} = '*document_root C2
   *preamble
   *normal_command@flushright C4 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {empty_line:\\n}
    *paragraph C1

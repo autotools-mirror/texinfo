@@ -23,7 +23,7 @@ $result_tree_text{'empty_ifset_in_ifset_set'} = '*document_root C1
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l4
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:notset}
        >{spaces_after_argument:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'empty_ifset_in_ifset_set'} = '*document_root C1
      >{normal_text:ifset}
      >{spaces_after_argument:\\n}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {raw:@ifset\\n}
    *normal_command@end C1 l7

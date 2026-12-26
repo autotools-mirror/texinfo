@@ -13,7 +13,7 @@ $result_tree_text{'itemx_in_itemize_enumerate_in_table'} = '*document_root C1
   *preamble
   *normal_command@table C3 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@strong l1
      {spaces_after_argument:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'itemx_in_itemize_enumerate_in_table'} = '*document_root C1
       {normal_text:In item, nested itemize\\n}
      *normal_command@itemize C3 l5
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *before_item C1
        *normal_command@itemx C1 l6
@@ -47,7 +47,7 @@ $result_tree_text{'itemx_in_itemize_enumerate_in_table'} = '*document_root C1
      {empty_line:\\n}
      *normal_command@enumerate C3 l9
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *before_item C1
        *normal_command@itemx C1 l10

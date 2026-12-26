@@ -112,10 +112,10 @@ NodeBack: [U1]
   |global_command_number:{1}
   |target_identifier:{Pr_00e8s}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:Figure}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:Près}
      {spaces_after_argument:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
    >expanded_conditional_command<start;1>
     >*normal_command@ifnottex C1 l1
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
  *normal_command@node C1 l2 {Getting Started}
  |node_number:{1}

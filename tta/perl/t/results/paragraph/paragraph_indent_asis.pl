@@ -26,7 +26,7 @@ $result_tree_text{'paragraph_indent_asis'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {spaces_before_paragraph:  }
    *paragraph C1

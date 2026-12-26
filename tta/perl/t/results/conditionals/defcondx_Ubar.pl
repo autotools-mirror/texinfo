@@ -45,7 +45,7 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
    *def_line C1 defxcond.texi:l10
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -57,7 +57,7 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
     >ignored_conditional_block<1><p:1>
      >*normal_command@ifset C3 defxcond.texi:l12
       >*arguments_line C1
-       >*block_line_arg C3
+       >*line_arg C3
         >{spaces_before_argument: }
         >{normal_text:bar}
         >{spaces_after_argument:\\n}

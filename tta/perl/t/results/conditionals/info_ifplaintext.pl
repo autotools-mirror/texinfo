@@ -15,7 +15,7 @@ $result_tree_text{'info_ifplaintext'} = '*document_root C1
   >ignored_conditional_block<1>
    >*normal_command@ifplaintext C3 l2
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
     >{raw:this text will only appear in plain text.\\n}
     >*normal_command@end C1 l4

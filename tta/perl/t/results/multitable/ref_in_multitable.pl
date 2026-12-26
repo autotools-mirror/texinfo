@@ -27,7 +27,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
   *normal_command@multitable C3 l6
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l6
      |misc_args:A{.35|.65}

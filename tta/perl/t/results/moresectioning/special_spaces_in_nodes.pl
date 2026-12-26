@@ -51,7 +51,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
   {empty_line:\\n}
   *normal_command@menu C10 special_spaces_in_nodes.texi:l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 special_spaces_in_nodes.texi:l10
     {normal_text:* }

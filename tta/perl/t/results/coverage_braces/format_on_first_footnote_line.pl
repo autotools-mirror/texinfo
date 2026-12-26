@@ -18,7 +18,7 @@ $result_tree_text{'format_on_first_footnote_line'} = '*document_root C1
     *brace_command_context C1
      *normal_command@quotation C3 l1
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *paragraph C1
        {normal_text:in quotation on the first footnote line\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'format_on_first_footnote_line'} = '*document_root C1
     *brace_command_context C2
      *normal_command@example C3 l6
       *arguments_line C1
-       *block_line_arg C1
+       *line_arg C1
         {spaces_before_argument:\\n}
       *preformatted C1
        {normal_text:in example\\n}

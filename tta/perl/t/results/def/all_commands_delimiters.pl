@@ -16,7 +16,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C38
+    *line_arg C38
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -111,7 +111,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{defvr}
    |index_entry:I{vr,1}
    |original_def_cmdname:{defvr}
-    *block_line_arg C36
+    *line_arg C36
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -198,7 +198,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C18
+    *line_arg C18
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l9
@@ -247,7 +247,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C48
+    *line_arg C48
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l12
@@ -362,7 +362,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,4}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l16
@@ -392,7 +392,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,5}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C31
+    *line_arg C31
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -472,7 +472,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypevr}
    |index_entry:I{vr,2}
    |original_def_cmdname:{deftypevr}
-    *block_line_arg C34
+    *line_arg C34
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l23
@@ -555,7 +555,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftp}
    |index_entry:I{tp,1}
    |original_def_cmdname:{deftp}
-    *block_line_arg C36
+    *line_arg C36
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l27
@@ -642,7 +642,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{defcv}
    |index_entry:I{vr,3}
    |original_def_cmdname:{defcv}
-    *block_line_arg C34
+    *line_arg C34
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l31
@@ -725,7 +725,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypecv}
    |index_entry:I{vr,4}
    |original_def_cmdname:{deftypecv}
-    *block_line_arg C36
+    *line_arg C36
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l35
@@ -814,7 +814,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{defop}
    |index_entry:I{fn,6}
    |original_def_cmdname:{defop}
-    *block_line_arg C34
+    *line_arg C34
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -897,7 +897,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,7}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C36
+    *line_arg C36
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -986,7 +986,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,8}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1026,7 +1026,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,9}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1066,7 +1066,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,10}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1106,7 +1106,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,11}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1146,7 +1146,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,12}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1186,7 +1186,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,13}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1226,7 +1226,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,14}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1266,7 +1266,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,15}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1306,7 +1306,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,16}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1346,7 +1346,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,17}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1386,7 +1386,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,18}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1426,7 +1426,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,19}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1466,7 +1466,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,20}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1506,7 +1506,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,21}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C2
@@ -1545,7 +1545,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{defun}
    |index_entry:I{fn,22}
    |original_def_cmdname:{defun}
-    *block_line_arg C11
+    *line_arg C11
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}
@@ -1580,7 +1580,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,23}
    |original_def_cmdname:{deffn}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1618,7 +1618,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,24}
    |original_def_cmdname:{deffn}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1656,7 +1656,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{defvr}
    |index_entry:I{vr,5}
    |original_def_cmdname:{defvr}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1694,7 +1694,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{defvr}
    |index_entry:I{vr,6}
    |original_def_cmdname:{defvr}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1732,7 +1732,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,25}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1776,7 +1776,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,26}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1820,7 +1820,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypevr}
    |index_entry:I{vr,7}
    |original_def_cmdname:{deftypevr}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1864,7 +1864,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypevr}
    |index_entry:I{vr,8}
    |original_def_cmdname:{deftypevr}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1908,7 +1908,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftp}
    |index_entry:I{tp,2}
    |original_def_cmdname:{deftp}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1946,7 +1946,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftp}
    |index_entry:I{tp,3}
    |original_def_cmdname:{deftp}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -1984,7 +1984,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{defcv}
    |index_entry:I{vr,9}
    |original_def_cmdname:{defcv}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -2028,7 +2028,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftp}
    |index_entry:I{tp,4}
    |original_def_cmdname:{deftp}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -2072,7 +2072,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypecv}
    |index_entry:I{vr,10}
    |original_def_cmdname:{deftypecv}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -2122,7 +2122,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypecv}
    |index_entry:I{vr,11}
    |original_def_cmdname:{deftypecv}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -2172,7 +2172,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{defop}
    |index_entry:I{fn,27}
    |original_def_cmdname:{defop}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -2216,7 +2216,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{defop}
    |index_entry:I{fn,28}
    |original_def_cmdname:{defop}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -2260,7 +2260,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,29}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -2310,7 +2310,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,30}
    |original_def_cmdname:{deftypeop}
-    *block_line_arg C13
+    *line_arg C13
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -2360,7 +2360,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,31}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C15
+    *line_arg C15
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l146
@@ -2410,7 +2410,7 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,32}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C15
+    *line_arg C15
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l149

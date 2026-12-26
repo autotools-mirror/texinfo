@@ -79,7 +79,7 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C5 l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l9
     {normal_text:* }

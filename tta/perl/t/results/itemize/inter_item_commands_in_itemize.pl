@@ -48,7 +48,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C4 l7
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@minus l7
      {spaces_after_argument:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C5 l13
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet l13
      {spaces_after_argument:\\n}
@@ -119,7 +119,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@itemize C4 l20
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *before_item C2
     *normal_command@c C1

@@ -13,7 +13,7 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
   *preamble
   *normal_command@table C4 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ l1
      {spaces_after_argument:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C4 l6
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ C1 l6
       *brace_container
@@ -74,7 +74,7 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l11
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ l11
      *normal_command@comment C1
@@ -96,7 +96,7 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l15
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@~ l15
      {spaces_after_argument: \\n}
@@ -116,7 +116,7 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l19
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@ringaccent l19
      {spaces_after_argument:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l23
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@ringaccent C1 l23
       *brace_container
@@ -157,7 +157,7 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l27
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@ringaccent C1 l27
       *brace_container C1

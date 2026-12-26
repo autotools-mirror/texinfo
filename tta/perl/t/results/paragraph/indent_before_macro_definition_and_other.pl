@@ -36,7 +36,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
   >ignored_conditional_block<1>
    >*normal_command@ifnothtml C3 l9
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
     >{raw:not html\\n}
     >*normal_command@end C1 l11
@@ -46,7 +46,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
       >{normal_text:ifnothtml}
       >{spaces_after_argument:\\n}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *rawpreformatted C1
     {normal_text:<code>in c</code>\\n}

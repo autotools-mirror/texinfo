@@ -13,7 +13,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
   *preamble C2
    *normal_command@copying C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C2
      *normal_command@ref C1 l2
@@ -53,7 +53,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@menu C3 l10
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l11
     {normal_text:* }

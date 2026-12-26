@@ -30,7 +30,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C9 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -117,7 +117,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C3 l19
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l20
     {normal_text:* }
@@ -174,7 +174,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C4 l29
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l30
     {normal_text:* }

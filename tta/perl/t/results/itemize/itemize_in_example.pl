@@ -13,11 +13,11 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C11 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@itemize C3 l2
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@bullet l2
       {spaces_after_argument:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
     {empty_line:\\n}
    *normal_command@itemize C3 l8
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@asis l8
       {spaces_after_argument:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
     {empty_line:\\n}
    *normal_command@itemize C3 l12
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:+}
       {spaces_after_argument:\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
     {empty_line:\\n}
    *normal_command@itemize C3 l16
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       {normal_text:m--n}
       {spaces_after_argument:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
     {empty_line:\\n}
    *normal_command@itemize C3 l20
     *arguments_line C1
-     *block_line_arg C4
+     *line_arg C4
       {spaces_before_argument: }
       *normal_command@bullet C1 l20
        *brace_container

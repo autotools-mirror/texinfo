@@ -13,7 +13,7 @@ $result_tree_text{'exdent_and_commands'} = '*document_root C1
   *preamble
   *normal_command@quotation C7 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:quotation1\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'exdent_and_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C7 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:example\\n}

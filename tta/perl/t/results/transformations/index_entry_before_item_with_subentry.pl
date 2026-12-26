@@ -48,7 +48,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@itemize C4 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@item C3 l8
    |item_number:{1}

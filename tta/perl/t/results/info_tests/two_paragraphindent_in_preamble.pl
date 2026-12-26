@@ -13,7 +13,7 @@ $result_tree_text{'two_paragraphindent_in_preamble'} = '*document_root C5
   *preamble C6
    *normal_command@copying C5 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:In copying.\\n}

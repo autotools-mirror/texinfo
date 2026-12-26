@@ -13,7 +13,7 @@ $result_tree_text{'table_command_comment'} = '*document_root C1
   *preamble
   *normal_command@table C3 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l1
      *normal_command@c C1

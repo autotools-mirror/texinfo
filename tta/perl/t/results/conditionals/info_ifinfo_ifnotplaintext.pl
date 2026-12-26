@@ -16,12 +16,12 @@ $result_tree_text{'info_ifinfo_ifnotplaintext'} = '*document_root C1
    >expanded_conditional_command<start;1>
     >*normal_command@ifinfo C1 l1
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
    >expanded_conditional_command<start;2>
     >*normal_command@ifnotplaintext C1 l2
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
   *paragraph C1
    {normal_text:This will be in Info, but not plain text.\\n}

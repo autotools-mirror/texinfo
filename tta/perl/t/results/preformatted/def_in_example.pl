@@ -13,14 +13,14 @@ $result_tree_text{'def_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@defun C3 l2
     *def_line C1 l2
     |def_command:{defun}
     |index_entry:I{fn,1}
     |original_def_cmdname:{defun}
-     *block_line_arg C7
+     *line_arg C7
       (a){spaces_before_argument: }
       *def_category C1
       |added_for_definition:{1}

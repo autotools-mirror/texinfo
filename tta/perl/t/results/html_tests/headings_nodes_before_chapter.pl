@@ -69,7 +69,7 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@menu C4 l12
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l13
     {normal_text:* }

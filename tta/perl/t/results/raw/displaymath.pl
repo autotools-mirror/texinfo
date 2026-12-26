@@ -13,7 +13,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
   *preamble
   *normal_command@displaymath C7 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {normal_text:\\int_D (}
    *balanced_braces C1 l2
@@ -33,7 +33,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    {normal_text:before\\n}
   *normal_command@displaymath C7 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    {normal_text:\\int_D (}
    *balanced_braces C1 l7

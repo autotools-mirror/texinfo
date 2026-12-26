@@ -114,7 +114,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    |element_node:{sec}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypefn}
-    *block_line_arg C15
+    *line_arg C15
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

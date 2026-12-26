@@ -49,7 +49,7 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
    |index_entry:I{vr,1}
    |index_ignore_chars:{-}
    |original_def_cmdname:{defcv}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -81,7 +81,7 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
    |index_entry:I{vr,2}
    |index_ignore_chars:{-}
    |original_def_cmdname:{defcv}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1

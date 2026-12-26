@@ -17,14 +17,14 @@ $result_tree_text{'float_with_at_commands'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{premi_00e8re-entr_00e9e}
    *arguments_line C2
-    *block_line_arg C4
+    *line_arg C4
      {spaces_before_argument: }
      {normal_text:entr}
      *normal_command@\' C1 l1
       *following_arg C1
        {normal_text:e}
      {normal_text:e}
-    *block_line_arg C7
+    *line_arg C7
      {spaces_before_argument: }
      {normal_text:premi}
      *normal_command@` C1 l1

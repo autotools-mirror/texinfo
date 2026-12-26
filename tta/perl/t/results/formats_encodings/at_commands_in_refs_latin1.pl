@@ -45,7 +45,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
   {empty_line:\\n}
   *normal_command@menu C28 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l8
     {normal_text:* }
@@ -1445,7 +1445,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    >expanded_conditional_command<start;1>
     >*normal_command@ifnottex C1 l82
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
     {spaces_before_argument: }
     *normal_command@abbr C2 l81
@@ -1547,7 +1547,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    >expanded_conditional_command<start;2>
     >*normal_command@ifnottex C1 l90
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
     {spaces_before_argument: }
     *normal_command@image C1 l89
@@ -1611,7 +1611,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    >expanded_conditional_command<start;3>
     >*normal_command@ifnottex C1 l95
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
     {spaces_before_argument: }
     *normal_command@verb C1 l94
@@ -2334,7 +2334,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
   >expanded_conditional_command<start;4><p:1>
    >*normal_command@ifnottex C1 l150
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *paragraph C2
    *normal_command@ref C1 l151
@@ -2390,7 +2390,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
   >expanded_conditional_command<start;5><p:1>
    >*normal_command@ifnottex C1 l156
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *paragraph C2
    *normal_command@ref C1 l157

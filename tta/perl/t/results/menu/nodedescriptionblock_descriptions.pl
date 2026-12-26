@@ -30,7 +30,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C8 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -139,7 +139,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l18
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:Block along line node description for toto\\n}
@@ -170,7 +170,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l25
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:description of titi in block\\n}
@@ -201,7 +201,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C7 l32
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:Long description of other\\n}
@@ -211,7 +211,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
    {empty_line:\\n}
    *normal_command@quotation C3 l37
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *paragraph C1
      {normal_text:a quotation in description\\n}
@@ -248,7 +248,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l45
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:Block description before, not as long as the node\\n}
@@ -285,7 +285,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l54
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:block desc 1\\n}
@@ -298,7 +298,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l58
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:block desc 2\\n}

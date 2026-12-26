@@ -62,7 +62,7 @@
 void
 new_block_command (ELEMENT *element)
 {
-  ELEMENT *block_line_arg = new_element (ET_block_line_arg);
+  ELEMENT *block_line_arg = new_element (ET_line_arg);
   ELEMENT *arguments_line = new_element (ET_arguments_line);
   ELEMENT *arg_spaces_before = new_text_element (ET_spaces_before_argument);
   ELEMENT *end = new_command_element (CM_end);

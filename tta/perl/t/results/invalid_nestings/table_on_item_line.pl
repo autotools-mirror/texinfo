@@ -13,7 +13,7 @@ $result_tree_text{'table_on_item_line'} = '*document_root C1
   *preamble
   *normal_command@table C4 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l1
      {spaces_after_argument:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'table_on_item_line'} = '*document_root C1
        {normal_text:item }
        *normal_command@table C1 l2
         *arguments_line C1
-         *block_line_arg C3
+         *line_arg C3
           {spaces_before_argument: }
           *normal_command@asis l2
           {spaces_after_argument:\\n}

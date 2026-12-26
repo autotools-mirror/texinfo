@@ -13,7 +13,7 @@ $result_tree_text{'empty_quotation_with_arg_followed_by_quotation'} = '*document
   *preamble
   *normal_command@quotation C2 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:something}
      {spaces_after_argument:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'empty_quotation_with_arg_followed_by_quotation'} = '*document
   {empty_line:\\n}
   *normal_command@quotation C3 l4
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:In quotation\\n}

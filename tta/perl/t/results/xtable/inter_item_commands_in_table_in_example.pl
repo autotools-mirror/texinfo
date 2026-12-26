@@ -13,11 +13,11 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@table C4 l2
     *arguments_line C1
-     *block_line_arg C3
+     *line_arg C3
       {spaces_before_argument: }
       *normal_command@var l2
       {spaces_after_argument:\\n}

@@ -13,12 +13,12 @@ $result_tree_text{'format_in_titlepage'} = '*document_root C3
   *preamble C2
    *normal_command@titlepage C5 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *normal_command@format C3 l3
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *preformatted C1
       {normal_text:Published\\n}

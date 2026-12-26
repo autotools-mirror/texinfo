@@ -15,7 +15,7 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
   *preamble C3
    *normal_command@tex C3 l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *elided_rawpreformatted C7
      {raw:@anchor{a\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
    {empty_line:\\n}
    *normal_command@html C3 l12
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C5
      *normal_command@anchor C1 l13

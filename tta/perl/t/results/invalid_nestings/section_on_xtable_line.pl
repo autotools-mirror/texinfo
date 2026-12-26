@@ -13,7 +13,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
   *preamble
   *normal_command@vtable C1 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
  *normal_command@section C3 l1 {first}
  |section_heading_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C1 l3
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@TeX l3
      {spaces_after_argument: }
@@ -45,7 +45,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@table C1 l5
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l5
      {spaces_after_argument: }
@@ -62,7 +62,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@ftable C1 l7
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@ringaccent C1 l7
       {spaces_after_cmd_before_arg: }

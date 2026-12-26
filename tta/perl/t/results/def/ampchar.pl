@@ -16,7 +16,7 @@ $result_tree_text{'ampchar'} = '*document_root C1
    |def_command:{defop}
    |index_entry:I{fn,1}
    |original_def_cmdname:{defop}
-    *block_line_arg C11
+    *line_arg C11
      {spaces_before_argument: }
      *def_category C1
       *bracketed_arg C1 l1

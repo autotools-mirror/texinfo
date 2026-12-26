@@ -36,7 +36,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l8
      >*arguments_line C1
-      >*block_line_arg C3
+      >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
        >{spaces_after_argument:\\n}

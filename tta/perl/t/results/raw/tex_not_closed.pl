@@ -13,7 +13,7 @@ $result_tree_text{'tex_not_closed'} = '*document_root C1
   *preamble C1
    *normal_command@tex C2 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C2
      {empty_line:\\n}

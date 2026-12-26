@@ -13,7 +13,7 @@ $result_tree_text{'titlepage_no_title'} = '*document_root C5
   *preamble C2
    *normal_command@titlepage C6 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@titlefont C1 l2
     |global_command_number:{1}

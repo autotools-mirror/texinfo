@@ -32,7 +32,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      {spaces_after_argument:\\n}
    *normal_command@direntry C3 direntry_dircategory.texi:l6
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C6 direntry_dircategory.texi:l7
      {normal_text:* }
@@ -66,7 +66,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      {spaces_after_argument:\\n}
    *normal_command@direntry C4 direntry_dircategory.texi:l11
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 direntry_dircategory.texi:l12
      {normal_text:* }
@@ -118,7 +118,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
     {spaces_after_argument:\\n}
   *normal_command@direntry C3 direntry_dircategory.texi:l24
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C6 direntry_dircategory.texi:l25
     {normal_text:* }
@@ -143,7 +143,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C3 direntry_dircategory.texi:l28
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 direntry_dircategory.texi:l29
     {normal_text:* }

@@ -438,6 +438,18 @@ close_ignored_block_conditional (ELEMENT *current)
   register_source_mark (current, source_mark);
 }
 
+enum command_id
+line_arg_cmd (const ELEMENT *current)
+{
+  if (current->e.c->parent->e.c->cmd)
+    return current->e.c->parent->e.c->cmd;
+  else if (current->e.c->parent->e.c->parent
+           && current->e.c->parent->e.c->parent->e.c->cmd)
+    return current->e.c->parent->e.c->parent->e.c->cmd;
+
+  return CM_NONE;
+}
+
 ELEMENT *
 close_current (ELEMENT *current,
                enum command_id closed_block_cmd,
@@ -512,11 +524,14 @@ close_current (ELEMENT *current,
           current = current->e.c->parent;
           break;
         case ET_line_arg:
-          current = end_line_misc_line (current);
-          break;
-        case ET_block_line_arg:
-          current = end_line_starting_block (current);
-          break;
+          {
+            enum command_id cmd = line_arg_cmd (current);
+            if (parsed_command_data(cmd).flags & CF_block)
+              current = end_line_starting_block (current);
+            else
+              current = end_line_misc_line (current);
+            break;
+          }
         default:
           current = close_container (current);
           break;

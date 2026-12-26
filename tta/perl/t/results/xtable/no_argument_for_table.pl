@@ -13,7 +13,7 @@ $result_tree_text{'no_argument_for_table'} = '*document_root C1
   *preamble
   *normal_command@table C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *table_entry C2
     *table_term C1

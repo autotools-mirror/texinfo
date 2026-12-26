@@ -17,10 +17,10 @@ $result_tree_text{'empty_caption'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{b}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:a}
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:b}
      {spaces_after_argument:\\n}
@@ -42,9 +42,9 @@ $result_tree_text{'empty_caption'} = '*document_root C1
   |global_command_number:{2}
   |target_identifier:{c}
    *arguments_line C2
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: }
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:c}
      {spaces_after_argument:\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'empty_caption'} = '*document_root C1
   |float_type:{}
   |global_command_number:{3}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:In float\\n}

@@ -22,7 +22,7 @@ $result_tree_text{'cond_ifhtml_ifinfo'} = '*document_root C5
    {empty_line:\\n}
    *normal_command@html C3 cond.texi:l5
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C1
      {normal_text:This is html text.\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'cond_ifhtml_ifinfo'} = '*document_root C5
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifhtml C1 cond.texi:l9
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
   *paragraph C1
    {normal_text:This is ifhtml text.\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'cond_ifhtml_ifinfo'} = '*document_root C5
   >ignored_conditional_block<1><p:1>
    >*normal_command@ifnothtml C3 cond.texi:l13
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
     >{raw:This is ifnothtml text.\\n}
     >*normal_command@end C1 cond.texi:l15
@@ -95,7 +95,7 @@ $result_tree_text{'cond_ifhtml_ifinfo'} = '*document_root C5
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifinfo C1 cond.texi:l23
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *paragraph C1
    {normal_text:This is ifinfo text.\\n}
@@ -112,7 +112,7 @@ $result_tree_text{'cond_ifhtml_ifinfo'} = '*document_root C5
   >ignored_conditional_block<2><p:1>
    >*normal_command@ifnotinfo C3 cond.texi:l27
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
     >{raw:This is ifnotinfo text.\\n}
     >*normal_command@end C1 cond.texi:l29
@@ -125,7 +125,7 @@ $result_tree_text{'cond_ifhtml_ifinfo'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@tex C3 cond.texi:l32
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *elided_rawpreformatted C1
     {raw:This is tex text.\\n}
@@ -140,7 +140,7 @@ $result_tree_text{'cond_ifhtml_ifinfo'} = '*document_root C5
   >ignored_conditional_block<3><p:1>
    >*normal_command@iftex C3 cond.texi:l36
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
     >{raw:This is iftex text.\\n}
     >*normal_command@end C1 cond.texi:l38
@@ -154,7 +154,7 @@ $result_tree_text{'cond_ifhtml_ifinfo'} = '*document_root C5
   >expanded_conditional_command<start;3><p:1>
    >*normal_command@ifnottex C1 cond.texi:l40
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *paragraph C1
    {normal_text:This is ifnottex text.\\n}

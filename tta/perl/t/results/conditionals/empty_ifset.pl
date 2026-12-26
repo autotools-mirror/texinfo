@@ -16,7 +16,7 @@ $result_tree_text{'empty_ifset'} = '*document_root C1
    >ignored_conditional_block<1>
     >*normal_command@ifset C5 l1
      >*arguments_line C1
-      >*block_line_arg C1
+      >*line_arg C1
        >{spaces_before_argument:\\n}
      >{raw:\\n}
      >{raw:Something\\n}

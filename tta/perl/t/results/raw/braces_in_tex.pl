@@ -15,7 +15,7 @@ $result_tree_text{'braces_in_tex'} = '*document_root C1
   *preamble C3
    *normal_command@tex C3 l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *rawpreformatted C5
      {normal_text:$$ \\n}
@@ -33,12 +33,12 @@ $result_tree_text{'braces_in_tex'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@example C3 l11
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     *normal_command@tex C3 l12
      *arguments_line C1
-      *block_line_arg C1
+      *line_arg C1
        {spaces_before_argument:\\n}
      *rawpreformatted C5
       {normal_text:$$ \\n}

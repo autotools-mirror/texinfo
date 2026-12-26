@@ -13,7 +13,7 @@ $result_tree_text{'enumerate_more_letters'} = '*document_root C1
   *preamble
   *normal_command@enumerate C804 l1
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      {normal_text:c}
      {spaces_after_argument:\\n}

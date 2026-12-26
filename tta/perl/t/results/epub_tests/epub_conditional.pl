@@ -13,14 +13,14 @@ $result_tree_text{'epub_conditional'} = '*document_root C5
   *preamble C2
    *normal_command@documentinfo C4 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *normal_command@title C1 l2
     >SOURCEMARKS
     >expanded_conditional_command<start;1>
      >*normal_command@ifepub C1 l3
       >*arguments_line C1
-       >*block_line_arg C1
+       >*line_arg C1
         >{spaces_before_argument:\\n}
      *line_arg C3
       {spaces_before_argument: }
@@ -39,7 +39,7 @@ $result_tree_text{'epub_conditional'} = '*document_root C5
     >ignored_conditional_block<1>
      >*normal_command@ifnotepub C3 l6
       >*arguments_line C1
-       >*block_line_arg C1
+       >*line_arg C1
         >{spaces_before_argument:\\n}
       >{raw:@subtitle Online\\n}
       >*normal_command@end C1 l8
@@ -102,7 +102,7 @@ $result_tree_text{'epub_conditional'} = '*document_root C5
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifepub C1 l19
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *normal_command@html C3 l20
   >SOURCEMARKS
@@ -114,7 +114,7 @@ $result_tree_text{'epub_conditional'} = '*document_root C5
      >{normal_text:ifepub}
      >{spaces_after_argument:\\n}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *rawpreformatted C1
     {normal_text:<section role="doc-part" aria-labelledby="p1">\\n}
@@ -132,7 +132,7 @@ $result_tree_text{'epub_conditional'} = '*document_root C5
   >expanded_conditional_command<start;3><p:1>
    >*normal_command@ifepub C1 l27
     >*arguments_line C1
-     >*block_line_arg C1
+     >*line_arg C1
       >{spaces_before_argument:\\n}
   *normal_command@html C3 l28
   >SOURCEMARKS
@@ -144,7 +144,7 @@ $result_tree_text{'epub_conditional'} = '*document_root C5
      >{normal_text:ifepub}
      >{spaces_after_argument:\\n}
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *rawpreformatted C1
     {normal_text:</section>\\n}

@@ -36,7 +36,7 @@ $result_tree_text{'no_content'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C3 no_content.texi:l8
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument: \\n}
    *menu_entry C4 no_content.texi:l9
     {normal_text:* }

@@ -54,7 +54,7 @@ $result_tree_text{'section_before_top'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l8
     {normal_text:* }

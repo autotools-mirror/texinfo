@@ -13,7 +13,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
   *preamble C2
    *normal_command@copying C4 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {empty_line:\\n}
     *normal_command@float C7 l3
@@ -22,10 +22,10 @@ $result_tree_text{'float_copying'} = '*document_root C5
     |global_command_number:{1}
     |target_identifier:{public-domain}
      *arguments_line C2
-      *block_line_arg C2
+      *line_arg C2
        {spaces_before_argument: }
        {normal_text:Copyright notice}
-      *block_line_arg C3
+      *line_arg C3
        {spaces_before_argument: }
        {normal_text:public domain}
        {spaces_after_argument:\\n}
@@ -135,7 +135,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@menu C3 l31
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l32
     {normal_text:* }

@@ -382,7 +382,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@menu C10 l61
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l62
     {normal_text:* }

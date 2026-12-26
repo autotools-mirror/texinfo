@@ -74,7 +74,7 @@ $result_tree_text{'test_index'} = '*document_root C13
    |element_node:{Top}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *block_line_arg C9
+    *line_arg C9
      {spaces_before_argument: }
      *def_category C1
       *def_line_arg C1
@@ -128,7 +128,7 @@ $result_tree_text{'test_index'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@ftable C4 l17
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l17
      {spaces_after_argument:\\n}
@@ -172,7 +172,7 @@ $result_tree_text{'test_index'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@menu C4 l26
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l27
     {normal_text:* }

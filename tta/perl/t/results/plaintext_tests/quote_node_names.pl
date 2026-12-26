@@ -224,7 +224,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
   {empty_line:\\n}
   *normal_command@menu C8 nodequote.texi:l33
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodequote.texi:l34
     {normal_text:* }

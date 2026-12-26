@@ -68,7 +68,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
       >{raw:@mymac {bb}}
   *normal_command@defblock C3 l15:@mylinecommand
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@defline C1 l15:@mylinecommand
    |def_command:{defline}
@@ -118,7 +118,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
      >{raw:{other} and remaining}
   *normal_command@defblock C3 l17:@mylinecommand
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@defline C1 l17:@mylinecommand
    |def_command:{defline}

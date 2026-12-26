@@ -13,7 +13,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@enumerate C2 l5
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@end C1 l6
    |text_arg:{enumerate}
@@ -50,7 +50,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@table C3 l8
    *arguments_line C1
-    *block_line_arg C3
+    *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l8
      {spaces_after_argument:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l12
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:Quot no arg\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@group C3 l16
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:in gr\\n}
@@ -111,7 +111,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C1
     {normal_text:in ex\\n}
@@ -130,7 +130,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   *normal_command@multitable C3 l24
   |max_columns:{2}
    *arguments_line C1
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      *normal_command@columnfractions C1 l24
      |misc_args:A{0.4|0.6}
@@ -169,10 +169,10 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{g}
    *arguments_line C2
-    *block_line_arg C2
+    *line_arg C2
      {spaces_before_argument: }
      {normal_text:f}
-    *block_line_arg C2
+    *line_arg C2
      {normal_text:g}
      {spaces_after_argument:\\n}
    *paragraph C1
@@ -191,7 +191,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@flushright C3 l32
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:flushright\\n}
@@ -209,7 +209,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@raggedright C3 l36
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *paragraph C1
     {normal_text:raggedright\\n}

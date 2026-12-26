@@ -13,7 +13,7 @@ $result_tree_text{'normal_font_in_monospace'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C3
     {normal_text:in example }

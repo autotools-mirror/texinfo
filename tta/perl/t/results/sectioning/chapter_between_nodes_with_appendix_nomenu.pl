@@ -42,7 +42,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix_nomenu'} = '*document_roo
   {empty_line:\\n}
   *normal_command@menu C3 l6
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l7
     {normal_text:* }

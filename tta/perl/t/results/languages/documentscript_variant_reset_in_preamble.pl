@@ -82,7 +82,7 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
    |element_node:{chap}
    |index_entry:I{vr,1}
    |original_def_cmdname:{defivar}
-    *block_line_arg C11
+    *line_arg C11
      (a){spaces_before_argument: }
      *def_category C1
      |added_for_definition:{1}

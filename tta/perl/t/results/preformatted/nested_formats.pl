@@ -13,11 +13,11 @@ $result_tree_text{'nested_formats'} = '*document_root C1
   *preamble
   *normal_command@format C3 l1
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@example C3 l2
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C3
      {empty_line:\\n}
@@ -38,11 +38,11 @@ $result_tree_text{'nested_formats'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@format C3 l10
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *preformatted C3
      {empty_line:\\n}

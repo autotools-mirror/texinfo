@@ -46,7 +46,7 @@ $result_tree_text{'spaces_in_args'} = '*document_root C1
       >{ignorable_delimiter:}}
   *normal_command@defblock C3 l7:@mylinecommand
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@defline C1 l7:@mylinecommand
    |def_command:{defline}

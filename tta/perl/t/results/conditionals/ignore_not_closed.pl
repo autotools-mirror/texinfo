@@ -13,7 +13,7 @@ $result_tree_text{'ignore_not_closed'} = '*document_root C1
   *preamble C1
    *normal_command@ignore C3 l1
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     {raw:\\n}
     {raw:This is ignored\\n}

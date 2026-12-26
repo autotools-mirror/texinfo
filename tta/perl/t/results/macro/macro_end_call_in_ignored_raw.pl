@@ -31,7 +31,7 @@ $result_tree_text{'macro_end_call_in_ignored_raw'} = '*document_root C1
      >*brace_arg
    *normal_command@tex C3 l6:@startraw
     *arguments_line C1
-     *block_line_arg C1
+     *line_arg C1
       {spaces_before_argument:\\n}
     *elided_rawpreformatted C2
      {raw:inT}

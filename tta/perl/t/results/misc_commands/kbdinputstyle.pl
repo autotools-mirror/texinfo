@@ -88,7 +88,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    {normal_text:in example\\n}
   *normal_command@example C3 l20:@codekbdmacro
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C8
     *normal_command@code C1 l20:@codekbdmacro
@@ -185,7 +185,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    {normal_text:in example\\n}
   *normal_command@example C3 l26:@codekbdmacro
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C8
     *normal_command@code C1 l26:@codekbdmacro
@@ -276,7 +276,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    {normal_text:in example\\n}
   *normal_command@example C3 l32:@codekbdmacro
    *arguments_line C1
-    *block_line_arg C1
+    *line_arg C1
      {spaces_before_argument:\\n}
    *preformatted C8
     *normal_command@code C1 l32:@codekbdmacro
