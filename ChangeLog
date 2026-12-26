@@ -1,5 +1,15 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/api_for_swig/swig_element_types.h (TXI_CM_FLAGS_LIST)
+	(TXI_CM_OTHER_FLAGS_LIST): move preformatted_code command flag to
+	TXI_CM_OTHER_FLAGS_LIST.
+
+	* tta/C/api_for_swig/swig_element_types.h (TXI_CM_OTHER_FLAGS_LIST),
+	tta/C/main/builtin_commands.h, tta/C/main/command_data.awk: remove
+	in_def command flag.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	Texinfo SWIG interface texinfo_swig manual
 
 	* doc/Makefile.am (info_TEXINFOS), doc/texinfo_swig.texi: add a manual

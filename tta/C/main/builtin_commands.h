@@ -109,7 +109,9 @@ enum command_id element_builtin_data_cmd (const ELEMENT *e);
 #define CF_inline_format		0x0002
 #define CF_inline_conditional		0x0004
 #define CF_in_index		0x0008
-#define CF_in_def		0x0010
+/*
+#define CF_		0x0010
+ */
 #define CF_brace_code		0x0020
 #define CF_explained		0x0040
 #define CF_formatted_line		0x0080

@@ -16,7 +16,6 @@
   cm_flag(def) \
   cm_flag(def_alias) \
   cm_flag(preformatted) \
-  cm_flag(preformatted_code) \
   cm_flag(no_paragraph) \
   cm_flag(nobrace) \
   cm_flag(blockitem) \
@@ -28,7 +27,6 @@
   cm_oflag(inline_format) \
   cm_oflag(inline_conditional) \
   cm_oflag(in_index) \
-  cm_oflag(in_def) \
   cm_oflag(brace_code) \
   cm_oflag(explained) \
   cm_oflag(formatted_line) \
@@ -38,7 +36,8 @@
   cm_oflag(non_formatted_brace) \
   cm_oflag(appendix) \
   cm_oflag(unnumbered) \
-  cm_oflag(metadata)
+  cm_oflag(metadata) \
+  cm_oflag(preformatted_code)
 
 /* next list may need changes for types_data.h flags modifications */
 #define TXI_TY_FLAGS_LIST \
