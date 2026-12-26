@@ -1,5 +1,11 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/Convert/TextContent.pm (_convert): handle block and
+	line command the same for end of line and comments.  Replace a comment
+	by an end of line if comments are not converted.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/parsetexi/menus.c (handle_menu_entry_separators)
 	(end_line_menu_entry), tta/C/structuring_transfo/structuring.c
 	(new_node_menu_entry), tta/perl/Texinfo/ParserNonXS.pm

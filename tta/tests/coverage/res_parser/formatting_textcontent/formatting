@@ -334,8 +334,7 @@ exdented quotation line
 Followed by not exdented 
 
 quotation1
-in exdented protected eol  
-following
+in exdented protected eol  following
 in exdented a @* 
  and following
 after exdented
@@ -460,18 +459,16 @@ def--fn
 fset i a g
 cmde truc 
 Command log trap 
-Command log trap1 
+Command log trap1   
 Command log trap2 
 cmde id ule truc
 cmde2 id i ule truc
- 
- machin
+  machin
  bidule machin
 truc machin
 truc 
 truc followed by a comment
- 
-truc a b c d e f g h i
+ truc a b c d e f g h i
 truc deffnx before end deffn
 
 
@@ -802,19 +799,15 @@ b
 l--ine
 
 fun
-truc machin bidule chose and
-truc machin bidule chose and  after
 truc machin bidule chose and 
-truc machin bidule chose and and after
-truc followed by a comment
+truc machin bidule chose and  after
+truc machin bidule chose and truc machin bidule chose and and aftertruc followed by a comment
 Various deff lines
 truc after a deff item
 
 fsetinv invalid a g
-id i ule
-
+id i ule    
 aaa
-
 truc
 
 g--roupe
@@ -1190,8 +1183,7 @@ exdented quotation line
 Followed by not exdented 
 
 quotation1
-in exdented protected eol  
-following
+in exdented protected eol  following
 in exdented a @* 
  and following
 after exdented
@@ -1316,18 +1308,16 @@ def--fn
 fset i a g
 cmde truc 
 Command log trap 
-Command log trap1 
+Command log trap1   
 Command log trap2 
 cmde id ule truc
 cmde2 id i ule truc
- 
- machin
+  machin
  bidule machin
 truc machin
 truc 
 truc followed by a comment
- 
-truc a b c d e f g h i
+ truc a b c d e f g h i
 truc deffnx before end deffn
 
 
@@ -1658,19 +1648,15 @@ b
 l--ine
 
 fun
-truc machin bidule chose and
-truc machin bidule chose and  after
 truc machin bidule chose and 
-truc machin bidule chose and and after
-truc followed by a comment
+truc machin bidule chose and  after
+truc machin bidule chose and truc machin bidule chose and and aftertruc followed by a comment
 Various deff lines
 truc after a deff item
 
 fsetinv invalid a g
-id i ule
-
+id i ule    
 aaa
-
 truc
 
 g--roupe
@@ -2072,8 +2058,7 @@ exdented quotation line
 Followed by not exdented 
 
 quotation1
-in exdented protected eol  
-following
+in exdented protected eol  following
 in exdented a @* 
  and following
 after exdented
@@ -2198,18 +2183,16 @@ def--fn
 fset i a g
 cmde truc 
 Command log trap 
-Command log trap1 
+Command log trap1   
 Command log trap2 
 cmde id ule truc
 cmde2 id i ule truc
- 
- machin
+  machin
  bidule machin
 truc machin
 truc 
 truc followed by a comment
- 
-truc a b c d e f g h i
+ truc a b c d e f g h i
 truc deffnx before end deffn
 
 
@@ -2540,19 +2523,15 @@ b
 l--ine
 
 fun
-truc machin bidule chose and
-truc machin bidule chose and  after
 truc machin bidule chose and 
-truc machin bidule chose and and after
-truc followed by a comment
+truc machin bidule chose and  after
+truc machin bidule chose and truc machin bidule chose and and aftertruc followed by a comment
 Various deff lines
 truc after a deff item
 
 fsetinv invalid a g
-id i ule
-
+id i ule    
 aaa
-
 truc
 
 g--roupe
@@ -2923,8 +2902,7 @@ exdented quotation line
 Followed by not exdented 
 
 quotation1
-in exdented protected eol  
-following
+in exdented protected eol  following
 in exdented a @* 
  and following
 after exdented
@@ -3049,18 +3027,16 @@ def--fn
 fset i a g
 cmde truc 
 Command log trap 
-Command log trap1 
+Command log trap1   
 Command log trap2 
 cmde id ule truc
 cmde2 id i ule truc
- 
- machin
+  machin
  bidule machin
 truc machin
 truc 
 truc followed by a comment
- 
-truc a b c d e f g h i
+ truc a b c d e f g h i
 truc deffnx before end deffn
 
 
@@ -3391,19 +3367,15 @@ b
 l--ine
 
 fun
-truc machin bidule chose and
-truc machin bidule chose and  after
 truc machin bidule chose and 
-truc machin bidule chose and and after
-truc followed by a comment
+truc machin bidule chose and  after
+truc machin bidule chose and truc machin bidule chose and and aftertruc followed by a comment
 Various deff lines
 truc after a deff item
 
 fsetinv invalid a g
-id i ule
-
+id i ule    
 aaa
-
 truc
 
 g--roupe

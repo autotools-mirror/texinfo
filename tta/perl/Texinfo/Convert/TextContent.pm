@@ -230,17 +230,19 @@ sub _convert($$) {
     for (my $i = $start; $i < $contents_nr; $i++) {
       my $content = $element->{'contents'}->[$i];
       $result .= _convert($self, $content);
-      if ($content->{'type'} eq 'block_line_arg'
+      if (($content->{'type'} eq 'block_line_arg'
+           or $content->{'type'} eq 'line_arg')
           and $result =~ /\S/) {
         my ($end_spaces, $end_line, $end_comment)
            = $self->comment_end_line_end_space($content);
         $result .= $end_spaces . $end_line;
+        if (defined($end_comment)
+            and !exists($self->{'formatted_line_commands'}->{
+                                         $end_comment->{'cmdname'}})) {
+          $result .= "\n";
+        }
       }
     }
-  }
-
-  if ($element->{'type'} eq 'line_arg') {
-    $result .= "\n";
   }
 
   return $result;
