@@ -28,7 +28,7 @@ $result_tree_text{'comment_on_menu_line'} = '*document_root C4
       *line_following_arg C1
        {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{first}
@@ -176,7 +176,7 @@ $result_converted_errors{'html'}->{'comment_on_menu_line'} = '* W |must specify 
 $result_converted{'xml'}->{'comment_on_menu_line'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"> first</nodenext></node>
 
 <menu endspaces=" ">  <!-- c -->
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>first</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>first</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <chapter><sectiontitle> first</sectiontitle>

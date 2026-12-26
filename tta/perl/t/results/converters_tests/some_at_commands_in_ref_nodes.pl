@@ -35,7 +35,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C14
     |node_content:A{0|13}
     |normalized_target:{A-sc-_00f1-_00e5-TeX-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
@@ -381,7 +381,7 @@ $result_converted{'xml'}->{'some_at_commands_in_ref_nodes'} = '<preamblebeforebe
 <top><sectiontitle> Top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>A <sc>sc <accent type="tilde" bracketed="off">n</accent> &aring; &tex;</sc> node <accent type="uml" bracketed="off">i</accent> <accent type="uml"><dotless>i</dotless></accent> <accent type="grave"><accent type="macr" bracketed="off">E</accent></accent> &lslash; <accent type="cedil"><accent type="acute" bracketed="off">C</accent></accent> &iexcl;</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>A <sc>sc <accent type="tilde" bracketed="off">n</accent> &aring; &tex;</sc> node <accent type="uml" bracketed="off">i</accent> <accent type="uml"><dotless>i</dotless></accent> <accent type="grave"><accent type="macr" bracketed="off">E</accent></accent> &lslash; <accent type="cedil"><accent type="acute" bracketed="off">C</accent></accent> &iexcl;</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

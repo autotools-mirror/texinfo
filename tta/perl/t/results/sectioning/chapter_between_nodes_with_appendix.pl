@@ -45,7 +45,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Additional}

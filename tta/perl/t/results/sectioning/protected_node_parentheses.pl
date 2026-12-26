@@ -35,7 +35,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{_0028manual_0029-name}

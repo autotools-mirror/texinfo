@@ -96,7 +96,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l27
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     >SOURCEMARKS
     >macro_expansion<start;1>
      >*macro_call@starspaces C1
@@ -126,7 +126,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      >macro_expansion<end;3><p:2>
      {normal_text:menu comment\\n}
    *menu_entry C4 l30
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     >SOURCEMARKS
     >macro_expansion<start;4>
      >*macro_call@astar C1
@@ -141,7 +141,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l31
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     >SOURCEMARKS
     >macro_expansion<start;5>
      >*macro_call@astar C1
@@ -161,7 +161,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l32
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-colon-macro}
@@ -185,7 +185,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      *preformatted C1
       {normal_text:description\\n}
    *menu_entry C6 l33
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:3rd node}
     {normal_text:: }

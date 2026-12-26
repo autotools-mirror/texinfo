@@ -29,7 +29,7 @@ $result_tree_text{'macro_for_dot_in_menu_not_separator'} = '*document_root C1
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C6 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:ref}
     {normal_text:: }

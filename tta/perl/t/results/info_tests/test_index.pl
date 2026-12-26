@@ -175,7 +175,7 @@ $result_tree_text{'test_index'} = '*document_root C13
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l27
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{name}
@@ -185,7 +185,7 @@ $result_tree_text{'test_index'} = '*document_root C13
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l28
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}

@@ -33,7 +33,7 @@ $result_tree_text{'inlineraw_in_menu_description'} = '*document_root C3
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -173,7 +173,7 @@ $result_converted{'xml'}->{'inlineraw_in_menu_description'} = '<node identifier=
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>(manual)</menunode>::<menudescription><pre xml:space="preserve">
 <inlineraw><inlinerawformat>html</inlinerawformat><inlinerawcontent> in inline raw
 
 end inlineraw</inlinerawcontent></inlineraw>

@@ -288,7 +288,7 @@ sub new_node_menu_entry($;$) {
   if ($use_sections) {
     $entry->{'contents'}
      = [Texinfo::TreeElement::new({'text' => '* ',
-                              'type' => 'menu_entry_leading_text'}),
+                                   'type' => 'normal_text'}),
         $menu_entry_name,
         Texinfo::TreeElement::new({'text' => ': ',
                                    'type' => 'normal_text'}),
@@ -300,7 +300,7 @@ sub new_node_menu_entry($;$) {
   } else {
     $entry->{'contents'}
      = [Texinfo::TreeElement::new({'text' => '* ',
-                                   'type' => 'menu_entry_leading_text'}),
+                                   'type' => 'normal_text'}),
         $menu_entry_node,
         Texinfo::TreeElement::new({'text' => '::',
                                    'type' => 'normal_text'}),

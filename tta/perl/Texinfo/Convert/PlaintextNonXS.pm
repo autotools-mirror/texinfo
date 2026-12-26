@@ -4105,12 +4105,11 @@ sub _convert($$) {
   } elsif ($type eq 'menu_entry') {
     my $entry_name_seen = 0;
     my $menu_entry_node;
-    foreach my $content (@{$element->{'contents'}}) {
-      if ($content->{'type'} eq 'menu_entry_leading_text') {
-        if (exists($content->{'text'})) {
-          _stream_output_add_next($self, $content->{'text'});
-        }
-      } elsif ($content->{'type'} eq 'menu_entry_node') {
+    # leading * and spaces
+    _stream_output_add_next($self, $element->{'contents'}->[0]->{'text'});
+    foreach my $content (@{$element->{'contents'}}
+                        [1 .. scalar(@{$element->{'contents'}}) -1]) {
+      if ($content->{'type'} eq 'menu_entry_node') {
         # Flush output so not to include in node text.
         _stream_output($self,
                        add_pending_word($formatter->{'container'}, 1));

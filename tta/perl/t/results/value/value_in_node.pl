@@ -60,7 +60,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{Node-1}
@@ -133,7 +133,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l16
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Section-1_002e1}

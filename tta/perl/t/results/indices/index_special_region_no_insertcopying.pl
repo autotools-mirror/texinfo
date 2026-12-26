@@ -266,7 +266,7 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_special_region_no_insertcopying.texi:l59
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Copying-and-indices}

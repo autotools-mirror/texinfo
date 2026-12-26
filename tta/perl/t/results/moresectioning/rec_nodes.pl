@@ -27,7 +27,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-node}
@@ -37,7 +37,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-following-second}
@@ -76,7 +76,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l12
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{other-node}
@@ -86,7 +86,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l13
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-node}
@@ -122,7 +122,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument: \\n}
    *menu_entry C4 l19
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{other-node}
@@ -157,7 +157,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l24
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-following-second}
@@ -198,7 +198,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l33
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-up-node-following-second}

@@ -72,7 +72,7 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l13
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Node-1}
@@ -82,7 +82,7 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l14
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Node-2}

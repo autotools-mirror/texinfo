@@ -35,7 +35,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_2002_2003_2002}
@@ -45,21 +45,21 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l7
-    {menu_entry_leading_text:* \\t\\f}
+    {normal_text:* \\t\\f}
     *menu_entry_node
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l8
-    {menu_entry_leading_text:* '."\r".'}
+    {normal_text:* '."\r".'}
     *menu_entry_node
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_0085_00a0_1680}
@@ -69,7 +69,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_180e_2003}
@@ -79,7 +79,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_2004_2005_2006_2007_2008_2009_200a_202f_205f_3000}

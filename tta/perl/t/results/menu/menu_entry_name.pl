@@ -16,7 +16,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l2
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
@@ -30,7 +30,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
      {normal_text:b}
      {space_at_end_menu_node:\\n}
    *menu_entry C6 l3
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
@@ -47,7 +47,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
@@ -64,7 +64,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
@@ -81,7 +81,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
      *preformatted C1
       {normal_text:d\\n}
    *menu_entry C6 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
@@ -98,7 +98,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a }
     {normal_text:: }
@@ -116,7 +116,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a.n}
     {normal_text:: }
@@ -133,7 +133,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
      *preformatted C1
       {normal_text:d\\n}
    *menu_entry C6 l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
@@ -150,7 +150,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
@@ -167,7 +167,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
@@ -302,16 +302,16 @@ $result_converted_errors{'html'}->{'menu_entry_name'} = '* W |must specify a tit
 
 
 $result_converted{'xml'}->{'menu_entry_name'} = '<menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle>a</menutitle>: <menunode>(f)b
-</menunode></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>a</menutitle>: <menunode>(f)b1.c</menunode>,<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>a</menutitle>: <menunode>(f)b2.c</menunode>,     <menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>a</menutitle>: <menunode>(f)b3.c</menunode>,    <menudescription><pre xml:space="preserve">d
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>a</menutitle>: <menunode>(f)b1.</menunode>. <menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>a </menutitle>: <menunode>(f) b2 .</menunode>.<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>a.n</menutitle>: <menunode>(f)b3.</menunode>.         <menudescription><pre xml:space="preserve">d
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>a</menutitle>: <menunode>(f)b1.c</menunode>.<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>a</menutitle>: <menunode>(f)b2.c</menunode>.  <menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>a</menutitle>: <menunode>(f)b3.c</menunode>. <menudescription><pre xml:space="preserve">d
+<menuentry>* <menutitle>a</menutitle>: <menunode>(f)b
+</menunode></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b1.c</menunode>,<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b2.c</menunode>,     <menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b3.c</menunode>,    <menudescription><pre xml:space="preserve">d
+</pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b1.</menunode>. <menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>a </menutitle>: <menunode>(f) b2 .</menunode>.<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>a.n</menutitle>: <menunode>(f)b3.</menunode>.         <menudescription><pre xml:space="preserve">d
+</pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b1.c</menunode>.<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b2.c</menunode>.  <menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b3.c</menunode>. <menudescription><pre xml:space="preserve">d
 </pre></menudescription></menuentry></menu>
 ';
 

@@ -63,7 +63,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_nodes.texi:l15
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-first}
@@ -142,7 +142,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_nodes.texi:l28
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{second}
@@ -178,7 +178,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 index_nodes.texi:l33
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{a-node}
@@ -188,7 +188,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 index_nodes.texi:l34
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{another}

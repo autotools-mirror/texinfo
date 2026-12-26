@@ -47,7 +47,7 @@ NodeForward: [U1]
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{First-node}
@@ -57,7 +57,7 @@ NodeForward: [U1]
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{between-node}
@@ -67,7 +67,7 @@ NodeForward: [U1]
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Second-node}
@@ -77,7 +77,7 @@ NodeForward: [U1]
      *preformatted C1
       {normal_text:node 2\\n}
    *menu_entry C4 complex_sectioning_case.texi:l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Third-node-unnumbered}
@@ -87,7 +87,7 @@ NodeForward: [U1]
      *preformatted C1
       {normal_text:unnumbered in Top menu\\n}
    *menu_entry C4 complex_sectioning_case.texi:l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{continuity}
@@ -97,7 +97,7 @@ NodeForward: [U1]
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Last-node-no-description}
@@ -161,7 +161,7 @@ NodeBack: [U0]
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l17
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{unnumbered}
@@ -171,7 +171,7 @@ NodeBack: [U0]
      *preformatted C1
       {normal_text:un\\n}
    *menu_entry C4 complex_sectioning_case.texi:l18
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{unnumbered2}
@@ -181,7 +181,7 @@ NodeBack: [U0]
      *preformatted C1
       {normal_text:un2\\n}
    *menu_entry C4 complex_sectioning_case.texi:l19
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{numbered}
@@ -236,7 +236,7 @@ NodeBack: [U1]
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l27
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub}
@@ -246,7 +246,7 @@ NodeBack: [U1]
      *preformatted C1
       {normal_text:un\\n}
    *menu_entry C4 complex_sectioning_case.texi:l28
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{numbered-sub}
@@ -256,7 +256,7 @@ NodeBack: [U1]
      *preformatted C1
       {normal_text:nu\\n}
    *menu_entry C4 complex_sectioning_case.texi:l29
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub2}
@@ -266,7 +266,7 @@ NodeBack: [U1]
      *preformatted C1
       {normal_text:un2\\n}
    *menu_entry C4 complex_sectioning_case.texi:l30
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{numbered-sub2}
@@ -448,7 +448,7 @@ NodeBack: [U6]
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l49
-    {menu_entry_leading_text:*  }
+    {normal_text:*  }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{numbered-sub3}

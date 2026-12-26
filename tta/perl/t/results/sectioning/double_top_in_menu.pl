@@ -32,7 +32,7 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Top}
@@ -42,7 +42,7 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Top}

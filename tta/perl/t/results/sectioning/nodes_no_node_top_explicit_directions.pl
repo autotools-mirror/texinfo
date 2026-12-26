@@ -40,7 +40,7 @@ NodeForward: [U1]
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{second-node}
@@ -215,7 +215,7 @@ $result_converted{'xml'}->{'nodes_no_node_top_explicit_directions'} = '<node ide
 <para>first node
 </para>
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>second node</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>second node</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="second-node"><nodename> second node</nodename><nodenext></nodenext><nodeprev>first</nodeprev><nodeup>first</nodeup></node>

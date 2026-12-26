@@ -25,7 +25,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-first-node}
@@ -35,7 +35,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{no-return}
@@ -136,8 +136,8 @@ $result_headings_list{'next_no_prev_to_node'} = '';
 $result_converted{'xml'}->{'next_no_prev_to_node'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"> chap first node</nodenext></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap first node</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>no return</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>chap first node</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>no return</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="chap-first-node"><nodename> chap first node</nodename><nodenext> no return</nodenext><nodeprev></nodeprev><nodeup> Top</nodeup></node>

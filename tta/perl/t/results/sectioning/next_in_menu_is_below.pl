@@ -33,7 +33,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter}
@@ -72,7 +72,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l12
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{section}
@@ -82,7 +82,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l13
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{subsection}
@@ -121,7 +121,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l20
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{subsection}

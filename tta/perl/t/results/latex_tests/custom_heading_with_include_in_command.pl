@@ -138,7 +138,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_file.texi:l16
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Section}
@@ -177,7 +177,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_file.texi:l23
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Subsection}

@@ -44,7 +44,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 no_master_menu_fr.texi:l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap}
@@ -80,7 +80,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
       {empty_line:\\n}
       {empty_line:\\n}
     *menu_entry C4
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
      |normalized_target:{section}
@@ -125,7 +125,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 no_master_menu_fr.texi:l16
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{section}

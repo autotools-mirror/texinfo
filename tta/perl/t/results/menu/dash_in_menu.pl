@@ -18,7 +18,7 @@ $result_tree_text{'dash_in_menu'} = '*document_root C1
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C6 l3
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:entry---in}
     {normal_text:: }
@@ -126,7 +126,7 @@ $result_converted_errors{'html'}->{'dash_in_menu'} = '* W |must specify a title 
 
 $result_converted{'xml'}->{'dash_in_menu'} = '<preamblebeforebeginning>
 </preamblebeforebeginning><menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle>entry&textmdash;in</menutitle>: <menunode>(manual)n---ode</menunode>.         <menudescription><pre xml:space="preserve">description &textmdash; in.
+<menuentry>* <menutitle>entry&textmdash;in</menutitle>: <menunode>(manual)n---ode</menunode>.         <menudescription><pre xml:space="preserve">description &textmdash; in.
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 comment &textmdash; in.
 </pre></menucomment></menu>

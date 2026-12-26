@@ -54,7 +54,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 char_us_ascii_latin1_in_refs.texi:l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
@@ -64,7 +64,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 char_us_ascii_latin1_in_refs.texi:l12
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e9}
@@ -74,7 +74,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 char_us_ascii_latin1_in_refs.texi:l13
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e0-_00e8-_00f9}
@@ -84,7 +84,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 char_us_ascii_latin1_in_refs.texi:l14
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e2-_00ea-_00ee-_00f4-_00fb-_00c2-_00ca-_00ce-_00d4-_00db}
@@ -94,7 +94,7 @@ $result_tree_text{'char_us_ascii_latin1_in_refs_no_translit_files'} = '*document
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 char_us_ascii_latin1_in_refs.texi:l15
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e7}

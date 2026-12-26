@@ -18,7 +18,7 @@ $result_tree_text{'detailmenu'} = '*document_root C1
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l3
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Copying-Conditions}
@@ -36,7 +36,7 @@ $result_tree_text{'detailmenu'} = '*document_root C1
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l6
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
      |normalized_target:{detailmenu}
@@ -142,10 +142,10 @@ $result_converted_errors{'html'}->{'detailmenu'} = '* W |must specify a title wi
 
 $result_converted{'xml'}->{'detailmenu'} = '<preamblebeforebeginning>
 </preamblebeforebeginning><menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>Copying Conditions</menunode>::          <menudescription><pre xml:space="preserve">Your rights.
+<menuentry>* <menunode>Copying Conditions</menunode>::          <menudescription><pre xml:space="preserve">Your rights.
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre></menucomment><detailmenu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>detailmenu</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>detailmenu</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></detailmenu>
 </menu>
 ';

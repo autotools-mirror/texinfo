@@ -6109,14 +6109,15 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
       int warn_special_char
         = (self->conf->INFO_SPECIAL_CHARS_WARNING.o.integer > 0
            && !self_plaintext->silent);
+      const ELEMENT *leading_text = element->e.c->contents.list[0];
 
-      for (i = 0; i < element->e.c->contents.number; i++)
+      stream_output_add_next (self, leading_text->e.text->text,
+                                    leading_text->e.text->end, 0);
+
+      for (i = 1; i < element->e.c->contents.number; i++)
         {
           const ELEMENT *content = element->e.c->contents.list[i];
-          if (content->type == ET_menu_entry_leading_text)
-            stream_output_add_next (self, content->e.text->text,
-                                    content->e.text->end, 0);
-          else if (content->type == ET_menu_entry_node)
+          if (content->type == ET_menu_entry_node)
             {
               ELEMENT *entry_node = new_element (ET__code);
               /* Flush output so not to include in node text. */

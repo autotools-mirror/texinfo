@@ -51,7 +51,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{entiti}
@@ -317,7 +317,7 @@ $result_converted{'xml'}->{'empty_xrefname'} = '<node identifier="Top"><nodename
 <chapter><sectiontitle> Chapter</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>entiti</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>entiti</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </chapter>

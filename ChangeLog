@@ -1,5 +1,21 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/parsetexi/menus.c (handle_menu_entry_separators)
+	(end_line_menu_entry), tta/C/structuring_transfo/structuring.c
+	(new_node_menu_entry), tta/perl/Texinfo/ParserNonXS.pm
+	(_handle_menu_entry_separators), tta/perl/Texinfo/Structuring.pm
+	(new_node_menu_entry): use normal text type instead of
+	menu_entry_leading_text.
+
+	* tta/C/convert/convert_to_plaintext.c
+	(convert_to_plaintext_internal), tta/C/convert/format_html.c
+	(html_convert_menu_entry_type), tta/perl/Texinfo/Convert/HTML.pm
+	(_convert_menu_entry_type), tta/perl/Texinfo/Convert/PlaintextNonXS.pm
+	(_convert): update for change in tree, by using the first content in
+	menu_entry as menu entry leading text irrespective of its type.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/parsetexi/menus.c (handle_menu_entry_separators),
 	tta/perl/Texinfo/ParserNonXS.pm (_handle_menu_entry_separators): check
 	that the current element is a menu entry to consider that we are after

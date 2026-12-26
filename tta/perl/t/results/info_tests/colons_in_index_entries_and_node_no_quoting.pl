@@ -25,7 +25,7 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
     |normalized_target:{One_003a_003anode_002c-with-entries_002e}
@@ -42,7 +42,7 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Concept-Index}

@@ -63,7 +63,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top.texi:l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-in-menu-before-top}
@@ -176,7 +176,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top.texi:l35
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-first}
@@ -248,7 +248,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top.texi:l47
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{second}
@@ -284,7 +284,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top.texi:l52
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{a-node}
@@ -294,7 +294,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C9
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 nodes_before_top.texi:l53
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{another}

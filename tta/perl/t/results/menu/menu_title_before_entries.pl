@@ -28,7 +28,7 @@ $result_tree_text{'menu_title_before_entries'} = '*document_root C3
     *preformatted C1
      {normal_text:Horizontal space\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-subnode}
@@ -158,7 +158,7 @@ $result_converted{'xml'}->{'menu_title_before_entries'} = '<node identifier="Top
 
 <menu endspaces=" ">
 <menucomment><pre xml:space="preserve">Horizontal space
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap subnode</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry>* <menunode>chap subnode</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="chap-subnode"><nodename> chap subnode</nodename><nodeprev automatic="on"> Top</nodeprev><nodeup automatic="on"> Top</nodeup></node>

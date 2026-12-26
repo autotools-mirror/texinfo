@@ -56,7 +56,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 no_detailmenu_lang_at_begin_end.texi:l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap}
@@ -81,7 +81,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
       {empty_line:\\n}
       {empty_line:\\n}
     *menu_entry C4
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
      |normalized_target:{sec}
@@ -126,7 +126,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 no_detailmenu_lang_at_begin_end.texi:l18
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{sec}

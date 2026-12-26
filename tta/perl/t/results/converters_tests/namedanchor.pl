@@ -385,7 +385,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l62
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{secc2}
@@ -395,7 +395,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l63
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{in-Top}
@@ -405,7 +405,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l64
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Not-here_0021}
@@ -415,7 +415,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l65
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{in-chap-no-name}
@@ -425,7 +425,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l66
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-space-before-brace-no-name}
@@ -435,7 +435,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l67
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{normal}
@@ -445,7 +445,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l68
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{space-before-brace}
@@ -455,7 +455,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l69
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{in-chap-empty-name}
@@ -912,14 +912,14 @@ $result_converted{'xml'}->{'namedanchor'} = '<node identifier="Top"><nodename> T
 <chapter><sectiontitle> chap1</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>secc2</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>in Top</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>Not here!</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>in chap no name</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap space before brace no name</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>normal</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>space before brace</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>in chap empty name</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>secc2</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>in Top</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>Not here!</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>in chap no name</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>chap space before brace no name</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>normal</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>space before brace</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>in chap empty name</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="secc2"><nodename> secc2</nodename><nodenext automatic="on">in Top</nodenext><nodeup automatic="on"> chap1</nodeup></node>

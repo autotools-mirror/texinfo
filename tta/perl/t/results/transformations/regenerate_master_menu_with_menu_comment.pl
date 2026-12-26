@@ -33,7 +33,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap}
@@ -60,7 +60,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
       {empty_line:\\n}
       {empty_line:\\n}
     *menu_entry C4
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
      |normalized_target:{sec}

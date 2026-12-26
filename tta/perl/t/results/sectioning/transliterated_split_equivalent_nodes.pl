@@ -31,7 +31,7 @@ NodeForward: [U1]
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e3}
@@ -43,7 +43,7 @@ NodeForward: [U1]
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{n}
@@ -53,7 +53,7 @@ NodeForward: [U1]
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e2}

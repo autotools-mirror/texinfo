@@ -25,7 +25,7 @@ $result_tree_text{'anchor_in_menu_entry_name'} = '*document_root C3
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C6 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C4
      {normal_text:name }
      *normal_command@anchor C1 l4

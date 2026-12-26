@@ -82,7 +82,7 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{first}
@@ -92,7 +92,7 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -103,7 +103,7 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter}

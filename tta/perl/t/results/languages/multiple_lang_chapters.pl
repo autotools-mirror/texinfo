@@ -83,7 +83,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l16
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter-ja}
@@ -93,7 +93,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l17
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter-en}
@@ -103,7 +103,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l18
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter-fr_005fFR}
@@ -113,7 +113,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l19
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter-de}
@@ -123,7 +123,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l20
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter-pt_005fBR}

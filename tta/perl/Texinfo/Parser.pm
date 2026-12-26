@@ -574,10 +574,6 @@ Text appearing on a C<@macro>, C<@linemacro> or C<@rmacro> line after
 the @-command, including the leading space and the newline.  In the
 I<arguments_line> container @-command.
 
-=item menu_entry_leading_text
-
-Contains the star and following spaces at the beginning of a menu entry.
-
 =item normal_text
 
 The default type for text elements.  Used when a more specific type is not
@@ -872,7 +868,7 @@ A I<menu_entry> holds a full menu entry, like
 
 The different elements of the menu entry are in the I<menu_entry> C<contents>.
 
-I<menu_entry_leading_text> text element contains the star and following spaces.
+First I<normal_text> text element contains the star and following spaces.
 I<menu_entry_name> contains the menu entry name (if present), I<menu_entry_node>
 corresponds to the node in the menu entry, I<normal_text> holds
 the text after the node and before the description, in most cases

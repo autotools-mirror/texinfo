@@ -25,7 +25,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{-}
@@ -36,7 +36,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{-}
@@ -50,7 +50,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{-}
@@ -238,9 +238,9 @@ $result_converted{'html_text'}->{'spaces_in_empty_node_names'} = '<h1 class="nod
 $result_converted{'xml'}->{'spaces_in_empty_node_names'} = '<node identifier="Top"><nodename> Top</nodename></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode><spacecmd type="spc"/><spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode><verb delimiter=":">  </verb></menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode><spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode><spacecmd type="spc"/><spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode><verb delimiter=":">  </verb></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode><spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier=""><nodename></nodename></node>

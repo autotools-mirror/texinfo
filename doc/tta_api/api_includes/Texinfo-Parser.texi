@@ -587,11 +587,6 @@ Text appearing on a @code{@@macro}, @code{@@linemacro} or @code{@@rmacro} line a
 the @@-command, including the leading space and the newline.  In the
 @emph{arguments_line} container @@-command.
 
-@item menu_entry_leading_text
-@anchor{Texinfo@asis{::}Parser menu_entry_leading_text}
-
-Contains the star and following spaces at the beginning of a menu entry.
-
 @item normal_text
 @anchor{Texinfo@asis{::}Parser normal_text}
 
@@ -944,7 +939,7 @@ A @emph{menu_entry} holds a full menu entry, like
 
 The different elements of the menu entry are in the @emph{menu_entry} @code{contents}.
 
-@emph{menu_entry_leading_text} text element contains the star and following spaces.
+First @emph{normal_text} text element contains the star and following spaces.
 @emph{menu_entry_name} contains the menu entry name (if present), @emph{menu_entry_node}
 corresponds to the node in the menu entry, @emph{normal_text} holds
 the text after the node and before the description, in most cases

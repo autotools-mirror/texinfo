@@ -27,7 +27,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      *normal_command@asis C1 l5
       *brace_container C1
@@ -41,7 +41,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
        {normal_text:nodename. a}
      {space_at_end_menu_node:\\n}
    *menu_entry C6 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:machin}
     {normal_text:: }
@@ -57,7 +57,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
      *preformatted C1
       {normal_text:def\\n}
    *menu_entry C4 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{bidule_003a}

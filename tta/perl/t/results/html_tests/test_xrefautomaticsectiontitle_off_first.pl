@@ -43,7 +43,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap}

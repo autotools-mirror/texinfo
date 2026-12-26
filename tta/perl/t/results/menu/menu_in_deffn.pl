@@ -46,7 +46,7 @@ $result_tree_text{'menu_in_deffn'} = '*document_root C2
       *block_line_arg C1
        {spaces_before_argument:\\n}
      *menu_entry C4 l5
-      {menu_entry_leading_text:* }
+      {normal_text:* }
       *menu_entry_node C3
       |manual_content:A{1|1}
        {normal_text:(}

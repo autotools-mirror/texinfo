@@ -63,7 +63,7 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node}
@@ -73,7 +73,7 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap}
@@ -866,8 +866,8 @@ $result_converted{'xml'}->{'ref_in_sectioning'} = '<contents></contents>
 <top><sectiontitle> for example <ref label="node"><xrefnodename>node</xrefnodename></ref> (<pxref label="node"><xrefnodename>node</xrefnodename></pxref>) (<pxref label="Top" manual="file"><xrefnodename>Top</xrefnodename><xrefinfofile> file</xrefinfofile><xrefprintedname> Manual</xrefprintedname></pxref>)</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>node</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>node</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>chap</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

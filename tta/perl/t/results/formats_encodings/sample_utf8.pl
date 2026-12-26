@@ -141,7 +141,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sample_utf8.texi:l34
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_7b2c_4e00_7ae0_ff08First-Chapter_ff09}
@@ -152,7 +152,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
       {normal_text:这是此示例文档的第一章\\n}
       {normal_text:                           (with mixed cjk & latin char title)\\n}
    *menu_entry C4 sample_utf8.texi:l36
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Second-Chapter-AE-_0104_0118-ae-_0105_0119}
@@ -162,7 +162,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
      *preformatted C1
       {normal_text:this is chapter 2. AE ĄĘ ae ąę\\n}
    *menu_entry C4 sample_utf8.texi:l37
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Index-node}

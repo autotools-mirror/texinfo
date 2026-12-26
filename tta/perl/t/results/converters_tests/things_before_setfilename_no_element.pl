@@ -128,7 +128,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 things_before_setfilename_no_element.texi:l35
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
      |normalized_target:{An-anchor}
@@ -374,7 +374,7 @@ $result_converted{'xml'}->{'things_before_setfilename_no_element'} = '<preambleb
 <contents></contents>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>An anchor</menunode>::                <menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
+<menuentry>* <menunode>An anchor</menunode>::                <menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
 </pre></menudescription></menuentry></menu>
 
 <cindex index="cp"> <indexterm index="cp" number="1">index entry</indexterm></cindex>

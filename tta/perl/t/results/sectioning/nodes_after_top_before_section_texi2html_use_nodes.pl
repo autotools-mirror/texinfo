@@ -26,7 +26,7 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_use_nodes'} = '*docu
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-node}
@@ -36,7 +36,7 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_use_nodes'} = '*docu
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{third-node}

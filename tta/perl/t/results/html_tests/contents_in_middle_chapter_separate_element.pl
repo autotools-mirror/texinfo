@@ -39,7 +39,7 @@ $result_tree_text{'contents_in_middle_chapter_separate_element'} = '*document_ro
     *block_line_arg C1
      {spaces_before_argument: \\n}
    *menu_entry C4 contents_in_middle_chapter.texi:l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter}
@@ -85,7 +85,7 @@ $result_tree_text{'contents_in_middle_chapter_separate_element'} = '*document_ro
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 contents_in_middle_chapter.texi:l19
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{section}

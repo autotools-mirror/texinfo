@@ -33,7 +33,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 character_and_spaces_in_refs_text.texi:l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-to-avoid-DocBook-or-LaTeX-ignored}
@@ -43,7 +43,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 character_and_spaces_in_refs_text.texi:l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{other-nodes}
@@ -216,7 +216,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 character_and_spaces_in_refs_text.texi:l33
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
@@ -226,7 +226,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 character_and_spaces_in_refs_text.texi:l34
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
@@ -236,7 +236,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 character_and_spaces_in_refs_text.texi:l35
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{local-node}

@@ -25,7 +25,7 @@ $result_tree_text{'empty_menu_entry_name'} = '*document_root C3
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C6 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name
     {normal_text:: }
     *menu_entry_node C3
@@ -38,7 +38,7 @@ $result_tree_text{'empty_menu_entry_name'} = '*document_root C3
      *preformatted C1
       {normal_text:fff\\n}
    *menu_entry C6 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name
     {normal_text::}
     *menu_entry_node C1

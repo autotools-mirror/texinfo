@@ -240,7 +240,6 @@ my %type_elements = (
   'paragraph' => 'para',
   'preformatted' => 'pre',
   'menu_entry' => 'menuentry',
-  'menu_entry_leading_text' => 'menuleadingtext',
   'menu_entry_node' => 'menunode',
   'menu_comment' => 'menucomment',
   'menu_entry_description' => 'menudescription',

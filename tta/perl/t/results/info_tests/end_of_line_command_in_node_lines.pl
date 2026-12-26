@@ -33,7 +33,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
     |normalized_target:{chap-f-nl-Something_003f-After-punct}
@@ -47,7 +47,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{new-n}
@@ -179,7 +179,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l30
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{ankh-p}
@@ -191,7 +191,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l31
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C3
      {normal_text:what }
      *normal_command@*
@@ -208,7 +208,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l32
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C3
      {normal_text:what }
      *normal_command@*

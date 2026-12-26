@@ -16,7 +16,7 @@ $result_tree_text{'menu_entry_no_entry_location'} = '*document_root C1
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l2
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -28,7 +28,7 @@ $result_tree_text{'menu_entry_no_entry_location'} = '*document_root C1
       {normal_text:begin description\\n}
       {normal_text:* not an entry ?\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -42,7 +42,7 @@ $result_tree_text{'menu_entry_no_entry_location'} = '*document_root C1
       {normal_text:* and here ?\\n}
       {normal_text:with text.\\n}
    *menu_entry C4 l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -153,13 +153,13 @@ $result_converted_errors{'html'}->{'menu_entry_no_entry_location'} = '* W |must 
 
 
 $result_converted{'xml'}->{'menu_entry_no_entry_location'} = '<menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode>:: <menudescription><pre xml:space="preserve">begin description
+<menuentry>* <menunode>(manual)</menunode>:: <menudescription><pre xml:space="preserve">begin description
 * not an entry ?
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(manual)</menunode>:: <menudescription><pre xml:space="preserve">an entry
+</pre></menudescription></menuentry><menuentry>* <menunode>(manual)</menunode>:: <menudescription><pre xml:space="preserve">an entry
   in description
 * and here ?
 with text.
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>(last manual)</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>(last manual)</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 ';
 

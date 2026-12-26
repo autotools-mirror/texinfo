@@ -11,8 +11,8 @@
 
 <dircategory> Formatting <accent type="acute" bracketed="off">e</accent> <code>&arobase; &tex;</code> test</dircategory>
 <direntry endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle>Truc</menutitle>: <menunode>(formatting)</menunode>.           <menudescription><pre xml:space="preserve">The GNU documentation truc.
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle><code>&arobase; <accent type="acute" bracketed="off">e</accent> &equiv;</code></menutitle>: <menunode>(formatting)</menunode>.  <menudescription><pre xml:space="preserve">&textldquo;<asis>&textmdash; something</asis>&textrdquo; 
+<menuentry>* <menutitle>Truc</menutitle>: <menunode>(formatting)</menunode>.           <menudescription><pre xml:space="preserve">The GNU documentation truc.
+</pre></menudescription></menuentry><menuentry>* <menutitle><code>&arobase; <accent type="acute" bracketed="off">e</accent> &equiv;</code></menutitle>: <menunode>(formatting)</menunode>.  <menudescription><pre xml:space="preserve">&textldquo;<asis>&textmdash; something</asis>&textrdquo; 
                            <command>cmd</command> <accent type="grave" bracketed="off">a</accent>
 </pre></menudescription></menuentry></direntry>
 
@@ -3605,13 +3605,13 @@ $\frac{a &lt; b @code{tex \hbox{ code }}}{b}$ ``
 <para>Something in Top.
 </para>
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter</menunode>::               <menudescription><pre xml:space="preserve">chapter
+<menuentry>* <menunode>chapter</menunode>::               <menudescription><pre xml:space="preserve">chapter
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 Menu comment
 
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menutitle>description</menutitle>:<menunode>chapter2</menunode>.   <menudescription><pre xml:space="preserve">Chapter 2
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode><asis>(</asis>parenthesis<asis>::</asis>some co) mma&comma; and <asis>.</asis> N node with xrefname</menunode>:: <menudescription><pre xml:space="preserve">generated
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>node with empty xrefname</menunode>:: <menudescription><pre xml:space="preserve">appendix with xrefname before
+</pre></menucomment><menuentry>* <menutitle>description</menutitle>:<menunode>chapter2</menunode>.   <menudescription><pre xml:space="preserve">Chapter 2
+</pre></menudescription></menuentry><menuentry>* <menunode><asis>(</asis>parenthesis<asis>::</asis>some co) mma&comma; and <asis>.</asis> N node with xrefname</menunode>:: <menudescription><pre xml:space="preserve">generated
+</pre></menudescription></menuentry><menuentry>* <menunode>node with empty xrefname</menunode>:: <menudescription><pre xml:space="preserve">appendix with xrefname before
 </pre></menudescription></menuentry></menu>
 
 
@@ -6089,7 +6089,7 @@ Various deff lines
 </para>
 <format endspaces=" ">
 <menu endspaces=" "> 
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>s--ect&comma;ion</menunode>:: <menudescription><pre xml:space="preserve">s&textndash;ect&comma;ion
+<menuentry>* <menunode>s--ect&comma;ion</menunode>:: <menudescription><pre xml:space="preserve">s&textndash;ect&comma;ion
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 Menu comment
 &textldquo;simple-double&textndash;three&textmdash;four&textmdash;-&textrdquo;&linebreak;
@@ -6101,13 +6101,13 @@ Menu comment
 <section><sectiontitle> A section</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>subsection</menunode>:: <menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>subsection</menunode>:: <menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre></menucomment><detailmenu endspaces=" ">
 <menucomment><pre xml:space="preserve">In detailmenu
 
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>subsubsection ``simple-double--</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>subsubsection three---four----''</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry>* <menunode>subsubsection ``simple-double--</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>subsubsection three---four----''</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></detailmenu>
 </menu>
 
@@ -6115,8 +6115,8 @@ Menu comment
 <subsection><sectiontitle> subsection</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>subsubsection ``simple-double--</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>subsubsection three---four----''</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>subsubsection ``simple-double--</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>subsubsection three---four----''</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <anchor identifier="anchor">anchor</anchor>

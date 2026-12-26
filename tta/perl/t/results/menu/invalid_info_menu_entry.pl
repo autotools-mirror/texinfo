@@ -25,7 +25,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
@@ -41,7 +41,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      *normal_command@asis C1 l5
       *brace_container C1
@@ -60,7 +60,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:name}
     {normal_text:: }
@@ -79,7 +79,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      *preformatted C1
       {normal_text:d\\n}
    *menu_entry C6 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:name}
     {normal_text:: }
@@ -98,7 +98,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      *preformatted C1
       {normal_text:d2\\n}
    *menu_entry C6 l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:name}
     {normal_text:: }
@@ -230,11 +230,11 @@ $result_converted_errors{'html'}->{'invalid_info_menu_entry'} = '* W |must speci
 $result_converted{'xml'}->{'invalid_info_menu_entry'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"></nodenext></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)<asis>a:</asis></menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle><asis>name:</asis></menutitle>: <menunode>(f)node</menunode>.<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name</menutitle>: <menunode>(f)<asis>node. </asis></menunode>. <menudescription><pre xml:space="preserve">d
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name</menutitle>: <menunode>(f)<asis>node,n</asis></menunode>. <menudescription><pre xml:space="preserve">d2
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name</menutitle>: <menunode>(f)<asis>node	n</asis></menunode>. <menudescription><pre xml:space="preserve">d3
+<menuentry>* <menunode>(f)<asis>a:</asis></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle><asis>name:</asis></menutitle>: <menunode>(f)node</menunode>.<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>name</menutitle>: <menunode>(f)<asis>node. </asis></menunode>. <menudescription><pre xml:space="preserve">d
+</pre></menudescription></menuentry><menuentry>* <menutitle>name</menutitle>: <menunode>(f)<asis>node,n</asis></menunode>. <menudescription><pre xml:space="preserve">d2
+</pre></menudescription></menuentry><menuentry>* <menutitle>name</menutitle>: <menunode>(f)<asis>node	n</asis></menunode>. <menudescription><pre xml:space="preserve">d3
 </pre></menudescription></menuentry></menu>
 ';
 

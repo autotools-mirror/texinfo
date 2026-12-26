@@ -25,7 +25,7 @@ $result_tree_text{'empty_menu_description'} = '*document_root C2
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C5 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text::}
@@ -137,7 +137,7 @@ $result_converted_errors{'html'}->{'empty_menu_description'} = '* W |must specif
 $result_converted{'xml'}->{'empty_menu_description'} = '<node identifier="first"><nodename> first</nodename></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle>a</menutitle>:<menunode>(f)b
+<menuentry>* <menutitle>a</menutitle>:<menunode>(f)b
 </menunode><menudescription></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre></menucomment></menu>
 ';

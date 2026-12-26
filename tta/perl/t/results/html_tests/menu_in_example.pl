@@ -29,7 +29,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l5
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C3
      |manual_content:A{1|1}
       {normal_text:(}
@@ -69,7 +69,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
      *preformatted C1
       {empty_line:\\n}
     *menu_entry C4 l14
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C5
      |manual_content:A{1|1}
      |node_content:A{4|4}
@@ -84,7 +84,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
       *preformatted C1
        {normal_text:a node in menu\\n}
     *menu_entry C6 l15
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_name C1
       {normal_text:a menu name}
      {normal_text::}

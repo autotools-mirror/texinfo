@@ -25,7 +25,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{chap-}
@@ -37,7 +37,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{b-}
@@ -52,7 +52,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{c-}
@@ -251,9 +251,9 @@ $result_converted{'html_text'}->{'spaces_in_node_names'} = '<h1 class="node" id=
 $result_converted{'xml'}->{'spaces_in_node_names'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"> chap<spacecmd type="spc"/><spacecmd type="spc"/></nodenext></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap<spacecmd type="spc"/><spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>b<verb delimiter=":">  </verb></menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>c<spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>chap<spacecmd type="spc"/><spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>b<verb delimiter=":">  </verb></menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>c<spacecmd type="spc"/></menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="chap-"><nodename> chap<spacecmd type="spc"/><spacecmd type="spc"/></nodename><nodenext automatic="on"> b<verb delimiter=":">  </verb></nodenext><nodeprev automatic="on"> Top</nodeprev><nodeup automatic="on"> Top</nodeup></node>

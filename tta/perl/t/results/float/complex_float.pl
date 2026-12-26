@@ -45,7 +45,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter}
@@ -1329,7 +1329,7 @@ $result_converted{'xml'}->{'complex_float'} = '<node identifier="Top"><nodename>
 
 <para>After the listoffloats.
 </para><menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>chapter</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <float identifier="text-with-a-lot-of-features" type="Text" number="1" endspaces=" "><floattype> Text</floattype><floatname> text with a lot of features</floatname>

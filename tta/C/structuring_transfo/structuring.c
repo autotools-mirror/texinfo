@@ -3070,7 +3070,7 @@ new_node_menu_entry (const NODE_RELATIONS *node_relations, int use_sections)
   text_append (description_text->e.text, "\n");
   add_to_contents_as_array (preformatted, description_text);
 
-  menu_entry_leading_text = new_text_element (ET_menu_entry_leading_text);
+  menu_entry_leading_text = new_text_element (ET_normal_text);
   text_append (menu_entry_leading_text->e.text, "* ");
 
   add_to_contents_as_array (entry, menu_entry_leading_text);

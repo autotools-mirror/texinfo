@@ -34,7 +34,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 node_footnote.texi:l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e1}
@@ -46,7 +46,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 node_footnote.texi:l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e2}
@@ -58,7 +58,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 node_footnote.texi:l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter}
@@ -68,7 +68,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 node_footnote.texi:l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e0}
@@ -165,7 +165,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 node_footnote.texi:l28
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_00e0}

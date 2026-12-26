@@ -42,7 +42,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sectioning.texi:l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{First-node}
@@ -70,7 +70,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      {after_menu_description_line:\\n}
      {normal_text:heading\\n}
    *menu_entry C4 sectioning.texi:l13
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{between-node}
@@ -86,7 +86,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      {normal_text:heading \\n}
      {normal_text:or not ?\\n}
    *menu_entry C4 sectioning.texi:l18
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Second-node}
@@ -101,7 +101,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      {normal_text:heading with spaces around\\n}
      {empty_line:\\n}
    *menu_entry C4 sectioning.texi:l22
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Third-node-unnumbered}
@@ -111,7 +111,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      *preformatted C1
       {normal_text:unnumbered in Top menu\\n}
    *menu_entry C4 sectioning.texi:l23
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Last-node-no-description}
@@ -166,7 +166,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sectioning.texi:l34
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{unnumbered}
@@ -176,7 +176,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      *preformatted C1
       {normal_text:un\\n}
    *menu_entry C4 sectioning.texi:l35
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{unnumbered2}
@@ -186,7 +186,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      *preformatted C1
       {normal_text:un2\\n}
    *menu_entry C4 sectioning.texi:l36
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{numbered}
@@ -227,7 +227,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sectioning.texi:l44
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub}
@@ -237,7 +237,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      *preformatted C1
       {normal_text:un\\n}
    *menu_entry C4 sectioning.texi:l45
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{numbered-sub}
@@ -247,7 +247,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      *preformatted C1
       {normal_text:nu\\n}
    *menu_entry C4 sectioning.texi:l46
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sub2}
@@ -257,7 +257,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      *preformatted C1
       {normal_text:un2\\n}
    *menu_entry C4 sectioning.texi:l47
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{numbered-sub2}
@@ -363,7 +363,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 sectioning.texi:l66
-    {menu_entry_leading_text:*  }
+    {normal_text:*  }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{numbered-sub3}

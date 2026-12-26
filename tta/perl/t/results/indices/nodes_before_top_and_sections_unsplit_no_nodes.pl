@@ -68,7 +68,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l12
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-in-menu-before-top}
@@ -203,7 +203,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l42
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{first}
@@ -213,7 +213,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l43
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter}
@@ -223,7 +223,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l44
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-in-chapter}
@@ -295,7 +295,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l56
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{second}
@@ -331,7 +331,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l61
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{a-node}
@@ -341,7 +341,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l62
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{another}

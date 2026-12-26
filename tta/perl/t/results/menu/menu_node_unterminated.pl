@@ -25,7 +25,7 @@ $result_tree_text{'menu_node_unterminated'} = '*document_root C2
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:Example}
     {normal_text:: }

@@ -6110,13 +6110,12 @@ sub _convert_menu_entry_type($$$) {
   my $name_entry;
   my $menu_description;
   my $menu_entry_node;
-  my $menu_entry_leading_text;
   my @menu_entry_separators;
 
-  foreach my $arg (@{$element->{'contents'}}) {
-    if ($arg->{'type'} eq 'menu_entry_leading_text') {
-      $menu_entry_leading_text = $arg;
-    } elsif ($arg->{'type'} eq 'menu_entry_name') {
+  my $menu_entry_leading_text = $element->{'contents'}->[0];
+  foreach my $arg (@{$element->{'contents'}}
+                      [1 .. scalar(@{$element->{'contents'}}) -1]) {
+    if ($arg->{'type'} eq 'menu_entry_name') {
       $name_entry = $arg;
     } elsif ($arg->{'type'} eq 'menu_entry_description') {
       $menu_description = $arg;

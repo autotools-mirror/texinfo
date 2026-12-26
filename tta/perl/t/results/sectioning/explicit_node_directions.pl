@@ -32,7 +32,7 @@ NodeForward: [U1]
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l4
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-node}
@@ -42,7 +42,7 @@ NodeForward: [U1]
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{third-node}
@@ -261,8 +261,8 @@ $result_converted_errors{'html'}->{'explicit_node_directions'} = '* W |must spec
 $result_converted{'xml'}->{'explicit_node_directions'} = '<node identifier="Top"><nodename> Top</nodename><nodenext automatic="on"> chap node</nodenext></node>
 <para>Top node
 </para><menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap node</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>third node</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>chap node</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>third node</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="chap-node"><nodename> chap node</nodename><nodenext> third node</nodenext><nodeprev>Top</nodeprev><nodeup>Top</nodeup></node>

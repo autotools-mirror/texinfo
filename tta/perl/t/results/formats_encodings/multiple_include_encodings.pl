@@ -260,7 +260,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 chapter_char_latin2_latin2_in_refs.texi:l12
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_0104-_0105-_02db-_0118-_0119}

@@ -256,7 +256,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l57
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter}
@@ -266,7 +266,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l58
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Unnumbered}
@@ -276,7 +276,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l59
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Chapter-with-unnumbsubsec}
@@ -286,7 +286,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l60
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Appendix-for-float}
@@ -296,7 +296,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l61
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{list-of-floats}
@@ -507,7 +507,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l98
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{section}
@@ -587,7 +587,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l114
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Section-within-unnumbered}
@@ -738,7 +738,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l143
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{unnumbered-sec}
@@ -2023,11 +2023,11 @@ $result_converted{'xml'}->{'numbering_captions_listoffloats'} = '<node identifie
 </float>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chapter</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>Unnumbered</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>Chapter with unnumbsubsec</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>Appendix for float</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>list of floats</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>chapter</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>Unnumbered</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>Chapter with unnumbsubsec</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>Appendix for float</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>list of floats</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>
@@ -2065,7 +2065,7 @@ $result_converted{'xml'}->{'numbering_captions_listoffloats'} = '<node identifie
 </float>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>section</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>section</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="section"><nodename> section</nodename><nodeup automatic="on"> chapter</nodeup></node>
@@ -2083,7 +2083,7 @@ $result_converted{'xml'}->{'numbering_captions_listoffloats'} = '<node identifie
 <unnumbered><sectiontitle> Unnumbered</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>Section within unnumbered</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>Section within unnumbered</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 <float identifier="unnumbered-float" type="Text" number="5" endspaces=" "><floattype> Text</floattype><floatname> unnumbered float</floatname>
 <para>unnum
@@ -2114,7 +2114,7 @@ $result_converted{'xml'}->{'numbering_captions_listoffloats'} = '<node identifie
 <chapter><sectiontitle> Chapter with unnumbsubsec</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>unnumbered sec</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>unnumbered sec</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 <float identifier="Chapter-with-subsec-float" type="Text" number="2.1" endspaces=" "><floattype> Text</floattype><floatname> Chapter with subsec float</floatname>
 <para>Chap

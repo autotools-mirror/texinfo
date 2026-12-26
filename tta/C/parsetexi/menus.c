@@ -178,7 +178,7 @@ handle_menu_entry_separators (ELEMENT **current_inout, const char **line_inout)
         }
 
       menu_entry = new_element (ET_menu_entry);
-      leading_text = new_text_element (ET_menu_entry_leading_text);
+      leading_text = new_text_element (ET_normal_text);
       /* transfer source marks from removed menu star to leading text */
       transfer_source_marks (menu_star_element, leading_text, 0);
       destroy_element (menu_star_element);
@@ -403,8 +403,7 @@ end_line_menu_entry (ELEMENT *current)
       for (i = 0; i < menu_entry->e.c->contents.number; i++)
         {
           ELEMENT *arg = menu_entry->e.c->contents.list[i];
-          if (arg->type == ET_menu_entry_leading_text
-              || arg->type == ET_normal_text)
+          if (arg->type == ET_normal_text)
             current = merge_text (current, arg->e.text->text,
                                   arg->e.text->end, arg);
           else

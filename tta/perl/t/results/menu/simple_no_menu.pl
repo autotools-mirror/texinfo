@@ -24,7 +24,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
     *preformatted C1
      {normal_text:comment\\n}
    *menu_entry C6 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:menu entry name }
     {normal_text:: }
@@ -37,7 +37,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
      *preformatted C1
       {normal_text:description\\n}
    *menu_entry C4 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-name}
@@ -47,7 +47,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
      *preformatted C1
       {normal_text:description new\\n}
    *menu_entry C6 l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:other entry}
     {normal_text:: }
@@ -60,7 +60,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{last}
@@ -76,7 +76,7 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
      {after_menu_description_line:\\n}
      {normal_text:new comment\\n}
    *menu_entry C4 l14
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{last-node-entry}
@@ -191,15 +191,15 @@ $result_converted{'xml'}->{'simple_no_menu'} = '<preamblebeforebeginning>
 </para>
 <menu endspaces=" ">
 <menucomment><pre xml:space="preserve">comment
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menutitle>menu entry name </menutitle>: <menunode>node</menunode>.    <menudescription><pre xml:space="preserve">description
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>node name</menunode>::                <menudescription><pre xml:space="preserve">description new
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>other entry</menutitle>: <menunode>node</menunode>,    <menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>last</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry>* <menutitle>menu entry name </menutitle>: <menunode>node</menunode>.    <menudescription><pre xml:space="preserve">description
+</pre></menudescription></menuentry><menuentry>* <menunode>node name</menunode>::                <menudescription><pre xml:space="preserve">description new
+</pre></menudescription></menuentry><menuentry>* <menutitle>other entry</menutitle>: <menunode>node</menunode>,    <menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>last</menunode>::<menudescription><pre xml:space="preserve">
                  description next line
                  still description
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 new comment
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>last node entry </menunode>::<menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry>* <menunode>last node entry </menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <para>After menu.

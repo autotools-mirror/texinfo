@@ -35,7 +35,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C6 direntry_dircategory.texi:l7
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_name C1
       {normal_text:foo}
      {normal_text:: }
@@ -69,7 +69,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 direntry_dircategory.texi:l12
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C2
      |node_content:A{0|1}
      |normalized_target:{aaa}
@@ -121,7 +121,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C6 direntry_dircategory.texi:l25
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:in text}
     {normal_text:: }
@@ -146,7 +146,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 direntry_dircategory.texi:l29
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter}

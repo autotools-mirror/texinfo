@@ -16,7 +16,7 @@ $result_tree_text{'example_in_menu_comment'} = '*document_root C1
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l2
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{entry}
@@ -158,7 +158,7 @@ $result_converted_errors{'html'}->{'example_in_menu_comment'} = '* W |must speci
 
 
 $result_converted{'xml'}->{'example_in_menu_comment'} = '<menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>entry</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>entry</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre><example endspaces=" ">
 <pre xml:space="preserve">in 

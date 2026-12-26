@@ -46,7 +46,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chapter-node}
@@ -56,7 +56,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{part-chapter-node}

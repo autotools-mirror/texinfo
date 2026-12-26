@@ -50,7 +50,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{An-anchor}
@@ -60,7 +60,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
      *preformatted C1
       {normal_text:menu entry pointing to the anchor.\\n}
    *menu_entry C4 l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap}
@@ -70,7 +70,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l12
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_0021Named_0021}
@@ -271,9 +271,9 @@ $result_converted{'xml'}->{'menu_pointing_to_anchor_nodes'} = '<node identifier=
 <namedanchor><anchoridentifier identifier="_0021Named_0021">!Named!</anchoridentifier><anchorname> named title</anchorname></namedanchor>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>An anchor</menunode>::                <menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>!Named!</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>An anchor</menunode>::                <menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
+</pre></menudescription></menuentry><menuentry>* <menunode>chap</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>!Named!</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

@@ -12320,12 +12320,11 @@ html_convert_menu_entry_type (CONVERTER *self, const enum element_type type,
 
   memset (menu_entry_separators, 0, 2 * sizeof (const ELEMENT *));
 
-  for (i = 0; i < element->e.c->contents.number; i++)
+  menu_entry_leading_text = element->e.c->contents.list[0];
+  for (i = 1; i < element->e.c->contents.number; i++)
     {
       ELEMENT *arg = element->e.c->contents.list[i];
-      if (arg->type == ET_menu_entry_leading_text)
-        menu_entry_leading_text = arg;
-      else if (arg->type == ET_menu_entry_name)
+      if (arg->type == ET_menu_entry_name)
         name_entry = arg;
       else if (arg->type == ET_menu_entry_description)
         menu_description = arg;

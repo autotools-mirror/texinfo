@@ -151,7 +151,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l35
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node_005fimage}
@@ -168,7 +168,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
         {normal_text:image_in_description}
       {normal_text:\\n}
    *menu_entry C6 l36
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      *normal_command@image C1 l36
      |input_encoding_name:{utf-8}
@@ -493,8 +493,8 @@ T
 </tableitem></tableentry></table>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode><image where="inline"><imagefile>node_image</imagefile></image></menunode>:: <menudescription><pre xml:space="preserve"><image where="inline"><imagefile>image_in_description</imagefile></image>
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle><image where="inline"><imagefile>in_menu_entry_name</imagefile></image></menutitle>: <menunode>(somewhere)<image where="inline"><imagefile>extnode</imagefile></image></menunode>.<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode><image where="inline"><imagefile>node_image</imagefile></image></menunode>:: <menudescription><pre xml:space="preserve"><image where="inline"><imagefile>image_in_description</imagefile></image>
+</pre></menudescription></menuentry><menuentry>* <menutitle><image where="inline"><imagefile>in_menu_entry_name</imagefile></image></menutitle>: <menunode>(somewhere)<image where="inline"><imagefile>extnode</imagefile></image></menunode>.<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 <image where="inline"><imagefile>in_menu_comment</imagefile></image>
 </pre></menucomment></menu>

@@ -94,7 +94,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l26
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -110,7 +110,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l27
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -127,7 +127,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l28
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
@@ -147,7 +147,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l29
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -168,7 +168,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l30
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{4|4}
@@ -189,7 +189,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l31
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |manual_content:A{1|3}
      {normal_text:(}
@@ -216,7 +216,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l32
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{4|4}
@@ -237,7 +237,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l33
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |manual_content:A{1|1}
     |node_content:A{4|4}

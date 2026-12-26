@@ -33,7 +33,7 @@ $result_tree_text{'menu'} = '*document_root C3
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -125,7 +125,7 @@ $result_tree_text{'menu'} = '*document_root C3
        {normal_text:itemize}
        {spaces_after_argument:\\n}
    *menu_entry C4 l30
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -141,7 +141,7 @@ $result_tree_text{'menu'} = '*document_root C3
      {normal_text:comment\\n}
      {empty_line:\\n}
    *menu_entry C4 l34
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -153,7 +153,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:description\\n}
       {normal_text:in description\\n}
    *menu_entry C4 l36
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |manual_content:A{1|1}
      {normal_text:(}
@@ -172,7 +172,7 @@ $result_tree_text{'menu'} = '*document_root C3
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l39
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C3
      |manual_content:A{1|1}
       {normal_text:(}
@@ -264,7 +264,7 @@ $result_tree_text{'menu'} = '*document_root C3
         {normal_text:itemize}
         {spaces_after_argument:\\n}
     *menu_entry C4 l63
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C3
      |manual_content:A{1|1}
       {normal_text:(}
@@ -280,7 +280,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:detailcomment\\n}
       {empty_line:\\n}
     *menu_entry C4 l67
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C3
      |manual_content:A{1|1}
       {normal_text:(}
@@ -292,7 +292,7 @@ $result_tree_text{'menu'} = '*document_root C3
        {normal_text:detaildescription\\n}
        {normal_text:in detaildescription\\n}
     *menu_entry C4 l69
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C3
      |manual_content:A{1|1}
       {normal_text:(}

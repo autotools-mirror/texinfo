@@ -27,7 +27,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C6 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      *normal_command@sc C1 l5
       *brace_container C1
@@ -110,7 +110,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C6 l20
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_name C1
       *normal_command@sc C1 l20
        *brace_container C1
@@ -319,7 +319,7 @@ $result_converted{'xml'}->{'sc_in_menu'} = '<preamblebeforebeginning>
 </preamblebeforebeginning><node identifier="first"><nodename> first</nodename></node>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle><sc>value</sc></menutitle>:<menunode><sc>node</sc></menunode>.   <menudescription><pre xml:space="preserve"><sc>descrip tion</sc>
+<menuentry>* <menutitle><sc>value</sc></menutitle>:<menunode><sc>node</sc></menunode>.   <menudescription><pre xml:space="preserve"><sc>descrip tion</sc>
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 <sc>menu comment</sc>
 
@@ -334,7 +334,7 @@ $result_converted{'xml'}->{'sc_in_menu'} = '<preamblebeforebeginning>
 
 <example endspaces=" ">
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menutitle><sc>example value</sc></menutitle>:<menunode>(dir)<sc>example node</sc></menunode>.   <menudescription><pre xml:space="preserve"><sc>example descrip tion</sc>
+<menuentry>* <menutitle><sc>example value</sc></menutitle>:<menunode>(dir)<sc>example node</sc></menunode>.   <menudescription><pre xml:space="preserve"><sc>example descrip tion</sc>
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 <sc>example comment</sc>
 </pre></menucomment></menu>

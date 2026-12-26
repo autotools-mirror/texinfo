@@ -42,7 +42,7 @@ $result_tree_text{'menu_pointing_to_anchor'} = '*document_root C3
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{An-anchor}
@@ -169,7 +169,7 @@ $result_converted{'xml'}->{'menu_pointing_to_anchor'} = '<node identifier="Top">
 <anchor identifier="An-anchor">An anchor</anchor>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>An anchor</menunode>::                <menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
+<menuentry>* <menunode>An anchor</menunode>::                <menudescription><pre xml:space="preserve">menu entry pointing to the anchor.
 </pre></menudescription></menuentry></menu>
 </top>
 ';

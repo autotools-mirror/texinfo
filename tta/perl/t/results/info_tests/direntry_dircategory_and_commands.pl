@@ -25,7 +25,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C6 l3
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_name C1
       {normal_text:foo}
      {normal_text:: }
@@ -59,7 +59,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l8
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C2
      |node_content:A{0|1}
      |normalized_target:{aaa}

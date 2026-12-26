@@ -30,7 +30,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l5
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
      |normalized_target:{second}
@@ -51,7 +51,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
      {normal_text:Menu comment\\n}
      {empty_line:\\n}
    *menu_entry C4 l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-first}
@@ -69,7 +69,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
      *block_line_arg C1
       {spaces_before_argument:\\n}
     *menu_entry C4 l13
-     {menu_entry_leading_text:* }
+     {normal_text:* }
      *menu_entry_node C1
      |node_content:A{0|0}
      |normalized_target:{second}
@@ -85,7 +85,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
       {normal_text:detailmenu}
       {spaces_after_argument:\\n}
    *menu_entry C4 l15
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{second}
@@ -267,17 +267,17 @@ $result_converted{'xml'}->{'entry_after_detailmenu'} = '<node identifier="Top"><
 
 <menu endspaces=" ">
 <detailmenu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>second</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>second</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></detailmenu>
 <menucomment><pre xml:space="preserve">
 Menu comment
 
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap first</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry>* <menunode>chap first</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre></menucomment><detailmenu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>second</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>second</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></detailmenu>
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>second</menunode>::<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>second</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="chap-first"><nodename> chap first</nodename><nodenext automatic="on"> second</nodenext><nodeprev automatic="on"> Top</nodeprev><nodeup automatic="on"> Top</nodeup></node>

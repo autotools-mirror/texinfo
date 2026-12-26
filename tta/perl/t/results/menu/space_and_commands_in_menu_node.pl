@@ -33,7 +33,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-b}
@@ -43,7 +43,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{chap-b}
@@ -55,7 +55,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{chap-b}
@@ -65,7 +65,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C4
     |node_content:A{0|3}
     |normalized_target:{chap-b}
@@ -78,7 +78,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{chap-b}
@@ -90,7 +90,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{chap-b}
@@ -102,7 +102,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:label}
     {normal_text:: }
@@ -117,7 +117,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l12
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:label}
     {normal_text:: }
@@ -130,7 +130,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 l13
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:label}
     {normal_text:: }
@@ -374,15 +374,15 @@ $result_converted{'xml'}->{'space_and_commands_in_menu_node'} = '<node identifie
 <top><sectiontitle> top</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>chap  b</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap &noeos; b</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap b</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap<spacecmd type="spc"/><spacecmd type="spc"/>b</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap<spacecmd type="spc"/> b</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>chap <spacecmd type="spc"/>b</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>label</menutitle>: <menunode>chap &noeos; b</menunode>.<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>label</menutitle>: <menunode>chap b</menunode>.<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>label</menutitle>: <menunode>chap <spacecmd type="spc"/><spacecmd type="spc"/>b</menunode>.<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>chap  b</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>chap &noeos; b</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>chap b</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>chap<spacecmd type="spc"/><spacecmd type="spc"/>b</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>chap<spacecmd type="spc"/> b</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>chap <spacecmd type="spc"/>b</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>label</menutitle>: <menunode>chap &noeos; b</menunode>.<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>label</menutitle>: <menunode>chap b</menunode>.<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menutitle>label</menutitle>: <menunode>chap <spacecmd type="spc"/><spacecmd type="spc"/>b</menunode>.<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

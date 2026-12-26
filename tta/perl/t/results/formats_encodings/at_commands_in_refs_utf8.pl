@@ -48,7 +48,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l8
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
     |normalized_target:{-_007b-_007d}
@@ -62,7 +62,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C17
     |node_content:A{0|16}
     |normalized_target:{-_0021-_002e-_002e-_003f-_0040}
@@ -88,7 +88,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C9
     |node_content:A{0|8}
     |normalized_target:{_0040-_007b-_007d-_005c-_0023}
@@ -111,7 +111,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C9
     |node_content:A{0|8}
     |normalized_target:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
@@ -134,7 +134,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l12
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
     |normalized_target:{error_002d_002d_003e-_20ac-_00a1}
@@ -151,7 +151,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l13
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
     |normalized_target:{_00aa-_00ba-_00bf}
@@ -168,7 +168,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l14
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C6
     |node_content:A{0|5}
     |normalized_target:{a-b-_00e5}
@@ -186,7 +186,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l15
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C25
     |node_content:A{0|24}
     |normalized_target:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
@@ -233,7 +233,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l16
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C21
     |node_content:A{0|20}
     |normalized_target:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
@@ -287,7 +287,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l17
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C13
     |node_content:A{0|12}
     |normalized_target:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
@@ -323,7 +323,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l18
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
     |normalized_target:{_0131-_1e14-_1e08}
@@ -347,7 +347,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l19
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C11
     |node_content:A{0|10}
     |normalized_target:{_201c-_201d-_2018-_2019-_201e-_201a}
@@ -373,7 +373,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l20
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C11
     |node_content:A{0|10}
     |normalized_target:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
@@ -399,7 +399,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l21
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{_0060_0060-_0027_0027-_002d_002d_002d-_002d_002d-_0060-_0027}
@@ -409,7 +409,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l22
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
     |normalized_target:{AAA-AAA-BBB}
@@ -432,7 +432,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l23
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
     |normalized_target:{CCC-CCC-DDD}
@@ -455,7 +455,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l24
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{someone_0040somewher-no_005fexplain_0040there}
@@ -478,7 +478,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l25
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{f_002d_002dile1-f_002d_002dile}
@@ -504,7 +504,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l26
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{-_0040-_007b_007d-_002e-}
@@ -518,7 +518,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l27
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C17
     |node_content:A{0|16}
     |normalized_target:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
@@ -570,7 +570,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l28
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C13
     |node_content:A{0|12}
     |normalized_target:{env-code-option-samp-command-file-C_002dx-ESC}
@@ -609,7 +609,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l29
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C2
     |node_content:A{0|1}
     |normalized_target:{8_002e27in}
@@ -622,7 +622,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l30
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{sansserif-slanted}
@@ -638,7 +638,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l31
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{indicateurl}
@@ -650,7 +650,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l32
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{gH-3rd}
@@ -666,7 +666,7 @@ $result_tree_text{'at_commands_in_refs_utf8'} = '*document_root C55
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l33
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C5
     |node_content:A{0|4}
     |normalized_target:{http_003a_002f_002fsomewhere_005faaa-url-_002fman_002ecgi_002f1_002fls}

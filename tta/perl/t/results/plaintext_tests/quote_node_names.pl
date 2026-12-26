@@ -227,7 +227,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 nodequote.texi:l34
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C3
     |node_content:A{0|2}
     |normalized_target:{blah_003ablah}
@@ -241,7 +241,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 nodequote.texi:l35
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:the topic}
     {normal_text::}
@@ -258,7 +258,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 nodequote.texi:l36
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{normal-node}
@@ -268,7 +268,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C6 nodequote.texi:l37
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C3
      {normal_text:funny}
      *normal_command@asis C1 nodequote.texi:l37
@@ -287,7 +287,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C5 nodequote.texi:l38
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:(man}
     {normal_text::}

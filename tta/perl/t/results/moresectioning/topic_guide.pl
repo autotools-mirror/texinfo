@@ -40,7 +40,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 topic_guide.texi:l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide1}
@@ -50,7 +50,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      *preformatted C1
       {normal_text:the easy way\\n}
    *menu_entry C4 topic_guide.texi:l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide2}
@@ -92,7 +92,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 topic_guide.texi:l20
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{topic1}
@@ -102,7 +102,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      *preformatted C1
       {normal_text:topic1 description\\n}
    *menu_entry C4 topic_guide.texi:l21
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{topic2}
@@ -112,7 +112,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      *preformatted C1
       {normal_text:topic2 description\\n}
    *menu_entry C4 topic_guide.texi:l22
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{topic5}
@@ -161,7 +161,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {normal_text:More information\\n}
      {empty_line:\\n}
    *menu_entry C4 topic_guide.texi:l33
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide1}
@@ -215,7 +215,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {normal_text:More information\\n}
      {empty_line:\\n}
    *menu_entry C4 topic_guide.texi:l44
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide1}
@@ -303,7 +303,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {normal_text:More information\\n}
      {empty_line:\\n}
    *menu_entry C4 topic_guide.texi:l65
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide2}
@@ -354,7 +354,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {normal_text:More information\\n}
      {empty_line:\\n}
    *menu_entry C4 topic_guide.texi:l76
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide1}
@@ -364,7 +364,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      *preformatted C1
       {normal_text:guide 1\\n}
    *menu_entry C4 topic_guide.texi:l77
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide2}
@@ -406,7 +406,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 topic_guide.texi:l86
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{topic5}
@@ -416,7 +416,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      *preformatted C1
       {normal_text:topic5 description\\n}
    *menu_entry C4 topic_guide.texi:l87
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{topic4}

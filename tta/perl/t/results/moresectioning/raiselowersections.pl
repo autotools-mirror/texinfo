@@ -33,7 +33,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Chapter}
@@ -43,7 +43,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Second-chapter}
@@ -91,7 +91,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
        >{normal_text:include}
        >{spaces_after_argument:\\n}
    *menu_entry C4 l15
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Chapter-in-included-file}
@@ -193,7 +193,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_file.texi:l16
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Section}
@@ -233,7 +233,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 section_file.texi:l23
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{Subsection}

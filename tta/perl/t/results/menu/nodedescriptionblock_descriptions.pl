@@ -33,7 +33,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{toto}
@@ -43,7 +43,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l6
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{titi}
@@ -53,7 +53,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
      *preformatted C1
       {normal_text:desc of titi\\n}
    *menu_entry C6 l7
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_name C1
      {normal_text:name of other}
     {normal_text:: }
@@ -69,7 +69,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     *preformatted C1
      {after_menu_description_line:\\n}
    *menu_entry C4 l9
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{a-somewhat-long-node-without-description-nor-following-space}
@@ -79,7 +79,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node-double-nodedescriptionblock}
@@ -698,12 +698,12 @@ $result_converted{'xml'}->{'nodedescriptionblock_descriptions'} = '<node identif
 <top><sectiontitle> test of nodedescriptionblock used in menu</sectiontitle>
 
 <menu endspaces=" ">
-<menuentry><menuleadingtext>* </menuleadingtext><menunode>toto</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>titi</menunode>::  <menudescription><pre xml:space="preserve">desc of titi
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menutitle>name of other</menutitle>: <menunode>other</menunode>.<menudescription><pre xml:space="preserve">
+<menuentry>* <menunode>toto</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>titi</menunode>::  <menudescription><pre xml:space="preserve">desc of titi
+</pre></menudescription></menuentry><menuentry>* <menutitle>name of other</menutitle>: <menunode>other</menunode>.<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>a somewhat long node without description nor following space</menunode>::<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry><menuleadingtext>* </menuleadingtext><menunode>node double nodedescriptionblock</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry>* <menunode>a somewhat long node without description nor following space</menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>* <menunode>node double nodedescriptionblock</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 </top>

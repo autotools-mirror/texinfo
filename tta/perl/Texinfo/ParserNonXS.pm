@@ -5645,7 +5645,7 @@ sub _handle_menu_entry_separators($$$$$$) {
         = Texinfo::TreeElement::new({ 'type' => 'menu_entry',
                                        'parent' => $current, });
       my $leading_text
-        = Texinfo::TreeElement::new({ 'type' => 'menu_entry_leading_text',
+        = Texinfo::TreeElement::new({ 'type' => 'normal_text',
                                       'text' => $star_leading_spaces,});
       # transfer source marks from removed menu star to leading text
       _transfer_source_marks($menu_star_element, $leading_text);

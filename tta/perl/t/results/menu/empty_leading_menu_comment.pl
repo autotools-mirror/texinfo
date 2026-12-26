@@ -28,7 +28,7 @@ $result_tree_text{'empty_leading_menu_comment'} = '*document_root C2
     *preformatted C1
      {empty_line:\\n}
    *menu_entry C4 l5
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C4
     |manual_content:A{1|1}
     |node_content:A{3|3}
@@ -137,7 +137,7 @@ $result_converted{'xml'}->{'empty_leading_menu_comment'} = '<node identifier="fi
 
 <menu endspaces=" ">
 <menucomment><pre xml:space="preserve">
-</pre></menucomment><menuentry><menuleadingtext>* </menuleadingtext><menunode>(f)b</menunode>:: <menudescription><pre xml:space="preserve">desc
+</pre></menucomment><menuentry>* <menunode>(f)b</menunode>:: <menudescription><pre xml:space="preserve">desc
 </pre></menudescription></menuentry></menu>
 ';
 

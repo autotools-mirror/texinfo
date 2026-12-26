@@ -54,7 +54,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 short_topic_guide.texi:l10
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{topic1}
@@ -64,7 +64,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
      *preformatted C1
       {normal_text:topic1 description\\n}
    *menu_entry C4 short_topic_guide.texi:l11
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{topic3}
@@ -110,7 +110,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
      {normal_text:More information\\n}
      {empty_line:\\n}
    *menu_entry C4 short_topic_guide.texi:l20
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide1}
@@ -158,7 +158,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
      {normal_text:More information\\n}
      {empty_line:\\n}
    *menu_entry C4 short_topic_guide.texi:l29
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide1}
@@ -168,7 +168,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
      *preformatted C1
       {normal_text:guide 1\\n}
    *menu_entry C4 short_topic_guide.texi:l30
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide2}
@@ -212,7 +212,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
      {normal_text:More information\\n}
      {empty_line:\\n}
    *menu_entry C4 short_topic_guide.texi:l41
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{guide2}
@@ -251,7 +251,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
     *block_line_arg C1
      {spaces_before_argument:\\n}
    *menu_entry C4 short_topic_guide.texi:l48
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{topic3}
@@ -261,7 +261,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
      *preformatted C1
       {normal_text:topic3 description\\n}
    *menu_entry C4 short_topic_guide.texi:l49
-    {menu_entry_leading_text:* }
+    {normal_text:* }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{topic4}
