@@ -44,7 +44,6 @@
   ty_flag(text) \
   ty_flag(command) \
   ty_flag(container) \
-  ty_flag(leading_space) \
-  ty_flag(trailing_space)
+  ty_flag(leading_space)
 
 #endif

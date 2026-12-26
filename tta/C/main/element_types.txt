@@ -27,8 +27,6 @@
 # Flags for text elements:
 #  leading_space: text elements with spaces appearing before actual text.
 #                 To keep in sync with Perl parser %leading_space_types.
-#  trailing_spaces: text elements with spaces appearing after actual text.
-#                   To keep in sync with Perl parser %trailing_space_types
 #  ignorable_text: used in reader to determine the token category.
 
 
@@ -41,7 +39,7 @@ normal_command                       command
 # For text elements
 after_menu_description_line               text
 space_at_end_menu_node                    text
-empty_line                                text,leading_space,trailing_space
+empty_line                                text,leading_space
 raw                                       text
 ignorable_spaces_after_command            text,leading_space,ignorable_text
 spaces_at_end                             text,ignorable_text

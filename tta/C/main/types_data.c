@@ -9,7 +9,7 @@ const TYPE_DATA type_data[] = {
 {"normal_command", TF_command, CM_NONE},
 {"after_menu_description_line", TF_text, CM_NONE},
 {"space_at_end_menu_node", TF_text, CM_NONE},
-{"empty_line", TF_text | TF_leading_space | TF_trailing_space, CM_NONE},
+{"empty_line", TF_text | TF_leading_space, CM_NONE},
 {"raw", TF_text, CM_NONE},
 {"ignorable_spaces_after_command", TF_text | TF_leading_space | TF_ignorable_text, CM_NONE},
 {"spaces_at_end", TF_text | TF_ignorable_text, CM_NONE},

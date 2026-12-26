@@ -376,12 +376,6 @@ foreach my $type ('empty_line', 'ignorable_spaces_after_command',
   $leading_space_types{$type} = 1;
 }
 
-# To keep in sync with XS main/element_types.txt trailing_space flag
-my %trailing_space_types;
-foreach my $type ('empty_line') {
-  $trailing_space_types{$type} = 1;
-}
-
 my %command_ignore_space_after;
 foreach my $command ('anchor', 'hyphenation', 'caption', 'namedanchor',
                      'shortcaption', 'sortas', 'seeentry', 'seealso') {
@@ -3337,7 +3331,7 @@ sub _isolate_leading_trailing($$;$) {
         # keep some special spaces as is when they carry an interesting
         # information and should not be ignored in most cases as
         # spaces_after_argument should
-        if (!$trailing_space_types{$e_type}) {
+        if ($e_type ne 'empty_line') {
           $last_element->{'type'} = 'spaces_after_argument';
         } else {
           print STDERR "NOT ISOLATING SPACES ONLY $i $e_type\n"

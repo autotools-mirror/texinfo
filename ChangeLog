@@ -1,5 +1,15 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/api_for_swig/swig_element_types.h,
+	tta/C/main/element_types.txt, tta/C/main/types_data.h,
+	tta/C/parsetexi/parser.c (isolate_leading_trailing),
+	tta/perl/Texinfo/ParserNonXS.pm (_isolate_leading_trailing): instead
+	of checking trailing_space type, check that the type is not empty_line
+	as it is the only type that is trailing_space.  Remove trailing_space
+	flag.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/api_for_swig/swig_element_types.h (TXI_CM_FLAGS_LIST)
 	(TXI_CM_OTHER_FLAGS_LIST): move preformatted_code command flag to
 	TXI_CM_OTHER_FLAGS_LIST.

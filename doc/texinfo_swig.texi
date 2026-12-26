@@ -907,9 +907,6 @@ Container type
 
 @item leading_space
 Text type of elements holding ignorable leading spaces.
-
-@item trailing_space
-Text type of elements holding ignorable trailing spaces.
 @end table
 
 Builtin @@-commands (not user-defined macros) have a unique @dfn{command data

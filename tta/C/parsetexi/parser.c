@@ -1142,7 +1142,7 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
                                                last_element);
           if (spaces_element == last_element)
             {
-              if (!(type_data[last_element->type].flags & TF_trailing_space))
+              if (last_element->type != ET_empty_line)
                 /* keep some special spaces as is when they carry an interesting
                    information and should not be ignored in most cases as
                    spaces_after_argument should */
