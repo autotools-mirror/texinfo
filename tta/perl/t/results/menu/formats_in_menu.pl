@@ -59,7 +59,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
         {spaces_after_argument:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *menu_entry C4 l10
     {normal_text:* }
     *menu_entry_node C3
@@ -125,7 +125,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
       {normal_text:\\n}
    *menu_comment C3
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
     *normal_command@example C3 l24
      *arguments_line C1
       *line_arg C1

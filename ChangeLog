@@ -1,5 +1,18 @@
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/main/element_types.txt, tta/C/parsetexi/end_line.c (end_line),
+	tta/C/structuring_transfo/structuring.c
+	(new_complete_menu_master_menu),
+	tta/C/structuring_transfo/transformations.c (regenerate_master_menu),
+	tta/perl/Texinfo/ParserNonXS.pm (_end_line),
+	tta/perl/Texinfo/Structuring.pm (new_complete_menu_master_menu),
+	tta/perl/Texinfo/TransformationsNonXS.pm (regenerate_master_menu):
+	leave an empty_line type instead of setting a specific
+	after_menu_description_line type.  Remove after_menu_description_line.
+	Update converter.
+
+2026-12-26  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/element_types.txt, tta/C/parsetexi/indices.c
 	(set_non_ignored_space_in_index_before_command),
 	tta/perl/Texinfo/ParserNonXS.pm

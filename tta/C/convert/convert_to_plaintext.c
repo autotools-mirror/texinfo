@@ -4009,7 +4009,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
 
   if (type_data[type].flags & TF_text)
     {
-      if (type == ET_empty_line || type == ET_after_menu_description_line)
+      if (type == ET_empty_line)
         {
           enum command_id context_cmd
              = *top_(command) (&self_plaintext->context);

@@ -67,7 +67,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text:.\\n}
    *menu_comment C1
     *preformatted C2
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:heading\\n}
    *menu_entry C4 sectioning.texi:l13
     {normal_text:* }
@@ -82,7 +82,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text:node in between\\n}
    *menu_comment C1
     *preformatted C3
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:heading \\n}
      {normal_text:or not ?\\n}
    *menu_entry C4 sectioning.texi:l18
@@ -97,7 +97,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text:node 2\\n}
    *menu_comment C1
     *preformatted C3
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:heading with spaces around\\n}
      {empty_line:\\n}
    *menu_entry C4 sectioning.texi:l22
@@ -122,7 +122,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C3
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:description here\\n}
      {empty_line:\\n}
    *normal_command@end C1 sectioning.texi:l27
@@ -197,7 +197,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text:nu\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@end C1 sectioning.texi:l38
    |text_arg:{menu}
     *line_arg C3

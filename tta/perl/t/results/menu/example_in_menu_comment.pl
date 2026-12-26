@@ -27,7 +27,7 @@ $result_tree_text{'example_in_menu_comment'} = '*document_root C1
       {normal_text:\\n}
    *menu_comment C3
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
     *normal_command@example C3 l4
      *arguments_line C1
       *line_arg C1

@@ -59,7 +59,7 @@ $result_tree_text{'example_in_menu_description'} = '*document_root C3
         {spaces_after_argument:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@end C1 l12
    |text_arg:{menu}
     *line_arg C3

@@ -29,7 +29,7 @@ $result_tree_text{'detailmenu'} = '*document_root C1
       {normal_text:Your rights.\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@detailmenu C3 l5
    |global_command_number:{1}
     *arguments_line C1

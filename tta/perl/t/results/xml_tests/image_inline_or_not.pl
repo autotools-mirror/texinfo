@@ -192,7 +192,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C3
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      *normal_command@image C1 l38
      |input_encoding_name:{utf-8}
       *brace_arg C1

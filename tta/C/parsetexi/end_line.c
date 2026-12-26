@@ -2009,11 +2009,7 @@ end_line (ELEMENT *current)
           add_to_element_contents (current, e);
 
           current = e;
-          e = new_text_element (ET_after_menu_description_line);
-          text_append (e->e.text, empty_line->e.text->text);
-          transfer_source_marks (empty_line, e, 0);
-          destroy_element (empty_line);
-          add_to_contents_as_array (current, e);
+          add_to_contents_as_array (current, empty_line);
 
           debug ("C|MENU: END DESCRIPTION, OPEN COMMENT");
         }

@@ -932,8 +932,7 @@ regenerate_master_menu (DOCUMENT *document, int use_sections)
         there is a last menu entry, add a menu comment containing an empty line
         after it
          */
-          ELEMENT *after_line
-              = new_text_element (ET_after_menu_description_line);
+          ELEMENT *after_line = new_text_element (ET_empty_line);
           ELEMENT *menu_comment = new_element (ET_menu_comment);
           insert_into_contents (last_menu, menu_comment, index);
           index++;

@@ -73,7 +73,7 @@ $result_tree_text{'simple'} = '*document_root C1
       {normal_text:                 still description\\n}
    *menu_comment C1
     *preformatted C2
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:new comment\\n}
    *menu_entry C4 l14
     {normal_text:* }

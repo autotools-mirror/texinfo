@@ -37,7 +37,6 @@ definfoenclose_command               command    definfoenclose_command
 normal_command                       command
 
 # For text elements
-after_menu_description_line               text
 space_at_end_menu_node                    text
 empty_line                                text,leading_space
 # macro body, ignored inline and block arg, lineraw command arg, verb,

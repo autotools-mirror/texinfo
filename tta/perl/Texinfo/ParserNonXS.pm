@@ -4956,11 +4956,7 @@ sub _end_line($$$) {
                                         'parent' => $current,
                                         'contents' => [] });
       $current = $current->{'contents'}->[-1];
-      my $after_menu_description_line =
-        Texinfo::TreeElement::new({'type' => 'after_menu_description_line',
-                                   'text' => $empty_line->{'text'},});
-      _transfer_source_marks($empty_line, $after_menu_description_line);
-      push @{$current->{'contents'}}, $after_menu_description_line;
+      push @{$current->{'contents'}}, $empty_line;
       print STDERR "MENU: END DESCRIPTION, OPEN COMMENT\n"
                                    if ($self->{'conf'}->{'DEBUG'});
     } elsif (_top_context($self) eq 'ct_paragraph') {

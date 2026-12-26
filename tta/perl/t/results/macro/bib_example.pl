@@ -1071,7 +1071,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@end C1 bib-example.texi:l37
    |text_arg:{menu}
     *line_arg C3

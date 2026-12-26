@@ -28,7 +28,7 @@ $result_tree_text{'table_not_closed_in_menu_comment'} = '*document_root C1
       {normal_text:desc\\n}
    *menu_comment C2
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
     *normal_command@table C2 l4
      *arguments_line C1
       *line_arg C3

@@ -72,7 +72,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
        {normal_text:                   bbbbb\\n}
     *menu_comment C1
      *preformatted C2
-      {after_menu_description_line:\\n}
+      {empty_line:\\n}
       {normal_text:menutitle\\n}
     *normal_command@end C1 l12
     |text_arg:{direntry}

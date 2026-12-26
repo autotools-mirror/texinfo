@@ -37,7 +37,7 @@ $result_tree_text{'space_at_menu_end'} = '*document_root C2
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}
     *line_arg C3

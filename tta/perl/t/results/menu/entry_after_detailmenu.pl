@@ -62,7 +62,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@detailmenu C3 l12
    |global_command_number:{2}
     *arguments_line C1

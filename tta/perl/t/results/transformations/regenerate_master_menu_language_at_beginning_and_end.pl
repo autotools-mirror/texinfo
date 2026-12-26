@@ -67,7 +67,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@detailmenu C4
     *arguments_line C1
      *line_arg C1

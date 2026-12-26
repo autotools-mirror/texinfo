@@ -2889,8 +2889,7 @@ sub _convert($$) {
     # First handle empty lines. This has to be done before the handling
     # of text below to be sure that an empty line is always processed
     # especially
-    if ($type eq 'empty_line'
-        or $type eq 'after_menu_description_line') {
+    if ($type eq 'empty_line') {
       $self->{'text_element_context'}->[-1]->{'counter'} = 0;
       if ($element->{'text'} =~ /\f/) {
         my $result = _get_form_feeds($element->{'text'});

@@ -48,7 +48,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
       {normal_text:\\n}
    *menu_comment C2
     *preformatted C4
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      *normal_command@sc C1 l7
       *brace_container C1
        {normal_text:menu comment}
@@ -135,7 +135,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
        {normal_text:\\n}
     *menu_comment C1
      *preformatted C3
-      {after_menu_description_line:\\n}
+      {empty_line:\\n}
       *normal_command@sc C1 l22
        *brace_container C1
         {normal_text:example comment}

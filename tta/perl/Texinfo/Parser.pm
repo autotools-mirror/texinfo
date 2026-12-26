@@ -542,12 +542,9 @@ The text elements may have the following types:
 
 =over
 
-=item after_menu_description_line
-
 =item space_at_end_menu_node
 
-Space after a node in the menu entry, when there is no description,
-and space appearing after the description line.
+Space after a node in the menu entry, when there is no description.
 
 =item delimiter
 

@@ -74,7 +74,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:AAA\\n}
    *menu_comment C4
     *preformatted C3
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:CCC\\n}
      {empty_line:\\n}
     *normal_command@itemize C3 l17
@@ -137,7 +137,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C3
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:comment\\n}
      {empty_line:\\n}
    *menu_entry C4 l34
@@ -165,7 +165,7 @@ $result_tree_text{'menu'} = '*document_root C3
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@detailmenu C9 l38
    |global_command_number:{1}
     *arguments_line C1
@@ -213,7 +213,7 @@ $result_tree_text{'menu'} = '*document_root C3
        {normal_text:detailAAA\\n}
     *menu_comment C4
      *preformatted C3
-      {after_menu_description_line:\\n}
+      {empty_line:\\n}
       {normal_text:detailCCC\\n}
       {empty_line:\\n}
      *normal_command@itemize C3 l50
@@ -276,7 +276,7 @@ $result_tree_text{'menu'} = '*document_root C3
        {normal_text:\\n}
     *menu_comment C1
      *preformatted C3
-      {after_menu_description_line:\\n}
+      {empty_line:\\n}
       {normal_text:detailcomment\\n}
       {empty_line:\\n}
     *menu_entry C4 l67
@@ -304,7 +304,7 @@ $result_tree_text{'menu'} = '*document_root C3
        {normal_text:\\n}
     *menu_comment C1
      *preformatted C1
-      {after_menu_description_line:\\n}
+      {empty_line:\\n}
     *normal_command@end C1 l71
     |text_arg:{detailmenu}
      *line_arg C3

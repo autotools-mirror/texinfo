@@ -36,7 +36,7 @@ $result_tree_text{'dash_in_menu'} = '*document_root C1
       {normal_text:description --- in.\\n}
    *menu_comment C1
     *preformatted C2
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:comment --- in.\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}

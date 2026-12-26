@@ -3644,8 +3644,7 @@ new_complete_menu_master_menu (ERROR_MESSAGE_LIST *error_messages,
                   /* add a blank line before the detailed node listing */
                   ELEMENT *menu_comment = new_element (ET_menu_comment);
                   ELEMENT *preformatted = new_element (ET_preformatted);
-                  ELEMENT *empty_line
-                     = new_text_element (ET_after_menu_description_line);
+                  ELEMENT *empty_line = new_text_element (ET_empty_line);
 
                   add_to_element_contents (menu_node, menu_comment);
                   add_to_element_contents (menu_comment, preformatted);

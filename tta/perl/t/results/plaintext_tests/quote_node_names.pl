@@ -299,7 +299,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     *menu_entry_description
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@end C1 nodequote.texi:l40
    |text_arg:{menu}
     *line_arg C3

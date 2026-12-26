@@ -192,7 +192,7 @@ NodeBack: [U0]
       {normal_text:nu\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@end C1 complex_sectioning_case.texi:l21
    |text_arg:{menu}
     *line_arg C3

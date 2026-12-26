@@ -67,7 +67,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *menu_entry C6 l9
     {normal_text:* }
     *menu_entry_name C1

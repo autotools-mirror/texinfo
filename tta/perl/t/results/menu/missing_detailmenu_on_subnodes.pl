@@ -54,7 +54,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *menu_entry C4 l8
     {normal_text:* }
     *menu_entry_node C1
@@ -67,7 +67,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C3
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:Chap 2\\n}
      {empty_line:\\n}
    *menu_entry C4 l12

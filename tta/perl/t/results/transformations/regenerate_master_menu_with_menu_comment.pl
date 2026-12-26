@@ -44,7 +44,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C3
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      {normal_text:A MC.\\n}
      {empty_line:\\n}
    *normal_command@detailmenu C4

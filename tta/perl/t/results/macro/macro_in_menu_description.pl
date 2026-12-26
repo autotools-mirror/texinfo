@@ -40,7 +40,7 @@ $result_tree_text{'macro_in_menu_description'} = '*document_root C1
       {normal_text:Your rights.\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
      >SOURCEMARKS
      >macro_expansion<start;1>
       >*macro_call@emptystring C1

@@ -41,7 +41,7 @@ $result_tree_text{'empty_menu_description'} = '*document_root C2
     *menu_entry_description
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}
     *line_arg C3

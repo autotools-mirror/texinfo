@@ -54,7 +54,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
       {normal_text:\\n}
    *menu_comment C1
     *preformatted C1
-     {after_menu_description_line:\\n}
+     {empty_line:\\n}
    *normal_command@detailmenu C3 l8
    |global_command_number:{1}
     *arguments_line C1

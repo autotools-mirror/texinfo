@@ -493,7 +493,7 @@ sub regenerate_master_menu($;$) {
                                      'parent' => $menu_comment});
       push @{$menu_comment->{'contents'}}, $preformatted;
       my $empty_line = Texinfo::TreeElement::new(
-               {'type' => 'after_menu_description_line', 'text' => "\n",});
+               {'type' => 'empty_line', 'text' => "\n",});
       push @{$preformatted->{'contents'}}, $empty_line;
     }
   }
