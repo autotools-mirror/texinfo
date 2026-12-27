@@ -39,11 +39,4 @@
   cm_oflag(metadata) \
   cm_oflag(preformatted_code)
 
-/* next list may need changes for types_data.h flags modifications */
-#define TXI_TY_FLAGS_LIST \
-  ty_flag(text) \
-  ty_flag(command) \
-  ty_flag(container) \
-  ty_flag(leading_space)
-
 #endif

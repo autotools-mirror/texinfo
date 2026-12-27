@@ -40,7 +40,7 @@ normal_command                       command
 # Text elements types
 empty_line                                text,leading_space
 # macro body, ignored inline and block arg, lineraw command arg, verb,
-# macro and linemacro call arguments texts
+# macro and linemacro definition and call arguments texts
 raw                                       text
 spaces_before_paragraph                   text
 normal_text                               text

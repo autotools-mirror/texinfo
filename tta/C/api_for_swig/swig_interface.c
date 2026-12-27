@@ -107,16 +107,6 @@ static const char *line_command_data_type_name[] = {
 #undef tcc_cmd_category
 };
 
-#define ty_flag(name)  \
-int \
-txi_ext_element_type_is_##name (ELEMENT *element) \
-{ \
-  return type_data[element->type].flags & TF_##name; \
-}
-  TXI_TY_FLAGS_LIST
-#undef ty_flag
-
-
 const char *
 txi_ext_element_command_data_name (const ELEMENT *element)
 {

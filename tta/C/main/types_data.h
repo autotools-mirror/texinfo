@@ -26,7 +26,6 @@ typedef struct types_struct {
 
 extern const TYPE_DATA type_data[];
 
-/* update swig_element_types.h TXI_TY_FLAGS_LIST if needed */
 #define TF_text               0x0001
 #define TF_command            0x0002
 #define TF_container          0x0004

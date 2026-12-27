@@ -623,11 +623,6 @@ TXI_CM_FLAGS_LIST
 TXI_CM_OTHER_FLAGS_LIST
 #undef cm_oflag
 
-#define ty_flag(name) \
-  %rename(element_type_is_##name) txi_ext_element_type_is_##name;
-TXI_TY_FLAGS_LIST
-#undef ty_flag
-
 %include "swig_element_data.h"
 
 // swig_interface.h

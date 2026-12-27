@@ -54,8 +54,8 @@ internally by @command{texi2any}.  The interface allows to parse Texinfo into
 a tree representing the document, gather information on the document structure,
 access and create Texinfo tree elements and setup associated structuring
 information.  The module also provides a pull-parser interface to the Texinfo
-tree and conversion of the tree to a few specific formats of general use (and
-miscellaneous undocumented functions).
+tree and conversion of a Texinfo tree to a few specific formats of general use
+(and miscellaneous undocumented functions).
 
 Using an interface to @command{texi2any} code ensures compatibility with a
 reference implementation for parsing and structuring Texinfo input.  The
@@ -72,7 +72,7 @@ Feel free to propose other languages among those supported by SWIG on
 This manual assumes some knowledge about the Texinfo format (@pxref{,,,
 texinfo, GNU Texinfo}).
 @c The parse tree is documented in details another manual. @c (@pxref{})
-Some knowledge of SWIG interfaces is required, namely
+Some knowledge of SWIG interfaces is also assumed, namely
 how to use accessors automatically set up for structure fields.  In the
 manual, the fields are described, not the accessors as they are language
 dependant; examples, however, show how to use the accessors.
@@ -97,11 +97,12 @@ syntax, for example for Perl:
 use Texinfo;
 @end example
 
-@findex setup
-You initialize the interface by calling the @code{setup} function.  The
-function has four optional argument that you should not set, or set
-to some kind of undefined value (@code{nil}, @code{undef}, @code{NULL},
-@code{None}...). For example, in Python:
+You initialize the interface by calling the @code{setup} function.
+
+@defun setup ()
+@end defun
+
+For example, in Python:
 
 @example Python
 Texinfo.setup()
@@ -125,11 +126,11 @@ BEGIN @{
 
 @chapter Parsing Texinfo input
 
-Texinfo code is parsed into a parse tree representing the input code,
+Texinfo code is parsed into a parse tree representing this Texinfo input code,
 with text, @@-commands and other containers tree elements.  In addition,
 a @dfn{parsed document} is setup, which holds additional structuring, node
-labels, indices and other information.  It is referred to more simply as a
-@dfn{document} in the following.
+labels, indices and other information.  In the following, a parsed document
+is referred to more simply as a @dfn{document}.
 
 @c Further structuring information, for instance on the sectioning and node trees
 @c can be determined right after getting the document, and predefined
@@ -201,7 +202,7 @@ for format in ('html', 'tex'):
 Note that a representation of the Texinfo code not set for conditional
 inclusion is still present in the tree, in so-called ``source marks''
 that hold information from input Texinfo code that is not directly in the
-parse tree.
+parse tree (@pxref{Source marks}).
 
 To ignore menus when parsing Texinfo code, you can call
 @code{parser_conf_set_show_menu}:
@@ -331,7 +332,8 @@ encode the message.  If @var{no_warn} is set, warning messages are not gathered,
 only error messages.  If @var{use_filename} is set, the directory information
 in file paths is removed.
 
-Also return the number of error messages in @var{error_number}.
+Also return the number of error messages (not counting warning messages) in
+@var{error_number}.
 
 The function clears the parse error messages list in the @var{document}.
 @end deftypefun
@@ -705,7 +707,7 @@ Unclear that we want to give access to sorted indices or indices.
 
 @chapter Tree element and relations information
 
-There are three main categories of tree element:
+There are three main categories of tree elements:
 @itemize
 @item Tree elements associated with an @@-command.
 @item Tree elements corresponding to text fragments.
@@ -752,9 +754,14 @@ there is one, or @code{undef} or @code{None} if there is none.
 
 The tree element text if retrieved by calling @code{element_text}:
 @deftypefun {text =} element_text (element)
-Return the text of a text element, @code{undef} or @code{None} for
-other categories of elements.
+Return the text of a text element (possibly an empty string),
+@code{undef} or @code{None} for other categories of elements.
 @end deftypefun
+
+An element is a container if it is not a text element,
+with an undefined value returned by @code{element_text}, nor a
+command element, with an undefined value returned by @code{element_cmdname}
+too.
 
 To access element children, call @code{element_children_number} to
 get the number of children, and @code{element_get_child} to retrieve
@@ -767,25 +774,31 @@ Return the number of children of the @var{element}.
 Return the @var{element} child at index @var{index}.
 @end deftypefun
 
-Element parent can be retrieved with @code{element_parent}, except for
-text elements that do not have their parent element set:
+Element parent can be retrieved with @code{element_parent} except
+for text elements; text elements do not have their parent set even
+when they have one.
 @deftypefun {parent =} element_parent (element)
 Return the @var{element} parent element if there is one, @code{undef} or
 @code{None} otherwise.
 @end deftypefun
 
 
-@subsection Information on @@-commands and types
+@subsection Information on @@-commands
 
-You can use classifications of @@-commands and element types to help
-with determining characteristics of commands and element types.
+You can use classifications of @@-commands to help
+with determining their characteristics.
 A function exists for each characteristic, named
 @samp{element_command_is_@var{characteristic}}, returning true if
-the command has a given characteristic.  For example, @code{element_command_is_brace}
-returns true for a brace @@-command.  For element types, the name is
-@samp{element_type_is_@var{characteristic}}.
+the command has a given characteristic.  For example,
+@code{element_command_is_brace} returns true for a brace @@-command.
 
-The following characteristics may be tested for @@-commands:
+The generic prototype is:
+@deftypefun {result =} element_command_is_@var{characteristic} (element)
+Returns true if the @var{element} associated @@-command has the
+@var{characteristic}.
+@end deftypefun
+
+The following characteristics may be tested:
 
 @table @code
 @item line
@@ -894,21 +907,6 @@ Unnumbered sectioning command.
 @@-command with document metadata information such as @code{@@title}.
 @end table
 
-The following characteristics may be tested for element types:
-@table @code
-@item text
-Text element type
-
-@item command
-Element type associated with an @@-command.
-
-@item container
-Container type
-
-@item leading_space
-Text type of elements holding ignorable leading spaces.
-@end table
-
 Builtin @@-commands (not user-defined macros) have a unique @dfn{command data
 name}, which allows to group together similar @@-commands.  For example,
 @code{@@@@} data command name is @samp{symbol}, while @code{@@comment}
@@ -971,8 +969,8 @@ attribute type:
 @deftypefunx {integer_list =} element_attribute_integer_list (element, attribute)
 Return the @var{element} @var{attribute} name value.  For
 @code{element_attribute_integer}, also return @var{status}, which should be 0
-for a defined attribute.  Return @code{undef} or @code{None} for the other
-functions if the attribute is not defined.
+for a defined attribute.  The other functions return @code{undef} or
+@code{None} if the attribute is not defined.
 @end deftypefun
 
 There is no way to get an index entry attribute.  Instead, if there is
@@ -990,8 +988,8 @@ Index name of the entry.  Even if the index is merged in another index,
 the original index name is kept with the index entry.
 
 @item number
-Position of the index entry in the original index.  May be different in
-a merged index.
+Position of the index entry in the original index@footnote{May be different in
+a merged index.}.
 
 @item entry_element
 Original tree element of the index entry.
@@ -1019,7 +1017,7 @@ True if the index should be formatted in code style.  For indices such as
 @code{@@syncodeindex}.
 
 @item merged_in
-Index info structure of the index this index is merged into, if any.
+Index information structure of the index this index is merged into, if any.
 @end table
 @end deftypefun
 
@@ -1181,7 +1179,8 @@ The position in text, counted in number of characters (not bytes).
 
 @item counter
 The counter of a pair of source mark, or of a source mark that does not come
-in pair.  Among source marks of the same type.
+in pair.  Among source marks of the same type.  The main use of the
+counter is to be able to retrieve the other source mark of a pair.
 
 @item element
 A texinfo tree elements associated to the source mark.  The user-defined braced
@@ -1221,7 +1220,7 @@ The @code{@@node} tree element associated to the node relations.
 
 @item associated_section
 The section relations associated to the node relations @code{@@node}.  The
-section relations of the sectioning command (except @code{@@part})
+section relations of the sectioning command (except for @code{@@part})
 following the @code{@@node}, if any.
 
 @item associated_title_command
@@ -1320,7 +1319,7 @@ Section relations in directions based on the section relations tree are also ava
 @deftypefun {section_relations_in_direction =} section_relation_section_direction (section_relations, direction)
 @deftypefunx {section_relations_in_direction =} section_relation_toplevel_direction (section_relations, direction)
 Retrieve the @var{section_relations} @var{direction} section relations
-@var{section_relations_in_direction}, if there is such a node relations.
+@var{section_relations_in_direction}, if there is such a section relations.
 For @code{section_relation_toplevel_direction}, the directions are only set
 for top-level sectioning relations of @@-commands like @code{@@top},
 @code{@@chapter}, @code{@@appendix}, not taking into account @code{@@part} elements.
@@ -1403,12 +1402,12 @@ an opening brace or around a comma delimiting arguments.
 A tree element which is not a text tree element and does not hold content.  For
 Texinfo @@-commands without braces nor line argument such as @code{@@@@} and for empty
 arguments.  For example the @code{brace_container} argument container of @code{@@TeX}
-is empty.  Also for invalid constructs such as brace @@-commands without braces.
+is empty.  Also for invalid constructs such as a brace @@-command without brace.
 @end table
 
 Call @code{reader_skip_children} to skip sub-trees:
 @deftypefun {reader_token =} reader_skip_children (reader, element)
-Skip the remaining of the contents currently being processed.
+Skip the contents of the element currently being processed.
 Return a token with the @code{TXI_READ_ELEMENT_END} category, or @code{undef}
 or @code{None} at the end of the tree.
 
@@ -1467,7 +1466,7 @@ Convert @var{element} tree element to an identifier following the
 Texinfo manual external reference specification.
 
 @code{convert_to_node_identifier} does the same as @code{convert_to_identifier}
-and additionally normalize the top node name.
+and additionally normalize the Top node name.
 @end deftypefun
 
 These functions are useful to determine identifiers for cross-reference
@@ -1667,7 +1666,8 @@ A source mark is added to an element by calling @code{element_add_source_mark}:
            source_mark_element)
 Add a new @var{type} source mark to @var{element}, with @var{status} status, @var{position}
 and @var{counter}.  The @var{line} and @var{source_mark_element} are also set in
-the source mark if defined.  @xref{Source marks} for the argument values.
+the source mark if defined.  @xref{Source marks} for an explanation of the
+function arguments values.
 @end defun
 
 
@@ -1730,7 +1730,7 @@ document tree elements should be destroyed by destroying the document
 
 A tree elements tree is built by adding elements to a parent element:
 @defun add_element_to_element_contents (parent, element)
-Add @var{element} to @var{parent} element children list.  Also sets
+Append @var{element} to @var{parent} element children list.  Also sets
 the parent of @var{element} if needed.
 @end defun
 
@@ -1807,8 +1807,8 @@ The heading relations fields that can be set are:
 @xref{Heading relations} for the description of the fields.
 
 The relations should be created and the fields set before calling
-@code{complete_transform_document} as the information they set is used in this function
-(@pxref{Complete document and apply transformations}).
+@code{complete_transform_document} (@pxref{Complete document and apply
+transformations}).
 
 
 @section Miscellaneous tree transformations
@@ -1860,12 +1860,12 @@ the target of cross-references in @var{tree} by @samp{@@asis@{(@}}.
 
 Parsing Texinfo input does not only build the Texinfo parse tree,
 but also sets additional information in the parsed document.
-When the document is created from scratch and
-not from Texinfo input, this information need to be registered
-especially.  The functions described in this chapter do that.
+When the document is created from scratch and not from Texinfo input
+(@pxref{Creating a new document with a tree}), this information need to be
+registered especially.  The functions described in this chapter do that.
 
 In general, these functions should be called before calling
-@code{complete_transform_document} as the information they set is used
+@code{complete_transform_document} as they set information used
 in this function (@pxref{Complete document and apply transformations}).
 
 @section Setting global information
@@ -1905,7 +1905,7 @@ An element that can be a target of cross references is registered
 with @code{document_register_label_in_list}:
 
 @defun document_register_label_in_list (document, element, normalized)
-Add @var{element} to the list of cross-reference target in @var{document},
+Append @var{element} to the list of cross-reference target in @var{document},
 with the @var{normalized} identifier.
 
 Valid @var{element} to register are @code{@@node}, @code{@@anchor},
@@ -1932,8 +1932,8 @@ in parsed Texinfo input.  To register the float and the associated
 sectioning relations information you should call @code{add_to_document_listoffloats}:
 
 @defun add_to_document_listoffloats (document, element, section_relations)
-Add the @var{element} float element to the associated normalized float type list
-in @var{document} and associate the float to @var{section_relations}.
+Append the @var{element} float element to the associated normalized float type
+list in @var{document} and associate the float to @var{section_relations}.
 @end defun
 
 The normalized type of a float element is available in the @code{float_type}
@@ -1953,18 +1953,19 @@ Register @var{element} as the element command name global unique command in
 @end defun
 
 @defun document_add_global_multi_command (document, element)
-Add @var{element} to the list of the element command name global multiple
+Append @var{element} to the list of the element command name global multiple
 command list in @var{document}.
 @end defun
 
 
-@section Merge indices and set code style
+@section Registering merged indices and setting code style
 
-Indices can be merged with @code{@@synindex} and @code{@@syncodeindex} and
-can be defined in code style by @code{@@defcodeindex}.  This information
-is not directly in the tree, but can be registered with the indices
-information (@pxref{Indices and sorted indices}), by
-calling @code{document_set_merged_index} and @code{document_set_index_in_code}:
+In Texinfo input, indices can be merged with @code{@@synindex} and
+@code{@@syncodeindex} and can be defined in code style by
+@code{@@defcodeindex}.  This information is not directly in the tree, but can
+be registered with the indices information (@pxref{Indices and sorted
+indices}), by calling @code{document_set_merged_index} and
+@code{document_set_index_in_code}:
 
 @defun document_set_merged_index (document, from_index, to_index)
 Specify that the index with name @var{from_index} is merged in the index with

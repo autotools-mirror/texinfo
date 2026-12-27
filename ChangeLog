@@ -1,3 +1,12 @@
+2026-12-27  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/api_for_swig/swig_element_data.h,
+	tta/C/api_for_swig/swig_element_types.h,
+	tta/C/api_for_swig/swig_interface.c, tta/swig/texinfo.i: remove access
+	to type characteristics.  There is no information relevant for users.
+
+	Update Texinfo SWIG interface documentation.
+
 2026-12-27  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* doc/texinfo.texi (HTML Output Descriptions): Clarify that for
