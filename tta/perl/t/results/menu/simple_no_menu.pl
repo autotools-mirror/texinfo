@@ -77,12 +77,11 @@ $result_tree_text{'simple_no_menu'} = '*document_root C1
      {normal_text:new comment\\n}
    *menu_entry C4 l14
     {normal_text:* }
-    *menu_entry_node C2
-    |node_content:A{0|1}
+    *menu_entry_node C1
+    |node_content:A{0|0}
     |normalized_target:{last-node-entry}
      {normal_text:last node entry}
-     {space_at_end_menu_node: }
-    {normal_text:::}
+    {normal_text: ::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -129,7 +128,7 @@ comment
                  still description
 
 new comment
-* last node entry::
+* last node entry ::
 
 After menu.
 ';
@@ -199,7 +198,7 @@ $result_converted{'xml'}->{'simple_no_menu'} = '<preamblebeforebeginning>
                  still description
 </pre></menudescription></menuentry><menucomment><pre xml:space="preserve">
 new comment
-</pre></menucomment><menuentry>* <menunode>last node entry </menunode>::<menudescription><pre xml:space="preserve">
+</pre></menucomment><menuentry>* <menunode>last node entry</menunode> ::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <para>After menu.

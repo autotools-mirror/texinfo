@@ -281,8 +281,6 @@ my %upper_case_commands = (
 
 my %ignorable_space_types;
 foreach my $type (
-            # not ignored as menu manual formatting is kept as is
-            #'space_at_end_menu_node',
             'spaces_before_argument',
             'spaces_after_argument',
             'ignorable_delimiter',

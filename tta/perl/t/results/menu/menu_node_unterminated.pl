@@ -24,16 +24,16 @@ $result_tree_text{'menu_node_unterminated'} = '*document_root C2
    *arguments_line C1
     *line_arg C1
      {spaces_before_argument:\\n}
-   *menu_entry C4 l4
+   *menu_entry C5 l4
     {normal_text:* }
     *menu_entry_name C1
      {normal_text:Example}
     {normal_text:: }
-    *menu_entry_node C2
-    |node_content:A{0|1}
+    *menu_entry_node C1
+    |node_content:A{0|0}
     |normalized_target:{Examples-of-Login-Verification-Functions}
      {normal_text:Examples of Login Verification Functions}
-     {space_at_end_menu_node:\\n}
+    {normal_text:\\n}
    *normal_command@end C1 l5
    |text_arg:{menu}
     *line_arg C3
@@ -55,17 +55,14 @@ $result_texts{'menu_node_unterminated'} = '
 * Example: Examples of Login Verification Functions
 ';
 
-$result_errors{'menu_node_unterminated'} = '* E l4|@menu reference to nonexistent node `Examples of Login Verification Functions
-\'
- @menu reference to nonexistent node `Examples of Login Verification Functions
-\'
+$result_errors{'menu_node_unterminated'} = '* E l4|@menu reference to nonexistent node `Examples of Login Verification Functions\'
+ @menu reference to nonexistent node `Examples of Login Verification Functions\'
 
 ';
 
 $result_nodes_list{'menu_node_unterminated'} = '1|first
  menus:
   Examples of Login Verification Functions
-
 ';
 
 $result_sections_list{'menu_node_unterminated'} = '';

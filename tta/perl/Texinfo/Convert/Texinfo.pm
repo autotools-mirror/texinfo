@@ -125,16 +125,7 @@ sub check_node_same_texinfo_code($$) {
 
   my $node_texi;
   if (defined($node_content)) {
-    my $contents_node = $node_content;
-    if ($node_content->{'contents'}->[-1]->{'type'}
-                                      eq 'space_at_end_menu_node') {
-      my $contents = [@{$node_content->{'contents'}}];
-      pop @$contents;
-      $contents_node
-        = Texinfo::TreeElement::new({'type' => 'generic_container',
-                                     'contents' => $contents});
-    }
-    $node_texi = convert_contents_to_texinfo($contents_node);
+    $node_texi = convert_contents_to_texinfo($node_content);
     $node_texi =~ s/\s+/ /g;
   } else {
     $node_texi = '';

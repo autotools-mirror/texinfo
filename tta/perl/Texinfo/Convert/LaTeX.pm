@@ -626,7 +626,6 @@ my $non_floating_float_environment = 'Texinfononfloatingfloat';
 
 my %ignorable_space_types;
 foreach my $type (
-            #'space_at_end_menu_node',
             'spaces_before_argument',
             'spaces_after_argument',
             'ignorable_delimiter',

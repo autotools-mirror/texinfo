@@ -41,12 +41,18 @@
 /* isolate_last_space whitespace_chars_except_newline ... */
 #include "parser.h"
 
-/* Save 'menu_entry_node' extra keys. */
-ELEMENT *
-register_extra_menu_entry_information (ELEMENT *current)
+/* Set 'menu_entry_node' extra keys.
+   OUT_TRAILING_SPACE is used to pass a trailing space element isolated
+   from the menu_entry_node element.
+ */
+static ELEMENT *
+register_extra_menu_entry_information (ELEMENT *current,
+                                       ELEMENT **out_trailing_space)
 {
   size_t i;
   ELEMENT *menu_entry_node = 0;
+
+  *out_trailing_space = 0;
 
   for (i = 0; i < current->e.c->contents.number; i++)
     {
@@ -65,7 +71,10 @@ register_extra_menu_entry_information (ELEMENT *current)
         {
           NODE_SPEC_EXTRA parsed_entry_node;
 
-          isolate_trailing_space (arg, ET_space_at_end_menu_node);
+          int isolated = isolate_trailing_space (arg, ET_normal_text);
+
+          if (isolated)
+            *out_trailing_space = pop_element_from_contents (arg);
 
           parse_node_manual (arg, &parsed_entry_node);
           if (!parsed_entry_node.manual_content
@@ -91,15 +100,16 @@ register_extra_menu_entry_information (ELEMENT *current)
 
 /* Process the destination of the menu entry, and start a menu entry
    description.  */
-ELEMENT *
-enter_menu_entry_node (ELEMENT *current)
+static ELEMENT *
+enter_menu_entry_node (ELEMENT *current, ELEMENT **out_trailing_space)
 {
   ELEMENT *description, *preformatted;
   ELEMENT *menu_entry_node;
 
   current->e.c->source_info = current_source_info;
 
-  menu_entry_node = register_extra_menu_entry_information (current);
+  menu_entry_node = register_extra_menu_entry_information (current,
+                                                           out_trailing_space);
   if (menu_entry_node)
     add_to_element_list (&parsed_document->internal_references,
                          menu_entry_node);
@@ -226,6 +236,7 @@ handle_menu_entry_separators (ELEMENT **current_inout, const char **line_inout)
            && last_element->type == ET_normal_text)
     {
       char *separator;
+      ELEMENT *trailing_space = 0;
 
       separator = last_element->e.text->text;
 
@@ -270,7 +281,7 @@ handle_menu_entry_separators (ELEMENT **current_inout, const char **line_inout)
           /* Change from menu_entry_name (i.e. a label)
              to a menu entry node */
           entry_name->type = ET_menu_entry_node;
-          current = enter_menu_entry_node (current);
+          current = enter_menu_entry_node (current, &trailing_space);
         }
       /* a :, but not ::, after a menu entry name => end of menu entry name */
       else if (*separator == ':')
@@ -287,7 +298,24 @@ handle_menu_entry_separators (ELEMENT **current_inout, const char **line_inout)
          : and is after a menu node (itself following a menu_entry_name) */
         {
           debug ("C|MENU NODE done %s", separator);
-          current = enter_menu_entry_node (current);
+          current = enter_menu_entry_node (current, &trailing_space);
+        }
+
+      /* merge a menu_entry_node trailing space with separator */
+      if (trailing_space)
+        {
+          size_t additional_len
+            = count_multibyte (trailing_space->e.text->text);
+          transfer_source_marks (last_element, trailing_space, additional_len);
+          transfer_source_marks (trailing_space, last_element, 0);
+          /* use trailing text temporarily to append to separator text,
+             reset and transfer to separator */
+          text_append_n (trailing_space->e.text, last_element->e.text->text,
+                         last_element->e.text->end);
+          text_reset (last_element->e.text);
+          text_append_n (last_element->e.text, trailing_space->e.text->text,
+                         trailing_space->e.text->end);
+          destroy_element (trailing_space);
         }
     }
   else
@@ -431,9 +459,15 @@ end_line_menu_entry (ELEMENT *current)
     }
   else
     {
+      ELEMENT *trailing_space = 0;
       debug ("C|MENU ENTRY END LINE");
       current = current->e.c->parent;
-      current = enter_menu_entry_node (current);
+      ELEMENT *menu_entry = current;
+      current = enter_menu_entry_node (current, &trailing_space);
+      /* put before the description */
+      if (trailing_space)
+        insert_into_contents_as_array (menu_entry, trailing_space,
+                                       menu_entry->e.c->contents.number -1);
       if (end_comment)
         add_to_element_contents (current, end_comment);
     }

@@ -24,20 +24,20 @@ $result_tree_text{'dot_and_dot_space_in_node_menu_entry'} = '*document_root C3
    *arguments_line C1
     *line_arg C1
      {spaces_before_argument:\\n}
-   *menu_entry C4 l4
+   *menu_entry C5 l4
     {normal_text:* }
     *menu_entry_name C1
      {normal_text:name}
     {normal_text:: }
-    *menu_entry_node C4
-    |node_content:A{0|3}
+    *menu_entry_node C3
+    |node_content:A{0|2}
     |normalized_target:{aa_002ebb_002e-c}
      {normal_text:aa.bb}
      *normal_command@asis C1 l4
       *brace_container C1
        {normal_text:. }
      {normal_text:c}
-     {space_at_end_menu_node:\\n}
+    {normal_text:\\n}
    *normal_command@end C1 l5
    |text_arg:{menu}
     *line_arg C3
@@ -80,7 +80,6 @@ $result_errors{'dot_and_dot_space_in_node_menu_entry'} = '';
 $result_nodes_list{'dot_and_dot_space_in_node_menu_entry'} = '1|Top
  menus:
   aa.bb@asis{. }c
-
  node_directions:
   next->aa.bb@asis{. }c
 2|aa.bb@asis{. }c

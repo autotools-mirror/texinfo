@@ -51,12 +51,11 @@ $result_tree_text{'space_in_node'} = '*document_root C5
       {normal_text:\\n}
    *menu_entry C4 l7
     {normal_text:*   }
-    *menu_entry_node C2
-    |node_content:A{0|1}
+    *menu_entry_node C1
+    |node_content:A{0|0}
     |normalized_target:{Last-with-spaces}
      {normal_text:Last with spaces}
-     {space_at_end_menu_node:    }
-    {normal_text:::}
+    {normal_text:    ::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -116,7 +115,7 @@ $result_texis{'space_in_node'} = '
 $result_texts{'space_in_node'} = '
 * Chap    first here::
 * Test    title   :Test   title.
-*   Last with spaces::
+*   Last with spaces    ::
 
 
 
@@ -128,7 +127,7 @@ $result_nodes_list{'space_in_node'} = '1|Top
  menus:
   Chap    first here
   Test   title
-  Last with spaces    
+  Last with spaces
  node_directions:
   next->Chap first  here
 2|Chap first  here
@@ -251,7 +250,7 @@ $result_converted{'xml'}->{'space_in_node'} = '<preamblebeforebeginning>
 <menu endspaces=" ">
 <menuentry>* <menunode>Chap    first here</menunode>::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menuentry>* <menutitle>Test    title   </menutitle>:<menunode>Test   title</menunode>.<menudescription><pre xml:space="preserve">
-</pre></menudescription></menuentry><menuentry>*   <menunode>Last with spaces    </menunode>::<menudescription><pre xml:space="preserve">
+</pre></menudescription></menuentry><menuentry>*   <menunode>Last with spaces</menunode>    ::<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry></menu>
 
 <node identifier="Chap-first-here"><nodename>  Chap first  here</nodename><nodenext automatic="on"> Test               title</nodenext><nodeprev automatic="on"> Top</nodeprev><nodeup automatic="on"> Top</nodeup></node>

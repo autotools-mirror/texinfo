@@ -72,17 +72,16 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
         {spaces_after_argument:\\n}
    *menu_entry C4 l5
     {normal_text:* }
-    *menu_entry_node C6
+    *menu_entry_node C5
     |manual_content:A{1|1}
-    |node_content:A{4|5}
+    |node_content:A{4|4}
     |normalized_target:{a4}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
      {normal_text: }
      {normal_text:a4}
-     {space_at_end_menu_node: }
-    {normal_text:::   }
+    {normal_text: ::   }
     *menu_entry_description C1
      *preformatted C1
       *normal_command@c C1
@@ -111,7 +110,7 @@ $result_texis{'menu_entry_node_comments'} = '@menu
 $result_texts{'menu_entry_node_comments'} = '* (f)a1c::
 * (f)a2c::  
 * (f)a3c::         d
-* (f) a4::   
+* (f) a4 ::   
 ';
 
 $result_errors{'menu_entry_node_comments'} = '';
@@ -160,7 +159,7 @@ td.menu-entry-destination {vertical-align: top}
 <tr><td class="menu-entry-destination">&bull; <a href="f.html#a1c" accesskey="1">(f)a1c</a>:</td><td class="menu-entry-description"></td></tr>
 <tr><td class="menu-entry-destination">&bull; <a href="f.html#a2c" accesskey="2">(f)a2c</a>:</td><td class="menu-entry-description"></td></tr>
 <tr><td class="menu-entry-destination">&bull; <a href="f.html#a3c" accesskey="3">(f)a3c</a>:</td><td class="menu-entry-description">d</td></tr>
-<tr><td class="menu-entry-destination">&bull; <a href="f.html#a4" accesskey="4">(f) a4 </a>:</td><td class="menu-entry-description"></td></tr>
+<tr><td class="menu-entry-destination">&bull; <a href="f.html#a4" accesskey="4">(f) a4</a>:</td><td class="menu-entry-description"></td></tr>
 </table>
 
 
@@ -179,7 +178,7 @@ $result_converted{'xml'}->{'menu_entry_node_comments'} = '<menu endspaces=" ">
 <menuentry>* <menunode>(f)a1c</menunode>::<menudescription><pre xml:space="preserve"><!-- c c -->
 </pre></menudescription></menuentry><menuentry>* <menunode>(f)a2c</menunode>::  <menudescription><pre xml:space="preserve"><!-- c c -->
 </pre></menudescription></menuentry><menuentry>* <menunode>(f)a3c</menunode>::         <menudescription><pre xml:space="preserve">d<!-- c c -->
-</pre></menudescription></menuentry><menuentry>* <menunode>(f) a4 </menunode>::   <menudescription><pre xml:space="preserve"><!-- c c -->
+</pre></menudescription></menuentry><menuentry>* <menunode>(f) a4</menunode> ::   <menudescription><pre xml:space="preserve"><!-- c c -->
 </pre></menudescription></menuentry></menu>
 ';
 

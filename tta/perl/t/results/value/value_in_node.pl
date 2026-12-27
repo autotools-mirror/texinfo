@@ -61,8 +61,8 @@ $result_tree_text{'value_in_node'} = '*document_root C6
      {spaces_before_argument:\\n}
    *menu_entry C4 l7
     {normal_text:* }
-    *menu_entry_node C2
-    |node_content:A{0|1}
+    *menu_entry_node C1
+    |node_content:A{0|0}
     |normalized_target:{Node-1}
      {normal_text:Node 1}
      >SOURCEMARKS
@@ -71,8 +71,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
        >*brace_container C1
         >{normal_text:node1}
      >value_expansion<end;1><p:6>
-     {space_at_end_menu_node:  }
-    {normal_text:::}
+    {normal_text:  ::}
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
@@ -220,7 +219,7 @@ $result_texts{'value_in_node'} = '
 Expansion in Node Names
 ***********************
 
-* Node 1::
+* Node 1  ::
 
 1 Chapter 1
 ***********
@@ -238,7 +237,7 @@ $result_nodes_list{'value_in_node'} = '1|Top
  associated_section: Expansion in Node Names
  associated_title_command: Expansion in Node Names
  menus:
-  Node 1  
+  Node 1
  node_directions:
   next-> (dir)
   prev-> (dir)

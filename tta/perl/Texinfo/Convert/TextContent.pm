@@ -54,7 +54,6 @@ foreach my $ignored_command (
 my %ignored_types;
 
 foreach my $type (
-            'space_at_end_menu_node',
             'spaces_before_paragraph',
             'spaces_after_cmd_before_arg',
             'spaces_before_argument',

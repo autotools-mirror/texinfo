@@ -60,12 +60,11 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
       {spaces_before_argument:\\n}
     *menu_entry C4 l8
      {normal_text:* }
-     *menu_entry_node C2
-     |node_content:A{0|1}
+     *menu_entry_node C1
+     |node_content:A{0|0}
      |normalized_target:{aaa}
       {normal_text:aaa}
-      {space_at_end_menu_node: }
-     {normal_text:::               }
+     {normal_text: ::               }
      *menu_entry_description C1
       *preformatted C2
        {normal_text:aaaa\\n}
@@ -127,7 +126,7 @@ Text
 
 $result_texts{'direntry_dircategory_and_commands'} = '* foo: (foo).   "hello--there?"
 
-* aaa::               aaaa
+* aaa ::               aaaa
                    bbbbb
 
 menutitle

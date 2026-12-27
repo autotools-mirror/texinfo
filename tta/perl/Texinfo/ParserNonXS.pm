@@ -3262,15 +3262,18 @@ sub _isolate_trailing_space($$) {
         and $last_element->{'text'} ne '') {
       if ($last_element->{'text'} !~ /\S/) {
         $last_element->{'type'} = $spaces_type;
+        return 1;
       } else {
         my $new_space_element
           = _isolate_trailing_spaces_element($last_element, $spaces_type);
         if (defined($new_space_element)) {
           push @{$current->{'contents'}}, $new_space_element;
+          return 1;
         }
       }
     }
   }
+  return 0;
 }
 
 sub _isolate_leading_spaces_element($$) {
@@ -4893,7 +4896,14 @@ sub _end_line_menu_entry($$$) {
   } else {
     print STDERR "MENU ENTRY END LINE\n" if ($self->{'conf'}->{'DEBUG'});
     $current = $current->{'parent'};
-    $current = _enter_menu_entry_node($self, $current, $source_info);
+    my $trailing_space;
+    my $menu_entry = $current;
+    ($current, $trailing_space)
+       = _enter_menu_entry_node($self, $current, $source_info);
+    # put before the description
+    if (defined($trailing_space)) {
+      splice(@{$menu_entry->{'contents'}}, -1, 0, $trailing_space);
+    }
     if (defined($end_comment)) {
       $end_comment->{'parent'} = $current;
       push @{$current->{'contents'}}, $end_comment;
@@ -5101,7 +5111,10 @@ sub _register_extra_menu_entry_information($$;$) {
   my ($self, $current, $source_info) = @_;
 
   my $menu_entry_node;
-  foreach my $arg (@{$current->{'contents'}}) {
+  my $space_element;
+  my $contents_nr = scalar(@{$current->{'contents'}});
+  for (my $i = 0; $i < $contents_nr; $i++) {
+    my $arg = $current->{'contents'}->[$i];
     if ($arg->{'type'} eq 'menu_entry_name') {
       if (not exists($arg->{'contents'})) {
         _line_warn($self, sprintf(__("empty menu entry name in `%s'"),
@@ -5109,7 +5122,10 @@ sub _register_extra_menu_entry_information($$;$) {
                           $source_info);
       }
     } elsif ($arg->{'type'} eq 'menu_entry_node') {
-      _isolate_trailing_space($arg, 'space_at_end_menu_node');
+      my $isolated = _isolate_trailing_space($arg, 'normal_text');
+      if ($isolated) {
+        $space_element = _pop_element_from_contents($self, $arg);
+      }
       if (! exists($arg->{'contents'})) {
         my $format_menu = $self->{'conf'}->{'FORMAT_MENU'};
         if ($format_menu eq 'menu' or $format_menu eq 'menu_no_detailmenu') {
@@ -5132,7 +5148,7 @@ sub _register_extra_menu_entry_information($$;$) {
       }
     }
   }
-  return $menu_entry_node;
+  return ($menu_entry_node, $space_element);
 }
 
 sub _enter_menu_entry_node($$$) {
@@ -5140,7 +5156,7 @@ sub _enter_menu_entry_node($$$) {
 
   $current->{'source_info'} = {%$source_info};
 
-  my $menu_entry_node
+  my ($menu_entry_node, $space_element)
     = _register_extra_menu_entry_information($self, $current, $source_info);
   push @{$self->{'document'}->{'internal_references'}}, $menu_entry_node
      if (defined($menu_entry_node));
@@ -5155,7 +5171,7 @@ sub _enter_menu_entry_node($$$) {
         Texinfo::TreeElement::new({'type' => 'preformatted',
                                    'parent' => $current, });
   $current = $current->{'contents'}->[-1];
-  return $current;
+  return ($current, $space_element);
 }
 
 # If the container can hold a command as an argument, determined as
@@ -5690,6 +5706,7 @@ sub _handle_menu_entry_separators($$$$$$) {
   } elsif ($current->{'type'} eq 'menu_entry'
            and defined($last_element)
            and $last_element->{'type'} eq 'normal_text') {
+    my $trailing_space;
     my $separator = $last_element->{'text'};
     print STDERR "AFTER menu_entry_separator $separator\n"
        if ($self->{'conf'}->{'DEBUG'});
@@ -5717,7 +5734,8 @@ sub _handle_menu_entry_separators($$$$$$) {
       # Change from menu_entry_name (i.e. a label)
       # to a menu entry node
       $current->{'contents'}->[-2]->{'type'} = 'menu_entry_node';
-      $current = _enter_menu_entry_node($self, $current, $source_info);
+      ($current, $trailing_space)
+         = _enter_menu_entry_node($self, $current, $source_info);
     # a :, but not ::, after a menu entry name => end of menu entry name
     } elsif ($separator =~ /^:/) {
       print STDERR "MENU ENTRY done $separator\n"
@@ -5732,7 +5750,26 @@ sub _handle_menu_entry_separators($$$$$$) {
       # NOTE $$line_ref can start with an @-command in that case
       print STDERR "MENU NODE done $separator\n"
                                 if ($self->{'conf'}->{'DEBUG'});
-      $current = _enter_menu_entry_node($self, $current, $source_info);
+      ($current, $trailing_space)
+         = _enter_menu_entry_node($self, $current, $source_info);
+    }
+    # merge a menu_entry_node trailing space with separator
+    if (defined($trailing_space)) {
+      my $additional_len = length($trailing_space->{'text'});
+      $last_element->{'text'} = $trailing_space->{'text'}
+                         . $last_element->{'text'};
+      if (exists($last_element->{'source_marks'})) {
+        foreach my $source_mark (@{$last_element->{'source_marks'}}) {
+          $source_mark->{'position'} += $additional_len;
+        }
+        if (exists($trailing_space->{'source_marks'})) {
+          unshift @{$last_element->{'source_marks'}},
+                       @{$trailing_space->{'source_marks'}};
+          delete $trailing_space->{'source_marks'};
+        }
+      } else {
+        _transfer_source_marks($trailing_space, $last_element);
+      }
     }
   } else {
     $retval = 0;

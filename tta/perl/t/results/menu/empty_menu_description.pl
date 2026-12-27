@@ -24,20 +24,20 @@ $result_tree_text{'empty_menu_description'} = '*document_root C2
    *arguments_line C1
     *line_arg C1
      {spaces_before_argument:\\n}
-   *menu_entry C5 l4
+   *menu_entry C6 l4
     {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text::}
-    *menu_entry_node C5
+    *menu_entry_node C4
     |manual_content:A{1|1}
-    |node_content:A{3|4}
+    |node_content:A{3|3}
     |normalized_target:{b}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
      {normal_text:b}
-     {space_at_end_menu_node:\\n}
+    {normal_text:\\n}
     *menu_entry_description
    *menu_comment C1
     *preformatted C1
@@ -70,7 +70,6 @@ $result_errors{'empty_menu_description'} = '';
 $result_nodes_list{'empty_menu_description'} = '1|first
  menus:
   (f)b
-
 ';
 
 $result_sections_list{'empty_menu_description'} = '';
@@ -137,8 +136,8 @@ $result_converted_errors{'html'}->{'empty_menu_description'} = '* W |must specif
 $result_converted{'xml'}->{'empty_menu_description'} = '<node identifier="first"><nodename> first</nodename></node>
 
 <menu endspaces=" ">
-<menuentry>* <menutitle>a</menutitle>:<menunode>(f)b
-</menunode><menudescription></menudescription></menuentry><menucomment><pre xml:space="preserve">
+<menuentry>* <menutitle>a</menutitle>:<menunode>(f)b</menunode>
+<menudescription></menudescription></menuentry><menucomment><pre xml:space="preserve">
 </pre></menucomment></menu>
 ';
 

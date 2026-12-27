@@ -542,10 +542,6 @@ The text elements may have the following types:
 
 =over
 
-=item space_at_end_menu_node
-
-Space after a node in the menu entry, when there is no description.
-
 =item delimiter
 
 =item spaces

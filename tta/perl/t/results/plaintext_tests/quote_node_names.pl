@@ -286,16 +286,16 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     *menu_entry_description C1
      *preformatted C1
       {normal_text:\\n}
-   *menu_entry C5 nodequote.texi:l38
+   *menu_entry C6 nodequote.texi:l38
     {normal_text:* }
     *menu_entry_name C1
      {normal_text:(man}
     {normal_text::}
-    *menu_entry_node C2
-    |node_content:A{0|1}
+    *menu_entry_node C1
+    |node_content:A{0|0}
     |normalized_target:{u_002eal_0029ext_003a_003a}
      {normal_text:u.al)ext::}
-     {space_at_end_menu_node:\\n}
+    {normal_text:\\n}
     *menu_entry_description
    *menu_comment C1
     *preformatted C1
@@ -561,10 +561,8 @@ $result_errors{'quote_node_names'} = '* W nodequote.texi:l36|node prev pointer f
 * W nodequote.texi:l35|@menu entry node name `blumpty@asis{.}fump\' different from node name `blumpty.fump\'
  warning: @menu entry node name `blumpty@asis{.}fump\' different from node name `blumpty.fump\'
 
-* E nodequote.texi:l38|@menu reference to nonexistent node `u.al)ext::
-\'
- @menu reference to nonexistent node `u.al)ext::
-\'
+* E nodequote.texi:l38|@menu reference to nonexistent node `u.al)ext::\'
+ @menu reference to nonexistent node `u.al)ext::\'
 
 * W nodequote.texi:l56|node `top secret node\' unreferenced
  warning: node `top secret node\' unreferenced
@@ -580,7 +578,6 @@ $result_nodes_list{'quote_node_names'} = '1|Top
   normal node
   @asis{secret,node}
   u.al)ext::
-
  node_directions:
   next->blah:blah
 2|blah:blah

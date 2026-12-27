@@ -15,20 +15,20 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
    *arguments_line C1
     *line_arg C1
      {spaces_before_argument:\\n}
-   *menu_entry C4 l2
+   *menu_entry C5 l2
     {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
-    *menu_entry_node C5
+    *menu_entry_node C4
     |manual_content:A{1|1}
-    |node_content:A{3|4}
+    |node_content:A{3|3}
     |normalized_target:{b}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
      {normal_text:b}
-     {space_at_end_menu_node:\\n}
+    {normal_text:\\n}
    *menu_entry C6 l3
     {normal_text:* }
     *menu_entry_name C1
@@ -302,8 +302,8 @@ $result_converted_errors{'html'}->{'menu_entry_name'} = '* W |must specify a tit
 
 
 $result_converted{'xml'}->{'menu_entry_name'} = '<menu endspaces=" ">
-<menuentry>* <menutitle>a</menutitle>: <menunode>(f)b
-</menunode></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b1.c</menunode>,<menudescription><pre xml:space="preserve">
+<menuentry>* <menutitle>a</menutitle>: <menunode>(f)b</menunode>
+</menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b1.c</menunode>,<menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b2.c</menunode>,     <menudescription><pre xml:space="preserve">
 </pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b3.c</menunode>,    <menudescription><pre xml:space="preserve">d
 </pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b1.</menunode>. <menudescription><pre xml:space="preserve">

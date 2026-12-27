@@ -257,20 +257,7 @@ check_node_same_texinfo_code (const ELEMENT *reference_node,
 
   if (node_content)
     {
-      char *tmp_texi;
-
-      const ELEMENT *last_content = last_contents_child (node_content);
-      if (last_content && last_content->type == ET_space_at_end_menu_node)
-        {
-          ELEMENT *tmp_elt = new_element (ET_generic_container);
-          insert_slice_into_contents (tmp_elt, 0,
-                                      node_content, 0,
-                                      node_content->e.c->contents.number -1);
-          tmp_texi = convert_to_texinfo (tmp_elt);
-          destroy_element (tmp_elt);
-        }
-      else
-        tmp_texi = convert_contents_to_texinfo (node_content);
+      char *tmp_texi = convert_contents_to_texinfo (node_content);
 
       node_texi = collapse_spaces (tmp_texi);
       free (tmp_texi);

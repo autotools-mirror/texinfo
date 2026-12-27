@@ -1017,7 +1017,7 @@ isolate_trailing_spaces_element (enum element_type spaces_type,
 }
 
 
-void
+int
 isolate_trailing_space (ELEMENT *current, enum element_type spaces_type)
 {
   ELEMENT *last_elt = last_contents_child (current);
@@ -1025,17 +1025,19 @@ isolate_trailing_space (ELEMENT *current, enum element_type spaces_type)
 
   if (!last_elt || !(type_data[last_elt->type].flags & TF_text)
       || last_elt->e.text->end <= 0)
-    return;
+    return 0;
 
   spaces_element = isolate_trailing_spaces_element (spaces_type, last_elt);
   /* If text all whitespace */
   if (spaces_element == last_elt)
-    {
-      last_elt->type = spaces_type;
-    }
+    last_elt->type = spaces_type;
   else if (spaces_element)
     /* a new element with traling spaces transferred from last_elt */
     add_to_contents_as_array (current, spaces_element);
+  else
+    return 0;
+
+  return 1;
 }
 
 static ELEMENT *

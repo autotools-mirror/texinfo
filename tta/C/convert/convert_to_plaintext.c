@@ -4027,8 +4027,6 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
         }
       /* %ignorable_space_types in Plaintext.pm */
       else if (
-               /* not ignored as menu manual formatting is kept as is */
-               /* || type == ET_space_at_end_menu_node */
                type == ET_spaces_before_argument
                || type == ET_spaces_after_argument
                || type == ET_ignorable_delimiter

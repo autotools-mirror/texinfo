@@ -1,3 +1,28 @@
+2026-12-27  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/parsetexi/parser.c (isolate_trailing_space),
+	tta/perl/Texinfo/ParserNonXS.pm (_isolate_trailing_space): return a
+	status to notify the caller whether a space was isolated.
+
+	* tta/C/parsetexi/menus.c (register_extra_menu_entry_information)
+	(enter_menu_entry_node), tta/perl/Texinfo/ParserNonXS.pm
+	(_register_extra_menu_entry_information, _enter_menu_entry_node):
+	remove a trailing space element from the menu_entry_node element, if
+	any.  Set its type to normal_text, not space_at_end_menu_node.  Return
+	the trailing space.
+
+	* tta/C/parsetexi/menus.c (handle_menu_entry_separators)
+	(end_line_menu_entry), tta/perl/Texinfo/ParserNonXS.pm
+	(_end_line_menu_entry, _handle_menu_entry_separators): merge the
+	menu_entry_node trailing space with the following separator in
+	handle_menu_entry_separators.  Add the trailing space before the
+	description in end_line_menu_entry.
+
+	* tta/C/main/element_types.txt, tta/C/main/convert_to_texinfo.c
+	(check_node_same_texinfo_code), tta/perl/Texinfo/Convert/Texinfo.pm
+	(check_node_same_texinfo_code): remove space_at_end_menu_node type,
+	update for change in tree.  Update converters ignored types lists. 
+
 2026-12-26  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/convert/convert_to_plaintext.c (align_lines): remove spaces

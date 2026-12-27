@@ -35,20 +35,20 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
         {spaces_before_argument: }
         {raw:c}
         {spaces_after_argument:\\n}
-   *menu_entry C5 l3
+   *menu_entry C6 l3
     {normal_text:* }
     *menu_entry_name C1
      {normal_text:a}
     {normal_text:: }
-    *menu_entry_node C5
+    *menu_entry_node C4
     |manual_content:A{1|1}
-    |node_content:A{3|4}
+    |node_content:A{3|3}
     |normalized_target:{b}
      {normal_text:(}
      {normal_text:f}
      {normal_text:)}
      {normal_text:b}
-     {space_at_end_menu_node: }
+    {normal_text: }
     *menu_entry_description C1
      *preformatted C1
       *normal_command@c C1
@@ -140,7 +140,7 @@ $result_texis{'menu_entry_name_comment'} = '@menu
 
 
 $result_texts{'menu_entry_name_comment'} = '* a: (f)b
-* a: (f)b
+* a: (f)b 
 * a: (f)b1c.c,
 * a: (f)b2c.c,     
 * a: (f)b3c.c,    d
@@ -160,7 +160,7 @@ $result_headings_list{'menu_entry_name_comment'} = '';
 $result_converted{'plaintext'}->{'menu_entry_name_comment'} = '* Menu:
 
 * a: (f)b
-* a: (f)b 
+* a: (f)b
 * a: (f)b1c.c,
 * a: (f)b2c.c,
 * a: (f)b3c.c,    d
@@ -211,7 +211,7 @@ $result_converted_errors{'html'}->{'menu_entry_name_comment'} = '* W |must speci
 
 $result_converted{'xml'}->{'menu_entry_name_comment'} = '<menu endspaces=" ">
 <menuentry>* <menutitle>a</menutitle>: <menunode>(f)b</menunode><menudescription><pre xml:space="preserve"><!-- c c -->
-</pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b </menunode><menudescription><pre xml:space="preserve"><!-- c c -->
+</pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b</menunode> <menudescription><pre xml:space="preserve"><!-- c c -->
 </pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b1c.c</menunode>,<menudescription><pre xml:space="preserve"><!-- c c -->
 </pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b2c.c</menunode>,     <menudescription><pre xml:space="preserve"><!-- c c -->
 </pre></menudescription></menuentry><menuentry>* <menutitle>a</menutitle>: <menunode>(f)b3c.c</menunode>,    <menudescription><pre xml:space="preserve">d<!-- c c -->
