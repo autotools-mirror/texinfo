@@ -377,7 +377,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >*brace_arg
   *paragraph C2
    *normal_command@strong C2 l76:@strongmacro
-    {spaces_after_cmd_before_arg:}
+    {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >macro_expansion<end;15>
     *brace_container C1
@@ -409,7 +409,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *definfoenclose_command@strong C2 l80:@strongmacro
    |infoenclose_begin:{(strong:}
    |infoenclose_end:{:)}
-    {spaces_after_cmd_before_arg:}
+    {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >macro_expansion<end;18>
     *brace_container C1

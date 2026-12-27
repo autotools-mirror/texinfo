@@ -2019,9 +2019,9 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
           int whitespaces_len = strspn (remaining_line, whitespace_chars);
           if (whitespaces_len > 0)
             {
-              /* special text in "spaces_after_cmd_before_arg" */
+              /* special text in "space_after_cmd_before_arg" */
               spaces_element
-                = new_text_element (ET_spaces_after_cmd_before_arg);
+                = new_text_element (ET_space_after_cmd_before_arg);
               text_append_n (spaces_element->e.text,
                              remaining_line, whitespaces_len);
               remaining_line += whitespaces_len;
@@ -2119,7 +2119,7 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
      argument (an opening brace, or a character after spaces for
      accent commands) was not found and there is already a new command.
 
-     NOTE the ->{'info'}->{'spaces_after_cmd_before_arg'} element
+     NOTE the element with type space_after_cmd_before_arg
      in the current command holds the spaces before the opening brace.
      It could be possible to accept an @comment here and put it in this
      element.  It would not necessarily be a good idea, as it would mean
@@ -2221,23 +2221,23 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
 
            if (current->e.c->contents.number <= 0)
              {
-               ELEMENT *e_spaces_after_cmd_before_arg
-                 = new_text_element (ET_spaces_after_cmd_before_arg);
-               text_append_n (e_spaces_after_cmd_before_arg->e.text,
+               ELEMENT *e_space_after_cmd_before_arg
+                 = new_text_element (ET_space_after_cmd_before_arg);
+               text_append_n (e_space_after_cmd_before_arg->e.text,
                               line, whitespaces_len);
                add_to_contents_as_array (current,
-                                         e_spaces_after_cmd_before_arg);
+                                         e_space_after_cmd_before_arg);
 
                debug_nonl ("C|BRACE CMD before brace init spaces '");
                debug_print_protected_string
-                                  (e_spaces_after_cmd_before_arg->e.text->text);
+                                  (e_space_after_cmd_before_arg->e.text->text);
                debug ("'");
 
                line += whitespaces_len;
              }
            else
              {
-       /* contents, at this point can only be for spaces_after_cmd_before_arg */
+       /* contents, at this point can only be for space_after_cmd_before_arg */
             /* only ignore spaces and one newline, two newlines lead to
                an empty line before the brace or argument which is incorrect. */
                char *previous_value
@@ -2327,9 +2327,9 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
               int whitespaces_len = strspn (line, whitespace_chars);
               if (whitespaces_len > 0)
                 {
-                  /* special text in "spaces_after_cmd_before_arg" */
+                  /* special text in "space_after_cmd_before_arg" */
                   spaces_element
-                    = new_text_element (ET_spaces_after_cmd_before_arg);
+                    = new_text_element (ET_space_after_cmd_before_arg);
                   text_append_n (spaces_element->e.text,
                                  line, whitespaces_len);
                   line += whitespaces_len;

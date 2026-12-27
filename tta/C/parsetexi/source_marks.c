@@ -51,7 +51,7 @@ place_source_mark (ELEMENT *e, SOURCE_MARK *source_mark)
   source_mark->position = 0;
   if (e->e.c->contents.number > 0
       && !(e->e.c->contents.number == 1
-           && e->e.c->contents.list[0]->type == ET_spaces_after_cmd_before_arg))
+           && e->e.c->contents.list[0]->type == ET_space_after_cmd_before_arg))
     {
       ELEMENT *last_child = last_contents_child (e);
       if (last_child->type == ET_arguments_line)
@@ -68,7 +68,7 @@ place_source_mark (ELEMENT *e, SOURCE_MARK *source_mark)
       /* can only be before the opening brace */
       if (e->e.c->contents.number <= 0)
         {
-          ELEMENT *spaces = new_text_element (ET_spaces_after_cmd_before_arg);
+          ELEMENT *spaces = new_text_element (ET_space_after_cmd_before_arg);
           add_to_contents_as_array (e, spaces);
           add_element_string = "add";
         }

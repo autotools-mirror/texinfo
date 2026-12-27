@@ -55,7 +55,7 @@ my %ignored_types;
 
 foreach my $type (
             'spaces_before_paragraph',
-            'spaces_after_cmd_before_arg',
+            'space_after_cmd_before_arg',
             'ignorable_leading_space',
             'ignorable_space_after',
             'ignorable_delimiter',
@@ -204,7 +204,7 @@ sub _convert($$) {
         and $Texinfo::Commands::brace_commands{$element->{'cmdname'}} eq 'inline') {
       if (exists($Texinfo::Commands::inline_format_commands{$element->{'cmdname'}})) {
         $start++ if ($element->{'contents'}->[0]->{'type'}
-                                           eq 'spaces_after_cmd_before_arg');
+                                           eq 'space_after_cmd_before_arg');
         my $format;
         my $format_arg = $element->{'contents'}->[$start];
         if (exists($format_arg->{'contents'})) {

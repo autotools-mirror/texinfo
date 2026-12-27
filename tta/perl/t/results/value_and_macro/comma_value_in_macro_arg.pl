@@ -38,7 +38,7 @@ $result_tree_text{'comma_value_in_macro_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@macro1 C2
-     >{spaces_after_cmd_before_arg: }
+     >{space_after_cmd_before_arg: }
      >*brace_arg C2
       >{ignorable_leading_space: }
       >{raw:arg1 @value{comma} arg2 }

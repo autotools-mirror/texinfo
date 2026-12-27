@@ -28,7 +28,7 @@ $result_tree_text{'inlinerawspaces'} = '*document_root C1
    {normal_text: a.  Now html\\n}
    *normal_command@inlineraw C3 l2
    |inline_index:{1}
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:html}

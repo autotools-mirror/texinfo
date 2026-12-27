@@ -287,7 +287,7 @@ sub _convert($) {
              or $element->{'type'} eq 'definfoenclose_command') {
       if (exists($element->{'contents'})) {
         foreach my $content (@{$element->{'contents'}}) {
-          if ($content->{'type'} ne 'spaces_after_cmd_before_arg') {
+          if ($content->{'type'} ne 'space_after_cmd_before_arg') {
             return _convert($content);
           }
         }

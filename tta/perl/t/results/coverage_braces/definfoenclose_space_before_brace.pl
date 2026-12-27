@@ -22,7 +22,7 @@ $result_tree_text{'definfoenclose_space_before_brace'} = '*document_root C1
    *definfoenclose_command@phoo C2 l3
    |infoenclose_begin:{;}
    |infoenclose_end:{!}
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     *brace_container C1
      {normal_text:h}
    {normal_text:\\n}

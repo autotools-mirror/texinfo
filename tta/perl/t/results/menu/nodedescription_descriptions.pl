@@ -154,7 +154,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
       {ignorable_delimiter::}
     {normal_text: }
     *normal_command@ringaccent C2 l18
-     {spaces_after_cmd_before_arg: }
+     {space_after_cmd_before_arg: }
      *following_arg C1
       {normal_text:a}
     {normal_text:nexpected}

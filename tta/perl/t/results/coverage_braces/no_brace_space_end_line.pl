@@ -13,17 +13,17 @@ $result_tree_text{'no_brace_space_end_line'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@code C2 l1
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     *brace_container C1
      {normal_text:c}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@TeX C1 l3
-    {spaces_after_cmd_before_arg:\\n}
+    {space_after_cmd_before_arg:\\n}
    {normal_text:text\\n}
    *normal_command@code C1 l5
-    {spaces_after_cmd_before_arg:\\n}
+    {space_after_cmd_before_arg:\\n}
    {normal_text:Arg.}
 ';
 

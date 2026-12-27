@@ -13,27 +13,27 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@code C2 l1
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     *brace_container C1
      {normal_text:b}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@samp C2 l3
-    {spaces_after_cmd_before_arg:\\n}
+    {space_after_cmd_before_arg:\\n}
     *brace_container C1
      {normal_text:v}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@AA C2 l6
-    {spaces_after_cmd_before_arg:\\n }
+    {space_after_cmd_before_arg:\\n }
     *brace_container
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C3 l9
-    {spaces_after_cmd_before_arg:\\n}
+    {space_after_cmd_before_arg:\\n}
     *brace_arg C1
      {normal_text:a}
     *brace_arg C4
@@ -45,7 +45,7 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@TeX C1 l13
-    {spaces_after_cmd_before_arg:\\n}
+    {space_after_cmd_before_arg:\\n}
    {normal_text:\\n}
   {empty_line:\\n}
 ';

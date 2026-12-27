@@ -1554,7 +1554,7 @@ html_convert_tree_append (CONVERTER *self, const ELEMENT *element,
                   HTML_ARG_FORMATTED *arg_formatted
                      = &args_formatted->args[arg_idx];
 
-                  if (arg->type == ET_spaces_after_cmd_before_arg)
+                  if (arg->type == ET_space_after_cmd_before_arg)
                     continue;
 
                   if (empty_spaces_argument (arg))

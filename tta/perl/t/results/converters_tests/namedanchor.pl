@@ -81,7 +81,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@namedanchor C2 l12
   |target_identifier:{chap-space-before-brace-no-name}
-   {spaces_after_cmd_before_arg: }
+   {space_after_cmd_before_arg: }
    *brace_arg C1
     {normal_text:chap space before brace no name}
   {ignorable_leading_space:\\n}
@@ -103,7 +103,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
   {ignorable_leading_space:\\n}
   *normal_command@namedanchor C3 l18
   |target_identifier:{space-before-brace}
-   {spaces_after_cmd_before_arg:  }
+   {space_after_cmd_before_arg:  }
    *brace_arg C1
     {normal_text:space before brace}
    *brace_arg C2

@@ -175,7 +175,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@expandglossary C2
-     >{spaces_after_cmd_before_arg: }
+     >{space_after_cmd_before_arg: }
      >*brace_arg C1
       >{raw:@glossarytext{}}
     *arguments_line C1
@@ -271,7 +271,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;4>
     >*macro_call@expandglossary C2
-     >{spaces_after_cmd_before_arg: }
+     >{space_after_cmd_before_arg: }
      >*brace_arg C1
       >{raw:@glossarytext{}}
     *arguments_line C1

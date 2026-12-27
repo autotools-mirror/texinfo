@@ -331,7 +331,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      >{normal_text:strong_macro}
   *paragraph C2
    *normal_command@strong C2 l50
-    {spaces_after_cmd_before_arg:}
+    {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >value_expansion<end;12>
     *brace_container C1
@@ -366,7 +366,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    *definfoenclose_command@strong C2 l54
    |infoenclose_begin:{(strong:}
    |infoenclose_end:{:)}
-    {spaces_after_cmd_before_arg:}
+    {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >value_expansion<end;15>
     *brace_container C1

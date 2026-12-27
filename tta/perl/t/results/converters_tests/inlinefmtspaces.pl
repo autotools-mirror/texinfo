@@ -15,7 +15,7 @@ $result_tree_text{'inlinefmtspaces'} = '*document_root C1
    {normal_text:A }
    *normal_command@inlinefmt C3 l1
    |inline_index:{1}
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:plaintext}

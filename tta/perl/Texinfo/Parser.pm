@@ -575,7 +575,7 @@ appearing before a C<@subentry> or before an @-command interrupting the
 index command, such as C<@sortas> when there are only spaces after the
 interrupting @-command.
 
-=item spaces_after_cmd_before_arg text
+=item space_after_cmd_before_arg text
 
 Spaces following an @-command before the argument (for accent commands)
 or before the opening brace.

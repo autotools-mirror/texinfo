@@ -111,7 +111,7 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
                 {
                   const ELEMENT *arg = e->e.c->contents.list[i];
 
-                  if (arg->type != ET_spaces_after_cmd_before_arg)
+                  if (arg->type != ET_space_after_cmd_before_arg)
                     {
                       if (arg->type != ET_following_arg)
                         {

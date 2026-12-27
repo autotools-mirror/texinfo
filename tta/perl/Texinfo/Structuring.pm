@@ -139,7 +139,7 @@ sub _associate_internal_references($) {
       $label_element = $ref;
     } else {
       foreach my $content (@{$ref->{'contents'}}) {
-        if ($content->{'type'} ne 'spaces_after_cmd_before_arg') {
+        if ($content->{'type'} ne 'space_after_cmd_before_arg') {
           $label_element = $content;
           last;
         }

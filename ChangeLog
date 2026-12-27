@@ -1,5 +1,9 @@
 2026-12-27  Patrice Dumas  <pertusus@free.fr>
 
+	rename spaces_after_cmd_before_arg type to space_after_cmd_before_arg
+
+2026-12-27  Patrice Dumas  <pertusus@free.fr>
+
 	rename spaces_before_argument type to ignorable_leading_space
 
 2026-12-27  Patrice Dumas  <pertusus@free.fr>

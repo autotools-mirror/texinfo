@@ -244,7 +244,7 @@ sub _convert_to_texinfo($) {
         my $arg_nr = 0;
         my $braces = 0;
         foreach my $arg (@{$element->{'contents'}}) {
-          if ($arg->{'type'} ne 'spaces_after_cmd_before_arg') {
+          if ($arg->{'type'} ne 'space_after_cmd_before_arg') {
             if ($arg->{'type'} ne 'following_arg') {
               if ($arg_nr) {
                 $result .= ',';

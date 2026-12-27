@@ -54,7 +54,7 @@ $result_tree_text{'spaces_after_command_in_call'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        *normal_command@code C2 l7:@mylinecommand
-        {spaces_after_cmd_before_arg: }
+        {space_after_cmd_before_arg: }
         *brace_container C1
          {normal_text:d}
      {spaces: }
@@ -65,7 +65,7 @@ $result_tree_text{'spaces_after_command_in_call'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@ringaccent C2 l7:@mylinecommand
-        {spaces_after_cmd_before_arg: }
+        {space_after_cmd_before_arg: }
         *following_arg C1
          {normal_text:b}
      {spaces: }

@@ -186,7 +186,7 @@ convert_to_normalized_internal (const ELEMENT *e, TEXT *result)
                 {
                   ELEMENT *content = e->e.c->contents.list[i];
 
-                  if (content->type != ET_spaces_after_cmd_before_arg)
+                  if (content->type != ET_space_after_cmd_before_arg)
                     {
                       convert_to_normalized_internal (content, result);
                       break;

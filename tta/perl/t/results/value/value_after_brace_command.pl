@@ -32,7 +32,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    *normal_command@ringaccent C2 l4
    >SOURCEMARKS
    >value_expansion<end;1>
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     >SOURCEMARKS
     >value_expansion<start;1><p:1>{{a}}
      >*normal_command@value C1
@@ -44,7 +44,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    *normal_command@ringaccent C1 l5
    >SOURCEMARKS
    >value_expansion<end;2>
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{@unknown}
      >*normal_command@value C1
@@ -54,7 +54,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    *normal_command@^ C2 l6
    >SOURCEMARKS
    >value_expansion<end;3>
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     >SOURCEMARKS
     >value_expansion<start;3><p:1>{{a}}
      >*normal_command@value C1
@@ -66,7 +66,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    *normal_command@^ C1 l7
    >SOURCEMARKS
    >value_expansion<end;4>
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{@unknown}
      >*normal_command@value C1
@@ -76,7 +76,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    *normal_command@code C2 l8
    >SOURCEMARKS
    >value_expansion<end;5>
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     >SOURCEMARKS
     >value_expansion<start;5><p:1>{{a}}
      >*normal_command@value C1
@@ -88,7 +88,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    *normal_command@code C1 l9
    >SOURCEMARKS
    >value_expansion<end;6>
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     >SOURCEMARKS
     >value_expansion<start;6><p:1>{@unknown}
      >*normal_command@value C1

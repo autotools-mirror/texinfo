@@ -25,7 +25,7 @@ $result_tree_text{'spaces_before_value'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1>{val}
     >*normal_command@value C2
-     >{spaces_after_cmd_before_arg:  }
+     >{space_after_cmd_before_arg:  }
      >*brace_container C1
       >{normal_text:var}
    >value_expansion<end;1><p:3>

@@ -5719,7 +5719,7 @@ foreach my $type (
             'spaces_before_paragraph',
             'ignorable_space_after',
             # not needed since it is already ignored
-            #'spaces_after_cmd_before_arg',
+            #'space_after_cmd_before_arg',
             'ignorable_leading_space',
             'ignorable_delimiter',
     ) {
@@ -8815,7 +8815,7 @@ sub _convert($$;$) {
         my $arg_idx = -1;
         foreach my $arg (@{$arguments_list}) {
           $arg = Texinfo::TreeElement::check_tree_element($arg);
-          if ($arg->{'type'} eq 'spaces_after_cmd_before_arg') {
+          if ($arg->{'type'} eq 'space_after_cmd_before_arg') {
             next;
           }
           $arg_idx++;

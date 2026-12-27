@@ -2827,7 +2827,7 @@ associate_internal_references (DOCUMENT *document)
           for (i = 0; i < ref->e.c->contents.number; i++)
             {
               label_element = ref->e.c->contents.list[i];
-              if (label_element->type != ET_spaces_after_cmd_before_arg)
+              if (label_element->type != ET_space_after_cmd_before_arg)
                 break;
             }
         }

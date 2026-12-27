@@ -34,7 +34,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:15>
     >*macro_call@macroone C3
-     >{spaces_after_cmd_before_arg: }
+     >{space_after_cmd_before_arg: }
      >*brace_arg C1
       >{raw:first arg}
      >*brace_arg C2

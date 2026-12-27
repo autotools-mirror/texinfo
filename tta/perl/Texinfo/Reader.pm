@@ -63,7 +63,7 @@ my %ignorable_text_types;
 foreach my $text_type (
             'spaces_after_close_brace',
             'ignorable_space_after',
-            'spaces_after_cmd_before_arg',
+            'space_after_cmd_before_arg',
             'ignorable_leading_space',
     ) {
   $ignorable_text_types{$text_type} = 1;

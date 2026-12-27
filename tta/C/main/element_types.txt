@@ -43,10 +43,9 @@ empty_line                                text,leading_space
 raw                                       text
 spaces_before_paragraph                   text
 normal_text                               text
-# before and after arguments, to be ignored
 ignorable_space_after                     text,ignorable_text
 ignorable_leading_space                   text,leading_space,ignorable_text
-spaces_after_cmd_before_arg               text,ignorable_text
+space_after_cmd_before_arg                text,ignorable_text
 ignorable_delimiter                       text,ignorable_text
 
 # Containers

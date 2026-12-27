@@ -13,13 +13,13 @@ $result_tree_text{'no_brace'} = '*document_root C1
   *preamble
   *paragraph C6
    *normal_command@TeX C1 l1
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
    {normal_text:and }
    *normal_command@code C1 l1
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
    {normal_text:code and }
    *normal_command@footnote C1 l1
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
    {normal_text:footnote }
 ';
 

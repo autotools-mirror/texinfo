@@ -1301,7 +1301,7 @@ get_non_empty_brace_args (const ELEMENT *element)
   for (i = 0; i < element->e.c->contents.number; i++)
     {
       const ELEMENT *arg = element->e.c->contents.list[i];
-      if (arg->type == ET_spaces_after_cmd_before_arg
+      if (arg->type == ET_space_after_cmd_before_arg
           || arg->type == ET_ignorable_delimiter)
         continue;
       if (empty_spaces_argument (arg))
@@ -2518,7 +2518,7 @@ block_line_argument_command (const ELEMENT *block_line_arg)
           && (arg->e.c->contents.number == 0
               || (arg->e.c->contents.number == 1
                   && (arg->e.c->contents.list[0]->type
-                                           == ET_spaces_after_cmd_before_arg
+                                           == ET_space_after_cmd_before_arg
                       || arg->e.c->contents.list[0]->e.c->contents.number == 0))))
         {
           return arg;

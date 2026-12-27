@@ -898,7 +898,7 @@ handle_macro (ELEMENT *current, const char **line_inout,
           if (p - line > 0)
             {
               ELEMENT *spaces_element
-                = new_text_element (ET_spaces_after_cmd_before_arg);
+                = new_text_element (ET_space_after_cmd_before_arg);
               text_append_n (spaces_element->e.text, line, p - line);
               add_to_contents_as_array (macro_call_element, spaces_element);
             }

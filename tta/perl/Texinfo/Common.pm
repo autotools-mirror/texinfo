@@ -1119,7 +1119,7 @@ sub get_non_empty_brace_args($) {
 
   my @args;
   foreach my $arg (@{$element->{'contents'}}) {
-    next if ($arg->{'type'} eq 'spaces_after_cmd_before_arg'
+    next if ($arg->{'type'} eq 'space_after_cmd_before_arg'
              or $arg->{'type'} eq 'ignorable_delimiter');
     if (empty_spaces_argument($arg)) {
       push @args, undef;
@@ -1248,7 +1248,7 @@ sub block_line_argument_command($) {
         and (!exists($arg->{'contents'})
              or (scalar(@{$arg->{'contents'}}) == 1
                  and ($arg->{'contents'}->[0]->{'type'}
-                                          eq 'spaces_after_cmd_before_arg'
+                                          eq 'space_after_cmd_before_arg'
                       or !exists($arg->{'contents'}->[0]->{'contents'}))))) {
       return $arg;
     }

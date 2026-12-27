@@ -1335,7 +1335,7 @@ sub _place_source_mark($$$) {
       and scalar(@{$element->{'contents'}}) > 0
       and not (scalar(@{$element->{'contents'}}) == 1
                and $element->{'contents'}->[0]->{'type'}
-                                     eq 'spaces_after_cmd_before_arg')) {
+                                     eq 'space_after_cmd_before_arg')) {
     my $current = $element->{'contents'}->[-1];
     if ($current->{'type'} eq 'arguments_line') {
       $mark_element = $current->{'contents'}->[-1];
@@ -1353,7 +1353,7 @@ sub _place_source_mark($$$) {
     if (!exists($element->{'contents'})) {
       push @{$element->{'contents'}},
        Texinfo::TreeElement::new({'text' => '',
-                                  'type' => 'spaces_after_cmd_before_arg'});
+                                  'type' => 'space_after_cmd_before_arg'});
       $add_element_string = 'add';
     } else {
       $source_mark->{'position'}
@@ -5488,7 +5488,7 @@ sub _handle_macro($$$$$$) {
     if ($line =~ /^\s*{/) { # } macro with args
       if ($line =~ s/^(\s+)//) {
         my $spaces_element = Texinfo::TreeElement::new({'text' => $1,
-                                     'type' => 'spaces_after_cmd_before_arg'});
+                                     'type' => 'space_after_cmd_before_arg'});
         push @{$macro_call_element->{'contents'}}, $spaces_element;
       }
       ($line, $source_info)
@@ -7506,7 +7506,7 @@ sub _process_remaining_on_line($$$$) {
         if ($self->{'conf'}->{'IGNORE_SPACE_AFTER_BRACED_COMMAND_NAME'}
             and $remaining_line =~ s/^(\s+)//) {
           $spaces_element = Texinfo::TreeElement::new({'text' => $1,
-                                'type' => 'spaces_after_cmd_before_arg'});
+                                'type' => 'space_after_cmd_before_arg'});
         }
         # REVALUE
         if ($remaining_line =~ s/^{([\w\-][^\s{\\}~`\^+"<>|@]*)}//) {
@@ -7638,7 +7638,7 @@ sub _process_remaining_on_line($$$$) {
         my $spaces_after_command = $1;
         push @{$current->{'contents'}},
           Texinfo::TreeElement::new({'text' => $spaces_after_command,
-                                  'type' => 'spaces_after_cmd_before_arg'});
+                                  'type' => 'space_after_cmd_before_arg'});
         if ($self->{'conf'}->{'DEBUG'}) {
           my $spaces_after_command_str = $spaces_after_command;
           $spaces_after_command_str =~ s/\n/\\n/g;
@@ -7646,7 +7646,7 @@ sub _process_remaining_on_line($$$$) {
                  "'$spaces_after_command_str'\n";
         }
       } else {
-        # contents, at this point can only be for spaces_after_cmd_before_arg
+        # contents, at this point can only be for space_after_cmd_before_arg
         if ($additional_newline
             and $current->{'contents'}->[0]->{'text'} =~ /\n/) {
           # only ignore spaces and one newline, two newlines lead to
@@ -7711,7 +7711,7 @@ sub _process_remaining_on_line($$$$) {
       if ($self->{'conf'}->{'IGNORE_SPACE_AFTER_BRACED_COMMAND_NAME'}
           and $line =~ s/^(\s+)//) {
         $spaces_element = Texinfo::TreeElement::new({'text' => $1,
-                                  'type' => 'spaces_after_cmd_before_arg'});
+                                  'type' => 'space_after_cmd_before_arg'});
       }
       # REVALUE
       if ($line =~ s/^{([\w\-][^\s{\\}~`\^+"<>|@]*)}//) {

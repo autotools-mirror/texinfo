@@ -64,7 +64,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
       {ignorable_delimiter::}
     {normal_text: }
     *normal_command@ringaccent C2 l7
-     {spaces_after_cmd_before_arg: }
+     {space_after_cmd_before_arg: }
      *following_arg C1
       {normal_text:a}
     {normal_text:nexpected}

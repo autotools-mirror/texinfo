@@ -51,7 +51,7 @@ $result_tree_text{'dotless_argument_non_ascii'} = '*document_root C5
      {normal_text:ê}
    {normal_text:\\n}
    *normal_command@dotless C2 l7
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     *following_arg C1
      {normal_text:ê}
    {normal_text:\\n}

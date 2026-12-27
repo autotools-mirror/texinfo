@@ -23,7 +23,7 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
    *normal_command@ringaccent C2 l2
    >SOURCEMARKS
    >value_expansion<end;1>
-    {spaces_after_cmd_before_arg: }
+    {space_after_cmd_before_arg: }
     >SOURCEMARKS
     >value_expansion<start;1><p:1>{a}
      >*normal_command@value C1
@@ -35,7 +35,7 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
    *normal_command@~ C2 l3
    >SOURCEMARKS
    >value_expansion<end;2>
-    {spaces_after_cmd_before_arg:}
+    {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >value_expansion<start;2>{a}
      >*normal_command@value C1

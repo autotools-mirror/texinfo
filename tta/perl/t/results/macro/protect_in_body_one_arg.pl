@@ -29,7 +29,7 @@ $result_tree_text{'protect_in_body_one_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@macroone C2
-     >{spaces_after_cmd_before_arg: }
+     >{space_after_cmd_before_arg: }
      >*brace_arg C2
       >{ignorable_leading_space: }
       >{raw:@samp{f\\irst arg}}
