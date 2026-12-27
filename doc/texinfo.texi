@@ -20355,11 +20355,23 @@ be used, similar to @env{INFOPATH} in the @command{info} program
 @c user's hard disk.  We tried to implement it with infog (WebKitGTK)
 @c only.
 
-The node name (or anchor name) comes from the end of the address in
-the @code{href} value.
-(@strong{FIXME:} check if we should use the fragment
-@samp{#Job-Control} or if we need a file name from a
-reference to a manual split by node.)
+For external links, the target name should be taken from the fragment
+identifier (@samp{#Job-Control} in this example).  @command{texi2any}
+always outputs this part of the URL for external links as the normalized
+node or anchor name (@pxref{HTML Xref Node Name Expansion}).  You cannot
+use the file name part for a target name because @command{texi2any}
+may output links to manuals in a non-split form, depending on its data
+files (@pxref{HTML Xref Configuration}).  For example, the following is
+a cross-reference to a non-split (single-page) manual:
+
+@example html
+See <a data-manual="nano" href="https://www.nano-editor.org/dist/latest/nano.html#Feature-Toggles">
+Feature Toggles</a> in <cite class="cite">The GNU nano text editor</cite>.
+@end example
+
+Here only the @samp{#Feature-Toggles} part of the URL indicates the target
+within that manual.
+
 
 @subheading Indices
 

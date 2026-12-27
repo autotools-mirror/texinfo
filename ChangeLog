@@ -1,3 +1,9 @@
+2026-12-27  Gavin Smith <gavinsmith0123@gmail.com>
+
+	* doc/texinfo.texi (HTML Output Descriptions): Clarify that for
+	external xrefs, only the URL fragment identifier should be used,
+	not the file name, because the target file may be non-split.
+
 2026-12-27  Patrice Dumas  <pertusus@free.fr>
 
 	@macro definition line arguments in tree
