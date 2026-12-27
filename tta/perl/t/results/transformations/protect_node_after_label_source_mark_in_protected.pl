@@ -22,7 +22,7 @@ $result_tree_text{'protect_node_after_label_source_mark_in_protected'} = '*docum
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C2
     *line_following_arg C2
@@ -31,7 +31,7 @@ $result_tree_text{'protect_node_after_label_source_mark_in_protected'} = '*docum
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:,.}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C5
    {normal_text:There is some text }

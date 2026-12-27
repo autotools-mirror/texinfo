@@ -20,7 +20,7 @@ $result_tree_text{'empty_section_in_chapter'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C1 l3
  |section_heading_number:{1.1}

@@ -15,7 +15,7 @@ $result_tree_text{'begin_like_comment_on_set_line'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:x@come with me}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -23,7 +23,7 @@ $result_tree_text{'begin_like_comment_on_set_line'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:some thing @commentary is it}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:!}

@@ -26,7 +26,7 @@ $result_tree_text{'cartouche_in_example_with_title'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cartouche}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@cartouche C3 l6
@@ -37,7 +37,7 @@ $result_tree_text{'cartouche_in_example_with_title'} = '*document_root C1
       *normal_command@emph C1 l6
        *brace_container C1
         {normal_text:of box}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *preformatted C1
      {normal_text:With title c--artouche\\n}
     *normal_command@end C1 l8
@@ -45,13 +45,13 @@ $result_tree_text{'cartouche_in_example_with_title'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cartouche}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l9
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

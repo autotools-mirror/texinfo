@@ -33,14 +33,14 @@ $result_tree_text{'table_in_example_in_display'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        *normal_command@asis l8
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *table_entry C2
       *table_term C1
        *normal_command@item C1 l9
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:item}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
       *table_definition C1
        *preformatted C1
         {normal_text:Line\\n}
@@ -49,19 +49,19 @@ $result_tree_text{'table_in_example_in_display'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:table}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *normal_command@end C1 l12
     |text_arg:{example}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l13
    |text_arg:{display}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:display}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'double_recursive_self_section_node_reference'} = '*document_r
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'double_recursive_self_section_node_reference'} = '*document_r
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {node1}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'double_recursive_self_section_node_reference'} = '*document_r
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l5 {@ref{to node1}}
  |section_heading_number:{1}
  |section_level:{1}
@@ -48,7 +48,7 @@ $result_tree_text{'double_recursive_self_section_node_reference'} = '*document_r
      |node_content:A{0|0}
      |normalized_target:{to-node1}
       {normal_text:to node1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {to @ref{node1}}
  |node_number:{3}
@@ -62,7 +62,7 @@ $result_tree_text{'double_recursive_self_section_node_reference'} = '*document_r
      |node_content:A{0|0}
      |normalized_target:{node1}
       {normal_text:node1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

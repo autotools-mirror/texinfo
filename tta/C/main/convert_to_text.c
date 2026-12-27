@@ -516,7 +516,7 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
       if (
           element->type == ET_spaces_before_paragraph
           || element->type == ET_spaces_before_argument
-          || element->type == ET_spaces_after_argument
+          || element->type == ET_ignorable_space_after
           || element->type == ET_ignorable_delimiter
          )
         return;

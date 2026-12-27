@@ -21,13 +21,13 @@ $result_tree_text{'prototype_no_brace'} = '*document_root C1
       *brace_container C1
        {normal_text:FF}
      {normal_text: b    cc}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

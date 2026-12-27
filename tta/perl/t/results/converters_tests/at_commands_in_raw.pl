@@ -18,7 +18,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l4
   |formal_args:A{}
@@ -39,7 +39,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chap}
  |node_isindex:{1}
@@ -49,7 +49,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C36 l9 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -58,7 +58,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@html C3 l11
    *arguments_line C1
@@ -82,7 +82,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:html}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C3
    *normal_command@kbd C1 l15
     *brace_container C1
@@ -147,7 +147,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:tex}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
@@ -184,7 +184,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fentry2}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   {spaces_before_paragraph: }
   *paragraph C1
@@ -196,14 +196,14 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@printindex C1 l77
   |global_command_number:{2}
   |misc_args:A{fn}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l79
   |float_type:{Figs}
@@ -211,7 +211,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Figs}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@acronym C1 l81

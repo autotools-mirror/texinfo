@@ -27,7 +27,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -35,7 +35,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -56,7 +56,7 @@ NodeBack: [U0]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chap part node after top}
  |node_number:{2}
@@ -65,7 +65,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap part node after top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 U1 unit{C1}{S:@part part}
 unit_directions:D[prev->[U0]]
 UNIT_DIRECTIONS
@@ -81,7 +81,7 @@ Prev: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:part}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

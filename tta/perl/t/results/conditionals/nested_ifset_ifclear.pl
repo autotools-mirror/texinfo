@@ -31,13 +31,13 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:somevar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C1
    >SOURCEMARKS
    >macro_expansion<start;1>
@@ -49,18 +49,18 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:somevar}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    >expanded_conditional_command<start;2>
     >*normal_command@ifset C1 l15:@conditionals
      >*arguments_line C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:anothervar}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:anothervar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Both somevar and anothervar are set.\\n}
    >SOURCEMARKS
@@ -70,21 +70,21 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    >ignored_conditional_block<1><p:37>
     >*normal_command@ifclear C3 l15:@conditionals
      >*arguments_line C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:anothervar}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:Somevar is set, anothervar is not.\\n}
      >*normal_command@end C1 l15:@conditionals
      >|text_arg:{ifclear}
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifclear}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    >expanded_conditional_command<end;1><p:37>
     >*normal_command@end C1 l15:@conditionals
     >|text_arg:{ifset}
@@ -93,13 +93,13 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{normal_text:ifset}
       >>SOURCEMARKS
       >>macro_expansion<end;1><p:5>
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:somevar}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@clear C1
   >SOURCEMARKS
   >macro_expansion<start;2>
@@ -111,32 +111,32 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:somevar}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   >ignored_conditional_block<2>
    >*normal_command@ifset C3 l19:@conditionals
     >*arguments_line C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:anothervar}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:Both somevar and anothervar are set.\\n}
     >*normal_command@end C1 l19:@conditionals
     >|text_arg:{ifset}
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   >expanded_conditional_command<start;4>
    >*normal_command@ifclear C1 l19:@conditionals
     >*arguments_line C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:anothervar}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:anothervar}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Somevar is set, anothervar is not.\\n}
    >SOURCEMARKS
@@ -146,7 +146,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifclear}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    >expanded_conditional_command<end;3><p:35>
     >*normal_command@end C1 l19:@conditionals
     >|text_arg:{ifset}
@@ -155,13 +155,13 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{normal_text:ifset}
       >>SOURCEMARKS
       >>macro_expansion<end;2><p:5>
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@clear C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:somevar}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@set C1
   >SOURCEMARKS
   >macro_expansion<start;3>
@@ -173,7 +173,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:somevar}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@ifset anothervar\\n}
     >{raw:Both somevar and anothervar are set.\\n}
     >{raw:@end ifset\\n}
@@ -187,17 +187,17 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{normal_text:ifset}
       >>SOURCEMARKS
       >>macro_expansion<end;3><p:5>
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:anothervar}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@clear C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:somevar}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@clear C1
   >SOURCEMARKS
   >macro_expansion<start;4>
@@ -209,7 +209,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:somevar}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@ifset anothervar\\n}
     >{raw:Both somevar and anothervar are set.\\n}
     >{raw:@end ifset\\n}
@@ -223,11 +223,11 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{normal_text:ifset}
       >>SOURCEMARKS
       >>macro_expansion<end;4><p:5>
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:anothervar}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

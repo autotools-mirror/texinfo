@@ -28,7 +28,7 @@ $result_tree_text{'section_in_copying'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:split_no_copying.info}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C6 l5 {Top}
  |section_level:{0}
  |section_number:{1}
@@ -35,7 +35,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:This is the top node.\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {Ch1}
  |node_number:{2}
@@ -68,7 +68,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Ch1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l14 {Ch1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -77,7 +77,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Ch1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:First chapter.\\n}

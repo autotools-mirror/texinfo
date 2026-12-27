@@ -18,7 +18,7 @@ $result_tree_text{'image_not_found'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@image C1 l2
   |input_encoding_name:{utf-8}
    *brace_arg C1

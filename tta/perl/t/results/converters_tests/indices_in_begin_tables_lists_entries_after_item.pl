@@ -21,7 +21,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 indices_in_begin_tables_lists.texi:l4 {top}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 indices_in_begin_tables_lists.texi:l6 {chapter}
  |node_number:{2}
@@ -38,7 +38,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C44 indices_in_begin_tables_lists.texi:l7 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -47,20 +47,20 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 indices_in_begin_tables_lists.texi:l9
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@minus indices_in_begin_tables_lists.texi:l9
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     *normal_command@c C1
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment in itemize}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l12
    |item_number:{1}
     {spaces_before_argument: \\n}
@@ -70,7 +70,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:also a cindex in itemize}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *paragraph C1
      {normal_text:e--mph item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l13
@@ -78,14 +78,14 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C5 indices_in_begin_tables_lists.texi:l15
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet indices_in_begin_tables_lists.texi:l15
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l17
    |item_number:{1}
@@ -96,7 +96,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:index entry within itemize}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *paragraph C1
      {normal_text:i--tem 1\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l18
@@ -110,7 +110,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       {normal_text:index entry right after }
       *normal_command@@
       {normal_text:item}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *paragraph C1
      {normal_text:i--tem 2\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l20
@@ -118,7 +118,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 indices_in_begin_tables_lists.texi:l22
    *arguments_line C1
@@ -129,7 +129,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment in itemize}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *paragraph C1
      {normal_text:T--ext before items.\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l26
@@ -141,7 +141,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:also a cindex in itemize}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *paragraph C1
      {normal_text:bullet item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l27
@@ -149,7 +149,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l29
    *arguments_line C1
@@ -161,7 +161,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment before first item in enumerate}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@item C2 indices_in_begin_tables_lists.texi:l32
    |item_number:{1}
     {spaces_before_argument: }
@@ -172,7 +172,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l35
    *arguments_line C1
@@ -186,7 +186,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:index inter in enumerate between lines}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {empty_line:\\n}
    *normal_command@item C2 indices_in_begin_tables_lists.texi:l39
    |item_number:{1}
@@ -198,7 +198,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l42
    *arguments_line C1
@@ -215,7 +215,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:index inter in enumerate after line}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *paragraph C1
      {normal_text:enumerate item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l46
@@ -223,7 +223,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l48
    *arguments_line C1
@@ -236,7 +236,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:index inter in enumerate before line}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {empty_line:\\n}
    *normal_command@item C2 indices_in_begin_tables_lists.texi:l51
    |item_number:{1}
@@ -248,7 +248,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l54
    *arguments_line C1
@@ -266,7 +266,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cindex}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *paragraph C1
      {normal_text:enum\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l58
@@ -274,7 +274,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l60
    *arguments_line C1
@@ -290,26 +290,26 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:first idx}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@comment C1
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l63
     |element_node:{chapter}
     |index_entry:I{cp,10}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:sedond idx}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l64
     |element_node:{chapter}
     |index_entry:I{cp,11}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:another}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *paragraph C1
      {normal_text:enum\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l66
@@ -317,7 +317,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 indices_in_begin_tables_lists.texi:l68
    *arguments_line C1
@@ -336,7 +336,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:in example itemize before line}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {empty_line:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l73
     |item_number:{1}
@@ -355,14 +355,14 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:in example itemize before item 1}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l77
       |element_node:{chapter}
       |index_entry:I{cp,14}
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:in example itemize before item 2}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {normal_text:second item\\n}
       {empty_line:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l81
@@ -375,7 +375,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:in example itemize alone before item}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {empty_line:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l86
     |item_number:{4}
@@ -387,19 +387,19 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:in example itemize before comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *normal_command@comment C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:in comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l85
       |element_node:{chapter}
       |index_entry:I{cp,17}
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:in example itemize after comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {normal_text:item after entry and comment\\n}
       {empty_line:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l90
@@ -412,12 +412,12 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:before comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment after index entry}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {normal_text:comment and entry\\n}
       {empty_line:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l92
@@ -426,7 +426,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:before text}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {normal_text:Some thing in pre\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l94
     |item_number:{6}
@@ -440,13 +440,13 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:before text and comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {normal_text:Some content\\n}
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:in c}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l99
     |item_number:{7}
      *preformatted C2
@@ -466,41 +466,41 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:direct in item in preformatted}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {normal_text:last item\\n}
     *normal_command@end C1 indices_in_begin_tables_lists.texi:l102
     |text_arg:{itemize}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:itemize}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l103
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 indices_in_begin_tables_lists.texi:l105
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code indices_in_begin_tables_lists.texi:l105
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment in table}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l107
      |element_node:{chapter}
      |index_entry:I{vr,1}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:acode--b}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
@@ -509,14 +509,14 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:vtable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 indices_in_begin_tables_lists.texi:l111
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis indices_in_begin_tables_lists.texi:l111
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C3
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l112
@@ -525,20 +525,20 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:aasis--b}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *inter_item C1
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment between item and itemx}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      *normal_command@itemx C1 indices_in_begin_tables_lists.texi:l114
      |element_node:{chapter}
      |index_entry:I{vr,3}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:b}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
@@ -547,14 +547,14 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:vtable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@ftable C4 indices_in_begin_tables_lists.texi:l118
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@var indices_in_begin_tables_lists.texi:l118
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C3
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l119
@@ -563,7 +563,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:avar--b}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *inter_item C3
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l120
       |element_node:{chapter}
@@ -571,24 +571,24 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:index entry between item and itemx}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:and a comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *normal_command@comment C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:and another comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      *normal_command@itemx C1 indices_in_begin_tables_lists.texi:l123
      |element_node:{chapter}
      |index_entry:I{fn,2}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:b}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
@@ -600,14 +600,14 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:c}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *inter_item C3
       {empty_line:\\n}
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment between lines}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {empty_line:\\n}
      *normal_command@itemx C1 indices_in_begin_tables_lists.texi:l129
      |element_node:{chapter}
@@ -615,27 +615,27 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:d}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C2
      {empty_line:\\n}
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment at end}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l132
    |text_arg:{ftable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ftable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 indices_in_begin_tables_lists.texi:l134
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code indices_in_begin_tables_lists.texi:l134
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C3
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l135
@@ -644,17 +644,17 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:cindex in table}
-       {spaces_after_argument: \\n}
+       {ignorable_space_after: \\n}
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment in table}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l137
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:abb}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
@@ -663,14 +663,14 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l141
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code indices_in_begin_tables_lists.texi:l141
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C2
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l142
     |element_node:{chapter}
@@ -678,7 +678,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cindex in table}
-      {spaces_after_argument: \\n}
+      {ignorable_space_after: \\n}
     *paragraph C1
      {normal_text:Texte before first item.\\n}
    *table_entry C1
@@ -687,20 +687,20 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:abb}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l145
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 indices_in_begin_tables_lists.texi:l147
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l147
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C3
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l148
@@ -709,17 +709,17 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:samp cindex in table}
-       {spaces_after_argument: \\n}
+       {ignorable_space_after: \\n}
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:samp comment in table}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l150
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:asamp--bb}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine samp\\n}
@@ -728,14 +728,14 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l154
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l154
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C2
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l155
     |element_node:{chapter}
@@ -743,7 +743,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:samp cindex in table}
-      {spaces_after_argument: \\n}
+      {ignorable_space_after: \\n}
     *paragraph C1
      {normal_text:Texte before first item samp.\\n}
    *table_entry C1
@@ -752,20 +752,20 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:asamp--bb}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l158
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l160
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l160
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C3
     {empty_line:\\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l162
@@ -774,7 +774,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cindex between lines}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {empty_line:\\n}
    *table_entry C1
     *table_term C1
@@ -782,20 +782,20 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:asamp--bb1}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l165
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l167
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l167
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C2
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l168
     |element_node:{chapter}
@@ -803,7 +803,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cindex before line}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {empty_line:\\n}
    *table_entry C1
     *table_term C1
@@ -811,20 +811,20 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:asamp--bb2}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l171
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l173
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l173
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     {empty_line:\\n}
    *table_entry C1
@@ -835,25 +835,25 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:cindex after line}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l176
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:asamp--bb2}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l177
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 indices_in_begin_tables_lists.texi:l179
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l179
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C5
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l180
@@ -862,37 +862,37 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:cindex first}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:commant}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l182
      |element_node:{chapter}
      |index_entry:I{cp,31}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:second}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l183
      |element_node:{chapter}
      |index_entry:I{cp,32}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:third}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l184
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:asamp--bb2}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l185
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 indices_in_begin_tables_lists.texi:l187 {printindex}
  |node_isindex:{1}
@@ -902,7 +902,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:printindex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C8 indices_in_begin_tables_lists.texi:l188 {printindex}
  |section_heading_number:{2}
  |section_level:{1}
@@ -911,7 +911,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:printindex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 indices_in_begin_tables_lists.texi:l190
   |global_command_number:{1}
@@ -919,7 +919,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 indices_in_begin_tables_lists.texi:l192
   |global_command_number:{2}
@@ -927,7 +927,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:vr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 indices_in_begin_tables_lists.texi:l194
   |global_command_number:{3}
@@ -935,7 +935,7 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

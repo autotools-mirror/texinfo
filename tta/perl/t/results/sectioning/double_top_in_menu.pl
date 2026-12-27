@@ -23,7 +23,7 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   {empty_line:\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l9 {top}
  |node_number:{2}
@@ -73,7 +73,7 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:second node.\\n}
 ';

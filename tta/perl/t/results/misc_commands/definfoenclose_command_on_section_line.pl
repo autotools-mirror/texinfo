@@ -16,7 +16,7 @@ $result_tree_text{'definfoenclose_command_on_section_line'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:somed,!,:}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {top}
  |node_number:{1}
@@ -25,7 +25,7 @@ $result_tree_text{'definfoenclose_command_on_section_line'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C1 l4 {A @somed{next}}
  |section_level:{0}
  |section_number:{1}
@@ -38,7 +38,7 @@ $result_tree_text{'definfoenclose_command_on_section_line'} = '*document_root C3
     |infoenclose_end:{:}
      *brace_container C1
       {normal_text:next}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

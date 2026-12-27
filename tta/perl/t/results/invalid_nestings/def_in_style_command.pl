@@ -34,7 +34,7 @@ $result_tree_text{'def_in_style_command'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:args...}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:text\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'def_in_style_command'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defun}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

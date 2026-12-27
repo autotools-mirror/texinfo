@@ -16,14 +16,14 @@ $result_tree_text{'setchapternewpage_on_odd_titlepage_set_headings'} = '*documen
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:on}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@setchapternewpage C1 l3
    |misc_args:A{odd}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:odd}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@titlepage C3 l5
     *arguments_line C1
@@ -36,7 +36,7 @@ $result_tree_text{'setchapternewpage_on_odd_titlepage_set_headings'} = '*documen
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:titlepage}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@headings C1 l9
    |global_command_number:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'setchapternewpage_on_odd_titlepage_set_headings'} = '*documen
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:off}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

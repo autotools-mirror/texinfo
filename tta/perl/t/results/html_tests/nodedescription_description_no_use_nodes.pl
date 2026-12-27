@@ -18,7 +18,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {test of descriptions with nodedescription*}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:test of descriptions with nodedescription*}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {toto}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:toto}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 l5 {Toto}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Toto}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l7
    *line_arg C10
@@ -68,7 +68,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
      *following_arg C1
       {normal_text:a}
     {normal_text:nexpected}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l9
    *arguments_line C1
@@ -81,7 +81,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:nodedescriptionblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {titi}
  |node_number:{3}
@@ -90,7 +90,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:titi}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l14 {Titi}
  |section_heading_number:{2}
  |section_level:{1}
@@ -99,7 +99,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Titi}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l16
    *arguments_line C1
@@ -112,7 +112,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:nodedescriptionblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {other}
  |node_number:{4}
@@ -121,7 +121,7 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:other}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l21 {Other}
  |section_heading_number:{3}
  |section_level:{1}
@@ -130,13 +130,13 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Other}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l23
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:other comes here}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

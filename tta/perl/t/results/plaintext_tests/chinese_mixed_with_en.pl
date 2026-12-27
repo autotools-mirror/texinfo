@@ -20,12 +20,12 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:utf-8}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@settitle C1 chinese_mixed_with_en.texi:l3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:chinese mixed with english}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 chinese_mixed_with_en.texi:l5 {Top}
  |node_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 chinese_mixed_with_en.texi:l6 {Mixed chinese and english}
  |section_level:{0}
  |section_number:{1}
@@ -42,7 +42,7 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Mixed chinese and english}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Example of english and chinese, chinese aligned or not.\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Mixed english and chinese}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C19 chinese_mixed_with_en.texi:l11 {Mixed english and chinese}
  |section_heading_number:{1}
  |section_level:{1}
@@ -63,7 +63,7 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Mixed english and chinese}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:1. english only\\n}

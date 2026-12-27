@@ -20,7 +20,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l3 {top}
  |section_level:{0}
  |section_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
@@ -52,7 +52,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C8 l9 {@asis{(}manual) name}
  |node_number:{2}
@@ -64,7 +64,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
      *brace_container C1
       {normal_text:(}
     {normal_text:manual) name}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l11
   |target_identifier:{_0028manual2_0029-name2}

@@ -29,7 +29,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Math with }
@@ -56,7 +56,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Complex\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:With a comment\\n}
@@ -101,14 +101,14 @@ $result_tree_text{'displaymath'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:comment in displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {normal_text:a/2\\n}
    *normal_command@end C1 l20
    |text_arg:{displaymath}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

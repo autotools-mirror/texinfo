@@ -35,7 +35,7 @@ NodeForward: [U1]
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C3 complex_sectioning_case.texi:l2
  |section_level:{0}
  |section_number:{1}
@@ -111,7 +111,7 @@ NodeForward: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C2}{S:@chapter 1 first node chapter}{n:First node}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -143,7 +143,7 @@ NodeBack: [U0]
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 complex_sectioning_case.texi:l13 {first node chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -152,7 +152,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first node chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:first node chapter text\\n}
@@ -198,7 +198,7 @@ NodeBack: [U0]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U2 unit{C2}{S:@unnumberedsec unnumbered section}{n:unnumbered}
 unit_directions:D[next->[U3]|prev->[U1]]
@@ -221,7 +221,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumberedsec C4 complex_sectioning_case.texi:l24 {unnumbered section}
  |section_level:{2}
  |section_number:{3}
@@ -229,7 +229,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C6 complex_sectioning_case.texi:l26
    *arguments_line C1
@@ -280,7 +280,7 @@ NodeBack: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U3 unit{C2}{S:@unnumberedsubsec unnumbered subsection}{n:unnumbered sub}
 unit_directions:D[next->[U4]|prev->[U2]]
@@ -303,7 +303,7 @@ NodeBack: [U2]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered sub}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumberedsubsec C2 complex_sectioning_case.texi:l34 {unnumbered subsection}
  |section_level:{3}
  |section_number:{4}
@@ -311,7 +311,7 @@ NodeBack: [U2]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U4 unit{C2}{S:@subsection numbered subsection}{n:numbered sub}
 unit_directions:D[next->[U5]|prev->[U3]]
@@ -336,7 +336,7 @@ NodeBack: [U3]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:numbered sub}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsection C2 complex_sectioning_case.texi:l37 {numbered subsection}
  |section_level:{3}
  |section_number:{5}
@@ -344,7 +344,7 @@ NodeBack: [U3]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:numbered subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U5 unit{C2}{S:@unnumberedsubsec unnumbered subsection2}{n:unnumbered sub2}
 unit_directions:D[next->[U6]|prev->[U4]]
@@ -369,7 +369,7 @@ NodeBack: [U4]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered sub2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumberedsubsec C2 complex_sectioning_case.texi:l40 {unnumbered subsection2}
  |section_level:{3}
  |section_number:{6}
@@ -377,7 +377,7 @@ NodeBack: [U4]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered subsection2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U6 unit{C2}{S:@subsection numbered subsection2}{n:numbered sub2}
 unit_directions:D[next->[U7]|prev->[U5]]
@@ -400,7 +400,7 @@ NodeBack: [U5]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:numbered sub2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsection C2 complex_sectioning_case.texi:l43 {numbered subsection2}
  |section_level:{3}
  |section_number:{7}
@@ -408,7 +408,7 @@ NodeBack: [U5]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:numbered subsection2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U7 unit{C2}{S:@unnumberedsec unnumbered section2}{n:unnumbered2}
 unit_directions:D[next->[U8]|prev->[U6]]
@@ -433,7 +433,7 @@ NodeBack: [U6]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumberedsec C4 complex_sectioning_case.texi:l46 {unnumbered section2}
  |section_level:{2}
  |section_number:{8}
@@ -441,7 +441,7 @@ NodeBack: [U6]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered section2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 complex_sectioning_case.texi:l48
    *arguments_line C1
@@ -462,7 +462,7 @@ NodeBack: [U6]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U8 unit{C2}{S:@subsection numbered subsection3}{n:numbered sub3}
 unit_directions:D[next->[U9]|prev->[U7]]
@@ -483,7 +483,7 @@ NodeBack: [U7]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:numbered sub3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsection C3 complex_sectioning_case.texi:l53 {numbered subsection3}
  |section_level:{3}
  |section_number:{9}
@@ -491,7 +491,7 @@ NodeBack: [U7]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:numbered subsection3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
 U9 unit{C3}{S:@section 1.1 numbered section}{n:numbered}
@@ -514,7 +514,7 @@ NodeBack: [U8]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:numbered}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C2 complex_sectioning_case.texi:l57 {numbered section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -523,7 +523,7 @@ NodeBack: [U8]
    *line_arg C3
     {spaces_before_argument:  }
     {normal_text:numbered section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C4 complex_sectioning_case.texi:l59 {between node}
  |node_number:{11}
@@ -538,7 +538,7 @@ NodeBack: [U8]
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:between node, node without sectioning node\\n}
@@ -573,7 +573,7 @@ NodeForward: [U11]
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Second node text\\n}
@@ -586,7 +586,7 @@ NodeForward: [U11]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:second node chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:second node chapter text.\\n}
@@ -614,7 +614,7 @@ NodeBack: [U10]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Third node unnumbered}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumbered C4 complex_sectioning_case.texi:l72 {unnumbered chapter}
  |section_level:{1}
  |section_number:{12}
@@ -622,7 +622,7 @@ NodeBack: [U10]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:unnumbered chapter text.\\n}
@@ -662,7 +662,7 @@ NodeBack: [U11]
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumbered C4 complex_sectioning_case.texi:l77 {unnumbered continuity}
  |section_level:{1}
  |section_number:{13}
@@ -670,7 +670,7 @@ NodeBack: [U11]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered continuity}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:Unumbered and node needed for continuity between automatic \\n}
@@ -692,7 +692,7 @@ NodeBack: [U11]
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 complex_sectioning_case.texi:l84
   |global_command_number:{1}

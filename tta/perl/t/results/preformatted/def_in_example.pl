@@ -34,7 +34,7 @@ $result_tree_text{'def_in_example'} = '*document_root C1
       *def_arg C1
        *def_line_arg C1
         {normal_text:arg}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *def_item C1
      *preformatted C1
       {normal_text:in defun\\n}
@@ -43,13 +43,13 @@ $result_tree_text{'def_in_example'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:defun}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

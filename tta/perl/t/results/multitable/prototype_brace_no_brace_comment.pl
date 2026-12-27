@@ -23,13 +23,13 @@ $result_tree_text{'prototype_brace_no_brace_comment'} = '*document_root C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:cc}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

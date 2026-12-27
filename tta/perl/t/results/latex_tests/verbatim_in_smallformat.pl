@@ -25,13 +25,13 @@ $result_tree_text{'verbatim_in_smallformat'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:verbatim}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{smallformat}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:smallformat}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

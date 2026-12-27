@@ -18,7 +18,7 @@ $result_tree_text{'nodes_no_section_footnote_no_top_node_output'} = '*document_r
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C3 l2 {chap}
  |node_number:{2}
  |target_identifier:{chap}
@@ -26,7 +26,7 @@ $result_tree_text{'nodes_no_section_footnote_no_top_node_output'} = '*document_r
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:a}

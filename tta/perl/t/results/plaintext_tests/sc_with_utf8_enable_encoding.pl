@@ -18,7 +18,7 @@ $result_tree_text{'sc_with_utf8_enable_encoding'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:utf-8}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@sc C1 l2
     *brace_container C1

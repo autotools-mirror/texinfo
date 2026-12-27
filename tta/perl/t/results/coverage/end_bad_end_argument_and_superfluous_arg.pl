@@ -25,7 +25,7 @@ $result_tree_text{'end_bad_end_argument_and_superfluous_arg'} = '*document_root 
       *normal_command@code C1 l3
        *brace_container C1
         {normal_text:in c}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

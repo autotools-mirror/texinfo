@@ -35,7 +35,7 @@ $result_tree_text{'empty_node'} = '*document_root C3
    |normalized_target:{up}
     {spaces_before_argument: }
     {normal_text:up}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

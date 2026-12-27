@@ -22,7 +22,7 @@ $result_tree_text{'macro_in_macro_arg_simpler'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C4 l5
    |formal_args:A{text|arg}
@@ -36,7 +36,7 @@ $result_tree_text{'macro_in_macro_arg_simpler'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:a, macro2text for macro2\\n}

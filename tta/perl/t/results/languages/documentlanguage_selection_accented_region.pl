@@ -19,7 +19,7 @@ $result_tree_text{'documentlanguage_selection_accented_region'} = '*document_roo
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fr_ÂD}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'documentlanguage_selection_accented_region'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l5 {top}
  |section_level:{0}
  |section_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'documentlanguage_selection_accented_region'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l7
    *def_line C1 l7
@@ -62,13 +62,13 @@ $result_tree_text{'documentlanguage_selection_accented_region'} = '*document_roo
      *def_arg C1
       *def_line_arg C1
        {normal_text:Selected?}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{defivar}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

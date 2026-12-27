@@ -30,19 +30,19 @@ $result_tree_text{'double_exdent'} = '*document_root C1
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:double  exdented nested other line}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *normal_command@end C1 l6
     |text_arg:{example}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l7
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

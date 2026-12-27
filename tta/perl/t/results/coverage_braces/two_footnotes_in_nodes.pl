@@ -18,7 +18,7 @@ $result_tree_text{'two_footnotes_in_nodes'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C8 l2 {2 footnotes in 2 nodes}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'two_footnotes_in_nodes'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:2 footnotes in 2 nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:A}
@@ -71,7 +71,7 @@ $result_tree_text{'two_footnotes_in_nodes'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chapter}
  |node_number:{2}
@@ -80,7 +80,7 @@ $result_tree_text{'two_footnotes_in_nodes'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 l17 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -89,7 +89,7 @@ $result_tree_text{'two_footnotes_in_nodes'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:C}

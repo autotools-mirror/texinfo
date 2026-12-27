@@ -26,13 +26,13 @@ $result_tree_text{'heading_in_example'} = '*document_root C1
      *normal_command@emph C1 l2
       *brace_container C1
        {normal_text:heading}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l3
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

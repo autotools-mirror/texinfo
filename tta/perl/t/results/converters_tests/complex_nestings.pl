@@ -18,7 +18,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l5 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C5 l7
    *arguments_line C1
@@ -83,7 +83,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
        *def_line_arg C1
         *normal_command@dots C1 l9
          *brace_container
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@defunx C1 l10
     |def_command:{defun}
     |element_node:{chap}
@@ -107,7 +107,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
       *def_arg C1
        *def_line_arg C1
         {normal_text:args}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *def_item C1
      *normal_command@deffn C3 l11
       *def_line C1 l11
@@ -140,7 +140,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
         *def_arg C1
          *def_line_arg C1
           {normal_text:args}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *def_item C1
        *normal_command@defvar C5 l12
         *def_line C1 l12
@@ -162,7 +162,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
           *def_arg C1
            *def_line_arg C1
             {normal_text:variable-name}
-          {spaces_after_argument:\\n}
+          {ignorable_space_after:\\n}
         *inter_def_item C1
          *preformatted C1
           {empty_line:\\n}
@@ -185,7 +185,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
           *def_arg C1
            *def_line_arg C1
             {normal_text:other-variable}
-          {spaces_after_argument:\\n}
+          {ignorable_space_after:\\n}
         *def_item C3
          *preformatted C3
           {normal_text:THis is the defvar\\n}
@@ -196,14 +196,14 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
            *line_arg C3
             {spaces_before_argument: }
             *normal_command@asis l18
-            {spaces_after_argument:\\n}
+            {ignorable_space_after:\\n}
           *table_entry C2
            *table_term C1
             *normal_command@item C1 l19
              *line_arg C3
               {spaces_before_argument: }
               {normal_text:item}
-              {spaces_after_argument:\\n}
+              {ignorable_space_after:\\n}
            *table_definition C1
             *preformatted C3
              {normal_text:text\\n}
@@ -215,13 +215,13 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
              *line_arg C3
               {spaces_before_argument: }
               {normal_text:second item}
-              {spaces_after_argument:\\n}
+              {ignorable_space_after:\\n}
           *normal_command@end C1 l24
           |text_arg:{table}
            *line_arg C3
             {spaces_before_argument: }
             {normal_text:table}
-            {spaces_after_argument:\\n}
+            {ignorable_space_after:\\n}
          *preformatted C2
           {empty_line:\\n}
           {normal_text:explanation\\n}
@@ -230,19 +230,19 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
          *line_arg C3
           {spaces_before_argument: }
           {normal_text:defvar}
-          {spaces_after_argument:\\n}
+          {ignorable_space_after:\\n}
       *normal_command@end C1 l28
       |text_arg:{deffn}
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:deffn}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *normal_command@end C1 l29
     |text_arg:{defun}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:defun}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@end C1 l31
@@ -250,7 +250,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

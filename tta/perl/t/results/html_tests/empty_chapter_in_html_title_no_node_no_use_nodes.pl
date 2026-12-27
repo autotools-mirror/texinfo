@@ -18,7 +18,7 @@ $result_tree_text{'empty_chapter_in_html_title_no_node_no_use_nodes'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'empty_chapter_in_html_title_no_node_no_use_nodes'} = '*docume
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l4
  |section_heading_number:{1}

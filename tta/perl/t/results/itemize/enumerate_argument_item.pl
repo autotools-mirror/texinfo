@@ -16,7 +16,7 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
     {spaces_before_argument: }
@@ -32,7 +32,7 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l6
    *arguments_line C1
@@ -43,7 +43,7 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@item C2 l7
    |item_number:{1}
     {spaces_before_argument: }
@@ -59,19 +59,19 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l11
    *arguments_line C1
     *line_arg C4
      {spaces_before_argument: }
      {normal_text:z}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@item C2 l12
    |item_number:{1}
     {spaces_before_argument: }
@@ -87,14 +87,14 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l16
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:0}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@item C2 l17
    |item_number:{1}
     {spaces_before_argument: }
@@ -110,7 +110,7 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

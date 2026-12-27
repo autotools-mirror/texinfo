@@ -18,7 +18,7 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:utf-8}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C5
    {normal_text:-- --- \'\' `` ` \' }
@@ -50,7 +50,7 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

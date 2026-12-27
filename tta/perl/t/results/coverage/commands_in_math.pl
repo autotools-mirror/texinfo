@@ -42,7 +42,7 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@displaymath C81 l7
    *arguments_line C1
@@ -190,7 +190,7 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@displaymath C76 l16
    *arguments_line C1
@@ -313,7 +313,7 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@displaymath C36 l26
    *arguments_line C1
@@ -375,7 +375,7 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -23,7 +23,7 @@ $result_tree_text{'multitable'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:0.6 0.4}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *multitable_head C1
     *row C2
     |row_number:{1}
@@ -54,7 +54,7 @@ $result_tree_text{'multitable'} = '*document_root C1
         *line_following_arg C3
          {spaces_before_argument: }
          {raw:comment in multitable}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
     *row C2
     |row_number:{3}
      *normal_command@item C2 l6
@@ -72,7 +72,7 @@ $result_tree_text{'multitable'} = '*document_root C1
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:index entry within multitable}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
     *row C1
     |row_number:{4}
      *normal_command@item C2 l8
@@ -85,7 +85,7 @@ $result_tree_text{'multitable'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l11
   |max_columns:{2}
@@ -97,7 +97,7 @@ $result_tree_text{'multitable'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l11
       {normal_text:bidule}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *multitable_body C1
     *row C2
     |row_number:{1}
@@ -116,7 +116,7 @@ $result_tree_text{'multitable'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

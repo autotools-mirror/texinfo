@@ -20,7 +20,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 reference_to_only_special_spaces_node.texi:l3 {top}
  |section_level:{0}
  |section_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 reference_to_only_special_spaces_node.texi:l5 {   }
  |node_number:{2}
@@ -37,7 +37,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:   }
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 reference_to_only_special_spaces_node.texi:l6 {EN QUAD| | EM QUAD| | EN SPACE| |}
  |section_heading_number:{1}
  |section_level:{1}
@@ -46,7 +46,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:EN QUAD| | EM QUAD| | EN SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C2 reference_to_only_special_spaces_node.texi:l8
@@ -68,7 +68,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
     *normal_command@code C1 reference_to_only_special_spaces_node.texi:l10
      *brace_container C1
       {normal_text:   }
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 reference_to_only_special_spaces_node.texi:l11 {@code{EN QUAD| | EM QUAD| | EN SPACE| |}}
  |section_heading_number:{2}
  |section_level:{1}
@@ -79,7 +79,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
     *normal_command@code C1 reference_to_only_special_spaces_node.texi:l11
      *brace_container C1
       {normal_text:EN QUAD| | EM QUAD| | EN SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C2 reference_to_only_special_spaces_node.texi:l13

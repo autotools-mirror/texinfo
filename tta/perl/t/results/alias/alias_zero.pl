@@ -16,7 +16,7 @@ $result_tree_text{'alias_zero'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:0 = strong}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@strong C1 l2
    |alias_of:{0}

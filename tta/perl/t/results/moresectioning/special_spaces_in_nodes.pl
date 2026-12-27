@@ -20,7 +20,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top }
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
  *normal_command@top C2 special_spaces_in_nodes.texi:l3 {top}
  |section_level:{0}
  |section_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 special_spaces_in_nodes.texi:l5 {EN QUAD| | EM QUAD| | EN SPACE| |}
  |node_number:{2}
@@ -37,7 +37,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:EN QUAD| | EM QUAD| | EN SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 special_spaces_in_nodes.texi:l6 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -46,7 +46,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *normal_command@menu C10 special_spaces_in_nodes.texi:l9
@@ -138,7 +138,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l20 {CHARACTER TABULATION|	| FORM FEED|| LINE TABULATION||}
  |node_number:{3}
@@ -147,7 +147,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:CHARACTER TABULATION|\\t| FORM FEED|\\f| LINE TABULATION||}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l22 {CARRIAGE RETURN|'."\r".'|}
  |node_number:{4}
@@ -156,7 +156,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:CARRIAGE RETURN|'."\r".'|}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l24 {NEXT LINE (NEL)|| NO-BREAK SPACE| | OGHAM SPACE MARK| |}
  |node_number:{5}
@@ -165,7 +165,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:NEXT LINE (NEL)|| NO-BREAK SPACE| | OGHAM SPACE MARK| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l26 {MONGOLIAN VOWEL SEPARATOR|᠎| EM SPACE| |}
  |node_number:{6}
@@ -174,7 +174,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:MONGOLIAN VOWEL SEPARATOR|᠎| EM SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l28 {THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| |}
  |node_number:{7}
@@ -183,7 +183,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C3 special_spaces_in_nodes.texi:l30 {FIGURE SPACE| | PUNCTUATION SPACE| | THIN SPACE| |}
  |node_number:{8}
@@ -192,13 +192,13 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:FIGURE SPACE| | PUNCTUATION SPACE| | THIN SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:Perl and C code give different width.}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l33 {HAIR SPACE| | LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
  |node_number:{9}
  |target_identifier:{HAIR-SPACE_007c_200a_007c-LINE-SEPARATOR_007c_2028_007c-PARAGRAPH-SEPARATOR_007c_2029_007c}
@@ -206,7 +206,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:HAIR SPACE| | LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C4 special_spaces_in_nodes.texi:l35 {NARROW NO-BREAK SPACE| | MEDIUM MATHEMATICAL SPACE| | IDEOGRAPHIC SPACE|　|}
  |node_number:{10}
@@ -215,7 +215,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:NARROW NO-BREAK SPACE| | MEDIUM MATHEMATICAL SPACE| | IDEOGRAPHIC SPACE|　|}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 special_spaces_in_nodes.texi:l37

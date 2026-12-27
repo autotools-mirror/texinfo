@@ -188,7 +188,7 @@ $result_tree_text{'menu_entry_name'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -25,7 +25,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@multitable C1 l3
   |max_columns:{0}
@@ -35,7 +35,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
      *normal_command@code C1 l3
       *brace_container C1
        {normal_text:this}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
  *normal_command@section C3 l3 {second}
  |section_heading_number:{2}
  |section_level:{2}
@@ -45,7 +45,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:second}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@multitable C1 l5
   |max_columns:{2}
@@ -57,7 +57,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
      {normal_text: }
      *bracketed_arg C1 l5
       {normal_text:bbb}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
  *normal_command@section C1 l5 {third}
  |section_heading_number:{3}
  |section_level:{2}
@@ -67,7 +67,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:third}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

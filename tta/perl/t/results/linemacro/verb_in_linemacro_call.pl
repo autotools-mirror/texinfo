@@ -25,7 +25,7 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@defblock C4 l8
    *arguments_line C1
@@ -85,13 +85,13 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<end;1>
        {normal_text:j}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l10
    |text_arg:{defblock}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

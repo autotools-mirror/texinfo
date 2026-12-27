@@ -35,7 +35,7 @@ $result_tree_text{'thischapter_in_footnote_in_evenfooting'} = '*document_root C1
        *paragraph C2
         {normal_text:cc }
         *normal_command@thissection
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

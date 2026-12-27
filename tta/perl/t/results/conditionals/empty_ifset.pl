@@ -26,7 +26,7 @@ $result_tree_text{'empty_ifset'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifset}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
 ';
 
 

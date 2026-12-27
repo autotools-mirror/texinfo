@@ -22,7 +22,7 @@ $result_tree_text{'macro_before_specific_line_command_args'} = '*document_root C
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@syncodeindex C1 l5
    |misc_args:A{cp|fn}
@@ -35,7 +35,7 @@ $result_tree_text{'macro_before_specific_line_command_args'} = '*document_root C
      {normal_text:cp fn}
      >SOURCEMARKS
      >macro_expansion<end;1><p:5>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

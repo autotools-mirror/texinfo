@@ -28,7 +28,7 @@ $result_tree_text{'cartouche_in_example'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cartouche}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *preformatted C1
     {normal_text:end example\\n}
    *normal_command@end C1 l7
@@ -36,7 +36,7 @@ $result_tree_text{'cartouche_in_example'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

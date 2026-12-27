@@ -18,7 +18,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C5 l2 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   {empty_line:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C4 l9 {Chapter}
  |section_heading_number:{1}
@@ -60,7 +60,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In chapter\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C5 l14 {section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -87,7 +87,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:section.\\n}

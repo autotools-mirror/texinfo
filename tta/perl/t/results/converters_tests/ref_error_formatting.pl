@@ -541,7 +541,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *brace_arg
     *brace_arg C2
      {normal_text:cross ref name}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    {normal_text:\\n}
    *normal_command@code C1 l34
     *brace_container C5

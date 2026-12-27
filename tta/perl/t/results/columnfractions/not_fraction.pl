@@ -20,7 +20,7 @@ $result_tree_text{'not_fraction'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:aaa}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *line_arg C2

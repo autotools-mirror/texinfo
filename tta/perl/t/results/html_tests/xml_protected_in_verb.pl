@@ -21,7 +21,7 @@ $result_tree_text{'xml_protected_in_verb'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:verbatim}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l5
@@ -37,7 +37,7 @@ $result_tree_text{'xml_protected_in_verb'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:file_with_xml_chars.texi}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

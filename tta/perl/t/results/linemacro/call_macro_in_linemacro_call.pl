@@ -23,7 +23,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C5 l6
    |formal_args:A{c|d}
@@ -38,7 +38,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
@@ -56,7 +56,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:aa}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {spaces_before_paragraph:  }
    >SOURCEMARKS
    >macro_expansion<start;1><p:2>
@@ -71,14 +71,14 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       *normal_command@emph l14:@mymacro
-      {spaces_after_argument: \\n}
+      {ignorable_space_after: \\n}
     *table_entry C1
      *table_term C1
       *normal_command@item C1 l14:@mymacro
        *line_arg C3
         {spaces_before_argument:    }
         {normal_text:ggg}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *normal_command@end C1 l14:@mymacro
     |text_arg:{table}
      *line_arg C3
@@ -86,7 +86,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
       {normal_text:table}
       >SOURCEMARKS
       >macro_expansion<end;1><p:5>
-      {spaces_after_argument: \\n}
+      {ignorable_space_after: \\n}
    *paragraph C3
     {normal_text:now second arg: jj }
     *normal_command@var C1 l14:@lm
@@ -102,7 +102,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

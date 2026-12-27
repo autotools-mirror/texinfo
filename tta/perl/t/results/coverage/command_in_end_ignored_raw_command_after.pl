@@ -25,7 +25,7 @@ $result_tree_text{'command_in_end_ignored_raw_command_after'} = '*document_root 
       *normal_command@asis C1 l3
        *brace_container C1
         {normal_text:asis}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

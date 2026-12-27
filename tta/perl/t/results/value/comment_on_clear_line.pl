@@ -15,12 +15,12 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:x}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:y}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -28,7 +28,7 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:g}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -36,11 +36,11 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *line_following_arg C4
      {spaces_before_argument: }
      {raw:a vv}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
      *normal_command@comment C1
       *line_following_arg C2
        {raw:@ggg}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@clear C1
     *line_following_arg C3
@@ -53,7 +53,7 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *line_following_arg C4
      {spaces_before_argument: }
      {raw:y}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C1
        {spaces_before_argument:\\n}
@@ -68,11 +68,11 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *line_following_arg C4
      {spaces_before_argument: }
      {raw:t a vv}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
      *normal_command@comment C1
       *line_following_arg C2
        {raw:@ggg}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C5
    {normal_text:!}

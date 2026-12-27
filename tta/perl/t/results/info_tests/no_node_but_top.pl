@@ -19,7 +19,7 @@ $result_tree_text{'no_node_but_top'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

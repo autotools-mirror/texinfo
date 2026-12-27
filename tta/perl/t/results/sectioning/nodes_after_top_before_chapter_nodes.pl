@@ -24,7 +24,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   *normal_command@menu C4 l3
@@ -56,7 +56,7 @@ NodeForward: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C1}{N:second node}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -89,7 +89,7 @@ NodeBack: [U0]
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:second node\\n}
@@ -118,7 +118,7 @@ NodeBack: [U1]
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C1 l13 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -127,7 +127,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

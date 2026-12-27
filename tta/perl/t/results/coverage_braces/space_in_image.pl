@@ -16,7 +16,7 @@ $result_tree_text{'space_in_image'} = '*document_root C1
    *brace_arg C3
     {spaces_before_argument: }
     {normal_text:a}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
    *brace_arg C1
     {normal_text:bb}
    *brace_arg C2
@@ -24,10 +24,10 @@ $result_tree_text{'space_in_image'} = '*document_root C1
     {normal_text:cc}
    *brace_arg C2
     {normal_text:dd}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
    *brace_arg C2
     {normal_text:.e}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
   *paragraph C3
    {normal_text:. }
    *normal_command@image C1 l1
@@ -35,7 +35,7 @@ $result_tree_text{'space_in_image'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:f}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    {normal_text:.}
 ';
 

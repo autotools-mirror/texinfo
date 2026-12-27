@@ -18,7 +18,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C4 l3
    *arguments_line C1
@@ -45,7 +45,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:menu}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *menu_comment C1
      *preformatted C1
       {empty_line:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:menu}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *menu_comment C1
      *preformatted C1
       {empty_line:\\n}
@@ -81,13 +81,13 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:quotation}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
      *normal_command@end C1 l21
      |text_arg:{menu}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:menu}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *menu_comment C5
      *preformatted C1
       {empty_line:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:subheading in menu}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *preformatted C1
       {empty_line:\\n}
      *normal_command@enumerate C3 l25
@@ -114,7 +114,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:enumerate}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      *preformatted C1
       {empty_line:\\n}
     *normal_command@end C1 l29
@@ -122,13 +122,13 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:menu}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l30
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

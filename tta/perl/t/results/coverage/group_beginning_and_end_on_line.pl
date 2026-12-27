@@ -16,13 +16,13 @@ $result_tree_text{'group_beginning_and_end_on_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:within}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    *normal_command@end C1 l1
    |text_arg:{group}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:group}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

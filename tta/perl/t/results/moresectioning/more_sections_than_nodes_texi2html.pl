@@ -18,7 +18,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
@@ -67,7 +67,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l10 {c1}
  |section_heading_number:{1}
@@ -78,7 +78,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {n c2}
  |node_number:{2}
@@ -87,7 +87,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:n c2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l13 {c2}
  |section_heading_number:{2}
  |section_level:{1}
@@ -96,7 +96,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l15 {s1}
  |section_heading_number:{2.1}
@@ -107,7 +107,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:s1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {n c3}
  |node_number:{3}
@@ -131,7 +131,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l18 {c3}
  |section_heading_number:{3}
  |section_level:{1}
@@ -140,7 +140,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l20
    *arguments_line C1
@@ -161,7 +161,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l24 {C3 s1}
  |section_heading_number:{3.1}
@@ -172,7 +172,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:C3 s1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l26 {n c3 s 2}
  |node_number:{4}
@@ -181,7 +181,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:n c3 s 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C2 l27 {c3 s2}
  |section_heading_number:{3.2}
  |section_level:{2}
@@ -190,7 +190,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c3 s2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l29 {c3 s3}
  |section_heading_number:{3.3}
@@ -201,7 +201,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c3 s3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l31 {c4}
  |section_heading_number:{4}
@@ -212,7 +212,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c4}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l33 {c3 s1}
  |section_heading_number:{4.1}
@@ -223,7 +223,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c3 s1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@subsection C2 l35 {c3 s1 s1}
  |section_heading_number:{4.1.1}
@@ -234,7 +234,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c3 s1 s1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l37 {n c3 s1 s2}
  |node_number:{5}
@@ -252,7 +252,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsection C2 l38 {c3 s1 s2}
  |section_heading_number:{4.1.2}
  |section_level:{3}
@@ -261,7 +261,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c3 s1 s2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@appendix C1 l40 {appendix}
  |section_heading_number:{A}
@@ -272,7 +272,7 @@ $result_tree_text{'more_sections_than_nodes_texi2html'} = '*document_root C19
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:appendix}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

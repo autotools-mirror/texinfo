@@ -24,7 +24,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:人人 人人 人人 人人}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *multitable_body C1
     *row C3
     |row_number:{1}
@@ -63,7 +63,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

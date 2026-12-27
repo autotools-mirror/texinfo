@@ -16,20 +16,20 @@ $result_tree_text{'text_on_example_command_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:text on line}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l4
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:text on line followed by text}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *preformatted C1
     {normal_text:normal text\\n}
    *normal_command@end C1 l6
@@ -37,7 +37,7 @@ $result_tree_text{'text_on_example_command_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l8
    *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'text_on_example_command_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example text after end}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l12
    *arguments_line C1
@@ -65,13 +65,13 @@ $result_tree_text{'text_on_example_command_line'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example text after end example nested in example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l15
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

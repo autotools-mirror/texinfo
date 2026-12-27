@@ -18,7 +18,7 @@ $result_tree_text{'top_no_sectioning_command'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {Chapter}
  |node_number:{2}
@@ -27,7 +27,7 @@ $result_tree_text{'top_no_sectioning_command'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l4 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'top_no_sectioning_command'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@pxref C1 l6

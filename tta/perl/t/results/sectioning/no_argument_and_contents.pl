@@ -24,7 +24,7 @@ $result_tree_text{'no_argument_and_contents'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:for example}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l5 {@asis{}}
  |section_heading_number:{1}
@@ -35,7 +35,7 @@ $result_tree_text{'no_argument_and_contents'} = '*document_root C3
     {spaces_before_argument: }
     *normal_command@asis C1 l5
      *brace_container
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

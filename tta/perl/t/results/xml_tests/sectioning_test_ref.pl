@@ -18,7 +18,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In T.\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l7 {Chap1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -47,7 +47,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In c1.\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C4 l12 {sec1}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -68,7 +68,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In s1.1.\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l17 {Chap2}
  |section_heading_number:{2}
  |section_level:{1}
@@ -89,7 +89,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In c2.\\n}

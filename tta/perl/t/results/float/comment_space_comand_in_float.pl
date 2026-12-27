@@ -18,7 +18,7 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C5 l2 {chap}
  |node_number:{2}
  |target_identifier:{chap}
@@ -26,7 +26,7 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l4
   |float_number:{1}
@@ -46,7 +46,7 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:float}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:Float\\n}
    *normal_command@end C1 l6
@@ -54,7 +54,7 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l8
   |float_type:{Text  }
@@ -67,7 +67,7 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:listoffloats}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

@@ -25,7 +25,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C2}{N:chap f}{s:@chapter 1 Chapter f}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -57,7 +57,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap f}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l5 {Chapter f}
  |section_heading_number:{1}
  |section_level:{1}
@@ -66,7 +66,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter f}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@footnote C1 l7
@@ -94,7 +94,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap s}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 l10 {Chapter s}
  |section_heading_number:{2}
  |section_level:{1}
@@ -103,7 +103,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter s}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@footnote C1 l12
@@ -118,7 +118,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:separate}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

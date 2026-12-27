@@ -22,7 +22,7 @@ $result_tree_text{'macro_for_end'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@cartouche C2 l5
    *arguments_line C1
@@ -39,7 +39,7 @@ $result_tree_text{'macro_for_end'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<end;1>
      {normal_text:cartouche}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

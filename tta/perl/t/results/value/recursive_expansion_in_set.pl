@@ -18,7 +18,7 @@ $result_tree_text{'recursive_expansion_in_set'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:@value{V}}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >value_expansion<start;1>{@value{V}}

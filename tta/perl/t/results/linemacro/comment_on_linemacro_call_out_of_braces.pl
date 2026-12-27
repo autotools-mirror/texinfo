@@ -24,7 +24,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C4
    {normal_text:first |something protected|\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:comment {in braces}}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    {normal_text:first ||\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:comment early n l m}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:first |aaa\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:on second {line comment}}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

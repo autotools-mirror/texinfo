@@ -21,7 +21,7 @@ $result_tree_text{'no_argument_for_table'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:In item.\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'no_argument_for_table'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:Node 1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l4 {Expansion in Node Names}
  |section_level:{0}
  |section_number:{1}
@@ -53,7 +53,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Expansion in Node Names}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l6
    *arguments_line C1
@@ -80,7 +80,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {Node 1}
  |node_number:{2}
@@ -107,7 +107,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 l11 {Chapter 1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -116,7 +116,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C2
    *line_following_arg C2
@@ -125,7 +125,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:Section 1.1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l15
    *arguments_line C1
@@ -152,7 +152,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l19 {Section 1.1}
  |node_number:{3}
@@ -173,7 +173,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    |normalized_target:{Node-1}
     {spaces_before_argument: }
     {normal_text:Node 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l21

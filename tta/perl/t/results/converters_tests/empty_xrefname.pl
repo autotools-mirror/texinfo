@@ -18,7 +18,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l5 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
@@ -65,7 +65,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l11 {entiti}
  |node_number:{3}
@@ -74,7 +74,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:entiti}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@xrefname C1 l12
   |global_command_number:{1}
   |heading_number:{1}
@@ -87,7 +87,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:after empty}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chip}
  |node_number:{4}
@@ -96,7 +96,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chip}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C9 l17 {Chip}
  |section_heading_number:{2}
  |section_level:{1}
@@ -105,7 +105,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chip}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@xrefautomaticsectiontitle C1 l19
   |global_command_number:{1}
@@ -113,7 +113,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:off}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l21
@@ -129,7 +129,7 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:on}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:xrefautomaticsectiontitle on }

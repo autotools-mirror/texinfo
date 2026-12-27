@@ -17,7 +17,7 @@ $result_tree_text{'settitle_and_headings'} = '*document_root C2
      {normal_text:Title }
      *normal_command@*
      {normal_text: for a manual}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@headings C1 l3
    |global_command_number:{1}
@@ -25,7 +25,7 @@ $result_tree_text{'settitle_and_headings'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:double}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@chapter C9 l5 {chap}
  |section_heading_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'settitle_and_headings'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
    *line_following_arg C1

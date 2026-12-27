@@ -25,7 +25,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l5 {top}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {Chapter}
  |node_number:{2}
@@ -42,7 +42,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 l8 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -51,7 +51,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l10
@@ -64,7 +64,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l13 {Chapter fr}
  |node_number:{3}
  |target_identifier:{Chapter-fr}
@@ -72,7 +72,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l14 {chap fr}
  |section_heading_number:{2}
  |section_level:{1}
@@ -81,7 +81,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l16
@@ -95,7 +95,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C3 l19 {sec fr}
  |section_heading_number:{2.1}
  |section_level:{2}
@@ -104,7 +104,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l21
   |global_command_number:{2}
@@ -112,7 +112,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:de}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l22 {Chapter de}
  |node_number:{5}
  |target_identifier:{Chapter-de}
@@ -120,7 +120,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter de}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 l23 {chap de}
  |section_heading_number:{3}
  |section_level:{1}
@@ -129,7 +129,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap de}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l25
@@ -142,7 +142,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:de_AT}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l28 {Chapter de_AT}
  |node_number:{6}
  |target_identifier:{Chapter-de_005fAT}
@@ -150,7 +150,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter de_AT}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l29 {chap de_AT}
  |section_heading_number:{4}
  |section_level:{1}
@@ -159,7 +159,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap de_AT}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l31
@@ -173,7 +173,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Last chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l34 {Last Chapter}
  |section_heading_number:{5}
  |section_level:{1}
@@ -182,7 +182,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Last Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

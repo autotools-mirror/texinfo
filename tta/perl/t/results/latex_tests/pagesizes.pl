@@ -15,7 +15,7 @@ $result_tree_text{'pagesizes'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:200mm,150mm}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -24,7 +24,7 @@ $result_tree_text{'pagesizes'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l4 {section top}
  |section_level:{0}
  |section_number:{1}
@@ -32,7 +32,7 @@ $result_tree_text{'pagesizes'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chapter}
  |node_number:{2}
@@ -41,7 +41,7 @@ $result_tree_text{'pagesizes'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l7 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -50,13 +50,13 @@ $result_tree_text{'pagesizes'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@pagesizes C1 l9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:11.5in}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C5 l11 {other pagesizes}
  |section_heading_number:{2}
@@ -67,19 +67,19 @@ $result_tree_text{'pagesizes'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:other pagesizes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@pagesizes C1 l13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:, 130mm}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@pagesizes C1 l15
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:,}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
 ';
 
 

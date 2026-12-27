@@ -31,7 +31,7 @@ NodeForward: [U1]
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:first node\\n}
   {empty_line:\\n}
@@ -54,7 +54,7 @@ NodeForward: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C1}{N:second node}
 unit_directions:D[prev->[U0]]
@@ -80,7 +80,7 @@ NodeBack: [U0]
    |node_content:A{0|0}
    |normalized_target:{first}
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:second node\\n}
 ';

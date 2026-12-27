@@ -16,7 +16,7 @@ $result_tree_text{'top_is_an_anchor_and_node'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:top_is_an_anchor_and_node.info}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{Top}
@@ -31,7 +31,7 @@ $result_tree_text{'top_is_an_anchor_and_node'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:some node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

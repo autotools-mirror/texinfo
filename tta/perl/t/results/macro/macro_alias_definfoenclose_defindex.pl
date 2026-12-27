@@ -18,7 +18,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_isindex:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C42 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l7
   |formal_args:A{arg}
@@ -58,7 +58,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:||maa||\\n}
    >SOURCEMARKS
@@ -73,7 +73,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phooindex,;,:}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C2
    *definfoenclose_command@phooindex C1 l13
    |infoenclose_begin:{;}
@@ -87,7 +87,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phooindex = strong}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@strong C1 l16
    |alias_of:{phooindex}
@@ -100,21 +100,21 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phoo}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@phooindex C1 l19
   |element_node:{chap}
   |index_entry:I{phoo,1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:idd}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l21
   |misc_args:A{phooindex|;|:}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phooindex,;,:}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C2
    *definfoenclose_command@phooindex C1 l22
    |infoenclose_begin:{;}
@@ -134,7 +134,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:!!mff!!\\n}
    >SOURCEMARKS
@@ -150,14 +150,14 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phoo}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@phooindex C1 l30
   |element_node:{chap}
   |index_entry:I{phoo,2}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:igg}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l32
   |formal_args:A{arg}
@@ -170,7 +170,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:!!mhh!!\\n}
    >SOURCEMARKS
@@ -186,7 +186,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phooindex = strong}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@strong C1 l38
    |alias_of:{phooindex}
@@ -199,7 +199,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phoo,;,:}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l41
    |infoenclose_begin:{;}
@@ -213,21 +213,21 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phoo}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@phooindex C1 l44
   |element_node:{chap}
   |index_entry:I{phoo,3}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ikk}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@alias C1 l46
   |misc_args:A{phooindex|strong}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phooindex = strong}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@strong C1 l47
    |alias_of:{phooindex}
@@ -246,7 +246,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:%%mmm%%\\n}
    >SOURCEMARKS
@@ -262,7 +262,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:phoo}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

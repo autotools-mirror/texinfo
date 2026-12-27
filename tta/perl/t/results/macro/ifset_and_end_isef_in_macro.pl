@@ -22,7 +22,7 @@ $result_tree_text{'ifset_and_end_isef_in_macro'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{}
@@ -35,7 +35,7 @@ $result_tree_text{'ifset_and_end_isef_in_macro'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -48,7 +48,7 @@ $result_tree_text{'ifset_and_end_isef_in_macro'} = '*document_root C1
        >{normal_text:a}
        >>SOURCEMARKS
        >>macro_expansion<end;1><p:1>
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:in ifset\\n}
      >{raw:@endifset\\n}
 ';

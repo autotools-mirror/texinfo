@@ -29,7 +29,7 @@ $result_tree_text{'novalidate'} = '*document_root C2
    |normalized_target:{unknown-node}
     {spaces_before_argument: }
     {normal_text:unknown node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l6
    *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'novalidate'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l10

@@ -24,7 +24,7 @@ $result_tree_text{'paragraphindent'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:asis}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {spaces_before_paragraph:           }
   *paragraph C1
@@ -36,7 +36,7 @@ $result_tree_text{'paragraphindent'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:0}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {spaces_before_paragraph:           }
   *paragraph C1
@@ -48,7 +48,7 @@ $result_tree_text{'paragraphindent'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:7}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {spaces_before_paragraph:           }
   *paragraph C1

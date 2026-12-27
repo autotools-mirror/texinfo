@@ -23,7 +23,7 @@ $result_tree_text{'contents_at_begin_chapter_without_node'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l4 {contents at document begin}
  |section_level:{0}
  |section_number:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'contents_at_begin_chapter_without_node'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:contents at document begin}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l6 {chap}
  |section_heading_number:{1}
@@ -42,7 +42,7 @@ $result_tree_text{'contents_at_begin_chapter_without_node'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

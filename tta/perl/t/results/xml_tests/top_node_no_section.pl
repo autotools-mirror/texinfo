@@ -18,7 +18,7 @@ $result_tree_text{'top_node_no_section'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

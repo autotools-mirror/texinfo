@@ -41,7 +41,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
       *def_line_arg C1
        *normal_command@dots C1 l1
         *brace_container
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l2
    |def_command:{deffn}
    |index_entry:I{fn,2}
@@ -72,7 +72,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:args}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C3
     {empty_line:\\n}
     *paragraph C1
@@ -83,7 +83,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defun}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

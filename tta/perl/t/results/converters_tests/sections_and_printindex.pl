@@ -18,7 +18,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {for example}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:for example}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {node}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l7
   |element_node:{node}
@@ -52,7 +52,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:entry1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l8 {sec}
  |node_isindex:{1}
  |node_number:{3}
@@ -61,7 +61,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C3 l9 {Sec}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -70,7 +70,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Sec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l11
   |element_node:{sec}
@@ -78,7 +78,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:entry2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@appendix C4 l12 {App}
  |section_heading_number:{A}
  |section_level:{1}
@@ -88,7 +88,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:App}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l14
   |global_command_number:{1}
@@ -96,7 +96,7 @@ $result_tree_text{'sections_and_printindex'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

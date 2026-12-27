@@ -16,7 +16,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:odd}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@everyheading C1 l2
     *line_arg C11
      {spaces_before_argument: }
@@ -31,7 +31,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      *normal_command@|
      {normal_text: }
      *normal_command@thispage
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
@@ -40,7 +40,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l5 {top sectionning}
  |section_level:{0}
  |section_number:{1}
@@ -48,7 +48,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top sectionning}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l7
   |global_command_number:{1}
@@ -62,7 +62,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:in main}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 l10 {chap in main}
  |section_heading_number:{1}
  |section_level:{1}
@@ -71,7 +71,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap in main}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C1
   >SOURCEMARKS
@@ -81,18 +81,18 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     >*line_arg C3
      >{spaces_before_argument: }
      >{normal_text:section_file.texi}
-     >{spaces_after_argument:\\n}
+     >{ignorable_space_after:\\n}
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:do-top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C2
    {normal_text:\\input texinfo }
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:-*-texinfo-*-}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<1><p:1>
@@ -101,7 +101,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:do-top}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@node Top\\n}
     >{raw:@top\\n}
     >{raw:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifclear}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_file.texi:l12 {Chapter in included file}
  |node_number:{3}
@@ -122,7 +122,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter in included file}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 section_file.texi:l13 {Chapter in included file}
  |section_heading_number:{2}
  |section_level:{1}
@@ -131,7 +131,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter in included file}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_file.texi:l15
    *arguments_line C1
@@ -152,7 +152,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_file.texi:l19 {Section}
  |node_number:{4}
@@ -161,7 +161,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C4 section_file.texi:l20 {Section}
  |section_heading_number:{2.1}
  |section_level:{2}
@@ -170,7 +170,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_file.texi:l22
    *arguments_line C1
@@ -191,7 +191,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_file.texi:l26 {Subsection}
  |node_number:{5}
@@ -200,7 +200,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsection C5 section_file.texi:l27 {Subsection}
  |section_heading_number:{2.1.1}
  |section_level:{3}
@@ -209,7 +209,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<2><p:1>
@@ -218,7 +218,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@menu\\n}
     >{raw:* Subsubsection::\\n}
     >{raw:@end menu\\n}
@@ -230,7 +230,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<3><p:1>
@@ -239,7 +239,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:do-top}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@contents\\n}
     >{raw:@bye\\n}
     >*normal_command@end C1 section_file.texi:l41
@@ -247,7 +247,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifclear}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   >include<end;1><p:1>
   {empty_line:\\n}
   >SOURCEMARKS
@@ -257,7 +257,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     >*line_arg C3
      >{spaces_before_argument: }
      >{normal_text:section_file_no_node.texi}
-     >{spaces_after_argument:\\n}
+     >{ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 section_file_no_node.texi:l2 {Chapter in included file}
  |section_heading_number:{3}
@@ -267,7 +267,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter in included file}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 section_file_no_node.texi:l4 {Section}
  |section_heading_number:{3.1}
@@ -277,7 +277,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@subsection C5 section_file_no_node.texi:l6 {Subsection}
  |section_heading_number:{3.1.1}
@@ -287,7 +287,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<4><p:1>
@@ -296,14 +296,14 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@subsubsection Subsubsection\\n}
     >*normal_command@end C1 section_file_no_node.texi:l10
     >|text_arg:{ifset}
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >include<end;2><p:1>
@@ -315,7 +315,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     >*line_arg C3
      >{spaces_before_argument: }
      >{normal_text:section_file_no_node_include.texi}
-     >{spaces_after_argument:\\n}
+     >{ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 section_file_no_node_include.texi:l2 {Chapter in included file Include}
  |section_heading_number:{4}
@@ -326,7 +326,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter in included file Include}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 section_file_no_node_include.texi:l4 {Section Include}
  |section_heading_number:{4.1}
@@ -337,7 +337,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section Include}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@subsection C6 section_file_no_node_include.texi:l6 {Subsection Include}
  |section_heading_number:{4.1.1}
@@ -348,7 +348,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Subsection Include}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<5><p:1>
@@ -357,14 +357,14 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@subsubsection Subsubsection Include\\n}
     >*normal_command@end C1 section_file_no_node_include.texi:l10
     >|text_arg:{ifset}
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Now include file\\n}
@@ -376,7 +376,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     >*line_arg C3
      >{spaces_before_argument: }
      >{normal_text:section_file_no_node.texi}
-     >{spaces_after_argument:\\n}
+     >{ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 section_file_no_node.texi:l2 {Chapter in included file}
  |section_heading_number:{5}
@@ -386,7 +386,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter in included file}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 section_file_no_node.texi:l4 {Section}
  |section_heading_number:{5.1}
@@ -396,7 +396,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@subsection C6 section_file_no_node.texi:l6 {Subsection}
  |section_heading_number:{5.1.1}
@@ -406,7 +406,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<6><p:1>
@@ -415,14 +415,14 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@subsubsection Subsubsection\\n}
     >*normal_command@end C1 section_file_no_node.texi:l10
     >|text_arg:{ifset}
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >include<end;4><p:1>
@@ -437,7 +437,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
     >*line_arg C3
      >{spaces_before_argument: }
      >{normal_text:section_file_no_node.texi}
-     >{spaces_after_argument:\\n}
+     >{ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 section_file_no_node.texi:l2 {Chapter in included file}
  |section_heading_number:{6}
@@ -447,7 +447,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter in included file}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 section_file_no_node.texi:l4 {Section}
  |section_heading_number:{6.1}
@@ -457,7 +457,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@subsection C4 section_file_no_node.texi:l6 {Subsection}
  |section_heading_number:{6.1.1}
@@ -467,7 +467,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<7><p:1>
@@ -476,14 +476,14 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:subsub}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@subsubsection Subsubsection\\n}
     >*normal_command@end C1 section_file_no_node.texi:l10
     >|text_arg:{ifset}
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >include<end;5><p:1>
@@ -495,7 +495,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:last chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l22 {A last}
  |section_heading_number:{7}
  |section_level:{1}
@@ -504,7 +504,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:A last}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

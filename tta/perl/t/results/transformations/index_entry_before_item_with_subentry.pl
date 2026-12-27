@@ -18,7 +18,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 l7
    *arguments_line C1
@@ -65,12 +65,12 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
      *line_arg C4
       {spaces_before_argument: }
       {normal_text:entry}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
       *normal_command@subentry C1 l10
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:subentry}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *paragraph C1
      {normal_text:second item\\n}
    *normal_command@end C1 l12
@@ -78,7 +78,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {Node index}
  |node_isindex:{1}
@@ -88,7 +88,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Node index}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l15 {Chap printindex}
  |section_heading_number:{2}
  |section_level:{1}
@@ -97,7 +97,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap printindex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l17
   |global_command_number:{1}
@@ -105,7 +105,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

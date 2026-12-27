@@ -27,7 +27,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
  |node_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C6 l6 {top}
  |section_level:{0}
  |section_number:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l8
   |global_command_number:{1}
@@ -70,7 +70,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {GFDL}
  |node_number:{2}
@@ -79,7 +79,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:GFDL}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l15 {GFDL}
  |section_heading_number:{1}
  |section_level:{1}
@@ -88,7 +88,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:GFDL}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

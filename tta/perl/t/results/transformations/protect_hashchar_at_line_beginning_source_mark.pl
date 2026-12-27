@@ -24,7 +24,7 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:}
@@ -49,7 +49,7 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:}
@@ -74,7 +74,7 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@hashchar C1
@@ -94,7 +94,7 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:#}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:}

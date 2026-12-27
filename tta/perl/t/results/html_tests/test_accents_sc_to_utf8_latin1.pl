@@ -21,7 +21,7 @@ $result_tree_text{'test_accents_sc_to_utf8_latin1'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ISO-8859-1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 punctuation_small_case_accents_latin1.texi:l5 {top}
  |node_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'test_accents_sc_to_utf8_latin1'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 punctuation_small_case_accents_latin1.texi:l6 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -38,7 +38,7 @@ $result_tree_text{'test_accents_sc_to_utf8_latin1'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 punctuation_small_case_accents_latin1.texi:l8 {node chap}
  |node_number:{2}
@@ -47,7 +47,7 @@ $result_tree_text{'test_accents_sc_to_utf8_latin1'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C11 punctuation_small_case_accents_latin1.texi:l9 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -56,7 +56,7 @@ $result_tree_text{'test_accents_sc_to_utf8_latin1'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:``in double q\'\'. `in simple q\'.\\n}

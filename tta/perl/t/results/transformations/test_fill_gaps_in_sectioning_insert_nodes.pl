@@ -19,7 +19,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l1 {top}
  |section_level:{0}
  |section_number:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {Chap}
  |added_element:{1}
@@ -37,7 +37,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l3 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -46,7 +46,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {Section}
  |added_element:{1}
@@ -56,7 +56,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C2 l5 {Section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -65,7 +65,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 {@asis{} [+1+]}
  |added_element:{1}
@@ -77,7 +77,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
     *normal_command@asis C1
      *brace_container
     {normal_text: [+1+]}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumberedsubsec C2 {@asis{}}
  |section_level:{3}
  |section_number:{4}
@@ -86,7 +86,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
     {spaces_before_argument: }
     *normal_command@asis C1
      *brace_container
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {There}
  |added_element:{1}
@@ -96,7 +96,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:There}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsubsection C1 l7 {There}
  |section_level:{4}
  |section_number:{5}
@@ -104,7 +104,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:There}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C5 l7
   |float_number:{1.1}
@@ -68,7 +68,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
      *normal_command@var C1 l7
       *brace_container C1
        {normal_text:in var}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:F\\n}
    *normal_command@caption C1 l9
@@ -86,7 +86,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l12
   |float_type:{A < " `` ` \' \' \\aaa . --- in var}
@@ -99,7 +99,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
     *normal_command@var C1 l12
      *brace_container C1
       {normal_text:in var}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -22,28 +22,28 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@defindex C1 l5
    |misc_args:A{auth}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:auth}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@definfoenclose C1 l7
    |misc_args:A{infoencl|:|:}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:infoencl, :,:}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l9
    |misc_args:A{strongalias|strong}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:strongalias = strong}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
@@ -52,7 +52,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:truc}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@@
    {normal_text:macro truc is defined.\\n}
@@ -63,21 +63,21 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifcommanddefined}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    >ignored_conditional_block<1><p:23>
     >*normal_command@ifcommandnotdefined C3 l14
      >*arguments_line C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:truc}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:@@macro truc is wrongly not defined\\n}
      >*normal_command@end C1 l16
      >|text_arg:{ifcommandnotdefined}
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifcommandnotdefined}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >expanded_conditional_command<start;2><p:1>
@@ -86,7 +86,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:authindex}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   *paragraph C3
    {normal_text:index command }
    *normal_command@@
@@ -98,21 +98,21 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifcommanddefined}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    >ignored_conditional_block<2><p:22>
     >*normal_command@ifcommandnotdefined C3 l21
      >*arguments_line C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:authindex}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:index command @@authindex is wrongly not defined\\n}
      >*normal_command@end C1 l23
      >|text_arg:{ifcommandnotdefined}
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifcommandnotdefined}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >expanded_conditional_command<start;3><p:1>
@@ -121,7 +121,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:infoencl}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   *paragraph C3
    {normal_text:definfoenclose }
    *normal_command@@
@@ -133,21 +133,21 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifcommanddefined}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    >ignored_conditional_block<3><p:21>
     >*normal_command@ifcommandnotdefined C3 l28
      >*arguments_line C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:infoencl}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:definfoenclose @@infoencl is wrongly not defined\\n}
      >*normal_command@end C1 l30
      >|text_arg:{ifcommandnotdefined}
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifcommandnotdefined}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >expanded_conditional_command<start;4><p:1>
@@ -156,7 +156,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:strongalias}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   *paragraph C3
    {normal_text:strongalias }
    *normal_command@@
@@ -168,21 +168,21 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifcommanddefined}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    >ignored_conditional_block<4><p:18>
     >*normal_command@ifcommandnotdefined C3 l35
      >*arguments_line C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:strongalias}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:strongalias @@alias is wrongly not defined\\n}
      >*normal_command@end C1 l37
      >|text_arg:{ifcommandnotdefined}
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifcommandnotdefined}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
 ';
 
 

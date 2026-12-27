@@ -18,7 +18,7 @@ $result_tree_text{'non_break_spaces'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:utf-8}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C3 non_break_spaces.texi:l3 {Top}
  |node_number:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'non_break_spaces'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:NO-BREAK SPACE: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbb\\n}

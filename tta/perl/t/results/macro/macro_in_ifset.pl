@@ -22,7 +22,7 @@ $result_tree_text{'macro_in_ifset'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >ignored_conditional_block<1><p:1>
@@ -31,7 +31,7 @@ $result_tree_text{'macro_in_ifset'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:@macroone\\n}
      >{raw:in ifset\\n}
      >*normal_command@end C1 l8
@@ -39,7 +39,7 @@ $result_tree_text{'macro_in_ifset'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifset}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
 ';
 
 

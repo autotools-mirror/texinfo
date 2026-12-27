@@ -31,13 +31,13 @@ $result_tree_text{'html_in_copying'} = '*document_root C3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:html}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *normal_command@end C1 l8
     |text_arg:{copying}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l10 {Top}
  |node_number:{1}
@@ -46,7 +46,7 @@ $result_tree_text{'html_in_copying'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l11 {top}
  |section_level:{0}
  |section_number:{1}
@@ -54,7 +54,7 @@ $result_tree_text{'html_in_copying'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

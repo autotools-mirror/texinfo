@@ -25,7 +25,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {the top}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:the top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
@@ -45,17 +45,17 @@ NodeForward: [U1]
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:* @"i::}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:* @~{@dotless{i}}::}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:* @^i::}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *menu_entry C4 l8
     {normal_text:* }
     *menu_entry_node C1
@@ -81,7 +81,7 @@ NodeForward: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C4}{S:@chapter 1 umlaut}{n:umlaut}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -105,7 +105,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:umlaut}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l13 {umlaut}
  |section_heading_number:{1}
  |section_level:{1}
@@ -114,7 +114,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:umlaut}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l15
    *arguments_line C1
@@ -151,7 +151,7 @@ NodeBack: [U0]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l20 {@"i}
  |node_number:{3}
@@ -162,7 +162,7 @@ NodeBack: [U0]
     *normal_command@" C1 l20
      *following_arg C1
       {normal_text:i}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l22 {@~{@dotless{i}}}
  |node_number:{4}
@@ -175,7 +175,7 @@ NodeBack: [U0]
       *normal_command@dotless C1 l22
        *brace_container C1
         {normal_text:i}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U2 unit{C3}{S:@chapter 2 circumflex}{n:circumflex}
 unit_directions:D[prev->[U1]]
@@ -196,7 +196,7 @@ NodeBack: [U2]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:circumflex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l25 {circumflex}
  |section_heading_number:{2}
  |section_level:{1}
@@ -205,7 +205,7 @@ NodeBack: [U2]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:circumflex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l27
    *arguments_line C1
@@ -228,7 +228,7 @@ NodeBack: [U2]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l31 {@^i}
  |node_number:{6}
@@ -239,7 +239,7 @@ NodeBack: [U2]
     *normal_command@^ C1 l31
      *following_arg C1
       {normal_text:i}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

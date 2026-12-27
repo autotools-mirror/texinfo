@@ -19,7 +19,7 @@ $result_tree_text{'index_and_node_same_name'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C5 l2 {index node}
  |node_isindex:{1}
  |node_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'index_and_node_same_name'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:index node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l4
   |element_node:{index-node}
@@ -36,14 +36,14 @@ $result_tree_text{'index_and_node_same_name'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@printindex C1 l5
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

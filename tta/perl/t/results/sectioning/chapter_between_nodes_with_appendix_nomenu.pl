@@ -18,7 +18,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix_nomenu'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C1 l2 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix_nomenu'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 l3 {Main}
  |section_heading_number:{1}
  |section_level:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix_nomenu'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Main}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   {empty_line:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix_nomenu'} = '*document_roo
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {Additional}
  |node_number:{2}
@@ -68,7 +68,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix_nomenu'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Additional}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@appendix C1 l11 {Annex}
  |section_heading_number:{A}
  |section_level:{1}
@@ -77,7 +77,7 @@ $result_tree_text{'chapter_between_nodes_with_appendix_nomenu'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Annex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

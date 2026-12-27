@@ -18,7 +18,7 @@ $result_tree_text{'automatic_menus_format_menu_no_detailmenu'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'automatic_menus_format_menu_no_detailmenu'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'automatic_menus_format_menu_no_detailmenu'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,12 +44,12 @@ $result_tree_text{'automatic_menus_format_menu_no_detailmenu'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@nodedescription C1 l6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Here we begin}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {sec}
  |node_number:{3}
@@ -58,7 +58,7 @@ $result_tree_text{'automatic_menus_format_menu_no_detailmenu'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C3 l9 {A section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -67,12 +67,12 @@ $result_tree_text{'automatic_menus_format_menu_no_detailmenu'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:A section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@nodedescription C1 l10
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Here in section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {sec after}
  |node_number:{4}
@@ -81,7 +81,7 @@ $result_tree_text{'automatic_menus_format_menu_no_detailmenu'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec after}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C1 l13 {Sec after}
  |section_heading_number:{1.2}
  |section_level:{2}
@@ -90,7 +90,7 @@ $result_tree_text{'automatic_menus_format_menu_no_detailmenu'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Sec after}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

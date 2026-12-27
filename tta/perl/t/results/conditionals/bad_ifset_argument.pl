@@ -19,14 +19,14 @@ $result_tree_text{'bad_ifset_argument'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a|b}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:Ra&b\\n}
      >*normal_command@end C1 l3
      >|text_arg:{ifset}
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifset}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
 ';
 
 

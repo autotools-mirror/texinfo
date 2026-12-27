@@ -18,7 +18,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C9 l4
    *arguments_line C1
@@ -95,7 +95,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chapter}
  |node_number:{2}
@@ -104,7 +104,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l17 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -113,7 +113,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l19
    *arguments_line C1
@@ -134,7 +134,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l23 {section}
  |node_number:{3}
@@ -143,7 +143,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C2 l24 {section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -152,7 +152,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l26 {chapter 2}
  |node_number:{4}
@@ -161,7 +161,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l27 {chapter 2}
  |section_heading_number:{2}
  |section_level:{1}
@@ -170,7 +170,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l29
    *arguments_line C1
@@ -201,7 +201,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l34 {section chap 2}
  |node_number:{5}
@@ -210,7 +210,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section chap 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C2 l35 {section chap 2}
  |section_heading_number:{2.1}
  |section_level:{2}
@@ -219,7 +219,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section chap 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l37 {unnumberedsec}
  |node_number:{6}
@@ -228,7 +228,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumberedsec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumberedsec C1 l38 {unnumberedsec}
  |section_level:{2}
  |section_number:{6}
@@ -236,7 +236,7 @@ $result_tree_text{'missing_detailmenu_on_subnodes'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumberedsec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

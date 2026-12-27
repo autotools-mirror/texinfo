@@ -58,7 +58,7 @@ $result_tree_text{'kbd'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:kbd in }
@@ -80,7 +80,7 @@ $result_tree_text{'kbd'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:format}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

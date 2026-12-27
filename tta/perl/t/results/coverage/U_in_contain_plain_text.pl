@@ -18,7 +18,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_isindex:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C8 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C7
    {normal_text:TT }
@@ -70,7 +70,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
    *line_arg C5
     {spaces_before_argument: }
     {normal_text:aa}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@sortas C1 l9
      *brace_arg C5
       *normal_command@U C1 l9
@@ -93,7 +93,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

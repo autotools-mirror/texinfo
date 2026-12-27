@@ -18,7 +18,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C14 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C2 l4

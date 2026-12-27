@@ -20,7 +20,7 @@ $result_tree_text{'center'} = '*document_root C1
     *normal_command@code C1 l2
      *brace_container C1
       {normal_text:in code}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

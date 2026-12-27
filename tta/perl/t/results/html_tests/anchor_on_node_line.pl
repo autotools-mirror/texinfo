@@ -18,7 +18,7 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l4 {lone node @anchor{iln} a}
  |node_number:{2}
@@ -41,7 +41,7 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
       {normal_text:iln}
     {spaces_before_argument: }
     {normal_text:a}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chapter node @anchor{cnl} b}
  |node_number:{3}
@@ -56,7 +56,7 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
       {normal_text:cnl}
     {spaces_before_argument: }
     {normal_text:b}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 l7 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -65,7 +65,7 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l9

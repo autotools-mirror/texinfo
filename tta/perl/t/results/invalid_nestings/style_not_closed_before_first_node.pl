@@ -23,7 +23,7 @@ $result_tree_text{'style_not_closed_before_first_node'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:In node\\n}
 ';

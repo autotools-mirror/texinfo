@@ -24,7 +24,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l6
    |formal_args:A{}
@@ -37,7 +37,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l10
    |formal_args:A{}
@@ -50,7 +50,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l14
    |formal_args:A{}
@@ -63,7 +63,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l18
    |formal_args:A{}
@@ -76,7 +76,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l22
    |formal_args:A{}
@@ -89,7 +89,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@menu C8 l26
    *arguments_line C1
@@ -207,7 +207,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -24,7 +24,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:html}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@xml C3 l6
     *arguments_line C1
@@ -37,7 +37,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:xml}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@docbook C3 l10
     *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:docbook}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@tex C3 l14
     *arguments_line C1
@@ -69,7 +69,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:tex}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@latex C3 l18
     *arguments_line C1
@@ -88,7 +88,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:latex}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

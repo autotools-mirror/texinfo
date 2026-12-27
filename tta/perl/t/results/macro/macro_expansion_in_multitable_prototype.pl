@@ -22,7 +22,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{arg}
@@ -35,7 +35,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@multitable C3 l9
   |max_columns:{5}
@@ -93,7 +93,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
        >*macro_call@endbrace C1
         >*brace_arg C1
          >{raw:T}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *multitable_body C1
     *row C5
     |row_number:{1}
@@ -127,7 +127,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

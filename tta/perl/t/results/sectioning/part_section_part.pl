@@ -19,7 +19,7 @@ $result_tree_text{'part_section_part'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Part1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l3 {section 1}
  |section_heading_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'part_section_part'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@part C1 l5 {Part 2}
  |global_command_number:{2}
@@ -40,7 +40,7 @@ $result_tree_text{'part_section_part'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Part 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -627,7 +627,7 @@ my $non_floating_float_environment = 'Texinfononfloatingfloat';
 my %ignorable_space_types;
 foreach my $type (
             'spaces_before_argument',
-            'spaces_after_argument',
+            'ignorable_space_after',
             'ignorable_delimiter',
     ) {
   $ignorable_space_types{$type} = 1;

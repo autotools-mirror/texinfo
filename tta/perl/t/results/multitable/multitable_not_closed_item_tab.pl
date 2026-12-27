@@ -21,7 +21,7 @@ $result_tree_text{'multitable_not_closed_item_tab'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:t}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *multitable_body C1
     *row C2
     |row_number:{1}

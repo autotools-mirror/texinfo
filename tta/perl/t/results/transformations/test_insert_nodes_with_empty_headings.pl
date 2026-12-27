@@ -19,7 +19,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l1 {top}
  |section_level:{0}
  |section_number:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {Chap}
  |added_element:{1}
@@ -37,7 +37,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l3 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -46,7 +46,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 { [+1+]}
  |added_element:{1}
@@ -57,7 +57,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
     {spaces_before_argument: }
     {normal_text:}
     {normal_text: [+1+]}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C2 l5
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -75,7 +75,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
     {spaces_before_argument: }
     {normal_text:}
     {normal_text: [+2+]}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C2 l7
  |section_heading_number:{1.2}
  |section_level:{2}
@@ -90,7 +90,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
     {spaces_before_argument: }
     *normal_command@strong C1 l9
      *brace_container
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l10 {@strong{} [+3+]}
  |added_element:{1}
  |node_number:{5}
@@ -101,7 +101,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
     *normal_command@strong C1
      *brace_container
     {normal_text: [+3+]}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C1 l10 {@strong{}}
  |section_heading_number:{1.3}
  |section_level:{2}
@@ -111,7 +111,7 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
     {spaces_before_argument: }
     *normal_command@strong C1 l10
      *brace_container
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

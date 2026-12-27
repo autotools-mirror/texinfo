@@ -21,7 +21,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 navigation.texi:l4 {File used for navigation testing}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:File used for navigation testing}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 navigation.texi:l6
    *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 navigation.texi:l10 {chapter}
  |node_number:{2}
@@ -59,7 +59,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 navigation.texi:l11 {First chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -68,7 +68,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:First chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 navigation.texi:l13
    *arguments_line C1
@@ -89,7 +89,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 navigation.texi:l17 {section}
  |node_number:{3}
@@ -98,7 +98,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C30 navigation.texi:l18 {Section in chapter}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -107,7 +107,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section in chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:AAAA\\n}
@@ -168,7 +168,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 navigation.texi:l51 {subsection}
  |node_number:{4}
@@ -177,7 +177,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsection C4 navigation.texi:l52 {Sub section in section}
  |section_heading_number:{1.1.1}
  |section_level:{3}
@@ -186,7 +186,7 @@ $result_tree_text{'navigation_chapter_vertical'} = '*document_root C10
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Sub section in section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 navigation.texi:l54
   |global_command_number:{1}

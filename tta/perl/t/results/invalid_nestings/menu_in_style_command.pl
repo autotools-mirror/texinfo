@@ -18,7 +18,7 @@ $result_tree_text{'menu_in_style_command'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l3
@@ -44,7 +44,7 @@ $result_tree_text{'menu_in_style_command'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

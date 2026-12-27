@@ -21,7 +21,7 @@ This: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:part}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l3 {chapter}
  |section_heading_number:{1}
@@ -32,7 +32,7 @@ This: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

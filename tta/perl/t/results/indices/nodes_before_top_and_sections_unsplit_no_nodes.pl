@@ -34,14 +34,14 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l4
   |element_node:{first-before-top}
   |index_entry:I{cp,1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first before top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in first node before printindex\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:in first node\\n}
   *normal_command@printindex C1 nodes_before_top_and_sections.texi:l9
@@ -60,7 +60,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:after second printindex in first node\\n}
   *normal_command@menu C3 nodes_before_top_and_sections.texi:l11
@@ -82,7 +82,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C10 nodes_before_top_and_sections.texi:l15 {node in menu before top}
  |node_isindex:{1}
@@ -98,7 +98,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    |node_content:A{0|0}
    |normalized_target:{first-before-top}
     {normal_text:first before top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l17
   |element_node:{node-in-menu-before-top}
@@ -106,7 +106,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node in menu before top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:between node in menu before top and printindex\\n}
   *normal_command@printindex C1 nodes_before_top_and_sections.texi:l19
@@ -115,7 +115,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:node in menu before top text after printindex\\n}
   {empty_line:\\n}
@@ -125,7 +125,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:printindex node in menu before top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C11 nodes_before_top_and_sections.texi:l25 {Top}
@@ -142,14 +142,14 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    |node_content:A{0|0}
    |normalized_target:{first-before-top}
     {normal_text:first before top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l26
   |element_node:{Top}
   |index_entry:I{cp,4}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:entry a}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:in top node.\\n}
   *normal_command@printindex C1 nodes_before_top_and_sections.texi:l28
@@ -158,7 +158,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top_and_sections.texi:l30
   |global_command_number:{5}
@@ -166,7 +166,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:And one more index in top node\\n}
@@ -177,7 +177,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@top C7 nodes_before_top_and_sections.texi:l36 {top section}
  |section_level:{0}
@@ -186,14 +186,14 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l37
   |element_node:{Top}
   |index_entry:I{cp,5}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in top section\\n}
@@ -237,7 +237,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C7 nodes_before_top_and_sections.texi:l47 {first}
  |node_isindex:{1}
@@ -257,7 +257,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C4
    {normal_text:Text and then index entries\\n}
    *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l49
@@ -266,21 +266,21 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:! entry in node}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *index_entry_command@findex C1 nodes_before_top_and_sections.texi:l50
    |element_node:{first}
    |index_entry:I{fn,1}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fun in node}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l51
    |element_node:{first}
    |index_entry:I{cp,7}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:entry in node}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top_and_sections.texi:l53
   |global_command_number:{7}
@@ -288,7 +288,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 nodes_before_top_and_sections.texi:l55
    *arguments_line C1
@@ -309,7 +309,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C5 nodes_before_top_and_sections.texi:l59 {second}
  |node_isindex:{1}
@@ -325,7 +325,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    |node_content:A{0|0}
    |normalized_target:{first}
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@menu C4 nodes_before_top_and_sections.texi:l60
    *arguments_line C1
     *line_arg C1
@@ -355,7 +355,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top_and_sections.texi:l65
   |global_command_number:{8}
@@ -363,7 +363,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C6 nodes_before_top_and_sections.texi:l67 {another}
  |node_number:{6}
@@ -384,7 +384,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    |normalized_target:{second}
     {spaces_before_argument: }
     {normal_text:second}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l69
   |element_node:{another}
@@ -392,21 +392,21 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:something}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@findex C1 nodes_before_top_and_sections.texi:l70
   |element_node:{another}
   |index_entry:I{fn,2}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:somewhere}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l71
   |element_node:{another}
   |index_entry:I{cp,9}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:another}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C10 nodes_before_top_and_sections.texi:l73 {a node}
  |node_isindex:{1}
@@ -427,14 +427,14 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    |node_content:A{0|0}
    |normalized_target:{second}
     {normal_text:second}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l74
   |element_node:{a-node}
   |index_entry:I{cp,10}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:entry after printindex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top_and_sections.texi:l76
   |global_command_number:{9}
@@ -442,7 +442,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@findex C1 nodes_before_top_and_sections.texi:l78
   |element_node:{a-node}
@@ -450,14 +450,14 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a function}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l79
   |element_node:{a-node}
   |index_entry:I{cp,11}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a concept a node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top_and_sections.texi:l81
   |global_command_number:{10}
@@ -465,7 +465,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 nodes_before_top_and_sections.texi:l83 {chapter}
  |node_isindex:{1}
@@ -484,7 +484,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 nodes_before_top_and_sections.texi:l84 {A chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -493,7 +493,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:A chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top_and_sections.texi:l86
   |global_command_number:{11}
@@ -501,7 +501,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C4 nodes_before_top_and_sections.texi:l88 {node in chapter}
  |node_number:{9}
@@ -520,7 +520,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l90
   |element_node:{node-in-chapter}
@@ -528,7 +528,7 @@ $result_tree_text{'nodes_before_top_and_sections_unsplit_no_nodes'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node in chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

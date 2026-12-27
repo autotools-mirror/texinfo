@@ -41,7 +41,7 @@ $result_tree_text{'invalid_U'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:0023}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    {normal_text: }
    *normal_command@U C1 l2
     *brace_arg C1
@@ -51,7 +51,7 @@ $result_tree_text{'invalid_U'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:wxyz}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    {normal_text:\\n}
 ';
 

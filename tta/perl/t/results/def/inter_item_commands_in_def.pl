@@ -35,13 +35,13 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:g}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *inter_def_item C2
     *normal_command@c C1
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment before first deffnx}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {empty_line:\\n}
    *normal_command@deffnx C1 l4
    |def_command:{deffn}
@@ -60,14 +60,14 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
      {spaces: }
      *def_arg C1
       *bracketed_arg l4
-     {spaces_after_argument:  \\n}
+     {ignorable_space_after:  \\n}
    *inter_def_item C1
     *index_entry_command@cindex C1 l5
     |index_entry:I{cp,1}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:between deffnx}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l6
    |def_command:{deffn}
    |index_entry:I{fn,3}
@@ -91,14 +91,14 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:truc}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C3
     *index_entry_command@cindex C1 l7
     |index_entry:I{cp,2}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cindex in deff item}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:In deff item.\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

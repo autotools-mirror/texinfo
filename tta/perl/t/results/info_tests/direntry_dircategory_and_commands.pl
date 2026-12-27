@@ -19,7 +19,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
       *brace_container C1
        {normal_text:th  ere}
      {normal_text:?\'\'}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@direntry C3 l2
     *arguments_line C1
      *line_arg C1
@@ -47,13 +47,13 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:direntry}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@dircategory C1 l6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:cat2}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@direntry C4 l7
     *arguments_line C1
      *line_arg C1
@@ -78,7 +78,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:direntry}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l15 {Top}
@@ -88,7 +88,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C3 l16 {Test dircategory and direntry}
  |section_level:{0}
  |section_number:{1}
@@ -96,7 +96,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Test dircategory and direntry}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text\\n}

@@ -16,19 +16,19 @@ $result_tree_text{'recursive_synindex'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:aaa}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@defindex C1 l2
    |misc_args:A{bbb}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:bbb}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@synindex C1 l3
    |misc_args:A{aaa|bbb}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:aaa bbb}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@synindex C1 l4
     *line_arg C2
      {spaces_before_argument: }

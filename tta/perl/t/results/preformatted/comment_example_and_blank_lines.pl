@@ -24,13 +24,13 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Para.\\n}
@@ -45,13 +45,13 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l11
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Para.\\n}
   {empty_line:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Para.\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Para.\\n}
 ';

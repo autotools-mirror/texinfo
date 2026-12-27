@@ -16,7 +16,7 @@ $result_tree_text{'documentlanguagevariant_arguments'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:arg}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C2 l2
    |global_command_number:{2}
     *line_arg C2
@@ -25,13 +25,13 @@ $result_tree_text{'documentlanguagevariant_arguments'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:two}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C2 l3
    |global_command_number:{3}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:before comma}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *line_arg C1
      {spaces_before_argument:\\n}
    *normal_command@documentlanguagevariant C1 l4
@@ -43,14 +43,14 @@ $result_tree_text{'documentlanguagevariant_arguments'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:first}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *line_arg C2
      {spaces_before_argument: }
      {normal_text:second}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:third}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *line_arg C1
      {normal_text:fourth}
     *line_arg C1

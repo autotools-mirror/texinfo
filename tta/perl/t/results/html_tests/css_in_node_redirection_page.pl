@@ -17,7 +17,7 @@ $result_tree_text{'css_in_node_redirection_page'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:en}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'css_in_node_redirection_page'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C3 l4 {top}
  |section_level:{0}
  |section_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'css_in_node_redirection_page'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@sansserif C1 l6

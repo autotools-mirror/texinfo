@@ -18,14 +18,14 @@ $result_tree_text{'ignored_in_ifset'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:notset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@ignore\\n}
     >*normal_command@end C1 l4
     >|text_arg:{ifset}
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    {empty_line:\\n}
   *preamble
   *paragraph C1
@@ -38,14 +38,14 @@ $result_tree_text{'ignored_in_ifset'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:notset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@verbatim\\n}
     >*normal_command@end C1 l11
     >|text_arg:{ifset}
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<3><p:1>
@@ -54,14 +54,14 @@ $result_tree_text{'ignored_in_ifset'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:notset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@verb{%\\n}
     >*normal_command@end C1 l17
     >|text_arg:{ifset}
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:%\\n}
 ';

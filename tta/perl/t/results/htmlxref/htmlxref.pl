@@ -21,7 +21,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C41 test_refs.texi:l4 {Test refs}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Test refs}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 test_refs.texi:l6
    *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 test_refs.texi:l10
   |global_command_number:{1}
@@ -58,7 +58,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Testing distant nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l12
@@ -72,7 +72,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     |node_content:A{1|1}
      {spaces_before_argument: }
      {normal_text:a  node}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg
     *brace_arg
     *brace_arg C2
@@ -92,7 +92,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l18
@@ -122,7 +122,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l24
@@ -136,7 +136,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     |node_content:A{1|1}
      {spaces_before_argument: }
      {normal_text:top}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg
     *brace_arg
     *brace_arg C2
@@ -156,7 +156,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 test_refs.texi:l30
   |global_command_number:{2}
@@ -164,7 +164,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Testing manual name}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l32
@@ -196,7 +196,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 test_refs.texi:l38
   |global_command_number:{3}
@@ -204,7 +204,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Testing local nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l40
@@ -230,7 +230,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l45
@@ -257,7 +257,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l50
@@ -284,7 +284,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l55
@@ -311,13 +311,13 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:before 2026 was a reference to the mtexinfo external manual}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l61
     *brace_container C3
@@ -342,7 +342,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 test_refs.texi:l66
   |target_identifier:{_0028mtexinfo_0029Cross-References}
@@ -372,7 +372,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C9 test_refs.texi:l69 {Chapter with nodes}
  |section_heading_number:{1}
  |section_level:{1}
@@ -381,7 +381,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter with nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 test_refs.texi:l71
    *arguments_line C1
@@ -394,7 +394,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l75
@@ -421,7 +421,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 test_refs.texi:l80
    *arguments_line C1
@@ -462,7 +462,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C3 test_refs.texi:l86 {!_"#$%&\'()*+-.}
  |node_number:{3}
@@ -486,7 +486,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@example C3 test_refs.texi:l87
    *arguments_line C1
     *line_arg C1
@@ -498,7 +498,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C3 test_refs.texi:l91 {/;<=>?[\\]^_`|~}
  |node_number:{4}
@@ -520,7 +520,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@example C3 test_refs.texi:l92
    *arguments_line C1
     *line_arg C1
@@ -532,7 +532,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C3 test_refs.texi:l96 {local   node}
  |node_number:{5}
@@ -550,7 +550,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
    |node_content:A{0|0}
    |normalized_target:{other-nodes}
     {normal_text:other nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@example C3 test_refs.texi:l97
    *arguments_line C1
     *line_arg C1
@@ -562,7 +562,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

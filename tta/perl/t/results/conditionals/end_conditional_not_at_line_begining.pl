@@ -25,7 +25,7 @@ $result_tree_text{'end_conditional_not_at_line_begining'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifhtml}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
 ';
 
 

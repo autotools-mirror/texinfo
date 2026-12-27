@@ -39,8 +39,8 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
     *brace_arg C4
      {spaces_before_argument: }
      {normal_text:b}
-     {spaces_after_argument: \\n}
-     {spaces_after_argument: }
+     {ignorable_space_after: \\n}
+     {ignorable_space_after: }
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2

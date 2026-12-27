@@ -16,7 +16,7 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     {empty_line:\\n}
    *table_entry C2
@@ -28,7 +28,7 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
         *brace_container C2
          *normal_command@@
          {normal_text:verbatiminclude}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C2
      *paragraph C2
       *normal_command@xref C4 l4
@@ -55,7 +55,7 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

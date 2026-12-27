@@ -17,7 +17,7 @@ $result_tree_text{'exampleindent_zero'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:asis}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@example C3 l3
    *arguments_line C1
@@ -30,7 +30,7 @@ $result_tree_text{'exampleindent_zero'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@exampleindent C1 l7
   |global_command_number:{2}
@@ -38,7 +38,7 @@ $result_tree_text{'exampleindent_zero'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:0}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C1
@@ -51,7 +51,7 @@ $result_tree_text{'exampleindent_zero'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

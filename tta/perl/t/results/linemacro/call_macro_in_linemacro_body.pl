@@ -24,7 +24,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C5 l7
    |formal_args:A{c|d}
@@ -39,7 +39,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
@@ -67,7 +67,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      {spaces_before_argument: }
      *normal_command@code C1 l14:@mymacro
       *brace_container
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     *paragraph C3
      *normal_command@var C1 l14:@mymacro
@@ -81,7 +81,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:yy}
-       {spaces_after_argument: \\n}
+       {ignorable_space_after: \\n}
     *table_definition C2
      {spaces_before_paragraph:  }
      *paragraph C1
@@ -94,7 +94,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<end;1><p:5>
      >linemacro_expansion<end;1><p:5>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

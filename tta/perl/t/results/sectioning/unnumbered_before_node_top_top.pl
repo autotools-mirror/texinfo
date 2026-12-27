@@ -25,7 +25,7 @@ Next: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:before nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in unnumbered\\n}
@@ -44,7 +44,7 @@ Prev: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l6 {top section}
  |section_level:{1}
  |section_number:{2}
@@ -52,7 +52,7 @@ Prev: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
 ';

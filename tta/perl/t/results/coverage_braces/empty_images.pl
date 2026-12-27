@@ -26,7 +26,7 @@ $result_tree_text{'empty_images'} = '*document_root C1
     {normal_text:bb}
    *brace_arg C2
     {normal_text:cc}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
    *brace_arg C1
     {normal_text:dd}
   {normal_text:\\n}

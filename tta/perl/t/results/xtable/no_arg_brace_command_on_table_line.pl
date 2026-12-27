@@ -16,20 +16,20 @@ $result_tree_text{'no_arg_brace_command_on_table_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@bullet l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l2
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l3
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

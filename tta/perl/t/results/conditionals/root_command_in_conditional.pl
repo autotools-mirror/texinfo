@@ -45,10 +45,10 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifnottex}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

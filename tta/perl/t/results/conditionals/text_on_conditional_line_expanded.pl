@@ -19,7 +19,7 @@ $result_tree_text{'text_on_conditional_line_expanded'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:text following ifnothtml,}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:a\\n}
    >SOURCEMARKS
@@ -29,7 +29,7 @@ $result_tree_text{'text_on_conditional_line_expanded'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifnothtml}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
 ';
 
 

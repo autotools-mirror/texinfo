@@ -21,7 +21,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C6 contents_in_middle_section.texi:l4 {Contents in section}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Contents in section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content in section.\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 contents_in_middle_section.texi:l12 {chapter}
  |node_number:{2}
@@ -62,7 +62,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 contents_in_middle_section.texi:l13 {Chapter 1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -71,7 +71,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 contents_in_middle_section.texi:l16
@@ -103,7 +103,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 contents_in_middle_section.texi:l21 {section}
  |node_number:{3}
@@ -112,7 +112,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C5 contents_in_middle_section.texi:l22 {section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -121,7 +121,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:The section with contents\\n}
@@ -137,7 +137,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C4 contents_in_middle_section.texi:l28 {section 1}
  |section_heading_number:{1.2}
  |section_level:{2}
@@ -146,7 +146,7 @@ $result_tree_text{'contents_in_middle_section_separate_element'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Section 1.\\n}

@@ -18,7 +18,7 @@ $result_tree_text{'leading_space_before_menu_star'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
@@ -32,7 +32,7 @@ $result_tree_text{'leading_space_before_menu_star'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

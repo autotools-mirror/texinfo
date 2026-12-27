@@ -21,7 +21,7 @@ $result_tree_text{'cpp_line_latin1'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ISO-8859-1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 cpp_line_latin1.texi:l5 {Top}
  |node_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'cpp_line_latin1'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 cpp_line_latin1.texi:l6
  |section_level:{0}
  |section_number:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'cpp_line_latin1'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >line_directive<1><p:1>{#line 100 "foo.ptèxi"\\n}

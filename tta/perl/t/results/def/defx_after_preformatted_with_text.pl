@@ -39,7 +39,7 @@ $result_tree_text{'defx_after_preformatted_with_text'} = '*document_root C1
       *def_arg C1
        *def_line_arg C1
         {normal_text:g}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *inter_def_item C1
      *preformatted C2
       {normal_text:Text in preformatted.\\n}
@@ -62,19 +62,19 @@ $result_tree_text{'defx_after_preformatted_with_text'} = '*document_root C1
       *def_arg C1
        *def_line_arg C1
         {normal_text:machin...}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@end C1 l6
     |text_arg:{deffn}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:deffn}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l7
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

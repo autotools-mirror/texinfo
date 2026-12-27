@@ -16,7 +16,7 @@ $result_tree_text{'alias_table_command'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:myalias = code}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@table C3 l3
    *arguments_line C1
@@ -24,20 +24,20 @@ $result_tree_text{'alias_table_command'} = '*document_root C1
      {spaces_before_argument: }
      *normal_command@code l3
      |alias_of:{myalias}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l4
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:table item (code)}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

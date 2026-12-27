@@ -16,21 +16,21 @@ $result_tree_text{'recursive_alias'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:new = strong}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l3
    |misc_args:A{other|new}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:other = new}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l5
    |misc_args:A{strong|other}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:strong = other}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@strong C1 l7

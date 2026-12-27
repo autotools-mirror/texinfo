@@ -24,7 +24,7 @@ $result_tree_text{'additional_space_in_end_conditional'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument:  }
        >{normal_text:ifnothtml}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
 ';
 
 

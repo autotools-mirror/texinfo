@@ -23,7 +23,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C3 l5
    *arguments_line C1
@@ -37,14 +37,14 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l9
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l9
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first table\\n}
@@ -53,14 +53,14 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l13
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l13
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first vtable\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:vtable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l17
   |max_columns:{2}
@@ -81,7 +81,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:0.5 0.5}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first multitable\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

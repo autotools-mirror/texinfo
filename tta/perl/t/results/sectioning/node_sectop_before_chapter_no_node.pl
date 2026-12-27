@@ -18,7 +18,7 @@ $result_tree_text{'node_sectop_before_chapter_no_node'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'node_sectop_before_chapter_no_node'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l4 {chap}
  |section_heading_number:{1}
@@ -37,7 +37,7 @@ $result_tree_text{'node_sectop_before_chapter_no_node'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

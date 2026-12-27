@@ -25,7 +25,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:The Title}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@html C3 l4
     >SOURCEMARKS
     >expanded_conditional_command<end;1>
@@ -34,7 +34,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifepub}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
     >ignored_conditional_block<1>
      >*normal_command@ifnotepub C5 l18
       >*arguments_line C1
@@ -48,7 +48,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
        >*line_arg C3
         >{spaces_before_argument: }
         >{normal_text:ifnotepub}
-        >{spaces_after_argument:\\n}
+        >{ignorable_space_after:\\n}
      *arguments_line C1
       *line_arg C1
        {spaces_before_argument:\\n}
@@ -69,13 +69,13 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:html}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *normal_command@end C1 l23
     |text_arg:{documentinfo}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:documentinfo}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l25 {Top}
  |node_number:{1}
@@ -84,7 +84,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l26 {top}
  |section_level:{0}
  |section_number:{1}
@@ -92,7 +92,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l28 {chapter}
  |node_number:{2}
@@ -101,7 +101,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C1 l29 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -110,7 +110,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

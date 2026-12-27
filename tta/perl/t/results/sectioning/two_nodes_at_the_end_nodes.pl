@@ -18,7 +18,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
@@ -67,7 +67,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chapter 1}
  |node_number:{2}
@@ -91,7 +91,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l11 {chapter c1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -100,7 +100,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter c1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l13 {node after chapter 1}
  |node_number:{3}
@@ -109,7 +109,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node after chapter 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in node after chapter 1\\n}
@@ -121,7 +121,7 @@ $result_tree_text{'two_nodes_at_the_end_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:last node in chapter 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

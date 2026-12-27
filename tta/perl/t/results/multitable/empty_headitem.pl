@@ -21,7 +21,7 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:.1 .1 .1}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *multitable_head C1
     *row C3
     |row_number:{1}
@@ -65,7 +65,7 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

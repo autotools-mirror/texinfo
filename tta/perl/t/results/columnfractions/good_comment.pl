@@ -25,7 +25,7 @@ $result_tree_text{'good_comment'} = '*document_root C1
         *line_following_arg C3
          {spaces_before_argument: }
          {raw:comment}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *line_arg C2

@@ -22,7 +22,7 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -37,7 +37,7 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:c}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l7
    |formal_args:A{}
@@ -50,7 +50,7 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;2><p:1>

@@ -21,7 +21,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Other text\\n}
   {empty_line:\\n}
@@ -34,12 +34,12 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:comment}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:Para\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:c}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
  *normal_command@section C4 l10 {sec}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -57,7 +57,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@uref C1 l11
     *brace_arg C1
@@ -69,7 +69,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C5 l14 {after sp}
  |section_heading_number:{1.2}
  |section_level:{2}
@@ -79,7 +79,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:after sp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@indent l15
   {spaces_before_argument:\\n}
   *paragraph C1

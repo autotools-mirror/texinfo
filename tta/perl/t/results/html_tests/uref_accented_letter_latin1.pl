@@ -18,7 +18,7 @@ $result_tree_text{'uref_accented_letter_latin1'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ISO-8859-1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@uref C1 l3

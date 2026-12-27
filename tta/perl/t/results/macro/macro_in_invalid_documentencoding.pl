@@ -22,7 +22,7 @@ $result_tree_text{'macro_in_invalid_documentencoding'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l4
    |global_command_number:{1}
    |text_arg:{badm}
@@ -35,7 +35,7 @@ $result_tree_text{'macro_in_invalid_documentencoding'} = '*document_root C1
      {normal_text:badm}
      >SOURCEMARKS
      >macro_expansion<end;1><p:4>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

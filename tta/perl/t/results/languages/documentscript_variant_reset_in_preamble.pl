@@ -17,20 +17,20 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:sr}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l2
    |global_command_number:{1}
    |text_arg:{Latn}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Latn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l3
    |global_command_number:{1}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ekavsk}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@documentlanguage C1 l5
    |global_command_number:{2}
@@ -38,7 +38,7 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:sr}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l7 {Top}
  |node_number:{1}
@@ -47,7 +47,7 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l8 {top}
  |section_level:{0}
  |section_number:{1}
@@ -55,7 +55,7 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chap}
  |node_number:{2}
@@ -64,7 +64,7 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 l11 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -73,7 +73,7 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l13
    *def_line C1 l13
@@ -106,13 +106,13 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
      *def_arg C1
       *def_line_arg C1
        {normal_text:ivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l14
    |text_arg:{defivar}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 l16

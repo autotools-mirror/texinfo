@@ -19,7 +19,7 @@ $result_tree_text{'simplest_no_node_section'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:simplest_no_node_section.info}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:This is a very simple texi manual }

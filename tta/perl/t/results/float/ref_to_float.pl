@@ -23,7 +23,7 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Label1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:Float\\n}
    *normal_command@end C1 l3
@@ -31,7 +31,7 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l5
   |float_number:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Label2}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:In foat 2.\\n}
    *normal_command@end C1 l7
@@ -52,7 +52,7 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l9

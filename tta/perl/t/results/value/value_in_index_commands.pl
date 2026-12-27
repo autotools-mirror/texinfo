@@ -18,7 +18,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:cp}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -26,7 +26,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:fn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -34,7 +34,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:@syncodeindex}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@syncodeindex C1 l5
    |misc_args:A{cp|fn}
@@ -58,7 +58,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
        >*brace_container C1
         >{normal_text:fn}
      >value_expansion<end;2><p:5>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@syncodeindex C1 l6
    |misc_args:A{cp|fn}
     *line_arg C3
@@ -66,7 +66,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
      >SOURCEMARKS
      >value_expansion<end;3>
      {normal_text:cp fn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C2
     *line_following_arg C2
@@ -75,7 +75,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:truc}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:definedx truc\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
      {normal_text:truc}
      >SOURCEMARKS
      >value_expansion<end;4><p:4>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {normal_text:after\\n}
   {empty_line:\\n}
   *normal_command@set C2
@@ -101,7 +101,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:@trucindex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C2
    *line_following_arg C2
@@ -110,7 +110,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:codeidx}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcodeindex C1 l18
   |misc_args:A{codeidx}
@@ -124,7 +124,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     {normal_text:codeidx}
     >SOURCEMARKS
     >value_expansion<end;5><p:7>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C2
    *line_following_arg C2
@@ -133,7 +133,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:a @var{index entry} t@\'e @^{@dotless{i}}}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l22 {Top}
  |node_number:{1}
@@ -142,7 +142,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C14 l23 {chap}
  |node_isindex:{1}
  |node_number:{2}
@@ -151,7 +151,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >value_expansion<start;6><p:1>{@trucindex}
@@ -166,7 +166,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<end;6>
     {normal_text:index truc}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@codeidxindex C1 l27
   |element_node:{chap}
@@ -194,7 +194,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
       *normal_command@dotless C1 l27
        *brace_container C1
         {normal_text:i}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@kindex C1 l29
   |element_node:{chap}
@@ -209,7 +209,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     {normal_text:truc kindex}
     >SOURCEMARKS
     >value_expansion<end;8><p:4>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@pindex C1 l30
   |element_node:{chap}
   |index_entry:I{pg,1}
@@ -222,7 +222,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
       >*brace_container C1
        >{normal_text:codeidx}
     >value_expansion<end;9><p:14>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:value truc\\n}
@@ -239,7 +239,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     {normal_text:truc}
     >SOURCEMARKS
     >value_expansion<end;10><p:4>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:value cp\\n}
@@ -256,7 +256,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     {normal_text:cp}
     >SOURCEMARKS
     >value_expansion<end;11><p:2>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

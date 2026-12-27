@@ -23,7 +23,7 @@ $result_tree_text{'raw_in_para'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:verbatim}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:para b html\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'raw_in_para'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:html}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {normal_text:in para\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -56,7 +56,7 @@ $result_tree_text{'raw_in_para'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:tex}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:End.\\n}

@@ -22,14 +22,14 @@ $result_tree_text{'macro_replaced_by_definfoenclose'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@definfoenclose C1 l5
    |misc_args:A{phoo|;|:}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:phoo,;,:}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l7

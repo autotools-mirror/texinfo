@@ -18,7 +18,7 @@ $result_tree_text{'inlinerawspaces'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:plaintext}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg C4
      {spaces_before_argument: }
      {normal_text:plaintext `` }
@@ -32,7 +32,7 @@ $result_tree_text{'inlinerawspaces'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:html}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg C4
      {spaces_before_argument: }
      {normal_text:in <i>}

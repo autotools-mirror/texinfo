@@ -19,7 +19,7 @@ $result_tree_text{'include_space'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:inc_file.texi}
-      >{spaces_after_argument:  \\n}
+      >{ignorable_space_after:  \\n}
   *paragraph C1
    {normal_text:In included file.\\n}
    >SOURCEMARKS

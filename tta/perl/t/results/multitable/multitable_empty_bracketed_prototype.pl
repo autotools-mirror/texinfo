@@ -22,13 +22,13 @@ $result_tree_text{'multitable_empty_bracketed_prototype'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l2
       {normal_text:a}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'regenerate_master_menu_no_need_for_master_menu'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'regenerate_master_menu_no_need_for_master_menu'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -47,7 +47,7 @@ $result_tree_text{'regenerate_master_menu_no_need_for_master_menu'} = '*document
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chap}
  |node_number:{2}
@@ -56,7 +56,7 @@ $result_tree_text{'regenerate_master_menu_no_need_for_master_menu'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C1 l9 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -65,7 +65,7 @@ $result_tree_text{'regenerate_master_menu_no_need_for_master_menu'} = '*document
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'auto_with_part_up_explicit'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {sec top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'auto_with_part_up_explicit'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@part C2 l4 {PRT}
  |global_command_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'auto_with_part_up_explicit'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:PRT}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
  |added_element:{1}
@@ -46,7 +46,7 @@ $result_tree_text{'auto_with_part_up_explicit'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C1 l6 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -55,7 +55,7 @@ $result_tree_text{'auto_with_part_up_explicit'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

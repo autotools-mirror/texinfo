@@ -16,7 +16,7 @@ $result_tree_text{'definfoenclose_on_table_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:phi,:,:}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@table C3 l3
    *arguments_line C1
@@ -25,19 +25,19 @@ $result_tree_text{'definfoenclose_on_table_line'} = '*document_root C1
      *definfoenclose_command@phi l3
      |infoenclose_begin:{:}
      |infoenclose_end:{:}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l4
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:item x}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C2
      {empty_line:\\n}
      *paragraph C1
@@ -47,7 +47,7 @@ $result_tree_text{'definfoenclose_on_table_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

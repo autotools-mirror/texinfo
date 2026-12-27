@@ -20,7 +20,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:version.texi}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -28,7 +28,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:28 March 2002}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -36,7 +36,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:March 2002}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -44,7 +44,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:4.2}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -52,7 +52,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:4.2}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C2
    *line_following_arg C2
@@ -61,7 +61,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:October 2002}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@set C2
    *line_following_arg C2
     {spaces_before_argument: }
@@ -69,7 +69,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:2-0}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@set C2
   >SOURCEMARKS
   >include<end;1>
@@ -79,7 +79,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:2.0.4}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:include inc_file\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:inc_file.texi}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    {normal_text:In included file.\\n}
    >SOURCEMARKS
    >include<end;2><p:18>

@@ -19,7 +19,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l3 {chapter}
  |section_heading_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l5 {section}
  |section_heading_number:{1.1}
@@ -41,7 +41,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@subsection C2 l7 {subsection}
  |section_heading_number:{1.1.1}
@@ -52,7 +52,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@subsubsection C2 l9 {subsubsection}
  |section_heading_number:{1.1.1.1}
@@ -63,7 +63,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsubsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@part C2 l11 {part}
  |global_command_number:{1}
@@ -73,7 +73,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:part}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l13 {chapter in part}
  |section_heading_number:{2}
@@ -84,7 +84,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter in part}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l15 {second chapter in part}
  |section_heading_number:{3}
@@ -95,7 +95,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:second chapter in part}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@unnumbered C2 l17 {unnumbered}
  |section_level:{1}
@@ -105,7 +105,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@appendix C2 l19 {appendix}
  |section_heading_number:{A}
@@ -116,7 +116,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:appendix}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@appendixsec C1 l21 {appendixsec}
  |section_heading_number:{A.1}
@@ -127,7 +127,7 @@ $result_tree_text{'sectioning_part_appendix_texi2html_chapter'} = '*document_roo
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:appendixsec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

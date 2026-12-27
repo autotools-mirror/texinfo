@@ -18,19 +18,19 @@ $result_tree_text{'index_command_before_end_table'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l2
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:in item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l4
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:in itemx}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C3
      *paragraph C1
       {normal_text:aaaaa\\n}
@@ -40,13 +40,13 @@ $result_tree_text{'index_command_before_end_table'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:var}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

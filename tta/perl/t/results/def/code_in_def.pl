@@ -42,7 +42,7 @@ $result_tree_text{'code_in_def'} = '*document_root C1
       *def_line_arg C1
        {normal_text:bar}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C3
      {normal_text:Documentation of }
@@ -55,7 +55,7 @@ $result_tree_text{'code_in_def'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deftypefn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

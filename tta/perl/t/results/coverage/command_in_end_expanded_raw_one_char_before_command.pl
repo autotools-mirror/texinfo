@@ -25,7 +25,7 @@ $result_tree_text{'command_in_end_expanded_raw_one_char_before_command'} = '*doc
       *normal_command@asis C1 l3
        *brace_container
       {normal_text:ex}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

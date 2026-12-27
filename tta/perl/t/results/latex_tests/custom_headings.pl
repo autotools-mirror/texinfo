@@ -31,7 +31,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
      *normal_command@thischaptername
      {normal_text: }
      *normal_command@thischapternum
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@evenfooting C1 l3
     *line_arg C13
      {spaces_before_argument: }
@@ -48,7 +48,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
      *normal_command@code C1 l3
       *brace_container C1
        *normal_command@thischaptername
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
  |node_number:{1}
@@ -57,7 +57,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l6 {top sectionning}
  |section_level:{0}
  |section_number:{1}
@@ -65,7 +65,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top sectionning}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chapter}
  |node_number:{2}
@@ -74,7 +74,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C10 l9 {ch--ap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -83,7 +83,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ch--ap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
    *line_following_arg C1
@@ -108,7 +108,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C12 l21 {chap 2}
  |section_heading_number:{2}
@@ -119,7 +119,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@everyheading C1 l23
    *line_arg C5
@@ -127,7 +127,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
     {normal_text:toto }
     *normal_command@|
     {normal_text: titi}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
    *line_following_arg C1
@@ -152,7 +152,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap 3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
    *line_following_arg C1
@@ -168,7 +168,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
     {normal_text: cc }
     *normal_command@|
     {normal_text: dd}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

@@ -18,7 +18,7 @@ $result_tree_text{'anchor_in_menu_on_sectioning_command_line'} = '*document_root
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l2 {chapter @anchor{ggg} after}
  |section_heading_number:{1}
  |section_level:{1}
@@ -33,7 +33,7 @@ $result_tree_text{'anchor_in_menu_on_sectioning_command_line'} = '*document_root
       {normal_text:ggg}
     {spaces_before_argument: }
     {normal_text:after}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -54,7 +54,7 @@ $result_tree_text{'anchor_in_menu_on_sectioning_command_line'} = '*document_root
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

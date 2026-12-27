@@ -18,7 +18,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:test footnotes with nodes only}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C4 node_footnote.texi:l5 {Top}
  |node_number:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C6 node_footnote.texi:l7
    *arguments_line C1
@@ -84,7 +84,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C4 node_footnote.texi:l14 {@\'a}
  |node_number:{2}
@@ -95,7 +95,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
     *normal_command@\' C1 node_footnote.texi:l14
      *following_arg C1
       {normal_text:a}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C6
    {normal_text:node }
@@ -123,7 +123,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
     *normal_command@^ C1 node_footnote.texi:l19
      *following_arg C1
       {normal_text:a}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C6
    {normal_text:node }
@@ -149,7 +149,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 node_footnote.texi:l25 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -158,7 +158,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 node_footnote.texi:l27
    *arguments_line C1
@@ -181,7 +181,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C4 node_footnote.texi:l31 {@`a}
  |node_number:{5}
@@ -192,7 +192,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
     *normal_command@` C1 node_footnote.texi:l31
      *following_arg C1
       {normal_text:a}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C6
    {normal_text:node }

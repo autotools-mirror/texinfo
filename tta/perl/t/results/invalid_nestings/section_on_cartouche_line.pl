@@ -23,7 +23,7 @@ $result_tree_text{'section_on_cartouche_line'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@cartouche C1 l3
    *arguments_line C1
@@ -38,7 +38,7 @@ $result_tree_text{'section_on_cartouche_line'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:second spaces}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -22,7 +22,7 @@ $result_tree_text{'zero_argument_comment'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{}

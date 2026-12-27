@@ -16,7 +16,7 @@ $result_tree_text{'empty_multitable_in_itemize'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:a--n itemize line}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@item C5 l2
    |item_number:{1}
     {spaces_before_argument: }
@@ -33,14 +33,14 @@ $result_tree_text{'empty_multitable_in_itemize'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:multitable}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     {empty_line:\\n}
    *normal_command@end C1 l7
    |text_arg:{itemize}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

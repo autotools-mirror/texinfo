@@ -16,7 +16,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:nodes_before_after_top_xref.info}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C4 l3 {node before}
  |node_number:{1}
@@ -25,7 +25,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node before}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In node before\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l8 {top sectionning}
  |section_level:{0}
  |section_number:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top sectionning}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in node Top\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:after}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in node after\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C10 l17 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -78,7 +78,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in chap\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:on}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C4
    *normal_command@xref C1 l22
     *brace_arg C1
@@ -110,7 +110,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:off}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C4
    *normal_command@xref C1 l26
     *brace_arg C1

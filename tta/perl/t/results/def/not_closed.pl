@@ -29,7 +29,7 @@ $result_tree_text{'not_closed'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:machin}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l2
    |def_command:{deffn}
    |index_entry:I{fn,2}
@@ -47,7 +47,7 @@ $result_tree_text{'not_closed'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:args}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *normal_command@defvar C1 l3
      *def_line C1 l3
@@ -72,7 +72,7 @@ $result_tree_text{'not_closed'} = '*document_root C1
        *def_arg C1
         *def_line_arg C1
          {normal_text:bidule}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
 ';
 
 

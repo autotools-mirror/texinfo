@@ -17,7 +17,7 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:the title}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:i}
@@ -28,7 +28,7 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:LD Version Scripts}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:--- }
  *normal_command@chapter C6 l4 {LD Version Scripts}
@@ -39,7 +39,7 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:LD Version Scripts}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:ddd }
@@ -59,14 +59,14 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:quotation author}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {normal_text:quotation\\n}
    *normal_command@end C1 l11
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

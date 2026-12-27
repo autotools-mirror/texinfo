@@ -16,7 +16,7 @@ $result_tree_text{'block_command_alias'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:lang=lisp}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@lisp C2 l3
   |alias_of:{lang}
@@ -30,7 +30,7 @@ $result_tree_text{'block_command_alias'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:lang}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

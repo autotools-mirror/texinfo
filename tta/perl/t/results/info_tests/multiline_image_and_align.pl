@@ -18,7 +18,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     |input_encoding_name:{utf-8}
      *brace_arg C1
       {normal_text:figure}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
    *line_arg C4
@@ -28,7 +28,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     |input_encoding_name:{utf-8}
      *brace_arg C1
       {normal_text:figure}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
   {empty_line:\\n}
   *normal_command@center C1 l5
    *line_arg C4
@@ -38,7 +38,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     |input_encoding_name:{utf-8}
      *brace_arg C1
       {normal_text:figure}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l7
    *line_arg C5
@@ -49,7 +49,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
      *brace_arg C1
       {normal_text:figure}
     {normal_text: iiiii}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@flushright C7 l9
    *arguments_line C1
@@ -88,7 +88,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:flushright}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l19
    *line_arg C3
@@ -105,7 +105,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {spaces_before_argument: }
      *brace_arg C1
       {normal_text:txt}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l21
    *line_arg C4
@@ -123,7 +123,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {spaces_before_argument: }
      *brace_arg C1
       {normal_text:txt}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
   {empty_line:  \\n}
   *normal_command@center C1 l23
    *line_arg C4
@@ -141,7 +141,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {spaces_before_argument: }
      *brace_arg C1
       {normal_text:txt}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l25
    *line_arg C5
@@ -160,7 +160,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
      *brace_arg C1
       {normal_text:txt}
     {normal_text: iiiii}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@flushright C7 l27
    *arguments_line C1
@@ -231,7 +231,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:flushright}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

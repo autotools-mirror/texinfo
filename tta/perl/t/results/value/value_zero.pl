@@ -18,7 +18,7 @@ $result_tree_text{'value_zero'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:0}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C2
    {normal_text:Value\\n}
    {normal_text:0}

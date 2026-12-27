@@ -16,7 +16,7 @@ $result_tree_text{'empty_center_with_arg'} = '*document_root C1
     {spaces_before_argument: }
     *normal_command@w C1 l1
      *brace_container
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

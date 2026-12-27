@@ -28,13 +28,13 @@ $result_tree_text{'nested_formats'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l7
    |text_arg:{format}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:format}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C1
@@ -53,13 +53,13 @@ $result_tree_text{'nested_formats'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:format}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l15
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

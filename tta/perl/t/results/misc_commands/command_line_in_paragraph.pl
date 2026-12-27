@@ -19,7 +19,7 @@ $result_tree_text{'command_line_in_paragraph'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument:  }
      {normal_text:en}
-     {spaces_after_argument:  \\n}
+     {ignorable_space_after:  \\n}
    {normal_text:line following documentlanguage\\n}
 ';
 

@@ -16,7 +16,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
@@ -70,14 +70,14 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C5 l10
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l10
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l11
@@ -90,7 +90,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
         *line_following_arg C3
          {spaces_before_argument: }
          {raw:b}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C2
       {normal_text:item text\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
         *line_following_arg C3
          {spaces_before_argument: }
          {raw:j}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:line\\n}
@@ -119,13 +119,13 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
         *line_following_arg C3
          {spaces_before_argument: }
          {raw:g}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
    *normal_command@end C1 l17
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

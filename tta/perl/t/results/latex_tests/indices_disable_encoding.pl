@@ -17,7 +17,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:txiindexbackslashignore}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l5 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {chapter}
  |node_isindex:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C22 l8 {Index}
  |section_heading_number:{1}
  |section_level:{1}
@@ -53,7 +53,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Index}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l10
   |element_node:{chapter}
@@ -68,7 +68,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     *normal_command@" C1 l10
      *brace_container C1
       {normal_text:o}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l11
   |element_node:{chapter}
   |index_entry:I{cp,2}
@@ -76,7 +76,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:AA}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l12
   |element_node:{chapter}
   |index_entry:I{cp,3}
@@ -84,7 +84,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:aa}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l13
   |element_node:{chapter}
   |index_entry:I{cp,4}
@@ -92,7 +92,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:i}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l14
   |element_node:{chapter}
   |index_entry:I{cp,5}
@@ -100,7 +100,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Z}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l15
   |element_node:{chapter}
   |index_entry:I{cp,6}
@@ -110,7 +110,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     *normal_command@^ C1 l15
      *following_arg C1
       {normal_text:i}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l17
   |element_node:{chapter}
@@ -133,7 +133,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     *normal_command@" C1 l17
      *brace_container C1
       {normal_text:o}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l17
     |sortas:{a!"@b}
      *line_arg C14
@@ -160,7 +160,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
       *normal_command@" C1 l17
        *brace_container C1
         {normal_text:o}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
       *normal_command@seealso C1 l17
        *brace_arg C7
         *normal_command@math C1 l17
@@ -186,7 +186,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:\\cmd}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l19
   |element_node:{chapter}
   |index_entry:I{cp,9}
@@ -195,7 +195,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C5
     {spaces_before_argument: }
     {normal_text:totocmd}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@sortas C1 l19
      *brace_arg C1
       {normal_text:\\cmd}
@@ -205,7 +205,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:txiindexbackslashignore}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l23
   |element_node:{chapter}
@@ -216,12 +216,12 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     *normal_command@file C1 l23
      *brace_container C1
       {normal_text:file}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@c C1
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:comment}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@findex C1 l25
   |element_node:{chapter}
@@ -236,7 +236,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     *normal_command@file C1 l25
      *brace_container C1
       {normal_text:aa}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l27
   |global_command_number:{1}
@@ -244,7 +244,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l29
   |global_command_number:{2}
@@ -252,7 +252,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

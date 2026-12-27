@@ -19,7 +19,7 @@ $result_tree_text{'cartouche_title_and_content'} = '*document_root C1
      *normal_command@emph C1 l1
       *brace_container C1
        {normal_text:documentation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C2
     {normal_text:Text on documentation explaining something important out of the main\\n}
     {normal_text:flow of the text.\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'cartouche_title_and_content'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:cartouche}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

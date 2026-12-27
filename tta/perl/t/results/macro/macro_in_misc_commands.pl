@@ -22,7 +22,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{}
@@ -35,7 +35,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l9 {Top}
  |node_number:{1}
@@ -50,7 +50,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:Top}
     >SOURCEMARKS
     >macro_expansion<end;1><p:3>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C123 l10 {top atext}
  |section_level:{0}
  |section_number:{1}
@@ -63,7 +63,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >*macro_call@text C1
       >*brace_arg
     >macro_expansion<end;2><p:9>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@subheading C1 l11
   |global_command_number:{1}
   |heading_number:{1}
@@ -75,7 +75,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >*macro_call@text C1
       >*brace_arg
     >macro_expansion<end;3><p:19>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Text line followed by a comment on the same line and another below }
@@ -83,12 +83,12 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:comment @text{}}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:comment @text{}}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l16
   |formal_args:A{}
@@ -101,7 +101,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l19
   |formal_args:A{}
   |macro_name:{documentlanguagecommand}
@@ -113,7 +113,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:documentlanguage }
@@ -129,7 +129,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      {normal_text:en}
      >SOURCEMARKS
      >macro_expansion<end;4><p:2>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:documentlanguage on its line\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >SOURCEMARKS
      >macro_expansion<end;5>
      {normal_text:en}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {normal_text:line following documentlanguage\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l29
@@ -159,7 +159,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l33
   |formal_args:A{}
@@ -172,7 +172,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@pagesizes C1 l37
   >SOURCEMARKS
@@ -188,7 +188,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:200mm,150mm}
     >SOURCEMARKS
     >macro_expansion<end;6><p:11>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@afourpaper C1 l38:@afourpapermacro
    *line_following_arg C1
     {spaces_before_argument:\\n}
@@ -204,7 +204,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >*macro_call@text C1
       >*brace_arg
     >macro_expansion<end;8><p:32>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@oddfooting C1 l40
    *line_arg C3
     {spaces_before_argument: }
@@ -214,7 +214,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >*macro_call@text C1
       >*brace_arg
     >macro_expansion<end;9><p:34>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@everyheading C1 l41
    *line_arg C3
     {spaces_before_argument: }
@@ -224,7 +224,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >*macro_call@text C1
       >*brace_arg
     >macro_expansion<end;10><p:36>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l43
   |formal_args:A{}
@@ -237,7 +237,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@need C1 l47
   |misc_args:A{0.1}
@@ -250,7 +250,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:0.1}
     >SOURCEMARKS
     >macro_expansion<end;11><p:3>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l49
   |formal_args:A{}
@@ -267,7 +267,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@raisesections C1
    *line_following_arg C1
     {spaces_before_argument:\\n}
@@ -288,7 +288,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@lowersections C1
    *line_following_arg C1
     {spaces_before_argument:\\n}
@@ -303,7 +303,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:phoo,//,\\\\}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l60
@@ -324,7 +324,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@definfoenclose C1 l65
   |misc_args:A{phi|:|:}
    *line_arg C3
@@ -336,7 +336,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:phi,:,:}
     >SOURCEMARKS
     >macro_expansion<end;14><p:3>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phi C1 l67
@@ -357,7 +357,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l72
   |formal_args:A{}
   |macro_name:{strongname}
@@ -369,7 +369,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;15><p:1>
@@ -399,7 +399,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >*macro_call@strongname C1
       >*brace_arg
     >macro_expansion<end;17><p:14>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;18><p:1>
@@ -433,7 +433,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@kbdinputstyle C1 l87
   |global_command_number:{1}
   |misc_args:A{code}
@@ -446,7 +446,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:code}
     >SOURCEMARKS
     >macro_expansion<end;19><p:4>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@kbd C1 l89
@@ -470,7 +470,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l95
   |formal_args:A{}
@@ -483,7 +483,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l98
   |formal_args:A{}
   |macro_name:{zero}
@@ -495,7 +495,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l101
   |formal_args:A{}
   |macro_name:{nonearg}
@@ -507,7 +507,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l104
   |formal_args:A{}
   |macro_name:{four}
@@ -519,7 +519,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l107
   |formal_args:A{}
   |macro_name:{six}
@@ -531,7 +531,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@paragraphindent C1 l111
   |global_command_number:{1}
@@ -545,7 +545,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:asis}
     >SOURCEMARKS
     >macro_expansion<end;20><p:4>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@paragraphindent C1 l112
   |global_command_number:{2}
   |misc_args:A{0}
@@ -558,7 +558,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:0}
     >SOURCEMARKS
     >macro_expansion<end;21><p:1>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@paragraphindent C1 l113
   |global_command_number:{3}
   |misc_args:A{none}
@@ -571,7 +571,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:none}
     >SOURCEMARKS
     >macro_expansion<end;22><p:4>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@paragraphindent C1 l114
   |global_command_number:{4}
   |misc_args:A{4}
@@ -584,7 +584,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:4}
     >SOURCEMARKS
     >macro_expansion<end;23><p:1>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@firstparagraphindent C1 l115
   |global_command_number:{1}
   |misc_args:A{none}
@@ -597,7 +597,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:none}
     >SOURCEMARKS
     >macro_expansion<end;24><p:4>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@exampleindent C1 l116
   |global_command_number:{1}
   |misc_args:A{6}
@@ -610,7 +610,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:6}
     >SOURCEMARKS
     >macro_expansion<end;25><p:1>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l118
   |formal_args:A{}
@@ -623,7 +623,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l121
   |formal_args:A{}
   |macro_name:{separatearg}
@@ -635,7 +635,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@footnotestyle C1 l124
   |misc_args:A{end}
    *line_arg C3
@@ -647,7 +647,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:end}
     >SOURCEMARKS
     >macro_expansion<end;26><p:3>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@footnotestyle C1 l125
   |misc_args:A{separate}
    *line_arg C3
@@ -657,7 +657,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >*macro_call@separatearg C1
       >*brace_arg
     {normal_text:separate}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
     >SOURCEMARKS
     >macro_expansion<end;27><p:1>
   {empty_line:\\n}
@@ -672,7 +672,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l130
   |formal_args:A{}
   |macro_name:{offarg}
@@ -684,7 +684,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@frenchspacing C1 l133
   |global_command_number:{1}
   |misc_args:A{on}
@@ -697,7 +697,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:on}
     >SOURCEMARKS
     >macro_expansion<end;28><p:2>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@frenchspacing C1 l134
   |global_command_number:{2}
   |misc_args:A{off}
@@ -710,13 +710,13 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:off}
     >SOURCEMARKS
     >macro_expansion<end;29><p:3>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:accepts 10 or 11}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@macro C3 l137
   |formal_args:A{}
   |macro_name:{ten}
@@ -728,7 +728,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@fonttextsize C1 l140
   |misc_args:A{10}
    *line_arg C3
@@ -740,12 +740,12 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:10}
     >SOURCEMARKS
     >macro_expansion<end;30><p:2>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:accept false or true}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@macro C3 l142
   |formal_args:A{}
   |macro_name:{falsearg}
@@ -757,7 +757,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l145
   |formal_args:A{}
   |macro_name:{truearg}
@@ -769,7 +769,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@allowcodebreaks C1 l148
   |global_command_number:{1}
   |misc_args:A{false}
@@ -782,7 +782,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:false}
     >SOURCEMARKS
     >macro_expansion<end;31><p:5>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@allowcodebreaks C1 l150
   |global_command_number:{2}
@@ -796,7 +796,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:true}
     >SOURCEMARKS
     >macro_expansion<end;32><p:4>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l152
   |formal_args:A{}
@@ -809,7 +809,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l155
   |formal_args:A{}
   |macro_name:{noindentmacro}
@@ -821,7 +821,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@macro C3 l158
   |formal_args:A{}
   |macro_name:{refillmacro}
@@ -833,7 +833,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -848,7 +848,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >SOURCEMARKS
     >macro_expansion<end;33>
     {raw:on page line}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C8
    *normal_command@@
    {normal_text:noindent }
@@ -915,7 +915,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >SOURCEMARKS
     >macro_expansion<end;39>
     {raw:page at beginning of line}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@page C1
    *line_following_arg C1
     {spaces_before_argument:\\n}
@@ -974,7 +974,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@contents C1 l179:@contentsmacro
   |global_command_number:{1}
    *line_following_arg C1
@@ -986,7 +986,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:@atext{}}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l183
   |formal_args:A{}
@@ -1003,14 +1003,14 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@exdent C1 l186:@exdentmacro
    *line_arg C3
     {spaces_before_argument: }
     >SOURCEMARKS
     >macro_expansion<end;45>
     {normal_text:line after exdent}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l188
   |formal_args:A{}
@@ -1023,7 +1023,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@sp C1 l191
   |misc_args:A{2}
    *line_arg C3
@@ -1035,7 +1035,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:2}
     >SOURCEMARKS
     >macro_expansion<end;46><p:1>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l193
    *arguments_line C1
@@ -1061,7 +1061,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l197 {node atext}
  |node_number:{2}
@@ -1075,7 +1075,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >*macro_call@text C1
       >*brace_arg
     >macro_expansion<end;48><p:10>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C9 l198 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -1084,7 +1084,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;49><p:1>
@@ -1112,7 +1112,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@shortcontents C1 l205:@shortcontentsmacro
   |global_command_number:{1}
    *line_following_arg C1
@@ -1131,7 +1131,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;51><p:1>

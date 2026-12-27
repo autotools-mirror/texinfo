@@ -21,7 +21,7 @@ $result_tree_text{'empty_macro_in_text_no_arg'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    {spaces_before_paragraph: }
   *paragraph C1
@@ -41,7 +41,7 @@ $result_tree_text{'empty_macro_in_text_no_arg'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:This 2 see.  A.\\n}

@@ -25,7 +25,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l5
    *def_line C1 l5
@@ -36,7 +36,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
      *def_category C1
       *bracketed_arg C1 l5
        {normal_text:only category}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:no name\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C5 l9
    *def_line C1 l9
@@ -69,7 +69,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:d}
-     {spaces_after_argument: \\n}
+     {ignorable_space_after: \\n}
    *normal_command@deffnx C1 l10
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -78,7 +78,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        {normal_text:deffnx_category}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l11
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -92,7 +92,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -21,7 +21,7 @@ $result_tree_text{'bad_documentlanguage'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument:  }
      {normal_text:en}
-     {spaces_after_argument: \\n}
+     {ignorable_space_after: \\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l4
   |global_command_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'bad_documentlanguage'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument:  }
       {normal_text:en}
-      {spaces_after_argument:  \\n}
+      {ignorable_space_after:  \\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l6
   |global_command_number:{4}
@@ -43,7 +43,7 @@ $result_tree_text{'bad_documentlanguage'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument:  }
     {normal_text:en  after documentlanguage}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

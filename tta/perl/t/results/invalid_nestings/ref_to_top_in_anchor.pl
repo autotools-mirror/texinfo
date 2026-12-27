@@ -18,7 +18,7 @@ $result_tree_text{'ref_to_top_in_anchor'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@anchor C1 l2
   |target_identifier:{TOP-Top}
    *brace_arg C2

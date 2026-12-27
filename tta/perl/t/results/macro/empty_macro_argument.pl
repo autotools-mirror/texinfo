@@ -22,7 +22,7 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:text text text text\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:XX XX XX XxX}

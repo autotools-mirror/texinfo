@@ -25,7 +25,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     *normal_command@asis C1 l1
      *brace_container C1
       {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
@@ -48,7 +48,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C9 l7 {chap}
  |node_number:{2}
@@ -57,7 +57,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l9
   |float_type:{Figure}
@@ -71,7 +71,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
      *normal_command@samp C1 l9
       *brace_container C1
        {normal_text:chap}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:A figure\\n}
    *normal_command@end C1 l11
@@ -79,7 +79,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l13
   |float_type:{Figure}
@@ -87,7 +87,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Figure}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to node }

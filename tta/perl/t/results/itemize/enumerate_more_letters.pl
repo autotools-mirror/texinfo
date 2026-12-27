@@ -16,7 +16,7 @@ $result_tree_text{'enumerate_more_letters'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:c}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
     {spaces_before_argument: }
@@ -4032,7 +4032,7 @@ $result_tree_text{'enumerate_more_letters'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

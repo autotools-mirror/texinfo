@@ -21,7 +21,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:A110\\n}
   {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:A011\\n}
   {empty_line:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:A111\\n}
   {empty_line:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:A000\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:0}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:A100\\n}
   {empty_line:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:0}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:A001\\n}
   {empty_line:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:0}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:A101\\n}
   {empty_line:\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:0}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:A0 0\\n}

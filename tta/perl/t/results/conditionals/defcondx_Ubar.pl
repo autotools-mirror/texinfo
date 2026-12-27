@@ -18,18 +18,18 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:test def*x in a conditional}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:set this from the command line.}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:set bar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@top C4 defxcond.texi:l8 {deffnx inside conditional}
  |section_level:{0}
@@ -39,7 +39,7 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:deffnx inside conditional}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 defxcond.texi:l10
    *def_line C1 defxcond.texi:l10
@@ -50,7 +50,7 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
      *def_category C1
       *def_line_arg C1
        {normal_text:foo}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C4
     {empty_line:\\n}
     >SOURCEMARKS
@@ -60,14 +60,14 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
        >*line_arg C3
         >{spaces_before_argument: }
         >{normal_text:bar}
-        >{spaces_after_argument:\\n}
+        >{ignorable_space_after:\\n}
       >{raw:@deffnx bar\\n}
       >*normal_command@end C1 defxcond.texi:l14
       >|text_arg:{ifset}
        >*line_arg C3
         >{spaces_before_argument: }
         >{normal_text:ifset}
-        >{spaces_after_argument:\\n}
+        >{ignorable_space_after:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:Documentation.\\n}
@@ -77,7 +77,7 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

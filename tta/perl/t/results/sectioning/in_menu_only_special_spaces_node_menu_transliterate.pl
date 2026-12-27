@@ -20,7 +20,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C5 in_menu_only_special_spaces_node.texi:l3 {top}
  |section_level:{0}
  |section_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C8 in_menu_only_special_spaces_node.texi:l5
    *arguments_line C1
@@ -92,13 +92,13 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:*   ::}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
    *normal_command@end C1 in_menu_only_special_spaces_node.texi:l13
    |text_arg:{menu}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l16 {   }
@@ -108,7 +108,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:   }
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 in_menu_only_special_spaces_node.texi:l17 {EN QUAD| | EM QUAD| | EN SPACE| |}
  |section_heading_number:{1}
  |section_level:{1}
@@ -117,7 +117,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:EN QUAD| | EM QUAD| | EN SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l19
   *arguments_line C1
@@ -132,7 +132,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:CHARACTER TABULATION|\\t| FORM FEED|\\f| LINE TABULATION||}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l22
   *arguments_line C1
@@ -147,7 +147,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:CARRIAGE RETURN|'."\r".'|}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l25 {  }
  |node_number:{3}
@@ -156,7 +156,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:  }
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 in_menu_only_special_spaces_node.texi:l26 {NO-BREAK SPACE| |}
  |section_heading_number:{4}
  |section_level:{1}
@@ -165,17 +165,17 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:NO-BREAK SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:different transliteration in Perl and C}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:NEXT LINE (NEL)|| OGHAM SPACE MARK| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l30 {᠎ }
  |node_number:{4}
@@ -184,7 +184,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:᠎ }
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 in_menu_only_special_spaces_node.texi:l31 {EM SPACE| |}
  |section_heading_number:{5}
  |section_level:{1}
@@ -193,17 +193,17 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:EM SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:different transliteration in Perl and C}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:MONGOLIAN VOWEL SEPARATOR|᠎|}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l35 {         　}
  |node_number:{5}
@@ -212,7 +212,7 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:         　}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C7 in_menu_only_special_spaces_node.texi:l36 {THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|}
  |section_heading_number:{6}
  |section_level:{1}
@@ -221,28 +221,28 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu_transliterate'} = '*doc
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:FIGURE SPACE| | MEDIUM MATHEMATICAL SPACE| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:Perl and C code give different width.}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:@node   }
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:@chapter LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

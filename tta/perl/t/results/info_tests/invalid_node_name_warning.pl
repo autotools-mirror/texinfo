@@ -20,7 +20,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
@@ -73,7 +73,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l10 {@asis{nodename. a}}
  |node_number:{2}
@@ -84,7 +84,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     *normal_command@asis C1 l10
      *brace_container C1
       {normal_text:nodename. a}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l12 {node@comma{}comma}
  |node_number:{3}
@@ -96,7 +96,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     *normal_command@comma C1 l12
      *brace_container
     {normal_text:comma}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l14 {@asis{bidule:}}
  |node_number:{4}
@@ -107,7 +107,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     *normal_command@asis C1 l14
      *brace_container C1
       {normal_text:bidule:}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C6
    *normal_command@ref C2 l16

@@ -27,7 +27,7 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:B}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:in float\\n}
    *normal_command@caption C1 l4
@@ -40,7 +40,7 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

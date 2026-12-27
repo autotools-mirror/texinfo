@@ -20,7 +20,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C7 l4
   |float_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:label}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:Float text1\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l14
   |float_type:{Text}
@@ -76,7 +76,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Text}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l16
   |float_type:{Text}
@@ -84,7 +84,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Text}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

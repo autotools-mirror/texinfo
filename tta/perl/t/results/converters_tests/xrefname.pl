@@ -18,7 +18,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C3 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l5 {ntiti}
@@ -36,14 +36,14 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ntiti}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@xrefname C1 l6
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:titi}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l8 {chap}
  |section_heading_number:{1}
@@ -53,7 +53,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chip}
  |node_number:{3}
@@ -62,7 +62,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chip}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@appendix C9 l11 {app}
  |section_heading_number:{A}
  |section_level:{1}
@@ -71,7 +71,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:app}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@xrefautomaticsectiontitle C1 l13
   |global_command_number:{1}
@@ -79,7 +79,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:off}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l15
@@ -95,7 +95,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:on}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:xrefautomaticsectiontitle on }

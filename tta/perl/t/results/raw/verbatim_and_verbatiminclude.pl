@@ -21,7 +21,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:verbatim}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text before\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:verbatim}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Text after\\n}
   {empty_line:\\n}
@@ -56,13 +56,13 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:verbatim}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l17
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Before\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:verbatim}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:After\\n}
   {empty_line:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:verb.txt}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l27
    *arguments_line C1
@@ -100,13 +100,13 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:verb.txt}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l30
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Before include\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:verb.txt}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:After\\n}
   {empty_line:\\n}
@@ -138,7 +138,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:verbatim}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@end C1 l44
@@ -146,7 +146,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C6 l46
    *arguments_line C1
@@ -166,14 +166,14 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:verbatim}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l54
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C6 l56
    *arguments_line C1
@@ -192,7 +192,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:verbatim}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:in quotation after end verbaatim\\n}
    *normal_command@end C1 l63
@@ -200,7 +200,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

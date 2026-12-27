@@ -18,7 +18,7 @@ $result_tree_text{'recursive_self_section_reference'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sharp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C1 l2 {@ref{sharp} tuple}
  |section_heading_number:{1}
  |section_level:{1}
@@ -32,7 +32,7 @@ $result_tree_text{'recursive_self_section_reference'} = '*document_root C3
      |normalized_target:{sharp}
       {normal_text:sharp}
     {normal_text: tuple}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

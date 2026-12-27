@@ -27,7 +27,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:2 simple args. result of a macro with first arg and \\n}
@@ -52,7 +52,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;1><p:8>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:comma in command. result of a macro with aaa }
@@ -77,7 +77,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;2><p:8>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:call on the line. result of a macro with  and \\n}
@@ -96,7 +96,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      {normal_text:verbatim my arg.}
      >SOURCEMARKS
      >macro_expansion<end;3><p:8>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:recursive call. result of a macro with first arg and \\n}
@@ -120,7 +120,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;4><p:8>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:protect stuff. result of a macro with first , arg and \\n}
@@ -150,7 +150,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;5><p:8>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:multi-line arg. result of a macro with arg 1\\n}

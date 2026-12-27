@@ -23,7 +23,7 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   *paragraph C7
    {normal_text:Call macro2\\n}
    {normal_text:With a doubles arg a simple }

@@ -27,14 +27,14 @@ $result_tree_text{'heading_in_quotation'} = '*document_root C1
      *normal_command@emph C1 l3
       *brace_container C1
        {normal_text:heading}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l5
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

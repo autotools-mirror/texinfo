@@ -16,7 +16,7 @@ $result_tree_text{'set_flag_command_equivalent'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:txicodequoteundirected}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:.\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'set_flag_command_equivalent'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:txicodequoteundirected}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter one}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C15 l5 {one}
  |section_heading_number:{1}
  |section_level:{1}
@@ -42,7 +42,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:one}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l7
   |element_node:{chapter-one}
@@ -50,48 +50,48 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:aa}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l7
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:bb}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l8
   |element_node:{chapter-one}
   |index_entry:I{cp,2}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:ab}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l8
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cc}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l9
   |element_node:{chapter-one}
   |index_entry:I{cp,3}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:aa}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l9
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:dd}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l10
   |element_node:{chapter-one}
   |index_entry:I{cp,4}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:bb}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l10
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cc}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l12
   |element_node:{chapter-one}
@@ -99,55 +99,55 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l12
      *line_arg C4
       {spaces_before_argument: }
       {normal_text:jjj}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
       *normal_command@subentry C1 l12
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:lll}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l13
   |element_node:{chapter-one}
   |index_entry:I{cp,6}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l13
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:jjj}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l14
   |element_node:{chapter-one}
   |index_entry:I{cp,7}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:hhh jjj}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l15
   |element_node:{chapter-one}
   |index_entry:I{cp,8}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l15
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:k}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l16
   |element_node:{chapter-one}
   |index_entry:I{cp,9}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l16
      *line_arg C1
       {spaces_before_argument: \\n}
@@ -157,29 +157,29 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
   *index_entry_command@cindex C1 l18
   |element_node:{chapter-one}
   |index_entry:I{cp,11}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l18
      *line_arg C4
       {spaces_before_argument: }
       {normal_text:jjj}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
       *normal_command@subentry C1 l18
        *line_arg C4
         {spaces_before_argument: }
         {normal_text:lll}
-        {spaces_after_argument: }
+        {ignorable_space_after: }
         *normal_command@subentry C1 l18
          *line_arg C3
           {spaces_before_argument: }
           {normal_text:ppp}
-          {spaces_after_argument:\\n}
+          {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {chapter second}
  |node_isindex:{1}
@@ -189,7 +189,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter second}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C11 l21 {second}
  |section_heading_number:{2}
  |section_level:{1}
@@ -198,31 +198,31 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:second}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l22
   |element_node:{chapter-second}
   |index_entry:I{cp,12}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l22
      *line_arg C4
       {spaces_before_argument: }
       {normal_text:jjj}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
       *normal_command@subentry C1 l22
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:lll}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l23
   |element_node:{chapter-second}
   |index_entry:I{cp,13}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
   *index_entry_command@cindex C1 l24
   |element_node:{chapter-second}
   |index_entry:I{cp,14}
@@ -231,12 +231,12 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
     *normal_command@samp C1 l24
      *brace_container C1
       {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l24
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:jjj}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l25
   |element_node:{chapter-second}
   |index_entry:I{cp,15}
@@ -245,14 +245,14 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
     *normal_command@kbd C1 l25
      *brace_container C1
       {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l25
      *line_arg C4
       {spaces_before_argument: }
       *normal_command@sc C1 l25
        *brace_container C1
         {normal_text:jjj}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
       *normal_command@subentry C1 l25
        *line_arg C3
         {spaces_before_argument: }
@@ -261,7 +261,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
           {normal_text:jjj}
          *brace_arg C1
           {normal_text:mymail}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l26
   |element_node:{chapter-second}
   |index_entry:I{cp,16}
@@ -271,25 +271,25 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:aa}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l27
   |element_node:{chapter-second}
   |index_entry:I{cp,17}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l27
      *line_arg C4
       {spaces_before_argument: }
       {normal_text:jjj}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
       *normal_command@subentry C1 l27
       |sortas:{A}
        *line_arg C5
         {spaces_before_argument: }
         {normal_text:lll}
-        {spaces_after_argument: }
+        {ignorable_space_after: }
         *normal_command@sortas C1 l27
          *brace_arg C1
           {normal_text:A}
@@ -300,34 +300,34 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l28
      *line_arg C4
       {spaces_before_argument: }
       {normal_text:k}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
       *normal_command@subentry C1 l28
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:nnn}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l29
   |element_node:{chapter-second}
   |index_entry:I{cp,19}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:hhh}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@subentry C1 l29
      *line_arg C4
       {spaces_before_argument: }
       {normal_text:l}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
       *normal_command@subentry C1 l29
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:third}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l31
   |global_command_number:{1}
@@ -335,7 +335,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

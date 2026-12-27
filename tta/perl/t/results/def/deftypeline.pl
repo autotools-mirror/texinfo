@@ -54,7 +54,7 @@ $result_tree_text{'deftypeline'} = '*document_root C1
         *brace_container C1
          {normal_text:baz}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C2
      *normal_command@dots C1 l3
@@ -65,7 +65,7 @@ $result_tree_text{'deftypeline'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

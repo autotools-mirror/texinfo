@@ -20,7 +20,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:someone}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@image C1 l4
   |input_encoding_name:{utf-8}
    *brace_arg C1
@@ -30,7 +30,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:0pt plus 1filll}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@html C3 l6
   >SOURCEMARKS
   >ignored_conditional_block<1>
@@ -44,7 +44,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifnothtml}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    *arguments_line C1
     *line_arg C1
      {spaces_before_argument:\\n}
@@ -55,13 +55,13 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:html}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@setchapternewpage C1 l12
   |misc_args:A{on}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:on}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@anchor C1 l13
   |target_identifier:{spot}
    *brace_arg C1
@@ -72,7 +72,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ei}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@macro C3 l15
   |formal_args:A{g}
   |macro_name:{aaa}
@@ -84,7 +84,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:HHERE\\n}

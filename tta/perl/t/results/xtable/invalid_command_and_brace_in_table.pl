@@ -16,7 +16,7 @@ $result_tree_text{'invalid_command_and_brace_in_table'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C2
     {spaces_before_paragraph: }
     *paragraph C3
@@ -28,7 +28,7 @@ $result_tree_text{'invalid_command_and_brace_in_table'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

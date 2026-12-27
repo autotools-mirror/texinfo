@@ -22,7 +22,7 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -36,7 +36,7 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
      {spaces_after_cmd_before_arg: }
      >SOURCEMARKS
      >macro_expansion<end;1><p:1>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {spaces_before_paragraph: }
   *paragraph C1
    {normal_text:a\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
@@ -66,7 +66,7 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
      {spaces_after_cmd_before_arg:}
      >SOURCEMARKS
      >macro_expansion<end;2>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {spaces_before_paragraph: }
   *paragraph C1
    {normal_text:A\\n}

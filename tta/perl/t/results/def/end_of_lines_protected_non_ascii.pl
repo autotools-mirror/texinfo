@@ -65,7 +65,7 @@ $result_tree_text{'end_of_lines_protected_non_ascii'} = '*document_root C1
      *def_arg C1
       *bracketed_arg C1 end_of_lines_protected_non_ascii.texi:l5
        {normal_text:one last arg}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:deffn\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'end_of_lines_protected_non_ascii'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

@@ -27,7 +27,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:in example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@caption C1 l3
      *brace_command_context C1
       *paragraph C1
@@ -40,13 +40,13 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:float}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l7
    *arguments_line C1
@@ -64,7 +64,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:in quotation}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@caption C1 l9
      *brace_command_context C1
       *paragraph C1
@@ -75,13 +75,13 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:float}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l11
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@cartouche C3 l13
    *arguments_line C1
@@ -99,7 +99,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:in cartouche}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@caption C1 l15
      *brace_command_context C1
       *paragraph C1
@@ -110,13 +110,13 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:float}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l17
    |text_arg:{cartouche}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:cartouche}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

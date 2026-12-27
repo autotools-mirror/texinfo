@@ -25,7 +25,7 @@ Next: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:unnumbered}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C1}{S:@chapter 1 First chapter}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -46,7 +46,7 @@ Prev: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:First chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U2 unit{C1}{S:@section 1.1 second}
 unit_directions:D[next->[U3]|prev->[U1]]
@@ -66,7 +66,7 @@ Up: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:second}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U3 unit{C1}{S:@chapter 2 Chapter}
 unit_directions:D[next->[U4]|prev->[U2]]
@@ -87,7 +87,7 @@ Prev: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U4 unit{C1}{S:@section 2.1 Section of chapter}
 unit_directions:D[next->[U5]|prev->[U3]]
@@ -107,7 +107,7 @@ Up: [U3]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section of chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U5 unit{C1}{S:@subsection 2.1.1 subsection 1}
 unit_directions:D[next->[U6]|prev->[U4]]
@@ -128,7 +128,7 @@ Up: [U4]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsection 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U6 unit{C1}{S:@subsection 2.1.2 subsection 2}
 unit_directions:D[next->[U7]|prev->[U5]]
@@ -149,7 +149,7 @@ Up: [U4]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsection 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U7 unit{C1}{S:@chapter 3 Chapter 2}
 unit_directions:D[prev->[U6]]
@@ -167,7 +167,7 @@ Prev: [U3]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

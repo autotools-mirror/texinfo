@@ -22,7 +22,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:b \\n}
@@ -42,14 +42,14 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
        >{normal_text:a}
        >>SOURCEMARKS
        >>linemacro_expansion<end;1><p:1>
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:in ifset\\n}
      >*normal_command@end C1 l8
      >|text_arg:{ifset}
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifset}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:b \\n}
@@ -69,7 +69,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
        >{normal_text:a}
        >>SOURCEMARKS
        >>linemacro_expansion<end;2><p:1>
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    {normal_text:in ifclear\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;1><p:11>
@@ -78,7 +78,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifclear}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
 ';
 
 

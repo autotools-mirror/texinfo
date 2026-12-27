@@ -17,13 +17,13 @@ $result_tree_text{'documentscript_documentlanguagevariant'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Latn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l2
    |global_command_number:{1}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:1901}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l4

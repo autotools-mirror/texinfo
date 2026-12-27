@@ -22,7 +22,7 @@ $result_tree_text{'macro_for_ignored_line_command'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -34,7 +34,7 @@ $result_tree_text{'macro_for_ignored_line_command'} = '*document_root C1
     >SOURCEMARKS
     >macro_expansion<end;1>
     {raw:on the line}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

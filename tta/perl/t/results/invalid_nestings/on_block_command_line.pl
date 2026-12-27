@@ -26,7 +26,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
      |global_command_number:{1}
       *brace_container C1
        {normal_text:in titlefont}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *multitable_body C1
     *row C1
     |row_number:{1}
@@ -43,7 +43,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C2 l5
    *arguments_line C1
@@ -70,13 +70,13 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:exdent}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

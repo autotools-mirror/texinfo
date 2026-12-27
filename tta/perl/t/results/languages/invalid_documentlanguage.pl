@@ -19,84 +19,84 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:%bm_AA}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l3
    |global_command_number:{2}
    |text_arg:{cu*_FR}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:cu*_FR}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l4
    |global_command_number:{3}
    |text_arg:{_JP}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:_JP}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l5
    |global_command_number:{4}
    |text_arg:{*_ZM}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:*_ZM}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l6
    |global_command_number:{5}
    |text_arg:{tia_JJ}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:tia_JJ}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l7
    |global_command_number:{6}
    |text_arg:{fr_}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fr_}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l8
    |global_command_number:{7}
    |text_arg:{be_}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:be_}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l9
    |global_command_number:{8}
    |text_arg:{de_*}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:de_*}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l10
    |global_command_number:{9}
    |text_arg:{it_G%}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:it_G%}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l11
    |global_command_number:{10}
    |text_arg:{it_FR^}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:it_FR^}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l12
    |global_command_number:{11}
    |text_arg:{en_US !}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:en_US !}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l13
    |global_command_number:{12}
    |text_arg:{ab gh}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ab gh}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l14
    |global_command_number:{13}
    |text_arg:{es}
@@ -107,63 +107,63 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:in comment}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l15
    |global_command_number:{14}
    |text_arg:{az}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:az}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l16
    |global_command_number:{15}
    |text_arg:{bhé}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:bhé}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l17
    |global_command_number:{16}
    |text_arg:{AB_FR}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:AB_FR}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l18
    |global_command_number:{17}
    |text_arg:{aç_DC}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:aç_DC}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l19
    |global_command_number:{18}
    |text_arg:{fr_ÂC}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fr_ÂC}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l20
    |global_command_number:{19}
    |text_arg:{c修_CH}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:c修_CH}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l21
    |global_command_number:{20}
    |text_arg:{fr_M让}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fr_M让}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l22
    |global_command_number:{21}
    |text_arg:{ab_us}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ab_us}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l23
    |global_command_number:{22}
     *line_arg C1
@@ -176,7 +176,7 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l26 {top}
  |section_level:{0}
  |section_number:{1}
@@ -184,7 +184,7 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l28
    *def_line C1 l28
@@ -213,13 +213,13 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
      *def_arg C1
       *def_line_arg C1
        {normal_text:Selected?}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l29
    |text_arg:{defivar}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

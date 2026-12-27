@@ -18,7 +18,7 @@ $result_tree_text{'double_recursive_self_section_reference_node_no_use_node'} = 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:n1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l2 {@ref{n2}}
  |section_heading_number:{1}
  |section_level:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'double_recursive_self_section_reference_node_no_use_node'} = 
      |node_content:A{0|0}
      |normalized_target:{n2}
       {normal_text:n2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {n2}
  |node_number:{2}
@@ -40,7 +40,7 @@ $result_tree_text{'double_recursive_self_section_reference_node_no_use_node'} = 
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:n2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C1 l5 {@ref{n1}}
  |section_heading_number:{2}
  |section_level:{1}
@@ -53,7 +53,7 @@ $result_tree_text{'double_recursive_self_section_reference_node_no_use_node'} = 
      |node_content:A{0|0}
      |normalized_target:{n1}
       {normal_text:n1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

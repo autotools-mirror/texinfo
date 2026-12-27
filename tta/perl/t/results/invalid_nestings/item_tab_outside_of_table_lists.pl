@@ -15,7 +15,7 @@ $result_tree_text{'item_tab_outside_of_table_lists'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:itemx outside.}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {spaces_before_argument: }
   *paragraph C2
    {normal_text:headitem outside.\\n}

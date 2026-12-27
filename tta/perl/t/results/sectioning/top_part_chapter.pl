@@ -25,7 +25,7 @@ Next: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C2}{S:@chapter 1 chapter}
 unit_directions:D[prev->[U0]]
@@ -41,7 +41,7 @@ FastBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:part}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l5 {chapter}
  |section_heading_number:{1}
@@ -52,7 +52,7 @@ FastBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
 ';
 
 

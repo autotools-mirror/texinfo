@@ -22,7 +22,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C13 index_split.texi:l4 {split indices}
  |section_level:{0}
  |section_number:{1}
@@ -30,14 +30,14 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:split indices}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_split.texi:l5
   |element_node:{Top}
   |index_entry:I{cp,1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:entry a}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 index_split.texi:l7
   |global_command_number:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 index_split.texi:l9
   |global_command_number:{2}
@@ -53,7 +53,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:And one one more index\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 index_split.texi:l15
    *arguments_line C1
@@ -105,7 +105,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C10 index_split.texi:l21 {first}
  |node_isindex:{1}
@@ -115,7 +115,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:Text and then index entries\\n}
@@ -125,28 +125,28 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:entry in node}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *index_entry_command@cindex C1 index_split.texi:l25
    |element_node:{first}
    |index_entry:I{cp,3}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:! entry in node}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *index_entry_command@findex C1 index_split.texi:l26
    |element_node:{first}
    |index_entry:I{fn,1}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fun in node}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *index_entry_command@cindex C1 index_split.texi:l27
    |element_node:{first}
    |index_entry:I{cp,4}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:entry in node}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 index_split.texi:l29
   |global_command_number:{4}
@@ -154,7 +154,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 index_split.texi:l31
   |global_command_number:{5}
@@ -162,7 +162,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l33
   |element_node:{first}
@@ -170,7 +170,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:entry after printindex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C7 index_split.texi:l35 {First chapter}
  |section_heading_number:{1}
@@ -180,28 +180,28 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:First chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@findex C1 index_split.texi:l36
   |element_node:{first}
   |index_entry:I{fn,2}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a function}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_split.texi:l37
   |element_node:{first}
   |index_entry:I{cp,6}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a concept in first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@findex C1 index_split.texi:l38
   |element_node:{first}
   |index_entry:I{fn,3}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:somewhere}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C8 index_split.texi:l40
    *arguments_line C1
@@ -272,7 +272,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l49 {section 1}
  |node_isindex:{1}
@@ -282,7 +282,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C11 index_split.texi:l50 {Section 1}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -291,7 +291,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l52
   |element_node:{section-1}
@@ -299,7 +299,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:something}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 index_split.texi:l54
    *arguments_line C1
@@ -330,7 +330,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:The index once more\\n}
   {empty_line:\\n}
@@ -340,7 +340,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l62
   |element_node:{section-1}
@@ -348,7 +348,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:another}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l64 {subsection 1}
  |node_number:{4}
@@ -357,7 +357,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsection 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsection C4 index_split.texi:l65 {Subsection 1}
  |section_heading_number:{1.1.1}
  |section_level:{3}
@@ -366,7 +366,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Subsection 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In subsection 1\\n}
@@ -379,7 +379,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsection 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsection C10 index_split.texi:l70 {Subsection 2}
  |section_heading_number:{1.1.2}
  |section_level:{3}
@@ -388,7 +388,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Subsection 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:index in subsction 2\\n}
@@ -399,7 +399,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsection 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 index_split.texi:l76
   |global_command_number:{7}
@@ -407,7 +407,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l78
   |element_node:{subsection-2}
@@ -415,7 +415,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:printindex subsection 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l80 {section 2}
  |node_number:{6}
@@ -424,7 +424,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C4 index_split.texi:l81 {Section 2}
  |section_heading_number:{1.2}
  |section_level:{2}
@@ -433,7 +433,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Section 2\\n}
@@ -446,7 +446,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section 3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C6 index_split.texi:l86 {Section 3}
  |section_heading_number:{1.3}
  |section_level:{2}
@@ -455,7 +455,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section 3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l88
   |element_node:{section-3}
@@ -463,7 +463,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section 3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 index_split.texi:l90
   |global_command_number:{8}
@@ -471,7 +471,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C5 index_split.texi:l92 {node in section 3}
  |node_number:{8}
@@ -489,7 +489,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    |node_content:A{0|0}
    |normalized_target:{first}
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l94
   |element_node:{node-in-section-3}
@@ -497,7 +497,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node in section 3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Text for the node in section 3\\n}
   {empty_line:\\n}
@@ -515,7 +515,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    |node_content:A{0|0}
    |normalized_target:{first}
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l99
   |element_node:{node-2-in-section-3}
@@ -523,7 +523,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node 2 in section 3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Text for the node 2 in section 3\\n}
   {empty_line:\\n}
@@ -533,7 +533,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l104
   |element_node:{node-2-in-section-3}
@@ -541,7 +541,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:between printindex node in section 3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 index_split.texi:l106
   |global_command_number:{10}
@@ -549,7 +549,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l108
   |element_node:{node-2-in-section-3}
@@ -557,7 +557,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:after second printindex node in section 3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C4 index_split.texi:l110 {node 3 in section 3}
  |node_number:{10}
@@ -572,7 +572,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    |node_content:A{0|0}
    |normalized_target:{first}
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_split.texi:l112
   |element_node:{node-3-in-section-3}
@@ -580,7 +580,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node 3 in section 3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_split.texi:l114 {second chapter}
  |node_number:{11}
@@ -589,7 +589,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:second chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 index_split.texi:l115 {Second chapter}
  |section_heading_number:{2}
  |section_level:{1}
@@ -598,7 +598,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Second chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Second chapter\\n}

@@ -24,7 +24,7 @@ $result_tree_text{'macro_imbricated_with_beginning_command_name'} = '*document_r
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
 ';
 

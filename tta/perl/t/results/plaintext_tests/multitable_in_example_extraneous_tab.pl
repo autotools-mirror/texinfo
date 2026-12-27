@@ -22,7 +22,7 @@ $result_tree_text{'multitable_in_example_extraneous_tab'} = '*document_root C1
       {spaces_before_argument: }
       *bracketed_arg C1 l2
        {normal_text:a}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *multitable_body C2
      *row C1
      |row_number:{1}
@@ -48,13 +48,13 @@ $result_tree_text{'multitable_in_example_extraneous_tab'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:multitable}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

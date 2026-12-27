@@ -16,7 +16,7 @@ $result_tree_text{'empty_item_itemx'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C3
     {empty_line:\\n}
     *paragraph C1
@@ -29,7 +29,7 @@ $result_tree_text{'empty_item_itemx'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:first item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l6
       *line_arg C1
        {spaces_before_argument:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'empty_item_itemx'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:after an empty itemx, before an empty item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l8
@@ -51,13 +51,13 @@ $result_tree_text{'empty_item_itemx'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:in item before end table}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l10
    |text_arg:{vtable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:vtable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

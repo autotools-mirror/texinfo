@@ -71,7 +71,7 @@ $result_tree_text{'commands'} = '*document_root C1
     {normal_text:index entry ``in text\'\' }
     *normal_command@LaTeX C1 l8
      *brace_container
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@majorheading C1 l10
   |global_command_number:{1}
@@ -82,7 +82,7 @@ $result_tree_text{'commands'} = '*document_root C1
     *normal_command@b C1 l10
      *brace_container C1
       {normal_text:in b}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

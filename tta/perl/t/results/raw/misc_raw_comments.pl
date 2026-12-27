@@ -21,7 +21,7 @@ $result_tree_text{'misc_raw_comments'} = '*document_root C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment space}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *rawpreformatted C1
      {normal_text:in html }
     *normal_command@end C1 l3
@@ -33,25 +33,25 @@ $result_tree_text{'misc_raw_comments'} = '*document_root C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment no space}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@tex C2 l5
     *arguments_line C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:in tex}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@end C1 l6
     |text_arg:{tex}
      *line_arg C4
       {spaces_before_argument: }
       {normal_text:tex}
-      {spaces_after_argument:    }
+      {ignorable_space_after:    }
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment after end tex}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@verbatim C4 l8
    *arguments_line C1
@@ -64,7 +64,7 @@ $result_tree_text{'misc_raw_comments'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:verbatim}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

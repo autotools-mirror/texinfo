@@ -28,7 +28,7 @@ $result_tree_text{'second_level_lone_braces_in_html'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:html}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@html C3 l6
     *arguments_line C1
@@ -48,7 +48,7 @@ $result_tree_text{'second_level_lone_braces_in_html'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:html}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

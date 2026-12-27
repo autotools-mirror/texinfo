@@ -18,7 +18,7 @@ $result_tree_text{'east_asian_in_w'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:utf-8}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C4
    {normal_text:This option overrides an include file name section and aaaaa aaaa\\n}

@@ -23,7 +23,7 @@ $result_tree_text{'too_much_args'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:first arg: one\\n}

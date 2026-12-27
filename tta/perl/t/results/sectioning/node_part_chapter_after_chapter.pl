@@ -26,7 +26,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -34,7 +34,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
@@ -65,7 +65,7 @@ NodeForward: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C2}{S:@chapter 1 chapter node}{n:chapter node}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -88,7 +88,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l11 {chapter node}
  |section_heading_number:{1}
@@ -98,7 +98,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U2 unit{C3}{S:@chapter 2 chapter with part node}{n:part chapter node}
 unit_directions:D[prev->[U1]]
@@ -116,7 +116,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:part chapter node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@part C2 l14 {part}
  |global_command_number:{1}
  |section_level:{0}
@@ -125,7 +125,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:part}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C3 l16 {chapter with part node}
  |section_heading_number:{2}
@@ -135,7 +135,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter with part node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l18
   |global_command_number:{1}

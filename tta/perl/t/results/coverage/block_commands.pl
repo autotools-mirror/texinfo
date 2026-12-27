@@ -24,14 +24,14 @@ $result_tree_text{'block_commands'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:group}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l6
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:warning}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:in quotation\\n}
    *normal_command@end C1 l8
@@ -39,7 +39,7 @@ $result_tree_text{'block_commands'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C7 l10
   |float_number:{1}
@@ -53,7 +53,7 @@ $result_tree_text{'block_commands'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:b float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:In float\\n}
    {empty_line:\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'block_commands'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -33,7 +33,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:aaa}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifclear C2 l7

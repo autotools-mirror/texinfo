@@ -37,7 +37,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C6 l3 {top}
  |section_level:{0}
  |section_number:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C4 l5
@@ -117,7 +117,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l14 {first}
  |node_number:{2}
@@ -132,7 +132,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     {normal_text:(}
     {normal_text:no_existing_no_manual.info}
     {normal_text:)}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chapter}
  |node_number:{3}
@@ -156,7 +156,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     {normal_text:dir}
     {normal_text:)}
     {normal_text:node in dir}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l17 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -165,7 +165,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C4 l19

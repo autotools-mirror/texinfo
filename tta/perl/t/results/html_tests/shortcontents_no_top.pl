@@ -20,7 +20,7 @@ $result_tree_text{'shortcontents_no_top'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l3 {chap2}
  |section_heading_number:{2}
@@ -31,7 +31,7 @@ $result_tree_text{'shortcontents_no_top'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C3 l5 {sec}
  |section_heading_number:{2.1}
@@ -42,7 +42,7 @@ $result_tree_text{'shortcontents_no_top'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@shortcontents C1 l7
   |global_command_number:{1}

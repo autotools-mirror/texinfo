@@ -18,7 +18,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:Hcomment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *elided_rawpreformatted C1
      {raw:In HTML\\n}
     *normal_command@end C1 l3
@@ -30,7 +30,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:Hafter end}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@tex C3 l5
     *arguments_line C1
@@ -39,7 +39,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:Tcomment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *rawpreformatted C1
      {normal_text:In TeX\\n}
     *normal_command@end C1 l7
@@ -51,7 +51,7 @@ $result_tree_text{'comments_on_raw_block_line'} = '*document_root C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:Tafter end}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
 ';
 
 

@@ -22,7 +22,7 @@ $result_tree_text{'blockitem_no_item'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
@@ -52,7 +52,7 @@ $result_tree_text{'blockitem_no_item'} = '*document_root C1
      {normal_text:itemize}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:7>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

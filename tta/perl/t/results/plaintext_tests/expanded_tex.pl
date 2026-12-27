@@ -26,7 +26,7 @@ $result_tree_text{'expanded_tex'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:tex}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {normal_text:bbbbbbbbb1 bbbbbbbbbbb2 bbbbbbbbbb3 bbbbbbbbbbbbbb4.\\n}
 ';
 

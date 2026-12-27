@@ -16,7 +16,7 @@ $result_tree_text{'email_table_command_as_argument'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@email l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
@@ -25,7 +25,7 @@ $result_tree_text{'email_table_command_as_argument'} = '*document_root C1
        {normal_text:www-discuss}
        *normal_command@@
        {normal_text:gnu.org}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:discussion\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'email_table_command_as_argument'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

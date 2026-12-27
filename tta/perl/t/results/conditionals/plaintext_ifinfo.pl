@@ -28,7 +28,7 @@ $result_tree_text{'plaintext_ifinfo'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifinfo}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
 ';
 
 

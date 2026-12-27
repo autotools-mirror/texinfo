@@ -16,7 +16,7 @@ $result_tree_text{'asis_as_itemize_argument'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
     {spaces_before_argument: }
@@ -27,7 +27,7 @@ $result_tree_text{'asis_as_itemize_argument'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@linemacro C3 l3
   |formal_args:A{a|b|rest}
@@ -31,7 +31,7 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:linemacro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@linemacro C4 l7
   |formal_args:A{one|two|three}
@@ -45,7 +45,7 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:linemacro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defblock C4 l12
    *arguments_line C1
@@ -122,7 +122,7 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
      {delimiter:)}
      >SOURCEMARKS
      >linemacro_expansion<end;2><p:1>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *index_entry_command@cindex C1 l13:@outside
     |element_node:{Top}
@@ -132,13 +132,13 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
       {normal_text:a function}
       >SOURCEMARKS
       >linemacro_expansion<end;1><p:10>
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l14
    |text_arg:{defblock}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

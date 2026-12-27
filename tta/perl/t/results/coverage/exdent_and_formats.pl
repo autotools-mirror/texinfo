@@ -29,7 +29,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Other line}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *preformatted C1
     {normal_text:not exdented\\n}
    *normal_command@end C1 l6
@@ -37,7 +37,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *normal_command@example C6 l9
@@ -48,14 +48,14 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:exdented  and dash --- in example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *preformatted C1
     {normal_text:Not exdented\\n}
    *normal_command@exdent C1 l12
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:exdented}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *preformatted C1
     {normal_text:Not exdented\\n}
    *normal_command@end C1 l14
@@ -63,7 +63,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Para1.\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Para2.\\n}
@@ -103,7 +103,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C5 l34
    *arguments_line C1
@@ -119,7 +119,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C4 l40
    *arguments_line C1
@@ -137,19 +137,19 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:exdented nested other line}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@end C1 l45
     |text_arg:{example}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l46
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l48
    *arguments_line C1
@@ -159,13 +159,13 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:exdented quotation line   and dash --- in quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l50
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l52
    *arguments_line C1
@@ -177,13 +177,13 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument:  }
      {normal_text:exdented quotation line}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l55
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l57
    *arguments_line C1
@@ -193,7 +193,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument:  }
      {normal_text:exdented quotation line}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:Followed by not exdented \\n}
    *normal_command@end C1 l60
@@ -201,7 +201,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l62
    *arguments_line C1
@@ -211,18 +211,18 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:exdented quotation line oidfjslsd aez a aze azaz aeae za eaz az}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@exdent C1 l64
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:azeaz az az az az}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l65
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l67
    *arguments_line C1
@@ -232,18 +232,18 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:exdented quotation line oidfjslsd aez a aze azaz aeae za eaz az azeaz end line}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@exdent C1 l69
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:az az az az}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l70
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l72
    *arguments_line C1
@@ -255,13 +255,13 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ezkfjklezf}
-     {spaces_after_argument: \\n}
+     {ignorable_space_after: \\n}
    *normal_command@end C1 l75
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l77
    *arguments_line C1
@@ -271,18 +271,18 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:very loooooooooooooooooooooooooooooooooong exdented quotation line oidfjslsd aez a aze azaz aeae za eaz az azeaz end line}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@exdent C1 l79
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:az az az az}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l80
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

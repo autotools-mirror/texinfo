@@ -25,7 +25,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C7 l5 {Top}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Top node.\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {Unn}
@@ -67,7 +67,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Unn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumbered C4 l15 {Unn}
  |section_level:{1}
  |section_number:{2}
@@ -75,7 +75,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Unn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l17
    *arguments_line C1
@@ -96,7 +96,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l21 {Sec}
  |node_number:{3}
@@ -105,7 +105,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Sec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C4 l22 {Sec}
  |section_level:{2}
  |section_number:{3}
@@ -113,7 +113,7 @@ $result_tree_text{'section_below_unnumbered'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Sec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Should be unnumbered.\\n}

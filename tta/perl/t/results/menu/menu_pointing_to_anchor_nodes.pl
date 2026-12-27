@@ -18,7 +18,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C11 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {chap}
  |node_number:{2}
@@ -93,7 +93,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l16 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -102,7 +102,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

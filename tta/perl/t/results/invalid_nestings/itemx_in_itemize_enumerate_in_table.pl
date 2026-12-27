@@ -16,14 +16,14 @@ $result_tree_text{'itemx_in_itemize_enumerate_in_table'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@strong l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C6
      {empty_line:\\n}
      *paragraph C1
@@ -37,13 +37,13 @@ $result_tree_text{'itemx_in_itemize_enumerate_in_table'} = '*document_root C1
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:in nested itemize itemx}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
       *normal_command@end C1 l7
       |text_arg:{itemize}
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:itemize}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      {empty_line:\\n}
      *normal_command@enumerate C3 l9
       *arguments_line C1
@@ -54,20 +54,20 @@ $result_tree_text{'itemx_in_itemize_enumerate_in_table'} = '*document_root C1
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:in nested enumerate itemx}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
       *normal_command@end C1 l11
       |text_arg:{enumerate}
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:enumerate}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      {empty_line:\\n}
    *normal_command@end C1 l13
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

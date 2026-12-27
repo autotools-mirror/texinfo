@@ -30,7 +30,7 @@ $result_tree_text{'center'} = '*document_root C1
      *brace_command_context C1
       *paragraph C1
        {normal_text:footnote}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
    *line_arg C3
@@ -41,7 +41,7 @@ $result_tree_text{'center'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cindex}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l5
    *line_arg C2
@@ -61,7 +61,7 @@ $result_tree_text{'center'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:second center}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l11
    *line_arg C2
@@ -82,7 +82,7 @@ $result_tree_text{'center'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:center in code in center}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
@@ -93,14 +93,14 @@ $result_tree_text{'center'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:in center in code}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l21
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l21
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     *normal_command@center C1 l22
      *line_arg C5
@@ -108,27 +108,27 @@ $result_tree_text{'center'} = '*document_root C1
       {normal_text:centered line with item }
       {spaces_before_argument: }
       {normal_text:first item on center line}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l23
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l25
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l25
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l26
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *normal_command@center C1 l27
       *line_arg C5
@@ -136,13 +136,13 @@ $result_tree_text{'center'} = '*document_root C1
        {normal_text:centered line with item }
        {spaces_before_argument: }
        {normal_text:second item on center line}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l28
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Empty double center:\\n}
@@ -163,7 +163,7 @@ $result_tree_text{'center'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:end of samp}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l35
    *line_arg C4
@@ -175,7 +175,7 @@ $result_tree_text{'center'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:after second center}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:End of samp\\n}
@@ -190,7 +190,7 @@ $result_tree_text{'center'} = '*document_root C1
      {normal_text:  }
      *bracketed_arg C1 l39
       {normal_text:BBB}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *multitable_body C1
     *row C2
     |row_number:{1}
@@ -211,19 +211,19 @@ $result_tree_text{'center'} = '*document_root C1
         {normal_text:ctruc }
         {spaces_before_argument: }
         {normal_text:cbidule}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *normal_command@center C1 l42
        *line_arg C4
         {spaces_before_argument: }
         {spaces_before_argument: }
         {normal_text:cstruc}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
    *normal_command@end C1 l43
    |text_arg:{multitable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l45
    *line_arg C3
@@ -234,7 +234,7 @@ $result_tree_text{'center'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        *normal_command@asis l45
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
   {spaces_before_argument: }
   *paragraph C2
    {normal_text:item in center\\n}

@@ -24,7 +24,7 @@ $result_tree_text{'cpp_directives_after_macros'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 cpp_directives_after_macros.texi:l6
    |formal_args:A{}
@@ -37,7 +37,7 @@ $result_tree_text{'cpp_directives_after_macros'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >line_directive<1><p:1>{  #line 98 "a_test_after_spaces"\\n}

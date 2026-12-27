@@ -15,7 +15,7 @@ $result_tree_text{'empty_value_in_line'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:myspace}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:1 \\n}

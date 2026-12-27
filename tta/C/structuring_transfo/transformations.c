@@ -181,8 +181,8 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
                  = new_text_element (ET_spaces_before_argument);
               ELEMENT *line_arg = new_element (ET_line_arg);
               ELEMENT *arguments_line = new_element (ET_arguments_line);
-              ELEMENT *spaces_after_argument
-                = new_text_element (ET_spaces_after_argument);
+              ELEMENT *ignorable_space_after
+                = new_text_element (ET_ignorable_space_after);
               ELEMENT *empty_line = new_text_element (ET_empty_line);
 
               current_section_level++;
@@ -190,7 +190,7 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
           level_to_structuring_command[CM_unnumbered][current_section_level]);
 
               text_append (spaces_before_argument->e.text, " ");
-              text_append (spaces_after_argument->e.text, "\n");
+              text_append (ignorable_space_after->e.text, "\n");
 
               add_to_element_contents (new_section, arguments_line);
 
@@ -213,7 +213,7 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
                   line_content = asis_command;
                 }
               add_to_element_contents (line_arg, line_content);
-              add_to_contents_as_array (line_arg, spaces_after_argument);
+              add_to_contents_as_array (line_arg, ignorable_space_after);
 
               text_append (empty_line->e.text, "\n");
               add_to_contents_as_array (new_section, empty_line);

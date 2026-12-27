@@ -17,7 +17,7 @@ $result_tree_text{'simple_documentlanguage'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fr}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'simple_documentlanguage'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C3 l4 {chap}
  |node_number:{2}
  |target_identifier:{chap}
@@ -34,7 +34,7 @@ $result_tree_text{'simple_documentlanguage'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l6
    *def_line C1 l6
@@ -63,13 +63,13 @@ $result_tree_text{'simple_documentlanguage'} = '*document_root C3
      *def_arg C1
       *def_line_arg C1
        {normal_text:CCC}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l7
    |text_arg:{defivar}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

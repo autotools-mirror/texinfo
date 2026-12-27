@@ -18,7 +18,7 @@ $result_tree_text{'value_in_invalid_documentencoding'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:bad}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l2
    |global_command_number:{1}
    |text_arg:{bad}
@@ -32,7 +32,7 @@ $result_tree_text{'value_in_invalid_documentencoding'} = '*document_root C1
      {normal_text:bad}
      >SOURCEMARKS
      >value_expansion<end;1><p:3>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

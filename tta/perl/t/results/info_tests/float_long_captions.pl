@@ -18,7 +18,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C4 l3
   |float_number:{1}
@@ -32,7 +32,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:text1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@caption C1 l4
     *brace_command_context C1
      *paragraph C1
@@ -43,7 +43,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C4 l7
   |float_number:{2}
@@ -57,7 +57,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:text2}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@caption C1 l8
     *brace_command_context C1
      *paragraph C1
@@ -68,7 +68,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l11
   |float_type:{Text}
@@ -76,7 +76,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Text}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

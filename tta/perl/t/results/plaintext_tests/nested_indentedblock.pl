@@ -28,13 +28,13 @@ $result_tree_text{'nested_indentedblock'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:indentedblock}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@indentedblock C5 l8
    *arguments_line C1
@@ -54,13 +54,13 @@ $result_tree_text{'nested_indentedblock'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l13
    |text_arg:{indentedblock}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:indentedblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

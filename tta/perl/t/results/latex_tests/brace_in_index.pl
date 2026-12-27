@@ -32,14 +32,14 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l9
   |index_entry:I{cp,1}
    *line_arg C3
     {spaces_before_argument: }
     *normal_command@{
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l11
   |index_entry:I{cp,2}
@@ -48,7 +48,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
     *normal_command@math C1 l11
      *brace_arg C1
       *normal_command@{
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l13
   |index_entry:I{cp,3}
@@ -57,7 +57,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
     *normal_command@samp C1 l13
      *brace_container C1
       *normal_command@{
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defun C3 l15
    *def_line C1 l15
@@ -82,7 +82,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
       *def_line_arg C1
        {normal_text:BBB}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:CCC\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defun}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

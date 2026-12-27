@@ -24,7 +24,7 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:label1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:Label no caption.\\n}
    *normal_command@end C1 l4
@@ -32,7 +32,7 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C5 l6
   |float_number:{2}
@@ -45,7 +45,7 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:label2}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:Label and caption.\\n}
    *normal_command@caption C1 l8
@@ -58,7 +58,7 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l11
   |float_type:{}
@@ -73,7 +73,7 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C5 l15
   |float_type:{}
@@ -93,7 +93,7 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l20
   |float_type:{}

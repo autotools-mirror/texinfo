@@ -18,7 +18,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {sec define}
  |node_number:{3}
@@ -53,7 +53,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec define}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C4 l8 {define}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -62,7 +62,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:define}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@acronym C2 l10
@@ -83,7 +83,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
     *normal_command@acronym C1 l12
      *brace_arg C1
       {normal_text:GHJ}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C3 l13 {here is @acronym{GHJ}}
  |section_heading_number:{1.2}
  |section_level:{2}
@@ -95,7 +95,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
     *normal_command@acronym C1 l13
      *brace_arg C1
       {normal_text:GHJ}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:In text }

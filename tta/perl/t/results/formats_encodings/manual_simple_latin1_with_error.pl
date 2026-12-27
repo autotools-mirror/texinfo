@@ -21,7 +21,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:iso-8859-1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 manual_simple_latin1_with_error.texi:l5 {Top}
  |node_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 manual_simple_latin1_with_error.texi:l6 {Testé}
  |section_level:{0}
  |section_number:{1}
@@ -38,7 +38,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Testé}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 manual_simple_latin1_with_error.texi:l8 {ésseulé}
  |node_number:{2}
@@ -47,7 +47,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ésseulé}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 manual_simple_latin1_with_error.texi:l10 {Chapitré}
  |node_number:{3}
@@ -56,7 +56,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapitré}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 manual_simple_latin1_with_error.texi:l11 {Chapitré}
  |section_heading_number:{1}
  |section_level:{1}
@@ -65,7 +65,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapitré}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@value C1
    *brace_container C1

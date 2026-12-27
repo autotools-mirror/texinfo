@@ -18,7 +18,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l3 {chap}
  |node_number:{2}
@@ -27,13 +27,13 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:txidefnamenospace}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defun C4 l7
    *def_line C1 l7
@@ -63,7 +63,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
       *def_line_arg C1
        {normal_text:arg2}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@defunx C1 l8
    |def_command:{defun}
    |element_node:{chap}
@@ -86,7 +86,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
       *def_line_arg C1
        {normal_text:aarg}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:explain\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defun}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

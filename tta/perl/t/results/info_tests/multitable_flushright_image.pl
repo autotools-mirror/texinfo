@@ -21,7 +21,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:bbbbbbbbbbbbbbbbbbbbbbb}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *multitable_body C2
     *row C2
     |row_number:{1}
@@ -40,7 +40,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
          |input_encoding_name:{utf-8}
           *brace_arg C1
            {normal_text:figure}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
        {empty_line:\\n}
        *paragraph C6
         {normal_text:AAA\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:flushright}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
       {empty_line:\\n}
      *normal_command@tab C8 l13
      |cell_number:{2}
@@ -103,7 +103,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         |input_encoding_name:{utf-8}
          *brace_arg C1
           {normal_text:figure}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       {empty_line:\\n}
       *paragraph C6
        {normal_text:AAA\\n}
@@ -189,7 +189,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:flushright}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
      *normal_command@tab C2 l30
      |cell_number:{2}
       {spaces_before_argument:\\n}
@@ -228,13 +228,13 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:flushleft}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
    *normal_command@end C1 l38
    |text_arg:{multitable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

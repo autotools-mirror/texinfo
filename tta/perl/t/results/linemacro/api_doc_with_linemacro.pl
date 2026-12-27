@@ -22,7 +22,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@linemacro C3 l4
    |formal_args:A{param|type}
    |macro_name:{returns}
@@ -34,7 +34,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@linemacro C3 l7
    |formal_args:A{exception}
    |macro_name:{raises}
@@ -46,18 +46,18 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:txidefnamenospace}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@clear C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:txicodevaristt}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@defblock C4 l14
    *arguments_line C1
@@ -112,7 +112,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
         *brace_container C1
          {normal_text:None}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C4
     *paragraph C1
      {normal_text:Compute the one-dimensional discrete Fourier Transform.\\n}
@@ -153,7 +153,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          >linemacro_expansion<end;1>
           *brace_container C1
            {normal_text: : array_like}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *def_item C2
       *paragraph C1
        {normal_text:Input array, can be complex.\\n}
@@ -190,7 +190,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          >linemacro_expansion<end;2>
           *brace_container C1
            {normal_text: : int, optional}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *def_item C2
       *paragraph C4
        {normal_text:Length of the transformed axis of the output.\\n}
@@ -232,7 +232,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          >linemacro_expansion<end;3>
           *brace_container C1
            {normal_text: : int, optional}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *def_item C2
       *paragraph C1
        {normal_text:Axis over which to compute the FFT.\\n}
@@ -269,7 +269,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          >linemacro_expansion<end;4>
           *brace_container C1
            {normal_text: : complex ndarray}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *def_item C2
       *paragraph C1
        {normal_text:The truncated or zero-padded input.\\n}
@@ -295,7 +295,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          {normal_text:IndexError}
          >SOURCEMARKS
          >linemacro_expansion<end;5><p:10>
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *def_item C2
       *paragraph C5
        {normal_text:If }
@@ -313,14 +313,14 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:defblock}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     {empty_line:\\n}
    *normal_command@end C1 l37
    |text_arg:{defblock}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

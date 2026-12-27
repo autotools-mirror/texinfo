@@ -18,7 +18,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {The doc}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:The doc}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:This is the documentation.\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Introduction}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@unnumbered C6 l6 {Introduction}
  |section_level:{1}
  |section_number:{2}
@@ -47,7 +47,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Introduction}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:A collection of tools\\n}
   {empty_line:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {Location}
@@ -91,7 +91,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l15 {Where to get}
  |section_heading_number:{1}
  |section_level:{1}
@@ -100,7 +100,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Where to get}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Here.\\n}

@@ -18,7 +18,7 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C9 l2 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -27,14 +27,14 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l4
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l4
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C6
      *index_entry_command@cindex C1 l9
@@ -43,37 +43,37 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:After1}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 l10
      |element_node:{chap}
      |index_entry:I{cp,3}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:After2}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 l5
      |element_node:{chap}
      |index_entry:I{cp,1}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:Before1}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@item C1 l6
      |associated_index_entry:I{cp,2}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:one}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l7
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:onex}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l8
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:oney}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:AAA\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:two}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:BBB\\n}
@@ -92,14 +92,14 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l16
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l16
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C5
      *index_entry_command@cindex C1 l20
@@ -108,30 +108,30 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:after1}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 l21
      |element_node:{chap}
      |index_entry:I{cp,5}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:after2}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@item C1 l17
      |associated_index_entry:I{cp,4}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:three}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l18
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:threex}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l19
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:zzzz}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:CCCC\\n}
@@ -141,7 +141,7 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:zzzz2}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:DDDDD\\n}
@@ -150,14 +150,14 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l27
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l27
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C4
      *index_entry_command@cindex C1 l28
@@ -166,25 +166,25 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:before1}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 l29
      |element_node:{chap}
      |index_entry:I{cp,7}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:before2}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@item C1 l30
      |associated_index_entry:I{cp,6}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:four}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l31
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:fourx}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:EEEE\\n}
@@ -194,7 +194,7 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:foour}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:FFFFf\\n}
@@ -203,21 +203,21 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l37
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l37
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l38
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:five}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:GGGG\\n}
@@ -229,25 +229,25 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:after6}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 l43
      |element_node:{chap}
      |index_entry:I{cp,9}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:after7}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@item C1 l40
      |associated_index_entry:I{cp,8}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:six}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l41
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:sixx}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:HHHHHH\\n}
@@ -256,7 +256,7 @@ $result_tree_text{'item_index_transformation'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

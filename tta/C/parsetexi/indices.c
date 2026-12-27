@@ -308,8 +308,8 @@ set_non_ignored_space_in_index_before_command (ELEMENT *content)
       if (e->type == ET_internal_spaces_before_brace_in_index)
         {
           pending_spaces_element = e;
-     /* set to "spaces_after_argument" in case there are only spaces after */
-          e->type = ET_spaces_after_argument;
+     /* set to "ignorable_space_after" in case there are only spaces after */
+          e->type = ET_ignorable_space_after;
         }
       else if (pending_spaces_element)
         {

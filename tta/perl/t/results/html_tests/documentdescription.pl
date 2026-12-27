@@ -54,7 +54,7 @@ $result_tree_text{'documentdescription'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:documentdescription}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@top C1 l5 {top}
  |section_level:{0}
@@ -64,7 +64,7 @@ $result_tree_text{'documentdescription'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -1263,7 +1263,7 @@ simple_arg_text (const ELEMENT *element, int *surplus_arg)
           if (type_data[content->type].flags & TF_text)
             {
               if (content->type == ET_spaces_before_argument
-                  || content->type == ET_spaces_after_argument
+                  || content->type == ET_ignorable_space_after
                   || content->type == ET_ignorable_delimiter)
                 continue;
               else if (result == 0)
@@ -2613,7 +2613,7 @@ non_leading_trailing_indices (const ELEMENT *tree, ARG_INDICES *out_indices)
   while (end_idx > 0)
     {
       const ELEMENT *content = tree->e.c->contents.list[end_idx];
-      if (content->type == ET_spaces_after_argument
+      if (content->type == ET_ignorable_space_after
           || content->type == ET_spaces_before_argument)
         end_idx--;
       else if (!(type_data[content->type].flags & TF_text)

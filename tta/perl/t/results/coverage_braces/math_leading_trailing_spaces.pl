@@ -16,7 +16,7 @@ $result_tree_text{'math_leading_trailing_spaces'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:a = b}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
 ';
 
 

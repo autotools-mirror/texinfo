@@ -16,7 +16,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:BI}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@linemacro C4 l2
    |formal_args:A{symbol|rest}
    |macro_name:{defbuiltin}
@@ -29,7 +29,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@defblock C8 l7
    *arguments_line C1
@@ -52,7 +52,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:foo}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@defline C1 l8:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
@@ -65,7 +65,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        {normal_text:foo}
-     {spaces_after_argument: \\n}
+     {ignorable_space_after: \\n}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:1>
    *def_item C2
@@ -81,7 +81,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:foo}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@defline C1 l10:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
@@ -94,7 +94,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        {normal_text:foo}
-     {spaces_after_argument: \\n}
+     {ignorable_space_after: \\n}
      >SOURCEMARKS
      >linemacro_expansion<end;2><p:1>
    *def_item C2
@@ -115,7 +115,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:foo}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@defline C1 l12:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
@@ -133,13 +133,13 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
       *bracketed_arg l12:@defbuiltin
       >SOURCEMARKS
       >linemacro_expansion<end;3>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l13
    |text_arg:{defblock}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

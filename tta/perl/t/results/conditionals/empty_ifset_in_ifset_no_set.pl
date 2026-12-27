@@ -18,7 +18,7 @@ $result_tree_text{'empty_ifset_in_ifset_no_set'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:notset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:@verbatim\\n}
     >{raw:@ifset\\n}
     >{raw:@end verbatim\\n}

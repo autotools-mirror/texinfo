@@ -18,7 +18,7 @@ $result_tree_text{'value_in_macro_body'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:\\arg\\}
-     {spaces_after_argument: \\n}
+     {ignorable_space_after: \\n}
    {empty_line:\\n}
    *normal_command@macro C3 l3
    |formal_args:A{arg}
@@ -31,7 +31,7 @@ $result_tree_text{'value_in_macro_body'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:result: }

@@ -21,7 +21,7 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:b}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C2
     {spaces_before_argument: }
     *paragraph C1
@@ -31,7 +31,7 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@multitable C4 l5
   |max_columns:{2}
@@ -43,7 +43,7 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l5
       {normal_text:d}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C2
     {spaces_before_argument: }
     *paragraph C1
@@ -61,7 +61,7 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

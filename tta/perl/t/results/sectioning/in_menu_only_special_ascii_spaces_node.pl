@@ -18,7 +18,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 in_menu_only_special_ascii_spaces_node.texi:l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 in_menu_only_special_ascii_spaces_node.texi:l4
    *arguments_line C1
@@ -51,7 +51,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_ascii_spaces_node.texi:l9
   *arguments_line C1
@@ -66,7 +66,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:CARRIAGE RETURN|'."\r".'|}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_ascii_spaces_node.texi:l12
   *arguments_line C1
@@ -81,7 +81,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:CHARACTER TABULATION|\\t| FORM FEED|\\f|}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

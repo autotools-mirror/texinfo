@@ -16,14 +16,14 @@ $result_tree_text{'section_in_nested_block_commands'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@strong l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C3
      *paragraph C1
       {normal_text:table line\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'section_in_nested_block_commands'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

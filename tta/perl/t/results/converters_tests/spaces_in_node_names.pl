@@ -18,7 +18,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l3
    *arguments_line C1
@@ -67,7 +67,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l9 {chap@ @ }
  |node_number:{2}
@@ -78,7 +78,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     {normal_text:chap}
     *normal_command@ 
     *normal_command@ 
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l11 {b@verb{:  :}}
  |node_number:{3}
@@ -92,7 +92,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
       {ignorable_delimiter::}
       {raw:  }
       {ignorable_delimiter::}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C7 l13 {c@w{  }}
  |node_number:{4}
@@ -104,7 +104,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     *normal_command@w C1 l13
      *brace_container C1
       {normal_text:  }
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l15

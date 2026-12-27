@@ -16,13 +16,13 @@ $result_tree_text{'empty_table'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

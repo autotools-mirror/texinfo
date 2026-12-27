@@ -18,7 +18,7 @@ $result_tree_text{'indent_with_text_after_without_space'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:a}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@indent l3
   *paragraph C1

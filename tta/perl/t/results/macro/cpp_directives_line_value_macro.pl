@@ -24,7 +24,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:#line 30 "toto"\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:# 130\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:macro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:# 900 "titi" 3900\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:#}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:#line 71 "example.c"\\n}

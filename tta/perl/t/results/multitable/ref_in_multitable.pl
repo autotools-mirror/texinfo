@@ -34,7 +34,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:.35 .65}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *multitable_body C3
     *row C2
     |row_number:{1}
@@ -100,7 +100,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l16

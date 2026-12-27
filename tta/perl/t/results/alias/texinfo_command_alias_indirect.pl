@@ -22,21 +22,21 @@ $result_tree_text{'texinfo_command_alias_indirect'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l5
    |misc_args:A{strong|mystrong}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:strong = mystrong}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l7
    |misc_args:A{new|strong}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:new = strong}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:!!aa!!\\n}

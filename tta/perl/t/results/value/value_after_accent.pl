@@ -18,7 +18,7 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:a}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C3
    *normal_command@ringaccent C2 l2
    >SOURCEMARKS

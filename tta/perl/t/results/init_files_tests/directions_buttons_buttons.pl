@@ -23,7 +23,7 @@ $result_tree_text{'directions_buttons_buttons'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l4 {top}
  |section_level:{0}
  |section_number:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'directions_buttons_buttons'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chapter}
  |node_isindex:{1}
@@ -41,7 +41,7 @@ $result_tree_text{'directions_buttons_buttons'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l7 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -50,7 +50,7 @@ $result_tree_text{'directions_buttons_buttons'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l9
   |global_command_number:{1}
@@ -58,7 +58,7 @@ $result_tree_text{'directions_buttons_buttons'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {@code{append}ix}
  |node_number:{3}
@@ -70,7 +70,7 @@ $result_tree_text{'directions_buttons_buttons'} = '*document_root C7
      *brace_container C1
       {normal_text:append}
     {normal_text:ix}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@appendix C3 l12 {App}
  |section_heading_number:{A}
  |section_level:{1}
@@ -79,7 +79,7 @@ $result_tree_text{'directions_buttons_buttons'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:App}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l14
   |element_node:{appendix}
@@ -87,7 +87,7 @@ $result_tree_text{'directions_buttons_buttons'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Here}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -16,25 +16,25 @@ $result_tree_text{'comment_and_itemx_before_item'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l1
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C2
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:in itemx}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l4
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -23,7 +23,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -35,7 +35,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:going }
      >>SOURCEMARKS
      >>macro_expansion<end;1><p:6>
@@ -45,7 +45,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifset}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
 ';
 
 

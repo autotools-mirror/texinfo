@@ -918,7 +918,7 @@ sub _reference_to_arg($$$) {
                                           'parent' => $current->{'parent'}});
           foreach my $content (@{$arg->{'contents'}}) {
             if ($content->{'type'} ne 'spaces_before_argument'
-                and $content->{'type'} ne 'spaces_after_argument') {
+                and $content->{'type'} ne 'ignorable_space_after') {
               $content->{'parent'} = $new if (exists($content->{'parent'}));
               push @{$new->{'contents'}}, $content;
             }

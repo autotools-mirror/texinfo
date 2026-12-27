@@ -24,7 +24,7 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifinfo}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    >ignored_conditional_block<2>
     >*normal_command@iftex C3 l4
      >*arguments_line C1
@@ -36,13 +36,13 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:iftex}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:b}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >ignored_conditional_block<3><p:1>
@@ -51,28 +51,28 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:b}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:in ifclear\\n}
      >*normal_command@end C1 l12
      >|text_arg:{ifclear}
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifclear}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    >ignored_conditional_block<4><p:1>
     >*normal_command@ifset C3 l13
      >*arguments_line C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:in ifset\\n}
      >*normal_command@end C1 l15
      >|text_arg:{ifset}
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifset}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
 ';
 
 

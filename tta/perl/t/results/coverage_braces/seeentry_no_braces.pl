@@ -18,7 +18,7 @@ $result_tree_text{'seeentry_no_braces'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'seeentry_no_braces'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_isindex:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'seeentry_no_braces'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'seeentry_no_braces'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l7
   |global_command_number:{1}
@@ -53,7 +53,7 @@ $result_tree_text{'seeentry_no_braces'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l9
   |element_node:{chap}
@@ -61,7 +61,7 @@ $result_tree_text{'seeentry_no_braces'} = '*document_root C5
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:aa}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
     *normal_command@seeentry l9
 ';
 

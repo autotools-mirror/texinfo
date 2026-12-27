@@ -24,13 +24,13 @@ $result_tree_text{'multitable_bracketed_prototype_empty_spaces_not_closed_commen
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

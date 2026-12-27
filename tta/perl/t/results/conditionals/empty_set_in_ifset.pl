@@ -15,7 +15,7 @@ $result_tree_text{'empty_set_in_ifset'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:a}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
@@ -24,7 +24,7 @@ $result_tree_text{'empty_set_in_ifset'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:a is set to:||.\\n}
    >SOURCEMARKS

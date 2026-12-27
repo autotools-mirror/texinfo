@@ -28,7 +28,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:public domain}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      {empty_line:\\n}
      *paragraph C2
       {normal_text:Public domain is not really a licence, as it means than\\n}
@@ -57,14 +57,14 @@ $result_tree_text{'float_copying'} = '*document_root C5
            *line_arg C3
             {spaces_before_argument: }
             {normal_text:indexed caption copying footnote}
-            {spaces_after_argument:\\n}
+            {ignorable_space_after:\\n}
           *index_entry_command@findex C1 l13
           |element_region:{copying}
           |index_entry:I{fn,1}
            *line_arg C3
             {spaces_before_argument: }
             {normal_text:public domain function}
-            {spaces_after_argument:\\n}
+            {ignorable_space_after:\\n}
           {empty_line:\\n}
           *paragraph C3
            {normal_text:see }
@@ -89,27 +89,27 @@ $result_tree_text{'float_copying'} = '*document_root C5
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:indexed caption}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
        *index_entry_command@findex C1 l21
        |element_region:{copying}
        |index_entry:I{fn,2}
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:indexed caption function}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
      {spaces_before_argument:\\n}
      *normal_command@end C1 l23
      |text_arg:{float}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:float}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *normal_command@end C1 l24
     |text_arg:{copying}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l26 {Top}
  |node_number:{1}
@@ -118,7 +118,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C6 l27 {Top}
  |section_level:{0}
  |section_number:{1}
@@ -126,7 +126,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l29
   |global_command_number:{1}
@@ -152,7 +152,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l35 {Copying and floats}
  |node_isindex:{1}
@@ -162,7 +162,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Copying and floats}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@appendix C9 l36 {Copying and floats}
  |section_heading_number:{A}
  |section_level:{1}
@@ -171,7 +171,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Copying and floats}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l38
   |global_command_number:{2}
@@ -188,7 +188,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Copyright notice}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l43
   |global_command_number:{1}
@@ -196,14 +196,14 @@ $result_tree_text{'float_copying'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@printindex C1 l44
   |global_command_number:{2}
   |misc_args:A{fn}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

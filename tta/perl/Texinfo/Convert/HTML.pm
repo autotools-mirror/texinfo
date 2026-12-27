@@ -5717,7 +5717,7 @@ sub default_type_open($$) {
 # Ignored commands
 foreach my $type (
             'spaces_before_paragraph',
-            'spaces_after_argument',
+            'ignorable_space_after',
             # not needed since it is already ignored
             #'spaces_after_cmd_before_arg',
             'spaces_before_argument',

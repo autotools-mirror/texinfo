@@ -28,7 +28,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l6
    *arguments_line C1
@@ -47,14 +47,14 @@ $result_tree_text{'formats_titles'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l11
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l11
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first table\\n}
@@ -64,20 +64,20 @@ $result_tree_text{'formats_titles'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:tab}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l14
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C4 l16
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@asis l16
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first vtable\\n}
@@ -88,13 +88,13 @@ $result_tree_text{'formats_titles'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:vtab}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l19
    |text_arg:{vtable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:vtable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@multitable C4 l21
   |max_columns:{2}
@@ -106,7 +106,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:0.5 0.5}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first multitable\\n}
@@ -128,7 +128,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

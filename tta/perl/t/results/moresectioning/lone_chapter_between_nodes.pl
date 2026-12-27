@@ -18,7 +18,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {Top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
@@ -57,7 +57,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {1}
  |node_number:{2}
@@ -66,7 +66,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l10 {1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -75,7 +75,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l12 {2}
  |section_heading_number:{2}
@@ -86,7 +86,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {3}
  |node_number:{3}
@@ -95,7 +95,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C1 l15 {3}
  |section_heading_number:{3}
  |section_level:{1}
@@ -104,7 +104,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -38,13 +38,13 @@ $result_tree_text{'ampchar'} = '*document_root C1
          {normal_text:const std::vector<int>}
          *normal_command@&
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{defop}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defop}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C11
    {normal_text:& }
    *normal_command@&

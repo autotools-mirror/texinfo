@@ -18,7 +18,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C8 l3
    *arguments_line C1
@@ -44,7 +44,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:detailmenu}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *menu_comment C1
     *preformatted C3
      {empty_line:\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:detailmenu}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *menu_entry C4 l15
     {normal_text:* }
     *menu_entry_node C1
@@ -99,7 +99,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l18 {chap first}
  |node_number:{2}
@@ -108,7 +108,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l19 {second}
  |node_number:{3}
  |target_identifier:{second}
@@ -116,7 +116,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:second}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

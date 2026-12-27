@@ -21,7 +21,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 short_topic_guide.texi:l4 {A short example of guide topic}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:A short example of guide topic}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 short_topic_guide.texi:l6 {guide1}
  |node_number:{2}
@@ -38,7 +38,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:guide1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 short_topic_guide.texi:l7 {guide 1 for an easy use}
  |section_heading_number:{1}
  |section_level:{1}
@@ -47,7 +47,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:guide 1 for an easy use}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l9
    *arguments_line C1
@@ -78,7 +78,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C5 short_topic_guide.texi:l14 {topic1}
  |node_number:{3}
@@ -92,14 +92,14 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    |normalized_target:{topic3}
     {spaces_before_argument: }
     {normal_text:topic3}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@heading C1 short_topic_guide.texi:l15
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Topic 1 title}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l17
    *arguments_line C1
@@ -124,7 +124,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C5 short_topic_guide.texi:l23 {topic3}
  |node_number:{4}
@@ -140,14 +140,14 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    |normalized_target:{topic1}
     {spaces_before_argument: }
     {normal_text:topic1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@heading C1 short_topic_guide.texi:l24
   |global_command_number:{2}
   |heading_number:{2}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Topic 3 title}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 short_topic_guide.texi:l26
    *arguments_line C1
@@ -182,7 +182,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C7 short_topic_guide.texi:l33 {topic4}
  |node_number:{5}
@@ -191,14 +191,14 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:topic4}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@xrefname C1 short_topic_guide.texi:l34
   |global_command_number:{1}
   |heading_number:{3}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Topic 4 only gets a ref name, no title}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:This is topic 4\\n}
@@ -226,7 +226,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 short_topic_guide.texi:l44 {guide2}
  |node_number:{6}
@@ -235,7 +235,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:guide2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 short_topic_guide.texi:l45 {guide 2 for an in depth use}
  |section_heading_number:{2}
  |section_level:{1}
@@ -244,7 +244,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:guide 2 for an in depth use}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l47
    *arguments_line C1
@@ -275,7 +275,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

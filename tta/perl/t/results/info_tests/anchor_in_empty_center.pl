@@ -18,7 +18,7 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
    *line_arg C4
@@ -45,7 +45,7 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
       {normal_text:titi}
     *normal_command@w C1 l7
      *brace_container
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

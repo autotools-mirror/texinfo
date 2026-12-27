@@ -27,7 +27,7 @@ $result_tree_text{'anchor_in_titlepage'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:titlepage}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@top C1 l6 {top}
  |section_level:{0}
@@ -36,7 +36,7 @@ $result_tree_text{'anchor_in_titlepage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C2 l7 {Top}
  |node_number:{1}
  |target_identifier:{Top}
@@ -44,7 +44,7 @@ $result_tree_text{'anchor_in_titlepage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l9 {Chapter}
  |section_heading_number:{1}
@@ -54,7 +54,7 @@ $result_tree_text{'anchor_in_titlepage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C3 l10 {nchap}
  |node_number:{2}
  |target_identifier:{nchap}
@@ -62,7 +62,7 @@ $result_tree_text{'anchor_in_titlepage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:nchap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l12

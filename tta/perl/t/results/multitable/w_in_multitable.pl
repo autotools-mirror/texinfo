@@ -21,7 +21,7 @@ $result_tree_text{'w_in_multitable'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:bbbbbbbbbbb}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *multitable_body C1
     *row C2
     |row_number:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'w_in_multitable'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

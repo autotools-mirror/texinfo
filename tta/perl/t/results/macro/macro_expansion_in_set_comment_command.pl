@@ -22,7 +22,7 @@ $result_tree_text{'macro_expansion_in_set_comment_command'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -36,14 +36,14 @@ $result_tree_text{'macro_expansion_in_set_comment_command'} = '*document_root C1
     *line_following_arg C4
      {spaces_before_argument: }
      {raw:v}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
      *normal_command@comment C1
       *line_following_arg C3
        {spaces_before_argument: }
        >SOURCEMARKS
        >macro_expansion<end;1>
        {raw:here}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    {empty_line:\\n}
 ';
 

@@ -18,7 +18,7 @@ $result_tree_text{'definfoenclose_with_empty_arg'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:headword, , :}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:My }

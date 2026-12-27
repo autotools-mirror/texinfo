@@ -25,13 +25,13 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{deffn}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l4
    *def_line C1 l4
@@ -55,7 +55,7 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:deffnx}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l5
    |def_command:{deffn}
    |index_entry:I{fn,3}
@@ -69,13 +69,13 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        {normal_text:deffnx}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{deffn}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

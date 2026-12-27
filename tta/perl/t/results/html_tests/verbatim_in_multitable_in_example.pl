@@ -25,7 +25,7 @@ $result_tree_text{'verbatim_in_multitable_in_example'} = '*document_root C1
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:0.5 0.5}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *multitable_body C2
      *row C2
      |row_number:{1}
@@ -55,7 +55,7 @@ $result_tree_text{'verbatim_in_multitable_in_example'} = '*document_root C1
          *line_arg C3
           {spaces_before_argument: }
           {normal_text:verbatim}
-          {spaces_after_argument:\\n}
+          {ignorable_space_after:\\n}
       *normal_command@tab C2 l9
       |cell_number:{2}
        *preformatted C1
@@ -66,19 +66,19 @@ $result_tree_text{'verbatim_in_multitable_in_example'} = '*document_root C1
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:inc_file.texi}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
     *normal_command@end C1 l11
     |text_arg:{multitable}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:multitable}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -22,7 +22,7 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@*
    {normal_text: }

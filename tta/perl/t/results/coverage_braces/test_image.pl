@@ -24,7 +24,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@copying C5 l7
     *arguments_line C1
@@ -54,7 +54,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
-       {spaces_after_argument: }
+       {ignorable_space_after: }
       *brace_arg
       *brace_arg
       *brace_arg
@@ -96,7 +96,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
-       {spaces_after_argument: }
+       {ignorable_space_after: }
       *brace_arg C1
        {normal_text:1in}
       *brace_arg C2
@@ -125,7 +125,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
-       {spaces_after_argument:  }
+       {ignorable_space_after:  }
       *brace_arg C11
        {normal_text:.ext}
        *normal_command@@
@@ -150,7 +150,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l12 {Top}
  |node_number:{1}
@@ -159,7 +159,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C16 l13 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
@@ -167,7 +167,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
@@ -191,7 +191,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {ignorable_delimiter::}
       {raw:  < & @ % " }
       {ignorable_delimiter::}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
    *brace_arg
    *brace_arg
    *brace_arg
@@ -233,7 +233,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg C1
      {normal_text:1in}
     *brace_arg C2
@@ -262,7 +262,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
-     {spaces_after_argument:  }
+     {ignorable_space_after:  }
     *brace_arg C11
      {normal_text:.ext}
      *normal_command@@
@@ -318,7 +318,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
      *brace_arg
      *brace_arg
      *brace_arg
@@ -359,7 +359,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
      *brace_arg C1
       {normal_text:1in}
      *brace_arg C2
@@ -388,7 +388,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
-      {spaces_after_argument:  }
+      {ignorable_space_after:  }
      *brace_arg C11
       {normal_text:.ext}
       *normal_command@@
@@ -413,7 +413,7 @@ $result_tree_text{'test_image'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C9 l24
   |float_number:{1}
@@ -431,7 +431,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       >*brace_arg
      {spaces_before_argument: }
      {normal_text:Image with commands}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@image C5 l25:@files-char
    |input_encoding_name:{utf-8}
     *brace_arg C12
@@ -450,7 +450,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg
     *brace_arg
     *brace_arg
@@ -492,7 +492,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
      *brace_arg C1
       {normal_text:1in}
      *brace_arg C2
@@ -521,7 +521,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
-      {spaces_after_argument:  }
+      {ignorable_space_after:  }
      *brace_arg C11
       {normal_text:.ext}
       *normal_command@@
@@ -567,7 +567,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
-       {spaces_after_argument: }
+       {ignorable_space_after: }
       *brace_arg
       *brace_arg
       *brace_arg
@@ -609,7 +609,7 @@ $result_tree_text{'test_image'} = '*document_root C3
           {ignorable_delimiter::}
           {raw:  < & @ % " }
           {ignorable_delimiter::}
-        {spaces_after_argument: }
+        {ignorable_space_after: }
        *brace_arg C1
         {normal_text:1in}
        *brace_arg C2
@@ -638,7 +638,7 @@ $result_tree_text{'test_image'} = '*document_root C3
           {ignorable_delimiter::}
           {raw:  < & @ % " }
           {ignorable_delimiter::}
-        {spaces_after_argument:  }
+        {ignorable_space_after:  }
        *brace_arg C11
         {normal_text:.ext}
         *normal_command@@
@@ -664,7 +664,7 @@ $result_tree_text{'test_image'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l30
   |float_type:{Image}
@@ -672,7 +672,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Image}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

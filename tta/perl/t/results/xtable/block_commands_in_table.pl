@@ -18,7 +18,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {Element}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Element}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C10 l5 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,26 +44,26 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C7 l7
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l7
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l8
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:first item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l9
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:second itemx}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C3
      {empty_line:\\n}
      *paragraph C1
@@ -75,7 +75,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:example}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *normal_command@example C3 l14
       *arguments_line C1
@@ -90,14 +90,14 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:example}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l19
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:empty line}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C2
      {empty_line:\\n}
      *paragraph C1
@@ -108,7 +108,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:quotation}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C2
      *normal_command@quotation C3 l23
       *arguments_line C1
@@ -121,7 +121,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:quotation}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      {empty_line:\\n}
    *table_entry C2
     *table_term C1
@@ -129,7 +129,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:quotation after a blank line}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C2
      {empty_line:\\n}
      *normal_command@quotation C3 l29
@@ -143,20 +143,20 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:quotation}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
    *normal_command@end C1 l32
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l34
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@strong l34
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C4
      *normal_command@item C1 l35
@@ -165,27 +165,27 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:item before ignored lines}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *inter_item C1
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      *index_entry_command@vindex C1 l37
      |element_node:{chap}
      |index_entry:I{vr,2}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:vindex}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@itemx C1 l38
      |element_node:{chap}
      |index_entry:I{vr,3}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:itemx now}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C2
      {empty_line:\\n}
      *paragraph C1
@@ -195,13 +195,13 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:vtable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@vtable C3 l42
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@r l42
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C3
      *normal_command@item C1 l43
@@ -210,7 +210,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *inter_item C1
       {empty_line:\\n}
      *normal_command@itemx C1 l45
@@ -219,7 +219,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:itemx after an empty line}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C3
      {empty_line:\\n}
      *paragraph C1
@@ -230,7 +230,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:vtable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Something.\\n}
@@ -239,14 +239,14 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@emph l52
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l53
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:in item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:Text without blank line\\n}
@@ -256,7 +256,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:second item}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:Text without blank line 2\\n}
@@ -265,7 +265,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:After table.\\n}
 ';

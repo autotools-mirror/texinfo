@@ -23,7 +23,7 @@ $result_tree_text{'double_top_split'} = '*document_root C3
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l3 {top}
  |node_number:{2}
@@ -40,7 +40,7 @@ $result_tree_text{'double_top_split'} = '*document_root C3
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l5
    *brace_arg C1

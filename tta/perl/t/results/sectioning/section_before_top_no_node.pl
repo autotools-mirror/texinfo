@@ -20,7 +20,7 @@ $result_tree_text{'section_before_top_no_node'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
   {empty_line:\\n}
  *normal_command@top C1 l3 {top}
  |section_level:{2}
@@ -30,7 +30,7 @@ $result_tree_text{'section_before_top_no_node'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

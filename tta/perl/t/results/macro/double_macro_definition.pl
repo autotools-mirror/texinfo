@@ -21,7 +21,7 @@ $result_tree_text{'double_macro_definition'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C2 l4
    |formal_args:A{}
@@ -33,7 +33,7 @@ $result_tree_text{'double_macro_definition'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

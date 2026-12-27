@@ -24,7 +24,7 @@ FastForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Top section\\n}
   {empty_line:\\n}
@@ -50,7 +50,7 @@ NodeUp: (dir)
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l5 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -59,7 +59,7 @@ NodeUp: (dir)
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text of chapter\\n}

@@ -23,7 +23,7 @@ $result_tree_text{'comment_at_end_of_linemacro_call'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C3
    *normal_command@math C1 l6
@@ -42,14 +42,14 @@ $result_tree_text{'comment_at_end_of_linemacro_call'} = '*document_root C1
         >{spaces_before_argument: }
         >{raw:something }
      {normal_text:something}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:1>
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment }}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    {normal_text:\\n}
    {normal_text:after\\n}
   {empty_line:\\n}

@@ -19,7 +19,7 @@ $result_tree_text{'empty_lines_at_beginning_no_setfilename'} = '*document_root C
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:comment}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 empty_lines_at_beginning_no_setfilename.texi:l6 {Top}
  |node_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'empty_lines_at_beginning_no_setfilename'} = '*document_root C
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 empty_lines_at_beginning_no_setfilename.texi:l7 {top}
  |section_level:{0}
  |section_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'empty_lines_at_beginning_no_setfilename'} = '*document_root C
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

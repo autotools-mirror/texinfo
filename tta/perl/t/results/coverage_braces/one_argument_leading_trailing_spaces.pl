@@ -33,7 +33,7 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:a-b c-d}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    {spaces_before_argument:\\n}
    *normal_command@indicateurl C1 l3
     *brace_container C1
@@ -43,7 +43,7 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:1234}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    {normal_text: }
    *normal_command@w C1 l3
     *brace_container C1

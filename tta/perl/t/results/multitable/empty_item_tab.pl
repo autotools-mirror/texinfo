@@ -21,7 +21,7 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:1.0}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *multitable_body C4
     *row C1
     |row_number:{1}
@@ -51,7 +51,7 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l9
   |max_columns:{2}
@@ -63,7 +63,7 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:0.5 0.5}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *multitable_body C8
     *row C1
     |row_number:{1}
@@ -139,7 +139,7 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

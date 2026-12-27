@@ -175,7 +175,7 @@ sub fill_gaps_in_sectioning_in_document($;$) {
                                        'type' => 'spaces_before_argument'}),
                                    $line_content,
                         Texinfo::TreeElement::new({'text' => "\n",
-                                  'type' => 'spaces_after_argument'}),
+                                  'type' => 'ignorable_space_after'}),
                                   ];
         $new_section->{'contents'} = [$arguments_line,
             Texinfo::TreeElement::new({'type' => 'empty_line',

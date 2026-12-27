@@ -25,7 +25,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:Copying this document}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l6
     |target_identifier:{Copying-information}
      *brace_arg C1
@@ -55,7 +55,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:Public domain}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
      {normal_text:.\\n}
     {empty_line:\\n}
     *normal_command@printindex C1 index_special_region_no_insertcopying.texi:l15
@@ -64,7 +64,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cp}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@printindex C1 index_special_region_no_insertcopying.texi:l17
     |global_command_number:{2}
@@ -72,21 +72,21 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cp}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@printindex C1 index_special_region_no_insertcopying.texi:l18
     |global_command_number:{3}
     |misc_args:A{fn}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:fn}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@end C1 index_special_region_no_insertcopying.texi:l20
     |text_arg:{copying}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@titlepage C10 index_special_region_no_insertcopying.texi:l22
     *arguments_line C1
@@ -99,7 +99,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:Titlepage index}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l25
     |target_identifier:{Titlepage-anchor}
      *brace_arg C1
@@ -127,7 +127,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:Titlepage footnote}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
      {normal_text:\\n}
     {empty_line:\\n}
     *normal_command@insertcopying C1 index_special_region_no_insertcopying.texi:l33
@@ -139,7 +139,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:titlepage}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 index_special_region_no_insertcopying.texi:l36 {Top}
  |node_number:{1}
@@ -148,7 +148,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C1 index_special_region_no_insertcopying.texi:l37 {Top}
  |section_level:{0}
  |section_number:{1}
@@ -156,7 +156,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C15 index_special_region_no_insertcopying.texi:l38 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -166,18 +166,18 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *line_arg C4
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:  }
+    {ignorable_space_after:  }
     *normal_command@c C1
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:note this chapter is not associated to a node}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:@insertcopying}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C6
    {normal_text:This test demonstrates }
@@ -193,7 +193,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:findex entry}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_special_region_no_insertcopying.texi:l47
    *line_arg C1
@@ -210,7 +210,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      *def_name C1
       *bracketed_arg C1 index_special_region_no_insertcopying.texi:l48
        {spaces_before_argument: }
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@deffnx C1 index_special_region_no_insertcopying.texi:l49
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -218,7 +218,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      *def_category C1
       *bracketed_arg C1 index_special_region_no_insertcopying.texi:l49
        {normal_text:truc}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@deffnx C1 index_special_region_no_insertcopying.texi:l50
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -228,13 +228,13 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      {spaces: }
      *def_name C1
       *bracketed_arg index_special_region_no_insertcopying.texi:l50
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 index_special_region_no_insertcopying.texi:l51
    |text_arg:{deffn}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@ftable C4 index_special_region_no_insertcopying.texi:l53
    *arguments_line C1
@@ -253,13 +253,13 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:fun}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 index_special_region_no_insertcopying.texi:l56
    |text_arg:{ftable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ftable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 index_special_region_no_insertcopying.texi:l58
    *arguments_line C1
@@ -280,7 +280,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_special_region_no_insertcopying.texi:l62 {Copying and indices}
  |node_number:{2}
@@ -289,7 +289,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Copying and indices}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@appendix C15 index_special_region_no_insertcopying.texi:l63 {Copying and indices}
  |section_heading_number:{A}
  |section_level:{1}
@@ -298,7 +298,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Copying and indices}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In the appendix, we print the indices and references.\\n}
@@ -309,7 +309,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:another fun}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_special_region_no_insertcopying.texi:l69
   |element_node:{Copying-and-indices}
@@ -317,7 +317,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Copying appendix}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C1 index_special_region_no_insertcopying.texi:l71
@@ -351,7 +351,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:@insertcopying}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 index_special_region_no_insertcopying.texi:l79
   |global_command_number:{1}

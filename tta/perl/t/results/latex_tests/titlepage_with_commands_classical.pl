@@ -22,7 +22,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@titlepage C12 l5
     *arguments_line C1
@@ -34,7 +34,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
       {normal_text:Some manual }
       *normal_command@*
       {normal_text: tested}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@subtitle C1 l7
     |global_command_number:{1}
      *line_arg C5
@@ -42,7 +42,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
       {normal_text:Subtitle manual }
       *normal_command@*
       {normal_text: tested}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@subtitle C1 l8
     |global_command_number:{2}
      *line_arg C5
@@ -50,7 +50,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
       {normal_text:Subtitle 2 manual }
       *normal_command@*
       {normal_text: tested}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@author C1 l9
     |global_command_number:{1}
      *line_arg C5
@@ -58,7 +58,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
       {normal_text:First }
       *normal_command@*
       {normal_text: author}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@author C1 l10
     |global_command_number:{2}
      *line_arg C6
@@ -90,8 +90,8 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
           *line_arg C3
            {spaces_before_argument: }
            {normal_text:displaymath}
-           {spaces_after_argument:\\n}
-      {spaces_after_argument:\\n}
+           {ignorable_space_after:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@page C1
      *line_following_arg C1
       {spaces_before_argument:\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:The following two commands start the copyright page.}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@page C1
      *line_following_arg C1
       {spaces_before_argument:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
      *line_following_arg C3
       {spaces_before_argument: }
       {raw:0pt plus 1filll}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@insertcopying C1 l22
     |global_command_number:{1}
      *line_following_arg C1
@@ -117,7 +117,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:titlepage}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l25 {Top}
  |node_number:{1}
@@ -126,7 +126,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l26 {section top}
  |section_level:{0}
  |section_number:{1}
@@ -134,7 +134,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l28 {chapter}
  |node_number:{2}
@@ -143,7 +143,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l29 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -152,7 +152,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In chapter\\n}

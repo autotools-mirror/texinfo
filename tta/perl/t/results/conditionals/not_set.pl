@@ -19,7 +19,7 @@ $result_tree_text{'not_set'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
      >{raw:\\n}
      >{raw:Flag a is set.\\n}
      >{raw:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'not_set'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifset}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
 ';
 
 

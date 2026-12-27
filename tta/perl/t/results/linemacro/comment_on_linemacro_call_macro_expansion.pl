@@ -23,7 +23,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C4 l6
    |formal_args:A{a}
@@ -37,7 +37,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C4
    {normal_text:macro first |a|\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:in comment text}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {normal_text:after arg\\n}
    >SOURCEMARKS
    >macro_expansion<end;1><p:9>

@@ -24,14 +24,14 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C1 l3
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@TeX l3
-     {spaces_after_argument: }
+     {ignorable_space_after: }
  *normal_command@section C3 l3 {second}
  |section_heading_number:{2}
  |section_level:{2}
@@ -41,14 +41,14 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:second}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C1 l5
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l5
-     {spaces_after_argument: }
+     {ignorable_space_after: }
  *normal_command@section C3 l5 {third}
  |section_heading_number:{3}
  |section_level:{2}
@@ -58,7 +58,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:third}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@ftable C1 l7
    *arguments_line C1
@@ -75,7 +75,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fourth}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -19,19 +19,19 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:UTF-8}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *preamble C5
    *normal_command@setfilename C1 japanese_utf8.texi:l3
    |text_arg:{japanese_utf8.info}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:japanese_utf8.info}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@settitle C1 japanese_utf8.texi:l4
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:GNU LilyPond -- Manuel d\'initiation japanese}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@documentlanguage C1 japanese_utf8.texi:l6
    |global_command_number:{1}
@@ -39,7 +39,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ja}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 japanese_utf8.texi:l8 {Top}
  |node_number:{1}
@@ -48,7 +48,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C9 japanese_utf8.texi:l9 {GNU LilyPond --- 学習マニュアル}
  |section_level:{0}
  |section_number:{1}
@@ -56,7 +56,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:GNU LilyPond --- 学習マニュアル}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@copying C7 japanese_utf8.texi:l11
    *arguments_line C1
@@ -87,7 +87,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:copying}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *paragraph C1
@@ -122,7 +122,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 japanese_utf8.texi:l30 {Preface}
  |node_number:{2}
@@ -131,7 +131,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Preface}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 japanese_utf8.texi:l31 {Preface}
  |section_heading_number:{1}
  |section_level:{1}
@@ -140,7 +140,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Preface}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:それは 1995 年のある日の EJE (Eindhoven Youth Orchestra) のリハーサル中のできごとでした − ある変わり者のバイオリン奏者であるジャンは同じく変わり者のフレンチホルン奏者のハン-ウェンに彼がかかわっている新しい大きなプロジェクトのことを話しました。それは音楽を出版するための自動化されたシステムです (正確には、それは MPP − MusiXTeX のプリプロセッサです)。それを聞いてハン-ウェンはすぐに楽譜からいくつかの部分をプリントアウトしたいと思い、彼はそのためのソフトウェアを探し始め、すぐにその虜になってしまいました。それが MPP の終わりを決定付けました。多くの哲学的考察を含み白熱した email の交換の後、ハン-ウェンは 1996 年に LilyPond の製作を開始しました。この時、ジャンはハン-ウェンの新しいプロジェクトに引きずり込まれました。\\n}
@@ -153,7 +153,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Introduction}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 japanese_utf8.texi:l37 {Introduction}
  |section_heading_number:{2}
  |section_level:{1}
@@ -162,7 +162,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Introduction}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:この章では読者に LilyPond とこのドキュメントについての紹介を行います。\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'no_element'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:no_element test}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l2
    |global_command_number:{1}
    |input_encoding_name:{iso-8859-1}
@@ -23,7 +23,7 @@ $result_tree_text{'no_element'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ISO-8859-1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
   *normal_command@anchor C1 l5
@@ -84,7 +84,7 @@ $result_tree_text{'no_element'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float anchor}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:In float\\n}
    *normal_command@end C1 l23
@@ -92,7 +92,7 @@ $result_tree_text{'no_element'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to float\\n}
@@ -122,14 +122,14 @@ $result_tree_text{'no_element'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l32
   |index_entry:I{cp,1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:index entry}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

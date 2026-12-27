@@ -23,7 +23,7 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Some One}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:A quot---ation\\n}
    *normal_command@end C1 l6
@@ -31,7 +31,7 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text between quotation and smallquotation\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:An Author Name}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:in small---quotation.\\n}
    *normal_command@end C1 l13
@@ -53,20 +53,20 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:smallquotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l15
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Note}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@author C1 l16
    |global_command_number:{3}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Some Notifier}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:A Note\\n}
    *normal_command@end C1 l18
@@ -74,7 +74,7 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

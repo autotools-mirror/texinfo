@@ -28,7 +28,7 @@ $result_tree_text{'a_comma_after_node'} = '*document_root C2
    |normalized_target:{Nodes-and-Menus}
     {spaces_before_argument: }
     {normal_text:Nodes and Menus}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:A comma in text, end.\\n}

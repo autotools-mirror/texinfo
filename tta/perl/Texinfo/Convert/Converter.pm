@@ -1530,7 +1530,7 @@ sub comment_end_line_end_space($$) {
     my $end_idx = scalar(@{$element->{'contents'}}) - 1;
     while ($end_idx >= 0) {
       my $content = $element->{'contents'}->[$end_idx];
-      if ($content->{'type'} eq 'spaces_after_argument'
+      if ($content->{'type'} eq 'ignorable_space_after'
           or $content->{'type'} eq 'spaces_before_argument') {
         my $text = $content->{'text'};
         if (chomp($text)) {

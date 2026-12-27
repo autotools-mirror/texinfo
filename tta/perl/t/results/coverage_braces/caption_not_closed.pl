@@ -18,7 +18,7 @@ $result_tree_text{'caption_not_closed'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Text}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l3
     *brace_command_context C4
@@ -38,7 +38,7 @@ $result_tree_text{'caption_not_closed'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

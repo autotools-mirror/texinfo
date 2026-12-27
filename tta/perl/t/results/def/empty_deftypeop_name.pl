@@ -37,13 +37,13 @@ $result_tree_text{'empty_deftypeop_name'} = '*document_root C1
        *normal_command@var C1 l1
         *brace_container C1
          {normal_text:exp}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{deftypeop}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deftypeop}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

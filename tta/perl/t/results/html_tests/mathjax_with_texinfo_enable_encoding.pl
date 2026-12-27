@@ -36,7 +36,7 @@ $result_tree_text{'mathjax_with_texinfo_enable_encoding'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:displaymath}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Some }

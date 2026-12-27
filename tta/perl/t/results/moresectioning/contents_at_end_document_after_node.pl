@@ -18,7 +18,7 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {contents at end document after node}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:contents at end document after node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -47,7 +47,7 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l8 {chap}
  |section_heading_number:{1}
@@ -58,7 +58,7 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l10 {a node}
  |node_number:{2}
@@ -73,7 +73,7 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
    |node_content:A{0|0}
    |normalized_target:{Top}
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l12
   |global_command_number:{1}

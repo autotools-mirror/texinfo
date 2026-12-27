@@ -20,7 +20,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:utf-8}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
    >SOURCEMARKS
@@ -35,7 +35,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:iftex}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    >ignored_conditional_block<2>
     >*normal_command@iflatex C3 l8
      >*arguments_line C1
@@ -47,11 +47,11 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:iflatex}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:@node Top is ignored in TeX and LaTeX, so switch here}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l12 {Top}
  |node_number:{1}
@@ -60,7 +60,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C5 l13 {Multi language file}
  |section_level:{0}
  |section_number:{1}
@@ -68,7 +68,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Multi language file}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C7 l15
    *arguments_line C1
@@ -129,7 +129,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l23
   |global_command_number:{1}
@@ -137,7 +137,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ja}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l24 {chapter ja}
  |node_number:{2}
  |target_identifier:{chapter-ja}
@@ -145,7 +145,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter ja}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 l25 {ja}
  |section_heading_number:{1}
  |section_level:{1}
@@ -154,7 +154,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ja}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:In japanese. }
@@ -191,13 +191,13 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
      *def_arg C1
       *def_line_arg C1
        {normal_text:CCC}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l29
    |text_arg:{defivar}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l31
   |global_command_number:{2}
@@ -205,7 +205,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:en}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l32 {chapter en}
  |node_number:{3}
  |target_identifier:{chapter-en}
@@ -213,7 +213,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter en}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 l33 {en}
  |section_heading_number:{2}
  |section_level:{1}
@@ -222,7 +222,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:en}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:In english. }
@@ -259,13 +259,13 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
      *def_arg C1
       *def_line_arg C1
        {normal_text:CCC}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l37
    |text_arg:{defivar}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l39
   |global_command_number:{3}
@@ -273,7 +273,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fr_FR}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l40 {chapter fr_FR}
  |node_number:{4}
  |target_identifier:{chapter-fr_005fFR}
@@ -281,7 +281,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter fr_FR}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 l41 {fr_FR}
  |section_heading_number:{3}
  |section_level:{1}
@@ -290,7 +290,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fr_FR}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l43
    *def_line C1 l43
@@ -319,13 +319,13 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
      *def_arg C1
       *def_line_arg C1
        {normal_text:CCC}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l44
    |text_arg:{defivar}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l46
   |global_command_number:{4}
@@ -333,7 +333,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:de}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l47 {chapter de}
  |node_number:{5}
  |target_identifier:{chapter-de}
@@ -341,7 +341,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter de}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l48 {de}
  |section_heading_number:{4}
  |section_level:{1}
@@ -350,7 +350,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:de}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l50
   |global_command_number:{5}
@@ -358,7 +358,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:pt_BR}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l51 {chapter pt_BR}
  |node_number:{6}
  |target_identifier:{chapter-pt_005fBR}
@@ -366,7 +366,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter pt_BR}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l52 {pt_bR}
  |section_heading_number:{5}
  |section_level:{1}
@@ -375,7 +375,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:pt_bR}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:In brazilian. }

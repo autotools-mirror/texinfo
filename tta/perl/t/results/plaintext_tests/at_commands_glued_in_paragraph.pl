@@ -79,7 +79,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:4}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C5
    {normal_text:anchor}
    *normal_command@anchor C1 l13
@@ -93,7 +93,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:index}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

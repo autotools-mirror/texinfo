@@ -20,7 +20,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
@@ -82,13 +82,13 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:example}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l14
    |text_arg:{menu}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l16 {@sc{node}}
  |node_number:{2}
@@ -99,7 +99,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
     *normal_command@sc C1 l16
      *brace_container C1
       {normal_text:node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l18
    *arguments_line C1
@@ -145,13 +145,13 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:menu}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l24
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

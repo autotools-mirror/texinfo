@@ -24,7 +24,7 @@ $result_tree_text{'recursive_copying'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@insertcopying C1 l8
   |global_command_number:{1}

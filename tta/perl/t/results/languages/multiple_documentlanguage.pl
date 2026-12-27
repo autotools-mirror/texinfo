@@ -17,7 +17,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fr}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@copying C3 l3
     *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
        *def_arg C1
         *def_line_arg C1
          {normal_text:b}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *def_item C1
       *paragraph C2
        *normal_command@error C1 l5
@@ -61,13 +61,13 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:defivar}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l9 {Top}
  |node_number:{1}
@@ -76,7 +76,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l10 {top}
  |section_level:{0}
  |section_number:{1}
@@ -84,7 +84,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {chap}
  |node_isindex:{1}
@@ -94,7 +94,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C15 l13 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -103,7 +103,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C3 l15
    *def_line C1 l15
@@ -132,7 +132,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        {normal_text:CCC}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C2
      *normal_command@error C1 l16
@@ -143,7 +143,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l19
   |global_command_number:{2}
@@ -151,7 +151,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:de}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l21
   |global_command_number:{1}
@@ -164,7 +164,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:hr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C3 l25
    *def_line C1 l25
@@ -193,7 +193,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        {normal_text:CCC}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C2
      *normal_command@error C1 l26
@@ -204,7 +204,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defivar}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l29
   |global_command_number:{2}
@@ -217,7 +217,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:vr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

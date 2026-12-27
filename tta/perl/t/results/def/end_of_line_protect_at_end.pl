@@ -31,7 +31,7 @@ $result_tree_text{'end_of_line_protect_at_end'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arguments2}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
 ';
 
 

@@ -39,7 +39,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
        *def_typearg C1
         *def_line_arg C1
          {normal_text:ARGUMENTS...}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *def_item C1
       *paragraph C1
        {normal_text:BODY-OF-DESCRIPTION\\n}
@@ -48,13 +48,13 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:deftypefun}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *normal_command@end C1 l5
     |text_arg:{copying}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@insertcopying C1 l7
   |global_command_number:{1}
@@ -67,7 +67,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:on}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l11
   |global_command_number:{2}
@@ -81,7 +81,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l14 {top}
  |section_level:{0}
  |section_number:{1}
@@ -89,7 +89,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chap}
  |node_number:{2}
@@ -98,7 +98,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l17 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -107,7 +107,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefun C3 l19
    *def_line C1 l19
@@ -133,7 +133,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
      *def_typearg C1
       *def_line_arg C1
        {normal_text:input}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:do something with input\\n}
@@ -142,7 +142,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deftypefun}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

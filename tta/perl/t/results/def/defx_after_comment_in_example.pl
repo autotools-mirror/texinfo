@@ -39,14 +39,14 @@ $result_tree_text{'defx_after_comment_in_example'} = '*document_root C1
       *def_arg C1
        *def_line_arg C1
         {normal_text:g}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *inter_def_item C1
      *preformatted C1
       *normal_command@c C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *normal_command@deffnx C1 l4
     |def_command:{deffn}
     |index_entry:I{fn,2}
@@ -64,19 +64,19 @@ $result_tree_text{'defx_after_comment_in_example'} = '*document_root C1
       *def_arg C1
        *def_line_arg C1
         {normal_text:machin...}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *normal_command@end C1 l5
     |text_arg:{deffn}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:deffn}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

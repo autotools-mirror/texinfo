@@ -62,7 +62,7 @@ our %token_category_name = (
 my %ignorable_text_types;
 foreach my $text_type (
             'spaces_after_close_brace',
-            'spaces_after_argument',
+            'ignorable_space_after',
             'spaces_after_cmd_before_arg',
             'spaces_before_argument',
     ) {

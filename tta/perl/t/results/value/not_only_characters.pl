@@ -18,7 +18,7 @@ $result_tree_text{'not_only_characters'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:hh}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:Say hh.\\n}

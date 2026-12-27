@@ -365,7 +365,7 @@ sub new_block_command($) {
                                  'type' => 'spaces_before_argument'}),
                      $command_name_text,
                      Texinfo::TreeElement::new({'text' => "\n",
-                                   'type' => 'spaces_after_argument'});
+                                   'type' => 'ignorable_space_after'});
 
   push @{$element->{'contents'}}, $end;
 

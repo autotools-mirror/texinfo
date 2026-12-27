@@ -40,13 +40,13 @@ $result_tree_text{'protect_spaces_on_line'} = '*document_root C1
       *brace_container C1
        {normal_text:in   w. after dot}
      {normal_text:  afterw}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

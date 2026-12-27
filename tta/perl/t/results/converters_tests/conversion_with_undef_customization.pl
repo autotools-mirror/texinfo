@@ -18,7 +18,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C5 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l4
   |global_command_number:{1}
@@ -47,7 +47,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
     *normal_command@^ C1 l7
      *following_arg C1
       {normal_text:e}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 l8 {Chap@^e}
  |section_heading_number:{1}
  |section_level:{1}
@@ -59,7 +59,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
     *normal_command@^ C1 l8
      *following_arg C1
       {normal_text:e}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Text}
@@ -79,7 +79,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:entry}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {sec}
  |node_isindex:{1}
@@ -89,7 +89,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:sec}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C5 l15 {Section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -98,7 +98,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l17
   |global_command_number:{1}
@@ -106,7 +106,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C3 l19
    *def_line C1 l19
@@ -139,7 +139,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
        {normal_text:aa}
      {spaces: }
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:A def.\\n}
@@ -148,7 +148,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deftypefn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

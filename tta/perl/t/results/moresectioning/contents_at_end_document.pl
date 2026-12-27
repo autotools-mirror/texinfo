@@ -18,7 +18,7 @@ $result_tree_text{'contents_at_end_document'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {contents at end document}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'contents_at_end_document'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:contents at end document}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
   {empty_line:\\n}
  *normal_command@chapter C3 l4 {chap}
  |section_heading_number:{1}
@@ -37,7 +37,7 @@ $result_tree_text{'contents_at_end_document'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l6
   |global_command_number:{1}

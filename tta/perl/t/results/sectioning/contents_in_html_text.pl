@@ -19,7 +19,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l3 {Chap1}
  |section_heading_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l5 {Sec 1}
  |section_heading_number:{1.1}
@@ -41,7 +41,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Sec 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C4 l7 {Chap2}
  |section_heading_number:{2}
@@ -52,7 +52,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@shortcontents C1 l9
   |global_command_number:{1}

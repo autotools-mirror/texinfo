@@ -18,7 +18,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
@@ -49,7 +49,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l8 {chap first node}
  |node_number:{2}
@@ -69,7 +69,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {no return}
  |node_number:{3}
@@ -85,7 +85,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
 ';
 
 

@@ -23,7 +23,7 @@ $result_tree_text{'leading_spaces_no_ignore'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    {spaces_before_paragraph:  }
    >SOURCEMARKS

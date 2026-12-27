@@ -24,7 +24,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
@@ -70,7 +70,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:line}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:something\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      {normal_text:deffn}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:5>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >linemacro_expansion<start;2><p:1>
@@ -133,7 +133,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:more}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:something\\n}
@@ -144,7 +144,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      {normal_text:deffn}
      >SOURCEMARKS
      >linemacro_expansion<end;2><p:5>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >linemacro_expansion<start;3><p:1>
@@ -183,7 +183,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@@
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:something\\n}
@@ -194,7 +194,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      {normal_text:deffn}
      >SOURCEMARKS
      >linemacro_expansion<end;3><p:5>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {spaces_before_paragraph: }
   *paragraph C1
    {normal_text:another with double at\\n}

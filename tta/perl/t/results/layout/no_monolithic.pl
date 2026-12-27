@@ -21,7 +21,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C8 no_monolithic.texi:l4 {Not monolithic}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Not monolithic}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Not monolitic manual}
@@ -46,7 +46,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 no_monolithic.texi:l10
    *arguments_line C1
@@ -67,7 +67,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_monolithic.texi:l14 {chapter}
  |node_isindex:{1}
@@ -77,7 +77,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C8 no_monolithic.texi:l15 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -86,7 +86,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Chapter.\\n}
@@ -106,7 +106,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@bye C1
   *line_following_arg C1
    {spaces_before_argument:\\n}

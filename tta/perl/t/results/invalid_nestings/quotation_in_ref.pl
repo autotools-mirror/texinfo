@@ -18,7 +18,7 @@ $result_tree_text{'quotation_in_ref'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@xref C2 l3
@@ -37,7 +37,7 @@ $result_tree_text{'quotation_in_ref'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:.\\n}
 ';

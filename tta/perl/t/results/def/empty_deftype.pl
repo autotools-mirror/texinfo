@@ -43,7 +43,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
       *def_line_arg C1
        {normal_text:x}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Deftypefun.\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deftypefun}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defun C3 l5
    *def_line C1 l5
@@ -83,7 +83,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
       *def_line_arg C1
        {normal_text:x}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Defun.\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defun}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypemethod C3 l9
    *def_line C1 l9
@@ -130,7 +130,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
       *def_line_arg C1
        {normal_text:x}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Deftypemethod.\\n}
@@ -139,7 +139,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deftypemethod}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defmethod C3 l13
    *def_line C1 l13
@@ -174,7 +174,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
       *def_line_arg C1
        {normal_text:x}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Defmethod.\\n}
@@ -183,7 +183,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defmethod}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

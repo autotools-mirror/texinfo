@@ -19,7 +19,7 @@ $result_tree_text{'printindex_before_document'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -47,7 +47,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chapter}
  |node_number:{2}
@@ -56,7 +56,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l9 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -65,7 +65,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l11
    *arguments_line C1
@@ -96,7 +96,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {section}
  |node_number:{3}
@@ -105,7 +105,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C4 l17 {section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -114,7 +114,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l19
    *arguments_line C1
@@ -135,7 +135,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l23 {subsection}
  |node_number:{4}
@@ -144,7 +144,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@subsection C1 l24 {subsection}
  |section_heading_number:{1.1.1}
  |section_level:{3}
@@ -153,7 +153,7 @@ $result_tree_text{'next_in_menu_is_below'} = '*document_root C9
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subsection}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

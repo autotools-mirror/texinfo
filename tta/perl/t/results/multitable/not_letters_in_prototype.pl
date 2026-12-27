@@ -17,7 +17,7 @@ $result_tree_text{'not_letters_in_prototype'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument:  }
      {normal_text:1.3  5-6}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C4
     {spaces_before_argument: }
     *paragraph C1
@@ -30,7 +30,7 @@ $result_tree_text{'not_letters_in_prototype'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

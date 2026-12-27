@@ -23,7 +23,7 @@ $result_tree_text{'section_on_float_line'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:l}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
  *normal_command@section C1 l1 {first}
  |section_heading_number:{1}
  |section_level:{2}
@@ -33,7 +33,7 @@ $result_tree_text{'section_on_float_line'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

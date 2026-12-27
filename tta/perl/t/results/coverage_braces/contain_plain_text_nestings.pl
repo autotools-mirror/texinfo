@@ -18,7 +18,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_isindex:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C8 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C8
    {normal_text:Text }
@@ -78,7 +78,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
     *line_arg C5
      {spaces_before_argument: }
      {normal_text:ii}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
      *normal_command@sortas C1 l10
       *brace_arg C2
        *normal_command@code C1 l10
@@ -91,7 +91,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:no warning for @ref in @w}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C8
    {normal_text:Text }
    *normal_command@w C1 l13
@@ -138,7 +138,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
     *line_arg C5
      {spaces_before_argument: }
      {normal_text:ii}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
      *normal_command@sortas C1 l16
       *brace_arg C2
        *normal_command@ref C2 l16
@@ -158,7 +158,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:cp}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

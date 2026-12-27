@@ -18,7 +18,7 @@ $result_tree_text{'image_text_encoded'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:utf-8}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@image C1 l3
   |input_encoding_name:{utf-8}

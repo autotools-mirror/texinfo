@@ -57,7 +57,7 @@ NodeForward: [U1]
         {normal_text:GNU}
       {normal_text:\'s Not Unix}
     {normal_text: manuals}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {internal top node up}
  |section_level:{0}
  |section_number:{1}
@@ -65,7 +65,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:internal top node up}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -86,7 +86,7 @@ NodeForward: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C1}{N:chap}
 unit_directions:D[prev->[U0]]
@@ -124,7 +124,7 @@ NodeBack: [U0]
         {normal_text:GNU}
       {normal_text:\'s Not Unix}
     {normal_text: manuals}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -29,13 +29,13 @@ $result_tree_text{'insertcopying'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:quotation}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:copying}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:License:\\n}

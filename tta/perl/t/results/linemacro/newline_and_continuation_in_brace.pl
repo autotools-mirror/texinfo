@@ -24,7 +24,7 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@defblock C3 l6
    *arguments_line C1
@@ -86,13 +86,13 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
        {normal_text:line}
        >SOURCEMARKS
        >linemacro_expansion<end;1><p:4>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l10
    |text_arg:{defblock}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

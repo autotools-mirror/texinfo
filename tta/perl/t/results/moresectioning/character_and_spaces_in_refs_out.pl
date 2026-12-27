@@ -25,7 +25,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 character_and_spaces_in_refs_text.texi:l2 {Test refs}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Test refs}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 character_and_spaces_in_refs_text.texi:l4
    *arguments_line C1
@@ -64,7 +64,7 @@ NodeForward: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C2}{N:node to avoid DocBook or LaTeX ignored}{s:@chapter 1 first chapter}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -88,7 +88,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node to avoid DocBook or LaTeX ignored}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C13 character_and_spaces_in_refs_text.texi:l10 {first chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -97,7 +97,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 character_and_spaces_in_refs_text.texi:l12
   |global_command_number:{1}
@@ -105,7 +105,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Testing distant nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@ref C4 character_and_spaces_in_refs_text.texi:l14
@@ -113,7 +113,7 @@ NodeBack: [U0]
     |node_content:A{1|1}
      {spaces_before_argument: }
      {normal_text:a  node}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg
     *brace_arg
     *brace_arg C2
@@ -134,7 +134,7 @@ NodeBack: [U0]
     |node_content:A{1|1}
      {spaces_before_argument: }
      {normal_text:top}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg
     *brace_arg
     *brace_arg C2
@@ -158,7 +158,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Testing local nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C10
    *normal_command@ref C1 character_and_spaces_in_refs_text.texi:l21
@@ -236,7 +236,7 @@ NodeBack: [U1]
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 character_and_spaces_in_refs_text.texi:l30 {Chapter with nodes}
  |section_heading_number:{2}
  |section_level:{1}
@@ -245,7 +245,7 @@ NodeBack: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter with nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 character_and_spaces_in_refs_text.texi:l32
    *arguments_line C1
@@ -286,7 +286,7 @@ NodeBack: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U3 unit{C1}{N:!_"#$%&\'()*+-.}
 unit_directions:D[next->[U4]|prev->[U2]]
@@ -322,7 +322,7 @@ NodeBack: [U2]
    |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U4 unit{C1}{N:/;<=>?[\\]^_`|~}
 unit_directions:D[next->[U5]|prev->[U3]]
@@ -356,7 +356,7 @@ NodeBack: [U3]
    |normalized_target:{other-nodes}
     {spaces_before_argument: }
     {normal_text:other nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U5 unit{C2}{N:local   node}
 unit_directions:D[prev->[U4]]
@@ -384,7 +384,7 @@ NodeBack: [U4]
    |node_content:A{0|0}
    |normalized_target:{other-nodes}
     {normal_text:other nodes}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

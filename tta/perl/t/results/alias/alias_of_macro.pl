@@ -22,14 +22,14 @@ $result_tree_text{'alias_of_macro'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l5
    |misc_args:A{new|mymacro}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:new = mymacro}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:||thearg||\\n}

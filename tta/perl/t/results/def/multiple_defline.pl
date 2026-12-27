@@ -33,7 +33,7 @@ $result_tree_text{'multiple_defline'} = '*document_root C1
       *def_line_arg C1
        {normal_text:bar}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C2
      {normal_text:description1 description1 description1 description1 description1\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'multiple_defline'} = '*document_root C1
       *def_line_arg C1
        {normal_text:baz2}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C2
      {normal_text:description2 description2 description2 description2 description2\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'multiple_defline'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

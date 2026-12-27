@@ -25,13 +25,13 @@ $result_tree_text{'protected_brace'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        *normal_command@{
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{deffn}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

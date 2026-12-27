@@ -22,7 +22,7 @@ $result_tree_text{'closing_brace_in_macro_call_in_ignored_inline'} = '*document_
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C3
    *normal_command@inlinefmt C2 l5

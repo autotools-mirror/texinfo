@@ -18,14 +18,14 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l3
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:special}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:Quotation special.\\n}
    *normal_command@quotation C3 l5
@@ -40,13 +40,13 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:quotation}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l9
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l11
    *arguments_line C1
@@ -65,13 +65,13 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l16
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C4 l18
    *arguments_line C1
@@ -90,13 +90,13 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:quotation}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l23
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l25
    *arguments_line C1
@@ -109,7 +109,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@example C3 l28
    *arguments_line C1
     *line_arg C1
@@ -121,7 +121,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l32
    *arguments_line C1
@@ -134,7 +134,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *normal_command@quotation C3 l35
    *arguments_line C1
     *line_arg C1
@@ -146,7 +146,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C5 l39
    *arguments_line C1
@@ -165,7 +165,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:quotation}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:Quotation 2\\n}
    *normal_command@end C1 l45
@@ -173,7 +173,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C5 l47
    *arguments_line C1
@@ -192,7 +192,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:quotation}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *preformatted C1
     {normal_text:In  example 2.\\n}
    *normal_command@end C1 l53
@@ -200,7 +200,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C5 l55
    *arguments_line C1
@@ -219,7 +219,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:quotation  text 2\\n}
    *normal_command@end C1 l61
@@ -227,7 +227,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Before quotation\\n}
@@ -242,7 +242,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:after end\\n}
   {empty_line:\\n}
@@ -259,7 +259,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:After example\\n}
   {empty_line:\\n}
@@ -278,7 +278,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:After quotation\\n}
   {empty_line:\\n}
@@ -297,7 +297,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:After example\\n}
   {empty_line:\\n}
@@ -324,14 +324,14 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:quotation}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l102
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Quotation empty out, no spaces inside\\n}
@@ -351,14 +351,14 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:quotation}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l111
    |text_arg:{quotation}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Example empty out, spaces inside\\n}
@@ -381,7 +381,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@end C1 l122
@@ -389,7 +389,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Example empty out, no spaces inside\\n}
@@ -410,7 +410,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:example}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@end C1 l131
@@ -418,7 +418,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:menu\\n}
@@ -445,7 +445,7 @@ $result_tree_text{'line_passed_and_formats'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:end menu\\n}
 ';

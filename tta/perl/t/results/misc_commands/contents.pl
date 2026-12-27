@@ -22,7 +22,7 @@ $result_tree_text{'contents'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:line following first content}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C3
    {normal_text:second }
    *normal_command@@
@@ -32,7 +32,7 @@ $result_tree_text{'contents'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:line following second content}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:Third content on the following line on his own\\n}
   *normal_command@contents C1 l5
@@ -47,7 +47,7 @@ $result_tree_text{'contents'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:eol}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:shortcontents }
   *normal_command@shortcontents C1 l8
@@ -55,7 +55,7 @@ $result_tree_text{'contents'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:eol}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C1
    {normal_text:summarycontents }
   *normal_command@summarycontents C1 l9
@@ -63,7 +63,7 @@ $result_tree_text{'contents'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:line following summarycontents}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

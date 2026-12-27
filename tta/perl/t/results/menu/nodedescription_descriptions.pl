@@ -18,7 +18,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {test of nodedescription used in menu}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:test of nodedescription used in menu}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C10 l4
    *arguments_line C1
@@ -116,7 +116,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {toto}
  |node_number:{2}
@@ -125,7 +125,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:toto}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l16 {Toto}
  |section_heading_number:{1}
  |section_level:{1}
@@ -134,7 +134,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Toto}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l18
    *line_arg C10
@@ -158,7 +158,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
      *following_arg C1
       {normal_text:a}
     {normal_text:nexpected}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {titi}
  |node_number:{3}
@@ -167,7 +167,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:titi}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l21 {Titi}
  |section_heading_number:{2}
  |section_level:{1}
@@ -176,13 +176,13 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Titi}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l23
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:this describes titi}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l25 {other}
  |node_number:{4}
@@ -191,7 +191,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:other}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l26 {Other}
  |section_heading_number:{3}
  |section_level:{1}
@@ -200,13 +200,13 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Other}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l28
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:other comes here}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l30 {last}
  |node_number:{5}
@@ -215,7 +215,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:last}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l31 {Last}
  |section_heading_number:{4}
  |section_level:{1}
@@ -224,13 +224,13 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Last}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l33
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:we are last}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l35 {a somewhat long node without description nor following space}
  |node_number:{6}
@@ -239,7 +239,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a somewhat long node without description nor following space}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l36 {Somewhat long}
  |section_heading_number:{5}
  |section_level:{1}
@@ -248,13 +248,13 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Somewhat long}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l38
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:not as long as the node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l40 {a very long node without description with very little space left for}
  |node_number:{7}
@@ -263,7 +263,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a very long node without description with very little space left for}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l41 {Very long}
  |section_heading_number:{6}
  |section_level:{1}
@@ -272,13 +272,13 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Very long}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l43
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:starting the desciption with a somewhat long word}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l45 {very very long node extending past the max columns and without description}
  |node_number:{8}
@@ -287,7 +287,7 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:very very long node extending past the max columns and without description}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l46 {Past max columns}
  |section_heading_number:{7}
  |section_level:{1}
@@ -296,13 +296,13 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Past max columns}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l48
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Not long}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

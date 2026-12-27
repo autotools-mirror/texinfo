@@ -37,7 +37,7 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:]}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      {normal_text:vvar}
    {normal_text:.\\n}
   {empty_line:\\n}

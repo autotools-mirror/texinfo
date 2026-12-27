@@ -15,7 +15,7 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:txiindexhyphenignore}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -24,7 +24,7 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l4
  |section_level:{0}
  |section_number:{1}
@@ -40,7 +40,7 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 l8
    *def_line C1 l8
@@ -66,13 +66,13 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l9
    |text_arg:{defcv}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defcv}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 l11
    *def_line C1 l11
@@ -98,13 +98,13 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{defcv}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defcv}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l14
   |global_command_number:{1}
@@ -112,7 +112,7 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fn}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

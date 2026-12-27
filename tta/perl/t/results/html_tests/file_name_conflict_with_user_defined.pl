@@ -18,7 +18,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chapter 1}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 l5 {Chap 1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{myanchor}
@@ -59,7 +59,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C1 l10 {Chap 2}
  |section_heading_number:{2}
  |section_level:{1}
@@ -68,7 +68,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

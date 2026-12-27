@@ -27,7 +27,7 @@ $result_tree_text{'format_on_first_footnote_line'} = '*document_root C1
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:quotation}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
@@ -46,7 +46,7 @@ $result_tree_text{'format_on_first_footnote_line'} = '*document_root C1
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:example}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      {empty_line:\\n}
    {normal_text:\\n}
 ';

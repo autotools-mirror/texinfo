@@ -14,7 +14,7 @@ $result_tree_text{'anchor_not_closed'} = '*document_root C1
   *normal_command@anchor C1 l1
    *brace_arg C3
     {normal_text:my anchor}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
     {empty_line:\\n}
 ';
 

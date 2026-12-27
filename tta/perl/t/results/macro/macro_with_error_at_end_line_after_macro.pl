@@ -22,7 +22,7 @@ $result_tree_text{'macro_with_error_at_end_line_after_macro'} = '*document_root 
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>

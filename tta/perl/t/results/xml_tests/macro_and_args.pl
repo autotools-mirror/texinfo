@@ -21,7 +21,7 @@ $result_tree_text{'macro_and_args'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C2 l4
    |macro_name:{bad}
@@ -32,7 +32,7 @@ $result_tree_text{'macro_and_args'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

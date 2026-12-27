@@ -27,7 +27,7 @@ $result_tree_text{'heading_commands_in_documentlanguage'} = '*document_root C1
      {normal_text: }
      *normal_command@|
      {normal_text: b}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

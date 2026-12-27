@@ -16,7 +16,7 @@ $result_tree_text{'nested_footnotes_separate'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:separate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
  *normal_command@node C3 l2 {Top}
  |node_number:{1}
  |target_identifier:{Top}
@@ -24,7 +24,7 @@ $result_tree_text{'nested_footnotes_separate'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:F}

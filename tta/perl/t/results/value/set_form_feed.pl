@@ -18,17 +18,17 @@ $result_tree_text{'set_form_feed'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: \\f }
      {raw:a\\a\\f\\\\}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:hh}
-     {spaces_after_argument:\\f\\n}
+     {ignorable_space_after:\\f\\n}
    *normal_command@set C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:ll}
-     {spaces_after_argument: \\f\\n}
+     {ignorable_space_after: \\f\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l5

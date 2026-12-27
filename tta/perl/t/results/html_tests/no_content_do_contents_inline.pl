@@ -21,7 +21,7 @@ $result_tree_text{'no_content_do_contents_inline'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C6 no_content.texi:l4 {No ccontent}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'no_content_do_contents_inline'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:No ccontent}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:No content.\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'no_content_do_contents_inline'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_content.texi:l12 {chapter}
  |node_number:{2}
@@ -62,7 +62,7 @@ $result_tree_text{'no_content_do_contents_inline'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 no_content.texi:l13 {Chapter 1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -71,7 +71,7 @@ $result_tree_text{'no_content_do_contents_inline'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter 1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:The chapter\\n}

@@ -20,14 +20,14 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
      *line_arg C3
       {spaces_before_argument: }
       *normal_command@var l2
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     *table_entry C2
      *table_term C5
       *normal_command@item C1 l3
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:a--b}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *inter_item C1
        *preformatted C3
         *index_entry_command@cindex C1 l4
@@ -35,22 +35,22 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
          *line_arg C3
           {spaces_before_argument: }
           {normal_text:index entry between item and itemx}
-          {spaces_after_argument:\\n}
+          {ignorable_space_after:\\n}
         *normal_command@c C1
          *line_following_arg C3
           {spaces_before_argument: }
           {raw:and a comment}
-          {spaces_after_argument:\\n}
+          {ignorable_space_after:\\n}
         *normal_command@comment C1
          *line_following_arg C3
           {spaces_before_argument: }
           {raw:and another comment}
-          {spaces_after_argument:\\n}
+          {ignorable_space_after:\\n}
       *normal_command@itemx C1 l7
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:b}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
       *inter_item C1
        *preformatted C1
         {empty_line:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:c}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      *table_definition C1
       *preformatted C1
        {normal_text:l--ine\\n}
@@ -68,19 +68,19 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
        *line_arg C3
         {spaces_before_argument: }
         {normal_text:d}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     *normal_command@end C1 l12
     |text_arg:{table}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:table}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l13
    |text_arg:{example}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

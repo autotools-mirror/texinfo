@@ -18,14 +18,14 @@ $result_tree_text{'bad_ifclear_argument'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:#something}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     >{raw:R#something\\n}
     >*normal_command@end C1 l4
     >|text_arg:{ifclear}
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifclear}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    {empty_line:\\n}
   *preamble
 ';

@@ -18,7 +18,7 @@ $result_tree_text{'anchor_and_spaces'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C7 l2 {Element}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'anchor_and_spaces'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Element}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{anchor-0}
    *brace_arg C1

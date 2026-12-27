@@ -20,7 +20,7 @@ $result_tree_text{'known_encoding'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:latin1}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C2 l4 {Top}
  |node_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'known_encoding'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

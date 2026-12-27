@@ -22,7 +22,7 @@ $result_tree_text{'modified_translation'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:fr }
@@ -36,7 +36,7 @@ $result_tree_text{'modified_translation'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:pt}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:pt }

@@ -577,7 +577,7 @@ sub _new_node($$;$$) {
   my $spaces_after_text = '';
   my $tree_space_after;
   if ($node_tree->{'contents'}->[-1]->{'type'}
-                                        eq 'spaces_after_argument') {
+                                        eq 'ignorable_space_after') {
     $tree_space_after = pop @{$node_tree->{'contents'}};
   } elsif (scalar(@{$node_tree->{'contents'}}) > 0
              and $node_tree->{'contents'}->[-1]->{'text'}
@@ -636,7 +636,7 @@ sub _new_node($$;$$) {
     } else {
       $space_after
          = Texinfo::TreeElement::new({'text' => $spaces_after_text,
-                                      'type' => 'spaces_after_argument'});
+                                      'type' => 'ignorable_space_after'});
     }
     if (defined($tree_space_before)) {
       $space_before = $tree_space_before;
@@ -910,7 +910,7 @@ sub insert_nodes_for_sectioning_commands($;$) {
               # readd end of line
               push @{$node_name_arg->{'contents'}},
                 Texinfo::TreeElement::new({'text' => "\n",
-                                           'type' => 'spaces_after_argument'});
+                                           'type' => 'ignorable_space_after'});
             }
           }
         } elsif (exists($section_relations->{'section_directions'})

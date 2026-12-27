@@ -19,7 +19,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:glossary}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 glossary.texi:l5
    |formal_args:A{}
@@ -32,7 +32,7 @@ $result_tree_text{'glossary'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C5 glossary.texi:l9
    |formal_args:A{}
@@ -47,7 +47,7 @@ $result_tree_text{'glossary'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C19 glossary.texi:l15
    |formal_args:A{id|name|text}
@@ -76,7 +76,7 @@ $result_tree_text{'glossary'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 glossary.texi:l35 {Top}
  |node_number:{1}
@@ -85,7 +85,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C6 glossary.texi:l36 {Top}
  |section_level:{0}
  |section_number:{1}
@@ -93,7 +93,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 glossary.texi:l38
    *arguments_line C1
@@ -114,7 +114,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C15
    {normal_text:The }
@@ -151,7 +151,7 @@ $result_tree_text{'glossary'} = '*document_root C5
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifhtml}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifnothtml C3 glossary.texi:l42:@gentry
      >*arguments_line C1
@@ -163,12 +163,12 @@ $result_tree_text{'glossary'} = '*document_root C5
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifnothtml}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    *normal_command@unmacro C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:expandglossary}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@macro C8 glossary.texi:l42:@gentry
    |formal_args:A{glossary}
    |macro_name:{expandglossary}
@@ -191,12 +191,12 @@ $result_tree_text{'glossary'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@unmacro C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:glossarytext}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@macro C5 glossary.texi:l42:@expandglossary
    |formal_args:A{}
    |macro_name:{glossarytext}
@@ -214,7 +214,7 @@ $result_tree_text{'glossary'} = '*document_root C5
       {normal_text:macro}
       >SOURCEMARKS
       >macro_expansion<end;2><p:5>
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {normal_text: is used in many cases while\\n}
    >SOURCEMARKS
    >macro_expansion<start;3><p:29>
@@ -247,7 +247,7 @@ $result_tree_text{'glossary'} = '*document_root C5
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifhtml}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    >ignored_conditional_block<2><p:1>
     >*normal_command@ifnothtml C3 glossary.texi:l43:@gentry
      >*arguments_line C1
@@ -259,12 +259,12 @@ $result_tree_text{'glossary'} = '*document_root C5
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:ifnothtml}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    *normal_command@unmacro C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:expandglossary}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@macro C8 glossary.texi:l43:@gentry
    |formal_args:A{glossary}
    |macro_name:{expandglossary}
@@ -287,12 +287,12 @@ $result_tree_text{'glossary'} = '*document_root C5
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@unmacro C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:glossarytext}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@macro C5 glossary.texi:l43:@expandglossary
    |formal_args:A{}
    |macro_name:{glossarytext}
@@ -310,7 +310,7 @@ $result_tree_text{'glossary'} = '*document_root C5
       {normal_text:macro}
       >SOURCEMARKS
       >macro_expansion<end;4><p:5>
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {normal_text: is quite specific\\n}
   {empty_line:\\n}
  *normal_command@node C1 glossary.texi:l45 {glossary}
@@ -320,7 +320,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:glossary}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C6 glossary.texi:l46 {glossary}
  |section_heading_number:{1}
  |section_level:{1}
@@ -329,7 +329,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:glossary}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;5>

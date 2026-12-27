@@ -23,7 +23,7 @@ $result_tree_text{'top_node_top_contents'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C1 l4 {Texinfo modules documentation}
  |section_level:{0}
  |section_number:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'top_node_top_contents'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Texinfo modules documentation}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

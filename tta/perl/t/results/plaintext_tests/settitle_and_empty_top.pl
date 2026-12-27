@@ -15,7 +15,7 @@ $result_tree_text{'settitle_and_empty_top'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:Title}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@top C2 l3
  |section_level:{0}

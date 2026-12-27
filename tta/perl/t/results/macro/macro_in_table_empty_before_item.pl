@@ -21,14 +21,14 @@ $result_tree_text{'macro_in_table_empty_before_item'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@table C4 l4
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      *normal_command@code l4
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     {normal_text:}
     >SOURCEMARKS
@@ -42,13 +42,13 @@ $result_tree_text{'macro_in_table_empty_before_item'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:citem}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{table}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:table}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

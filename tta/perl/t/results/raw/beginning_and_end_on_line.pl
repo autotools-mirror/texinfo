@@ -18,39 +18,39 @@ $result_tree_text{'beginning_and_end_on_line'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:in tex}
-      {spaces_after_argument: }
+      {ignorable_space_after: }
     *normal_command@end C1 l2
     |text_arg:{tex}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:tex}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@verbatim C2 l4
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:in verbatim}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    *normal_command@end C1 l4
    |text_arg:{verbatim}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:verbatim}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@html C2 l6
    *arguments_line C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:in html}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    *normal_command@end C1 l6
    |text_arg:{html}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:html}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

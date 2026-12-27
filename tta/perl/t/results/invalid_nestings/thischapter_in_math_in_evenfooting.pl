@@ -20,7 +20,7 @@ $result_tree_text{'thischapter_in_math_in_evenfooting'} = '*document_root C1
       *brace_arg C2
        {normal_text:aa }
        *normal_command@thischapter
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

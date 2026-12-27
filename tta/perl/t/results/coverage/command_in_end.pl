@@ -23,7 +23,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
       *normal_command@code C1 l3
        *brace_container C1
         {normal_text:quotation}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@quotation C4 l5
     *arguments_line C1
@@ -39,7 +39,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
        *normal_command@code C1 l7
         *brace_container C1
          {normal_text:uotation}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@quotation C4 l9
      *arguments_line C1
@@ -55,7 +55,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
         *normal_command@code C1 l11
          *brace_container C1
           {normal_text:otation}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
      {empty_line:\\n}
      *normal_command@quotation C10 l13
       *arguments_line C1
@@ -72,7 +72,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
           *brace_container C1
            {normal_text:atio}
          {normal_text:n}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
       {empty_line:\\n}
       *normal_command@quotation C3 l17
        *arguments_line C1
@@ -88,7 +88,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
          *normal_command@asis C1 l19
           *brace_container
          {normal_text:uotation}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
       {empty_line:\\n}
       *normal_command@quotation C3 l21
        *arguments_line C1
@@ -104,7 +104,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
          *normal_command@asis C1 l23
           *brace_container
          {normal_text:otation}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
       {empty_line:\\n}
       *normal_command@quotation C3 l25
        *arguments_line C1
@@ -120,7 +120,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
          *normal_command@asis C1 l27
           *brace_container
          {normal_text:ation}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
       {empty_line:\\n}
       *normal_command@verbatim C3 l29
        *arguments_line C1

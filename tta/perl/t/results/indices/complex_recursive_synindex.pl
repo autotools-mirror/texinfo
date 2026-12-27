@@ -18,7 +18,7 @@ $result_tree_text{'complex_recursive_synindex'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C38 l2 {chap}
  |node_isindex:{1}
  |node_number:{2}
@@ -27,82 +27,82 @@ $result_tree_text{'complex_recursive_synindex'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defindex C1 l4
   |misc_args:A{aaa}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:aaa}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@defindex C1 l5
   |misc_args:A{bbb}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:bbb}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@defindex C1 l6
   |misc_args:A{ccc}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ccc}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@defindex C1 l7
   |misc_args:A{ddd}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ddd}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@defindex C1 l8
   |misc_args:A{eee}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:eee}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@synindex C1 l10
   |misc_args:A{aaa|bbb}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:aaa bbb}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@synindex C1 l11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:bbb aaa}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@synindex C1 l13
   |misc_args:A{ccc|aaa}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ccc aaa}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@synindex C1 l14
   |misc_args:A{ddd|bbb}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ddd bbb}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@eeeindex C1 l15
   |element_node:{chap}
   |index_entry:I{eee,1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:e before synindex}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@synindex C1 l17
   |misc_args:A{eee|ddd}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:eee ddd}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@synindex C1 l18
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:bbb eee}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cccindex C1 l20
   |element_node:{chap}
@@ -110,35 +110,35 @@ $result_tree_text{'complex_recursive_synindex'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:c index}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@bbbindex C1 l21
   |element_node:{chap}
   |index_entry:I{bbb,1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:b entry}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@aaaindex C1 l22
   |element_node:{chap}
   |index_entry:I{aaa,1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a entry}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@dddindex C1 l23
   |element_node:{chap}
   |index_entry:I{ddd,1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:d index}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *index_entry_command@eeeindex C1 l24
   |element_node:{chap}
   |index_entry:I{eee,2}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:e index}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:bbb\\n}
@@ -148,7 +148,7 @@ $result_tree_text{'complex_recursive_synindex'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:bbb}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:aaa\\n}
@@ -158,7 +158,7 @@ $result_tree_text{'complex_recursive_synindex'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:aaa}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:ccc\\n}
@@ -168,7 +168,7 @@ $result_tree_text{'complex_recursive_synindex'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ccc}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:ddd\\n}
@@ -178,7 +178,7 @@ $result_tree_text{'complex_recursive_synindex'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:ddd}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:eee\\n}
@@ -188,7 +188,7 @@ $result_tree_text{'complex_recursive_synindex'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:eee}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

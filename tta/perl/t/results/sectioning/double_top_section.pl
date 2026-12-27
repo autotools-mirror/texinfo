@@ -19,7 +19,7 @@ $result_tree_text{'double_top_section'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:First top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:First top.\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'double_top_section'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Second top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Second top.\\n}

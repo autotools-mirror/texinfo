@@ -65,7 +65,7 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:docbook}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if docbook spaces }
     *brace_arg C2
@@ -79,7 +79,7 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:tex}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if tex spaces }
     *brace_arg C2

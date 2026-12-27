@@ -21,7 +21,7 @@ $result_tree_text{'ignore_spaces_and_comments'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:ignore}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@ignore C3 l5
     *arguments_line C1
@@ -33,7 +33,7 @@ $result_tree_text{'ignore_spaces_and_comments'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:ignore}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@ignore C3 l9
     *arguments_line C1
@@ -42,14 +42,14 @@ $result_tree_text{'ignore_spaces_and_comments'} = '*document_root C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:no space comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     {raw:Comment\\n}
     *normal_command@end C1 l11
     |text_arg:{ignore}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:ignore}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@ignore C3 l13
     *arguments_line C1
@@ -59,14 +59,14 @@ $result_tree_text{'ignore_spaces_and_comments'} = '*document_root C1
        *line_following_arg C3
         {spaces_before_argument: }
         {raw:space comment}
-        {spaces_after_argument:\\n}
+        {ignorable_space_after:\\n}
     {raw:Space Comment\\n}
     *normal_command@end C1 l15
     |text_arg:{ignore}
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:ignore}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@ignore C3 l17
     *arguments_line C1
@@ -81,7 +81,7 @@ $result_tree_text{'ignore_spaces_and_comments'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:ignore}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

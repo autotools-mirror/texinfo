@@ -24,7 +24,7 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C1 l6
@@ -52,7 +52,7 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     *normal_command@:
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l11 {@asis{ }}
   *arguments_line C1
    *line_arg C3
@@ -60,7 +60,7 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
     *normal_command@asis C1 l11
      *brace_container C1
       {normal_text: }
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chapter}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C8 l5 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C7 l7
   |float_number:{1.1}
@@ -57,7 +57,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:no type}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:no type\\n}
    *normal_command@caption C1 l9
@@ -75,7 +75,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C7 l13
   |float_number:{1.1}
@@ -89,7 +89,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:with type}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:Something with\\n}
    *normal_command@caption C1 l15
@@ -107,7 +107,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C7 l19
   |float_number:{1.1}
@@ -121,7 +121,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:my figure}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:In figure\\n}
    *normal_command@caption C1 l21
@@ -139,7 +139,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C8 l25 {refs}
  |section_heading_number:{2}
@@ -150,7 +150,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:refs}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C10
    *normal_command@xref C1 l27
@@ -341,7 +341,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:lists}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l47
   |float_type:{}
@@ -354,14 +354,14 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Figure}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@listoffloats C1 l49
   |float_type:{Thing}
   |global_command_number:{3}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Thing}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

@@ -68,7 +68,7 @@ new_block_command (ELEMENT *element)
   ELEMENT *end = new_command_element (CM_end);
   ELEMENT *end_args = new_element (ET_line_arg);
   ELEMENT *end_spaces_before = new_text_element (ET_spaces_before_argument);
-  ELEMENT *end_spaces_after = new_text_element (ET_spaces_after_argument);
+  ELEMENT *end_spaces_after = new_text_element (ET_ignorable_space_after);
   ELEMENT *command_name_text = new_text_element (ET_normal_text);
   const char *command_name = builtin_command_name (element->e.c->cmd);
 
@@ -613,7 +613,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
 
   text_init (&spaces_after_argument);
   text_append (&spaces_after_argument, "");
-  if (last_content && last_content->type == ET_spaces_after_argument)
+  if (last_content && last_content->type == ET_ignorable_space_after)
     {
       tree_spaces_after = pop_element_from_contents (node_tree);
     }
@@ -656,7 +656,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
         spaces_after = tree_spaces_after;
       else
         {
-          spaces_after = new_text_element (ET_spaces_after_argument);
+          spaces_after = new_text_element (ET_ignorable_space_after);
           text_append (spaces_after->e.text, spaces_after_argument.text);
         }
 
@@ -1195,7 +1195,7 @@ insert_nodes_for_sectioning_commands (DOCUMENT *document,
                                 }
                               /* readd end of line */
                               ELEMENT *spaces_after_arg
-                                = new_text_element (ET_spaces_after_argument);
+                                = new_text_element (ET_ignorable_space_after);
                               text_append_n (spaces_after_arg->e.text, "\n", 1);
                               add_to_contents_as_array (node_name_arg,
                                                         spaces_after_arg);

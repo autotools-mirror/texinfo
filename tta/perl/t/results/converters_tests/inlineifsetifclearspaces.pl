@@ -18,7 +18,7 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:aaa}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg C2
      {spaces_before_argument: }
      {normal_text:iclear first }
@@ -30,7 +30,7 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:aaa}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: ifset first }
    {normal_text:.\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:aaa}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifclear C3 l9
@@ -47,7 +47,7 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:aaa}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: ifclear second }
    {normal_text:.\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
     *brace_arg C3
      {spaces_before_argument: }
      {normal_text:aaa}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
     *brace_arg C2
      {spaces_before_argument: }
      {normal_text:ifset second }

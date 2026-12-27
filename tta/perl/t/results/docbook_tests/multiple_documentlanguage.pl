@@ -17,7 +17,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:ja}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l4 {top}
  |section_level:{0}
  |section_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
  |node_number:{2}
@@ -43,7 +43,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l7 {Chap no new language}
  |section_heading_number:{1}
  |section_level:{1}
@@ -52,7 +52,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chap no new language}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l9
   |global_command_number:{2}
@@ -60,7 +60,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l10 {chapter fr}
  |node_number:{3}
  |target_identifier:{chapter-fr}
@@ -68,7 +68,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l11 {chapter fr}
  |section_heading_number:{2}
  |section_level:{1}
@@ -77,7 +77,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l13
   |global_command_number:{3}
@@ -85,7 +85,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:pt}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l14 {subnode pt}
  |node_number:{4}
  |target_identifier:{subnode-pt}
@@ -93,7 +93,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subnode pt}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C3 l15 {section pt}
  |section_heading_number:{2.1}
  |section_level:{2}
@@ -102,7 +102,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section pt}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l17
   |global_command_number:{4}
@@ -110,7 +110,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C1 l18 {subnode fr}
  |node_number:{5}
  |target_identifier:{subnode-fr}
@@ -118,7 +118,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:subnode fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C2 l19 {section fr}
  |section_heading_number:{2.2}
  |section_level:{2}
@@ -127,7 +127,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section fr}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

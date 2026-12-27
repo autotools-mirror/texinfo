@@ -27,7 +27,7 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
        {normal_text:html}
       *brace_arg C1
        {normal_text:</strong>}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C2 l4
  |section_level:{0}
  |section_number:{1}
@@ -63,7 +63,7 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
       {normal_text:html}
      *brace_arg C1
       {normal_text:</code>}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l7 {@inlineraw{html,<span class="test">}One@inlineraw{html,</span>}}
  |section_heading_number:{1}
  |section_level:{1}
@@ -84,7 +84,7 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
       {normal_text:html}
      *brace_arg C1
       {normal_text:</span>}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

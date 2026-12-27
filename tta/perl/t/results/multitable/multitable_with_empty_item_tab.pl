@@ -21,7 +21,7 @@ $result_tree_text{'multitable_with_empty_item_tab'} = '*document_root C1
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:0.3 0.7}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *multitable_body C3
     *row C2
     |row_number:{1}
@@ -58,7 +58,7 @@ $result_tree_text{'multitable_with_empty_item_tab'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

@@ -33,7 +33,7 @@ $result_tree_text{'adjacent_defline'} = '*document_root C1
       *def_line_arg C1
        {normal_text:bar}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@defline C1 l3
    |def_command:{defline}
    |original_def_cmdname:{defline}
@@ -57,7 +57,7 @@ $result_tree_text{'adjacent_defline'} = '*document_root C1
       *def_line_arg C1
        {normal_text:baz2}
      {delimiter:)}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:description\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'adjacent_defline'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:defblock}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

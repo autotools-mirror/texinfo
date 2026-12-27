@@ -20,7 +20,7 @@ $result_tree_text{'chapter_node_before_and_after_part'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l3 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'chapter_node_before_and_after_part'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'chapter_node_before_and_after_part'} = '*document_root C6
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@part C2 l9 {part}
  |global_command_number:{1}
@@ -60,7 +60,7 @@ $result_tree_text{'chapter_node_before_and_after_part'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:part}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {after}
  |node_number:{2}
@@ -69,7 +69,7 @@ $result_tree_text{'chapter_node_before_and_after_part'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:after}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l12 {chapter 2}
  |section_heading_number:{2}
  |section_level:{1}
@@ -78,7 +78,7 @@ $result_tree_text{'chapter_node_before_and_after_part'} = '*document_root C6
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l14
   |global_command_number:{1}

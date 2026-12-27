@@ -204,7 +204,7 @@ text_contents_to_plain_text (ELEMENT *e, int *superfluous_arg)
       if (type_data[e1->type].flags & TF_text)
         {
           if (e1->type == ET_spaces_before_argument
-              || e1->type == ET_spaces_after_argument)
+              || e1->type == ET_ignorable_space_after)
             continue;
           if (e1->e.text->end > 0)
             ADD(e1->e.text->text, e1->e.text->end);
@@ -1138,15 +1138,15 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
             break;
 
           spaces_element
-            = isolate_trailing_spaces_element (ET_spaces_after_argument,
+            = isolate_trailing_spaces_element (ET_ignorable_space_after,
                                                last_element);
           if (spaces_element == last_element)
             {
               if (last_element->type != ET_empty_line)
                 /* keep some special spaces as is when they carry an interesting
                    information and should not be ignored in most cases as
-                   spaces_after_argument should */
-                spaces_element->type = ET_spaces_after_argument;
+                   ignorable_space_after should */
+                spaces_element->type = ET_ignorable_space_after;
               else
                 {
                   debug ("C|NOT ISOLATING SPACES ONLY %zu %s", i,
@@ -2507,11 +2507,11 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
         {
           if (cmd == CM_subentry)
             isolate_trailing_space (current,
-                                    ET_spaces_after_argument);
+                                    ET_ignorable_space_after);
           else
                /* an internal and temporary space type that is converted to
                   a normal space if followed by text or a
-                  "spaces_after_argument" if followed by spaces only when the
+                  "ignorable_space_after" if followed by spaces only when the
                   index or subentry command is done. */
             isolate_trailing_space (current,
                                 ET_internal_spaces_before_brace_in_index);

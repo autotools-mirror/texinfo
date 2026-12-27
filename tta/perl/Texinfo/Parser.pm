@@ -566,7 +566,7 @@ I<arguments_line> container @-command.
 The default type for text elements.  Used when a more specific type is not
 needed.
 
-=item spaces_after_argument text
+=item ignorable_space_after text
 
 Spaces after @-command arguments before a comma, a closing brace or at end of
 line.  Spaces appearing before an @-command that are ignorable (spaces

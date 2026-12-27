@@ -18,7 +18,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2
  |section_level:{0}
  |section_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:One:}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l7 {One:}
  |section_heading_number:{1}
  |section_level:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:One:}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:AA.\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
      *brace_container C1
       {normal_text:(}
     {normal_text:Two)}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C3 l11 {(Two)}
  |section_heading_number:{2}
  |section_level:{1}
@@ -70,7 +70,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:(Two)}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:AA.\\n}

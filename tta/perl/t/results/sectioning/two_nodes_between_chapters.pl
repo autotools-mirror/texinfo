@@ -25,7 +25,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ NodeForward: [U1]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
@@ -74,7 +74,7 @@ NodeForward: [U1]
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U1 unit{C3}{S:@chapter 1 chapter c1}{n:chapter 1}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -113,7 +113,7 @@ NodeBack: [U0]
    |normalized_target:{Top}
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C2 l11 {chapter c1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -122,7 +122,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter c1}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l13 {node between chapters}
  |node_number:{3}
@@ -131,7 +131,7 @@ NodeBack: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:node between chapters}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 U2 unit{C2}{S:@chapter 2 chapter c2}{n:chapter 2}
 unit_directions:D[prev->[U1]]
@@ -150,7 +150,7 @@ NodeUp: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter 2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C1 l16 {chapter c2}
  |section_heading_number:{2}
  |section_level:{1}
@@ -159,7 +159,7 @@ NodeUp: [U0]
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter c2}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

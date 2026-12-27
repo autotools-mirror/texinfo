@@ -20,7 +20,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes_transliterate'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l3 {Top}
  |section_level:{0}
  |section_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes_transliterate'} = '*document_ro
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
@@ -89,7 +89,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes_transliterate'} = '*document_ro
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {A @sc{sc @~n @aa{} @TeX{}} node @"i @"{@dotless{i}} @`{@=E} @l{} @,{@\'C} @exclamdown{}}
  |node_number:{2}
@@ -138,7 +138,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes_transliterate'} = '*document_ro
     {normal_text: }
     *normal_command@exclamdown C1 l9
      *brace_container
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C5 l10 {A @sc{sc} node @"i @"{@dotless{i}} @`{@=E} @l{} @,{@\'C} @exclamdown{}}
  |section_heading_number:{1}
  |section_level:{1}
@@ -178,7 +178,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes_transliterate'} = '*document_ro
     {normal_text: }
     *normal_command@exclamdown C1 l10
      *brace_container
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:see }

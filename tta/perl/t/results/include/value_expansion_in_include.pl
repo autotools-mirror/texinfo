@@ -18,13 +18,13 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:incl-incl.txi}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:test - in the variable name, and concatenation of text after.}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -32,13 +32,13 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:incl-incl.tx}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:test - in the variable name, and concatenation of text before and after.}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
      {spaces_before_argument: }
@@ -46,7 +46,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:ncl-incl.tx}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l10 {Top}
@@ -56,7 +56,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@node C18 l11 {chap}
  |node_number:{2}
  |target_identifier:{chap}
@@ -64,7 +64,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    {normal_text:testvar include: }
@@ -82,7 +82,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >{normal_text:incl-incl.txi}
       >>SOURCEMARKS
       >>value_expansion<end;1><p:13>
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    {normal_text:This is the }
    *normal_command@emph C1 incl-incl.txi:l1
     *brace_container C1
@@ -106,7 +106,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     {normal_text:incl-incl.txi}
     >SOURCEMARKS
     >value_expansion<end;2><p:13>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *paragraph C4
@@ -125,7 +125,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >{normal_text:incl-incl.txi}
       >>SOURCEMARKS
       >>value_expansion<end;3><p:12>
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    {normal_text:This is the }
    *normal_command@emph C1 incl-incl.txi:l1
     *brace_container C1
@@ -149,7 +149,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     {normal_text:incl-incl.txi}
     >SOURCEMARKS
     >value_expansion<end;4><p:12>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *paragraph C4
@@ -167,7 +167,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
         >>*brace_container C1
          >>{normal_text:test_var}
       >>value_expansion<end;5><p:12>
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
    {normal_text:This is the }
    *normal_command@emph C1 incl-incl.txi:l1
     *brace_container C1
@@ -190,7 +190,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >*brace_container C1
        >{normal_text:test_var}
     >value_expansion<end;6><p:12>
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

@@ -24,7 +24,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l7
    |formal_args:A{arg1}
@@ -37,7 +37,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@linemacro C3 l11
    |formal_args:A{name|rest}
@@ -50,7 +50,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:linemacro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
@@ -92,7 +92,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
        >macro_expansion<end;1>
         *brace_container C1
          {normal_text:arg1}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l15:@mylinecommand
    |text_arg:{defblock}
     *line_arg C3
@@ -100,7 +100,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
      {normal_text:defblock}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:8>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >linemacro_expansion<start;2><p:1>
@@ -166,7 +166,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
        {normal_text:remaining}
        >SOURCEMARKS
        >linemacro_expansion<end;3><p:9>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l17:@mylinecommand
    |text_arg:{defblock}
     *line_arg C3
@@ -174,7 +174,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
      {normal_text:defblock}
      >SOURCEMARKS
      >linemacro_expansion<end;2><p:8>
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

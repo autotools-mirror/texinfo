@@ -18,7 +18,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@ref C2 l3
@@ -64,22 +64,22 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:aaa}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      {spaces_before_argument: }
      *normal_command@ 
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:ggg}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
     *brace_arg C3
      {spaces_before_argument: }
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:fff}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C1
        {spaces_before_argument:\\n}

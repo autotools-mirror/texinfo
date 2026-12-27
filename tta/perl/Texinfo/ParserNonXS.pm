@@ -3152,8 +3152,8 @@ sub _set_non_ignored_space_in_index_before_command($) {
   my $pending_spaces_element;
   foreach my $element (@{$content->{'contents'}}) {
     if ($element->{'type'} eq 'internal_spaces_before_brace_in_index') {
-      # set to "spaces_after_argument" in case there are only spaces after
-      $element->{'type'} = 'spaces_after_argument';
+      # set to "ignorable_space_after" in case there are only spaces after
+      $element->{'type'} = 'ignorable_space_after';
       $pending_spaces_element = $element;
     } elsif (defined($pending_spaces_element)
              and not ((exists($element->{'cmdname'})
@@ -3355,9 +3355,9 @@ sub _isolate_leading_trailing($$;$) {
       if ($last_element->{'text'} !~ /\S/) {
         # keep some special spaces as is when they carry an interesting
         # information and should not be ignored in most cases as
-        # spaces_after_argument should
+        # ignorable_space_after should
         if ($e_type ne 'empty_line') {
-          $last_element->{'type'} = 'spaces_after_argument';
+          $last_element->{'type'} = 'ignorable_space_after';
         } else {
           print STDERR "NOT ISOLATING SPACES ONLY $i $e_type\n"
             if (defined($self) and $self->{'conf'}->{'DEBUG'});
@@ -3365,7 +3365,7 @@ sub _isolate_leading_trailing($$;$) {
       } else {
         my $new_space_element
           = _isolate_trailing_spaces_element($last_element,
-                                             'spaces_after_argument');
+                                             'ignorable_space_after');
         if (defined($new_space_element)) {
           splice(@{$current->{'contents'}}, $i +1, 0, $new_space_element);
         }
@@ -3812,7 +3812,7 @@ sub _text_contents_to_plain_text($) {
     # in filenames).
     if (exists($c->{'text'})) {
       if ($c->{'type'} eq 'spaces_before_argument'
-          or $c->{'type'} eq 'spaces_after_argument') {
+          or $c->{'type'} eq 'ignorable_space_after') {
         next;
       }
       $text .= $c->{'text'};
@@ -7808,11 +7808,11 @@ sub _process_remaining_on_line($$$$) {
         and _is_index_element($self, $current->{'parent'})) {
       if ($command eq 'subentry') {
         # isolate spaces appearing before the @subentry
-        _isolate_trailing_space($current, 'spaces_after_argument');
+        _isolate_trailing_space($current, 'ignorable_space_after');
       } else {
         # an internal and temporary space type that is converted to
         # a normal space if followed by text or a
-        # "spaces_after_argument" if followed by spaces only when the
+        # "ignorable_space_after" if followed by spaces only when the
         # index or subentry command is done.
         _isolate_trailing_space($current,
                                 'internal_spaces_before_brace_in_index');

@@ -21,7 +21,7 @@ $result_tree_text{'multitable_item_in_index'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:bbb}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *before_item C1
     *index_entry_command@vindex C1 l2
     |index_entry:I{vr,1}
@@ -29,13 +29,13 @@ $result_tree_text{'multitable_item_in_index'} = '*document_root C1
       {spaces_before_argument: }
       {spaces_before_argument: }
       {normal_text:on item line}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:multitable}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

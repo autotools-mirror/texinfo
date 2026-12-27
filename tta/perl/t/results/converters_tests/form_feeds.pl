@@ -18,7 +18,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C40 l3 {chapnode}
  |node_number:{2}
@@ -27,7 +27,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chap\\fnode}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   {empty_line:\\f \\f\\n}
   {empty_line:\\n}
@@ -115,18 +115,18 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:example}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l26
    *line_arg C3
     {spaces_before_argument: \\f }
     {normal_text:around center}
-    {spaces_after_argument: \\f\\n}
+    {ignorable_space_after: \\f\\n}
   *normal_command@center C1 l27
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:in \\fcenter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@indicateurl C1 l29
@@ -146,32 +146,32 @@ $result_tree_text{'form_feeds'} = '*document_root C3
       *bracketed_arg C3 l31
        {spaces_before_argument: \\f}
        {normal_text:truc}
-       {spaces_after_argument: }
+       {ignorable_space_after: }
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l31
        {spaces_before_argument: }
        {normal_text:machin}
-       {spaces_after_argument: }
+       {ignorable_space_after: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l31
        {spaces_before_argument: }
        {normal_text:bidule}
-       {spaces_after_argument: }
+       {ignorable_space_after: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l31
        {spaces_before_argument: \\f }
        {normal_text:chose}
-       {spaces_after_argument: \\f}
+       {ignorable_space_after: \\f}
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l31
        {spaces_before_argument:  }
        {normal_text:arg}
-       {spaces_after_argument:\\f }
-     {spaces_after_argument: \\f\\n}
+       {ignorable_space_after:\\f }
+     {ignorable_space_after: \\f\\n}
    *normal_command@deffnx C1 l32
    |def_command:{deffn}
    |element_node:{chap-node}
@@ -183,32 +183,32 @@ $result_tree_text{'form_feeds'} = '*document_root C3
       *bracketed_arg C3 l32
        {spaces_before_argument: \\f}
        {normal_text:xtruc}
-       {spaces_after_argument: }
+       {ignorable_space_after: }
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l32
        {spaces_before_argument: }
        {normal_text:xmachin}
-       {spaces_after_argument: }
+       {ignorable_space_after: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l32
        {spaces_before_argument: }
        {normal_text:xbidule}
-       {spaces_after_argument: }
+       {ignorable_space_after: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l32
        {spaces_before_argument: \\f }
        {normal_text:xchose}
-       {spaces_after_argument: \\f}
+       {ignorable_space_after: \\f}
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l32
        {spaces_before_argument:  }
        {normal_text:xarg}
-       {spaces_after_argument:\\f }
-     {spaces_after_argument: \\f\\n}
+       {ignorable_space_after:\\f }
+     {ignorable_space_after: \\f\\n}
    *def_item C1
     *paragraph C1
      {normal_text:T\\n}
@@ -217,7 +217,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C9 l36
   |float_type:{}
@@ -258,7 +258,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument: \\f\\n}
+     {ignorable_space_after: \\f\\n}
   {empty_line:\\n}
   *normal_command@float C3 l42
   |float_number:{1}
@@ -269,11 +269,11 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:type}
-     {spaces_after_argument: \\f}
+     {ignorable_space_after: \\f}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:fl}
-     {spaces_after_argument: \\f\\n}
+     {ignorable_space_after: \\f\\n}
    *paragraph C1
     {normal_text:in float\\n}
    *normal_command@end C1 l44
@@ -281,7 +281,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l46
   |float_type:{type}
@@ -289,7 +289,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:type}
-    {spaces_after_argument: \\f\\n}
+    {ignorable_space_after: \\f\\n}
   {empty_line:\\n}
 ';
 

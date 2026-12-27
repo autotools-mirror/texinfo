@@ -18,7 +18,7 @@ $result_tree_text{'automatic_menu_with_heading'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C6 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'automatic_menu_with_heading'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@xrefautomaticsectiontitle C1 l4
   |global_command_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'automatic_menu_with_heading'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:on}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l6
@@ -51,14 +51,14 @@ $result_tree_text{'automatic_menu_with_heading'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:heading or chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *normal_command@heading C1 l9
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Heading}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l11 {Chapter}
  |section_heading_number:{1}
@@ -68,7 +68,7 @@ $result_tree_text{'automatic_menu_with_heading'} = '*document_root C5
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

@@ -28,7 +28,7 @@ $result_tree_text{'cartouche_in_quotation'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:cartouche}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:end quotation\\n}
    *normal_command@end C1 l7
@@ -36,7 +36,7 @@ $result_tree_text{'cartouche_in_quotation'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:quotation}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

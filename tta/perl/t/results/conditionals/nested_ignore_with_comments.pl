@@ -48,7 +48,7 @@ $result_tree_text{'nested_ignore_with_comments'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:ignore}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
 ';
 
 

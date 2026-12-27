@@ -17,7 +17,7 @@ $result_tree_text{'itemize_line_commands_with_brace'} = '*document_root C1
      {spaces_before_argument: }
      *normal_command@bullet C1 l1
       *brace_container
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
     {spaces_before_argument: }
@@ -28,7 +28,7 @@ $result_tree_text{'itemize_line_commands_with_brace'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
@@ -36,7 +36,7 @@ $result_tree_text{'itemize_line_commands_with_brace'} = '*document_root C1
      {spaces_before_argument: }
      *normal_command@minus C1 l5
       *brace_container
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@item C2 l6
    |item_number:{1}
     {spaces_before_argument: }
@@ -47,7 +47,7 @@ $result_tree_text{'itemize_line_commands_with_brace'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

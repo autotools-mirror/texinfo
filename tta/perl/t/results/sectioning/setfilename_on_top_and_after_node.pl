@@ -18,7 +18,7 @@ $result_tree_text{'setfilename_on_top_and_after_node'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C3 l2 {In top @setfilename very badly placed setfilename
 }
  |section_level:{0}
@@ -32,14 +32,14 @@ $result_tree_text{'setfilename_on_top_and_after_node'} = '*document_root C3
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:very badly placed setfilename}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@setfilename C1 l4
   |text_arg:{a bit too late}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a bit too late}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

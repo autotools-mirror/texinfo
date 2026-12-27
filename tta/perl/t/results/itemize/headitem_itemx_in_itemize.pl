@@ -24,7 +24,7 @@ $result_tree_text{'headitem_itemx_in_itemize'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:itemx}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
     {spaces_before_argument: }
     *paragraph C1
      {normal_text:headitem\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'headitem_itemx_in_itemize'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:itemize}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
 ';
 
 

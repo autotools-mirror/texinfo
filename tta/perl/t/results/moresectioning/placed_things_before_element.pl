@@ -69,7 +69,7 @@ $result_tree_text{'placed_things_before_element'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float anchor}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:In float\\n}
    *normal_command@end C1 l19
@@ -77,7 +77,7 @@ $result_tree_text{'placed_things_before_element'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to float\\n}
@@ -107,14 +107,14 @@ $result_tree_text{'placed_things_before_element'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l28
   |index_entry:I{cp,1}
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:index entry}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@section C5 l30 {section}
  |section_heading_number:{1}
@@ -125,7 +125,7 @@ $result_tree_text{'placed_things_before_element'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to anchor\\n}

@@ -20,7 +20,7 @@ $result_tree_text{'section_before_chapter'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l3 {chapter}
  |section_heading_number:{2}
@@ -31,7 +31,7 @@ $result_tree_text{'section_before_chapter'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

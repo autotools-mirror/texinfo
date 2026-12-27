@@ -84,25 +84,25 @@ $result_tree_text{'nested_enumerate'} = '*document_root C1
           *line_arg C3
            {spaces_before_argument: }
            {normal_text:enumerate}
-           {spaces_after_argument:\\n}
+           {ignorable_space_after:\\n}
        *normal_command@end C1 l14
        |text_arg:{enumerate}
         *line_arg C3
          {spaces_before_argument: }
          {normal_text:enumerate}
-         {spaces_after_argument:\\n}
+         {ignorable_space_after:\\n}
      *normal_command@end C1 l15
      |text_arg:{enumerate}
       *line_arg C3
        {spaces_before_argument: }
        {normal_text:enumerate}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    *normal_command@end C1 l16
    |text_arg:{enumerate}
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:enumerate}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

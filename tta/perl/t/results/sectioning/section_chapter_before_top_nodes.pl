@@ -18,7 +18,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@section C2 l2 {section}
  |section_heading_number:{1}
  |section_level:{2}
@@ -27,7 +27,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:section}
-    {spaces_after_argument: \\n}
+    {ignorable_space_after: \\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chapter node}
  |node_number:{2}
@@ -36,7 +36,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter node}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@chapter C4 l5 {chapter}
  |section_heading_number:{2}
  |section_level:{2}
@@ -45,7 +45,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:chapter}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
@@ -66,7 +66,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {Top}
  |node_number:{3}
@@ -75,7 +75,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C4 l12 {top}
  |section_level:{2}
  |section_number:{3}
@@ -83,7 +83,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l14
    *arguments_line C1
@@ -104,7 +104,7 @@ $result_tree_text{'section_chapter_before_top_nodes'} = '*document_root C7
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:menu}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';
 

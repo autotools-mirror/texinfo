@@ -18,7 +18,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
  *normal_command@top C77 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:should be e`: }
@@ -346,7 +346,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:arg is command -- @dotless{i} is special-cased for HTML}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C3
    {normal_text:should be dotless i`: }
    *normal_command@` C1 l63
@@ -387,7 +387,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    *line_following_arg C3
     {spaces_before_argument: }
     {raw:arg is command -- @dotless{j}}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   *paragraph C3
    {normal_text:should be dotless j`: }
    *normal_command@` C1 l72

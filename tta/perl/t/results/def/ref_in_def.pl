@@ -20,7 +20,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:first}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C4 l4
    *def_line C1 l4
@@ -69,7 +69,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
         |node_content:A{0|0}
         |normalized_target:{myanchor}
          {normal_text:myanchor}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l5
    |def_command:{deffn}
    |element_node:{first}
@@ -116,7 +116,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
         |node_content:A{0|0}
         |normalized_target:{myanchor}
          {normal_text:myanchor}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:T\\n}
@@ -125,7 +125,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:deffn}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l9
   |target_identifier:{myanchor}

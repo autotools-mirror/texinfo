@@ -17,7 +17,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:a}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l4
    |formal_args:A{}
@@ -30,7 +30,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
@@ -39,12 +39,12 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
       >*line_arg C3
        >{spaces_before_argument: }
        >{normal_text:a}
-       >{spaces_after_argument:\\n}
+       >{ignorable_space_after:\\n}
    *normal_command@unmacro C1
     *line_following_arg C3
      {spaces_before_argument: }
      {raw:truc}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *normal_command@macro C3 l10
    |formal_args:A{}
    |macro_name:{truc}
@@ -55,7 +55,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
      >*line_arg C3
       >{spaces_before_argument: }
       >{normal_text:ifset}
-      >{spaces_after_argument:\\n}
+      >{ignorable_space_after:\\n}
     *arguments_line C1
      {macro_line: truc{}\\n}
     {raw:in ifset\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
      *line_arg C3
       {spaces_before_argument: }
       {normal_text:macro}
-      {spaces_after_argument:\\n}
+      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:in ifset\\n}

@@ -20,7 +20,7 @@ $result_tree_text{'empty_caption'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:Top}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@float C5 l4
   |float_number:{1}
@@ -33,7 +33,7 @@ $result_tree_text{'empty_caption'} = '*document_root C2
      {normal_text:a}
     *line_arg C2
      {normal_text:b}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:aa\\n}
    *normal_command@caption C1 l6
@@ -44,7 +44,7 @@ $result_tree_text{'empty_caption'} = '*document_root C2
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:float}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l9
   |float_type:{a}
@@ -52,7 +52,7 @@ $result_tree_text{'empty_caption'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:a}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

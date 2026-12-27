@@ -16,19 +16,19 @@ $result_tree_text{'simple'} = '*document_root C1
     *line_arg C3
      {spaces_before_argument: }
      {normal_text:myalias = code}
-     {spaces_after_argument:\\n}
+     {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l3
    |misc_args:A{o-theralias|verb}
     *line_arg C4
      {spaces_before_argument: }
      {normal_text:o-theralias=verb}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
        {spaces_before_argument: }
        {raw:comment}
-       {spaces_after_argument:\\n}
+       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:Should be code: }

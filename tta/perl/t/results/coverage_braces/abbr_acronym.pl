@@ -56,7 +56,7 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
      *normal_command@b C1 l5
       *brace_container C1
        {normal_text:Autonome}
-     {spaces_after_argument: }
+     {ignorable_space_after: }
    {normal_text:\\n}
    *normal_command@abbr C1 l6
     *brace_arg C4

@@ -19,7 +19,7 @@ $result_tree_text{'verbatiminclude'} = '*document_root C1
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:incl-incl.txi}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
 ';
 
 

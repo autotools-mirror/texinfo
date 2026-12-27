@@ -18,7 +18,7 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
    *line_arg C3
     {spaces_before_argument: }
     {normal_text:entry}
-    {spaces_after_argument: }
+    {ignorable_space_after: }
  *normal_command@node C3 l2 {a}
  |node_number:{1}
  |target_identifier:{a}
@@ -53,7 +53,7 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
     {normal_text:h}
     {normal_text:)}
     {normal_text:d}
-    {spaces_after_argument:\\n}
+    {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content\\n}
