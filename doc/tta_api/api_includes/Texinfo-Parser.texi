@@ -349,7 +349,7 @@ do not.
 @node Texinfo@asis{::}Parser Brace commands
 @subsubsection Brace commands
 
-The first content of brace commands can be a @emph{spaces_after_cmd_before_arg}
+The first content of brace commands can be a @emph{space_after_cmd_before_arg}
 text element that holds the spaces between the @@-command and the opening brace
 or the accent command argument.
 

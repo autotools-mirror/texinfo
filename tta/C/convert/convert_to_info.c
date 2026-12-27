@@ -1732,6 +1732,7 @@ info_format_node (CONVERTER *self, const ELEMENT *node,
                   plaintext_convert_line_new_context (self, node_code_element,
                                                       0, 1, 1, &node_texts);
                   destroy_element (node_code_element);
+                  destroy_element (node_content_e);
                   node_text = pending_to_text (node_texts.pending_text);
 
          /* no protection of leading ( in node name, as there is already

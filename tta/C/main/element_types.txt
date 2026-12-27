@@ -43,7 +43,12 @@ empty_line                                text,leading_space
 raw                                       text
 spaces_before_paragraph                   text
 normal_text                               text
+# after @-command arguments, also after @-command opening if interrupted by
+# an @-command on an index line.
 ignorable_space_after                     text,ignorable_text
+# after opening brace, comma or @-command line, @-command without argument
+# with spaces skipped after the @-command, and after a closing brace for
+# commands with ignorable spaces after closing brace
 ignorable_leading_space                   text,leading_space,ignorable_text
 space_after_cmd_before_arg                text,ignorable_text
 ignorable_delimiter                       text,ignorable_text

@@ -371,7 +371,7 @@ do not.
 
 =head3 Brace commands
 
-The first content of brace commands can be a I<spaces_after_cmd_before_arg>
+The first content of brace commands can be a I<space_after_cmd_before_arg>
 text element that holds the spaces between the @-command and the opening brace
 or the accent command argument.
 
