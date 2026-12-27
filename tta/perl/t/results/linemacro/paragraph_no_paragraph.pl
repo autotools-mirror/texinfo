@@ -29,13 +29,13 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mycommand C3
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:@anchor{aa}}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:definite}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:and @code{more}}
   *normal_command@anchor C1 l5:@mycommand
@@ -56,15 +56,15 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;2><p:10>
     >*linemacro_call@mycommand C3
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:a\\n  protected}
       >{ignorable_delimiter:}}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:in}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:@var{the\\n call}}
    {normal_text:  protected, in }

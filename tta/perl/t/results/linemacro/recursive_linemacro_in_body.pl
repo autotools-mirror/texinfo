@@ -28,22 +28,22 @@ $result_tree_text{'recursive_linemacro_in_body'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@anorecurse C2
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:aa}
       >{ignorable_delimiter:}}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:b c}
    >linemacro_expansion<2>
     >*linemacro_call@anorecurse C2
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:aa}
       >{ignorable_delimiter:}}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:d b c}
       >>SOURCEMARKS

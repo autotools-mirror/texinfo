@@ -37,10 +37,10 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@defbuiltin C2
-      >*linemacro_arg C2
+      >*line_following_arg C2
        >{ignorable_leading_space: }
        >{raw:foo}
-      >*linemacro_arg C4
+      >*line_following_arg C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:}
@@ -73,7 +73,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;2><p:1>
      >*linemacro_call@defbuiltin C1
-      >*linemacro_arg C2
+      >*line_following_arg C2
        >{ignorable_leading_space: }
        >{raw:foo}
     *index_entry_command@BIindex C1 l10:@defbuiltin
@@ -102,10 +102,10 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;3><p:1>
      >*linemacro_call@defbuiltin C2
-      >*linemacro_arg C2
+      >*line_following_arg C2
        >{ignorable_leading_space: }
        >{raw:foo}
-      >*linemacro_arg C4
+      >*line_following_arg C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:{}}

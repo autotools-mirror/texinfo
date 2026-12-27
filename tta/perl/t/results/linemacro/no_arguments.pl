@@ -29,7 +29,7 @@ $result_tree_text{'no_arguments'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@noarg C1
-     >*linemacro_arg C1
+     >*line_following_arg C1
       >{raw:}
    >linemacro_expansion<end;1><p:5>
   {empty_line:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'no_arguments'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;2>
     >*linemacro_call@noarg C1
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:A B}
    >linemacro_expansion<end;2><p:5>
@@ -48,7 +48,7 @@ $result_tree_text{'no_arguments'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;3>
     >*linemacro_call@noarg C1
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:in brace}

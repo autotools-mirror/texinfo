@@ -728,7 +728,7 @@ arguments separated by commas, each argument is in one I<line_arg> container.
 I<line_following_arg> is used for raw line commands that take the code
 on the rest of the line as their argument.  If there are several arguments
 separated by spaces, for C<@set>, each argument is in one I<line_following_arg>
-container.
+container.  Also used for user-defined linemacro calls.
 
 I<following_arg> is used for the accent @-commands argument that did not use
 braces but instead followed the @-command, possibly after a space, as

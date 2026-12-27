@@ -29,10 +29,10 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@test C2
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:foo}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:(bar, baz)@\\n continuation line}
   *normal_command@deffn C3 l8:@test
@@ -86,10 +86,10 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
   >SOURCEMARKS
   >linemacro_expansion<start;2><p:1>
    >*linemacro_call@test C2
-    >*linemacro_arg C2
+    >*line_following_arg C2
      >{ignorable_leading_space: }
      >{raw:foo@ b}
-    >*linemacro_arg C2
+    >*line_following_arg C2
      >{ignorable_leading_space: }
      >{raw:(bar, baz) rest@ and more}
   *normal_command@deffn C3 l10:@test
@@ -149,10 +149,10 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
   >SOURCEMARKS
   >linemacro_expansion<start;3><p:1>
    >*linemacro_call@test C2
-    >*linemacro_arg C2
+    >*line_following_arg C2
      >{ignorable_leading_space: }
      >{raw:foo}
-    >*linemacro_arg C2
+    >*line_following_arg C2
      >{ignorable_leading_space: }
      >{raw:(bar, baz)@@}
   *normal_command@deffn C3 l12:@test

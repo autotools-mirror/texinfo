@@ -55,15 +55,15 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mylinecommand C3
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:@mymac}
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:aa}
       >{ignorable_delimiter:}}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:@mymac {bb}}
   *normal_command@defblock C3 l15:@mylinecommand
@@ -105,15 +105,15 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
   >SOURCEMARKS
   >linemacro_expansion<start;2><p:1>
    >*linemacro_call@mylinecommand C3
-    >*linemacro_arg C2
+    >*line_following_arg C2
      >{ignorable_leading_space: }
      >{raw:@mylinemac}
-    >*linemacro_arg C4
+    >*line_following_arg C4
      >{ignorable_leading_space: }
      >{ignorable_delimiter:{}
      >{raw:Fun}
      >{ignorable_delimiter:}}
-    >*linemacro_arg C2
+    >*line_following_arg C2
      >{ignorable_leading_space: }
      >{raw:{other} and remaining}
   *normal_command@defblock C3 l17:@mylinecommand
@@ -135,9 +135,9 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
        >SOURCEMARKS
        >linemacro_expansion<start;3>
         >*linemacro_call@mylinemac C2
-         >*linemacro_arg C1
+         >*line_following_arg C1
           >{raw:}}
-         >*linemacro_arg C2
+         >*line_following_arg C2
           >{ignorable_leading_space: }
           >{raw:A Fun B {other} and remaining}
      {spaces: }

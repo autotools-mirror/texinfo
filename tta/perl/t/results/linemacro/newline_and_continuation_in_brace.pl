@@ -32,15 +32,15 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@mylinecommand C3
-      >*linemacro_arg C2
+      >*line_following_arg C2
        >{ignorable_leading_space: }
        >{raw:a@code{b c}d}
-      >*linemacro_arg C4
+      >*line_following_arg C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:some arg @\\n   b}
        >{ignorable_delimiter:}}
-      >*linemacro_arg C2
+      >*line_following_arg C2
        >{ignorable_leading_space: }
        >{raw:{next @\\n   last} line}
      {ignorable_leading_space:\\n}

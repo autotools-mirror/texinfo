@@ -29,7 +29,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@quotation aa\\nin quotation\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;2>
      >*linemacro_call@lm C1
-      >*linemacro_arg C4
+      >*line_following_arg C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:\\n@end quotation\\n\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;3>
     >*linemacro_call@lm C1
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@quotation}
@@ -116,7 +116,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;4>
     >*linemacro_call@lm C1
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@ignore\\nignored }
@@ -142,7 +142,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;5>
     >*linemacro_call@lm C1
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@macro mymac {e, f}\\nargs \\e\\|\\f\\|\\n@defline @lm {\\e\\} {\\f\\}\\n}
@@ -188,7 +188,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
      >SOURCEMARKS
      >linemacro_expansion<start;6><p:1>
       >*linemacro_call@lm C1
-       >*linemacro_arg C2
+       >*line_following_arg C2
         >{ignorable_leading_space: }
         >{raw:{arg1} {arg2}}
      *def_category C1

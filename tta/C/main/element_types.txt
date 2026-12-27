@@ -25,8 +25,8 @@
 # container: other element
 
 # Flags for text elements:
-#  leading_space: text elements with spaces appearing before actual text.
-#                 To keep in sync with Perl parser %leading_space_types.
+#  leading_space: text elements with spaces possibly appearing before actual
+#                 text.  To keep in sync with Perl parser %leading_space_types.
 #  ignorable_text: used in reader to determine the token category.
 
 
@@ -36,13 +36,18 @@ definfoenclose_command               command    definfoenclose_command
 # command without a special type
 normal_command                       command
 
-# For text elements
+# Text elements types
 empty_line                                text,leading_space
 # macro body, ignored inline and block arg, lineraw command arg, verb,
 # macro and linemacro call arguments texts
 raw                                       text
 spaces_before_paragraph                   text
 normal_text                               text
+# text for def commands, definition line direct arguments.  Like
+# normal_text, but with a semantic meaning
+delimiter                                 text
+spaces                                    text
+
 # after @-command arguments, also after @-command opening if interrupted by
 # an @-command on an index line.
 ignorable_space_after                     text,ignorable_text
@@ -52,6 +57,16 @@ ignorable_space_after                     text,ignorable_text
 ignorable_leading_space                   text,leading_space,ignorable_text
 space_after_cmd_before_arg                text,ignorable_text
 ignorable_delimiter                       text,ignorable_text
+# special type of text element inserted in untranslated_def_line_arg
+untranslated                              text
+
+# Used internally
+internal_menu_star                         text
+# on @*index commands line before brace specific @-command
+internal_spaces_before_brace_in_index      text
+
+# TODO remove
+macro_line                                 text
 
 # Containers
 document_root                        container
@@ -60,6 +75,7 @@ before_node_section                  container
 after_end                            container
 before_beginning                     container
 preamble                             container
+
 paragraph                            container
 preformatted                         container
 rawpreformatted                      container
@@ -77,24 +93,14 @@ brace_container                      container
 brace_arg                            container
 line_arg                             container
 following_arg                        container
-# line arguments not separated by commas (@set)
+# @set line arguments and user-defined linemacro call; not separated by commas
 line_following_arg                   container
-# similar to def_line_arg, but for user-defined linemacro calls.  Also
-# similar to line_arg, but not delimited by commas.
-linemacro_arg                              container
 
 menu_entry                                 container
 menu_entry_name                            container
 menu_entry_node                            container
 menu_entry_description                     container
 menu_comment                               container
-
-# Used internally
-internal_menu_star                         text
-# on @*index commands line before brace specific @-command
-internal_spaces_before_brace_in_index      text
-
-macro_line                                 text
 
 # structure of block commands
 before_item                                container
@@ -128,12 +134,6 @@ def_name                                  container
 def_typearg                               container
 def_arg                                   container
 
-# text for def commands, definition line direct arguments
-delimiter                                 text
-spaces                                    text
-# type of text element inserted in untranslated_def_line_arg
-untranslated                              text
-
 # for unexpanded parts of conditionals
 elided_rawpreformatted                    container
 elided_brace_command_arg                  container
@@ -144,6 +144,10 @@ rmacro_call                               command    rmacro_call_command
 macro_call_line                           command    macro_call_line_command
 rmacro_call_line                          command    rmacro_call_line_command
 linemacro_call                            command    linemacro_call_command
+
+
+
+# Following types are only for added elements, or groups of types.
 
 # virtual type not corresponding to a specific element in tree, but
 # used for all the elements that hold text, typically in converters.

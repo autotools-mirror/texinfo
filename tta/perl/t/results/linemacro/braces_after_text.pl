@@ -30,13 +30,13 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@mymacro C3
-      >*linemacro_arg C2
+      >*line_following_arg C2
        >{ignorable_leading_space: }
        >{raw:text{in paren}}
-      >*linemacro_arg C2
+      >*line_following_arg C2
        >{ignorable_leading_space: }
        >{raw:rest{in paren}}
-      >*linemacro_arg C4
+      >*line_following_arg C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:}

@@ -31,12 +31,12 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C2
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:something protected}
       >{ignorable_delimiter:}}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:}
    {normal_text:second ||\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    >SOURCEMARKS
    >linemacro_expansion<start;2>
     >*linemacro_call@lm C1
-     >*linemacro_arg C1
+     >*line_following_arg C1
       >{raw:}
    {normal_text:second ||\\n}
    {normal_text:third ||}
@@ -71,15 +71,15 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    >SOURCEMARKS
    >linemacro_expansion<start;3>
     >*linemacro_call@lm C3
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:aaa\\n  }
       >{ignorable_delimiter:}}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:rest}
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:}
    {normal_text:  |\\n}

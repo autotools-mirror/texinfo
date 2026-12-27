@@ -37,20 +37,20 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
      >SOURCEMARKS
      >linemacro_expansion<start;1>
       >*linemacro_call@mycommand C4
-       >*linemacro_arg C4
+       >*line_following_arg C4
         >{ignorable_leading_space: }
         >{ignorable_delimiter:{}
         >{raw:Name}
         >{ignorable_delimiter:}}
-       >*linemacro_arg C2
+       >*line_following_arg C2
         >{ignorable_leading_space: }
         >{raw:@verb{: in verb :}}
-       >*linemacro_arg C4
+       >*line_following_arg C4
         >{ignorable_leading_space: }
         >{ignorable_delimiter:{}
         >{raw:A @verb{| in bracketed |} }
         >{ignorable_delimiter:}}
-       >*linemacro_arg C2
+       >*line_following_arg C2
         >{ignorable_leading_space: }
         >{raw:other {j}}
      {normal_text:second }

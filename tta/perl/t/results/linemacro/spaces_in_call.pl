@@ -29,7 +29,7 @@ $result_tree_text{'spaces_in_call'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mylinecommand C1
-     >*linemacro_arg C1
+     >*line_following_arg C1
       >{raw:{a b}{c d}{rest}}
   *normal_command@defblock C3 l7:@mylinecommand
    *arguments_line C1

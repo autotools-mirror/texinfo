@@ -35,13 +35,13 @@ $result_tree_text{'blockitem_no_item'} = '*document_root C1
      >SOURCEMARKS
      >linemacro_expansion<start;1>
       >*linemacro_call@mycommand C3
-       >*linemacro_arg C2
+       >*line_following_arg C2
         >{ignorable_leading_space: }
         >{raw:d}
-       >*linemacro_arg C2
+       >*line_following_arg C2
         >{ignorable_leading_space: }
         >{raw:e}
-       >*linemacro_arg C2
+       >*line_following_arg C2
         >{ignorable_leading_space: }
         >{raw:f @\\n@end itemize}
      *normal_command@\\n

@@ -27,7 +27,7 @@ $result_tree_text{'brace_command_not_closed'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mycommand C1
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:@code{in code\\n\\n}
   *paragraph C1

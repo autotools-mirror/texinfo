@@ -29,7 +29,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@ifset}
@@ -56,7 +56,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;2>
     >*linemacro_call@lm C1
-     >*linemacro_arg C4
+     >*line_following_arg C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@ifclear}

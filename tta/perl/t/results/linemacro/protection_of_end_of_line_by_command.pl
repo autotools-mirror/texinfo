@@ -27,7 +27,7 @@ $result_tree_text{'protection_of_end_of_line_by_command'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@lm C1
-     >*linemacro_arg C2
+     >*line_following_arg C2
       >{ignorable_leading_space: }
       >{raw:@\\n}
   *paragraph C2

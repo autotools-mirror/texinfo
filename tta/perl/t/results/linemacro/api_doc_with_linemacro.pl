@@ -123,10 +123,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;1>
        >*linemacro_call@param C2
-        >*linemacro_arg C2
+        >*line_following_arg C2
          >{ignorable_leading_space: }
          >{raw:a}
-        >*linemacro_arg C2
+        >*line_following_arg C2
          >{ignorable_leading_space: }
          >{raw:array_like}
        {ignorable_leading_space:\\n}
@@ -161,10 +161,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;2><p:1>
        >*linemacro_call@param C2
-        >*linemacro_arg C2
+        >*line_following_arg C2
          >{ignorable_leading_space: }
          >{raw:n}
-        >*linemacro_arg C2
+        >*line_following_arg C2
          >{ignorable_leading_space: }
          >{raw:int, optional}
      *normal_command@defline C1 l22:@param
@@ -203,10 +203,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;3><p:1>
        >*linemacro_call@param C2
-        >*linemacro_arg C2
+        >*line_following_arg C2
          >{ignorable_leading_space: }
          >{raw:axis}
-        >*linemacro_arg C2
+        >*line_following_arg C2
          >{ignorable_leading_space: }
          >{raw:int, optional}
      *normal_command@defline C1 l26:@param
@@ -240,10 +240,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;4><p:1>
        >*linemacro_call@returns C2
-        >*linemacro_arg C2
+        >*line_following_arg C2
          >{ignorable_leading_space: }
          >{raw:out}
-        >*linemacro_arg C2
+        >*line_following_arg C2
          >{ignorable_leading_space: }
          >{raw:complex ndarray}
      *normal_command@defline C1 l29:@returns
@@ -277,7 +277,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;5><p:1>
        >*linemacro_call@raises C1
-        >*linemacro_arg C2
+        >*line_following_arg C2
          >{ignorable_leading_space: }
          >{raw:IndexError}
      *normal_command@defline C1 l32:@raises
