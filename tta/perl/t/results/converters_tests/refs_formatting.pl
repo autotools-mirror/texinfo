@@ -16,7 +16,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C7 l2 {chapter}
@@ -25,7 +25,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -210,10 +210,10 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l14
@@ -269,10 +269,10 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l17
@@ -476,10 +476,10 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l29
@@ -535,10 +535,10 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l32
@@ -575,10 +575,10 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{0|0}
      {normal_text:chapter}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cross ref name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l35
@@ -609,7 +609,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |normalized_target:{chapter}
      {normal_text:chapter}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cross ref name}
    {normal_text:\\n}
    *normal_command@code C1 l37

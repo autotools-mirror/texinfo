@@ -18,12 +18,12 @@ $result_tree_text{'chinese_mixed_with_en_EUC_CN'} = '*document_root C6
    |input_encoding_name:{euc-cn}
    |text_arg:{EUC-CN}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:EUC-CN}
      {ignorable_space_after:\\n}
    *normal_command@settitle C1 chinese_mixed_with_en_EUC_CN.texi:l3
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:chinese mixed with english}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'chinese_mixed_with_en_EUC_CN'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 chinese_mixed_with_en_EUC_CN.texi:l6 {Mixed chinese and english}
@@ -40,7 +40,7 @@ $result_tree_text{'chinese_mixed_with_en_EUC_CN'} = '*document_root C6
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Mixed chinese and english}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'chinese_mixed_with_en_EUC_CN'} = '*document_root C6
  |target_identifier:{Mixed-english-and-chinese}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Mixed english and chinese}
     {ignorable_space_after:\\n}
  *normal_command@chapter C19 chinese_mixed_with_en_EUC_CN.texi:l11 {Mixed english and chinese}
@@ -61,7 +61,7 @@ $result_tree_text{'chinese_mixed_with_en_EUC_CN'} = '*document_root C6
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Mixed english and chinese}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -101,7 +101,7 @@ $result_tree_text{'chinese_mixed_with_en_EUC_CN'} = '*document_root C6
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

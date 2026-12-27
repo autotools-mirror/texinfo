@@ -20,7 +20,7 @@ $result_tree_text{'macro_name_with_digit'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'macro_name_with_digit'} = '*document_root C1
     *normal_command@end C1 l7
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'macro_name_with_digit'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call_line@macro11 C1
      >*line_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:some thing @macro1{}}
    >macro_expansion<start;2><p:18>
     >*macro_call@macro1 C1

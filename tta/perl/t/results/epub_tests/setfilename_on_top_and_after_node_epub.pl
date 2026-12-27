@@ -16,7 +16,7 @@ $result_tree_text{'setfilename_on_top_and_after_node_epub'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C3 l2 {In top @setfilename very badly placed setfilename
@@ -25,19 +25,19 @@ $result_tree_text{'setfilename_on_top_and_after_node_epub'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:In top }
     *normal_command@setfilename C1 l2
     |text_arg:{very badly placed setfilename}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:very badly placed setfilename}
       {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@setfilename C1 l4
   |text_arg:{a bit too late}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a bit too late}
     {ignorable_space_after:\\n}
 ';

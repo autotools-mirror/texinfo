@@ -20,14 +20,14 @@ $result_tree_text{'blockitem_no_item'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C3
      {normal_text:AA\\n}
@@ -36,19 +36,19 @@ $result_tree_text{'blockitem_no_item'} = '*document_root C1
      >linemacro_expansion<start;1>
       >*linemacro_call@mycommand C3
        >*linemacro_arg C2
-        >{spaces_before_argument: }
+        >{ignorable_leading_space: }
         >{raw:d}
        >*linemacro_arg C2
-        >{spaces_before_argument: }
+        >{ignorable_leading_space: }
         >{raw:e}
        >*linemacro_arg C2
-        >{spaces_before_argument: }
+        >{ignorable_leading_space: }
         >{raw:f @\\n@end itemize}
      *normal_command@\\n
    *normal_command@end C1 l8:@mycommand
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:7>

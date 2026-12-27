@@ -13,7 +13,7 @@ $result_tree_text{'unknown_synindex'} = '*document_root C1
   *preamble C1
    *normal_command@synindex C1 l1
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:c truc}
 ';
 

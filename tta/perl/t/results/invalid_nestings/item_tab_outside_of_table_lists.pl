@@ -13,14 +13,14 @@ $result_tree_text{'item_tab_outside_of_table_lists'} = '*document_root C1
   *preamble
   *normal_command@itemx C1 l1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:itemx outside.}
     {ignorable_space_after:\\n}
-  {spaces_before_argument: }
+  {ignorable_leading_space: }
   *paragraph C2
    {normal_text:headitem outside.\\n}
    {normal_text: someitem outside.\\n}
-  {spaces_before_argument: }
+  {ignorable_leading_space: }
   *paragraph C1
    {normal_text:tab outside\\n}
 ';

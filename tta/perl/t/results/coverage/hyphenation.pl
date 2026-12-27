@@ -18,7 +18,7 @@ $result_tree_text{'hyphenation'} = '*document_root C1
     *brace_arg C2
      {normal_text:some-where}
      {ignorable_space_after: }
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    {empty_line:\\n}
 ';
 

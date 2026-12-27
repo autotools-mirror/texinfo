@@ -15,14 +15,14 @@ $result_tree_text{'end_of_lines_protected_in_footnote'} = '*document_root C1
    *normal_command@footnote C1 l1
    |global_command_number:{1}
     *brace_command_context C2
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *normal_command@deffn C3 l2
       *def_line C1 l2
       |def_command:{deffn}
       |index_entry:I{fn,1}
       |original_def_cmdname:{deffn}
        *line_arg C23
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         *def_category C1
          *def_line_arg C1
           {normal_text:category}
@@ -79,7 +79,7 @@ $result_tree_text{'end_of_lines_protected_in_footnote'} = '*document_root C1
       *normal_command@end C1 l7
       |text_arg:{deffn}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:deffn}
         {ignorable_space_after:\\n}
    {normal_text:\\n}

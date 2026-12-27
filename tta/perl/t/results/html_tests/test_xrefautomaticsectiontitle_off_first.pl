@@ -17,7 +17,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
    |global_command_number:{1}
    |misc_args:A{off}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:off}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l5 {top}
@@ -34,14 +34,14 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l8
     {normal_text:* }
     *menu_entry_node C1
@@ -55,7 +55,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
    *normal_command@end C1 l9
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C7 l12 {chapter}
@@ -73,7 +73,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
   |global_command_number:{2}
   |misc_args:A{on}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:on}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
  |target_identifier:{chap-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap\\fnode}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -66,20 +66,20 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   |target_identifier:{aa}
    *brace_arg C1
     {normal_text:aa}
-  {spaces_before_argument:\\f}
+  {ignorable_leading_space:\\f}
   *paragraph C6
    {normal_text:something }
    *normal_command@email C2 l17
     *brace_arg C2
-     {spaces_before_argument:\\f}
+     {ignorable_leading_space:\\f}
      {normal_text:aaa}
     *brace_arg C2
-     {spaces_before_argument: \\f }
+     {ignorable_leading_space: \\f }
      {normal_text:fff}
    *normal_command@footnote C1 l17
    |global_command_number:{1}
     *brace_command_context C4
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      {spaces_before_paragraph:\\f }
      *paragraph C1
       {normal_text:f1 }
@@ -88,7 +88,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *normal_command@footnote C1 l18
    |global_command_number:{2}
     *brace_command_context C4
-     {spaces_before_argument: \\f }
+     {ignorable_leading_space: \\f }
      *paragraph C1
       {normal_text:gg}
      {empty_line:\\f}
@@ -107,24 +107,24 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   *normal_command@example C3 l22
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument: \\f\\n}
+     {ignorable_leading_space: \\f\\n}
    *preformatted C1
     {normal_text:in example\\n}
    *normal_command@end C1 l24
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l26
    *line_arg C3
-    {spaces_before_argument: \\f }
+    {ignorable_leading_space: \\f }
     {normal_text:around center}
     {ignorable_space_after: \\f\\n}
   *normal_command@center C1 l27
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:in \\fcenter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -141,34 +141,34 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C11
-     {spaces_before_argument: \\f }
+     {ignorable_leading_space: \\f }
      *def_category C1
       *bracketed_arg C3 l31
-       {spaces_before_argument: \\f}
+       {ignorable_leading_space: \\f}
        {normal_text:truc}
        {ignorable_space_after: }
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l31
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:machin}
        {ignorable_space_after: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l31
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:bidule}
        {ignorable_space_after: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l31
-       {spaces_before_argument: \\f }
+       {ignorable_leading_space: \\f }
        {normal_text:chose}
        {ignorable_space_after: \\f}
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l31
-       {spaces_before_argument:  }
+       {ignorable_leading_space:  }
        {normal_text:arg}
        {ignorable_space_after:\\f }
      {ignorable_space_after: \\f\\n}
@@ -178,34 +178,34 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
     *line_arg C11
-     {spaces_before_argument: \\f }
+     {ignorable_leading_space: \\f }
      *def_category C1
       *bracketed_arg C3 l32
-       {spaces_before_argument: \\f}
+       {ignorable_leading_space: \\f}
        {normal_text:xtruc}
        {ignorable_space_after: }
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l32
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:xmachin}
        {ignorable_space_after: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l32
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:xbidule}
        {ignorable_space_after: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l32
-       {spaces_before_argument: \\f }
+       {ignorable_leading_space: \\f }
        {normal_text:xchose}
        {ignorable_space_after: \\f}
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l32
-       {spaces_before_argument:  }
+       {ignorable_leading_space:  }
        {normal_text:xarg}
        {ignorable_space_after:\\f }
      {ignorable_space_after: \\f\\n}
@@ -215,7 +215,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *normal_command@end C1 l34
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -224,12 +224,12 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   |global_command_number:{1}
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:a float\\n}
    *normal_command@caption C1 l38
     *brace_command_context C6
-     {spaces_before_argument:\\f }
+     {ignorable_leading_space:\\f }
      *paragraph C1
       {normal_text:within }
      {empty_line:\\f}
@@ -237,12 +237,12 @@ $result_tree_text{'form_feeds'} = '*document_root C3
      *paragraph C1
       {normal_text:cation }
      {empty_line:\\f}
-   {spaces_before_argument: \\f }
+   {ignorable_leading_space: \\f }
    *paragraph C1
     {normal_text:Toto\\n}
    *normal_command@shortcaption C1 l39
     *brace_command_context C6
-     {spaces_before_argument:\\f }
+     {ignorable_leading_space:\\f }
      *paragraph C1
       {normal_text:shc within }
      {empty_line:\\f}
@@ -250,13 +250,13 @@ $result_tree_text{'form_feeds'} = '*document_root C3
      *paragraph C1
       {normal_text:shortcaption }
      {empty_line:\\f}
-   {spaces_before_argument: \\f }
+   {ignorable_leading_space: \\f }
    *paragraph C1
     {normal_text:After shc\\n}
    *normal_command@end C1 l40
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after: \\f\\n}
   {empty_line:\\n}
@@ -267,11 +267,11 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   |target_identifier:{fl}
    *arguments_line C2
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:type}
      {ignorable_space_after: \\f}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:fl}
      {ignorable_space_after: \\f\\n}
    *paragraph C1
@@ -279,7 +279,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *normal_command@end C1 l44
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -287,7 +287,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   |float_type:{type}
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:type}
     {ignorable_space_after: \\f\\n}
   {empty_line:\\n}

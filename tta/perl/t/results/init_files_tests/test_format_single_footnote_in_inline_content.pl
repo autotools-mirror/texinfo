@@ -16,7 +16,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C9 l5 {Chap}
@@ -42,7 +42,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -62,20 +62,20 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
     *brace_command_context C3
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:an example in the footnote}
        {ignorable_space_after:\\n}
      {empty_line:\\n}
      *normal_command@example C3 l11
       *arguments_line C1
        *line_arg C1
-        {spaces_before_argument:\\n}
+        {ignorable_leading_space:\\n}
       *preformatted C1
        {normal_text:in    example\\n}
       *normal_command@end C1 l13
       |text_arg:{example}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:example}
         {ignorable_space_after:\\n}
    {normal_text:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
    *normal_command@footnote C1 l16
    |global_command_number:{3}
     *brace_command_context C3
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *normal_command@*
      {normal_text:\\n}
    {normal_text:\\n}
@@ -95,17 +95,17 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
    *normal_command@footnote C1 l20
    |global_command_number:{4}
     *brace_command_context C2
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *normal_command@quotation C4 l21
       *arguments_line C1
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:qtitle}
         {ignorable_space_after:\\n}
       *normal_command@author C1 l22
       |global_command_number:{1}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:Me}
         {ignorable_space_after:\\n}
       *paragraph C1
@@ -113,7 +113,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
       *normal_command@end C1 l24
       |text_arg:{quotation}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:quotation}
         {ignorable_space_after:\\n}
    {normal_text:\\n}

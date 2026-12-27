@@ -14,13 +14,13 @@ $result_tree_text{'sp_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C18
     {normal_text:Para\\n}
     *normal_command@sp C1 l3
     |misc_args:A{1}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:1}
       {ignorable_space_after:\\n}
     {normal_text:other para\\n}
@@ -31,14 +31,14 @@ $result_tree_text{'sp_in_example'} = '*document_root C1
     *normal_command@sp C1 l7
     |misc_args:A{1}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:1}
       {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@sp C1 l9
     |misc_args:A{2}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:2}
       {ignorable_space_after:\\n}
     {normal_text:Para after sp\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'sp_in_example'} = '*document_root C1
     *normal_command@sp C1 l13
     |misc_args:A{2}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:2}
       {ignorable_space_after:\\n}
     {normal_text:B\\n}
@@ -56,13 +56,13 @@ $result_tree_text{'sp_in_example'} = '*document_root C1
     *normal_command@sp C1 l17
     |misc_args:A{1}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:1}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l18
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

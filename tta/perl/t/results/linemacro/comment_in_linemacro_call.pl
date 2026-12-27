@@ -21,7 +21,7 @@ $result_tree_text{'comment_in_linemacro_call'} = '*document_root C1
     *normal_command@end C1 l4
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,10 +31,10 @@ $result_tree_text{'comment_in_linemacro_call'} = '*document_root C1
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C2
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:@code{\\nsomething @comment in}}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:out}
    *normal_command@code C1 l7:@lm
     *brace_container C4
@@ -42,7 +42,7 @@ $result_tree_text{'comment_in_linemacro_call'} = '*document_root C1
      {normal_text:something }
      *normal_command@comment C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:in} d}
        {ignorable_space_after:\\n}
      {normal_text:out\\n}

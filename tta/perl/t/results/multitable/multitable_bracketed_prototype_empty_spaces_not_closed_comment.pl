@@ -17,18 +17,18 @@ $result_tree_text{'multitable_bracketed_prototype_empty_spaces_not_closed_commen
   |max_columns:{1}
    *arguments_line C1
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *bracketed_arg C2 l2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *normal_command@comment C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:comment}
         {ignorable_space_after:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

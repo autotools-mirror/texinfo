@@ -18,7 +18,7 @@ $result_tree_text{'one_subsection'} = '*document_root C2
  |target_identifier:{The-subsection}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:The subsection}
     {ignorable_space_after:\\n}
 ';

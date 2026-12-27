@@ -21,7 +21,7 @@ $result_tree_text{'paragraphindent_asis_first'} = '*document_root C1
   |global_command_number:{1}
   |misc_args:A{asis}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:asis}
     {ignorable_space_after:\\n}
   {spaces_before_paragraph:     }

@@ -16,7 +16,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C27 l5 {chap}
@@ -42,28 +42,28 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l7
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@code l7
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comment in table}
        {ignorable_space_after:\\n}
      *normal_command@item C1 l9
      |element_node:{chapter}
      |index_entry:I{vr,1}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:acode--b}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -72,14 +72,14 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
    *normal_command@end C1 l11
    |text_arg:{vtable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l13
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis l13
      {ignorable_space_after:\\n}
    *table_entry C2
@@ -88,20 +88,20 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      |element_node:{chapter}
      |index_entry:I{vr,2}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:aasis--b}
        {ignorable_space_after:\\n}
      *inter_item C1
       *normal_command@c C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:comment between item and itemx}
         {ignorable_space_after:\\n}
      *normal_command@itemx C1 l16
      |element_node:{chapter}
      |index_entry:I{vr,3}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:b}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -110,14 +110,14 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
    *normal_command@end C1 l18
    |text_arg:{vtable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@ftable C4 l20
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@var l20
      {ignorable_space_after:\\n}
    *table_entry C2
@@ -126,7 +126,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      |element_node:{chapter}
      |index_entry:I{fn,1}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:avar--b}
        {ignorable_space_after:\\n}
      *inter_item C3
@@ -134,24 +134,24 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
       |element_node:{chapter}
       |index_entry:I{cp,1}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:index entry between item and itemx}
         {ignorable_space_after:\\n}
       *normal_command@c C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:and a comment}
         {ignorable_space_after:\\n}
       *normal_command@comment C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:and another comment}
         {ignorable_space_after:\\n}
      *normal_command@itemx C1 l25
      |element_node:{chapter}
      |index_entry:I{fn,2}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:b}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -163,14 +163,14 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      |element_node:{chapter}
      |index_entry:I{fn,3}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:c}
        {ignorable_space_after:\\n}
      *inter_item C3
       {empty_line:\\n}
       *normal_command@c C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:comment between lines}
         {ignorable_space_after:\\n}
       {empty_line:\\n}
@@ -178,27 +178,27 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      |element_node:{chapter}
      |index_entry:I{fn,4}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:d}
        {ignorable_space_after:\\n}
     *table_definition C2
      {empty_line:\\n}
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comment at end}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l34
    |text_arg:{ftable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ftable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@ftable C3 l36
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@emph l36
      {ignorable_space_after:\\n}
    *table_entry C2
@@ -207,7 +207,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      |element_node:{chapter}
      |index_entry:I{fn,5}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:a}
        {ignorable_space_after:\\n}
      *inter_item C1
@@ -215,14 +215,14 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
       |element_node:{chapter}
       |index_entry:I{cp,2}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:index entry between item and itemx}
         {ignorable_space_after:\\n}
      *normal_command@itemx C1 l39
      |element_node:{chapter}
      |index_entry:I{fn,6}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:b}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -231,14 +231,14 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
    *normal_command@end C1 l41
    |text_arg:{ftable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ftable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l43
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@code l43
      {ignorable_space_after:\\n}
    *table_entry C2
@@ -247,17 +247,17 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      |element_node:{chapter}
      |index_entry:I{cp,3}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:cindex in table}
        {ignorable_space_after: \\n}
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comment in table}
        {ignorable_space_after:\\n}
      *normal_command@item C1 l46
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:abb}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -266,14 +266,14 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
    *normal_command@end C1 l48
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l50
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@code l50
      {ignorable_space_after:\\n}
    *before_item C2
@@ -281,7 +281,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
     |element_node:{chapter}
     |index_entry:I{cp,4}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:cindex in table}
       {ignorable_space_after: \\n}
     *paragraph C1
@@ -290,20 +290,20 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
     *table_term C1
      *normal_command@item C1 l53
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:abb}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l54
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l56
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@samp l56
      {ignorable_space_after:\\n}
    *table_entry C2
@@ -312,17 +312,17 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      |element_node:{chapter}
      |index_entry:I{cp,5}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:samp cindex in table}
        {ignorable_space_after: \\n}
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:samp comment in table}
        {ignorable_space_after:\\n}
      *normal_command@item C1 l59
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:asamp--bb}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -331,14 +331,14 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
    *normal_command@end C1 l61
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l63
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@samp l63
      {ignorable_space_after:\\n}
    *before_item C2
@@ -346,7 +346,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
     |element_node:{chapter}
     |index_entry:I{cp,6}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:samp cindex in table}
       {ignorable_space_after: \\n}
     *paragraph C1
@@ -355,20 +355,20 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
     *table_term C1
      *normal_command@item C1 l66
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:asamp--bb}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l67
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l69
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@samp l69
      {ignorable_space_after: \\n}
    *before_item C3
@@ -377,7 +377,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
     |element_node:{chapter}
     |index_entry:I{cp,7}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:cindex between lines}
       {ignorable_space_after:\\n}
     {empty_line:\\n}
@@ -385,20 +385,20 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
     *table_term C1
      *normal_command@item C1 l73
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:asamp--bb1}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l74
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l76
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@samp l76
      {ignorable_space_after: \\n}
    *before_item C2
@@ -406,7 +406,7 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
     |element_node:{chapter}
     |index_entry:I{cp,8}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:cindex before line}
       {ignorable_space_after:\\n}
     {empty_line:\\n}
@@ -414,20 +414,20 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
     *table_term C1
      *normal_command@item C1 l79
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:asamp--bb2}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l80
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l82
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@samp l82
      {ignorable_space_after: \\n}
    *before_item C1
@@ -438,25 +438,25 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      |element_node:{chapter}
      |index_entry:I{cp,9}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:cindex after line}
        {ignorable_space_after:\\n}
      *normal_command@item C1 l85
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:asamp--bb2}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l86
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l88
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@samp l88
      {ignorable_space_after: \\n}
    *table_entry C1
@@ -465,37 +465,37 @@ $result_tree_text{'inter_item_commands_in_table'} = '*document_root C5
      |element_node:{chapter}
      |index_entry:I{cp,10}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:cindex first}
        {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:commant}
        {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 l91
      |element_node:{chapter}
      |index_entry:I{cp,11}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:second}
        {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 l92
      |element_node:{chapter}
      |index_entry:I{cp,12}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:third}
        {ignorable_space_after:\\n}
      *normal_command@item C1 l93
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:asamp--bb2}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l94
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

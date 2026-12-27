@@ -16,33 +16,33 @@ $result_tree_text{'enumerate_in_example'} = '*document_root C1
   *normal_command@example C3 l2
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@enumerate C4 l3
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@item C1 l4
     |item_number:{1}
      *preformatted C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:first item\\n}
     *normal_command@item C1 l5
     |item_number:{2}
      *preformatted C4
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:second  item\\n}
       {empty_line:\\n}
       {normal_text:still second\\n}
     *normal_command@end C1 l8
     |text_arg:{enumerate}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:enumerate}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l9
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

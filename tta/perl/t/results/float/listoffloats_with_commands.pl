@@ -15,7 +15,7 @@ $result_tree_text{'listoffloats_with_commands'} = '*document_root C1
   |float_type:{théorème}
   |global_command_number:{1}
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:th}
     *normal_command@\' C1 l1
      *following_arg C1

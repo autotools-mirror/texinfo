@@ -47,7 +47,7 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
     *elided_brace_command_arg C1
      {raw:if xml @env{second} arg}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:xml }
      *normal_command@env C1 l5
       *brace_container C1
@@ -58,13 +58,13 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
    *normal_command@inlinefmtifelse C3 l7
    |inline_index:{2}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:docbook}
      {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if docbook @string{spaces} }
     *brace_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:else }
      *normal_command@strong C1 l7
       *brace_container C1

@@ -14,116 +14,116 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   *normal_command@itemize C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:itemize it\\n}
    *normal_command@end C1 l3
    |text_arg:{itemize}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:  }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comment itemize}
        {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C2 l5
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{enumerate}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l8
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis l8
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l9
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:it}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l10
    |text_arg:{table}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:table}
        {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l12
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:Quot no arg\\n}
    *normal_command@end C1 l14
    |text_arg:{quotation}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:quot no arg}
        {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l16
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:in gr\\n}
    *normal_command@end C1 l18
    |text_arg:{group}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:in ex\\n}
    *normal_command@end C1 l22
    |text_arg:{example}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -131,11 +131,11 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@columnfractions C1 l24
      |misc_args:A{0.4|0.6}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:0.4 0.6}
        {ignorable_space_after:\\n}
    *multitable_body C1
@@ -143,23 +143,23 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l25
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:a }
      *normal_command@tab C2 l25
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:b\\n}
    *normal_command@end C1 l26
    |text_arg:{multitable}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -170,7 +170,7 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
   |target_identifier:{g}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:f}
     *line_arg C2
      {normal_text:g}
@@ -180,48 +180,48 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
    *normal_command@end C1 l30
    |text_arg:{float}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:  }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@flushright C3 l32
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:flushright\\n}
    *normal_command@end C1 l34
    |text_arg:{flushright}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@raggedright C3 l36
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:raggedright\\n}
    *normal_command@end C1 l38
    |text_arg:{raggedright}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:raggedright}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
 ';

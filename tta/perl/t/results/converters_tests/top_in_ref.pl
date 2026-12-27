@@ -16,7 +16,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
  |target_identifier:{chap-refs-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap refs node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -210,10 +210,10 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l15
@@ -269,10 +269,10 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l18
@@ -476,10 +476,10 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l30
@@ -535,10 +535,10 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l33
@@ -575,10 +575,10 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     |node_content:A{0|0}
      {normal_text:Top}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cross ref name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l36
@@ -609,7 +609,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     |normalized_target:{Top}
      {normal_text:Top}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cross ref name}
    {normal_text:\\n}
    *normal_command@code C1 l38

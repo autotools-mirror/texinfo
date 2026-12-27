@@ -16,7 +16,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 character_and_spaces_in_refs_text.texi:l2 {Test refs}
@@ -24,14 +24,14 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Test refs}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 character_and_spaces_in_refs_text.texi:l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 character_and_spaces_in_refs_text.texi:l5
     {normal_text:* }
     *menu_entry_node C1
@@ -55,7 +55,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
    *normal_command@end C1 character_and_spaces_in_refs_text.texi:l7
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
  |target_identifier:{node-to-avoid-DocBook-or-LaTeX-ignored}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node to avoid DocBook or LaTeX ignored}
     {ignorable_space_after:\\n}
  *normal_command@chapter C13 character_and_spaces_in_refs_text.texi:l10 {first chapter}
@@ -73,7 +73,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Testing distant nodes}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -89,13 +89,13 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
    *normal_command@ref C4 character_and_spaces_in_refs_text.texi:l14
     *brace_arg C3
     |node_content:A{1|1}
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a  node}
      {ignorable_space_after: }
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@ref C4 character_and_spaces_in_refs_text.texi:l15
@@ -110,13 +110,13 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
    *normal_command@ref C4 character_and_spaces_in_refs_text.texi:l16
     *brace_arg C3
     |node_content:A{1|1}
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:top}
      {ignorable_space_after: }
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@ref C4 character_and_spaces_in_refs_text.texi:l17
@@ -126,7 +126,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:../manual/doc}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -134,7 +134,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
   |global_command_number:{2}
   |heading_number:{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Testing local nodes}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -155,14 +155,14 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
     *brace_arg C2
     |node_content:A{1|1}
     |normalized_target:{Top}
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Top}
    {normal_text:\\n}
    *normal_command@ref C1 character_and_spaces_in_refs_text.texi:l24
     *brace_arg C2
     |node_content:A{1|1}
     |normalized_target:{local-node}
-     {spaces_before_argument:  }
+     {ignorable_leading_space:  }
      {normal_text:local   node}
    {normal_text:\\n}
    *normal_command@ref C1 character_and_spaces_in_refs_text.texi:l25
@@ -176,29 +176,29 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
   |target_identifier:{_0028texinfo_0029Cross-References}
    *brace_arg C1
     {normal_text:(texinfo)Cross References}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 character_and_spaces_in_refs_text.texi:l29 {other nodes}
  |node_number:{3}
  |target_identifier:{other-nodes}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:other nodes}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{node-to-avoid-DocBook-or-LaTeX-ignored}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node to avoid DocBook or LaTeX ignored}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 character_and_spaces_in_refs_text.texi:l30 {Chapter with nodes}
@@ -207,14 +207,14 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter with nodes}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 character_and_spaces_in_refs_text.texi:l32
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 character_and_spaces_in_refs_text.texi:l33
     {normal_text:* }
     *menu_entry_node C1
@@ -248,7 +248,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
    *normal_command@end C1 character_and_spaces_in_refs_text.texi:l36
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -257,22 +257,22 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
  |target_identifier:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:!_"#$%&\'()*+-.}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{other-nodes}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:other nodes}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{other-nodes}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:other nodes}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -281,7 +281,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
  |target_identifier:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:/;<=>?[\\]^_`|~}
    *line_arg C1
    |node_content:A{0|0}
@@ -294,7 +294,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{other-nodes}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:other nodes}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -303,7 +303,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
  |target_identifier:{local-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument:  }
+    {ignorable_leading_space:  }
     {normal_text:local   node}
    *line_arg
    *line_arg C1
@@ -318,7 +318,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

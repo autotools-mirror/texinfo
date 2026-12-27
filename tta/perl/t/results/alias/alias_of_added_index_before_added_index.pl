@@ -14,14 +14,14 @@ $result_tree_text{'alias_of_added_index_before_added_index'} = '*document_root C
    *normal_command@alias C1 l1
    |misc_args:A{new|sliindex}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:new = sliindex}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@defindex C1 l3
    |misc_args:A{sli}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:sli}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'alias_of_added_index_before_added_index'} = '*document_root C
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l6 {top}
@@ -38,7 +38,7 @@ $result_tree_text{'alias_of_added_index_before_added_index'} = '*document_root C
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'alias_of_added_index_before_added_index'} = '*document_root C
   |element_node:{Top}
   |index_entry:I{sli,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:entry}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'alias_of_added_index_before_added_index'} = '*document_root C
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l11 {Chapter}
@@ -66,7 +66,7 @@ $result_tree_text{'alias_of_added_index_before_added_index'} = '*document_root C
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'alias_of_added_index_before_added_index'} = '*document_root C
   |global_command_number:{1}
   |misc_args:A{sli}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sli}
     {ignorable_space_after:\\n}
 ';

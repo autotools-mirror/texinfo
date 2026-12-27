@@ -16,7 +16,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |target_identifier:{Chapter-1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter 1}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 l5 {Chap 1}
@@ -42,7 +42,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -50,14 +50,14 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
   |target_identifier:{myanchor}
    *brace_arg C1
     {normal_text:myanchor}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Chapter 2}
  |node_number:{3}
  |target_identifier:{Chapter-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter 2}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l10 {Chap 2}
@@ -66,7 +66,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap 2}
     {ignorable_space_after:\\n}
 ';

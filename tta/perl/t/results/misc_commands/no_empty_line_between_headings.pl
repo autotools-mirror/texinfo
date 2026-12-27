@@ -17,14 +17,14 @@ $result_tree_text{'no_empty_line_between_headings'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   *normal_command@subheading C1 l2
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Subheading}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l3 {Chapter}
@@ -34,7 +34,7 @@ $result_tree_text{'no_empty_line_between_headings'} = '*document_root C4
  |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
  *normal_command@section C1 l4 {Section}
@@ -44,7 +44,7 @@ $result_tree_text{'no_empty_line_between_headings'} = '*document_root C4
  |target_identifier:{Section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Section}
     {ignorable_space_after:\\n}
 ';

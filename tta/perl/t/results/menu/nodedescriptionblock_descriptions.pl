@@ -16,7 +16,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {test of nodedescriptionblock used in menu}
@@ -24,14 +24,14 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:test of nodedescriptionblock used in menu}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C8 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -91,7 +91,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
    *normal_command@end C1 l11
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -100,7 +100,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |target_identifier:{toto}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:toto}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 l14 {Toto}
@@ -109,13 +109,13 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Toto}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l16
    *line_arg C10
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:toto is there:: and the }
     *normal_command@emph C1 l16
      *brace_container C1
@@ -140,13 +140,13 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
   *normal_command@nodedescriptionblock C3 l18
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:Block along line node description for toto\\n}
    *normal_command@end C1 l20
    |text_arg:{nodedescriptionblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:nodedescriptionblock}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -155,7 +155,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |target_identifier:{titi}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:titi}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l23 {Titi}
@@ -164,20 +164,20 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Titi}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l25
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:description of titi in block\\n}
    *normal_command@end C1 l27
    |text_arg:{nodedescriptionblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:nodedescriptionblock}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -186,7 +186,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |target_identifier:{other}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:other}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l30 {Other}
@@ -195,14 +195,14 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Other}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C7 l32
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:Long description of other\\n}
    {empty_line:\\n}
@@ -212,19 +212,19 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
    *normal_command@quotation C3 l37
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:a quotation in description\\n}
     *normal_command@end C1 l39
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l40
    |text_arg:{nodedescriptionblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:nodedescriptionblock}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -233,7 +233,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |target_identifier:{a-somewhat-long-node-without-description-nor-following-space}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a somewhat long node without description nor following space}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 l43 {Somewhat long}
@@ -242,26 +242,26 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Somewhat long}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l45
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:Block description before, not as long as the node\\n}
    *normal_command@end C1 l47
    |text_arg:{nodedescriptionblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:nodedescriptionblock}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l49
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:not as long as the node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -270,7 +270,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |target_identifier:{node-double-nodedescriptionblock}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node double nodedescriptionblock}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 l52 {test double}
@@ -279,33 +279,33 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
  |section_number:{6}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:test double}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l54
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:block desc 1\\n}
    *normal_command@end C1 l56
    |text_arg:{nodedescriptionblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:nodedescriptionblock}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l58
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:block desc 2\\n}
    *normal_command@end C1 l60
    |text_arg:{nodedescriptionblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:nodedescriptionblock}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

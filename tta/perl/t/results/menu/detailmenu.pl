@@ -16,7 +16,7 @@ $result_tree_text{'detailmenu'} = '*document_root C1
   *normal_command@menu C5 l2
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l3
     {normal_text:* }
     *menu_entry_node C1
@@ -34,7 +34,7 @@ $result_tree_text{'detailmenu'} = '*document_root C1
    |global_command_number:{1}
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *menu_entry C4 l6
      {normal_text:* }
      *menu_entry_node C1
@@ -48,13 +48,13 @@ $result_tree_text{'detailmenu'} = '*document_root C1
     *normal_command@end C1 l7
     |text_arg:{detailmenu}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:detailmenu}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
 ';

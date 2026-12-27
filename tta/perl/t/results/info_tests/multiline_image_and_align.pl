@@ -13,7 +13,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
   *preamble
   *normal_command@center C1 l1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@image C1 l1
     |input_encoding_name:{utf-8}
      *brace_arg C1
@@ -22,7 +22,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@center C1 l3
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:CCCC }
     *normal_command@image C1 l3
     |input_encoding_name:{utf-8}
@@ -32,7 +32,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@center C1 l5
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fffffffffffffffffffffffffffffffffffffff }
     *normal_command@image C1 l5
     |input_encoding_name:{utf-8}
@@ -42,7 +42,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@center C1 l7
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:dddd }
     *normal_command@image C1 l7
     |input_encoding_name:{utf-8}
@@ -54,7 +54,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
   *normal_command@flushright C7 l9
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C3
     {normal_text:AAA\\n}
     *normal_command@image C1 l11
@@ -86,77 +86,77 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
    *normal_command@end C1 l17
    |text_arg:{flushright}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l19
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@image C5 l19
     |input_encoding_name:{utf-8}
      *brace_arg C1
       {normal_text:figure}
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
       {normal_text:txt}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l21
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:CCCC }
     *normal_command@image C5 l21
     |input_encoding_name:{utf-8}
      *brace_arg C1
       {normal_text:figure}
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
       {normal_text:txt}
     {ignorable_space_after: \\n}
   {empty_line:  \\n}
   *normal_command@center C1 l23
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fffffffffffffffffffffffffffffffffffffff }
     *normal_command@image C5 l23
     |input_encoding_name:{utf-8}
      *brace_arg C1
       {normal_text:figure}
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
       {normal_text:txt}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l25
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:dddd }
     *normal_command@image C5 l25
     |input_encoding_name:{utf-8}
      *brace_arg C1
       {normal_text:figure}
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
       {normal_text:txt}
     {normal_text: iiiii}
@@ -165,7 +165,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
   *normal_command@flushright C7 l27
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C3
     {normal_text:AAA\\n}
     *normal_command@image C5 l29
@@ -173,11 +173,11 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
      *brace_arg C1
       {normal_text:figure}
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
       {normal_text:txt}
     {normal_text:\\n}
@@ -189,11 +189,11 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
      *brace_arg C1
       {normal_text:figure}
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
       {normal_text:txt}
     {normal_text: gggg }
@@ -202,11 +202,11 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
      *brace_arg C1
       {normal_text:figure}
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
       {normal_text:txt}
     {normal_text:\\n}
@@ -218,18 +218,18 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
      *brace_arg C1
       {normal_text:figure}
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
       {normal_text:txt}
     {normal_text: JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ\\n}
    *normal_command@end C1 l35
    |text_arg:{flushright}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after:\\n}
 ';

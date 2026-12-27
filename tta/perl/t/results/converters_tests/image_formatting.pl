@@ -16,7 +16,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C10 l5 {Chapter}
@@ -42,7 +42,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -242,7 +242,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
   *normal_command@example C3 l18
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C36
     *normal_command@code C1 l19
      *brace_container C5
@@ -419,7 +419,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
    *normal_command@end C1 l28
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

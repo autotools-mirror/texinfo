@@ -16,7 +16,7 @@ $result_tree_text{'command_in_node_redirection_two_commands'} = '*document_root 
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {t @r{in r}}
@@ -24,7 +24,7 @@ $result_tree_text{'command_in_node_redirection_two_commands'} = '*document_root 
  |section_number:{1}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:t }
     *normal_command@r C1 l2
      *brace_container C1
@@ -41,7 +41,7 @@ $result_tree_text{'command_in_node_redirection_two_commands'} = '*document_root 
     *normal_command@r C1 l4
      *brace_container C1
       {normal_text:jj}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
 ';
 
 

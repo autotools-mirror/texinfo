@@ -16,7 +16,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
    *normal_command@setfilename C1 l2
    |text_arg:{split_no_copying.info}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:split_no_copying.info}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 l5 {Top}
@@ -33,7 +33,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
   *normal_command@menu C3 l9
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l10
     {normal_text:* }
     *menu_entry_node C1
@@ -57,7 +57,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
    *normal_command@end C1 l11
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
  |target_identifier:{Ch1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Ch1}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l14 {Ch1}
@@ -75,7 +75,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Ch1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'split_no_copying'} = '*document_root C7
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
  *after_end C1
   {raw:\\n}
 ';

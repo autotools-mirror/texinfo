@@ -16,7 +16,7 @@ $result_tree_text{'informative_commands_in_top_node'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C7 l2 {top sectionning}
@@ -24,7 +24,7 @@ $result_tree_text{'informative_commands_in_top_node'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top sectionning}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -32,13 +32,13 @@ $result_tree_text{'informative_commands_in_top_node'} = '*document_root C5
   |global_command_number:{1}
   |misc_args:A{5}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:5}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@evenfooting C1 l6
    *line_arg C13
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@thischapter
     {normal_text: }
     *normal_command@thistitle
@@ -57,7 +57,7 @@ $result_tree_text{'informative_commands_in_top_node'} = '*document_root C5
   |global_command_number:{2}
   |misc_args:A{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'informative_commands_in_top_node'} = '*document_root C5
  |target_identifier:{next-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:next node}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l10 {chap}
@@ -75,7 +75,7 @@ $result_tree_text{'informative_commands_in_top_node'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

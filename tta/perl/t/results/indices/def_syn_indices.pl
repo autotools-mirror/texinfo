@@ -14,7 +14,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
    *normal_command@syncodeindex C1 l1
    |misc_args:A{cp|fn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cp fn}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l4 {top}
@@ -31,7 +31,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
  |target_identifier:{Chapter-index}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter index}
     {ignorable_space_after:\\n}
  *normal_command@chapter C55 l7 {Index}
@@ -50,7 +50,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Index}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
    *normal_command@defindex C1 l10
    |misc_args:A{truc}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:truc}
      {ignorable_space_after:\\n}
    {normal_text:after\\n}
@@ -68,14 +68,14 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |element_node:{Chapter-index}
   |index_entry:I{truc,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:index truc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcodeindex C1 l15
   |misc_args:A{codeidx}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:codeidx}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |element_node:{Chapter-index}
   |index_entry:I{codeidx,1}
    *line_arg C8
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a }
     *normal_command@var C1 l17
      *brace_container C1
@@ -104,14 +104,14 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |element_node:{Chapter-index}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cindex entry}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@syncodeindex C1 l21
   |misc_args:A{ky|pg}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ky pg}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -119,47 +119,47 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |element_node:{Chapter-index}
   |index_entry:I{ky,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:truc kindex}
     {ignorable_space_after:\\n}
   *index_entry_command@pindex C1 l24
   |element_node:{Chapter-index}
   |index_entry:I{pg,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:pindex codeidx}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@synindex C1 l26
   |misc_args:A{truc|cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:truc cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defindex C1 l28
   |misc_args:A{abc}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:abc}
     {ignorable_space_after:\\n}
   *normal_command@defindex C1 l29
   |misc_args:A{defg}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:defg}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@synindex C1 l31
   |misc_args:A{abc|defg}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:abc defg}
     {ignorable_space_after:\\n}
   *normal_command@synindex C1 l32
   |misc_args:A{defg|ky}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:defg ky}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -167,7 +167,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |element_node:{Chapter-index}
   |index_entry:I{defg,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:defg index entry}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -175,7 +175,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |element_node:{Chapter-index}
   |index_entry:I{abc,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:abc index entry}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -185,7 +185,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |global_command_number:{1}
   |misc_args:A{pg}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:pg}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -195,7 +195,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |global_command_number:{2}
   |misc_args:A{ky}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ky}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -205,7 +205,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |global_command_number:{3}
   |misc_args:A{truc}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:truc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -215,7 +215,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |global_command_number:{4}
   |misc_args:A{truc}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:truc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -225,7 +225,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |global_command_number:{5}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -235,7 +235,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |global_command_number:{6}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -245,7 +245,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |global_command_number:{7}
   |misc_args:A{defg}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:defg}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -255,7 +255,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |global_command_number:{8}
   |misc_args:A{abc}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:abc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -265,7 +265,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
   |global_command_number:{9}
   |misc_args:A{fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}
 ';

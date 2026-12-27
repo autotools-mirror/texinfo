@@ -18,7 +18,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@ref C1 l4
@@ -76,7 +76,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@ref C1 l5
@@ -123,7 +123,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
    *normal_command@end C1 l7
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
   |target_identifier:{myanchor}
    *brace_arg C1
     {normal_text:myanchor}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
 ';
 
 

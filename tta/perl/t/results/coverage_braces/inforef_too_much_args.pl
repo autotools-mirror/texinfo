@@ -16,7 +16,7 @@ $result_tree_text{'inforef_too_much_args'} = '*document_root C2
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -26,10 +26,10 @@ $result_tree_text{'inforef_too_much_args'} = '*document_root C2
     |node_content:A{0|0}
      {normal_text:chapter}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cross ref name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name, spurious arg}
    {normal_text:\\n}
 ';

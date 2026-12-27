@@ -17,7 +17,7 @@ $result_tree_text{'inlineraw_not_closed'} = '*document_root C2
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:aa\\n}
  *normal_command@section C1 l2 {sec}
  |section_heading_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'inlineraw_not_closed'} = '*document_root C2
  |target_identifier:{sec}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec}
     {ignorable_space_after:\\n}
 ';

@@ -14,12 +14,12 @@ $result_tree_text{'empty_second_email_argument'} = '*document_root C1
   *paragraph C1
    *normal_command@email C2 l1
     *brace_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a}
      *normal_command@@
      {normal_text:b.c}
     *brace_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
 ';
 
 

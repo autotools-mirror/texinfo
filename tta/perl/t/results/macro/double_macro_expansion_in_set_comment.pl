@@ -20,7 +20,7 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
     *normal_command@end C1 l7
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -48,15 +48,15 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
       >{raw:vv}
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:flag}
     *line_following_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:vv}
      {ignorable_space_after: }
      *normal_command@comment C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:in  here after}
        >SOURCEMARKS
        >macro_expansion<end;2><p:3>

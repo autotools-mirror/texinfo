@@ -13,10 +13,10 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
   *preamble C1
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:a_letter}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:a}
      {ignorable_space_after:\\n}
   *paragraph C3

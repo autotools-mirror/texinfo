@@ -14,7 +14,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
   *normal_command@menu C7 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C5 l2
     {normal_text:* }
     *menu_entry_name C1
@@ -32,7 +32,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
      *preformatted C1
       *normal_command@c C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:c}
         {ignorable_space_after:\\n}
    *menu_entry C6 l3
@@ -53,7 +53,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
      *preformatted C1
       *normal_command@c C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:c}
         {ignorable_space_after:\\n}
    *menu_entry C6 l4
@@ -74,7 +74,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
      *preformatted C1
       *normal_command@c C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:c}
         {ignorable_space_after:\\n}
    *menu_entry C6 l5
@@ -95,7 +95,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
      *preformatted C1
       *normal_command@c C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:c}
         {ignorable_space_after:\\n}
    *menu_entry C6 l6
@@ -117,13 +117,13 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
       {normal_text:d}
       *normal_command@c C1
        *line_following_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {raw:c}
         {ignorable_space_after:\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
 ';

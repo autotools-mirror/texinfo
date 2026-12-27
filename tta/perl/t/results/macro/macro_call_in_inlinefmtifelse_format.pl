@@ -20,7 +20,7 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
     *elided_brace_command_arg C1
      {raw: before}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:after}
      >SOURCEMARKS
      >macro_expansion<end;1><p:5>

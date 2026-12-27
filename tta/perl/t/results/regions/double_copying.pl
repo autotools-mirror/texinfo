@@ -14,7 +14,7 @@ $result_tree_text{'double_copying'} = '*document_root C1
    *normal_command@copying C6 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:This is a copyright notice\\n}
@@ -22,19 +22,19 @@ $result_tree_text{'double_copying'} = '*document_root C1
     *normal_command@copying C3 l5
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
      *paragraph C1
       {normal_text:And a second one (?)\\n}
      *normal_command@end C1 l7
      |text_arg:{copying}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:copying}
        {ignorable_space_after:\\n}
     *normal_command@end C1 l8
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
 ';

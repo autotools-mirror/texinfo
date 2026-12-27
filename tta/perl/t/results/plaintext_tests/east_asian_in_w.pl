@@ -16,7 +16,7 @@ $result_tree_text{'east_asian_in_w'} = '*document_root C1
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:utf-8}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'east_asian_in_w'} = '*document_root C1
    {normal_text:).\\n}
   {empty_line:\\n}
   *normal_command@noindent east_asian_in_w.texi:l6
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   *paragraph C2
   |paragraph_noindent:{1}
    {normal_text:This option overrides an include file name section and aaaaa aaaa\\n}

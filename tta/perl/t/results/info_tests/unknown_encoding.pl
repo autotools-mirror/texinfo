@@ -17,7 +17,7 @@ $result_tree_text{'unknown_encoding'} = '*document_root C2
    |global_command_number:{1}
    |text_arg:{ggg}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ggg}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'unknown_encoding'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

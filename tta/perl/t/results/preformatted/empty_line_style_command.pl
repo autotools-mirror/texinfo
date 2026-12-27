@@ -14,7 +14,7 @@ $result_tree_text{'empty_line_style_command'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C3
     {normal_text:example }
     *normal_command@samp C1 l2
@@ -26,7 +26,7 @@ $result_tree_text{'empty_line_style_command'} = '*document_root C1
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

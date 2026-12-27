@@ -14,13 +14,13 @@ $result_tree_text{'w_argument'} = '*document_root C1
   *normal_command@itemize C4 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@w C1 l1
       *brace_container
      {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C2
      *normal_command@option C1 l2
       *brace_container C1
@@ -28,7 +28,7 @@ $result_tree_text{'w_argument'} = '*document_root C1
      {normal_text: platform on which the program is compiled,\\n}
    *normal_command@item C2 l3
    |item_number:{2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C2
      *normal_command@option C1 l3
       *brace_container C1
@@ -37,7 +37,7 @@ $result_tree_text{'w_argument'} = '*document_root C1
    *normal_command@end C1 l4
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
 ';

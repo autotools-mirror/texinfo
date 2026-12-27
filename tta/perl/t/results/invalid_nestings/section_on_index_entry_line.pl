@@ -14,7 +14,7 @@ $result_tree_text{'section_on_index_entry_line'} = '*document_root C2
   *index_entry_command@cindex C1 l1
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after: }
  *normal_command@section C3 l1 {b}
@@ -24,7 +24,7 @@ $result_tree_text{'section_on_index_entry_line'} = '*document_root C2
  |target_identifier:{b}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:b}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

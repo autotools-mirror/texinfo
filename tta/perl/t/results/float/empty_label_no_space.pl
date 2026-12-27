@@ -16,14 +16,14 @@ $result_tree_text{'empty_label_no_space'} = '*document_root C1
   |global_command_number:{1}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Type}
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
 ';

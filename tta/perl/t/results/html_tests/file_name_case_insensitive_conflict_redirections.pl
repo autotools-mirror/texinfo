@@ -16,7 +16,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top section}
@@ -24,7 +24,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -35,14 +35,14 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
  |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C5 l6
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@samp l6
      {ignorable_space_after:\\n}
    *before_item C1
@@ -51,7 +51,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
     *table_term C1
      *normal_command@item C1 l8
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:foo}
        {ignorable_space_after:\\n}
     *table_definition C4
@@ -59,7 +59,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
      |target_identifier:{foo}
       *brace_arg C1
        {normal_text:foo}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *paragraph C3
       {normal_text:Some text about }
       *normal_command@samp C1 l10
@@ -71,7 +71,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
     *table_term C1
      *normal_command@item C1 l12
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:Foo}
        {ignorable_space_after:\\n}
     *table_definition C4
@@ -79,7 +79,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
      |target_identifier:{Foo}
       *brace_arg C1
        {normal_text:Foo}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *paragraph C3
       {normal_text:Some text about }
       *normal_command@samp C1 l14
@@ -90,7 +90,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
    *normal_command@end C1 l16
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

@@ -19,7 +19,7 @@ $result_tree_text{'part_chapter_appendix'} = '*document_root C4
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Part 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'part_chapter_appendix'} = '*document_root C4
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'part_chapter_appendix'} = '*document_root C4
  |target_identifier:{Appendix}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Appendix}
     {ignorable_space_after:\\n}
 ';

@@ -14,7 +14,7 @@ $result_tree_text{'print_merged_index'} = '*document_root C3
    *normal_command@syncodeindex C1 l1
    |misc_args:A{fn|cp}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:fn cp}
      {ignorable_space_after:\\n}
  *normal_command@node C1 l2 {Top}
@@ -22,7 +22,7 @@ $result_tree_text{'print_merged_index'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C2 l3 {chap}
@@ -31,14 +31,14 @@ $result_tree_text{'print_merged_index'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   *normal_command@printindex C1 l4
   |global_command_number:{1}
   |misc_args:A{fn}
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
 ';
 

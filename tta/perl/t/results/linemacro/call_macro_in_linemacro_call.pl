@@ -21,7 +21,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
     *normal_command@end C1 l4
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
     *normal_command@end C1 l10
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -44,17 +44,17 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@lm C2
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:aa\\n  @mymacro{@emph ,\\n   ggg} }
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:jj @var{T}}
   *normal_command@quotation C7 l14:@lm
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:aa}
      {ignorable_space_after:\\n}
    {spaces_before_paragraph:  }
@@ -64,25 +64,25 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
      >*brace_arg C1
       >{raw:@emph }
      >*brace_arg C2
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
       >{raw:   ggg}
    *normal_command@table C3 l14:@mymacro
     *arguments_line C1
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *normal_command@emph l14:@mymacro
       {ignorable_space_after: \\n}
     *table_entry C1
      *table_term C1
       *normal_command@item C1 l14:@mymacro
        *line_arg C3
-        {spaces_before_argument:    }
+        {ignorable_leading_space:    }
         {normal_text:ggg}
         {ignorable_space_after:\\n}
     *normal_command@end C1 l14:@mymacro
     |text_arg:{table}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:table}
       >SOURCEMARKS
       >macro_expansion<end;1><p:5>
@@ -100,7 +100,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
    *normal_command@end C1 l17
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
 ';

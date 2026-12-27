@@ -22,7 +22,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
     *normal_command@end C1 cpp_directives_line_value_macro.texi:l4
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l10
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l16
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -79,10 +79,10 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@set C2
    *line_following_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:hash}
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:#}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

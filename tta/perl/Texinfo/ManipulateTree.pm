@@ -842,7 +842,7 @@ sub protect_first_parenthesis($) {
     my $content = $element->{'contents'}->[$i];
     return if (!exists($content->{'text'}));
     if ($content->{'text'} eq ''
-        or $content->{'type'} eq 'spaces_before_argument') {
+        or $content->{'type'} eq 'ignorable_leading_space') {
       next;
     }
     if ($content->{'text'} =~ /^\(/) {
@@ -917,7 +917,7 @@ sub _reference_to_arg($$$) {
           my $new = Texinfo::TreeElement::new({'type' => 'generic_container',
                                           'parent' => $current->{'parent'}});
           foreach my $content (@{$arg->{'contents'}}) {
-            if ($content->{'type'} ne 'spaces_before_argument'
+            if ($content->{'type'} ne 'ignorable_leading_space'
                 and $content->{'type'} ne 'ignorable_space_after') {
               $content->{'parent'} = $new if (exists($content->{'parent'}));
               push @{$new->{'contents'}}, $content;

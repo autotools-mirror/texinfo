@@ -18,14 +18,14 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C5 l5
     {normal_text:* }
     *menu_entry_name C1
@@ -71,7 +71,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
    *normal_command@end C1 l8
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
  |target_identifier:{nodename_002e-a}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@asis C1 l10
      *brace_container C1
       {normal_text:nodename. a}
@@ -91,7 +91,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
  |target_identifier:{node_002ccomma}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node}
     *normal_command@comma C1 l12
      *brace_container
@@ -103,7 +103,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
  |target_identifier:{bidule_003a}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@asis C1 l14
      *brace_container C1
       {normal_text:bidule:}
@@ -118,7 +118,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
       *brace_container C1
        {normal_text:nodename. a}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis C1 l16
       *brace_container C1
        {normal_text:truc:}
@@ -132,7 +132,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
       *brace_container
      {normal_text:comma}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:machin}
    {normal_text:.\\n}
    *normal_command@ref C1 l17

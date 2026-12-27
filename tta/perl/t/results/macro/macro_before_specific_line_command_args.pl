@@ -20,14 +20,14 @@ $result_tree_text{'macro_before_specific_line_command_args'} = '*document_root C
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@syncodeindex C1 l5
    |misc_args:A{cp|fn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      >SOURCEMARKS
      >macro_expansion<start;1>
       >*macro_call@cpfn C1

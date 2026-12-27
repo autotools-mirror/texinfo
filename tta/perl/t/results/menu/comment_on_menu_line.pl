@@ -16,17 +16,17 @@ $result_tree_text{'comment_on_menu_line'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
     *line_arg C2
-     {spaces_before_argument:  }
+     {ignorable_leading_space:  }
      *normal_command@c C1
       *line_following_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -40,7 +40,7 @@ $result_tree_text{'comment_on_menu_line'} = '*document_root C4
    *normal_command@end C1 l5
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'comment_on_menu_line'} = '*document_root C4
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
  *normal_command@node C1 l8 {first}
@@ -58,7 +58,7 @@ $result_tree_text{'comment_on_menu_line'} = '*document_root C4
  |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
 ';

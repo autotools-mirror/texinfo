@@ -16,18 +16,18 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
   *preamble C5
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:test def*x in a conditional}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:set this from the command line.}
      {ignorable_space_after:\\n}
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:set bar}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
  |target_identifier:{deffnx-inside-conditional}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:deffnx inside conditional}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:foo}
@@ -58,7 +58,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
      >*normal_command@ifset C1 defxcond.texi:l12
       >*arguments_line C1
        >*line_arg C3
-        >{spaces_before_argument: }
+        >{ignorable_leading_space: }
         >{normal_text:bar}
         >{ignorable_space_after:\\n}
    *normal_command@deffnx C1 defxcond.texi:l13
@@ -69,11 +69,11 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
     >*normal_command@end C1 defxcond.texi:l14
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:bar}
@@ -86,13 +86,13 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
    *normal_command@end C1 defxcond.texi:l18
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

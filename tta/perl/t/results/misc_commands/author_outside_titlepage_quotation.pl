@@ -14,7 +14,7 @@ $result_tree_text{'author_outside_titlepage_quotation'} = '*document_root C1
   *normal_command@author C1 l1
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Some One}
     {ignorable_space_after:\\n}
 ';

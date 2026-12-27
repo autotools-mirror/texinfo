@@ -13,10 +13,10 @@ $result_tree_text{'value_in_node'} = '*document_root C6
   *preamble C2
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:node1}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:Node 1}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -25,23 +25,23 @@ $result_tree_text{'value_in_node'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C4
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
    *line_arg C4
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
    *line_arg C5
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -51,14 +51,14 @@ $result_tree_text{'value_in_node'} = '*document_root C6
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Expansion in Node Names}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l6
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l7
     {normal_text:* }
     *menu_entry_node C1
@@ -78,7 +78,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *normal_command@end C1 l8
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
  |target_identifier:{Node-1}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{Node 1}
      >*normal_command@value C1
@@ -100,12 +100,12 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 l11 {Chapter 1}
@@ -114,23 +114,23 @@ $result_tree_text{'value_in_node'} = '*document_root C6
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C2
    *line_following_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:sec1}
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:Section 1.1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l15
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l16
     {normal_text:* }
     *menu_entry_node C1
@@ -150,7 +150,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *normal_command@end C1 l17
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -159,19 +159,19 @@ $result_tree_text{'value_in_node'} = '*document_root C6
  |target_identifier:{Section-1_002e1}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Section 1.1}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{Node-1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Node 1}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Node-1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Node 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

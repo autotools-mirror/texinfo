@@ -17,7 +17,7 @@ $result_tree_text{'empty_lines_at_beginning_no_setfilename_no_element'} = '*docu
   *preamble
   *normal_command@center C1 empty_lines_at_beginning_no_setfilename_no_element.texi:l4
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:centered}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'empty_lines_at_beginning_no_setfilename_no_element'} = '*docu
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

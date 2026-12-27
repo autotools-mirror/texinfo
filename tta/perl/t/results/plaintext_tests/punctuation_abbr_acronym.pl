@@ -32,28 +32,28 @@ $result_tree_text{'punctuation_abbr_acronym'} = '*document_root C1
     *brace_arg C1
      {normal_text:AAA}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:expL}
    {normal_text:. }
    *normal_command@acronym C2 l2
     *brace_arg C1
      {normal_text:BBB}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:explA}
    {normal_text:. }
    *normal_command@abbr C2 l2
     *brace_arg C1
      {normal_text:aaa}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:expl}
    {normal_text:. \\n}
    *normal_command@acronym C2 l3
     *brace_arg C1
      {normal_text:bbb}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:expla}
    {normal_text:. Last.\\n}
 ';

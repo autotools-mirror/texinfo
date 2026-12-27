@@ -16,7 +16,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C9 l5 {Chapter}
@@ -43,7 +43,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@TH C1 l7
      *brace_container
     {ignorable_space_after:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@l C1 l9
      *brace_container
     {ignorable_space_after:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,3}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@^ C1 l11
      *following_arg C1
       {normal_text:e}
@@ -79,7 +79,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
 ';

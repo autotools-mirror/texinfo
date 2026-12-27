@@ -18,7 +18,7 @@ $result_tree_text{'inlinefmt'} = '*document_root C1
     *brace_arg C1
      {normal_text:plaintext}
     *brace_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:plaintext `` }
      *normal_command@lbracechar C1 l1
       *brace_container
@@ -29,7 +29,7 @@ $result_tree_text{'inlinefmt'} = '*document_root C1
     *brace_arg C1
      {normal_text:html}
     *brace_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:in <i>}
      *normal_command@acronym C1 l2
       *brace_arg C1

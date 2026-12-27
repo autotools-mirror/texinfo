@@ -17,14 +17,14 @@ $result_tree_text{'double_contents_nodes'} = '*document_root C8
    *normal_command@contents C1 double_contents.texi:l3
    |global_command_number:{1}
     *line_following_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 double_contents.texi:l5 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 double_contents.texi:l6 {Double contents}
@@ -32,7 +32,7 @@ $result_tree_text{'double_contents_nodes'} = '*document_root C8
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Double contents}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'double_contents_nodes'} = '*document_root C8
   *normal_command@menu C3 double_contents.texi:l10
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
    *menu_entry C4 double_contents.texi:l11
     {normal_text:* }
     *menu_entry_node C1
@@ -56,7 +56,7 @@ $result_tree_text{'double_contents_nodes'} = '*document_root C8
    *normal_command@end C1 double_contents.texi:l12
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'double_contents_nodes'} = '*document_root C8
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C7 double_contents.texi:l15 {Chapter 1}
@@ -74,21 +74,21 @@ $result_tree_text{'double_contents_nodes'} = '*document_root C8
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 double_contents.texi:l17
   |global_command_number:{2}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:The chapter\\n}
   {empty_line:\\n}
   *normal_command@menu C3 double_contents.texi:l20
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 double_contents.texi:l21
     {normal_text:* }
     *menu_entry_node C1
@@ -102,7 +102,7 @@ $result_tree_text{'double_contents_nodes'} = '*document_root C8
    *normal_command@end C1 double_contents.texi:l22
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -111,7 +111,7 @@ $result_tree_text{'double_contents_nodes'} = '*document_root C8
  |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
  *normal_command@section C3 double_contents.texi:l25 {section with contents}
@@ -120,17 +120,17 @@ $result_tree_text{'double_contents_nodes'} = '*document_root C8
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section with contents}
     {ignorable_space_after:\\n}
   *normal_command@contents C1 double_contents.texi:l26
   |global_command_number:{3}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

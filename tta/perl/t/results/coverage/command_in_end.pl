@@ -14,12 +14,12 @@ $result_tree_text{'command_in_end'} = '*document_root C1
   *normal_command@quotation C4 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C2
     {normal_text:In quotation\\n}
     *normal_command@end C1 l3
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *normal_command@code C1 l3
        *brace_container C1
         {normal_text:quotation}
@@ -28,13 +28,13 @@ $result_tree_text{'command_in_end'} = '*document_root C1
    *normal_command@quotation C4 l5
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C2
      {normal_text:In quotation\\n}
      *normal_command@end C1 l7
      |text_arg:{q}
       *line_arg C4
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:q}
        *normal_command@code C1 l7
         *brace_container C1
@@ -44,13 +44,13 @@ $result_tree_text{'command_in_end'} = '*document_root C1
     *normal_command@quotation C4 l9
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
      *paragraph C2
       {normal_text:In quotation\\n}
       *normal_command@end C1 l11
       |text_arg:{qu}
        *line_arg C4
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:qu}
         *normal_command@code C1 l11
          *brace_container C1
@@ -60,13 +60,13 @@ $result_tree_text{'command_in_end'} = '*document_root C1
      *normal_command@quotation C10 l13
       *arguments_line C1
        *line_arg C1
-        {spaces_before_argument:\\n}
+        {ignorable_leading_space:\\n}
       *paragraph C2
        {normal_text:In quotation\\n}
        *normal_command@end C1 l15
        |text_arg:{quotn}
         *line_arg C5
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:quot}
          *normal_command@asis C1 l15
           *brace_container C1
@@ -77,13 +77,13 @@ $result_tree_text{'command_in_end'} = '*document_root C1
       *normal_command@quotation C3 l17
        *arguments_line C1
         *line_arg C1
-         {spaces_before_argument:\\n}
+         {ignorable_leading_space:\\n}
        *paragraph C1
         {normal_text:In quotation\\n}
        *normal_command@end C1 l19
        |text_arg:{quotation}
         *line_arg C5
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:q}
          *normal_command@asis C1 l19
           *brace_container
@@ -93,13 +93,13 @@ $result_tree_text{'command_in_end'} = '*document_root C1
       *normal_command@quotation C3 l21
        *arguments_line C1
         *line_arg C1
-         {spaces_before_argument:\\n}
+         {ignorable_leading_space:\\n}
        *paragraph C1
         {normal_text:In quotation\\n}
        *normal_command@end C1 l23
        |text_arg:{quotation}
         *line_arg C5
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:qu}
          *normal_command@asis C1 l23
           *brace_container
@@ -109,13 +109,13 @@ $result_tree_text{'command_in_end'} = '*document_root C1
       *normal_command@quotation C3 l25
        *arguments_line C1
         *line_arg C1
-         {spaces_before_argument:\\n}
+         {ignorable_leading_space:\\n}
        *paragraph C1
         {normal_text:In quotation\\n}
        *normal_command@end C1 l27
        |text_arg:{quotation}
         *line_arg C5
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:quot}
          *normal_command@asis C1 l27
           *brace_container
@@ -125,7 +125,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
       *normal_command@verbatim C3 l29
        *arguments_line C1
         *line_arg C1
-         {spaces_before_argument:\\n}
+         {ignorable_leading_space:\\n}
        {raw:In verbatim\\n}
        {raw:@end verb@code{a}tim\\n}
 ';

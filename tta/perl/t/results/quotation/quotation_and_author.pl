@@ -17,11 +17,11 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
   *normal_command@quotation C4 l3
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
    *normal_command@author C1 l4
    |global_command_number:{1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Some One}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -29,7 +29,7 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
    *normal_command@end C1 l6
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -39,11 +39,11 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
   *normal_command@smallquotation C4 l10
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@author C1 l11
    |global_command_number:{2}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:An Author Name}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -51,20 +51,20 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
    *normal_command@end C1 l13
    |text_arg:{smallquotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:smallquotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l15
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Note}
      {ignorable_space_after:\\n}
    *normal_command@author C1 l16
    |global_command_number:{3}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Some Notifier}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -72,7 +72,7 @@ $result_tree_text{'quotation_and_author'} = '*document_root C1
    *normal_command@end C1 l18
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
 ';

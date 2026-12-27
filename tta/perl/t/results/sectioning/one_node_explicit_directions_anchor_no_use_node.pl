@@ -16,7 +16,7 @@ $result_tree_text{'one_node_explicit_directions_anchor_no_use_node'} = '*documen
  |target_identifier:{one-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:one node}
    *line_arg
    *line_arg

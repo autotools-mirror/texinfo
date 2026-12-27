@@ -15,20 +15,20 @@ $result_tree_text{'not_letters_in_prototype'} = '*document_root C1
   |max_columns:{0}
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument:  }
+     {ignorable_leading_space:  }
      {normal_text:1.3  5-6}
      {ignorable_space_after:\\n}
    *before_item C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:1.3 }
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:5-6\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

@@ -14,7 +14,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
   *normal_command@vtable C1 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
  *normal_command@section C3 l1 {first}
  |section_heading_number:{1}
  |section_level:{2}
@@ -22,14 +22,14 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
  |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C1 l3
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@TeX l3
      {ignorable_space_after: }
  *normal_command@section C3 l3 {second}
@@ -39,14 +39,14 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
  |target_identifier:{second}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:second}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C1 l5
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@code l5
      {ignorable_space_after: }
  *normal_command@section C3 l5 {third}
@@ -56,14 +56,14 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
  |target_identifier:{third}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:third}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@ftable C1 l7
    *arguments_line C1
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ringaccent C1 l7
       {spaces_after_cmd_before_arg: }
  *normal_command@section C1 l7 {fourth}
@@ -73,7 +73,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
  |target_identifier:{fourth}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fourth}
     {ignorable_space_after:\\n}
 ';

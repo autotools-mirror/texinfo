@@ -14,7 +14,7 @@ $result_tree_text{'raw_not_closed'} = '*document_root C1
    *normal_command@html C2 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C3
      {empty_line:\\n}
      {normal_text:This is some html\\n}

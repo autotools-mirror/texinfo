@@ -425,7 +425,7 @@ parse_def (enum command_id command, ELEMENT *current)
             }
         }
 
-      spaces_before = new_text_element (ET_spaces_before_argument);
+      spaces_before = new_text_element (ET_ignorable_leading_space);
       text_append_n (spaces_before->e.text, " ", 1);
       spaces_before->flags |= EF_added_for_definition;
       insert_into_contents_as_array (current, spaces_before, contents_idx);

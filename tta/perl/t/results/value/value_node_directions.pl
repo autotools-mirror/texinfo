@@ -13,10 +13,10 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
   *preamble C2
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:a--foo}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:bar}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -25,12 +25,12 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{bar}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;1><p:1>{bar}
      >*normal_command@value C1
@@ -41,13 +41,13 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     >value_expansion<end;1><p:3>
    *line_arg C4
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
    *line_arg C5
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -57,7 +57,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Var bar}
     >SOURCEMARKS
     >value_expansion<start;2><p:4>{bar}
@@ -80,7 +80,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
  |target_identifier:{bar}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{bar}
      >*normal_command@value C1
@@ -92,16 +92,16 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{BarFoo}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:BarFoo}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C5
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -112,7 +112,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:BarFoo}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -121,14 +121,14 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
  |target_identifier:{BarFoo}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:BarFoo}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{bar}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;5><p:1>{bar}
      >*normal_command@value C1
@@ -139,7 +139,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     >value_expansion<end;5><p:3>
    *line_arg C5
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -150,7 +150,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:bar}
     {ignorable_space_after:\\n}
 ';

@@ -330,7 +330,7 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
   whitespaces_len = strspn (pline, whitespace_chars);
   if (whitespaces_len > 0)
     {
-      ELEMENT *spaces_element = new_text_element (ET_spaces_before_argument);
+      ELEMENT *spaces_element = new_text_element (ET_ignorable_leading_space);
       text_append_n (spaces_element->e.text, pline, whitespaces_len);
       pline += whitespaces_len;
       add_to_contents_as_array (argument, spaces_element);
@@ -423,7 +423,7 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
                   if (pline - p)
                     {
                       ELEMENT *spaces_element
-                        = new_text_element (ET_spaces_before_argument);
+                        = new_text_element (ET_ignorable_leading_space);
                       text_append_n (spaces_element->e.text, p, pline - p);
                       add_to_contents_as_array (argument, spaces_element);
                     }
@@ -485,7 +485,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
   spaces_nr = strspn (pline, whitespace_chars_except_newline);
   if (spaces_nr)
     {
-      ELEMENT *spaces_element = new_text_element (ET_spaces_before_argument);
+      ELEMENT *spaces_element = new_text_element (ET_ignorable_leading_space);
       text_append_n (spaces_element->e.text, line, spaces_nr);
       add_to_contents_as_array (argument, spaces_element);
 
@@ -609,7 +609,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
           else
             {
               ELEMENT *spaces_element
-                = new_text_element (ET_spaces_before_argument);
+                = new_text_element (ET_ignorable_leading_space);
 
               argument = new_element (ET_linemacro_arg);
               argument_content = new_text_element (ET_raw);
@@ -645,7 +645,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
       size_t j;
       for (j = 0; j < argument->e.c->contents.number; j++)
         {
-          if (argument->e.c->contents.list[j]->type != ET_spaces_before_argument)
+          if (argument->e.c->contents.list[j]->type != ET_ignorable_leading_space)
             {
               argument_content = argument->e.c->contents.list[j];
               break;

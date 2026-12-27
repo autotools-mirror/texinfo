@@ -18,7 +18,7 @@ $result_tree_text{'end_of_line_in_uref'} = '*document_root C1
      {normal_text:https://gcc.gnu.org/codingconventions.html#Spelling\\n}
      {normal_text:Spelling}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:terminology and markup}
    {normal_text: section.}
 ';

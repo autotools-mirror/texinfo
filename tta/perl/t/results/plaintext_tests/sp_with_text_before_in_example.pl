@@ -16,20 +16,20 @@ $result_tree_text{'sp_with_text_before_in_example'} = '*document_root C1
   *normal_command@example C3 l2
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C3
     {normal_text:sp}
     *normal_command@sp C1 l3
     |misc_args:A{4}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:4}
       {ignorable_space_after:\\n}
     {normal_text:text\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

@@ -16,13 +16,13 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
  |target_identifier:{aa}
   *arguments_line C2
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:aa}
    *line_arg C6
    |manual_content:A{2|2}
    |node_content:A{4|4}
    |normalized_target:{bb}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:toto}
     {normal_text:)}

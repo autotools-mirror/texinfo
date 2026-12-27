@@ -15,11 +15,11 @@ $result_tree_text{'multitable_two_columns_too_much_cells'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{0.4|0.6}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:0.4 0.6}
        {ignorable_space_after:\\n}
    *multitable_body C3
@@ -27,49 +27,49 @@ $result_tree_text{'multitable_two_columns_too_much_cells'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:first }
      *normal_command@tab C8 l2
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:second }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:first out }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:second out }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:third out\\n}
     *row C1
     |row_number:{2}
      *normal_command@item C2 l3
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:first1 \\n}
     *row C2
     |row_number:{3}
      *normal_command@item C2 l4
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:first2 }
      *normal_command@tab C4 l4
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:second2 }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:first2 out\\n}
    *normal_command@end C1 l5
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

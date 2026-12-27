@@ -25,14 +25,14 @@ $result_tree_text{'empty_ref'} = '*document_root C1
    {normal_text:. }
    *normal_command@inforef C1 l2
     *brace_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
    {normal_text:\\n}
    {normal_text: }
    *normal_command@inforef C2 l3
     *brace_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:arg}
    {normal_text:.\\n}
 ';

@@ -23,7 +23,7 @@ NodeForward: [U1]
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {the top}
@@ -31,29 +31,29 @@ NodeForward: [U1]
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:the top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_comment C1
     *preformatted C3
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:* @"i::}
        {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:* @~{@dotless{i}}::}
        {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:* @^i::}
        {ignorable_space_after:\\n}
    *menu_entry C4 l8
@@ -79,7 +79,7 @@ NodeForward: [U1]
    *normal_command@end C1 l10
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -103,7 +103,7 @@ NodeBack: [U0]
  |target_identifier:{umlaut}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:umlaut}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l13 {umlaut}
@@ -112,14 +112,14 @@ NodeBack: [U0]
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:umlaut}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l15
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l16
     {normal_text:* }
     *menu_entry_node C1
@@ -149,7 +149,7 @@ NodeBack: [U0]
    *normal_command@end C1 l18
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -158,7 +158,7 @@ NodeBack: [U0]
  |target_identifier:{_00ef}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@" C1 l20
      *following_arg C1
       {normal_text:i}
@@ -169,7 +169,7 @@ NodeBack: [U0]
  |target_identifier:{_0129}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@~ C1 l22
      *brace_container C1
       *normal_command@dotless C1 l22
@@ -194,7 +194,7 @@ NodeBack: [U2]
  |target_identifier:{circumflex}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:circumflex}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l25 {circumflex}
@@ -203,14 +203,14 @@ NodeBack: [U2]
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:circumflex}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l27
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l28
     {normal_text:* }
     *menu_entry_node C1
@@ -226,7 +226,7 @@ NodeBack: [U2]
    *normal_command@end C1 l29
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -235,7 +235,7 @@ NodeBack: [U2]
  |target_identifier:{_00ee}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@^ C1 l31
      *following_arg C1
       {normal_text:i}

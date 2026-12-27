@@ -13,14 +13,14 @@ $result_tree_text{'center_flush'} = '*document_root C1
   *preamble
   *normal_command@center C1 l1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:centered}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@flushleft C10 l3
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C2
     {normal_text:left and\\n}
     {normal_text:left2\\n}
@@ -39,19 +39,19 @@ $result_tree_text{'center_flush'} = '*document_root C1
     |target_identifier:{anchor-in-flushleft}
      *brace_arg C1
       {normal_text:anchor in flushleft}
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
     {normal_text:after anchor\\n}
    *normal_command@end C1 l16
    |text_arg:{flushleft}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushleft}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@flushright C10 l18
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C2
     {normal_text:right and\\n}
     {normal_text:right2\\n}
@@ -70,19 +70,19 @@ $result_tree_text{'center_flush'} = '*document_root C1
     |target_identifier:{anchor-in-flushright}
      *brace_arg C1
       {normal_text:anchor in flushright}
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
     {normal_text:after anchor\\n}
     {normal_text:Second anchor in text }
     *normal_command@anchor C1 l31
     |target_identifier:{second-anchor-in-flushright}
      *brace_arg C1
       {normal_text:second anchor in flushright}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:after anchor.\\n}
    *normal_command@end C1 l32
    |text_arg:{flushright}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after:\\n}
 ';

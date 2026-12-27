@@ -16,7 +16,7 @@ $result_tree_text{'ignored_text'} = '*document_root C2
  |target_identifier:{before-ignore}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:before ignore}
     {ignorable_space_after: }
     >SOURCEMARKS
@@ -24,7 +24,7 @@ $result_tree_text{'ignored_text'} = '*document_root C2
      >*normal_command@ifinfo C1 l1
       >*arguments_line C1
        >*line_arg C1
-        >{spaces_before_argument:\\n}
+        >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:in ifinfo\\n}
 ';

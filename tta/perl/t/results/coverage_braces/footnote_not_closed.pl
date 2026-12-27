@@ -15,7 +15,7 @@ $result_tree_text{'footnote_not_closed'} = '*document_root C1
    {normal_text:AAA}
    *normal_command@footnote C1 l1
     *brace_command_context C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *paragraph C1
       {normal_text:in footnote\\n}
      {empty_line:\\n}

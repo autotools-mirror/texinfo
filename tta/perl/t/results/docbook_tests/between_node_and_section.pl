@@ -18,7 +18,7 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l3 {Chap}
@@ -27,7 +27,7 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
  |target_identifier:{sec1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec1}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l6 {sec1}
@@ -45,7 +45,7 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -54,21 +54,21 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
  |target_identifier:{sec2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec2}
     {ignorable_space_after:\\n}
   *normal_command@anchor C1 l9
   |target_identifier:{Old-name}
    *brace_arg C1
     {normal_text:Old name}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
  *normal_command@section C1 l10 {sec2}
  |section_heading_number:{1.2}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec2}
     {ignorable_space_after:\\n}
 ';

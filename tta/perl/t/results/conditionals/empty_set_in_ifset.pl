@@ -13,7 +13,7 @@ $result_tree_text{'empty_set_in_ifset'} = '*document_root C1
   *preamble C2
    *normal_command@set C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:a}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -22,7 +22,7 @@ $result_tree_text{'empty_set_in_ifset'} = '*document_root C1
     >*normal_command@ifset C1 l3
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:a}
        >{ignorable_space_after:\\n}
   *paragraph C1
@@ -37,7 +37,7 @@ $result_tree_text{'empty_set_in_ifset'} = '*document_root C1
     >*normal_command@end C1 l5
     >|text_arg:{ifset}
      >*line_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
 ';
 

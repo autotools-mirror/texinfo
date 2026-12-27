@@ -14,14 +14,14 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
   *normal_command@image C1 l1
   |input_encoding_name:{utf-8}
    *brace_arg C2
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
     {normal_text:a}
   {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@image C1 l4
   |input_encoding_name:{utf-8}
    *brace_arg C2
-    {spaces_before_argument: \\n}
+    {ignorable_leading_space: \\n}
     {normal_text:a}
   {normal_text:\\n}
   {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
    *brace_arg C1
     {normal_text:a}
    *brace_arg C2
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
     {normal_text:b}
   {normal_text:\\n}
   {empty_line:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
    *brace_arg C1
     {normal_text:a}
    *brace_arg C2
-    {spaces_before_argument: \\n}
+    {ignorable_leading_space: \\n}
     {normal_text:b}
   {normal_text:\\n}
   {empty_line:\\n}
@@ -48,8 +48,8 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
    *brace_arg C1
     {normal_text:a}
    *brace_arg C3
-    {spaces_before_argument:\\n}
-    {spaces_before_argument: }
+    {ignorable_leading_space:\\n}
+    {ignorable_leading_space: }
     {normal_text:b}
   {normal_text:\\n}
   {empty_line:\\n}
@@ -58,8 +58,8 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
    *brace_arg C1
     {normal_text:a}
    *brace_arg C3
-    {spaces_before_argument: \\n}
-    {spaces_before_argument: }
+    {ignorable_leading_space: \\n}
+    {ignorable_leading_space: }
     {normal_text:b}
   {normal_text:\\n}
 ';

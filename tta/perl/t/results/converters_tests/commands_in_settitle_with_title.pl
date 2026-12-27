@@ -13,7 +13,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
   *preamble C2
    *normal_command@settitle C1 l1
     *line_arg C15
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@sc C1 l1
       *brace_container C6
        {normal_text:sc }
@@ -61,7 +61,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l4 {top}
@@ -69,7 +69,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l7 {Chap}
@@ -87,7 +87,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

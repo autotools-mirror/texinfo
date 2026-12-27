@@ -16,7 +16,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C14 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
     |normalized_target:{aaa}
      {normal_text:aaa}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:n}
    {normal_text:. b.\\n}
    *normal_command@ref C2 l5
@@ -44,7 +44,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
     |normalized_target:{aaB}
      {normal_text:aaB}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:n}
    {normal_text:. b.\\n}
   {empty_line:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
     |normalized_target:{c_002edd}
      {normal_text:c.dd}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:n}
    {normal_text:. v.\\n}
    *normal_command@ref C2 l8
@@ -64,7 +64,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
     |normalized_target:{c_002edD}
      {normal_text:c.dD}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:n}
    {normal_text:. v.\\n}
   {empty_line:\\n}
@@ -72,22 +72,22 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
   |target_identifier:{aaa}
    *brace_arg C1
     {normal_text:aaa}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   *normal_command@anchor C1 l11
   |target_identifier:{aaB}
    *brace_arg C1
     {normal_text:aaB}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   *normal_command@anchor C1 l12
   |target_identifier:{c_002edd}
    *brace_arg C1
     {normal_text:c.dd}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   *normal_command@anchor C1 l13
   |target_identifier:{c_002edD}
    *brace_arg C1
     {normal_text:c.dD}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
 ';
 
 

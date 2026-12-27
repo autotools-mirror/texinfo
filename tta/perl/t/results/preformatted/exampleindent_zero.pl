@@ -15,20 +15,20 @@ $result_tree_text{'exampleindent_zero'} = '*document_root C1
    |global_command_number:{1}
    |misc_args:A{asis}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:asis}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@example C3 l3
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:EXAMPLE INDENT asis\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -36,20 +36,20 @@ $result_tree_text{'exampleindent_zero'} = '*document_root C1
   |global_command_number:{2}
   |misc_args:A{0}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:0}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:EXAMPLE INDENT 0\\n}
    *normal_command@end C1 l11
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

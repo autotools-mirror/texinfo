@@ -14,11 +14,11 @@ $result_tree_text{'raw_block_on_line'} = '*document_root C1
   *index_entry_command@cindex C1 l1
   |index_entry:I{cp,1}
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@tex C1 l1
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
 ';
 
 

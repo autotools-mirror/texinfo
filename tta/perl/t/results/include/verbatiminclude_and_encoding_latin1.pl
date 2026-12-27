@@ -16,7 +16,7 @@ $result_tree_text{'verbatiminclude_and_encoding_latin1'} = '*document_root C1
    |input_encoding_name:{iso-8859-1}
    |text_arg:{iso-8859-1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:iso-8859-1}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'verbatiminclude_and_encoding_latin1'} = '*document_root C1
   |input_encoding_name:{iso-8859-1}
   |text_arg:{verbatim_encoded_latin1.texi}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:verbatim_encoded_latin1.texi}
     {ignorable_space_after:\\n}
 ';

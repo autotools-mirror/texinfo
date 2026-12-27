@@ -14,26 +14,26 @@ $result_tree_text{'empty_node'} = '*document_root C3
  *normal_command@node C2 l1
   *arguments_line C1
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3
   *arguments_line C4
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{next}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:next}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{prev}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:prev}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{up}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:up}
     {ignorable_space_after:\\n}
 ';

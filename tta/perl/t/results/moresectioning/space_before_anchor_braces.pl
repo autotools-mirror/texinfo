@@ -16,7 +16,7 @@ $result_tree_text{'space_before_anchor_braces'} = '*document_root C1
    {spaces_after_cmd_before_arg: }
    *brace_arg C1
     {normal_text:point}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l3

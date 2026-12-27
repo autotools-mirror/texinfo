@@ -18,20 +18,20 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    |input_encoding_name:{iso-8859-1}
    |text_arg:{ISO-8859-1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ISO-8859-1}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@copying C3 multiple_include_encodings.texi:l4
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:Télé.\\n}
     *normal_command@end C1 multiple_include_encodings.texi:l6
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     >*normal_command@include C1 multiple_include_encodings.texi:l8
     >|text_arg:{documentdescription_EUC_CN.texi}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:documentdescription_EUC_CN.texi}
       >{ignorable_space_after:\\n}
    *normal_command@documentencoding C1 documentdescription_EUC_CN.texi:l1
@@ -48,7 +48,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    |input_encoding_name:{euc-cn}
    |text_arg:{EUC-CN}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:EUC-CN}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -57,13 +57,13 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    >include<end;1>
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:Sample 示例 \\n}
     *normal_command@end C1 documentdescription_EUC_CN.texi:l5
     |text_arg:{documentdescription}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:documentdescription}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -72,7 +72,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    |input_encoding_name:{iso-8859-1}
    |text_arg:{ISO-8859-1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ISO-8859-1}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 multiple_include_encodings.texi:l13 {include files with multiple encodings}
@@ -89,7 +89,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:include files with multiple encodings}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -98,7 +98,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    >*normal_command@include C1 multiple_include_encodings.texi:l15
    >|text_arg:{verbatim_encoded_latin1.texi}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{normal_text:verbatim_encoded_latin1.texi}
      >{ignorable_space_after:\\n}
   *paragraph C1
@@ -111,7 +111,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |target_identifier:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 multiple_include_encodings.texi:l18 {ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
@@ -120,7 +120,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -129,7 +129,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    >*normal_command@include C1 multiple_include_encodings.texi:l20
    >|text_arg:{chapter_japanese_shift_jis.texi}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{normal_text:chapter_japanese_shift_jis.texi}
      >{ignorable_space_after:\\n}
   *normal_command@documentencoding C1 chapter_japanese_shift_jis.texi:l1
@@ -137,14 +137,14 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   |input_encoding_name:{shift_jis}
   |text_arg:{shift_jis}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:shift_jis}
     {ignorable_space_after:\\n}
   *normal_command@documentlanguage C1 chapter_japanese_shift_jis.texi:l2
   |global_command_number:{1}
   |text_arg:{ja}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ja}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -154,7 +154,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |target_identifier:{Preface}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Preface}
     {ignorable_space_after:\\n}
  *normal_command@chapter C7 chapter_japanese_shift_jis.texi:l6 {Preface}
@@ -163,7 +163,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Preface}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -179,7 +179,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |target_identifier:{Introduction}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Introduction}
     {ignorable_space_after:\\n}
  *normal_command@chapter C7 chapter_japanese_shift_jis.texi:l14 {Introduction}
@@ -188,7 +188,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Introduction}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -203,7 +203,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    >*normal_command@include C1 multiple_include_encodings.texi:l22
    >|text_arg:{chapter_char_latin2_latin2_in_refs.texi}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{normal_text:chapter_char_latin2_latin2_in_refs.texi}
      >{ignorable_space_after:\\n}
   *normal_command@documentencoding C1 chapter_char_latin2_latin2_in_refs.texi:l1
@@ -211,7 +211,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   |input_encoding_name:{iso-8859-2}
   |text_arg:{ISO-8859-2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ISO-8859-2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -221,7 +221,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |target_identifier:{char-latin2-latin2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:char latin2 latin2}
     {ignorable_space_after:\\n}
  *normal_command@chapter C9 chapter_char_latin2_latin2_in_refs.texi:l4 {char latin2 latin2 in refs}
@@ -230,7 +230,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:char latin2 latin2 in refs}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -246,19 +246,19 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:Aogonek(0xa1=0241) aogonek(0xb1=0261) standalone ogonek(0xca=0312) Eogonek(0xea=0352) eogonek}
     {ignorable_space_after:\\n}
   *normal_command@menu C3 chapter_char_latin2_latin2_in_refs.texi:l11
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 chapter_char_latin2_latin2_in_refs.texi:l12
     {normal_text:* }
     *menu_entry_node C1
@@ -272,7 +272,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *normal_command@end C1 chapter_char_latin2_latin2_in_refs.texi:l13
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -281,7 +281,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |target_identifier:{_0104-_0105-_02db-_0118-_0119}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Ą ą ˛ Ę ę}
     {ignorable_space_after:\\n}
  *normal_command@section C7 chapter_char_latin2_latin2_in_refs.texi:l16 {Ą ą ˛ Ę ę}
@@ -290,7 +290,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |section_number:{6}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Ą ą ˛ Ę ę}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -298,7 +298,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   |element_node:{_0104-_0105-_02db-_0118-_0119}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Ą ą ˛ Ę ę}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -310,7 +310,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    >*normal_command@include C1 multiple_include_encodings.texi:l24
    >|text_arg:{chapter_chinese_mixed_with_en_EUC_CN.texi}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{normal_text:chapter_chinese_mixed_with_en_EUC_CN.texi}
      >{ignorable_space_after:\\n}
   *normal_command@documentencoding C1 chapter_chinese_mixed_with_en_EUC_CN.texi:l1
@@ -318,7 +318,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   |input_encoding_name:{euc-cn}
   |text_arg:{EUC-CN}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:EUC-CN}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -327,7 +327,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |target_identifier:{Mixed-english-and-chinese-EUC_002dCN}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Mixed english and chinese EUC-CN}
     {ignorable_space_after:\\n}
  *normal_command@chapter C25 chapter_chinese_mixed_with_en_EUC_CN.texi:l4 {Mixed english and chinese EUC-CN}
@@ -336,7 +336,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |section_number:{7}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Mixed english and chinese EUC-CN}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -380,12 +380,12 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:need to finish with an encoding that can accept all the}
     {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:codepoints used in the other encodings}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -394,7 +394,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    >*normal_command@include C1 multiple_include_encodings.texi:l29
    >|text_arg:{chapter_chinese_mixed_with_en.texi}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{normal_text:chapter_chinese_mixed_with_en.texi}
      >{ignorable_space_after:\\n}
   *normal_command@documentencoding C1 chapter_chinese_mixed_with_en.texi:l1
@@ -402,7 +402,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   |input_encoding_name:{utf-8}
   |text_arg:{utf-8}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:utf-8}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -411,7 +411,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |target_identifier:{Mixed-chinese-and-english-utf_002d8}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Mixed chinese and english utf-8}
     {ignorable_space_after:\\n}
  *normal_command@chapter C21 chapter_chinese_mixed_with_en.texi:l4 {Mixed chinese and english utf-8}
@@ -420,7 +420,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
  |section_number:{8}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Mixed chinese and english utf-8}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -463,7 +463,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
  *after_end C3
   {normal_text:}
   >SOURCEMARKS

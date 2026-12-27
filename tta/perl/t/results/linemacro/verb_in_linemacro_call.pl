@@ -23,14 +23,14 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
     *normal_command@end C1 l6
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@defblock C4 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *before_defline C1
     *paragraph C7
      {normal_text:first Name\\n}
@@ -38,20 +38,20 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
      >linemacro_expansion<start;1>
       >*linemacro_call@mycommand C4
        >*linemacro_arg C4
-        >{spaces_before_argument: }
+        >{ignorable_leading_space: }
         >{ignorable_delimiter:{}
         >{raw:Name}
         >{ignorable_delimiter:}}
        >*linemacro_arg C2
-        >{spaces_before_argument: }
+        >{ignorable_leading_space: }
         >{raw:@verb{: in verb :}}
        >*linemacro_arg C4
-        >{spaces_before_argument: }
+        >{ignorable_leading_space: }
         >{ignorable_delimiter:{}
         >{raw:A @verb{| in bracketed |} }
         >{ignorable_delimiter:}}
        >*linemacro_arg C2
-        >{spaces_before_argument: }
+        >{ignorable_leading_space: }
         >{raw:other {j}}
      {normal_text:second }
      *normal_command@verb C1 l9:@mycommand
@@ -71,7 +71,7 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Name}
@@ -89,7 +89,7 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
    *normal_command@end C1 l10
    |text_arg:{defblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}
 ';

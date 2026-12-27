@@ -16,23 +16,23 @@ $result_tree_text{'top_node_up_explicit_no_nodes'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C4
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
    *line_arg C4
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:weird}
     {normal_text:)}
    *line_arg C5
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -42,7 +42,7 @@ $result_tree_text{'top_node_up_explicit_no_nodes'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:The top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'top_node_up_explicit_no_nodes'} = '*document_root C5
   *normal_command@menu C3 l6
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l7
     {normal_text:* }
     *menu_entry_node C1
@@ -66,7 +66,7 @@ $result_tree_text{'top_node_up_explicit_no_nodes'} = '*document_root C5
    *normal_command@end C1 l8
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'top_node_up_explicit_no_nodes'} = '*document_root C5
  |target_identifier:{Chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l11 {A chapter}
@@ -84,7 +84,7 @@ $result_tree_text{'top_node_up_explicit_no_nodes'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:A chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

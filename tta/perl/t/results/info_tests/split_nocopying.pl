@@ -19,7 +19,7 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 split_nocopying.texi:l4 {Test file used to test split Info without @@copying}
@@ -27,7 +27,7 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
  |section_number:{1}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Test file used to test split Info without }
     *normal_command@@
     {normal_text:copying}
@@ -39,7 +39,7 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
   *normal_command@menu C3 split_nocopying.texi:l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 split_nocopying.texi:l9
     {normal_text:* }
     *menu_entry_node C1
@@ -53,7 +53,7 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
    *normal_command@end C1 split_nocopying.texi:l10
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
  |target_identifier:{Ch1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Ch1}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 split_nocopying.texi:l13 {Ch1}
@@ -71,7 +71,7 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Ch1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

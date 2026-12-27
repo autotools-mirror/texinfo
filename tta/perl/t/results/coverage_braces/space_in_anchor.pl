@@ -14,7 +14,7 @@ $result_tree_text{'space_in_anchor'} = '*document_root C1
   *normal_command@anchor C1 l1
   |target_identifier:{anchor-name}
    *brace_arg C3
-    {spaces_before_argument:   }
+    {ignorable_leading_space:   }
     {normal_text:anchor  name}
     {ignorable_space_after:   }
   *paragraph C1

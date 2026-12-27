@@ -16,20 +16,20 @@ $result_tree_text{'heading_in_footnote'} = '*document_root C1
    *normal_command@footnote C1 l1
    |global_command_number:{1}
     *brace_command_context C5
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *paragraph C1
       {normal_text:AAA\\n}
      *normal_command@heading C1 l3
      |global_command_number:{1}
      |heading_number:{1}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:H1}
        {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 l4
      |index_entry:I{cp,1}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:ind e}
        {ignorable_space_after:\\n}
      *paragraph C1

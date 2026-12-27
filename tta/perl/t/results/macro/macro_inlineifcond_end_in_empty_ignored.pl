@@ -20,7 +20,7 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_ignored'} = '*document_root C
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
   *paragraph C3

@@ -18,10 +18,10 @@ $result_tree_text{'simple'} = '*document_root C1
   |target_identifier:{Label}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Type}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Label}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,11 +31,11 @@ $result_tree_text{'simple'} = '*document_root C1
     *brace_command_context C1
      *paragraph C1
       {normal_text:Caption.}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{float}
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
 ';
 

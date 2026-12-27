@@ -16,7 +16,7 @@ $result_tree_text{'recursive_acronym'} = '*document_root C1
     *brace_arg C1
      {normal_text:GNU}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@acronym C1 l1
       *brace_arg C1
        {normal_text:GNU}

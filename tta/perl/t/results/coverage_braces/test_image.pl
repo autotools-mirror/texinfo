@@ -22,14 +22,14 @@ $result_tree_text{'test_image'} = '*document_root C3
     *normal_command@end C1 l5
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@copying C5 l7
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C3
      {normal_text:Text in copying.\\n}
      >SOURCEMARKS
@@ -100,10 +100,10 @@ $result_tree_text{'test_image'} = '*document_root C3
       *brace_arg C1
        {normal_text:1in}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:1cm}
       *brace_arg C9
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:alt }
        *normal_command@b C1 l9:@files-char
         *brace_container C5
@@ -148,7 +148,7 @@ $result_tree_text{'test_image'} = '*document_root C3
     *normal_command@end C1 l10
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -157,7 +157,7 @@ $result_tree_text{'test_image'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C16 l13 {chapter}
@@ -165,7 +165,7 @@ $result_tree_text{'test_image'} = '*document_root C3
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -237,10 +237,10 @@ $result_tree_text{'test_image'} = '*document_root C3
     *brace_arg C1
      {normal_text:1in}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:1cm}
     *brace_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:alt }
      *normal_command@b C1 l15:@files-char
       *brace_container C5
@@ -288,12 +288,12 @@ $result_tree_text{'test_image'} = '*document_root C3
   *normal_command@insertcopying C1 l18
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C7
     {normal_text:}
     >SOURCEMARKS
@@ -363,10 +363,10 @@ $result_tree_text{'test_image'} = '*document_root C3
      *brace_arg C1
       {normal_text:1in}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:1cm}
      *brace_arg C9
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:alt }
       *normal_command@b C1 l21:@files-char
        *brace_container C5
@@ -411,7 +411,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    *normal_command@end C1 l22
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -422,14 +422,14 @@ $result_tree_text{'test_image'} = '*document_root C3
   |target_identifier:{Image-with-commands}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Image}
     *line_arg C3
     >SOURCEMARKS
     >macro_expansion<start;4>
      >*macro_call@files-char C1
       >*brace_arg
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Image with commands}
      {ignorable_space_after:\\n}
    *normal_command@image C5 l25:@files-char
@@ -496,10 +496,10 @@ $result_tree_text{'test_image'} = '*document_root C3
      *brace_arg C1
       {normal_text:1in}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:1cm}
      *brace_arg C9
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:alt }
       *normal_command@b C1 l25:@files-char
        *brace_container C5
@@ -613,10 +613,10 @@ $result_tree_text{'test_image'} = '*document_root C3
        *brace_arg C1
         {normal_text:1in}
        *brace_arg C2
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:1cm}
        *brace_arg C9
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:alt }
         *normal_command@b C1 l27:@files-char
          *brace_container C5
@@ -658,11 +658,11 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:.}
       >SOURCEMARKS
       >macro_expansion<end;5><p:1>
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l28
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -670,7 +670,7 @@ $result_tree_text{'test_image'} = '*document_root C3
   |float_type:{Image}
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Image}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

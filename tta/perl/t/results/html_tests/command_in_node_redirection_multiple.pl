@@ -16,7 +16,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C13 l2 {t @r{in r}}
@@ -24,7 +24,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:t }
     *normal_command@r C1 l2
      *brace_container C1
@@ -35,7 +35,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
   |target_identifier:{yyyy}
    *brace_arg C1
     {normal_text:yyyy}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l6
   |target_identifier:{gg}
@@ -43,7 +43,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
     *normal_command@sansserif C1 l6
      *brace_container C1
       {normal_text:gg}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l8
   |target_identifier:{ancher}
@@ -51,7 +51,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
     *normal_command@r C1 l8
      *brace_container C1
       {normal_text:ancher}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l10
   |target_identifier:{ll-jj}
@@ -63,7 +63,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
     *normal_command@r C1 l10
      *brace_container C1
       {normal_text:jj}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
 ';
 
 

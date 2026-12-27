@@ -16,7 +16,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C10 l2 {Test floats}
@@ -24,7 +24,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Test floats}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
   |float_type:{Text}
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Text}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
   *normal_command@menu C3 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l9
     {normal_text:* }
     *menu_entry_node C1
@@ -57,7 +57,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
    *normal_command@end C1 l10
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -68,10 +68,10 @@ $result_tree_text{'complex_float'} = '*document_root C5
   |target_identifier:{text-with-a-lot-of-features}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Text}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:text with a lot of features}
      {ignorable_space_after:\\n}
    *paragraph C3
@@ -86,7 +86,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     >*normal_command@ifset C12 l16
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:texi2html}
        >{ignorable_space_after:\\n}
      >{raw:An example.\\n}
@@ -102,11 +102,11 @@ $result_tree_text{'complex_float'} = '*document_root C5
      >*normal_command@end C1 l27
      >|text_arg:{ifset}
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:ifset}
        >{ignorable_space_after:\\n}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:makeinfo --docbook segfaults}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     |element_node:{Top}
     |index_entry:I{cp,1}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:float example}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -125,14 +125,14 @@ $result_tree_text{'complex_float'} = '*document_root C5
    *normal_command@table C3 l33
     *arguments_line C1
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *normal_command@emph l33
       {ignorable_space_after:\\n}
     *table_entry C2
      *table_term C1
       *normal_command@item C1 l34
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:truc}
         {ignorable_space_after: \\n}
      *table_definition C1
@@ -141,7 +141,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     *normal_command@end C1 l36
     |text_arg:{table}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:table}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -150,19 +150,19 @@ $result_tree_text{'complex_float'} = '*document_root C5
    *normal_command@itemize C3 l39
     *arguments_line C1
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *normal_command@minus l39
       {ignorable_space_after:\\n}
     *normal_command@item C2 l40
     |item_number:{1}
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *paragraph C2
       {normal_text:truc \\n}
       {normal_text:line\\n}
     *normal_command@end C1 l42
     |text_arg:{itemize}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:itemize}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -228,7 +228,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
    {empty_line:\\n}
    *normal_command@caption C1 l51
     *brace_command_context C20
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *paragraph C4
       {normal_text:An example of float caption}
       *normal_command@enddots C1 l51
@@ -238,13 +238,13 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *normal_command@example C3 l53
       *arguments_line C1
        *line_arg C1
-        {spaces_before_argument: \\n}
+        {ignorable_leading_space: \\n}
       *preformatted C1
        {normal_text:example\\n}
       *normal_command@end C1 l55
       |text_arg:{example}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:example}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
@@ -252,21 +252,21 @@ $result_tree_text{'complex_float'} = '*document_root C5
      |target_identifier:{Anchor-in-caption}
       *brace_arg C1
        {normal_text:Anchor in caption}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      {empty_line:\\n}
      *paragraph C1
       {normal_text:A table.\\n}
      *normal_command@table C3 l60
       *arguments_line C1
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         *normal_command@emph l60
         {ignorable_space_after:\\n}
       *table_entry C2
        *table_term C1
         *normal_command@item C1 l61
          *line_arg C3
-          {spaces_before_argument: }
+          {ignorable_leading_space: }
           {normal_text:truc}
           {ignorable_space_after: \\n}
        *table_definition C1
@@ -275,7 +275,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@end C1 l63
       |text_arg:{table}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:table}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
@@ -285,7 +285,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
      |max_columns:{2}
       *arguments_line C1
        *line_arg C5
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         *bracketed_arg C1 l66
          {normal_text:truc}
         {normal_text: }
@@ -297,30 +297,30 @@ $result_tree_text{'complex_float'} = '*document_root C5
        |row_number:{1}
         *normal_command@item C2 l67
         |cell_number:{1}
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          *paragraph C1
           {normal_text:truc }
         *normal_command@tab C2 l67
         |cell_number:{2}
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          *paragraph C1
           {normal_text:bidule\\n}
        *row C2
        |row_number:{2}
         *normal_command@item C2 l68
         |cell_number:{1}
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          *paragraph C1
           {normal_text:truc }
         *normal_command@tab C2 l68
         |cell_number:{2}
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          *paragraph C1
           {normal_text:bidule\\n}
       *normal_command@end C1 l69
       |text_arg:{multitable}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:multitable}
         {ignorable_space_after:\\n}
      *paragraph C2
@@ -329,7 +329,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       |element_node:{Top}
       |index_entry:I{cp,2}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:float example in caption}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
@@ -338,19 +338,19 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *normal_command@itemize C3 l74
       *arguments_line C1
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         *normal_command@minus l74
         {ignorable_space_after:\\n}
       *normal_command@item C2 l75
       |item_number:{1}
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        *paragraph C2
         {normal_text:truc \\n}
         {normal_text:line\\n}
       *normal_command@end C1 l77
       |text_arg:{itemize}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:itemize}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
@@ -413,7 +413,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@AE C1 l84
        *brace_container
       {normal_text:.\\n}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@shortcaption C1 l87
     *brace_command_context C1
@@ -458,12 +458,12 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@AE C1 l87
        *brace_container
       {normal_text:.}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l89
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -472,7 +472,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 l92 {A chapter}
@@ -481,7 +481,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:A chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -492,10 +492,10 @@ $result_tree_text{'complex_float'} = '*document_root C5
   |target_identifier:{float-with-a-lot-of-features-and-no-shortcaption}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Text}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float with a lot of features and no shortcaption}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -504,7 +504,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
    {empty_line:\\n}
    *normal_command@caption C1 l98
     *brace_command_context C20
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *paragraph C4
       {normal_text:An example of float caption}
       *normal_command@enddots C1 l98
@@ -514,13 +514,13 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *normal_command@example C3 l100
       *arguments_line C1
        *line_arg C1
-        {spaces_before_argument: \\n}
+        {ignorable_leading_space: \\n}
       *preformatted C1
        {normal_text:example 2\\n}
       *normal_command@end C1 l102
       |text_arg:{example}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:example}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
@@ -529,14 +529,14 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *normal_command@table C3 l105
       *arguments_line C1
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         *normal_command@emph l105
         {ignorable_space_after:\\n}
       *table_entry C2
        *table_term C1
         *normal_command@item C1 l106
          *line_arg C3
-          {spaces_before_argument: }
+          {ignorable_leading_space: }
           {normal_text:truc 2}
           {ignorable_space_after: \\n}
        *table_definition C1
@@ -545,7 +545,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@end C1 l108
       |text_arg:{table}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:table}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
@@ -555,7 +555,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
      |max_columns:{2}
       *arguments_line C1
        *line_arg C5
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         *bracketed_arg C1 l111
          {normal_text:truc}
         {normal_text: }
@@ -567,30 +567,30 @@ $result_tree_text{'complex_float'} = '*document_root C5
        |row_number:{1}
         *normal_command@item C2 l112
         |cell_number:{1}
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          *paragraph C1
           {normal_text:truc 2 }
         *normal_command@tab C2 l112
         |cell_number:{2}
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          *paragraph C1
           {normal_text:bidule\\n}
        *row C2
        |row_number:{2}
         *normal_command@item C2 l113
         |cell_number:{1}
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          *paragraph C1
           {normal_text:truc 2 }
         *normal_command@tab C2 l113
         |cell_number:{2}
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          *paragraph C1
           {normal_text:bidule\\n}
       *normal_command@end C1 l114
       |text_arg:{multitable}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:multitable}
         {ignorable_space_after:\\n}
      *paragraph C2
@@ -599,7 +599,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       |element_node:{chapter}
       |index_entry:I{cp,3}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:float example in caption 2}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
@@ -608,19 +608,19 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *normal_command@itemize C3 l119
       *arguments_line C1
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         *normal_command@minus l119
         {ignorable_space_after:\\n}
       *normal_command@item C2 l120
       |item_number:{1}
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        *paragraph C2
         {normal_text:truc 2\\n}
         {normal_text:line\\n}
       *normal_command@end C1 l122
       |text_arg:{itemize}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:itemize}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
@@ -628,7 +628,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
      |target_identifier:{Anchor-in-caption-2}
       *brace_arg C1
        {normal_text:Anchor in caption 2}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      {empty_line:\\n}
      *paragraph C6
       {normal_text:A ref 2.\\n}
@@ -689,12 +689,12 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@AE C1 l131
        *brace_container
       {normal_text:.\\n}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l134
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

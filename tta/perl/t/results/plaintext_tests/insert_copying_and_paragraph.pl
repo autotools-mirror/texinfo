@@ -14,13 +14,13 @@ $result_tree_text{'insert_copying_and_paragraph'} = '*document_root C1
    *normal_command@copying C3 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:In copying.\\n}
     *normal_command@end C1 l3
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'insert_copying_and_paragraph'} = '*document_root C1
   *normal_command@insertcopying C1 l6
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

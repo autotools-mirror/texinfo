@@ -30,7 +30,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C15 l6 {top}
@@ -38,7 +38,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   *normal_command@example C3 l12
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C7
     {empty_line:\\n}
     *normal_command@image C1 l14
@@ -77,14 +77,14 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    *normal_command@end C1 l18
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l20
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@image C1 l20
      |input_encoding_name:{utf-8}
       *brace_arg C1
@@ -98,21 +98,21 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    *normal_command@end C1 l22
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l24
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis l24
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l25
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        *normal_command@image C1 l25
        |input_encoding_name:{utf-8}
         *brace_arg C1
@@ -142,14 +142,14 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    *normal_command@end C1 l32
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l34
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l35
     {normal_text:* }
     *menu_entry_node C1
@@ -201,7 +201,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    *normal_command@end C1 l39
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -210,7 +210,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
  |target_identifier:{node_005fimage}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@image C1 l41
     |input_encoding_name:{utf-8}
      *brace_arg C1
@@ -222,7 +222,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@image C1 l42
     |input_encoding_name:{utf-8}
      *brace_arg C1
@@ -235,7 +235,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    *normal_command@footnote C1 l45
    |global_command_number:{1}
     *brace_command_context C3
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *normal_command@image C1 l46
      |input_encoding_name:{utf-8}
       *brace_arg C1
@@ -248,7 +248,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    *normal_command@footnote C1 l49
    |global_command_number:{2}
     *brace_command_context C3
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *paragraph C3
       {normal_text:Some t\\n}
       *normal_command@image C1 l51
@@ -266,7 +266,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   |target_identifier:{g}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:F}
     *line_arg C2
      {normal_text:g}
@@ -290,11 +290,11 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
       |input_encoding_name:{utf-8}
        *brace_arg C1
         {normal_text:in_caption_para}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l60
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
 ';

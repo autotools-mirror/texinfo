@@ -14,13 +14,13 @@ $result_tree_text{'vbar_in_index'} = '*document_root C1
   *index_entry_command@findex C1 l1
   |index_entry:I{fn,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:A|B}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l2
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C|D}
     {ignorable_space_after:\\n}
 ';

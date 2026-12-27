@@ -17,7 +17,7 @@ $result_tree_text{'comma_in_added_node_for_sectioning_command'} = '*document_roo
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l1 {top}
@@ -25,7 +25,7 @@ $result_tree_text{'comma_in_added_node_for_sectioning_command'} = '*document_roo
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'comma_in_added_node_for_sectioning_command'} = '*document_roo
  |target_identifier:{Titles-_0028headers_002c-footers_0029}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Titles (headers}
     *normal_command@comma C1
      *brace_container
@@ -47,7 +47,7 @@ $result_tree_text{'comma_in_added_node_for_sectioning_command'} = '*document_roo
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Titles (headers, footers)}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

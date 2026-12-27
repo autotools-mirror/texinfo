@@ -14,24 +14,24 @@ $result_tree_text{'headitem_itemx_in_itemize'} = '*document_root C1
   *normal_command@itemize C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C5 l2
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item\\n}
     *normal_command@itemx C1 l3
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:itemx}
       {ignorable_space_after:\\n}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:headitem\\n}
    *normal_command@end C1 l5
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
 ';

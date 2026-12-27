@@ -16,7 +16,7 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C5 l2 {chap}
@@ -24,7 +24,7 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
   |float_type:{fl}
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fl}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -43,10 +43,10 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
   |target_identifier:{label}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:fl}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:label}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -61,11 +61,11 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
         *paragraph C2
          {normal_text:in footnote }
          *normal_command@error l8
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
 ';

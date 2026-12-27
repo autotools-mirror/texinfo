@@ -14,13 +14,13 @@ $result_tree_text{'space_in_image'} = '*document_root C1
   *normal_command@image C5 l1
   |input_encoding_name:{utf-8}
    *brace_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after: }
    *brace_arg C1
     {normal_text:bb}
    *brace_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cc}
    *brace_arg C2
     {normal_text:dd}
@@ -33,7 +33,7 @@ $result_tree_text{'space_in_image'} = '*document_root C1
    *normal_command@image C1 l1
    |input_encoding_name:{utf-8}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:f}
      {ignorable_space_after: }
    {normal_text:.}

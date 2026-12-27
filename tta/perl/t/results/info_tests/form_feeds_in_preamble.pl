@@ -13,14 +13,14 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
   *preamble C9
    *normal_command@settitle C1 l1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:A manual}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    {empty_line:\\f\\n}
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:comment}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
     *normal_command@end C1 l8
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C1 l13 {The}
@@ -52,7 +52,7 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:The}
     {ignorable_space_after:\\n}
 ';

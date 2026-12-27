@@ -22,7 +22,7 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
     *normal_command@end C1 l4
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
     *normal_command@end C1 l12
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
       >{raw:@othermacro{}}
    *normal_command@unmacro C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:othermacro}
      {ignorable_space_after:\\n}
    *normal_command@macro C3 l14:@redefineothermacro
@@ -62,7 +62,7 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
     *normal_command@end C1 l14:@redefineothermacro
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
   *paragraph C1

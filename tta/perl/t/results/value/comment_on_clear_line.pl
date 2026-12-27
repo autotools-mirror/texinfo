@@ -13,28 +13,28 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
   *preamble C10
    *normal_command@set C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:x}
      {ignorable_space_after:\\n}
    *normal_command@set C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:y}
      {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:z}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:g}
      {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:t}
     *line_following_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:a vv}
      {ignorable_space_after: }
      *normal_command@comment C1
@@ -44,29 +44,29 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@clear C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:x}
      *normal_command@c C1
       *line_following_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@clear C1
     *line_following_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:y}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@clear C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:z g}
      *normal_command@c C1
       *line_following_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@clear C1
     *line_following_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:t a vv}
      {ignorable_space_after: }
      *normal_command@comment C1

@@ -16,7 +16,7 @@ $result_tree_text{'namedanchor_in_redirection_file'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'namedanchor_in_redirection_file'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'namedanchor_in_redirection_file'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C7 l5 {Chap}
@@ -42,7 +42,7 @@ $result_tree_text{'namedanchor_in_redirection_file'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -50,16 +50,16 @@ $result_tree_text{'namedanchor_in_redirection_file'} = '*document_root C5
   |target_identifier:{notitle}
    *brace_arg C1
     {normal_text:notitle}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@namedanchor C2 l9
   |target_identifier:{the-spot}
    *brace_arg C1
     {normal_text:the spot}
    *brace_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:named in a way}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
 ';
 
 

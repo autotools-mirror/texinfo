@@ -17,19 +17,19 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    |input_encoding_name:{utf-8}
    |text_arg:{UTF-8}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:UTF-8}
      {ignorable_space_after:\\n}
   *preamble C5
    *normal_command@setfilename C1 japanese_utf8.texi:l3
    |text_arg:{japanese_utf8.info}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:japanese_utf8.info}
      {ignorable_space_after:\\n}
    *normal_command@settitle C1 japanese_utf8.texi:l4
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:GNU LilyPond -- Manuel d\'initiation japanese}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    |global_command_number:{1}
    |text_arg:{ja}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ja}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C9 japanese_utf8.texi:l9 {GNU LilyPond --- 学習マニュアル}
@@ -54,14 +54,14 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:GNU LilyPond --- 学習マニュアル}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@copying C7 japanese_utf8.texi:l11
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C3
     {normal_text:Copyright }
     *normal_command@copyright C1 japanese_utf8.texi:l12
@@ -85,7 +85,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    *normal_command@end C1 japanese_utf8.texi:l20
    |text_arg:{copying}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:copying}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
   *normal_command@menu C4 japanese_utf8.texi:l25
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 japanese_utf8.texi:l26
     {normal_text:* }
     *menu_entry_node C1
@@ -120,7 +120,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
    *normal_command@end C1 japanese_utf8.texi:l28
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -129,7 +129,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
  |target_identifier:{Preface}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Preface}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 japanese_utf8.texi:l31 {Preface}
@@ -138,7 +138,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Preface}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -151,7 +151,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
  |target_identifier:{Introduction}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Introduction}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 japanese_utf8.texi:l37 {Introduction}
@@ -160,7 +160,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Introduction}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -169,7 +169,7 @@ $result_tree_text{'japanese_utf8'} = '*document_root C8
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

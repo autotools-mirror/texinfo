@@ -14,7 +14,7 @@ $result_tree_text{'node_in_copying_not_closed'} = '*document_root C3
    *normal_command@copying C5 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:This is an unterminatted copyright notice\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'node_in_copying_not_closed'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C3 l7 {Top section}
@@ -33,14 +33,14 @@ $result_tree_text{'node_in_copying_not_closed'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l9
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

@@ -19,7 +19,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
   *normal_command@sp C1 l4
   |misc_args:A{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -28,7 +28,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
   *normal_command@sp C1 l7
   |misc_args:A{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -37,7 +37,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
   *normal_command@sp C1 l10
   |misc_args:A{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -46,7 +46,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
   *normal_command@sp C1 l13
   |misc_args:A{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
   *normal_command@sp C1 l16
   |misc_args:A{0}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:0}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -64,7 +64,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
   *normal_command@sp C1 l19
   |misc_args:A{0}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:0}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -73,7 +73,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
   *normal_command@sp C1 l22
   |misc_args:A{0}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:0}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -82,7 +82,7 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
   *normal_command@sp C1 l25
   |misc_args:A{0}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:0}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -90,25 +90,25 @@ $result_tree_text{'sp_empty_lines_1_no_arg_zero'} = '*document_root C1
    {normal_text:A0 0\\n}
   *normal_command@sp C1 l28
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:A1 0\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l31
    *line_arg C1
-    {spaces_before_argument: \\n}
+    {ignorable_leading_space: \\n}
   *paragraph C1
    {normal_text:A0 1\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l34
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:A1 1\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l37
    *line_arg C1
-    {spaces_before_argument: \\n}
+    {ignorable_leading_space: \\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:B}

@@ -262,7 +262,7 @@ foreach my $block_command ('copying', 'titlepage', 'documentdescription',
 my %ignored_text_types;
 foreach my $text_type (
             'spaces_before_paragraph',
-            'spaces_before_argument',
+            'ignorable_leading_space',
             'ignorable_space_after'
     ) {
   $ignored_text_types{$text_type} = 1;

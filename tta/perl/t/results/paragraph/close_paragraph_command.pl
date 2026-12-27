@@ -25,7 +25,7 @@ $result_tree_text{'close_paragraph_command'} = '*document_root C1
   *normal_command@sp C1 l4
   |misc_args:A{4}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:4}
     {ignorable_space_after:\\n}
   *paragraph C1

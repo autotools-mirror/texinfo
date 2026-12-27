@@ -431,7 +431,7 @@ sub _arg_leading_spaces($$) {
     if (exists($arg->{'contents'})) {
       foreach my $content (@{$arg->{'contents'}}) {
         if (exists($content->{'type'})
-           and $content->{'type'} eq 'spaces_before_argument') {
+           and $content->{'type'} eq 'ignorable_leading_space') {
           $result .= $self->txi_markup_protect_text($content->{'text'});
         } else {
           last;
@@ -551,7 +551,7 @@ sub _convert_def_line($$) {
       next if (!defined($type));
       my $content = $self->_convert($arg);
       if ($type eq 'spaces' or $type eq 'ignorable_space_after'
-          or $type eq 'spaces_before_argument') {
+          or $type eq 'ignorable_leading_space') {
         $content =~ s/\n$//;
         $result .= $content;
       } else {

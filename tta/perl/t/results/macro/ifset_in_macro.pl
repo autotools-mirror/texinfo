@@ -22,7 +22,7 @@ $result_tree_text{'ifset_in_macro'} = '*document_root C1
     *normal_command@end C1 l5
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -30,13 +30,13 @@ $result_tree_text{'ifset_in_macro'} = '*document_root C1
    >macro_expansion<start;1><p:1>
     >*macro_call@note C1
      >*brace_arg C2
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
       >{raw:arg\\n}
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifset C4 l9:@note
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:notes}
        >{ignorable_space_after: \\n}
      >{raw:arg\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'ifset_in_macro'} = '*document_root C1
      >*normal_command@end C1 l9:@note
      >|text_arg:{ifset}
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:ifset}
        >>SOURCEMARKS
        >>macro_expansion<end;1><p:5>

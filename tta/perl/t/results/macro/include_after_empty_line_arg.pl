@@ -20,7 +20,7 @@ $result_tree_text{'include_after_empty_line_arg'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'include_after_empty_line_arg'} = '*document_root C1
    >macro_expansion<start;1><p:1>
     >*macro_call_line@mymacro C1
      >*line_arg C1
-      >{spaces_before_argument:}
+      >{ignorable_leading_space:}
   *paragraph C3
    *normal_command@code C1 l5:@mymacro
    >SOURCEMARKS
@@ -40,7 +40,7 @@ $result_tree_text{'include_after_empty_line_arg'} = '*document_root C1
     >*normal_command@include C1 l6
     >|text_arg:{inc_file.texi}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:inc_file.texi}
       >{ignorable_space_after:\\n}
    {normal_text:In included file.\\n}

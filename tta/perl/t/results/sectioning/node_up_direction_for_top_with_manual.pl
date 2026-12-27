@@ -16,7 +16,7 @@ $result_tree_text{'node_up_direction_for_top_with_manual'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg
    *line_arg

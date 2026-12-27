@@ -14,49 +14,49 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C7
     *line_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *line_arg
     *line_arg
     *line_arg
     *line_arg
     *line_arg
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:example with empty args\\n}
    *normal_command@end C1 l3
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l5
    *arguments_line C7
     *line_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *line_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *line_arg
     *line_arg C1
-     {spaces_before_argument:  }
+     {ignorable_leading_space:  }
     *line_arg
     *line_arg
     *line_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
    *preformatted C1
     {normal_text:example with empty args with spaces\\n}
    *normal_command@end C1 l7
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C7
     *line_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *line_arg
     *line_arg
     *line_arg C1
@@ -64,13 +64,13 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
     *line_arg
     *line_arg
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:example with empty and non empty args mix\\n}
    *normal_command@end C1 l11
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

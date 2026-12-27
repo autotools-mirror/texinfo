@@ -16,14 +16,14 @@ $result_tree_text{'multiple_menus'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C4
@@ -41,14 +41,14 @@ $result_tree_text{'multiple_menus'} = '*document_root C2
    *normal_command@end C1 l5
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l8
     {normal_text:* }
     *menu_entry_node C4
@@ -66,7 +66,7 @@ $result_tree_text{'multiple_menus'} = '*document_root C2
    *normal_command@end C1 l9
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
 ';

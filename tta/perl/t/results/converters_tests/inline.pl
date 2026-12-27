@@ -19,7 +19,7 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:<blink>html</blink> ``}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l3
@@ -27,7 +27,7 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C1
      {normal_text:plaintext}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:plaintext ``}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l4
@@ -41,7 +41,7 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C1
      {normal_text:docbook}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:<emphasis>docbook</emphasis> ``}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l6
@@ -55,7 +55,7 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C1
      {normal_text:latex}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@math C1 l7
       *brace_arg C3
        {normal_text:\\frac}
@@ -79,7 +79,7 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C1
      {normal_text:html}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:raw <blink>html</blink> ``}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l11
@@ -87,7 +87,7 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C1
      {normal_text:plaintext}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:raw plaintext ``}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l12
@@ -101,7 +101,7 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C1
      {normal_text:docbook}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:raw <emphasis>docbook</emphasis> ``}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l14
@@ -115,7 +115,7 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C1
      {normal_text:latex}
     *brace_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:raw $\\frac}
      *balanced_braces C3 l15
       {normal_text:{a < b }

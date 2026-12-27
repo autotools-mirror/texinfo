@@ -13,7 +13,7 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
   *preamble C1
    *normal_command@settitle C1 l1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:heading node after chap}
      {ignorable_space_after:\\n}
  *normal_command@node C1 l2 {Cap 1}
@@ -21,7 +21,7 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
  |target_identifier:{Cap-1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Cap 1}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 l3 {Chapter One}
@@ -30,13 +30,13 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter One}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:needed to have Node 1 referenced}
     {ignorable_space_after:\\n}
   *paragraph C2
@@ -52,7 +52,7 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
  |target_identifier:{Cap-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Cap 2}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l9 {Chapter Two}
@@ -61,7 +61,7 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter Two}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -70,14 +70,14 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
  |target_identifier:{Node-1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Node 1}
     {ignorable_space_after:\\n}
   *normal_command@heading C1 l12
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Topic}
     {ignorable_space_after:\\n}
 ';

@@ -13,7 +13,7 @@ $result_tree_text{'sc_formatting_with_css'} = '*document_root C1
   *preamble C2
    *normal_command@settitle C1 l1
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:In title }
      *normal_command@sc C1 l1
       *brace_container C1
@@ -30,7 +30,7 @@ $result_tree_text{'sc_formatting_with_css'} = '*document_root C1
   *normal_command@example C3 l5
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@sc C1 l6
      *brace_container C1
@@ -39,7 +39,7 @@ $result_tree_text{'sc_formatting_with_css'} = '*document_root C1
    *normal_command@end C1 l7
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

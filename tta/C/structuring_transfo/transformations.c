@@ -86,7 +86,7 @@ correct_level (const ELEMENT *section, ELEMENT *parent, int modifier)
         {
           ELEMENT *element = new_command_element (cmd);
           ELEMENT *line_args = new_element (ET_line_arg);
-          ELEMENT *spaces_before = new_element (ET_spaces_before_argument);
+          ELEMENT *spaces_before = new_element (ET_ignorable_leading_space);
 
           add_to_element_contents (parent, element);
           text_append (spaces_before->e.text, "\n");
@@ -177,8 +177,8 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
             {
               ELEMENT *line_content;
               ELEMENT *new_section;
-              ELEMENT *spaces_before_argument
-                 = new_text_element (ET_spaces_before_argument);
+              ELEMENT *ignorable_leading_space
+                 = new_text_element (ET_ignorable_leading_space);
               ELEMENT *line_arg = new_element (ET_line_arg);
               ELEMENT *arguments_line = new_element (ET_arguments_line);
               ELEMENT *ignorable_space_after
@@ -189,14 +189,14 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
               new_section = new_command_element (
           level_to_structuring_command[CM_unnumbered][current_section_level]);
 
-              text_append (spaces_before_argument->e.text, " ");
+              text_append (ignorable_leading_space->e.text, " ");
               text_append (ignorable_space_after->e.text, "\n");
 
               add_to_element_contents (new_section, arguments_line);
 
               add_to_element_contents (arguments_line, line_arg);
 
-              add_to_contents_as_array (line_arg, spaces_before_argument);
+              add_to_contents_as_array (line_arg, ignorable_leading_space);
 
               if (commands_heading_content)
                 {
@@ -468,7 +468,7 @@ move_selected_element_index_entries_after_items (ELEMENT *current,
 
               if (item_container->e.c->contents.number
                   && item_container->e.c->contents.list[0]->type
-                          == ET_spaces_before_argument)
+                          == ET_ignorable_leading_space)
                 {
                   TEXT *t = item_container->e.c->contents.list[0]->e.text;
                   /*
@@ -985,7 +985,7 @@ protect_hashchar_at_line_beginning_internal (const char *type,
                       && (parent->e.c->contents.list[0]->type
                                                       == ET_arguments_line
                           || parent->e.c->contents.list[0]->type
-                                                == ET_spaces_before_argument)))
+                                                == ET_ignorable_leading_space)))
                 do_protect = 1;
               else
                 {

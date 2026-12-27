@@ -19,7 +19,7 @@ This: [U0]
  |target_identifier:{before-nodes}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:before nodes}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -28,7 +28,7 @@ This: [U0]
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   *paragraph C1

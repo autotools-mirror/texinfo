@@ -20,7 +20,7 @@ $result_tree_text{'recursive_linemacro_in_call'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -29,20 +29,20 @@ $result_tree_text{'recursive_linemacro_in_call'} = '*document_root C1
    >linemacro_expansion<start;1>
     >*linemacro_call@anorecurse C2
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:@anorecurse a b}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:c}
    >linemacro_expansion<2>
     >*linemacro_call@anorecurse C2
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:a}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:b d c}
       >>SOURCEMARKS
       >>linemacro_expansion<end;1><p:5>

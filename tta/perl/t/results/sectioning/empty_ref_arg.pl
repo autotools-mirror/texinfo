@@ -16,7 +16,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
     |normalized_target:{first}
      {normal_text:first}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ 
    {normal_text:\\n}
    *normal_command@ref C3 l4
@@ -36,9 +36,9 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
     |normalized_target:{first}
      {normal_text:first}
     *brace_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ 
    {normal_text:\\n}
    *normal_command@ref C3 l5
@@ -47,10 +47,10 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
     |normalized_target:{first}
      {normal_text:first}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ 
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@:
    {normal_text:\\n}
    *normal_command@ref C3 l6
@@ -59,30 +59,30 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
     |normalized_target:{first}
      {normal_text:first}
     *brace_arg C6
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:aaa}
        {ignorable_space_after:\\n}
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ 
      {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:ggg}
        {ignorable_space_after:\\n}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:fff}
        {ignorable_space_after:\\n}
      *normal_command@c C1
       *line_following_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
    {normal_text:\\n}
 ';
 

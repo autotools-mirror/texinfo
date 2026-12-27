@@ -18,7 +18,7 @@ $result_tree_text{'customize_informative_commands'} = '*document_root C2
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
 ';

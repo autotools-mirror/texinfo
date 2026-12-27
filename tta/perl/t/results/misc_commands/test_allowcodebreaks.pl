@@ -16,7 +16,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C23 l2 {chap}
@@ -24,7 +24,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    *normal_command@end C1 l11
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    *normal_command@end C1 l18
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   *normal_command@example C3 l22:@testallowcodebreaksexample
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@code C1 l22:@testallowcodebreaksexample
      *brace_container C1
@@ -145,7 +145,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    *normal_command@end C1 l22:@testallowcodebreaksexample
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;2><p:7>
@@ -155,7 +155,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   |global_command_number:{1}
   |misc_args:A{false}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:false}
     {ignorable_space_after:\\n}
   *paragraph C22
@@ -232,7 +232,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   *normal_command@example C3 l27:@testallowcodebreaksexample
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@code C1 l27:@testallowcodebreaksexample
      *brace_container C1
@@ -241,7 +241,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    *normal_command@end C1 l27:@testallowcodebreaksexample
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;4><p:7>
@@ -320,7 +320,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   *normal_command@example C3 l33
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@w C1 l34
      *brace_container C1
@@ -331,7 +331,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    *normal_command@end C1 l35
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -339,7 +339,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   |global_command_number:{2}
   |misc_args:A{true}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:true}
     {ignorable_space_after:\\n}
   *paragraph C22
@@ -416,7 +416,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   *normal_command@example C3 l40:@testallowcodebreaksexample
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@code C1 l40:@testallowcodebreaksexample
      *brace_container C1
@@ -425,7 +425,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    *normal_command@end C1 l40:@testallowcodebreaksexample
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;7><p:7>

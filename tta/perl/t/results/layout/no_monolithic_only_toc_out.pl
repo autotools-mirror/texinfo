@@ -19,7 +19,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C8 no_monolithic.texi:l4 {Not monolithic}
@@ -27,7 +27,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Not monolithic}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -44,14 +44,14 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
   |element_node:{Top}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 no_monolithic.texi:l10
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 no_monolithic.texi:l11
     {normal_text:* }
     *menu_entry_node C1
@@ -65,7 +65,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
    *normal_command@end C1 no_monolithic.texi:l12
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C8 no_monolithic.texi:l15 {Chapter}
@@ -84,7 +84,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -94,22 +94,22 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
   *normal_command@contents C1 no_monolithic.texi:l19
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@shortcontents C1 no_monolithic.texi:l20
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 no_monolithic.texi:l22
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

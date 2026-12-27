@@ -17,13 +17,13 @@ $result_tree_text{'end_conditional_not_at_line_begining'} = '*document_root C1
     >*normal_command@ifhtml C4 l1
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
+       >{ignorable_leading_space:\\n}
      >{raw:inhtml\\n}
      >{raw:  }
      >*normal_command@end C1 l3
      >|text_arg:{ifhtml}
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:ifhtml}
        >{ignorable_space_after:\\n}
 ';

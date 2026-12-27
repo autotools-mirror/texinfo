@@ -15,7 +15,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
   |max_columns:{3}
    *arguments_line C1
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:éééé éééé éééé éééé}
      {normal_text: }
@@ -30,7 +30,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
       *paragraph C6
        {normal_text:aaa aà aaa aa aaa aa\\n}
        {normal_text:aaa aà aaa aa aaa aa\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
        {normal_text:aaa aà aaa aa aaa aa\\n}
      *normal_command@tab C2 l9
      |cell_number:{2}
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
       *paragraph C6
        {normal_text:aaa aà aaa aa aaa aa\\n}
        {normal_text:aaa aà aaa aa aaa aa\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
        {normal_text:aaa aà aaa aa aaa aa\\n}
      *normal_command@tab C2 l16
      |cell_number:{3}
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
       *paragraph C6
        {normal_text:aaa aà aaa aa aaa aa\\n}
        {normal_text:aaa aà aaa aa aaa aa\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
    *normal_command@end C1 l23
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

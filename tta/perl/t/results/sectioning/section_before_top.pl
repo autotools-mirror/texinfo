@@ -16,7 +16,7 @@ $result_tree_text{'section_before_top'} = '*document_root C5
  |target_identifier:{section-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section node}
    *line_arg
    *line_arg
@@ -31,7 +31,7 @@ $result_tree_text{'section_before_top'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after: \\n}
   {empty_line:\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'section_before_top'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C3 l5 {top}
@@ -48,14 +48,14 @@ $result_tree_text{'section_before_top'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l8
     {normal_text:* }
     *menu_entry_node C1
@@ -69,7 +69,7 @@ $result_tree_text{'section_before_top'} = '*document_root C5
    *normal_command@end C1 l9
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
 ';

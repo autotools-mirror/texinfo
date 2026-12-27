@@ -769,7 +769,7 @@ sub non_leading_trailing_indices($) {
   if (exists($tree->{'contents'})) {
     my $start_idx = 0;
     foreach my $content (@{$tree->{'contents'}}) {
-      if ($content->{'type'} eq 'spaces_before_argument') {
+      if ($content->{'type'} eq 'ignorable_leading_space') {
         $start_idx++;
       } elsif (exists($content->{'cmdname'})
                and ($content->{'cmdname'} eq 'comment'
@@ -786,7 +786,7 @@ sub non_leading_trailing_indices($) {
     while ($end_idx > 0) {
       my $content = $tree->{'contents'}->[$end_idx];
       if ($content->{'type'} eq 'ignorable_space_after'
-          or $content->{'type'} eq 'spaces_before_argument') {
+          or $content->{'type'} eq 'ignorable_leading_space') {
         $end_idx--;
       } elsif (exists($content->{'cmdname'})
                and ($content->{'cmdname'} eq 'comment'
@@ -1031,7 +1031,7 @@ sub empty_spaces_argument($) {
   foreach my $content (@{$element->{'contents'}}) {
     if (exists($content->{'text'})) {
       $content = Texinfo::TreeElement::check_tree_element($content);
-      if ($content->{'type'} ne 'spaces_before_argument') {
+      if ($content->{'type'} ne 'ignorable_leading_space') {
         return 0;
       }
     } elsif (exists($content->{'cmdname'})
@@ -1056,7 +1056,7 @@ sub simple_arg_text($) {
   if (exists($element->{'contents'})) {
     foreach my $content (@{$element->{'contents'}}) {
       if (exists($content->{'text'})) {
-        if ($content->{'type'} eq 'spaces_before_argument'
+        if ($content->{'type'} eq 'ignorable_leading_space'
             or $content->{'type'} eq 'ignorable_space_after'
             or $content->{'type'} eq 'ignorable_delimiter') {
           next;

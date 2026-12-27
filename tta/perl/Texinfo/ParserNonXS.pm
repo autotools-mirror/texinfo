@@ -370,7 +370,7 @@ foreach my $type ('brace_arg', 'brace_container') {
 
 # To keep in sync with XS main/element_types.txt leading_space flag
 my %leading_space_types;
-foreach my $type ('empty_line', 'spaces_before_argument') {
+foreach my $type ('empty_line', 'ignorable_leading_space') {
   $leading_space_types{$type} = 1;
 }
 
@@ -2826,7 +2826,7 @@ sub _expand_macro_arguments($$$$$) {
   if ($1 ne '') {
     push @{$argument->{'contents'}},
       Texinfo::TreeElement::new({'text' => $1,
-                      'type' => 'spaces_before_argument'});
+                      'type' => 'ignorable_leading_space'});
   }
   push @{$argument->{'contents'}}, $argument_content;
 
@@ -2874,7 +2874,7 @@ sub _expand_macro_arguments($$$$$) {
             if ($1 ne '') {
               push @{$argument->{'contents'}},
                     Texinfo::TreeElement::new({'text' => $1,
-                                 'type' => 'spaces_before_argument'});
+                                 'type' => 'ignorable_leading_space'});
             }
             push @{$argument->{'contents'}}, $argument_content;
             print STDERR "MACRO NEW ARG\n" if ($self->{'conf'}->{'DEBUG'});
@@ -2940,7 +2940,7 @@ sub _expand_linemacro_arguments($$$$$) {
   if ($line =~ s/^([ \t\cK\f]+)//) {
     push @{$argument->{'contents'}},
       Texinfo::TreeElement::new({'text' => $1,
-                           'type' => 'spaces_before_argument'});
+                           'type' => 'ignorable_leading_space'});
   }
   push @{$argument->{'contents'}}, $argument_content;
   my $args_total = scalar(@{$macro->{'extra'}->{'formal_args'}});
@@ -3001,7 +3001,7 @@ sub _expand_linemacro_arguments($$$$$) {
                                          'type' => 'raw',});
           push @{$argument->{'contents'}},
                 Texinfo::TreeElement::new({'text' => $separator,
-                                 'type' => 'spaces_before_argument'});
+                                 'type' => 'ignorable_leading_space'});
           push @{$argument->{'contents'}}, $argument_content;
           print STDERR "LINEMACRO NEW ARG\n" if ($self->{'conf'}->{'DEBUG'});
         }
@@ -3046,7 +3046,7 @@ sub _expand_linemacro_arguments($$$$$) {
     my $j;
     for ($j = 0; $j < scalar(@{$argument->{'contents'}}); $j++) {
       my $content = $argument->{'contents'}->[$j];
-      if ($content->{'type'} ne 'spaces_before_argument') {
+      if ($content->{'type'} ne 'ignorable_leading_space') {
         $argument_content = $content;
         last;
       }
@@ -3158,7 +3158,7 @@ sub _set_non_ignored_space_in_index_before_command($) {
     } elsif (defined($pending_spaces_element)
              and not ((exists($element->{'cmdname'})
                        and $in_index_commands{$element->{'cmdname'}})
-                      or $element->{'type'} eq 'spaces_before_argument')
+                      or $element->{'type'} eq 'ignorable_leading_space')
              and (! _check_empty_expansion([$element]))) {
       $pending_spaces_element->{'type'} = 'normal_text';
       $pending_spaces_element = undef;
@@ -3322,10 +3322,10 @@ sub _isolate_leading_trailing($$;$) {
     my $content = $current->{'contents'}->[$i];
     if (exists($content->{'text'})) {
       if ($content->{'text'} !~ /\S/) {
-        $content->{'type'} = 'spaces_before_argument';
+        $content->{'type'} = 'ignorable_leading_space';
       } else {
         my $new_space_element = _isolate_leading_spaces_element($content,
-                                                 'spaces_before_argument');
+                                                 'ignorable_leading_space');
         if (defined($new_space_element)) {
           splice(@{$current->{'contents'}}, $i, 0, $new_space_element);
         }
@@ -3347,9 +3347,9 @@ sub _isolate_leading_trailing($$;$) {
     if (exists($last_element->{'text'})) {
       my $e_type = $last_element->{'type'};
       # not necessarily at the beginning of contents, if the
-      # spaces_before_argument appears after a command with space ignored after
-      # its close brace
-      if ($e_type eq 'spaces_before_argument') {
+      # "ignorable_leading_space" appears after a command with space
+      # ignored after its close brace
+      if ($e_type eq 'ignorable_leading_space') {
         return;
       }
       if ($last_element->{'text'} !~ /\S/) {
@@ -3445,7 +3445,7 @@ sub _split_element_def_args($$$$) {
   my ($self, $element, $current, $source_info) = @_;
 
   if (($element->{'type'} eq 'spaces'
-       or $element->{'type'} eq 'spaces_before_argument')
+       or $element->{'type'} eq 'ignorable_leading_space')
       and exists($element->{'extra_added_for_definition'})) {
     return $element;
   } elsif (exists($element->{'text'})) {
@@ -3604,7 +3604,7 @@ sub _parse_def($$$$) {
 
     unshift @$contents,
      Texinfo::TreeElement::new({ 'text' => ' ',
-                                 'type' => 'spaces_before_argument',
+                                 'type' => 'ignorable_leading_space',
                                  'extra_added_for_definition' => 1,
                                }),
             $def_line_arg;
@@ -3631,7 +3631,7 @@ sub _parse_def($$$$) {
   # the place on the def line (name, category...).
   my $i;
   my $contents_idx = 0;
-  # avoid the leading spaces_before_argument
+  # avoid the leading ignorable_leading_space
   $contents_idx++ if ($inserted_category);
   for ($i = 0; $i < $arg_types_nr; $i++) {
     my $element = _next_bracketed_or_word_agg($current, \$contents_idx);
@@ -3811,7 +3811,7 @@ sub _text_contents_to_plain_text($) {
     # filenames (although it's not a good idea to use these characters
     # in filenames).
     if (exists($c->{'text'})) {
-      if ($c->{'type'} eq 'spaces_before_argument'
+      if ($c->{'type'} eq 'ignorable_leading_space'
           or $c->{'type'} eq 'ignorable_space_after') {
         next;
       }
@@ -5519,7 +5519,7 @@ sub _handle_macro($$$$$$) {
             $arg_elt->{'contents'} = [];
             # if the macro invokation is immediatly followed by a newline,
             # the text element with be empty, and become an empty
-            # spaces_before_argument after trimming leading spaces.
+            # ignorable_leading_space after trimming leading spaces.
             push @{$arg_elt->{'contents'}},
                   Texinfo::TreeElement::new({'text' => $line,
                                              'type' => 'normal_text'});
@@ -5952,14 +5952,14 @@ sub _handle_other_command($$$$$) {
                           $source_info);
       }
     }
-    # Add an "spaces_before_argument" element containing the
+    # Add an "ignorable_leading_space" element containing the
     # whitespace at the beginning of the rest of the line after skipspaces
     # commands.
 
     # based on whitespace_chars_except_newline in XS parser
     $line =~ s/^([ \t\cK\f]*)//;
     my $spaces_after_command
-      = Texinfo::TreeElement::new({'type' => 'spaces_before_argument',
+      = Texinfo::TreeElement::new({'type' => 'ignorable_leading_space',
                                    'text' => $1,});
     push @{$current->{'contents'}}, $spaces_after_command;
   }
@@ -6150,7 +6150,7 @@ sub _handle_line_command($$$$$$) {
 
       if ($text_element->{'text'} !~ /\S/) {
         # nothing else than spaces.  Reuse the text element as space element.
-        $text_element->{'type'} = 'spaces_before_argument';
+        $text_element->{'type'} = 'ignorable_leading_space';
       } else {
         my $comment_text;
 
@@ -6164,7 +6164,7 @@ sub _handle_line_command($$$$$$) {
         if (defined($comment_text) and $text_element->{'text'} !~ /\S/) {
           # nothing else than spaces after removing the comment.  Reuse the
           # text element as space element kept in info
-          $text_element->{'type'} = 'spaces_before_argument';
+          $text_element->{'type'} = 'ignorable_leading_space';
         } else {
           _isolate_leading_trailing($self, $misc_line_args);
 
@@ -6686,7 +6686,7 @@ sub _handle_open_brace($$$$) {
       # here, even if empty, such that a paragraph is started in
       # merge_text (in most cases this role is played by an empty_line).
       my $spaces_e
-        = Texinfo::TreeElement::new({'type' => 'spaces_before_argument'});
+        = Texinfo::TreeElement::new({'type' => 'ignorable_leading_space'});
       push @{$current->{'contents'}}, $spaces_e;
 
       # based on whitespace_chars_except_newline in XS parser
@@ -6993,7 +6993,7 @@ sub _handle_close_brace($$$) {
 
     if ($command_ignore_space_after{$closed_cmdname}) {
       push @{$current->{'contents'}},
-         Texinfo::TreeElement::new({'type' => 'spaces_before_argument',
+         Texinfo::TreeElement::new({'type' => 'ignorable_leading_space',
                                     'text' => '',});
     }
 
@@ -7041,7 +7041,7 @@ sub _handle_comma($$$$) {
       # and put it in extra format
       if (exists($current->{'contents'})) {
         foreach my $content (@{$current->{'contents'}}) {
-          if ($content->{'type'} ne 'spaces_before_argument') {
+          if ($content->{'type'} ne 'ignorable_leading_space') {
             if (exists($content->{'text'})) {
               $inline_type = $content->{'text'};
               last;
@@ -8234,7 +8234,7 @@ sub _parse_rawline_command($$$$$) {
           $misc_line_args->{'contents'}->[0], $name, 'raw');
         push @{$line_arg->{'contents'}}, $name_e;
         my $space_e = _new_element_at_begin_reloc(
-          $misc_line_args->{'contents'}->[0], $3, 'spaces_before_argument');
+          $misc_line_args->{'contents'}->[0], $3, 'ignorable_leading_space');
         $misc_line_args->{'contents'}->[0]->{'text'} = $arg;
         unshift @{$misc_line_args->{'contents'}}, $space_e;
         foreach my $content (@{$misc_line_args->{'contents'}}) {

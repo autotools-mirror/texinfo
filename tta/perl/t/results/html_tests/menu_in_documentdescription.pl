@@ -16,7 +16,7 @@ $result_tree_text{'menu_in_documentdescription'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C3 l2 {top}
@@ -24,18 +24,18 @@ $result_tree_text{'menu_in_documentdescription'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentdescription C3 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@menu C3 l5
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *menu_entry C4 l6
      {normal_text:* }
      *menu_entry_node C4
@@ -53,13 +53,13 @@ $result_tree_text{'menu_in_documentdescription'} = '*document_root C3
     *normal_command@end C1 l7
     |text_arg:{menu}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:menu}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{documentdescription}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:documentdescription}
      {ignorable_space_after:\\n}
 ';

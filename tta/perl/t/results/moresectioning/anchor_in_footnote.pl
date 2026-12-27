@@ -16,7 +16,7 @@ $result_tree_text{'anchor_in_footnote'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 l2 {Top}
@@ -24,7 +24,7 @@ $result_tree_text{'anchor_in_footnote'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'anchor_in_footnote'} = '*document_root C5
   *normal_command@menu C3 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l9
     {normal_text:* }
     *menu_entry_node C1
@@ -59,7 +59,7 @@ $result_tree_text{'anchor_in_footnote'} = '*document_root C5
    *normal_command@end C1 l10
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'anchor_in_footnote'} = '*document_root C5
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l13 {Chap}
@@ -77,7 +77,7 @@ $result_tree_text{'anchor_in_footnote'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

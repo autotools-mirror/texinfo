@@ -14,14 +14,14 @@ $result_tree_text{'section_in_table'} = '*document_root C2
   *normal_command@table C2 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis l1
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:Before}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -33,11 +33,11 @@ $result_tree_text{'section_in_table'} = '*document_root C2
  |target_identifier:{Subsection}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Subsection}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
-  {spaces_before_argument: }
+  {ignorable_leading_space: }
   *paragraph C1
    {normal_text:After\\n}
   {empty_line:\\n}

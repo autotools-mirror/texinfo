@@ -17,7 +17,7 @@ $result_tree_text{'printindex_before_document'} = '*document_root C1
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
 ';

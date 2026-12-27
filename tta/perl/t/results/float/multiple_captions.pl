@@ -16,7 +16,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 l5 {chap}
@@ -42,7 +42,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -53,26 +53,26 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
   |target_identifier:{b}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:b}
      {ignorable_space_after:\\n}
    *normal_command@caption C1 l8
     *brace_command_context C1
      *paragraph C1
       {normal_text:caption 1}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@caption C1 l9
     *brace_command_context C1
      *paragraph C1
       {normal_text:multiple}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -83,22 +83,22 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
   |target_identifier:{d}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:c}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:d}
      {ignorable_space_after:\\n}
    *normal_command@shortcaption C1 l13
     *brace_command_context C1
      *paragraph C1
       {normal_text:shortcaption 1}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l14
     *brace_command_context C1
      *paragraph C1
       {normal_text:multiple shortc 1}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:Something.\\n}
@@ -107,11 +107,11 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
     *brace_command_context C1
      *paragraph C1
       {normal_text:another}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l19
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
 ';

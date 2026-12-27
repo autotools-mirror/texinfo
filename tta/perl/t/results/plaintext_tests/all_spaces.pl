@@ -16,7 +16,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:utf-8}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C58 all_spaces.texi:l4 {chap}
@@ -33,7 +33,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -106,7 +106,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:Perl and C code give different width.}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -114,7 +114,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:Perl and C code give different width.}
     {ignorable_space_after:\\n}
   *paragraph C1

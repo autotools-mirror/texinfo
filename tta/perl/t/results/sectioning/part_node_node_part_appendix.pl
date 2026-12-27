@@ -24,7 +24,7 @@ NodeForward: [U1]
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -32,14 +32,14 @@ NodeForward: [U1]
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -63,7 +63,7 @@ NodeForward: [U1]
    *normal_command@end C1 l7
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -86,7 +86,7 @@ NodeBack: [U0]
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Part 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -95,7 +95,7 @@ NodeBack: [U0]
  |target_identifier:{chapter-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter node}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l12 {chapter}
@@ -104,7 +104,7 @@ NodeBack: [U0]
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -122,7 +122,7 @@ NodeBack: [U1]
  |target_identifier:{appendix-part}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:appendix part}
     {ignorable_space_after:\\n}
  *normal_command@part C2 l15 {Part Appendix}
@@ -131,7 +131,7 @@ NodeBack: [U1]
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Part Appendix}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -141,7 +141,7 @@ NodeBack: [U1]
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Appendix}
     {ignorable_space_after:\\n}
 ';

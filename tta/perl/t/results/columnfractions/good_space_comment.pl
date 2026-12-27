@@ -15,22 +15,22 @@ $result_tree_text{'good_space_comment'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{0|1}
       *line_arg C4
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:0 1}
        {ignorable_space_after:  }
        *normal_command@c C1
         *line_following_arg C3
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {raw:space comment}
          {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
 ';
 

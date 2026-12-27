@@ -16,7 +16,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
  |target_identifier:{a_003a_002cb}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a:}
     *normal_command@comma C1 l4
      *brace_container
@@ -45,7 +45,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a:}
     *normal_command@comma C1 l5
      *brace_container
@@ -55,7 +55,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
   *normal_command@flushright C3 l7
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C5
     {normal_text:before\\n}
     {normal_text:Some }
@@ -72,7 +72,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
    *normal_command@end C1 l11
    |text_arg:{flushright}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after:\\n}
 ';

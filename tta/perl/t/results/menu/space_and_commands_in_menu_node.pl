@@ -16,7 +16,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -24,14 +24,14 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C11 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -148,7 +148,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
    *normal_command@end C1 l14
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -157,7 +157,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
  |target_identifier:{chap-b}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap }
     *normal_command@:
     {normal_text: b}
@@ -168,7 +168,7 @@ $result_tree_text{'space_and_commands_in_menu_node'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
 ';

@@ -16,7 +16,7 @@ $result_tree_text{'ignore_in_xref'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -27,16 +27,16 @@ $result_tree_text{'ignore_in_xref'} = '*document_root C2
     |normalized_target:{first}
      {normal_text:first}
     *brace_arg C2
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *normal_command@ignore C3 l4
       *arguments_line C1
        *line_arg C1
-        {spaces_before_argument:\\n}
+        {ignorable_leading_space:\\n}
       {raw:ignore me\\n}
       *normal_command@end C1 l6
       |text_arg:{ignore}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:ignore}
         {ignorable_space_after:\\n}
    {normal_text:.\\n}

@@ -14,13 +14,13 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
    *normal_command@html C3 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:This is html text.\\n}
     *normal_command@end C1 l3
     |text_arg:{html}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
     >*normal_command@ifhtml C1 l5
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
+       >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:This is ifhtml text.\\n}
    >SOURCEMARKS
@@ -37,7 +37,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
     >*normal_command@end C1 l7
     >|text_arg:{ifhtml}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifhtml}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -46,12 +46,12 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
    >*normal_command@ifnothtml C3 l9
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
     >{raw:This is ifnothtml text.\\n}
     >*normal_command@end C1 l11
     >|text_arg:{ifnothtml}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnothtml}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
    >*normal_command@ifinfo C1 l14
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:This is ifinfo text.\\n}
    >SOURCEMARKS
@@ -69,7 +69,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
     >*normal_command@end C1 l16
     >|text_arg:{ifinfo}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifinfo}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -78,12 +78,12 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
    >*normal_command@ifnotinfo C3 l18
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
     >{raw:This is ifnotinfo text.\\n}
     >*normal_command@end C1 l20
     >|text_arg:{ifnotinfo}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnotinfo}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -91,13 +91,13 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
   *normal_command@tex C3 l23
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *elided_rawpreformatted C1
     {raw:This is tex text.\\n}
    *normal_command@end C1 l25
    |text_arg:{tex}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:tex}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -106,12 +106,12 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
    >*normal_command@iftex C3 l27
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
     >{raw:This is iftex text.\\n}
     >*normal_command@end C1 l29
     >|text_arg:{iftex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:iftex}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -120,7 +120,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
    >*normal_command@ifnottex C1 l31
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:This is ifnottex text.\\n}
    >SOURCEMARKS
@@ -128,7 +128,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
     >*normal_command@end C1 l33
     >|text_arg:{ifnottex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
 ';

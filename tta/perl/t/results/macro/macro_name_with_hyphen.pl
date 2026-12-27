@@ -20,7 +20,7 @@ $result_tree_text{'macro_name_with_hyphen'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'macro_name_with_hyphen'} = '*document_root C1
      >*brace_arg C1
       >{raw:blah}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:@code{bli-bli}}
    *normal_command@code C1 l5:@macro-one
     *brace_container C1

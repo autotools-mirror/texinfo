@@ -20,15 +20,15 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |target_identifier:{first-before-top}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first before top}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C4
    |manual_content:A{1|1}
     {normal_text:(}
@@ -39,7 +39,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |element_node:{first-before-top}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first before top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -58,7 +58,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{2}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -66,7 +66,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   *normal_command@menu C3 nodes_before_top_and_sections.texi:l11
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l12
     {normal_text:* }
     *menu_entry_node C1
@@ -80,7 +80,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
    *normal_command@end C1 nodes_before_top_and_sections.texi:l13
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |target_identifier:{node-in-menu-before-top}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node in menu before top}
    *line_arg
    *line_arg
@@ -104,7 +104,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |element_node:{node-in-menu-before-top}
   |index_entry:I{cp,2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node in menu before top}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -113,7 +113,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{3}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -123,7 +123,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |element_node:{node-in-menu-before-top}
   |index_entry:I{cp,3}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:printindex node in menu before top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -134,10 +134,10 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |target_identifier:{Top}
   *arguments_line C3
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C2
    |node_content:A{0|0}
    |normalized_target:{first-before-top}
@@ -147,7 +147,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |element_node:{Top}
   |index_entry:I{cp,4}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:entry a}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -156,7 +156,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{4}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -164,7 +164,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{5}
   |misc_args:A{fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -175,7 +175,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{6}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -184,14 +184,14 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l37
   |element_node:{Top}
   |index_entry:I{cp,5}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -201,7 +201,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   *normal_command@menu C5 nodes_before_top_and_sections.texi:l41
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l42
     {normal_text:* }
     *menu_entry_node C1
@@ -235,7 +235,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
    *normal_command@end C1 nodes_before_top_and_sections.texi:l45
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -245,7 +245,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |target_identifier:{first}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
    *line_arg
    *line_arg C1
@@ -255,7 +255,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   *paragraph C4
@@ -264,21 +264,21 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
    |element_node:{first}
    |index_entry:I{cp,6}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:! entry in node}
      {ignorable_space_after:\\n}
    *index_entry_command@findex C1 nodes_before_top_and_sections.texi:l50
    |element_node:{first}
    |index_entry:I{fn,1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:fun in node}
      {ignorable_space_after:\\n}
    *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l51
    |element_node:{first}
    |index_entry:I{cp,7}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:entry in node}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -286,14 +286,14 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{7}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 nodes_before_top_and_sections.texi:l55
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l56
     {normal_text:* }
     *menu_entry_node C1
@@ -307,7 +307,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
    *normal_command@end C1 nodes_before_top_and_sections.texi:l57
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -317,7 +317,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |target_identifier:{second}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:second}
    *line_arg
    *line_arg
@@ -329,7 +329,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   *normal_command@menu C4 nodes_before_top_and_sections.texi:l60
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 nodes_before_top_and_sections.texi:l61
     {normal_text:* }
     *menu_entry_node C1
@@ -353,7 +353,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
    *normal_command@end C1 nodes_before_top_and_sections.texi:l63
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -361,7 +361,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{8}
   |misc_args:A{fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -370,19 +370,19 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |target_identifier:{another}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:another}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{a-node}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a node}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{second}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:second}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -390,21 +390,21 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |element_node:{another}
   |index_entry:I{cp,8}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:something}
     {ignorable_space_after:\\n}
   *index_entry_command@findex C1 nodes_before_top_and_sections.texi:l70
   |element_node:{another}
   |index_entry:I{fn,2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:somewhere}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l71
   |element_node:{another}
   |index_entry:I{cp,9}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:another}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -414,15 +414,15 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |target_identifier:{a-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a node}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{another}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:another}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C2
    |node_content:A{0|0}
    |normalized_target:{second}
@@ -432,7 +432,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |element_node:{a-node}
   |index_entry:I{cp,10}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:entry after printindex}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -440,7 +440,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{9}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -448,14 +448,14 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |element_node:{a-node}
   |index_entry:I{fn,3}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a function}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 nodes_before_top_and_sections.texi:l79
   |element_node:{a-node}
   |index_entry:I{cp,11}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a concept a node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -463,7 +463,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{10}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -473,7 +473,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |target_identifier:{chapter}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
    *line_arg C1
    |node_content:A{0|0}
@@ -491,7 +491,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:A chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -499,7 +499,7 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |global_command_number:{11}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -508,13 +508,13 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
  |target_identifier:{node-in-chapter}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node in chapter}
    *line_arg
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{chapter}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
    *line_arg C2
    |node_content:A{0|0}
@@ -526,13 +526,13 @@ $result_tree_text{'nodes_before_top_and_sections_chapter'} = '*document_root C13
   |element_node:{node-in-chapter}
   |index_entry:I{cp,12}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node in chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

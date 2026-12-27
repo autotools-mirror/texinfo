@@ -46,7 +46,7 @@ $result_tree_text{'math'} = '*document_root C1
    {normal_text:Complex\\n}
    *normal_command@math C1 l8
     *brace_arg C8
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:\\underline}
      *balanced_braces C3 l8
       {normal_text:{}

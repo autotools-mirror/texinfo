@@ -18,22 +18,22 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C4
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:../there/no_existing_no_manual_direction}
     {normal_text:)}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{first}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
    *line_arg C5
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -43,7 +43,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -53,13 +53,13 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     |node_content:A{0|0}
      {normal_text:a}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:b}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:c}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:no_existing_no_manual.info}
    {normal_text:\\n}
    *normal_command@ref C4 l6
@@ -67,20 +67,20 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     |node_content:A{0|0}
      {normal_text:a}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:b}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:c}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:no_existing_no_manual.info}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l9
     {normal_text:* }
     *menu_entry_node C1
@@ -115,7 +115,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
    *normal_command@end C1 l12
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -124,11 +124,11 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |target_identifier:{first}
   *arguments_line C2
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
    *line_arg C5
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:no_existing_no_manual.info}
     {normal_text:)}
@@ -139,11 +139,11 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |target_identifier:{chapter}
   *arguments_line C3
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
    *line_arg C4
    |manual_content:A{2|2}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:chap_not_existing}
     {normal_text:)}
@@ -151,7 +151,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
    |manual_content:A{2|2}
    |node_content:A{4|4}
    |normalized_target:{node-in-dir}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -163,7 +163,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -175,7 +175,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:some_name_inf.inf}
    {normal_text:.\\n}
 ';

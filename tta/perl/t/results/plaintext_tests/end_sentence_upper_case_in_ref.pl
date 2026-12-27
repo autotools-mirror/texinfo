@@ -16,7 +16,7 @@ $result_tree_text{'end_sentence_upper_case_in_ref'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'end_sentence_upper_case_in_ref'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'end_sentence_upper_case_in_ref'} = '*document_root C3
   |target_identifier:{LINKS}
    *brace_arg C1
     {normal_text:LINKS}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Some text known to work correctly, define function is available cut }

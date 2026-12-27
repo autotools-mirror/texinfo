@@ -16,7 +16,7 @@ $result_tree_text{'preformatted'} = '*document_root C1
   *normal_command@example C3 l2
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C3
     {normal_text:e--xample  some  \\n}
     {empty_line:\\n}
@@ -24,18 +24,18 @@ $result_tree_text{'preformatted'} = '*document_root C1
    *normal_command@end C1 l6
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@format C3 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@vtable C3 l9
     *arguments_line C1
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *normal_command@code l9
       {ignorable_space_after:\\n}
     *table_entry C2
@@ -43,7 +43,7 @@ $result_tree_text{'preformatted'} = '*document_root C1
       *normal_command@item C1 l10
       |index_entry:I{vr,1}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:item in table in format}
         {ignorable_space_after:\\n}
      *table_definition C1
@@ -53,13 +53,13 @@ $result_tree_text{'preformatted'} = '*document_root C1
     *normal_command@end C1 l13
     |text_arg:{vtable}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:vtable}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l14
    |text_arg:{format}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:format}
      {ignorable_space_after:\\n}
 ';

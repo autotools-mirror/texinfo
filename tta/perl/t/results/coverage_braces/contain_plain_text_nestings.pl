@@ -16,7 +16,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C8 l5 {Chap}
@@ -43,7 +43,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
       *brace_container C1
        {normal_text:code in hyphenation}
      {normal_text: text}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@key C1 l9
     *brace_container C2
      *normal_command@code C1 l9
@@ -76,7 +76,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
    |index_entry:I{cp,1}
    |sortas:{ text}
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ii}
      {ignorable_space_after: }
      *normal_command@sortas C1 l10
@@ -85,11 +85,11 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
         *brace_container C1
          {normal_text:code in sortas}
        {normal_text: text}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:no warning for @ref in @w}
     {ignorable_space_after:\\n}
   *paragraph C8
@@ -102,7 +102,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
       |normalized_target:{Top}
        {normal_text:Top}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:cross in w}
      {normal_text: text}
    {normal_text:.\\n}
@@ -115,10 +115,10 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
       |normalized_target:{Top}
        {normal_text:Top}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:cross in hyphenation}
      {normal_text: text}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@key C1 l15
     *brace_container C2
      *normal_command@ref C2 l15
@@ -127,7 +127,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
       |normalized_target:{Top}
        {normal_text:Top}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:cross in key}
      {normal_text: text}
    {normal_text:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
    |index_entry:I{cp,2}
    |sortas:{ text}
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ii}
      {ignorable_space_after: }
      *normal_command@sortas C1 l16
@@ -147,16 +147,16 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
         |normalized_target:{Top}
          {normal_text:Top}
         *brace_arg C2
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:cross in sortas}
        {normal_text: text}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l18
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
 ';

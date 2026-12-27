@@ -17,14 +17,14 @@ $result_tree_text{'leading_space_in_def_arg'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:category}
      {spaces: }
      *def_name C1
       *bracketed_arg C2 l1
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:name}
      {spaces: }
      *def_arg C1
@@ -34,7 +34,7 @@ $result_tree_text{'leading_space_in_def_arg'} = '*document_root C1
    *normal_command@end C1 l2
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
 ';

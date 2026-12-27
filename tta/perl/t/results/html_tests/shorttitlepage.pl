@@ -15,7 +15,7 @@ $result_tree_text{'shorttitlepage'} = '*document_root C3
   *preamble C2
    *normal_command@shorttitlepage C1 l2
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@@
      {normal_text:title }
      *normal_command@sc C1 l2
@@ -32,7 +32,7 @@ $result_tree_text{'shorttitlepage'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C5 l5 {Top of @@title @sc{html} @code{test}}
@@ -40,7 +40,7 @@ $result_tree_text{'shorttitlepage'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C8
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top of }
     *normal_command@@
     {normal_text:title }

@@ -20,14 +20,14 @@ $result_tree_text{'alias_macro_target_removed'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l5
    |misc_args:A{new|mystrong}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:new = mystrong}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'alias_macro_target_removed'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@unmacro C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:mystrong}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'too_much_args'} = '*document_root C1
     *brace_arg C1
      {normal_text:AZE}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:A truc Z b, E eep}
 ';
 

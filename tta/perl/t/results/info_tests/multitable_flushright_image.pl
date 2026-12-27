@@ -15,7 +15,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:aaaaaaaaaaaaaaaaaaaaaa}
      {normal_text: }
@@ -27,14 +27,14 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C3 l2
      |cell_number:{1}
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
       *normal_command@flushright C8 l3
        *arguments_line C1
         *line_arg C1
-         {spaces_before_argument:\\n}
+         {ignorable_leading_space:\\n}
        *normal_command@center C1 l4
         *line_arg C4
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:CCCC }
          *normal_command@image C1 l4
          |input_encoding_name:{utf-8}
@@ -49,11 +49,11 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
          *brace_arg C1
           {normal_text:figure}
          *brace_arg C1
-          {spaces_before_argument: }
+          {ignorable_leading_space: }
          *brace_arg C1
-          {spaces_before_argument: }
+          {ignorable_leading_space: }
          *brace_arg C1
-          {spaces_before_argument: }
+          {ignorable_leading_space: }
          *brace_arg C1
           {normal_text:txt}
         {normal_text:\\n}
@@ -63,11 +63,11 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
          *brace_arg C1
           {normal_text:figure}
          *brace_arg C1
-          {spaces_before_argument: }
+          {ignorable_leading_space: }
          *brace_arg C1
-          {spaces_before_argument: }
+          {ignorable_leading_space: }
          *brace_arg C1
-          {spaces_before_argument: }
+          {ignorable_leading_space: }
          *brace_arg C1
           {normal_text:txt}
         {normal_text:\\n}
@@ -77,27 +77,27 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *brace_arg C1
          {normal_text:figure}
         *brace_arg C1
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
         *brace_arg C1
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
         *brace_arg C1
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
         *brace_arg C1
          {normal_text:txt}
        {normal_text:\\n}
        *normal_command@end C1 l11
        |text_arg:{flushright}
         *line_arg C3
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:flushright}
          {ignorable_space_after:\\n}
       {empty_line:\\n}
      *normal_command@tab C8 l13
      |cell_number:{2}
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
       *normal_command@center C1 l14
        *line_arg C4
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:CCCC }
         *normal_command@image C1 l14
         |input_encoding_name:{utf-8}
@@ -112,11 +112,11 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *brace_arg C1
          {normal_text:figure}
         *brace_arg C1
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
         *brace_arg C1
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
         *brace_arg C1
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
         *brace_arg C1
          {normal_text:txt}
        {normal_text:\\n}
@@ -126,11 +126,11 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *brace_arg C1
          {normal_text:figure}
         *brace_arg C1
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
         *brace_arg C1
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
         *brace_arg C1
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
         *brace_arg C1
          {normal_text:txt}
        {normal_text:\\n}
@@ -140,11 +140,11 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
        *brace_arg C1
         {normal_text:figure}
        *brace_arg C1
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
        *brace_arg C1
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
        *brace_arg C1
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
        *brace_arg C1
         {normal_text:txt}
       {normal_text:\\n}
@@ -153,11 +153,11 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
     |row_number:{2}
      *normal_command@item C2 l22
      |cell_number:{1}
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
       *normal_command@flushright C8 l23
        *arguments_line C1
         *line_arg C1
-         {spaces_before_argument:\\n}
+         {ignorable_leading_space:\\n}
        *paragraph C3
         {normal_text:FFFR }
         *normal_command@image C1 l24
@@ -187,16 +187,16 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
        *normal_command@end C1 l29
        |text_arg:{flushright}
         *line_arg C3
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:flushright}
          {ignorable_space_after:\\n}
      *normal_command@tab C2 l30
      |cell_number:{2}
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
       *normal_command@flushleft C8 l31
        *arguments_line C1
         *line_arg C1
-         {spaces_before_argument:\\n}
+         {ignorable_leading_space:\\n}
        *paragraph C3
         {normal_text:FFFL }
         *normal_command@image C1 l32
@@ -226,13 +226,13 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
        *normal_command@end C1 l37
        |text_arg:{flushleft}
         *line_arg C3
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:flushleft}
          {ignorable_space_after:\\n}
    *normal_command@end C1 l38
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

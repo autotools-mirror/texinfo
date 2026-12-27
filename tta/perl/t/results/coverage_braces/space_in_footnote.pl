@@ -16,7 +16,7 @@ $result_tree_text{'space_in_footnote'} = '*document_root C1
    *normal_command@footnote C1 l1
    |global_command_number:{1}
     *brace_command_context C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *paragraph C1
       {normal_text:in footnote.}
 ';

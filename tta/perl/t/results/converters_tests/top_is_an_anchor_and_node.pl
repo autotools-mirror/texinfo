@@ -14,7 +14,7 @@ $result_tree_text{'top_is_an_anchor_and_node'} = '*document_root C2
    *normal_command@setfilename C1 l1
    |text_arg:{top_is_an_anchor_and_node.info}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:top_is_an_anchor_and_node.info}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -22,14 +22,14 @@ $result_tree_text{'top_is_an_anchor_and_node'} = '*document_root C2
   |target_identifier:{Top}
    *brace_arg C1
     {normal_text:Top}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {some node}
  |node_number:{1}
  |target_identifier:{some-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:some node}
     {ignorable_space_after:\\n}
 ';

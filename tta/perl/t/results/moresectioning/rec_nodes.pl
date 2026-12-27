@@ -16,7 +16,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -25,7 +25,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   *normal_command@menu C4 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -49,7 +49,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *normal_command@end C1 l7
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |target_identifier:{chap-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap node}
    *line_arg
    *line_arg C1
@@ -74,7 +74,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   *normal_command@menu C4 l11
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l12
     {normal_text:* }
     *menu_entry_node C1
@@ -98,7 +98,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *normal_command@end C1 l14
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |target_identifier:{other-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:other node}
    *line_arg
    *line_arg
@@ -120,7 +120,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   *normal_command@menu C3 l18
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
    *menu_entry C4 l19
     {normal_text:* }
     *menu_entry_node C1
@@ -134,7 +134,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *normal_command@end C1 l20
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -143,7 +143,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |target_identifier:{node-up-node-following-second}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node up node following second}
    *line_arg
    *line_arg
@@ -155,7 +155,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   *normal_command@menu C3 l23
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l24
     {normal_text:* }
     *menu_entry_node C1
@@ -169,7 +169,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *normal_command@end C1 l25
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -181,7 +181,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |target_identifier:{node-following-second}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node following second}
    *line_arg
    *line_arg
@@ -196,7 +196,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   *normal_command@menu C3 l32
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l33
     {normal_text:* }
     *menu_entry_node C1
@@ -210,7 +210,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *normal_command@end C1 l34
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
 ';

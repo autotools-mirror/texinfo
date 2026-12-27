@@ -15,7 +15,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
   *preamble C7
    *normal_command@set C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:a}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
     *normal_command@end C1 l6
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -37,12 +37,12 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
     >*normal_command@ifset C1 l8
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:a}
        >{ignorable_space_after:\\n}
    *normal_command@unmacro C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:truc}
      {ignorable_space_after:\\n}
    *normal_command@macro C3 l10
@@ -53,7 +53,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
     >*normal_command@end C1 l13
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
     *arguments_line C1
@@ -62,7 +62,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
     *normal_command@end C1 l12
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}

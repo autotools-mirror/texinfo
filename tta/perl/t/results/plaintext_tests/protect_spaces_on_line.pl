@@ -27,10 +27,10 @@ $result_tree_text{'protect_spaces_on_line'} = '*document_root C1
   *normal_command@quotation C3 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@exdent C1 l5
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:before samp. }
      *normal_command@samp C1 l5
       *brace_container C1
@@ -44,7 +44,7 @@ $result_tree_text{'protect_spaces_on_line'} = '*document_root C1
    *normal_command@end C1 l6
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
 ';

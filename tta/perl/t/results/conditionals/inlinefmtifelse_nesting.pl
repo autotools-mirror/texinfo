@@ -19,7 +19,7 @@ $result_tree_text{'inlinefmtifelse_nesting'} = '*document_root C1
     *elided_brace_command_arg C1
      {raw: @footnote{See.}}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@emph C1 l1
       *brace_container C1
        {normal_text:text}

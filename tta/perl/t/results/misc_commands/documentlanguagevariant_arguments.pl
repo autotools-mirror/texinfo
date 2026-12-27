@@ -14,57 +14,57 @@ $result_tree_text{'documentlanguagevariant_arguments'} = '*document_root C1
    *normal_command@documentlanguagevariant C1 l1
    |global_command_number:{1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:arg}
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C2 l2
    |global_command_number:{2}
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:one}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C2 l3
    |global_command_number:{3}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:before comma}
      {ignorable_space_after: }
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentlanguagevariant C1 l4
    |global_command_number:{4}
     *line_arg C1
-     {spaces_before_argument:    \\n}
+     {ignorable_leading_space:    \\n}
    *normal_command@documentlanguagevariant C5 l5
    |global_command_number:{5}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:first}
      {ignorable_space_after: }
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:second}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:third}
      {ignorable_space_after: }
     *line_arg C1
      {normal_text:fourth}
     *line_arg C1
-     {spaces_before_argument:   \\n}
+     {ignorable_leading_space:   \\n}
    *normal_command@documentlanguagevariant C1 l6
    |global_command_number:{6}
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentlanguagevariant C2 l7
    |global_command_number:{7}
     *line_arg C1
-     {spaces_before_argument:   }
+     {ignorable_leading_space:   }
     *line_arg C1
-     {spaces_before_argument:  \\n}
+     {ignorable_leading_space:  \\n}
 ';
 
 

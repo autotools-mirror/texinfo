@@ -14,7 +14,7 @@ $result_tree_text{'definfoenclose_nestings'} = '*document_root C1
    *normal_command@definfoenclose C1 l1
    |misc_args:A{phoo|//|\\}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:phoo,//,\\}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'definfoenclose_nestings'} = '*document_root C1
      {normal_text:\\n}
   *normal_command@center C1 l8
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:in center in phoo}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

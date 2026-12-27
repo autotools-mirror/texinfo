@@ -18,10 +18,10 @@ $result_tree_text{'multiple_spaces_in_float_type'} = '*document_root C1
   |target_identifier:{myfloat}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Type  of  \\f  Float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:myfloat}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -29,7 +29,7 @@ $result_tree_text{'multiple_spaces_in_float_type'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'multiple_spaces_in_float_type'} = '*document_root C1
   |float_type:{Type of Float}
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Type of Float}
     {ignorable_space_after:\\n}
 ';

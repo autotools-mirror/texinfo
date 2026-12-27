@@ -18,35 +18,35 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    {normal_text:page }
   *normal_command@page C1
    *line_following_arg C1
-    {spaces_before_argument: \\n}
+    {ignorable_leading_space: \\n}
   *paragraph C6
    {normal_text:noindent }
    *normal_command@noindent l4
-   {spaces_before_argument: }
+   {ignorable_leading_space: }
    {normal_text:refill }
    *normal_command@refill
    {normal_text: something\\n}
   {empty_line:\\n}
   *normal_command@noindent l6
-  {spaces_before_argument:     }
+  {ignorable_leading_space:     }
   *paragraph C8
   |paragraph_noindent:{1}
    {normal_text:noindent at beginning of line\\n}
    *normal_command@noindent l7
-   {spaces_before_argument:  \\n}
+   {ignorable_leading_space:  \\n}
    {normal_text:noindent on the preceding line\\n}
    {normal_text:  }
    *normal_command@noindent l9
-   {spaces_before_argument:    }
+   {ignorable_leading_space:    }
    {normal_text:noindent after space at beginning of line\\n}
   *normal_command@page C1
    *line_following_arg C3
-    {spaces_before_argument:         }
+    {ignorable_leading_space:         }
     {raw:page at beginning of line}
     {ignorable_space_after:\\n}
   *normal_command@page C1
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:After page on its own line.\\n}
   {empty_line:\\n}
@@ -54,18 +54,18 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    {normal_text:page }
   *normal_command@page C1
    *line_following_arg C1
-    {spaces_before_argument:   \\n}
+    {ignorable_leading_space:   \\n}
   *paragraph C8
    {normal_text:noindent }
    *normal_command@noindent l15
-   {spaces_before_argument:    }
+   {ignorable_leading_space:    }
    {normal_text:refill }
    *normal_command@refill
    {normal_text: \\n}
    {normal_text:novalidate }
    *normal_command@novalidate C1 l16
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:something}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:special}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -82,13 +82,13 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    {normal_text:vskip }
    *normal_command@vskip C1
     *line_following_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:exdent }
   *normal_command@exdent C1 l23
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:line after exdent}
     {ignorable_space_after:\\n}
 ';

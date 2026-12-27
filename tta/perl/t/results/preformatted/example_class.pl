@@ -14,7 +14,7 @@ $result_tree_text{'example_class'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:perl}
      {ignorable_space_after:\\n}
    *preformatted C21
@@ -42,7 +42,7 @@ $result_tree_text{'example_class'} = '*document_root C1
    *normal_command@end C1 l10
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

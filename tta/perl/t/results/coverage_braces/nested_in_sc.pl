@@ -42,7 +42,7 @@ $result_tree_text{'nested_in_sc'} = '*document_root C1
         *brace_arg C1
          {normal_text:ABr}
         *brace_arg C2
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:expl}
        {normal_text:, \\n}
        *normal_command@verb C1 l2

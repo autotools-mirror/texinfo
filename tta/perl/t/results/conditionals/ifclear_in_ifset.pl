@@ -16,7 +16,7 @@ $result_tree_text{'ifclear_in_ifset'} = '*document_root C1
    >*normal_command@ifset C4 l2
     >*arguments_line C1
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:a}
       >{ignorable_space_after:\\n}
     >{raw:@ifclear ok  - ok, ignored\\n}
@@ -24,14 +24,14 @@ $result_tree_text{'ifclear_in_ifset'} = '*document_root C1
     >*normal_command@end C1 l5
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
    {empty_line:\\n}
   *preamble C1
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:WRONG - missing @end ifset.}
      {ignorable_space_after:\\n}
 ';

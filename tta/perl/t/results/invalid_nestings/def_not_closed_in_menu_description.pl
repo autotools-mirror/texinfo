@@ -14,7 +14,7 @@ $result_tree_text{'def_not_closed_in_menu_description'} = '*document_root C1
   *normal_command@menu C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l2
     {normal_text:* }
     *menu_entry_node C3
@@ -32,7 +32,7 @@ $result_tree_text{'def_not_closed_in_menu_description'} = '*document_root C1
       |index_entry:I{fn,1}
       |original_def_cmdname:{deffn}
        *line_arg C7
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         *def_category C1
          *def_line_arg C1
           {normal_text:bidule}
@@ -52,7 +52,7 @@ $result_tree_text{'def_not_closed_in_menu_description'} = '*document_root C1
    *normal_command@end C1 l5
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
 ';

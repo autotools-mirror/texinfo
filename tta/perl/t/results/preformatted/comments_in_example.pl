@@ -16,24 +16,24 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
   *normal_command@example C3 l2
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
    *preformatted C4
     {normal_text:line }
     *normal_command@c C1
      *line_following_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {raw:comment}
       {ignorable_space_after:\\n}
     {normal_text:second line }
     *normal_command@c C1
      *line_following_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {raw:comment}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -42,18 +42,18 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
   *normal_command@example C3 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C2
     {normal_text:line }
     *normal_command@c C1
      *line_following_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {raw:comment}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l10
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -62,12 +62,12 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
   *normal_command@example C3 l13
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C4
     {normal_text:line }
     *normal_command@c C1
      *line_following_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {raw:comment}
       {ignorable_space_after:\\n}
     {empty_line:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
    *normal_command@end C1 l17
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

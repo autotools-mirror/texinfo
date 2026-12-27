@@ -15,7 +15,7 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
   |target_identifier:{An-anchor}
    *brace_arg C1
     {normal_text:An anchor}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to the anchor:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
      |target_identifier:{Anchor-in-footnote}
       *brace_arg C1
        {normal_text:Anchor in footnote}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      {empty_line:\\n}
      *paragraph C3
       {normal_text:Ref to main text anchor\\n}
@@ -65,9 +65,9 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
   |target_identifier:{float-anchor}
    *arguments_line C2
     *line_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float anchor}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -75,7 +75,7 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
    *normal_command@end C1 l19
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
   *normal_command@menu C3 l24
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l25
     {normal_text:* }
     *menu_entry_node C1
@@ -105,14 +105,14 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
    *normal_command@end C1 l26
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l28
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:index entry}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -123,7 +123,7 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
  |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

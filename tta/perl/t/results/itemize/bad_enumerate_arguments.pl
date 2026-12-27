@@ -14,33 +14,33 @@ $result_tree_text{'bad_enumerate_arguments'} = '*document_root C1
   *normal_command@enumerate C2 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a b}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{enumerate}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C2 l4
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:!}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{enumerate}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C2 l7
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@code C1 l7
       *brace_container C1
        {normal_text:a}
@@ -48,34 +48,34 @@ $result_tree_text{'bad_enumerate_arguments'} = '*document_root C1
    *normal_command@end C1 l8
    |text_arg:{enumerate}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C2 l10
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a}
      *normal_command@@
      {ignorable_space_after:\\n}
    *normal_command@end C1 l11
    |text_arg:{enumerate}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C2 l13
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a0}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l14
    |text_arg:{enumerate}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
 ';

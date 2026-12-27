@@ -14,7 +14,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
    *normal_command@defcodeindex C1 l1
    |misc_args:A{BI}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:BI}
      {ignorable_space_after:\\n}
    *normal_command@linemacro C4 l2
@@ -27,7 +27,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
     *normal_command@end C1 l5
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -38,26 +38,26 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
     >linemacro_expansion<start;1>
      >*linemacro_call@defbuiltin C2
       >*linemacro_arg C2
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{raw:foo}
       >*linemacro_arg C4
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:}
        >{ignorable_delimiter:}}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *before_defline C1
     *index_entry_command@BIindex C1 l8:@defbuiltin
     |index_entry:I{BI,1}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:foo}
       {ignorable_space_after:\\n}
    *normal_command@defline C1 l8:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Builtin}
@@ -74,19 +74,19 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
     >linemacro_expansion<start;2><p:1>
      >*linemacro_call@defbuiltin C1
       >*linemacro_arg C2
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{raw:foo}
     *index_entry_command@BIindex C1 l10:@defbuiltin
     |index_entry:I{BI,2}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:foo}
       {ignorable_space_after:\\n}
    *normal_command@defline C1 l10:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Builtin}
@@ -103,24 +103,24 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
     >linemacro_expansion<start;3><p:1>
      >*linemacro_call@defbuiltin C2
       >*linemacro_arg C2
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{raw:foo}
       >*linemacro_arg C4
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:{}}
        >{ignorable_delimiter:}}
     *index_entry_command@BIindex C1 l12:@defbuiltin
     |index_entry:I{BI,3}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:foo}
       {ignorable_space_after:\\n}
    *normal_command@defline C1 l12:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Builtin}
@@ -137,7 +137,7 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
    *normal_command@end C1 l13
    |text_arg:{defblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}
 ';

@@ -15,7 +15,7 @@ $result_tree_text{'multitable_one_column_too_much_cells'} = '*document_root C1
   |max_columns:{1}
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:a}
      {ignorable_space_after:\\n}
@@ -24,55 +24,55 @@ $result_tree_text{'multitable_one_column_too_much_cells'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C8 l2
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:a }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:additional tab }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:other additional tab }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:3rd  additiona tab\\n}
     *row C1
     |row_number:{2}
      *normal_command@item C2 l3
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:a1\\n}
     *row C1
     |row_number:{3}
      *normal_command@item C8 l4
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:a2 }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:additional tab2 }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:other additional tab2 }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:3rd  additional tab2\\n}
     *row C1
     |row_number:{4}
      *normal_command@item C4 l5
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:a3 }
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:one additional tab\\n}
    *normal_command@end C1 l6
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

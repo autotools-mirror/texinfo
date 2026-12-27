@@ -17,7 +17,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:fset}
@@ -40,7 +40,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@b C1 l2
@@ -55,12 +55,12 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
     *line_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
    *normal_command@deffnx C1 l4
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:aaa}
@@ -69,7 +69,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg l5
      {spaces: }
@@ -93,7 +93,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
      {spaces: }
      *def_name C1
       *bracketed_arg C1 l7
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
      {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l8
    |def_command:{deffn}
@@ -116,7 +116,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
    *normal_command@end C1 l10
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
 ';

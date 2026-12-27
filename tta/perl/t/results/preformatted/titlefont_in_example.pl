@@ -14,7 +14,7 @@ $result_tree_text{'titlefont_in_example'} = '*document_root C1
   *normal_command@example C4 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@titlefont C1 l2
    |global_command_number:{1}
     *brace_container C1
@@ -25,7 +25,7 @@ $result_tree_text{'titlefont_in_example'} = '*document_root C1
    *normal_command@end C1 l4
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

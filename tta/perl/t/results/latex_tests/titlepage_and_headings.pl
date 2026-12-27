@@ -14,13 +14,13 @@ $result_tree_text{'titlepage_and_headings'} = '*document_root C1
    *normal_command@titlepage C3 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in titlepage\\n}
     *normal_command@end C1 l3
     |text_arg:{titlepage}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:titlepage}
       {ignorable_space_after:\\n}
    {empty_line:\\n}

@@ -16,17 +16,17 @@ $result_tree_text{'recursive_acronym_definition'} = '*document_root C1
     *brace_arg C1
      {normal_text:GNU}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@acronym C2 l1
       *brace_arg C1
        {normal_text:GNU}
       *brace_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        *normal_command@acronym C2 l1
         *brace_arg C1
          {normal_text:GNU}
         *brace_arg C2
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:is something}
        {normal_text:\'s Not Unix}
      {normal_text:\'s Not Unix}

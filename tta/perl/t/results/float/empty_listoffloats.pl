@@ -15,7 +15,7 @@ $result_tree_text{'empty_listoffloats'} = '*document_root C1
   |float_type:{}
   |global_command_number:{1}
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

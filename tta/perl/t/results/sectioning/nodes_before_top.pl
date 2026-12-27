@@ -16,15 +16,15 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
  |target_identifier:{first}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C4
    |manual_content:A{1|1}
     {normal_text:(}
@@ -35,7 +35,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
   *normal_command@menu C3 l3
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -49,7 +49,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
    *normal_command@end C1 l5
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
  |target_identifier:{node-in-menu-before-top}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node in menu before top}
    *line_arg
    *line_arg
@@ -73,7 +73,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C3
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg
    *line_arg C2
@@ -86,14 +86,14 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after: \\n}
   {empty_line:\\n}
   *normal_command@menu C3 l12
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l13
     {normal_text:* }
     *menu_entry_node C1
@@ -107,7 +107,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
    *normal_command@end C1 l14
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
  |target_identifier:{second-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:second node}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l17 {a chapter}
@@ -125,7 +125,7 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a chapter}
     {ignorable_space_after:\\n}
 ';

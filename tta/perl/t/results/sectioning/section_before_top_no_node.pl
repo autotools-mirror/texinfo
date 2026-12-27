@@ -18,7 +18,7 @@ $result_tree_text{'section_before_top_no_node'} = '*document_root C3
  |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after: \\n}
   {empty_line:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'section_before_top_no_node'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
 ';

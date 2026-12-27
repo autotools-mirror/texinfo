@@ -20,7 +20,7 @@ $result_tree_text{'protect_in_body_one_arg'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'protect_in_body_one_arg'} = '*document_root C1
     >*macro_call@macroone C2
      >{spaces_after_cmd_before_arg: }
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:@samp{f\\irst arg}}
    *normal_command@emph C1 l5:@macroone
     *brace_container C1

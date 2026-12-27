@@ -14,28 +14,28 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
   *normal_command@itemize C5 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@bullet l1
      {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item one\\n}
    *normal_command@item C2 l3
    |item_number:{2}
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
     *normal_command@table C4 l4
      *arguments_line C1
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        *normal_command@asis l4
        {ignorable_space_after:\\n}
      *table_entry C2
       *table_term C1
        *normal_command@item C1 l5
         *line_arg C3
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:table one}
          {ignorable_space_after:\\n}
       *table_definition C3
@@ -48,7 +48,7 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
       *table_term C1
        *normal_command@item C1 l9
         *line_arg C3
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:table two}
          {ignorable_space_after:\\n}
       *table_definition C3
@@ -60,18 +60,18 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
      *normal_command@end C1 l13
      |text_arg:{table}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:table}
        {ignorable_space_after:\\n}
    *normal_command@item C2 l14
    |item_number:{3}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item three\\n}
    *normal_command@end C1 l15
    |text_arg:{itemize}
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
 ';
 

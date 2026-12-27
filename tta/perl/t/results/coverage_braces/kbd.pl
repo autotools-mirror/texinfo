@@ -46,7 +46,7 @@ $result_tree_text{'kbd'} = '*document_root C1
   *normal_command@example C3 l9
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
    *preformatted C3
     {normal_text:in example\\n}
     *normal_command@code C1 l11
@@ -56,7 +56,7 @@ $result_tree_text{'kbd'} = '*document_root C1
    *normal_command@end C1 l12
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'kbd'} = '*document_root C1
   *normal_command@format C3 l16
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
    *preformatted C3
     {normal_text:in format\\n}
     *normal_command@code C1 l18
@@ -78,7 +78,7 @@ $result_tree_text{'kbd'} = '*document_root C1
    *normal_command@end C1 l19
    |text_arg:{format}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:format}
      {ignorable_space_after:\\n}
 ';

@@ -17,7 +17,7 @@ $result_tree_text{'character_number_leading_toc_stoc'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l2 {0}
@@ -27,7 +27,7 @@ $result_tree_text{'character_number_leading_toc_stoc'} = '*document_root C5
  |target_identifier:{0}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:0}
     {ignorable_space_after:\\n}
  *normal_command@unnumbered C1 l3 {_}
@@ -36,7 +36,7 @@ $result_tree_text{'character_number_leading_toc_stoc'} = '*document_root C5
  |target_identifier:{_005f}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:_}
     {ignorable_space_after:\\n}
  *normal_command@section C6 l4 {?}
@@ -45,19 +45,19 @@ $result_tree_text{'character_number_leading_toc_stoc'} = '*document_root C5
  |target_identifier:{_003f}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:?}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l6
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@shortcontents C1 l8
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

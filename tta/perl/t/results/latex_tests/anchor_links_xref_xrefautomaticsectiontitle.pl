@@ -16,7 +16,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
  |target_identifier:{node-before}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node before}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -26,14 +26,14 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    |target_identifier:{anch_003a-in-node-before}
     *brace_arg C1
      {normal_text:anch: in node before}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {Top}
  |node_number:{2}
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l7 {top sectionning}
@@ -41,7 +41,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top sectionning}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -51,14 +51,14 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    |target_identifier:{anch_003a-in-node-top}
     *brace_arg C1
      {normal_text:anch: in node top}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l12 {after}
  |node_number:{3}
  |target_identifier:{after}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:after}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -68,14 +68,14 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    |target_identifier:{anch_003a-in-node-after}
     *brace_arg C1
      {normal_text:anch: in node after}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {chap}
  |node_number:{4}
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C9 l18 {chap}
@@ -84,7 +84,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -94,13 +94,13 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    |target_identifier:{anch_003a-in-chap}
     *brace_arg C1
      {normal_text:anch: in chap}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@xrefautomaticsectiontitle C1 l23
   |global_command_number:{1}
   |misc_args:A{on}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:on}
     {ignorable_space_after:\\n}
   *paragraph C8
@@ -133,7 +133,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
   |global_command_number:{2}
   |misc_args:A{off}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:off}
     {ignorable_space_after:\\n}
   *paragraph C8

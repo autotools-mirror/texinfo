@@ -15,11 +15,11 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
   |max_columns:{3}
    *arguments_line C1
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{.1|.1|.1}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:.1 .1 .1}
        {ignorable_space_after:\\n}
    *multitable_head C1
@@ -27,15 +27,15 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
     |row_number:{1}
      *normal_command@headitem C1 l2
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:Index }
      *normal_command@tab C2 l2
      |cell_number:{3}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:Value\\n}
    *multitable_body C1
@@ -43,10 +43,10 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
     |row_number:{2}
      *normal_command@item C1 l3
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *normal_command@tab C2 l3
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C2
        *normal_command@code C1 l3
         *brace_container C1
@@ -54,7 +54,7 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
        {normal_text: }
      *normal_command@tab C2 l3
      |cell_number:{3}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C2
        *normal_command@code C1 l3
         *brace_container C1
@@ -63,7 +63,7 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
    *normal_command@end C1 l4
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

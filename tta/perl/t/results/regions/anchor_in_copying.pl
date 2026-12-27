@@ -16,7 +16,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
    *normal_command@copying C5 l2
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *paragraph C3
      {normal_text:Copying.\\n}
@@ -25,12 +25,12 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
       *brace_arg C1
       |element_region:{copying}
        {normal_text:Copying information}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -48,19 +48,19 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l13
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l15
   |global_command_number:{2}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l17

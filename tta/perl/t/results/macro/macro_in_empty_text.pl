@@ -20,7 +20,7 @@ $result_tree_text{'macro_in_empty_text'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -32,14 +32,14 @@ $result_tree_text{'macro_in_empty_text'} = '*document_root C1
      >*macro_call@emptystring C1
       >*brace_arg
     >macro_expansion<end;1>
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C2
     *normal_command@@
     {normal_text:.\\n}
    *normal_command@end C1 l7
    |text_arg:{indentedblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:indentedblock}
      {ignorable_space_after:\\n}
 ';

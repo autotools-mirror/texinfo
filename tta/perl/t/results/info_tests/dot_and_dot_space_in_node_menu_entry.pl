@@ -16,14 +16,14 @@ $result_tree_text{'dot_and_dot_space_in_node_menu_entry'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C5 l4
     {normal_text:* }
     *menu_entry_name C1
@@ -41,7 +41,7 @@ $result_tree_text{'dot_and_dot_space_in_node_menu_entry'} = '*document_root C3
    *normal_command@end C1 l5
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'dot_and_dot_space_in_node_menu_entry'} = '*document_root C3
  |target_identifier:{aa_002ebb_002e-c}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:aa.bb}
     *normal_command@asis C1 l7
      *brace_container C1

@@ -16,7 +16,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |target_identifier:{C1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C1}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l7 {C1}
@@ -45,14 +45,14 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l9
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l10
     {normal_text:* }
     *menu_entry_node C1
@@ -79,7 +79,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
    *normal_command@end C1 l13
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |target_identifier:{C1-Sec1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C1 Sec1}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l16 {C1 Sec1}
@@ -97,7 +97,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C1 Sec1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -106,7 +106,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |target_identifier:{C1-Sec2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C1 Sec2}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l19 {C1 Sec2}
@@ -115,7 +115,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C1 Sec2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -124,7 +124,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |target_identifier:{C2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C2}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l22 {C2}
@@ -133,14 +133,14 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l24
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C6 l25
     {normal_text:* }
     *menu_entry_name C1
@@ -170,7 +170,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
    *normal_command@end C1 l28
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -179,7 +179,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |target_identifier:{C2-Sec1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C2 Sec1}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l31 {C2 Sec1}
@@ -188,7 +188,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |section_number:{6}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C2 Sec1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -197,7 +197,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |target_identifier:{C2-Sec2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C2 Sec2}
     {ignorable_space_after:\\n}
  *normal_command@section C1 l34 {C2 Sec2}
@@ -206,7 +206,7 @@ $result_tree_text{'missing_detailmenu_menu_entry_names'} = '*document_root C15
  |section_number:{7}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:C2 Sec2}
     {ignorable_space_after:\\n}
 ';

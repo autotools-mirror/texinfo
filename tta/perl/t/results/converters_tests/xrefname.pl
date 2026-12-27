@@ -16,7 +16,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C3 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -34,14 +34,14 @@ $result_tree_text{'xrefname'} = '*document_root C7
  |target_identifier:{ntiti}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ntiti}
     {ignorable_space_after:\\n}
   *normal_command@xrefname C1 l6
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:titi}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
  |target_identifier:{chip}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chip}
     {ignorable_space_after:\\n}
  *normal_command@appendix C9 l11 {app}
@@ -69,7 +69,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:app}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -77,7 +77,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
   |global_command_number:{1}
   |misc_args:A{off}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:off}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
   |global_command_number:{2}
   |misc_args:A{on}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:on}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

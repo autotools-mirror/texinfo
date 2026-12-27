@@ -16,7 +16,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top section}
@@ -24,7 +24,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 l5 {Chapter}
@@ -42,7 +42,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -50,14 +50,14 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
   |target_identifier:{fOO}
    *brace_arg C1
     {normal_text:fOO}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Foo}
  |node_number:{3}
  |target_identifier:{Foo}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Foo}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l10 {Foo}
@@ -66,7 +66,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Foo}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
  |target_identifier:{Bar}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Bar}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l13 {Bar}
@@ -84,7 +84,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Bar}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
  |target_identifier:{foo}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:foo}
     {ignorable_space_after:\\n}
  *normal_command@section C5 l16 {foo}
@@ -102,7 +102,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:foo}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

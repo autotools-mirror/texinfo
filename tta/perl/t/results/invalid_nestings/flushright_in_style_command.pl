@@ -18,13 +18,13 @@ $result_tree_text{'flushright_in_style_command'} = '*document_root C1
   *normal_command@flushright C3 l2
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:in flushright\\n}
    *normal_command@end C1 l4
    |text_arg:{flushright}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after:\\n}
 ';

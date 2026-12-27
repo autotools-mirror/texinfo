@@ -14,7 +14,7 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C41
     {normal_text:at}
     *normal_command@@
@@ -33,7 +33,7 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
      *brace_arg C1
       {normal_text:ABC}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:aaa bb cc}
     {normal_text:acronym.\\n}
     {normal_text:acronym2}
@@ -46,7 +46,7 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
      *brace_arg C1
       {normal_text:somebody}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:mali}
     {normal_text:email.\\n}
     {normal_text:ref}
@@ -75,13 +75,13 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
     {normal_text:star.\\n}
     {normal_text:noindent}
     *normal_command@noindent l12
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:after noindent\\n}
     {normal_text:sp}
     *normal_command@sp C1 l13
     |misc_args:A{4}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:4}
       {ignorable_space_after:\\n}
     {normal_text:anchor}
@@ -94,13 +94,13 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
     *index_entry_command@cindex C1 l15
     |index_entry:I{cp,1}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:index}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l16
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

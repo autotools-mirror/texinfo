@@ -20,19 +20,19 @@ $result_tree_text{'space_macro_after_end_verbatim'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@verbatim C3 l5
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:in verbatim\\n}
    *normal_command@end C1 l7
    |text_arg:{verbatim}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after: }
      >SOURCEMARKS

@@ -14,7 +14,7 @@ $result_tree_text{'group_not_closed'} = '*document_root C1
   *normal_command@group C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:text in group\\n}

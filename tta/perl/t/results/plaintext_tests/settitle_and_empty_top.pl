@@ -13,7 +13,7 @@ $result_tree_text{'settitle_and_empty_top'} = '*document_root C2
   *preamble C2
    *normal_command@settitle C1 l1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Title}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -22,7 +22,7 @@ $result_tree_text{'settitle_and_empty_top'} = '*document_root C2
  |section_number:{1}
   *arguments_line C1
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

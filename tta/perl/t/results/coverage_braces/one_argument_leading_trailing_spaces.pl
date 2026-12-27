@@ -31,17 +31,17 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
    *normal_command@hyphenation C1 l2
    |global_command_number:{1}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a-b c-d}
      {ignorable_space_after: }
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@indicateurl C1 l3
     *brace_container C1
      {normal_text: http://example.com }
    {normal_text: }
    *normal_command@U C1 l3
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:1234}
      {ignorable_space_after: }
    {normal_text: }

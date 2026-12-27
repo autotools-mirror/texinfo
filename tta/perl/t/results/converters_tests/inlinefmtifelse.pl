@@ -63,13 +63,13 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
    *normal_command@inlinefmtifelse C3 l9
    |inline_index:{2}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:docbook}
      {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if docbook spaces }
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:else docbook spaces }
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -77,13 +77,13 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
    *normal_command@inlinefmtifelse C3 l11
    |inline_index:{2}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:tex}
      {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if tex spaces }
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:else tex spaces }
    {normal_text:.\\n}
   {empty_line:\\n}

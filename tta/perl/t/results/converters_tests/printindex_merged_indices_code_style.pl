@@ -16,7 +16,7 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C25 l5 {Chapter}
@@ -43,21 +43,21 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@synindex C1 l7
   |misc_args:A{cp|fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp fn}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@synindex C1 l9
   |misc_args:A{vr|fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:vr fn}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:c``b}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{vr,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:v``j}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -81,21 +81,21 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{fn,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:f``g}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcodeindex C1 l17
   |misc_args:A{cdi}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cdi}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@synindex C1 l19
   |misc_args:A{cdi|fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cdi fn}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -103,21 +103,21 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cdi,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cdi``h}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defindex C1 l23
   |misc_args:A{ddi}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ddi}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@syncodeindex C1 l25
   |misc_args:A{ddi|cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ddi cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -125,7 +125,7 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{ddi,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ddi``g}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -133,7 +133,7 @@ $result_tree_text{'printindex_merged_indices_code_style'} = '*document_root C5
   |global_command_number:{1}
   |misc_args:A{fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}
 ';

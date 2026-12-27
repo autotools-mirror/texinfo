@@ -18,7 +18,7 @@ $result_tree_text{'inlineraw_with_empty_line'} = '*document_root C1
     *brace_arg C1
      {normal_text:plaintext}
     *brace_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:plaintext ``\\n}
      {empty_line:\\n}
      *normal_command@lbracechar C1 l3
@@ -30,7 +30,7 @@ $result_tree_text{'inlineraw_with_empty_line'} = '*document_root C1
     *brace_arg C1
      {normal_text:html}
     *brace_arg C6
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:in \\n}
      {empty_line:\\n}
      {normal_text:<i>}

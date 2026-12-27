@@ -16,7 +16,7 @@ $result_tree_text{'section_part_epub'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l2 {section}
@@ -25,7 +25,7 @@ $result_tree_text{'section_part_epub'} = '*document_root C4
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'section_part_epub'} = '*document_root C4
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:part}
     {ignorable_space_after:\\n}
 ';

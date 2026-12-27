@@ -14,7 +14,7 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
   *normal_command@quotation C2 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:A quotation\\n}
   {empty_line:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l5
        {normal_text:Function Reference}
@@ -44,14 +44,14 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
   *normal_command@table C2 l9
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis l9
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l10
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:item}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -61,49 +61,49 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
   *normal_command@table C2 l14
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@emph l14
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l15
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:ref}
        {ignorable_space_after:\\n}
     *table_definition C1
      *normal_command@example C2 l16
       *arguments_line C1
        *line_arg C1
-        {spaces_before_argument:\\n}
+        {ignorable_leading_space:\\n}
       *preformatted C1
        {normal_text:example\\n}
   {empty_line:\\n}
   *normal_command@group C2 l21
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:in group\\n}
   {empty_line:\\n}
   *normal_command@group C2 l25
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:in group 2\\n}
   {empty_line:\\n}
   *normal_command@cartouche C2 l29
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:cartouche\\n}
   {empty_line:\\n}
   *normal_command@cartouche C2 l33
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:carouche\\n}
 ';

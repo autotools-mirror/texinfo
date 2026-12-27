@@ -14,7 +14,7 @@ $result_tree_text{'double_titlepage_not_closed'} = '*document_root C1
    *normal_command@titlepage C6 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:This is in title page\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'double_titlepage_not_closed'} = '*document_root C1
     *normal_command@titlepage C3 l6
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
      {empty_line:\\n}
      *paragraph C1
       {normal_text:And still in title page\\n}

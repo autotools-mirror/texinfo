@@ -515,7 +515,7 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
     {
       if (
           element->type == ET_spaces_before_paragraph
-          || element->type == ET_spaces_before_argument
+          || element->type == ET_ignorable_leading_space
           || element->type == ET_ignorable_space_after
           || element->type == ET_ignorable_delimiter
          )
@@ -795,7 +795,7 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
                         {
                           const ELEMENT *content
                             = args->list[0]->e.c->contents.list[j];
-                          if (content->type != ET_spaces_before_argument
+                          if (content->type != ET_ignorable_leading_space
                               && type_data[content->type].flags & TF_text)
                             {
                               format = content->e.text->text;

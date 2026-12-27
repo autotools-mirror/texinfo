@@ -19,7 +19,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -32,12 +32,12 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:comment}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
    {normal_text:Para\\n}
    *normal_command@comment C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:c}
      {ignorable_space_after:\\n}
  *normal_command@section C4 l10 {sec}
@@ -55,7 +55,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |target_identifier:{sec}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec}
     {ignorable_space_after:\\n}
   *paragraph C2
@@ -67,7 +67,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
   *normal_command@sp C1 l13
   |misc_args:A{3}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:3}
     {ignorable_space_after:\\n}
  *normal_command@section C5 l14 {after sp}
@@ -77,11 +77,11 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |target_identifier:{after-sp}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:after sp}
     {ignorable_space_after:\\n}
   *normal_command@indent l15
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:Para indented.\\n}

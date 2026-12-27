@@ -14,47 +14,47 @@ $result_tree_text{'accent_argument'} = '*document_root C1
   *normal_command@itemize C3 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@~ C1 l1
       *following_arg C1
        {normal_text:e}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item\\n}
    *normal_command@end C1 l3
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@~ C1 l5
       *brace_container C1
        {normal_text:e}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l6
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item\\n}
    *normal_command@end C1 l7
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ringaccent C2 l9
       {spaces_after_cmd_before_arg: }
       *following_arg C1
@@ -62,13 +62,13 @@ $result_tree_text{'accent_argument'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item\\n}
    *normal_command@end C1 l11
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
 ';

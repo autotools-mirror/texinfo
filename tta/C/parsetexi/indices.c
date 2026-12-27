@@ -318,7 +318,7 @@ set_non_ignored_space_in_index_before_command (ELEMENT *content)
                       || e->e.c->cmd == CM_subentry
                       || e->e.c->cmd == CM_seeentry
                       || e->e.c->cmd == CM_seealso))
-                  || e->type == ET_spaces_before_argument)
+                  || e->type == ET_ignorable_leading_space)
               && (! check_space_element (e)))
             {
               pending_spaces_element->type = ET_normal_text;

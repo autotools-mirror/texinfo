@@ -19,7 +19,7 @@ $result_tree_text{'heading_command_in_commands'} = '*document_root C1
      {normal_text:\\n}
      *normal_command@everyheading C1 l3
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:in code}
        {ignorable_space_after:\\n}
    {normal_text:\\n}
@@ -27,33 +27,33 @@ $result_tree_text{'heading_command_in_commands'} = '*document_root C1
   *normal_command@example C3 l6
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C1
     *normal_command@everyheading C1 l7
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:in example}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l10
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@everyheading C1 l11
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:in quotation}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
 ';

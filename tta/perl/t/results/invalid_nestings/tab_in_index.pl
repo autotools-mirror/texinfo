@@ -15,7 +15,7 @@ $result_tree_text{'tab_in_index'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:one nonlettered character}
      {normal_text: }
@@ -27,26 +27,26 @@ $result_tree_text{'tab_in_index'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:one nonlettered character }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C2
        {normal_text:aaa\\n}
        *index_entry_command@vindex C1 l3
        |index_entry:I{vr,1}
         *line_arg C5
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:in index entry }
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:in tab}
          {ignorable_space_after:\\n}
    *normal_command@end C1 l4
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

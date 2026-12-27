@@ -21,7 +21,7 @@ $result_tree_text{'ref_in_style_command'} = '*document_root C1
        {normal_text:other node}
       *brace_arg
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:manula}
    {normal_text:.}
 ';

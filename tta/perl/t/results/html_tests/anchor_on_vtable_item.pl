@@ -16,7 +16,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l5 {Chap}
@@ -42,14 +42,14 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C6 l7
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@code l7
      {ignorable_space_after:\\n}
    *before_item C1
@@ -60,7 +60,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
      |element_node:{chap}
      |index_entry:I{vr,1}
       *line_arg C4
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        *normal_command@anchor C1 l9
        |target_identifier:{label1}
         *brace_arg C1
@@ -77,12 +77,12 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
      |element_node:{chap}
      |index_entry:I{vr,2}
       *line_arg C5
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        *normal_command@anchor C1 l12
        |target_identifier:{label2}
         *brace_arg C1
          {normal_text:label2}
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:label2}
        {ignorable_space_after:\\n}
     *table_definition C2
@@ -95,7 +95,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
      |element_node:{chap}
      |index_entry:I{vr,3}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:lab3}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -103,7 +103,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
    *normal_command@end C1 l17
    |text_arg:{vtable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
  |target_identifier:{Idx}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Idx}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 l20 {Idx}
@@ -122,7 +122,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Idx}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -130,7 +130,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
   |global_command_number:{1}
   |misc_args:A{vr}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:vr}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'anchor_in_chapter_and_contents'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -24,21 +24,21 @@ $result_tree_text{'anchor_in_chapter_and_contents'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l4
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l7 {Chapter @anchor{point} after anchor}
@@ -47,13 +47,13 @@ $result_tree_text{'anchor_in_chapter_and_contents'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C6
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter }
     *normal_command@anchor C1 l7
     |target_identifier:{point}
      *brace_arg C1
       {normal_text:point}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:after anchor}
     {ignorable_space_after:\\n}
 ';

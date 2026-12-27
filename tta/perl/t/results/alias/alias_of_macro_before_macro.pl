@@ -14,7 +14,7 @@ $result_tree_text{'alias_of_macro_before_macro'} = '*document_root C1
    *normal_command@alias C1 l1
    |misc_args:A{new|mymacro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:new = mymacro}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'alias_of_macro_before_macro'} = '*document_root C1
     *normal_command@end C1 l5
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}

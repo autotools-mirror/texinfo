@@ -16,7 +16,7 @@ $result_tree_text{'flushleft_flushright'} = '*document_root C1
   *normal_command@flushleft C5 l2
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C3
     {normal_text:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb ccccccccccccccc\\n}
     {normal_text:ldskf dsflj\\n}
@@ -27,14 +27,14 @@ $result_tree_text{'flushleft_flushright'} = '*document_root C1
    *normal_command@end C1 l8
    |text_arg:{flushleft}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushleft}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@flushright C5 l10
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C3
     {normal_text:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb ccccccccccccccc\\n}
     {normal_text:ldskf dsflj\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'flushleft_flushright'} = '*document_root C1
    *normal_command@end C1 l16
    |text_arg:{flushright}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after:\\n}
 ';

@@ -18,14 +18,14 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
  |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C6 l5
     {normal_text:* }
     *menu_entry_name C1
@@ -57,7 +57,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
     *normal_command@example C3 l9
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
      *preformatted C10
       {normal_text:* }
       *normal_command@sc C1 l10
@@ -80,13 +80,13 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
      *normal_command@end C1 l13
      |text_arg:{example}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:example}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l14
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
  |target_identifier:{node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@sc C1 l16
      *brace_container C1
       {normal_text:node}
@@ -104,11 +104,11 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
   *normal_command@example C3 l18
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@menu C4 l19
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *menu_entry C6 l20
      {normal_text:* }
      *menu_entry_name C1
@@ -143,13 +143,13 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
     *normal_command@end C1 l23
     |text_arg:{menu}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:menu}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l24
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

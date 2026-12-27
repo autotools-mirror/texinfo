@@ -16,7 +16,7 @@ $result_tree_text{'no_node_with_section_split'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {aa}
@@ -24,7 +24,7 @@ $result_tree_text{'no_node_with_section_split'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:aa}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'no_node_with_section_split'} = '*document_root C7
  |target_identifier:{one}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:one}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l4 {one}
@@ -43,7 +43,7 @@ $result_tree_text{'no_node_with_section_split'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:one}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'no_node_with_section_split'} = '*document_root C7
  |target_identifier:{two}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:two}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l6 {two}
@@ -62,7 +62,7 @@ $result_tree_text{'no_node_with_section_split'} = '*document_root C7
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:two}
     {ignorable_space_after:\\n}
 ';

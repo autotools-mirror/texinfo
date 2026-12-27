@@ -18,7 +18,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text:. }
    *normal_command@xref C4 l4
@@ -40,7 +40,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text: after xref.\\n}
    *normal_command@code C1 l5
@@ -52,7 +52,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
       *brace_arg
       *brace_arg
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:m}
    {normal_text:.\\n}
    *normal_command@xref C4 l6
@@ -60,11 +60,11 @@ $result_tree_text{'xref_test'} = '*document_root C2
     |node_content:A{0|0}
      {normal_text:in ref ending with a dot.}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:name}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text: ! after xref and dot inside.\\n}
    *normal_command@xref C3 l7
@@ -74,7 +74,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
      {normal_text:in ref followed by symbol}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text:# g.\\n}
 ';

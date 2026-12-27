@@ -22,7 +22,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
     *normal_command@end C1 l5
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -32,12 +32,12 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C2
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:something protected}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:}
    {normal_text:second ||\\n}
    {normal_text:third ||}
@@ -45,7 +45,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    >linemacro_expansion<end;1><p:8>
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:comment {in braces}}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    >linemacro_expansion<end;2><p:8>
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:comment early n l m}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -72,15 +72,15 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    >linemacro_expansion<start;3>
     >*linemacro_call@lm C3
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:aaa\\n  }
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:rest}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:}
    {normal_text:  |\\n}
    {normal_text:second |rest|\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    >linemacro_expansion<end;3><p:8>
    *normal_command@comment C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:on second {line comment}}
      {ignorable_space_after:\\n}
 ';

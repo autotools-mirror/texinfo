@@ -16,7 +16,7 @@ $result_tree_text{'end_line_in_anchor'} = '*document_root C1
    *brace_arg C2
     {normal_text:an\\n}
     {normal_text:anchor}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
 ';
 
 

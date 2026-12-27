@@ -14,12 +14,12 @@ $result_tree_text{'deftypeline'} = '*document_root C1
   *normal_command@defblock C4 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deftypeline C1 l2
    |def_command:{deftypeline}
    |original_def_cmdname:{deftypeline}
     *line_arg C18
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Function}
@@ -63,7 +63,7 @@ $result_tree_text{'deftypeline'} = '*document_root C1
    *normal_command@end C1 l4
    |text_arg:{defblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}
 ';

@@ -18,7 +18,7 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l3 {top}
@@ -26,7 +26,7 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l6 {Chap}
@@ -44,7 +44,7 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
     *brace_arg C1
      {normal_text:epub}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:here if EPUB}
    {normal_text:.\\n}
    {normal_text:Format }
@@ -64,7 +64,7 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
     *brace_arg C1
      {normal_text:epub}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:<section>raw EPUB</section>}
    {normal_text:.\\n}
 ';

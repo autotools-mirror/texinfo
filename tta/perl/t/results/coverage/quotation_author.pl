@@ -14,12 +14,12 @@ $result_tree_text{'quotation_author'} = '*document_root C1
   *normal_command@quotation C6 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@author C1 l3
    |global_command_number:{1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:First Author}
      {ignorable_space_after:\\n}
    *paragraph C3
@@ -27,7 +27,7 @@ $result_tree_text{'quotation_author'} = '*document_root C1
     *normal_command@author C1 l5
     |global_command_number:{2}
      *line_arg C5
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:S}
       *normal_command@~ C1 l5
        *following_arg C1
@@ -39,7 +39,7 @@ $result_tree_text{'quotation_author'} = '*document_root C1
    *normal_command@end C1 l8
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
 ';

@@ -17,7 +17,7 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
   |target_identifier:{in-ref}
    *brace_arg C1
     {normal_text:in ref}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   *paragraph C3
    {normal_text:Text. }
    *normal_command@errormsg C1 l3
@@ -26,7 +26,7 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
      |target_identifier:{in-anchor}
       *brace_arg C1
        {normal_text:in anchor}
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ref C1 l3
       *brace_arg C1
       |node_content:A{0|0}
@@ -36,24 +36,24 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@errormsg C1 l5
    *brace_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@table C3 l6
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis l6
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l7
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:item}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
 ';

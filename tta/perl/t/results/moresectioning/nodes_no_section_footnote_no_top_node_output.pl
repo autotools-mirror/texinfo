@@ -16,7 +16,7 @@ $result_tree_text{'nodes_no_section_footnote_no_top_node_output'} = '*document_r
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C3 l2 {chap}
@@ -24,7 +24,7 @@ $result_tree_text{'nodes_no_section_footnote_no_top_node_output'} = '*document_r
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

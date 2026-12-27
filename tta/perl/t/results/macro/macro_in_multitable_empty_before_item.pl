@@ -19,7 +19,7 @@ $result_tree_text{'macro_in_multitable_empty_before_item'} = '*document_root C1
     *normal_command@end C1 l2
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -27,11 +27,11 @@ $result_tree_text{'macro_in_multitable_empty_before_item'} = '*document_root C1
   |max_columns:{3}
    *arguments_line C1
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@columnfractions C1 l4
      |misc_args:A{0.4|.6|5.}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:0.4 .6 5.}
        {ignorable_space_after:\\n}
    *before_item C1
@@ -46,18 +46,18 @@ $result_tree_text{'macro_in_multitable_empty_before_item'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l5
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:fc }
      *normal_command@tab C2 l5
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:sc\\n}
    *normal_command@end C1 l6
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

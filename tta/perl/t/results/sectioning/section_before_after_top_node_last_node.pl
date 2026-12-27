@@ -17,7 +17,7 @@ $result_tree_text{'section_before_after_top_node_last_node'} = '*document_root C
  |target_identifier:{before}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:before}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'section_before_after_top_node_last_node'} = '*document_root C
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l4 {top section}
@@ -34,7 +34,7 @@ $result_tree_text{'section_before_after_top_node_last_node'} = '*document_root C
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'section_before_after_top_node_last_node'} = '*document_root C
  |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'section_before_after_top_node_last_node'} = '*document_root C
  |target_identifier:{node-after}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node after}
     {ignorable_space_after:\\n}
 ';

@@ -26,7 +26,7 @@ $result_tree_text{'test_errormsg'} = '*document_root C1
    {normal_text:\\n}
    *normal_command@errormsg C1 l3
     *brace_arg C3
-     {spaces_before_argument:  }
+     {ignorable_leading_space:  }
      {normal_text:with surrounding spaces}
      {ignorable_space_after:   }
    {normal_text:\\n}

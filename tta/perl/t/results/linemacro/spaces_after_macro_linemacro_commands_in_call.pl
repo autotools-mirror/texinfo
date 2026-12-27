@@ -22,7 +22,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
     *normal_command@end C1 l5
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
     *normal_command@end C1 l9
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
     *normal_command@end C1 l13
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -56,32 +56,32 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mylinecommand C3
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:@mymac}
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:aa}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:@mymac {bb}}
   *normal_command@defblock C3 l15:@mylinecommand
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defline C1 l15:@mylinecommand
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:category}
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l15:@mylinecommand
-       {spaces_before_argument:}
+       {ignorable_leading_space:}
        >SOURCEMARKS
        >macro_expansion<start;1>
         >*macro_call_line@mymac C1
@@ -96,7 +96,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
    *normal_command@end C1 l15:@mylinecommand
    |text_arg:{defblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defblock}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:8>
@@ -106,39 +106,39 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
   >linemacro_expansion<start;2><p:1>
    >*linemacro_call@mylinecommand C3
     >*linemacro_arg C2
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{raw:@mylinemac}
     >*linemacro_arg C4
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{ignorable_delimiter:{}
      >{raw:Fun}
      >{ignorable_delimiter:}}
     >*linemacro_arg C2
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{raw:{other} and remaining}
   *normal_command@defblock C3 l17:@mylinecommand
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defline C1 l17:@mylinecommand
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C17
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:category}
      {spaces: }
      *def_name C1
       *bracketed_arg C1 l17:@mylinecommand
-       {spaces_before_argument:}
+       {ignorable_leading_space:}
        >SOURCEMARKS
        >linemacro_expansion<start;3>
         >*linemacro_call@mylinemac C2
          >*linemacro_arg C1
           >{raw:}}
          >*linemacro_arg C2
-          >{spaces_before_argument: }
+          >{ignorable_leading_space: }
           >{raw:A Fun B {other} and remaining}
      {spaces: }
      *def_arg C1
@@ -170,7 +170,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
    *normal_command@end C1 l17:@mylinecommand
    |text_arg:{defblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defblock}
      >SOURCEMARKS
      >linemacro_expansion<end;2><p:8>

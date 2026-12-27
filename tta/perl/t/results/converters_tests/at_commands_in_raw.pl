@@ -16,7 +16,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *normal_command@end C1 l6
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C36 l9 {Chapter}
@@ -56,14 +56,14 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@html C3 l11
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *rawpreformatted C5
     {normal_text:<b>in b}
     *normal_command@footnote C1 l12
@@ -76,11 +76,11 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
     |target_identifier:{anchor-in-html}
      *brace_arg C1
       {normal_text:anchor in html}
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
    *normal_command@end C1 l14
    |text_arg:{html}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:html}
      {ignorable_space_after:\\n}
   *paragraph C3
@@ -97,7 +97,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   *normal_command@tex C3 l17
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *elided_rawpreformatted C43
     {raw:@kbdinputstyle code\\n}
     {raw:in tex@footnote{footnote in tex}\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *normal_command@end C1 l61
    |text_arg:{tex}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:tex}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -182,7 +182,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{fn,1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:fentry2}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -194,14 +194,14 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   *normal_command@printindex C1 l77
   |global_command_number:{2}
   |misc_args:A{fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -209,7 +209,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   |float_type:{Figs}
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Figs}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

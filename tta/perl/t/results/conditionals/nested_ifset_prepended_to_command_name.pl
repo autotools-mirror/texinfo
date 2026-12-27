@@ -17,7 +17,7 @@ $result_tree_text{'nested_ifset_prepended_to_command_name'} = '*document_root C1
     >*normal_command@ifset C4 l1
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:a}
        >{ignorable_space_after:\\n}
      >{raw:@ifsettoto b\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'nested_ifset_prepended_to_command_name'} = '*document_root C1
      >*normal_command@end C1 l4
      >|text_arg:{ifset}
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:ifset}
        >{ignorable_space_after:\\n}
 ';

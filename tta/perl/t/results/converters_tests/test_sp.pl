@@ -16,7 +16,7 @@ $result_tree_text{'test_sp'} = '*document_root C1
   *normal_command@sp C1 l2
   |misc_args:A{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   *paragraph C4
@@ -28,14 +28,14 @@ $result_tree_text{'test_sp'} = '*document_root C1
   *normal_command@sp C1 l6
   |misc_args:A{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l8
   |misc_args:A{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:2}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -46,7 +46,7 @@ $result_tree_text{'test_sp'} = '*document_root C1
   *normal_command@sp C1 l12
   |misc_args:A{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:2}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -57,7 +57,7 @@ $result_tree_text{'test_sp'} = '*document_root C1
   *normal_command@sp C1 l16
   |misc_args:A{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
 ';

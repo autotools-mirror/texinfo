@@ -5720,7 +5720,7 @@ foreach my $type (
             'ignorable_space_after',
             # not needed since it is already ignored
             #'spaces_after_cmd_before_arg',
-            'spaces_before_argument',
+            'ignorable_leading_space',
             'ignorable_delimiter',
     ) {
   $default_types_conversion{$type} = undef;

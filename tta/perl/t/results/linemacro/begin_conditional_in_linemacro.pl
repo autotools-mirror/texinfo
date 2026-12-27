@@ -20,7 +20,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@ifset}
       >{ignorable_delimiter:}}
@@ -38,7 +38,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
     >*normal_command@ifset C3 l6:@lm
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:a}
        >>SOURCEMARKS
        >>linemacro_expansion<end;1><p:1>
@@ -47,7 +47,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
      >*normal_command@end C1 l8
      >|text_arg:{ifset}
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:ifset}
        >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >linemacro_expansion<start;2>
     >*linemacro_call@lm C1
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@ifclear}
       >{ignorable_delimiter:}}
@@ -65,7 +65,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
     >*normal_command@ifclear C1 l11:@lm
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:a}
        >>SOURCEMARKS
        >>linemacro_expansion<end;2><p:1>
@@ -76,7 +76,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
     >*normal_command@end C1 l13
     >|text_arg:{ifclear}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifclear}
       >{ignorable_space_after:\\n}
 ';

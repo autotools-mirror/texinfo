@@ -18,7 +18,7 @@ $result_tree_text{'anchor_and_empty_lines'} = '*document_root C1
   |target_identifier:{in-anchor}
    *brace_arg C1
     {normal_text:in anchor}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:text 2.\\n}

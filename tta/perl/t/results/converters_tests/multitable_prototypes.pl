@@ -15,7 +15,7 @@ $result_tree_text{'multitable_prototypes'} = '*document_root C1
   |max_columns:{3}
    *arguments_line C1
     *line_arg C10
-     {spaces_before_argument:  }
+     {ignorable_leading_space:  }
      *bracketed_arg C1 l1
       {normal_text:aa b}
      {normal_text:  }
@@ -39,30 +39,30 @@ $result_tree_text{'multitable_prototypes'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:cc d\\n}
      *normal_command@tab C2 l3
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:s\\n}
      *normal_command@tab C4 l4
      |cell_number:{3}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C3
        {normal_text:k }
        *normal_command@samp C1 l4
         *brace_container C1
          {normal_text:same samp}
        {normal_text:\\n}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:Invalid tab\\n}
    *normal_command@end C1 l6
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

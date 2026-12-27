@@ -16,7 +16,7 @@ $result_tree_text{'anchor_in_command'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'anchor_in_command'} = '*document_root C2
      {normal_text: after \\n}
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:emph @emph{emph2 @anchor{anchor in emph} }}.}
        {ignorable_space_after:\\n}
      {normal_text:emph }

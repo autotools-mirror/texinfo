@@ -20,7 +20,7 @@ $result_tree_text{'contents'} = '*document_root C1
   *normal_command@contents C1 l2
   |global_command_number:{1}
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:line following first content}
     {ignorable_space_after:\\n}
   *paragraph C3
@@ -30,7 +30,7 @@ $result_tree_text{'contents'} = '*document_root C1
   *normal_command@contents C1 l3
   |global_command_number:{2}
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:line following second content}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -38,14 +38,14 @@ $result_tree_text{'contents'} = '*document_root C1
   *normal_command@contents C1 l5
   |global_command_number:{3}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C2
    {normal_text:Line following contents\\n}
    {normal_text:shortcontents }
   *normal_command@shortcontents C1 l7
   |global_command_number:{1}
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:eol}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -53,7 +53,7 @@ $result_tree_text{'contents'} = '*document_root C1
   *normal_command@shortcontents C1 l8
   |global_command_number:{2}
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:eol}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -61,7 +61,7 @@ $result_tree_text{'contents'} = '*document_root C1
   *normal_command@summarycontents C1 l9
   |global_command_number:{3}
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:line following summarycontents}
     {ignorable_space_after:\\n}
 ';

@@ -236,7 +236,7 @@ foreach my $block_command ('copying', 'titlepage', 'documentdescription',
 my %ignored_text_types;
 foreach my $text_type (
             'spaces_before_paragraph',
-            'spaces_before_argument',
+            'ignorable_leading_space',
             'ignorable_space_after',
             'ignorable_delimiter',
     ) {
@@ -1732,7 +1732,7 @@ sub _convert($$;$) {
           my $format;
           if (defined($args->[0])) {
             foreach my $content (@{$args->[0]->{'contents'}}) {
-              if ($content->{'type'} ne 'spaces_before_argument'
+              if ($content->{'type'} ne 'ignorable_leading_space'
                   and exists($content->{'text'})) {
                 $format = $content->{'text'};
                 last;

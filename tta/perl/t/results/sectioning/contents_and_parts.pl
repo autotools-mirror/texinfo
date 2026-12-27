@@ -16,7 +16,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -24,14 +24,14 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -65,7 +65,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
    *normal_command@end C1 l8
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:part 1: part 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |target_identifier:{chapter-1-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 1 node}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l13 {chapter 1}
@@ -93,7 +93,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |target_identifier:{chapter-2-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 2 node}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l16 {chapter 2}
@@ -111,7 +111,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -121,7 +121,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:part2: part2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -130,7 +130,7 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |target_identifier:{chapter-3-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 3 node}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l21 {chapter 3}
@@ -139,18 +139,18 @@ $result_tree_text{'contents_and_parts'} = '*document_root C11
  |section_number:{6}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 3}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l23
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@shortcontents C1 l24
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

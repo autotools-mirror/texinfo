@@ -17,7 +17,7 @@ $result_tree_text{'empty_anchor'} = '*document_root C1
    {normal_text:. \\n}
    *normal_command@anchor C1 l2
     *brace_arg C1
-     {spaces_before_argument:   }
+     {ignorable_leading_space:   }
    {normal_text:.\\n}
 ';
 

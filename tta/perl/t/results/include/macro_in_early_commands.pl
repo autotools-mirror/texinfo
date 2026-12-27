@@ -20,7 +20,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    *normal_command@macro C3 l4
@@ -32,7 +32,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
     *normal_command@end C1 l6
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    *normal_command@setfilename C1 l8
    |text_arg:{macro_in_passtexi_commands.info}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@begin-file C1
@@ -64,7 +64,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
     *normal_command@end C1 l12
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -77,7 +77,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
     *normal_command@end C1 l16
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    |input_encoding_name:{iso-8859-1}
    |text_arg:{ISO-8859-1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      >SOURCEMARKS
      >macro_expansion<end;3>
      >macro_expansion<start;4><p:1>
@@ -110,7 +110,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
     *normal_command@end C1 l23
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -119,7 +119,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l26 {top}
@@ -127,7 +127,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    >*normal_command@include C1 l30
    >|text_arg:{macro_included.texi}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >>SOURCEMARKS
      >>macro_expansion<start;5><p:1>
       >>*macro_call@multiinclude
@@ -160,7 +160,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    >*normal_command@include C1 l30:@multiinclude
    >|text_arg:{inc_file.texi}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{normal_text:inc_file.texi}
      >>SOURCEMARKS
      >>macro_expansion<end;5><p:13>
@@ -171,7 +171,7 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    *normal_command@end C1 macro_included.texi:l3
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *paragraph C1

@@ -15,14 +15,14 @@ $result_tree_text{'latex_tagged_pdf_default'} = '*document_root C5
    |global_command_number:{1}
    |text_arg:{sr}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:sr}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l2
    |global_command_number:{1}
    |text_arg:{Latn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Latn}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'latex_tagged_pdf_default'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l5 {top}
@@ -39,7 +39,7 @@ $result_tree_text{'latex_tagged_pdf_default'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'latex_tagged_pdf_default'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l8 {Chap}
@@ -57,7 +57,7 @@ $result_tree_text{'latex_tagged_pdf_default'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

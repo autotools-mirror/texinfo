@@ -19,7 +19,7 @@ $result_tree_text{'empty_images'} = '*document_root C1
   *normal_command@image C5 l3
   |input_encoding_name:{utf-8}
    *brace_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *brace_arg C1
     {normal_text:aa}
    *brace_arg C1

@@ -22,7 +22,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
     *normal_command@end C1 l5
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
     *normal_command@end C1 l11
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -45,12 +45,12 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@lm C2
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:something}
       >{ignorable_delimiter:}}
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:gg , yy \\n  zz}
       >{ignorable_delimiter:}}
@@ -59,12 +59,12 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      >*brace_arg C1
       >{raw:@code{}\\n@var{something}\\nnow second arg: gg }
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:yy \\n  zz}
   *normal_command@table C4 l14:@mymacro
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@code C1 l14:@mymacro
       *brace_container
      {ignorable_space_after:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l14:@mymacro
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:yy}
        {ignorable_space_after: \\n}
     *table_definition C2
@@ -89,7 +89,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
    *normal_command@end C1 l14:@mymacro
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      >SOURCEMARKS
      >macro_expansion<end;1><p:5>

@@ -18,7 +18,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:utf-8}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 encoding_index_utf8.texi:l5 {encoding index utf8}
@@ -35,7 +35,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:encoding index utf8}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -53,14 +53,14 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:é é}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l10
   |element_node:{chap}
   |index_entry:I{cp,2}
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@" C1 encoding_index_utf8.texi:l10
      *brace_container C1
       {normal_text:i}
@@ -79,7 +79,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,3}
    *line_arg C8
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@^ C1 encoding_index_utf8.texi:l11
      *following_arg C1
       {normal_text:i}
@@ -101,203 +101,203 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,4}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l13
   |element_node:{chap}
   |index_entry:I{cp,5}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:b}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l14
   |element_node:{chap}
   |index_entry:I{cp,6}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:c}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l15
   |element_node:{chap}
   |index_entry:I{cp,7}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:d}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l16
   |element_node:{chap}
   |index_entry:I{cp,8}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:e}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l17
   |element_node:{chap}
   |index_entry:I{cp,9}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:f}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l18
   |element_node:{chap}
   |index_entry:I{cp,10}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:g}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l19
   |element_node:{chap}
   |index_entry:I{cp,11}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:h}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l20
   |element_node:{chap}
   |index_entry:I{cp,12}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:i}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l21
   |element_node:{chap}
   |index_entry:I{cp,13}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:j}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l22
   |element_node:{chap}
   |index_entry:I{cp,14}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:k}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l23
   |element_node:{chap}
   |index_entry:I{cp,15}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:l}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l24
   |element_node:{chap}
   |index_entry:I{cp,16}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:m}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l25
   |element_node:{chap}
   |index_entry:I{cp,17}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:n}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l26
   |element_node:{chap}
   |index_entry:I{cp,18}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:o}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l27
   |element_node:{chap}
   |index_entry:I{cp,19}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:p}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l28
   |element_node:{chap}
   |index_entry:I{cp,20}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:q}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l29
   |element_node:{chap}
   |index_entry:I{cp,21}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:r}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l30
   |element_node:{chap}
   |index_entry:I{cp,22}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:s}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l31
   |element_node:{chap}
   |index_entry:I{cp,23}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:t}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l32
   |element_node:{chap}
   |index_entry:I{cp,24}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:u}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l33
   |element_node:{chap}
   |index_entry:I{cp,25}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:v}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l34
   |element_node:{chap}
   |index_entry:I{cp,26}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:w}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l35
   |element_node:{chap}
   |index_entry:I{cp,27}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:x}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l36
   |element_node:{chap}
   |index_entry:I{cp,28}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:y}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l37
   |element_node:{chap}
   |index_entry:I{cp,29}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:z}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l38
   |element_node:{chap}
   |index_entry:I{cp,30}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:A}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l39
   |element_node:{chap}
   |index_entry:I{cp,31}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:B}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l40
   |element_node:{chap}
   |index_entry:I{cp,32}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@l C1 encoding_index_utf8.texi:l40
      *brace_container
     {ignorable_space_after:\\n}
@@ -305,7 +305,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,33}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@L C1 encoding_index_utf8.texi:l41
      *brace_container
     {ignorable_space_after:\\n}
@@ -313,7 +313,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,34}
    *line_arg C6
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@dotless C1 encoding_index_utf8.texi:l42
      *brace_container C1
       {normal_text:i}
@@ -327,7 +327,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,35}
    *line_arg C6
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@^ C1 encoding_index_utf8.texi:l43
      *brace_container C1
       *normal_command@dotless C1 encoding_index_utf8.texi:l43
@@ -345,7 +345,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,36}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@ss C1 encoding_index_utf8.texi:l44
      *brace_container
     {ignorable_space_after:\\n}
@@ -353,7 +353,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,37}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@euro C1 encoding_index_utf8.texi:l45
      *brace_container
     {ignorable_space_after:\\n}
@@ -361,7 +361,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,38}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@AE C1 encoding_index_utf8.texi:l46
      *brace_container
     {ignorable_space_after:\\n}
@@ -369,7 +369,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,39}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@exclamdown C1 encoding_index_utf8.texi:l47
      *brace_container
     {ignorable_space_after:\\n}
@@ -377,7 +377,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,40}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@TH C1 encoding_index_utf8.texi:l48
      *brace_container
     {ignorable_space_after:\\n}
@@ -385,7 +385,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,41}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@DH C1 encoding_index_utf8.texi:l49
      *brace_container
     {ignorable_space_after:\\n}
@@ -393,7 +393,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,42}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@textdegree C1 encoding_index_utf8.texi:l50
      *brace_container
     {ignorable_space_after:\\n}
@@ -401,21 +401,21 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,43}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:0}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l52
   |element_node:{chap}
   |index_entry:I{cp,44}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:9}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l53
   |element_node:{chap}
   |index_entry:I{cp,45}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@quotedblleft C1 encoding_index_utf8.texi:l53
      *brace_container
     {ignorable_space_after:\\n}
@@ -423,7 +423,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,46}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@geq C1 encoding_index_utf8.texi:l54
      *brace_container
     {ignorable_space_after:\\n}
@@ -431,7 +431,7 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,47}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@comma C1 encoding_index_utf8.texi:l55
      *brace_container
     {ignorable_space_after:\\n}
@@ -439,56 +439,56 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{cp,48}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:``}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l57
   |element_node:{chap}
   |index_entry:I{cp,49}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:`}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l58
   |element_node:{chap}
   |index_entry:I{cp,50}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:\'}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l59
   |element_node:{chap}
   |index_entry:I{cp,51}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:\'\'}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l60
   |element_node:{chap}
   |index_entry:I{cp,52}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:"}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l61
   |element_node:{chap}
   |index_entry:I{cp,53}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@@
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l62
   |element_node:{chap}
   |index_entry:I{cp,54}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:--}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l63
   |element_node:{chap}
   |index_entry:I{cp,55}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:---}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -496,12 +496,12 @@ $result_tree_text{'encoding_index_utf8_enable_encoding'} = '*document_root C5
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

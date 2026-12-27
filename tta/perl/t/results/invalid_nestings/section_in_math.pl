@@ -29,7 +29,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
  |target_identifier:{sec1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
    {normal_text:More }
    *normal_command@math C1 l6
     *brace_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:in math}
      {ignorable_space_after:\\n}
      {empty_line:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
  |target_identifier:{sec2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec2}
     {ignorable_space_after:\\n}
 ';

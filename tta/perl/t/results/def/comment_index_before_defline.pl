@@ -14,22 +14,22 @@ $result_tree_text{'comment_index_before_defline'} = '*document_root C1
   *normal_command@defblock C4 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *before_defline C4
     *normal_command@c C1
      *line_following_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {raw:a comment}
       {ignorable_space_after:\\n}
     *index_entry_command@cindex C1 l3
     |index_entry:I{cp,1}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:entry}
       {ignorable_space_after:\\n}
     *normal_command@comment C1
      *line_following_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {raw:another}
       {ignorable_space_after:\\n}
     {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'comment_index_before_defline'} = '*document_root C1
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:a}
@@ -57,7 +57,7 @@ $result_tree_text{'comment_index_before_defline'} = '*document_root C1
    *normal_command@end C1 l7
    |text_arg:{defblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}
 ';

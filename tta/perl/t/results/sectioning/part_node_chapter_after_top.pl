@@ -24,7 +24,7 @@ NodeForward: [U1]
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -32,14 +32,14 @@ NodeForward: [U1]
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -63,7 +63,7 @@ NodeForward: [U1]
    *normal_command@end C1 l7
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -83,7 +83,7 @@ NodeBack: [U0]
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:part}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -92,22 +92,22 @@ NodeBack: [U0]
  |target_identifier:{a-node-after-part}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a node after part}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{chapter}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -118,18 +118,18 @@ NodeBack: [U0]
  |target_identifier:{chapter}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{a-node-after-part}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a node after part}
    *line_arg
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l15 {chapter}
@@ -138,7 +138,7 @@ NodeBack: [U0]
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after: \\n}
 ';

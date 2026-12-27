@@ -14,7 +14,7 @@ $result_tree_text{'menu_no_closed_in_description'} = '*document_root C1
   *normal_command@menu C2 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l2
     {normal_text:* }
     *menu_entry_node C3

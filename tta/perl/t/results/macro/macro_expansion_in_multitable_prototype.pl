@@ -20,7 +20,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
     *normal_command@end C1 l7
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
   |max_columns:{5}
    *arguments_line C1
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *bracketed_arg C1 l9
       {normal_text:h ab i}
       >SOURCEMARKS
@@ -99,33 +99,33 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
     |row_number:{1}
      *normal_command@item C2 l10
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:l1 }
      *normal_command@tab C2 l10
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:t1 }
      *normal_command@tab C2 l10
      |cell_number:{3}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:t2 }
      *normal_command@tab C2 l10
      |cell_number:{4}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:t3 }
      *normal_command@tab C2 l10
      |cell_number:{5}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:t4\\n}
    *normal_command@end C1 l11
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

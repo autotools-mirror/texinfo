@@ -18,19 +18,19 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
    |global_command_number:{1}
    |text_arg:{sr}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:sr}
      {ignorable_space_after:\\n}
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:test having an alias and not an ISO 4 letter script tag}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 no_detailmenu_lang_at_begin_end.texi:l5
    |global_command_number:{1}
    |text_arg:{latin}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:latin}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 no_detailmenu_lang_at_begin_end.texi:l8 {top}
@@ -47,14 +47,14 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 no_detailmenu_lang_at_begin_end.texi:l10
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 no_detailmenu_lang_at_begin_end.texi:l11
     {normal_text:* }
     *menu_entry_node C1
@@ -71,7 +71,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
    *normal_command@detailmenu C4
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *menu_comment C1
      *preformatted C6
       {normal_text: --- Szczegółowa lista węzłów ---}
@@ -93,13 +93,13 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
     *normal_command@end C1
     |text_arg:{detailmenu}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:detailmenu}
       {ignorable_space_after:\\n}
    *normal_command@end C1 no_detailmenu_lang_at_begin_end.texi:l12
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -108,7 +108,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 no_detailmenu_lang_at_begin_end.texi:l15 {Chapter}
@@ -117,14 +117,14 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 no_detailmenu_lang_at_begin_end.texi:l17
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 no_detailmenu_lang_at_begin_end.texi:l18
     {normal_text:* }
     *menu_entry_node C1
@@ -138,7 +138,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
    *normal_command@end C1 no_detailmenu_lang_at_begin_end.texi:l19
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -147,7 +147,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
  |target_identifier:{sec}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec}
     {ignorable_space_after:\\n}
  *normal_command@section C4 no_detailmenu_lang_at_begin_end.texi:l22 {Sec}
@@ -156,7 +156,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Sec}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -164,7 +164,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_end_set_lang'} =
   |global_command_number:{2}
   |text_arg:{fr}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fr}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

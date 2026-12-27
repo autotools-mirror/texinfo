@@ -20,7 +20,7 @@ $result_tree_text{'protection_of_end_of_line_by_command'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'protection_of_end_of_line_by_command'} = '*document_root C1
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@lm C1
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:@\\n}
   *paragraph C2
    *normal_command@\\n

@@ -14,14 +14,14 @@ $result_tree_text{'def_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defun C3 l2
     *def_line C1 l2
     |def_command:{defun}
     |index_entry:I{fn,1}
     |original_def_cmdname:{defun}
      *line_arg C7
-      (a){spaces_before_argument: }
+      (a){ignorable_leading_space: }
       *def_category C1
       |added_for_definition:{1}
        *def_line_arg C1
@@ -41,13 +41,13 @@ $result_tree_text{'def_in_example'} = '*document_root C1
     *normal_command@end C1 l4
     |text_arg:{defun}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:defun}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

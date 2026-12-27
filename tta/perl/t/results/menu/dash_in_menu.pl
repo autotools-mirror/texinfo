@@ -16,7 +16,7 @@ $result_tree_text{'dash_in_menu'} = '*document_root C1
   *normal_command@menu C4 l2
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C6 l3
     {normal_text:* }
     *menu_entry_name C1
@@ -41,7 +41,7 @@ $result_tree_text{'dash_in_menu'} = '*document_root C1
    *normal_command@end C1 l6
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
 ';

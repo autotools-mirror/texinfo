@@ -16,50 +16,50 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
   *normal_command@itemize C3 l2
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:---}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l3
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item ---\\n}
    *normal_command@end C1 l4
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l6
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a\'\'b\'c}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l7
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item a\'\'b\'c\\n}
    *normal_command@end C1 l8
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l10
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@code C1 l10
       *brace_container C1
        {normal_text:a\'\'b\'c}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l11
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item code }
      *normal_command@code C1 l11
@@ -69,73 +69,73 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l12
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l14
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a``b`c}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l15
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item a``b`c\\n}
    *normal_command@end C1 l16
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l18
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a\'"}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l19
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item a\'"\\n}
    *normal_command@end C1 l20
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l22
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:b\\<&}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l23
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item b\\<&\\n}
    *normal_command@end C1 l24
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l26
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@today l26
      {ignorable_space_after:\\n}
    *normal_command@item C2 l27
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item today }
      *normal_command@today C1 l27
@@ -144,14 +144,14 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l28
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l30
    *arguments_line C1
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@aa C1 l30
       *brace_container
      {normal_text: }
@@ -162,7 +162,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@item C2 l31
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C5
      {normal_text:item aa }
      *normal_command@aa C1 l31
@@ -176,20 +176,20 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l32
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l34
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@tie C1 l34
       *brace_container
      {ignorable_space_after:\\n}
    *normal_command@item C2 l35
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item tie }
      *normal_command@tie C1 l35
@@ -198,21 +198,21 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l36
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l38
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@tie C1 l38
       *brace_container
      {normal_text: a}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l39
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item tie }
      *normal_command@tie C1 l39
@@ -221,39 +221,39 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l40
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l42
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@atchar l42
      {ignorable_space_after:\\n}
    *normal_command@item C2 l43
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C1
      {normal_text:item atchar\\n}
    *normal_command@end C1 l44
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l46
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@atchar C1 l46
       *brace_container
      {normal_text: a}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l47
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item atchar }
      *normal_command@atchar C1 l47
@@ -262,19 +262,19 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l48
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l50
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@*
      {ignorable_space_after:\\n}
    *normal_command@item C2 l51
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item * }
      *normal_command@*
@@ -282,19 +282,19 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l52
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l54
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@{
      {ignorable_space_after:\\n}
    *normal_command@item C2 l55
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@{
@@ -302,19 +302,19 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l56
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l58
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@&
      {ignorable_space_after:\\n}
    *normal_command@item C2 l59
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@&
@@ -322,19 +322,19 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l60
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l62
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ampchar l62
      {ignorable_space_after:\\n}
    *normal_command@item C2 l63
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@ampchar C1 l63
@@ -343,20 +343,20 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l64
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l66
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@&
      {normal_text: a}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l67
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@&
@@ -364,21 +364,21 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l68
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l70
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ampchar C1 l70
       *brace_container
      {normal_text: a}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l71
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@ampchar C1 l71
@@ -387,20 +387,20 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l72
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l74
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@registeredsymbol C1 l74
       *brace_container
      {ignorable_space_after:\\n}
    *normal_command@item C2 l75
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item registeredsymbol }
      *normal_command@registeredsymbol C1 l75
@@ -409,21 +409,21 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l76
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l78
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@registeredsymbol C1 l78
       *brace_container
      {normal_text: a}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l79
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item registeredsymbol }
      *normal_command@registeredsymbol C1 l79
@@ -432,20 +432,20 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l80
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l82
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@enddots C1 l82
       *brace_container
      {ignorable_space_after:\\n}
    *normal_command@item C2 l83
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item dots }
      *normal_command@enddots C1 l83
@@ -454,21 +454,21 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l84
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l86
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@enddots C1 l86
       *brace_container
      {normal_text: a}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l87
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item dots }
      *normal_command@enddots C1 l87
@@ -477,14 +477,14 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l88
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l90
    *arguments_line C1
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@^ C1 l90
       *following_arg C1
        {normal_text:e}
@@ -497,7 +497,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@item C2 l91
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C5
      {normal_text:item e }
      *normal_command@^ C1 l91
@@ -513,14 +513,14 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l92
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l94
    *arguments_line C1
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@^ C1 l94
       *following_arg C1
        {normal_text:E}
@@ -533,7 +533,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@item C2 l95
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C5
      {normal_text:item E }
      *normal_command@^ C1 l95
@@ -549,14 +549,14 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l96
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l98
    *arguments_line C1
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@~ C1 l98
       *brace_container C1
        *normal_command@dotless C1 l98
@@ -581,7 +581,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@item C2 l99
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C7
      {normal_text:item dotless }
      *normal_command@~ C1 l99
@@ -609,14 +609,14 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l100
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l102
    *arguments_line C1
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@udotaccent C1 l102
       *brace_container C1
        {normal_text:r}
@@ -641,7 +641,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@item C2 l103
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C7
      {normal_text:item complex a }
      *normal_command@udotaccent C1 l103
@@ -669,14 +669,14 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l104
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l106
    *arguments_line C1
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@= C1 l106
       *brace_container C1
        *normal_command@, C1 l106
@@ -698,7 +698,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@item C2 l107
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C5
      {normal_text:item complex n }
      *normal_command@= C1 l107
@@ -723,19 +723,19 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l108
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l110
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis l110
      {ignorable_space_after:\\n}
    *normal_command@item C2 l111
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item asis }
      *normal_command@asis C1 l111
@@ -744,20 +744,20 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l112
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l114
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@click C1 l114
       *brace_container
      {ignorable_space_after:\\n}
    *normal_command@item C2 l115
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item click }
      *normal_command@click C1 l115
@@ -766,21 +766,21 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l116
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l118
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@click C1 l118
       *brace_container
      {normal_text: a}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l119
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item click }
      *normal_command@click C1 l119
@@ -789,20 +789,20 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l120
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l122
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@error C1 l122
       *brace_container
      {ignorable_space_after:\\n}
    *normal_command@item C2 l123
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item error }
      *normal_command@error C1 l123
@@ -811,21 +811,21 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l124
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l126
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@error C1 l126
       *brace_container
      {normal_text: a}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l127
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item error }
      *normal_command@error C1 l127
@@ -834,7 +834,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l128
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -842,19 +842,19 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
   |global_command_number:{1}
   |text_arg:{fr}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fr}
     {ignorable_space_after:\\n}
   *normal_command@itemize C3 l131
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@error C1 l131
       *brace_container
      {ignorable_space_after:\\n}
    *normal_command@item C2 l132
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item fr error }
      *normal_command@error C1 l132
@@ -863,21 +863,21 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l133
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l135
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@error C1 l135
       *brace_container
      {normal_text: a}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l136
    |item_number:{1}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *paragraph C3
      {normal_text:item fr error }
      *normal_command@error C1 l136
@@ -886,7 +886,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
    *normal_command@end C1 l137
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'w_in_multitable'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:aaaaaaaaa}
      {normal_text: }
@@ -27,7 +27,7 @@ $result_tree_text{'w_in_multitable'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C2
        *normal_command@w C1 l2
         *brace_container C2
@@ -36,13 +36,13 @@ $result_tree_text{'w_in_multitable'} = '*document_root C1
        {normal_text:\\n}
      *normal_command@tab C2 l4
      |cell_number:{2}
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *paragraph C1
        {normal_text:gg\\n}
    *normal_command@end C1 l5
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

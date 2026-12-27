@@ -13,18 +13,18 @@ $result_tree_text{'pagetype'} = '*document_root C6
   *preamble C4
    *normal_command@afourpaper C1 l1
     *line_following_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@afourwide C1 l3
     *line_following_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l6 {section top}
@@ -32,7 +32,7 @@ $result_tree_text{'pagetype'} = '*document_root C6
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'pagetype'} = '*document_root C6
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C11 l9 {Chapter}
@@ -50,13 +50,13 @@ $result_tree_text{'pagetype'} = '*document_root C6
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@smallbook C1 l11
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   {spaces_before_paragraph: }
   *paragraph C1
@@ -66,7 +66,7 @@ $result_tree_text{'pagetype'} = '*document_root C6
    {normal_text:In smallbook\\n}
    *normal_command@afourpaper C1 l16
     *line_following_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:After afourpaper\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'pagetype'} = '*document_root C6
  |target_identifier:{afourpaper-reset}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:afourpaper reset}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

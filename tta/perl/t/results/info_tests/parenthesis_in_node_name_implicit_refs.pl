@@ -16,7 +16,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2
@@ -24,7 +24,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in top.\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  |target_identifier:{One_003a}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:One:}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l7 {One:}
@@ -43,7 +43,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:One:}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  |target_identifier:{_0028Two_0029}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@asis C1
      *brace_container C1
       {normal_text:(}
@@ -68,7 +68,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(Two)}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

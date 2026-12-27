@@ -146,7 +146,7 @@ sub _protect_hashchar_at_line_beginning($$$) {
                   # for example @quotation # line 100 "toto"
                   # but it is not clear if it is correct
                    or $parent->{'contents'}->[0]->{'type'}
-                             eq 'spaces_before_argument'))
+                             eq 'ignorable_leading_space'))
           or (exists($parent->{'contents'}->[$i-1]->{'text'})
               and $parent->{'contents'}->[$i-1]->{'text'} =~ /\n$/)) {
         # do not actually protect in raw block command, but warn

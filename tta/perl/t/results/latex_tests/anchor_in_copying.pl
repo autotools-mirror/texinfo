@@ -14,7 +14,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C5
    *normal_command@copying C3 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C3
      {normal_text:Cop. }
      *normal_command@anchor C1 l2
@@ -26,7 +26,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C5
     *normal_command@end C1 l3
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l6 {top}
@@ -43,7 +43,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C5
  |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l9 {Chap}
@@ -61,7 +61,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

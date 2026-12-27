@@ -14,7 +14,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C9
     {normal_text:A }
     *normal_command@inlineraw C2 l2
@@ -22,7 +22,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
      *brace_arg C1
       {normal_text:plaintext}
      *brace_arg C6
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:plaintext \\n}
       {empty_line:\\n}
       {normal_text:`` }
@@ -35,7 +35,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
      *brace_arg C1
       {normal_text:plaintext}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:`` }
     {normal_text:.\\n}
     {empty_line:\\n}
@@ -45,8 +45,8 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
      *brace_arg C1
       {normal_text:html}
      *brace_arg C5
-      {spaces_before_argument: \\n}
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space: \\n}
+      {ignorable_leading_space:\\n}
       {normal_text:in <i>}
       *normal_command@acronym C1 l10
        *brace_arg C1
@@ -56,7 +56,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
    *normal_command@end C1 l11
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

@@ -16,7 +16,7 @@ $result_tree_text{'pxref_test'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'pxref_test'} = '*document_root C2
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text:) and continue (}
    *normal_command@pxref C4 l3
@@ -37,11 +37,11 @@ $result_tree_text{'pxref_test'} = '*document_root C2
     |node_content:A{0|0}
      {normal_text:in pxref}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:name}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text:) and end.\\n}
    *normal_command@pxref C4 l4
@@ -51,7 +51,7 @@ $result_tree_text{'pxref_test'} = '*document_root C2
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text:. }
    *normal_command@pxref C4 l4
@@ -59,11 +59,11 @@ $result_tree_text{'pxref_test'} = '*document_root C2
     |node_content:A{0|0}
      {normal_text:n}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:name}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text:.\\n}
 ';

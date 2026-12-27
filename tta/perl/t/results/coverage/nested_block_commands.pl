@@ -14,67 +14,67 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
   *normal_command@group C4 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In group\\n}
    *normal_command@quotation C3 l3
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l5
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@quotation C3 l9
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l11
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l14
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In group\\n}
    *normal_command@quotation C3 l16
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l18
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *paragraph C1
@@ -82,40 +82,40 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
    *normal_command@end C1 l20
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l22
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:In group sp b\\n}
    *normal_command@quotation C3 l25
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l27
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l28
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C6 l30
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:In group sp b a\\n}
@@ -123,80 +123,80 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
    *normal_command@quotation C3 l34
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l36
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l37
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l39
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In group sp a\\n}
    {empty_line:\\n}
    *normal_command@quotation C3 l42
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l44
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l45
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l47
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@quotation C4 l48
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:in quotation sp b\\n}
     *normal_command@end C1 l51
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l52
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l54
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@quotation C5 l55
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:in quotation sp b a\\n}
@@ -204,54 +204,54 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
     *normal_command@end C1 l59
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l60
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l62
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@quotation C4 l63
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation sp a\\n}
     {empty_line:\\n}
     *normal_command@end C1 l66
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l67
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l69
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@quotation C3 l70
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l72
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -260,24 +260,24 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
    *normal_command@end C1 l75
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l77
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@quotation C3 l78
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l80
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *paragraph C1
@@ -286,24 +286,24 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
    *normal_command@end C1 l83
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@group C6 l85
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@quotation C3 l86
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l88
     |text_arg:{quotation}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -313,7 +313,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
    *normal_command@end C1 l92
    |text_arg:{group}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:group}
      {ignorable_space_after:\\n}
 ';

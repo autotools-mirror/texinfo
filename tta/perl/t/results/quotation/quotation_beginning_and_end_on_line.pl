@@ -14,13 +14,13 @@ $result_tree_text{'quotation_beginning_and_end_on_line'} = '*document_root C1
   *normal_command@quotation C2 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:in quotation}
      {ignorable_space_after: }
    *normal_command@end C1 l1
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
 ';

@@ -18,34 +18,34 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
   |target_identifier:{B}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:A}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:B}
      {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:My float.\\n}
    *normal_command@caption C1 l3
     *brace_command_context C2
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      *normal_command@tex C3 l4
       *arguments_line C1
        *line_arg C1
-        {spaces_before_argument:\\n}
+        {ignorable_leading_space:\\n}
       *rawpreformatted C1
        {normal_text:aa\\n}
       *normal_command@end C1 l6
       |text_arg:{tex}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:tex}
         {ignorable_space_after:\\n}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
   |float_type:{A}
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:A}
     {ignorable_space_after:\\n}
 ';

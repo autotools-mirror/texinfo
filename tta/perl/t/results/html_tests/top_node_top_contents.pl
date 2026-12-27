@@ -14,14 +14,14 @@ $result_tree_text{'top_node_top_contents'} = '*document_root C3
    *normal_command@contents C1 l1
    |global_command_number:{1}
     *line_following_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C1 l4 {Texinfo modules documentation}
@@ -29,7 +29,7 @@ $result_tree_text{'top_node_top_contents'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Texinfo modules documentation}
     {ignorable_space_after:\\n}
 ';

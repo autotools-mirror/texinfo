@@ -17,7 +17,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:fset}
@@ -39,7 +39,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    *inter_def_item C2
     *normal_command@c C1
      *line_following_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {raw:comment before first deffnx}
       {ignorable_space_after:\\n}
     {empty_line:\\n}
@@ -48,14 +48,14 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Command}
      {spaces: }
      *def_name C1
       *bracketed_arg C2 l4
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:log trap1}
      {spaces: }
      *def_arg C1
@@ -65,7 +65,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
     *index_entry_command@cindex C1 l5
     |index_entry:I{cp,1}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:between deffnx}
       {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l6
@@ -73,7 +73,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffnx}
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:cmde2}
@@ -96,7 +96,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
     *index_entry_command@cindex C1 l7
     |index_entry:I{cp,2}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:cindex in deff item}
       {ignorable_space_after:\\n}
     {empty_line:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    *normal_command@end C1 l10
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
 ';

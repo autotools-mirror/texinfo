@@ -17,7 +17,7 @@ $result_tree_text{'documentlanguage_selection_region_unicode'} = '*document_root
    |global_command_number:{1}
    |text_arg:{fr_M让}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:fr_M让}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'documentlanguage_selection_region_unicode'} = '*document_root
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l5 {top}
@@ -34,7 +34,7 @@ $result_tree_text{'documentlanguage_selection_region_unicode'} = '*document_root
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'documentlanguage_selection_region_unicode'} = '*document_root
    |index_entry:I{vr,1}
    |original_def_cmdname:{defivar}
     *line_arg C9
-     (a){spaces_before_argument: }
+     (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -66,7 +66,7 @@ $result_tree_text{'documentlanguage_selection_region_unicode'} = '*document_root
    *normal_command@end C1 l8
    |text_arg:{defivar}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defivar}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

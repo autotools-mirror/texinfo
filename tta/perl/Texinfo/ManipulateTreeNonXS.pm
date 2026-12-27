@@ -178,7 +178,7 @@ sub _move_selected_element_index_entries_after_items($) {
         my $insertion_idx = 0;
         if (exists($item_container->{'contents'})
             and $item_container->{'contents'}->[0]->{'type'}
-                                eq 'spaces_before_argument') {
+                                eq 'ignorable_leading_space') {
           # insert after leading spaces, and add an end of line if there
           # is none
           $insertion_idx = 1;

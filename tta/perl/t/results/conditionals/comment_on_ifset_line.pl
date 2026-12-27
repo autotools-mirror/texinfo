@@ -13,7 +13,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
   *preamble C2
    *normal_command@set C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:x}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -22,11 +22,11 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
     >*normal_command@ifset C1 l3
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:x}
        >*normal_command@c C1
         >*line_following_arg C1
-         >{spaces_before_argument:\\n}
+         >{ignorable_leading_space:\\n}
   *paragraph C6
    {normal_text:Y1\\n}
    >SOURCEMARKS
@@ -34,18 +34,18 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
     >*normal_command@end C1 l5
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
    >expanded_conditional_command<start;2><p:3>
     >*normal_command@ifset C1 l6
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:x}
        >*normal_command@c C1
         >*line_following_arg C3
-         >{spaces_before_argument: }
+         >{ignorable_leading_space: }
          >{raw:comm}
          >{ignorable_space_after:\\n}
    {normal_text:Y2\\n}
@@ -54,14 +54,14 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
     >*normal_command@end C1 l8
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
    >expanded_conditional_command<start;3><p:3>
     >*normal_command@ifset C1 l9
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:x}
        >*normal_command@c C1
         >*line_following_arg C2
@@ -73,38 +73,38 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
     >*normal_command@end C1 l11
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
    >expanded_conditional_command<start;4><p:3>
     >*normal_command@ifset C1 l12
      >*arguments_line C1
       >*line_arg C4
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:x}
        >{ignorable_space_after: }
        >*normal_command@c C1
         >*line_following_arg C1
-         >{spaces_before_argument:\\n}
+         >{ignorable_leading_space:\\n}
    {normal_text:Y4\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;4><p:3>
     >*normal_command@end C1 l14
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
    >expanded_conditional_command<start;5><p:3>
     >*normal_command@ifset C1 l15
      >*arguments_line C1
       >*line_arg C4
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:x}
        >{ignorable_space_after: }
        >*normal_command@c C1
         >*line_following_arg C3
-         >{spaces_before_argument: }
+         >{ignorable_leading_space: }
          >{raw:comm}
          >{ignorable_space_after:\\n}
    {normal_text:Y5\\n}
@@ -113,14 +113,14 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
     >*normal_command@end C1 l17
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
    >expanded_conditional_command<start;6><p:3>
     >*normal_command@ifset C1 l18
      >*arguments_line C1
       >*line_arg C4
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:x}
        >{ignorable_space_after: }
        >*normal_command@c C1
@@ -133,7 +133,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
     >*normal_command@end C1 l20
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
 ';

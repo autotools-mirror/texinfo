@@ -16,7 +16,7 @@ $result_tree_text{'punctuation_and_upper_case_commands_utf8'} = '*document_root 
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:utf-8}
      {ignorable_space_after:\\n}
   *paragraph C18

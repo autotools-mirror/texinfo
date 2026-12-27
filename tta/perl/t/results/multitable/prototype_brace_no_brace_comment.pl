@@ -15,19 +15,19 @@ $result_tree_text{'prototype_brace_no_brace_comment'} = '*document_root C1
   |max_columns:{1}
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:aa}
      {normal_text: bb}
      *normal_command@comment C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:cc}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
 ';

@@ -16,7 +16,7 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l5 {Chapter}
@@ -42,7 +42,7 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
  |target_identifier:{appendix}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:appendix}
     {ignorable_space_after:\\n}
  *normal_command@appendix C3 l10 {Appendix}
@@ -68,7 +68,7 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Appendix}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

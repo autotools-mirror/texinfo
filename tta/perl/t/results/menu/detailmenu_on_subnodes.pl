@@ -16,7 +16,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -24,14 +24,14 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C8 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -59,7 +59,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
    |global_command_number:{1}
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *menu_entry C4 l9
      {normal_text:* }
      *menu_entry_node C1
@@ -73,7 +73,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     *normal_command@end C1 l10
     |text_arg:{detailmenu}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:detailmenu}
       {ignorable_space_after:\\n}
    *menu_comment C1
@@ -83,7 +83,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
    |global_command_number:{2}
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *menu_comment C1
      *preformatted C2
       {normal_text:Chap 2\\n}
@@ -111,13 +111,13 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
     *normal_command@end C1 l17
     |text_arg:{detailmenu}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:detailmenu}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l18
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -126,7 +126,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l21 {chapter}
@@ -135,14 +135,14 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l23
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l24
     {normal_text:* }
     *menu_entry_node C1
@@ -156,7 +156,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
    *normal_command@end C1 l25
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -165,7 +165,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l28 {section}
@@ -174,7 +174,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -183,7 +183,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |target_identifier:{chapter-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 2}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l31 {chapter 2}
@@ -192,14 +192,14 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l33
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l34
     {normal_text:* }
     *menu_entry_node C1
@@ -223,7 +223,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
    *normal_command@end C1 l36
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -232,7 +232,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |target_identifier:{section-chap-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section chap 2}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l39 {section chap 2}
@@ -241,7 +241,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section chap 2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -250,7 +250,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |target_identifier:{unnumberedsec}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:unnumberedsec}
     {ignorable_space_after:\\n}
  *normal_command@unnumberedsec C1 l42 {unnumberedsec}
@@ -258,7 +258,7 @@ $result_tree_text{'detailmenu_on_subnodes'} = '*document_root C13
  |section_number:{6}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:unnumberedsec}
     {ignorable_space_after:\\n}
 ';

@@ -20,7 +20,7 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,22 +31,22 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
     >linemacro_expansion<start;1>
      >*linemacro_call@mymacro C3
       >*linemacro_arg C2
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{raw:text{in paren}}
       >*linemacro_arg C2
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{raw:rest{in paren}}
       >*linemacro_arg C4
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:}
        >{ignorable_delimiter:}}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defline C1 l6:@mymacro
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C2
        {normal_text:text}
@@ -64,7 +64,7 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
    *normal_command@end C1 l7
    |text_arg:{defblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}
 ';

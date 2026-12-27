@@ -19,7 +19,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C3 index_table.texi:l4 {Test for indices}
@@ -27,13 +27,13 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Test for indices}
     {ignorable_space_after:\\n}
   *normal_command@menu C5 index_table.texi:l5
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 index_table.texi:l6
     {normal_text:* }
     *menu_entry_node C1
@@ -67,7 +67,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
    *normal_command@end C1 index_table.texi:l9
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
  |target_identifier:{node-with-ftable-and-vtable}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node with ftable and vtable}
     {ignorable_space_after:\\n}
  *normal_command@chapter C13 index_table.texi:l12 {first node chapter, with ftable and vtable}
@@ -85,7 +85,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first node chapter, with ftable and vtable}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   |element_node:{node-with-ftable-and-vtable}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:index entry in node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -103,7 +103,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
    |element_node:{node-with-ftable-and-vtable}
    |index_entry:I{cp,2}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:an second index entry in node}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -112,7 +112,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   *normal_command@vtable C3 index_table.texi:l21
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@bullet index_table.texi:l21
      {ignorable_space_after:\\n}
    *table_entry C2
@@ -121,14 +121,14 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
      |element_node:{node-with-ftable-and-vtable}
      |index_entry:I{vr,1}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:var1}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 index_table.texi:l23
      |element_node:{node-with-ftable-and-vtable}
      |index_entry:I{vr,2}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:var2}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -137,7 +137,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
    *normal_command@end C1 index_table.texi:l25
    |text_arg:{vtable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -146,7 +146,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   *normal_command@ftable C4 index_table.texi:l28
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@bullet index_table.texi:l28
      {ignorable_space_after:\\n}
    *table_entry C2
@@ -155,14 +155,14 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
      |element_node:{node-with-ftable-and-vtable}
      |index_entry:I{fn,1}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:fun1}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 index_table.texi:l30
      |element_node:{node-with-ftable-and-vtable}
      |index_entry:I{fn,2}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:fun2}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -174,7 +174,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
      |element_node:{node-with-ftable-and-vtable}
      |index_entry:I{fn,3}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:more fun}
        {ignorable_space_after:\\n}
     *table_definition C1
@@ -183,7 +183,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
    *normal_command@end C1 index_table.texi:l34
    |text_arg:{ftable}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ftable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -193,7 +193,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
  |target_identifier:{node-with-printindex}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node with printindex}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 index_table.texi:l37 {node with printindex}
@@ -202,7 +202,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node with printindex}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -210,21 +210,21 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   |global_command_number:{1}
   |misc_args:A{fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}
   *normal_command@printindex C1 index_table.texi:l40
   |global_command_number:{2}
   |misc_args:A{vr}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:vr}
     {ignorable_space_after:\\n}
   *normal_command@printindex C1 index_table.texi:l41
   |global_command_number:{3}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -234,7 +234,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
  |target_identifier:{indices-refs}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:indices refs}
     {ignorable_space_after:\\n}
  *normal_command@chapter C135 index_table.texi:l44 {Indices refs}
@@ -243,13 +243,13 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Indices refs}
     {ignorable_space_after:\\n}
   *normal_command@menu C3 index_table.texi:l45
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 index_table.texi:l46
     {normal_text:* }
     *menu_entry_node C1
@@ -263,913 +263,913 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
    *normal_command@end C1 index_table.texi:l47
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l48
   |element_node:{indices-refs}
   |index_entry:I{cp,3}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l49
   |element_node:{indices-refs}
   |index_entry:I{cp,4}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:aoncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l50
   |element_node:{indices-refs}
   |index_entry:I{cp,5}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:zoncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l51
   |element_node:{indices-refs}
   |index_entry:I{cp,6}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:eoncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l52
   |element_node:{indices-refs}
   |index_entry:I{cp,7}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:roncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l53
   |element_node:{indices-refs}
   |index_entry:I{cp,8}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:toncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l54
   |element_node:{indices-refs}
   |index_entry:I{cp,9}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:yoncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l55
   |element_node:{indices-refs}
   |index_entry:I{cp,10}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:uoncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l56
   |element_node:{indices-refs}
   |index_entry:I{cp,11}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ioncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l57
   |element_node:{indices-refs}
   |index_entry:I{cp,12}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ooncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l58
   |element_node:{indices-refs}
   |index_entry:I{cp,13}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:poncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l59
   |element_node:{indices-refs}
   |index_entry:I{cp,14}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:qoncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l60
   |element_node:{indices-refs}
   |index_entry:I{cp,15}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concep}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l61
   |element_node:{indices-refs}
   |index_entry:I{cp,16}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:rsconcept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l62
   |element_node:{indices-refs}
   |index_entry:I{cp,17}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:soncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l63
   |element_node:{indices-refs}
   |index_entry:I{cp,18}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:doncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l64
   |element_node:{indices-refs}
   |index_entry:I{cp,19}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:foncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l65
   |element_node:{indices-refs}
   |index_entry:I{cp,20}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:goncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l66
   |element_node:{indices-refs}
   |index_entry:I{cp,21}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:honcept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l67
   |element_node:{indices-refs}
   |index_entry:I{cp,22}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:joncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l68
   |element_node:{indices-refs}
   |index_entry:I{cp,23}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:koncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l69
   |element_node:{indices-refs}
   |index_entry:I{cp,24}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:loncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l70
   |element_node:{indices-refs}
   |index_entry:I{cp,25}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:moncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l71
   |element_node:{indices-refs}
   |index_entry:I{cp,26}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:roncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l72
   |element_node:{indices-refs}
   |index_entry:I{cp,27}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:woncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l73
   |element_node:{indices-refs}
   |index_entry:I{cp,28}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:xoncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l74
   |element_node:{indices-refs}
   |index_entry:I{cp,29}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:voncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l75
   |element_node:{indices-refs}
   |index_entry:I{cp,30}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:boncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l76
   |element_node:{indices-refs}
   |index_entry:I{cp,31}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:noncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l77
   |element_node:{indices-refs}
   |index_entry:I{cp,32}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:,oncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l78
   |element_node:{indices-refs}
   |index_entry:I{cp,33}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:?oncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l79
   |element_node:{indices-refs}
   |index_entry:I{cp,34}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:;oncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l80
   |element_node:{indices-refs}
   |index_entry:I{cp,35}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:/oncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l81
   |element_node:{indices-refs}
   |index_entry:I{cp,36}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:!oncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l82
   |element_node:{indices-refs}
   |index_entry:I{cp,37}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cancept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l83
   |element_node:{indices-refs}
   |index_entry:I{cp,38}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:czncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l84
   |element_node:{indices-refs}
   |index_entry:I{cp,39}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cencept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l85
   |element_node:{indices-refs}
   |index_entry:I{cp,40}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ctncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l86
   |element_node:{indices-refs}
   |index_entry:I{cp,41}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cyncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l87
   |element_node:{indices-refs}
   |index_entry:I{cp,42}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cuncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l88
   |element_node:{indices-refs}
   |index_entry:I{cp,43}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cincept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l89
   |element_node:{indices-refs}
   |index_entry:I{cp,44}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l90
   |element_node:{indices-refs}
   |index_entry:I{cp,45}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cpncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l91
   |element_node:{indices-refs}
   |index_entry:I{cp,46}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cqncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l92
   |element_node:{indices-refs}
   |index_entry:I{cp,47}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:csncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l93
   |element_node:{indices-refs}
   |index_entry:I{cp,48}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cdncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l94
   |element_node:{indices-refs}
   |index_entry:I{cp,49}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cfncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l95
   |element_node:{indices-refs}
   |index_entry:I{cp,50}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cgncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l96
   |element_node:{indices-refs}
   |index_entry:I{cp,51}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l97
   |element_node:{indices-refs}
   |index_entry:I{cp,52}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cjncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l98
   |element_node:{indices-refs}
   |index_entry:I{cp,53}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ckncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l99
   |element_node:{indices-refs}
   |index_entry:I{cp,54}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:clncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l100
   |element_node:{indices-refs}
   |index_entry:I{cp,55}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cmncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l101
   |element_node:{indices-refs}
   |index_entry:I{cp,56}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:csdcept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l102
   |element_node:{indices-refs}
   |index_entry:I{cp,57}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cxncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l103
   |element_node:{indices-refs}
   |index_entry:I{cp,58}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cvncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l104
   |element_node:{indices-refs}
   |index_entry:I{cp,59}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cbncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l105
   |element_node:{indices-refs}
   |index_entry:I{cp,60}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cnncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l106
   |element_node:{indices-refs}
   |index_entry:I{cp,61}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:c,ncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l107
   |element_node:{indices-refs}
   |index_entry:I{cp,62}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:crncept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l108
   |element_node:{indices-refs}
   |index_entry:I{cp,63}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l109
   |element_node:{indices-refs}
   |index_entry:I{cp,64}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l110
   |element_node:{indices-refs}
   |index_entry:I{cp,65}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l111
   |element_node:{indices-refs}
   |index_entry:I{cp,66}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l112
   |element_node:{indices-refs}
   |index_entry:I{cp,67}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l113
   |element_node:{indices-refs}
   |index_entry:I{cp,68}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l114
   |element_node:{indices-refs}
   |index_entry:I{cp,69}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l115
   |element_node:{indices-refs}
   |index_entry:I{cp,70}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l116
   |element_node:{indices-refs}
   |index_entry:I{cp,71}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l117
   |element_node:{indices-refs}
   |index_entry:I{cp,72}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l118
   |element_node:{indices-refs}
   |index_entry:I{cp,73}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l119
   |element_node:{indices-refs}
   |index_entry:I{cp,74}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l120
   |element_node:{indices-refs}
   |index_entry:I{cp,75}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l121
   |element_node:{indices-refs}
   |index_entry:I{cp,76}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l122
   |element_node:{indices-refs}
   |index_entry:I{cp,77}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l123
   |element_node:{indices-refs}
   |index_entry:I{cp,78}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l124
   |element_node:{indices-refs}
   |index_entry:I{cp,79}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l125
   |element_node:{indices-refs}
   |index_entry:I{cp,80}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l126
   |element_node:{indices-refs}
   |index_entry:I{cp,81}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l127
   |element_node:{indices-refs}
   |index_entry:I{cp,82}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l128
   |element_node:{indices-refs}
   |index_entry:I{cp,83}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l129
   |element_node:{indices-refs}
   |index_entry:I{cp,84}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l130
   |element_node:{indices-refs}
   |index_entry:I{cp,85}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l131
   |element_node:{indices-refs}
   |index_entry:I{cp,86}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l132
   |element_node:{indices-refs}
   |index_entry:I{cp,87}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l133
   |element_node:{indices-refs}
   |index_entry:I{cp,88}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l134
   |element_node:{indices-refs}
   |index_entry:I{cp,89}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l135
   |element_node:{indices-refs}
   |index_entry:I{cp,90}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l136
   |element_node:{indices-refs}
   |index_entry:I{cp,91}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l137
   |element_node:{indices-refs}
   |index_entry:I{cp,92}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l138
   |element_node:{indices-refs}
   |index_entry:I{cp,93}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l139
   |element_node:{indices-refs}
   |index_entry:I{cp,94}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l140
   |element_node:{indices-refs}
   |index_entry:I{cp,95}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l141
   |element_node:{indices-refs}
   |index_entry:I{cp,96}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l142
   |element_node:{indices-refs}
   |index_entry:I{cp,97}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l143
   |element_node:{indices-refs}
   |index_entry:I{cp,98}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l144
   |element_node:{indices-refs}
   |index_entry:I{cp,99}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l145
   |element_node:{indices-refs}
   |index_entry:I{cp,100}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l146
   |element_node:{indices-refs}
   |index_entry:I{cp,101}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l147
   |element_node:{indices-refs}
   |index_entry:I{cp,102}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l148
   |element_node:{indices-refs}
   |index_entry:I{cp,103}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l149
   |element_node:{indices-refs}
   |index_entry:I{cp,104}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l150
   |element_node:{indices-refs}
   |index_entry:I{cp,105}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l151
   |element_node:{indices-refs}
   |index_entry:I{cp,106}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l152
   |element_node:{indices-refs}
   |index_entry:I{cp,107}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l153
   |element_node:{indices-refs}
   |index_entry:I{cp,108}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l154
   |element_node:{indices-refs}
   |index_entry:I{cp,109}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l155
   |element_node:{indices-refs}
   |index_entry:I{cp,110}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l156
   |element_node:{indices-refs}
   |index_entry:I{cp,111}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l157
   |element_node:{indices-refs}
   |index_entry:I{cp,112}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l158
   |element_node:{indices-refs}
   |index_entry:I{cp,113}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l159
   |element_node:{indices-refs}
   |index_entry:I{cp,114}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l160
   |element_node:{indices-refs}
   |index_entry:I{cp,115}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l161
   |element_node:{indices-refs}
   |index_entry:I{cp,116}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l162
   |element_node:{indices-refs}
   |index_entry:I{cp,117}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l163
   |element_node:{indices-refs}
   |index_entry:I{cp,118}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l164
   |element_node:{indices-refs}
   |index_entry:I{cp,119}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l165
   |element_node:{indices-refs}
   |index_entry:I{cp,120}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l166
   |element_node:{indices-refs}
   |index_entry:I{cp,121}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l167
   |element_node:{indices-refs}
   |index_entry:I{cp,122}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l168
   |element_node:{indices-refs}
   |index_entry:I{cp,123}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l169
   |element_node:{indices-refs}
   |index_entry:I{cp,124}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l170
   |element_node:{indices-refs}
   |index_entry:I{cp,125}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l171
   |element_node:{indices-refs}
   |index_entry:I{cp,126}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l172
   |element_node:{indices-refs}
   |index_entry:I{cp,127}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l173
   |element_node:{indices-refs}
   |index_entry:I{cp,128}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l174
   |element_node:{indices-refs}
   |index_entry:I{cp,129}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_table.texi:l175
   |element_node:{indices-refs}
   |index_entry:I{cp,130}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:@printindex fn}
     {ignorable_space_after:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:@printindex vr}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1177,7 +1177,7 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   |global_command_number:{4}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1186,19 +1186,19 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
  |target_identifier:{node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node}
    *line_arg
    *line_arg
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C5 index_table.texi:l182 {node}
  |section_heading_number:{3.1}
  |section_level:{2}
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1208,10 +1208,10 @@ $result_tree_text{'index_table_chapter_no_node'} = '*document_root C12
   *normal_command@contents C1 index_table.texi:l186
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

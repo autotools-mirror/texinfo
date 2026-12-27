@@ -25,7 +25,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
     *normal_command@end C1 l7
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -38,17 +38,17 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      >*brace_arg C1
       >{raw:first arg}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:second arg}
   *normal_command@verbatim C3 l9:@macroone
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:second arg\\n}
    *normal_command@end C1 l9:@macroone
    |text_arg:{verbatim.}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;1><p:8>
@@ -68,12 +68,12 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
   *normal_command@verbatim C3 l11:@macroone
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:\\n}
    *normal_command@end C1 l11:@macroone
    |text_arg:{verbatim.}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;2><p:8>
@@ -87,12 +87,12 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
   *normal_command@verbatim C3 l13:@macroone
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:\\n}
    *normal_command@end C1 l13:@macroone
    |text_arg:{verbatim my arg.}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim my arg.}
      >SOURCEMARKS
      >macro_expansion<end;3><p:8>
@@ -106,17 +106,17 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      >*brace_arg C1
       >{raw:first arg}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:@macroone{nested second arg}}
   *normal_command@verbatim C3 l15:@macroone
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:@macroone{nested second arg}\\n}
    *normal_command@end C1 l15:@macroone
    |text_arg:{verbatim.}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;4><p:8>
@@ -132,7 +132,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<1><p:6>
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:{} \\ }
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<2>
@@ -141,12 +141,12 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
   *normal_command@verbatim C3 l17:@macroone
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:{} \\ \\n}
    *normal_command@end C1 l17:@macroone
    |text_arg:{verbatim.}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;5><p:8>
@@ -160,7 +160,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      >*brace_arg C1
       >{raw:arg 1\\n\\nnow}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:arg3\\n\\n}
   {empty_line:\\n}
   *paragraph C1
@@ -168,14 +168,14 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
   *normal_command@verbatim C5 l23:@macroone
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:arg3\\n}
    {raw:\\n}
    {raw:\\n}
    *normal_command@end C1 l23:@macroone
    |text_arg:{verbatim.}
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;6><p:8>

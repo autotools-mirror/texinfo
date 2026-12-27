@@ -14,37 +14,37 @@ $result_tree_text{'raw_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C1
     *normal_command@html C3 l2
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
      *rawpreformatted C1
       {normal_text:in html\\n}
      *normal_command@end C1 l4
      |text_arg:{html}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:html}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l7
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C5
     {empty_line:\\n}
     *normal_command@html C3 l9
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
      *rawpreformatted C3
       {empty_line:\\n}
       {normal_text:Some html <code>some code</code>.\\n}
@@ -52,14 +52,14 @@ $result_tree_text{'raw_in_example'} = '*document_root C1
      *normal_command@end C1 l13
      |text_arg:{html}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:html}
        {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@tex C3 l15
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
      *rawpreformatted C7
       {empty_line:\\n}
       {normal_text:$$ \\n}
@@ -71,14 +71,14 @@ $result_tree_text{'raw_in_example'} = '*document_root C1
      *normal_command@end C1 l23
      |text_arg:{tex}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:tex}
        {ignorable_space_after:\\n}
     {empty_line:\\n}
    *normal_command@end C1 l25
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

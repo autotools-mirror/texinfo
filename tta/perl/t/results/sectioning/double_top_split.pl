@@ -16,12 +16,12 @@ $result_tree_text{'double_top_split'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C2
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ToP}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'double_top_split'} = '*document_root C3
  |node_number:{2}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
    *line_arg
    *line_arg C1

@@ -16,20 +16,20 @@ $result_tree_text{'cond_xml'} = '*document_root C5
   *preamble C5
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:test conditions}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@html C3 cond.texi:l5
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *elided_rawpreformatted C1
      {raw:This is html text.\\n}
     *normal_command@end C1 cond.texi:l7
     |text_arg:{html}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -38,12 +38,12 @@ $result_tree_text{'cond_xml'} = '*document_root C5
     >*normal_command@ifhtml C3 cond.texi:l9
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
+       >{ignorable_leading_space:\\n}
      >{raw:This is ifhtml text.\\n}
      >*normal_command@end C1 cond.texi:l11
      >|text_arg:{ifhtml}
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:ifhtml}
        >{ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'cond_xml'} = '*document_root C5
     >*normal_command@ifnothtml C1 cond.texi:l13
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
+       >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:This is ifnothtml text.\\n}
    >SOURCEMARKS
@@ -60,7 +60,7 @@ $result_tree_text{'cond_xml'} = '*document_root C5
     >*normal_command@end C1 cond.texi:l15
     >|text_arg:{ifnothtml}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnothtml}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'cond_xml'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 cond.texi:l18 {conditionals}
@@ -77,7 +77,7 @@ $result_tree_text{'cond_xml'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:conditionals}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'cond_xml'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -96,12 +96,12 @@ $result_tree_text{'cond_xml'} = '*document_root C5
    >*normal_command@ifinfo C3 cond.texi:l23
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
     >{raw:This is ifinfo text.\\n}
     >*normal_command@end C1 cond.texi:l25
     >|text_arg:{ifinfo}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifinfo}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -110,7 +110,7 @@ $result_tree_text{'cond_xml'} = '*document_root C5
    >*normal_command@ifnotinfo C1 cond.texi:l27
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:This is ifnotinfo text.\\n}
    >SOURCEMARKS
@@ -118,7 +118,7 @@ $result_tree_text{'cond_xml'} = '*document_root C5
     >*normal_command@end C1 cond.texi:l29
     >|text_arg:{ifnotinfo}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnotinfo}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -126,13 +126,13 @@ $result_tree_text{'cond_xml'} = '*document_root C5
   *normal_command@tex C3 cond.texi:l32
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *elided_rawpreformatted C1
     {raw:This is tex text.\\n}
    *normal_command@end C1 cond.texi:l34
    |text_arg:{tex}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:tex}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -141,12 +141,12 @@ $result_tree_text{'cond_xml'} = '*document_root C5
    >*normal_command@iftex C3 cond.texi:l36
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
     >{raw:This is iftex text.\\n}
     >*normal_command@end C1 cond.texi:l38
     >|text_arg:{iftex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:iftex}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -155,7 +155,7 @@ $result_tree_text{'cond_xml'} = '*document_root C5
    >*normal_command@ifnottex C1 cond.texi:l40
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:This is ifnottex text.\\n}
    >SOURCEMARKS
@@ -163,13 +163,13 @@ $result_tree_text{'cond_xml'} = '*document_root C5
     >*normal_command@end C1 cond.texi:l42
     >|text_arg:{ifnottex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

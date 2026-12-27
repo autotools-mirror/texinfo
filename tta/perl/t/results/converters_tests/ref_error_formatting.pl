@@ -268,10 +268,10 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l18
@@ -327,10 +327,10 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l21
@@ -451,10 +451,10 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l28
@@ -504,10 +504,10 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *brace_arg C1
      {normal_text:title}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l31
@@ -570,7 +570,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l36
@@ -598,10 +598,10 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     |node_content:A{0|0}
      {normal_text:node}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cross ref name}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l39
@@ -632,7 +632,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     |normalized_target:{node}
      {normal_text:node}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cross ref name}
    {normal_text:\\n}
    *normal_command@code C1 l41

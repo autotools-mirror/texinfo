@@ -14,10 +14,10 @@ $result_tree_text{'long_uref_after_item'} = '*document_root C1
   *normal_command@itemize C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
     *paragraph C2
      *normal_command@uref C1 l3
       *brace_arg C1
@@ -26,7 +26,7 @@ $result_tree_text{'long_uref_after_item'} = '*document_root C1
    *normal_command@end C1 l4
    |text_arg:{itemize}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
 ';

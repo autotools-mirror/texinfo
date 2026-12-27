@@ -18,7 +18,7 @@ $result_tree_text{'ref_tests'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'ref_tests'} = '*document_root C2
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text:, \\n}
    *normal_command@ref C4 l5
@@ -40,7 +40,7 @@ $result_tree_text{'ref_tests'} = '*document_root C2
     *brace_arg
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text: after ref.\\n}
    *normal_command@code C1 l6
@@ -52,7 +52,7 @@ $result_tree_text{'ref_tests'} = '*document_root C2
       *brace_arg
       *brace_arg
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:m}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -63,11 +63,11 @@ $result_tree_text{'ref_tests'} = '*document_root C2
     |node_content:A{0|0}
      {normal_text:in ref followed by comma}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:name}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text:,\\n}
    *normal_command@ref C4 l10
@@ -75,11 +75,11 @@ $result_tree_text{'ref_tests'} = '*document_root C2
     |node_content:A{0|0}
      {normal_text:in ref not followed by comma}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:name}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text: after ref.\\n}
    *normal_command@code C1 l11
@@ -89,11 +89,11 @@ $result_tree_text{'ref_tests'} = '*document_root C2
       |node_content:A{0|0}
        {normal_text:in ref followed by end command}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:name}
       *brace_arg
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:m}
    {normal_text:.\\n}
    *normal_command@ref C4 l12
@@ -101,11 +101,11 @@ $result_tree_text{'ref_tests'} = '*document_root C2
     |node_content:A{0|0}
      {normal_text:in ref ending with a dot.}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:name}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:m}
    {normal_text: after ref.\\n}
   {empty_line:\\n}

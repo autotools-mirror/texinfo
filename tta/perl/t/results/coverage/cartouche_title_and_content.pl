@@ -14,7 +14,7 @@ $result_tree_text{'cartouche_title_and_content'} = '*document_root C1
   *normal_command@cartouche C3 l1
    *arguments_line C1
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Box title on }
      *normal_command@emph C1 l1
       *brace_container C1
@@ -26,7 +26,7 @@ $result_tree_text{'cartouche_title_and_content'} = '*document_root C1
    *normal_command@end C1 l4
    |text_arg:{cartouche}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cartouche}
      {ignorable_space_after:\\n}
 ';

@@ -14,16 +14,16 @@ $result_tree_text{'verbatim_in_multitable_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@multitable C3 l2
    |max_columns:{2}
     *arguments_line C1
      *line_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *normal_command@columnfractions C1 l2
       |misc_args:A{0.5|0.5}
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:0.5 0.5}
         {ignorable_space_after:\\n}
     *multitable_body C2
@@ -32,51 +32,51 @@ $result_tree_text{'verbatim_in_multitable_in_example'} = '*document_root C1
       *normal_command@item C1 l3
       |cell_number:{1}
        *preformatted C2
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:in item\\n}
       *normal_command@tab C1 l4
       |cell_number:{2}
        *preformatted C2
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:in tab\\n}
      *row C2
      |row_number:{2}
       *normal_command@item C2 l5
       |cell_number:{1}
        *preformatted C1
-        {spaces_before_argument:\\n}
+        {ignorable_leading_space:\\n}
        *normal_command@verbatim C3 l6
         *arguments_line C1
          *line_arg C1
-          {spaces_before_argument:\\n}
+          {ignorable_leading_space:\\n}
         {raw:in first column, verbatim\\n}
         *normal_command@end C1 l8
         |text_arg:{verbatim}
          *line_arg C3
-          {spaces_before_argument: }
+          {ignorable_leading_space: }
           {normal_text:verbatim}
           {ignorable_space_after:\\n}
       *normal_command@tab C2 l9
       |cell_number:{2}
        *preformatted C1
-        {spaces_before_argument:\\n}
+        {ignorable_leading_space:\\n}
        *normal_command@verbatiminclude C1 l10
        |input_encoding_name:{utf-8}
        |text_arg:{inc_file.texi}
         *line_arg C3
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:inc_file.texi}
          {ignorable_space_after:\\n}
     *normal_command@end C1 l11
     |text_arg:{multitable}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:multitable}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

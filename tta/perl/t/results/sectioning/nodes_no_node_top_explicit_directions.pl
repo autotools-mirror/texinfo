@@ -22,7 +22,7 @@ NodeForward: [U1]
  |target_identifier:{first}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
    *line_arg
    *line_arg
@@ -38,7 +38,7 @@ NodeForward: [U1]
   *normal_command@menu C3 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -52,7 +52,7 @@ NodeForward: [U1]
    *normal_command@end C1 l6
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -69,7 +69,7 @@ NodeBack: [U0]
  |target_identifier:{second-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:second node}
    *line_arg
    *line_arg C1

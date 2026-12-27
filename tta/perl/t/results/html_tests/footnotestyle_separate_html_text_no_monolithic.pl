@@ -14,7 +14,7 @@ $result_tree_text{'footnotestyle_separate_html_text_no_monolithic'} = '*document
    *normal_command@footnotestyle C1 l1
    |misc_args:A{separate}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:separate}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'footnotestyle_separate_html_text_no_monolithic'} = '*document
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C3 l4 {top}
@@ -31,7 +31,7 @@ $result_tree_text{'footnotestyle_separate_html_text_no_monolithic'} = '*document
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   *paragraph C3
@@ -48,7 +48,7 @@ $result_tree_text{'footnotestyle_separate_html_text_no_monolithic'} = '*document
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l8 {Chap}
@@ -57,7 +57,7 @@ $result_tree_text{'footnotestyle_separate_html_text_no_monolithic'} = '*document
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

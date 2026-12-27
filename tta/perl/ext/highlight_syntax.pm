@@ -263,7 +263,7 @@ sub _convert_element($$) {
   my @contents = @{$element->{'contents'}};
   while (scalar(@contents) > 0
          and exists($contents[0]->{'type'})
-         and ($contents[0]->{'type'} eq 'spaces_before_argument'
+         and ($contents[0]->{'type'} eq 'ignorable_leading_space'
               or $contents[0]->{'type'} eq 'arguments_line')) {
     shift @contents;
   }

@@ -16,7 +16,7 @@ $result_tree_text{'non_break_spaces'} = '*document_root C2
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:utf-8}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'non_break_spaces'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

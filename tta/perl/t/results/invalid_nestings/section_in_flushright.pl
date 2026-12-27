@@ -14,7 +14,7 @@ $result_tree_text{'section_in_flushright'} = '*document_root C2
   *normal_command@flushright C4 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:text flushed right\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'section_in_flushright'} = '*document_root C2
  |target_identifier:{a-section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a section}
     {ignorable_space_after:\\n}
 ';

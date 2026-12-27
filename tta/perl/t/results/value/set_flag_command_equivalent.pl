@@ -14,7 +14,7 @@ $result_tree_text{'set_flag_command_equivalent'} = '*document_root C1
    *normal_command@set C1 l1
    |global_command_number:{1}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:txicodequoteundirected}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'set_flag_command_equivalent'} = '*document_root C1
   *normal_command@clear C1 l5
   |global_command_number:{2}
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:txicodequoteundirected}
     {ignorable_space_after:\\n}
 ';

@@ -16,7 +16,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
   *normal_command@menu C6 l6
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l7
     {normal_text:* }
     *menu_entry_node C1
@@ -78,7 +78,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
    *normal_command@end C1 l11
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |target_identifier:{Dedication}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Dedication}
     {ignorable_space_after:\\n}
  *normal_command@unnumbered C4 l14 {a dedication}
@@ -95,7 +95,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a dedication}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |target_identifier:{preface}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:preface}
     {ignorable_space_after:\\n}
  *normal_command@unnumbered C4 l19 {The Preface}
@@ -115,7 +115,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:The Preface}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -127,7 +127,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |target_identifier:{colophon}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:colophon}
     {ignorable_space_after:\\n}
  *normal_command@unnumbered C4 l24 {A colophon}
@@ -135,7 +135,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:A colophon}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -147,7 +147,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |target_identifier:{acknowledgements}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:acknowledgements}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l29 {A chapter Acnkowledgements}
@@ -156,7 +156,7 @@ $result_tree_text{'special_docbook_unnumbered'} = '*document_root C11
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:A chapter Acnkowledgements}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

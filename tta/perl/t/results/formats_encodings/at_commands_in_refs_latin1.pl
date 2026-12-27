@@ -14,7 +14,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *normal_command@setfilename C1 l1
    |text_arg:{at_commands_in_refs_latin1.info}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:at_commands_in_refs_latin1.info}
      {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l2
@@ -22,7 +22,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    |input_encoding_name:{iso-8859-15}
    |text_arg:{ISO-8859-15}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ISO-8859-15}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l5 {Top}
@@ -39,14 +39,14 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C28 l7
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l8
     {normal_text:* }
     *menu_entry_node C5
@@ -417,7 +417,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C1
        {normal_text:AAA}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:fff}
      {normal_text: }
      *normal_command@acronym C1 l22
@@ -440,7 +440,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C1
        {normal_text:CCC}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:rrr}
      {normal_text: }
      *normal_command@abbr C1 l23
@@ -465,7 +465,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        *normal_command@@
        {normal_text:somewher}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:the someone}
      {normal_text: }
      *normal_command@email C1 l24
@@ -678,7 +678,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C1
        {normal_text:url}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:text}
      {normal_text: }
      *normal_command@uref C3 l33
@@ -694,7 +694,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *normal_command@end C1 l34
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -703,7 +703,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{-_007b-_007d}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@-
     {normal_text: }
     *normal_command@{
@@ -716,7 +716,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{2}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@-
     {normal_text: }
     *normal_command@{
@@ -729,7 +729,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{-_0021-_002e-_002e-_003f-_0040}
   *arguments_line C1
    *line_arg C19
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@ 
     {normal_text: }
     *normal_command@\\t
@@ -754,7 +754,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{3}
   *arguments_line C1
    *line_arg C19
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@ 
     {normal_text: }
     *normal_command@\\t
@@ -779,7 +779,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{_0040-_007b-_007d-_005c-_0023}
   *arguments_line C1
    *line_arg C11
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@atchar C1 l42
      *brace_container
     {normal_text: }
@@ -801,7 +801,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{4}
   *arguments_line C1
    *line_arg C11
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@atchar C1 l43
      *brace_container
     {normal_text: }
@@ -823,7 +823,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
   *arguments_line C1
    *line_arg C11
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@LaTeX C1 l45
      *brace_container
     {normal_text: }
@@ -845,7 +845,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{5}
   *arguments_line C1
    *line_arg C11
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@LaTeX C1 l46
      *brace_container
     {normal_text: }
@@ -867,7 +867,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{error_002d_002d_003e-_20ac-_00a1}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@error C1 l48
      *brace_container
     {normal_text: }
@@ -883,7 +883,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{6}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@error C1 l49
      *brace_container
     {normal_text: }
@@ -899,7 +899,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{_00aa-_00ba-_00bf}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@ordf C1 l51
      *brace_container
     {normal_text: }
@@ -915,7 +915,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{7}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@ordf C1 l52
      *brace_container
     {normal_text: }
@@ -931,7 +931,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{a-b-_00e5}
   *arguments_line C1
    *line_arg C8
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a}
     *normal_command@tie C1 l54
      *brace_container
@@ -948,7 +948,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{8}
   *arguments_line C1
    *line_arg C8
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a}
     *normal_command@tie C1 l55
      *brace_container
@@ -965,7 +965,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
   *arguments_line C1
    *line_arg C27
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@AA C1 l57
      *brace_container
     {normal_text: }
@@ -1011,7 +1011,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{9}
   *arguments_line C1
    *line_arg C27
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@AA C1 l58
      *brace_container
     {normal_text: }
@@ -1057,7 +1057,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
   *arguments_line C1
    *line_arg C23
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@" C1 l60
      *brace_container C1
       {normal_text:a}
@@ -1110,7 +1110,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{10}
   *arguments_line C1
    *line_arg C23
-    {spaces_before_argument:  }
+    {ignorable_leading_space:  }
     *normal_command@" C1 l61
      *brace_container C1
       {normal_text:a}
@@ -1163,7 +1163,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
   *arguments_line C1
    *line_arg C15
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@dotaccent C1 l63
      *brace_container C1
       {normal_text:e}
@@ -1198,7 +1198,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{11}
   *arguments_line C1
    *line_arg C15
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@dotaccent C1 l64
      *brace_container C1
       {normal_text:e}
@@ -1233,7 +1233,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{_0131-_1e14-_1e08}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@dotless C1 l66
      *brace_container C1
       {normal_text:i}
@@ -1256,7 +1256,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{12}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@dotless C1 l67
      *brace_container C1
       {normal_text:i}
@@ -1279,7 +1279,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{_201c-_201d-_2018-_2019-_201e-_201a}
   *arguments_line C1
    *line_arg C13
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@quotedblleft C1 l69
      *brace_container
     {normal_text: }
@@ -1304,7 +1304,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{13}
   *arguments_line C1
    *line_arg C13
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@quotedblleft C1 l70
      *brace_container
     {normal_text: }
@@ -1329,7 +1329,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
   *arguments_line C1
    *line_arg C13
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@guillemetleft C1 l72
      *brace_container
     {normal_text: }
@@ -1354,7 +1354,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{14}
   *arguments_line C1
    *line_arg C13
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@guillemetleft C1 l73
      *brace_container
     {normal_text: }
@@ -1379,7 +1379,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{_0060_0060-_0027_0027-_002d_002d_002d-_002d_002d-_0060-_0027}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:`` \'\' --- -- ` \'}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l76 {`` \'\' --- -- ` \'}
@@ -1388,7 +1388,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{15}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:`` \'\' --- -- ` \'}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1397,12 +1397,12 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{AAA-AAA-BBB}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@acronym C2 l78
      *brace_arg C1
       {normal_text:AAA}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:fff}
     {normal_text: }
     *normal_command@acronym C1 l78
@@ -1419,12 +1419,12 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{16}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@acronym C2 l79
      *brace_arg C1
       {normal_text:AAA}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:fff}
     {normal_text: }
     *normal_command@acronym C1 l79
@@ -1446,13 +1446,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     >*normal_command@ifnottex C1 l82
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
-    {spaces_before_argument: }
+       >{ignorable_leading_space:\\n}
+    {ignorable_leading_space: }
     *normal_command@abbr C2 l81
      *brace_arg C1
       {normal_text:CCC}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:rrr}
     {normal_text: }
     *normal_command@abbr C1 l81
@@ -1474,15 +1474,15 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     >*normal_command@end C1 l84
     >|text_arg:{ifnottex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@abbr C2 l83
      *brace_arg C1
       {normal_text:CCC}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:rrr}
     {normal_text: }
     *normal_command@abbr C1 l83
@@ -1499,14 +1499,14 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{someone_0040somewher-no_005fexplain_0040there}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@email C2 l86
      *brace_arg C3
       {normal_text:someone}
       *normal_command@@
       {normal_text:somewher}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:the someone}
     {normal_text: }
     *normal_command@email C1 l86
@@ -1521,14 +1521,14 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{18}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@email C2 l87
      *brace_arg C3
       {normal_text:someone}
       *normal_command@@
       {normal_text:somewher}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:the someone}
     {normal_text: }
     *normal_command@email C1 l87
@@ -1548,8 +1548,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     >*normal_command@ifnottex C1 l90
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
-    {spaces_before_argument: }
+       >{ignorable_leading_space:\\n}
+    {ignorable_leading_space: }
     *normal_command@image C1 l89
     |input_encoding_name:{iso-8859-15}
      *brace_arg C1
@@ -1579,10 +1579,10 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     >*normal_command@end C1 l92
     >|text_arg:{ifnottex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@image C1 l91
     |input_encoding_name:{iso-8859-15}
      *brace_arg C1
@@ -1612,8 +1612,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     >*normal_command@ifnottex C1 l95
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
-    {spaces_before_argument: }
+       >{ignorable_leading_space:\\n}
+    {ignorable_leading_space: }
     *normal_command@verb C1 l94
      *brace_container C3
       {ignorable_delimiter:.}
@@ -1631,10 +1631,10 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     >*normal_command@end C1 l97
     >|text_arg:{ifnottex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@verb C1 l96
      *brace_container C3
       {ignorable_delimiter:.}
@@ -1647,7 +1647,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
   *arguments_line C1
    *line_arg C19
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@cite C1 l99
      *brace_container C2
       {normal_text:cite }
@@ -1698,7 +1698,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{21}
   *arguments_line C1
    *line_arg C19
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@cite C1 l100
      *brace_container C2
       {normal_text:cite }
@@ -1749,7 +1749,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{env-code-option-samp-command-file-C_002dx-ESC}
   *arguments_line C1
    *line_arg C15
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@env C1 l102
      *brace_container C1
       {normal_text:env}
@@ -1787,7 +1787,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{22}
   *arguments_line C1
    *line_arg C15
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@env C1 l103
      *brace_container C1
       {normal_text:env}
@@ -1825,7 +1825,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{8_002e27in}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:8.27}
     *normal_command@dmn C1 l105
      *brace_container C1
@@ -1837,7 +1837,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{23}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:8.27}
     *normal_command@dmn C1 l106
      *brace_container C1
@@ -1849,7 +1849,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{sansserif-slanted}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@sansserif C1 l108
      *brace_container C1
       {normal_text:sansserif}
@@ -1864,7 +1864,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{24}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@sansserif C1 l109
      *brace_container C1
       {normal_text:sansserif}
@@ -1879,7 +1879,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{indicateurl}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@indicateurl C1 l111
      *brace_container C1
       {normal_text:indicateurl}
@@ -1890,7 +1890,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{25}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@indicateurl C1 l112
      *brace_container C1
       {normal_text:indicateurl}
@@ -1901,7 +1901,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{gH-3rd}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@sub C1 l114
      *brace_container C1
       {normal_text:g}
@@ -1916,7 +1916,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{26}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@sub C1 l115
      *brace_container C1
       {normal_text:g}
@@ -1931,7 +1931,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |target_identifier:{http_003a_002f_002fsomewhere_005faaa-url-_002fman_002ecgi_002f1_002fls}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@url C1 l117
      *brace_arg C1
       {normal_text:http://somewhere_aaa}
@@ -1940,7 +1940,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C1
       {normal_text:url}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:text}
     {normal_text: }
     *normal_command@uref C3 l117
@@ -1956,7 +1956,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
  |section_number:{27}
   *arguments_line C1
    *line_arg C7
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@url C1 l118
      *brace_arg C1
       {normal_text:http://somewhere_aaa}
@@ -1965,7 +1965,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C1
       {normal_text:url}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:text}
     {normal_text: }
     *normal_command@uref C3 l118
@@ -2318,7 +2318,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C1
        {normal_text:AAA}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:fff}
      {normal_text: }
      *normal_command@acronym C1 l148
@@ -2335,7 +2335,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    >*normal_command@ifnottex C1 l150
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
   *paragraph C2
    *normal_command@ref C1 l151
     *brace_arg C5
@@ -2345,7 +2345,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C1
        {normal_text:CCC}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:rrr}
      {normal_text: }
      *normal_command@abbr C1 l151
@@ -2361,7 +2361,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     >*normal_command@end C1 l152
     >|text_arg:{ifnottex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2376,7 +2376,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        *normal_command@@
        {normal_text:somewher}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:the someone}
      {normal_text: }
      *normal_command@email C1 l154
@@ -2391,7 +2391,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    >*normal_command@ifnottex C1 l156
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
   *paragraph C2
    *normal_command@ref C1 l157
     *brace_arg C3
@@ -2432,7 +2432,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     >*normal_command@end C1 l160
     >|text_arg:{ifnottex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2585,7 +2585,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C1
        {normal_text:url}
       *brace_arg C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:text}
      {normal_text: }
      *normal_command@uref C3 l174

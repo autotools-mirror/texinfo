@@ -14,7 +14,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@float C5 l2
    |float_number:{1}
    |float_type:{Text}
@@ -22,36 +22,36 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
    |target_identifier:{in-example}
     *arguments_line C2
      *line_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:Text}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:in example}
       {ignorable_space_after:\\n}
     *normal_command@caption C1 l3
      *brace_command_context C1
       *paragraph C1
        {normal_text:float in example}
-    {spaces_before_argument:}
+    {ignorable_leading_space:}
     *preformatted C1
      {normal_text:\\n}
     *normal_command@end C1 l4
     |text_arg:{float}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:float}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l7
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@float C4 l8
    |float_number:{2}
    |float_type:{Text}
@@ -59,34 +59,34 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
    |target_identifier:{in-quotation}
     *arguments_line C2
      *line_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:Text}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:in quotation}
       {ignorable_space_after:\\n}
     *normal_command@caption C1 l9
      *brace_command_context C1
       *paragraph C1
        {normal_text:float in quotation}
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
     *normal_command@end C1 l10
     |text_arg:{float}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:float}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l11
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@cartouche C3 l13
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@float C4 l14
    |float_number:{3}
    |float_type:{Text}
@@ -94,27 +94,27 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
    |target_identifier:{in-cartouche}
     *arguments_line C2
      *line_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:Text}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:in cartouche}
       {ignorable_space_after:\\n}
     *normal_command@caption C1 l15
      *brace_command_context C1
       *paragraph C1
        {normal_text:float in cartouche}
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
     *normal_command@end C1 l16
     |text_arg:{float}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:float}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l17
    |text_arg:{cartouche}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cartouche}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

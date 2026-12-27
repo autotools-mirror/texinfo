@@ -19,7 +19,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
  |target_identifier:{node_0021-After-punc}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node! After punc}
     {ignorable_space_after:\\n}
  *normal_command@top C25 l3 {top! After punc}
@@ -27,47 +27,47 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top! After punc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l5
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis l5
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l6
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:item! After punc}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l7
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l9
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation arg! After punc}
      {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:In quotation\\n}
    *normal_command@exdent C1 l11
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:exdent quotation! After punc}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -78,10 +78,10 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |target_identifier:{float-label_0021-After-punc}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float type! After punc}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float label! After punc}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -90,11 +90,11 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
     *brace_command_context C1
      *paragraph C1
       {normal_text:shortcaption! After punc}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -105,10 +105,10 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |target_identifier:{label-with-caption}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float type! After punc}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:label with caption}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -117,11 +117,11 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
     *brace_command_context C1
      *paragraph C1
       {normal_text:caption! After punc}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l22
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -129,7 +129,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |float_type:{float type! After punc}
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:float type! After punc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -137,7 +137,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |element_node:{node_0021-After-punc}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:index! After punc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:heading! After punc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -157,7 +157,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@center C1 l32
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:center! After punc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -165,14 +165,14 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l36
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

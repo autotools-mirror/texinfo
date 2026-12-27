@@ -22,7 +22,7 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
     *normal_command@end C1 l4
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -33,22 +33,22 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
     >linemacro_expansion<start;1>
      >*linemacro_call@mylinecommand C3
       >*linemacro_arg C2
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{raw:a@code{b c}d}
       >*linemacro_arg C4
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:some arg @\\n   b}
        >{ignorable_delimiter:}}
       >*linemacro_arg C2
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{raw:{next @\\n   last} line}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defline C1 l9:@mylinecommand
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C15
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:category}
@@ -90,7 +90,7 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
    *normal_command@end C1 l10
    |text_arg:{defblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}
 ';

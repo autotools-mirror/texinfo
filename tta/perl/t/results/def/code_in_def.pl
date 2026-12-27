@@ -17,7 +17,7 @@ $result_tree_text{'code_in_def'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypefn}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Function}
@@ -53,7 +53,7 @@ $result_tree_text{'code_in_def'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{deftypefn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
 ';

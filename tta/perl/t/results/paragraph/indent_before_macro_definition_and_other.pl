@@ -14,11 +14,11 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    {empty_line:\\n}
   *preamble C2
    *normal_command@indent l2
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
   *normal_command@author C1 l3
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:someone}
     {ignorable_space_after:\\n}
   *normal_command@image C1 l4
@@ -28,7 +28,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
   {normal_text:\\n}
   *normal_command@vskip C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:0pt plus 1filll}
     {ignorable_space_after:\\n}
   *normal_command@html C3 l6
@@ -37,40 +37,40 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    >*normal_command@ifnothtml C3 l9
     >*arguments_line C1
      >*line_arg C1
-      >{spaces_before_argument:\\n}
+      >{ignorable_leading_space:\\n}
     >{raw:not html\\n}
     >*normal_command@end C1 l11
     >|text_arg:{ifnothtml}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnothtml}
       >{ignorable_space_after:\\n}
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *rawpreformatted C1
     {normal_text:<code>in c</code>\\n}
    *normal_command@end C1 l8
    |text_arg:{html}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:html}
      {ignorable_space_after:\\n}
   *normal_command@setchapternewpage C1 l12
   |misc_args:A{on}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:on}
     {ignorable_space_after:\\n}
   *normal_command@anchor C1 l13
   |target_identifier:{spot}
    *brace_arg C1
     {normal_text:spot}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   *index_entry_command@cpindex C1 l14
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ei}
     {ignorable_space_after:\\n}
   *normal_command@macro C3 l15
@@ -82,7 +82,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    *normal_command@end C1 l17
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *paragraph C1

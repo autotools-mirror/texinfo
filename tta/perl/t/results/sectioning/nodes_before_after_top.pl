@@ -16,7 +16,7 @@ $result_tree_text{'nodes_before_after_top'} = '*document_root C7
  |target_identifier:{node-before}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node before}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'nodes_before_after_top'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l6 {top sectionning}
@@ -36,7 +36,7 @@ $result_tree_text{'nodes_before_after_top'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top sectionning}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'nodes_before_after_top'} = '*document_root C7
  |target_identifier:{after}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:after}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'nodes_before_after_top'} = '*document_root C7
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l15 {chap}
@@ -69,7 +69,7 @@ $result_tree_text{'nodes_before_after_top'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

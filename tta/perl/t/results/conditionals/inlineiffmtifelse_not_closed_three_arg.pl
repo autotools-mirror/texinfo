@@ -19,7 +19,7 @@ $result_tree_text{'inlineiffmtifelse_not_closed_three_arg'} = '*document_root C1
     *elided_brace_command_arg C1
      {raw: hhhhh}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ggggg\\n}
 ';
 

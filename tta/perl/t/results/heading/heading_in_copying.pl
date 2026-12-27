@@ -14,13 +14,13 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
    *normal_command@copying C7 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@heading C1 l3
     |global_command_number:{1}
     |heading_number:{1}
      *line_arg C6
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:in copying }
       *normal_command@@
       {normal_text: }
@@ -32,7 +32,7 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
     |element_region:{copying}
     |index_entry:I{cp,1}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:cindex copying}
       {ignorable_space_after:\\n}
     {empty_line:\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
     |global_command_number:{1}
     |heading_number:{2}
      *line_arg C6
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:second in copying }
       *normal_command@@
       {normal_text: }
@@ -51,7 +51,7 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
     *normal_command@end C1 l7
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C3 l10 {chap}
@@ -68,14 +68,14 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l12
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

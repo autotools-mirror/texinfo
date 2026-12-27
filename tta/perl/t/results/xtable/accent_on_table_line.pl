@@ -14,21 +14,21 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
   *normal_command@table C4 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@~ l1
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l2
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:first item}
        {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l3
       *line_arg C4
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:no at-command }
        *normal_command@code C1 l3
         *brace_container C1
@@ -37,14 +37,14 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
    *normal_command@end C1 l4
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l6
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@~ C1 l6
       *brace_container
      {ignorable_space_after:\\n}
@@ -52,14 +52,14 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l7
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:acc brace first item}
        {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l8
       *line_arg C4
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:no at-command }
        *normal_command@code C1 l8
         *brace_container C1
@@ -68,76 +68,76 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
    *normal_command@end C1 l9
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l11
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@~ l11
      *normal_command@comment C1
       *line_following_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l12
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:acc comment first item}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l13
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l15
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@~ l15
      {ignorable_space_after: \\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l16
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:acc space first item}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l17
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l19
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ringaccent l19
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l20
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:cmdacc first item}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l21
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l23
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ringaccent C1 l23
       *brace_container
      {ignorable_space_after:\\n}
@@ -145,20 +145,20 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l24
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:cmdacc braces first item}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l25
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l27
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ringaccent C1 l27
       *brace_container C1
        {normal_text:a}
@@ -167,13 +167,13 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l28
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:cmdacc braces arg first item}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l29
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
 ';

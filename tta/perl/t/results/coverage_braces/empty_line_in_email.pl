@@ -14,8 +14,8 @@ $result_tree_text{'empty_line_in_email'} = '*document_root C1
   *paragraph C1
    *normal_command@email C1 l1
     *brace_arg C2
-     {spaces_before_argument: \\n}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space: \\n}
+     {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:mail,\\n}
   {empty_line:\\n}

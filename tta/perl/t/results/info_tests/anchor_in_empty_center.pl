@@ -16,27 +16,27 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@asis C1 l3
      *brace_container
     *normal_command@anchor C1 l3
     |target_identifier:{toto}
      *brace_arg C1
       {normal_text:toto}
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:a\\n}
   {empty_line:\\n}
   *normal_command@center C1 l7
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@asis C1 l7
      *brace_container
     *normal_command@anchor C1 l7

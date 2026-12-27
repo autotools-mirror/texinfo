@@ -14,33 +14,33 @@ $result_tree_text{'setfilename'} = '*document_root C1
    *normal_command@setfilename C1 l1
    |text_arg:{file_comment}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file_comment}
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comment}
        {ignorable_space_after:\\n}
    *normal_command@setfilename C1 l2
    |text_arg:{file_and_spaces}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file_and_spaces}
      {ignorable_space_after:   \\n}
    *normal_command@setfilename C1 l3
    |text_arg:{file_space_comment}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file_space_comment}
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {raw:comment}
        {ignorable_space_after:\\n}
    *normal_command@setfilename C1 l4
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ 
      *normal_command@verb C1 l4
       *brace_container C3

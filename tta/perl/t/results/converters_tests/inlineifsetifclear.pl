@@ -17,7 +17,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
     *brace_arg C1
      {normal_text:aaa}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:iclear first }
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@set C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:aaa}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
     *brace_arg C1
      {normal_text:aaa}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ifset second }
    {normal_text:.\\n}
 ';

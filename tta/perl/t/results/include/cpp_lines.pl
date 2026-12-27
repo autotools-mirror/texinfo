@@ -16,7 +16,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    *normal_command@setfilename C1 cpp_lines.texi:l2
    |text_arg:{cpp_lines.info}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cpp_lines.info}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C55 g_f:l71 {chap}
@@ -43,7 +43,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -56,13 +56,13 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   *normal_command@verbatim C4 g_f:l48
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:\\n}
    {raw:  #line 5 "f"\\n}
    *normal_command@end C1 g_f:l51
    |text_arg:{verbatim}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    *normal_command@end C1 g_f:l55
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -109,7 +109,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    *normal_command@end C1 g_f:l66
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -140,7 +140,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    >*normal_command@include C1 g_f:l74
    >|text_arg:{file_with_cpp_lines.texi}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{normal_text:file_with_cpp_lines.texi}
      >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -182,7 +182,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    *normal_command@footnote C1 g_f:l83
    |global_command_number:{1}
     *brace_command_context C2
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      >SOURCEMARKS
      >line_directive<6><p:1>{#line 25 "footnote"\\n}
      *paragraph C1
@@ -194,7 +194,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    *normal_command@footnote C1 footnote:l28
    |global_command_number:{2}
     *brace_command_context C3
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      >SOURCEMARKS
      >line_directive<7><p:1>{#line 35 "footnote2"\\n}
      {empty_line:\\n}
@@ -206,12 +206,12 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   *paragraph C2
    *normal_command@email C2 footnote2:l40
     *brace_arg C2
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
      >SOURCEMARKS
      >line_directive<8><p:2>{#line 50 "email1"\\n}
      {normal_text:etext1}
     *brace_arg C3
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      >SOURCEMARKS
      >line_directive<9><p:1>{#line 60 "email2"\\n}
      {normal_text:etext2}
@@ -221,12 +221,12 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   *paragraph C2
    *normal_command@email C2 email2:l64
     *brace_arg C3
-     {spaces_before_argument:\\n}
-     {spaces_before_argument: }
+     {ignorable_leading_space:\\n}
+     {ignorable_leading_space: }
      {normal_text:no line directive mail space}
     *brace_arg C4
-     {spaces_before_argument:\\n}
-     {spaces_before_argument: }
+     {ignorable_leading_space:\\n}
+     {ignorable_leading_space: }
      {normal_text:no line directive text space}
      {ignorable_space_after:\\n}
    {normal_text:\\n}
@@ -234,16 +234,16 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   *paragraph C2
    *normal_command@email C2 email2:l69
     *brace_arg C3
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
      >SOURCEMARKS
      >line_directive<10><p:2>{#line 50 "email11"\\n}
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:mail space}
     *brace_arg C4
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
      >SOURCEMARKS
      >line_directive<11><p:1>{#line 60 "email12"\\n}
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:text space}
      {ignorable_space_after:\\n}
    {normal_text:\\n}
@@ -251,10 +251,10 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   *paragraph C1
    *normal_command@email C1 email12:l64
     *brace_arg C2
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
      >SOURCEMARKS
      >line_directive<12><p:2>{#line 80 "email3"\\n}
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:etext3,\\n}
   {empty_line:\\n}
@@ -276,13 +276,13 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   |global_command_number:{1}
   |text_arg:{làng}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:làng}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

@@ -15,9 +15,9 @@ $result_tree_text{'on_subheading_line'} = '*document_root C1
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C10
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@noindent l1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Text }
     *normal_command@titlefont C1 l1
     |global_command_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'on_subheading_line'} = '*document_root C1
     {normal_text: }
     *normal_command@exdent C1 l1
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:exdent}
       {ignorable_space_after:\\n}
 ';

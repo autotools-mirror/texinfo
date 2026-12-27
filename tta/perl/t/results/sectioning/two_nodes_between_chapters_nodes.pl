@@ -16,7 +16,7 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -24,14 +24,14 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -65,7 +65,7 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
    *normal_command@end C1 l8
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -74,22 +74,22 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
  |target_identifier:{chapter-1}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 1}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{node-between-chapters}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node between chapters}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l11 {chapter c1}
@@ -98,7 +98,7 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter c1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
  |target_identifier:{node-between-chapters}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node between chapters}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
  |target_identifier:{chapter-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter 2}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l16 {chapter c2}
@@ -125,7 +125,7 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter c2}
     {ignorable_space_after:\\n}
 ';

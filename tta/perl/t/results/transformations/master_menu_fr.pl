@@ -18,7 +18,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
    |global_command_number:{1}
    |text_arg:{fr}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:fr}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 no_master_menu_fr.texi:l6 {max}
@@ -35,14 +35,14 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:max}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 no_master_menu_fr.texi:l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 no_master_menu_fr.texi:l9
     {normal_text:* }
     *menu_entry_node C1
@@ -59,7 +59,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
    *normal_command@detailmenu C4
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *menu_comment C1
      *preformatted C12
       {normal_text: --- Liste d}
@@ -92,13 +92,13 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
     *normal_command@end C1
     |text_arg:{detailmenu}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:detailmenu}
       {ignorable_space_after:\\n}
    *normal_command@end C1 no_master_menu_fr.texi:l10
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 no_master_menu_fr.texi:l13 {chap}
@@ -116,14 +116,14 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 no_master_menu_fr.texi:l15
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 no_master_menu_fr.texi:l16
     {normal_text:* }
     *menu_entry_node C1
@@ -137,7 +137,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
    *normal_command@end C1 no_master_menu_fr.texi:l17
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -146,7 +146,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
  |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
  *normal_command@section C1 no_master_menu_fr.texi:l20 {sec}
@@ -155,7 +155,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec}
     {ignorable_space_after:\\n}
 ';

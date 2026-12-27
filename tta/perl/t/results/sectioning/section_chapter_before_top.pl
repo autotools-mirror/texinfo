@@ -18,7 +18,7 @@ $result_tree_text{'section_chapter_before_top'} = '*document_root C4
  |target_identifier:{section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after: \\n}
   {empty_line:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'section_chapter_before_top'} = '*document_root C4
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'section_chapter_before_top'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
 ';

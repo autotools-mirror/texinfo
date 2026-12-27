@@ -21,20 +21,20 @@ $result_tree_text{'nested_args'} = '*document_root C1
       *brace_container C1
        {normal_text:in samp}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:descr }
      *normal_command@b C1 l1
       *brace_container C1
        {normal_text:in b}
     *brace_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:S}
      *normal_command@~ C1 l1
       *brace_container C1
        {normal_text:e}
      {normal_text:ction}
     *brace_arg C2
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
      *normal_command@cite C1 l2
       *brace_container C1
        {normal_text:manual}

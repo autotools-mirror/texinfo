@@ -14,12 +14,12 @@ $result_tree_text{'command_in_end_expanded_raw_in_command'} = '*document_root C1
    *normal_command@tex C2 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C2
      {normal_text:In TeX\\n}
      *normal_command@end C1 l3
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        *normal_command@code C1 l3
         *brace_container C1
          {normal_text:tex}

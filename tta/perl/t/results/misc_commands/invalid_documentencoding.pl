@@ -13,14 +13,14 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
   *preamble C5
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:this one is valid}
      {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l2
    |global_command_number:{1}
    |text_arg:{us-ascii}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:us-ascii}
      *normal_command@asis C1 l2
       *brace_container
@@ -30,7 +30,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
    |global_command_number:{2}
    |text_arg:{latin1}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:latin1}
      *normal_command@asis C1 l4
       *brace_container C1
@@ -40,7 +40,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
    |global_command_number:{3}
    |text_arg:{YS-ASCII}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:YS-ASCII}
      {ignorable_space_after:\\n}
   *paragraph C8
@@ -50,35 +50,35 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
    |global_command_number:{4}
    |text_arg:{bad encoding name}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:bad encoding name}
      {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l7
    |global_command_number:{5}
    |text_arg:{1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:1}
      {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l8
    |global_command_number:{6}
    |text_arg:{%}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:%}
      {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l9
    |global_command_number:{7}
    |text_arg:{@}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@@
      {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l10
    |global_command_number:{8}
    |text_arg:{AAA}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:AAA}
      *normal_command@TeX C1 l10
       *brace_container
@@ -87,7 +87,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
    |global_command_number:{9}
    |text_arg:{BBB}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:BBB}
      *normal_command@\' C1 l11
       *following_arg C1

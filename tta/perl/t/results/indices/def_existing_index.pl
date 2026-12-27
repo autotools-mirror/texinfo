@@ -13,7 +13,7 @@ $result_tree_text{'def_existing_index'} = '*document_root C1
   *preamble C1
    *normal_command@defcodeindex C1 l1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cp}
      {ignorable_space_after:\\n}
 ';

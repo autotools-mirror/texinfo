@@ -17,13 +17,13 @@ $result_tree_text{'unknown_then_known_index_entry'} = '*document_root C1
    *normal_command@defindex C1 l2
    |misc_args:A{some}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:some}
      {ignorable_space_after:\\n}
    *index_entry_command@someindex C1 l3
    |index_entry:I{some,1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:someindex entry.}
      {ignorable_space_after:\\n}
 ';

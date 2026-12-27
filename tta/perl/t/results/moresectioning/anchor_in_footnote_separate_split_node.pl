@@ -14,7 +14,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
    *normal_command@footnotestyle C1 l1
    |misc_args:A{separate}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:separate}
      {ignorable_space_after:\\n}
  *normal_command@node C1 l2 {Top}
@@ -22,7 +22,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 l3 {Top}
@@ -30,7 +30,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
   *normal_command@menu C3 l9
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l10
     {normal_text:* }
     *menu_entry_node C1
@@ -65,7 +65,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
    *normal_command@end C1 l11
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l14 {Chap}
@@ -83,7 +83,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

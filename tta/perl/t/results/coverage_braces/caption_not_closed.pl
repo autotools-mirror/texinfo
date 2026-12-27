@@ -16,7 +16,7 @@ $result_tree_text{'caption_not_closed'} = '*document_root C2
   |global_command_number:{1}
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Text}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -36,13 +36,13 @@ $result_tree_text{'caption_not_closed'} = '*document_root C2
    *normal_command@end C1 l8
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

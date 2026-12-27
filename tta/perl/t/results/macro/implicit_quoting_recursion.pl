@@ -20,7 +20,7 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{rmacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:rmacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -38,35 +38,35 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
      >*brace_arg C1
       >{raw:@cat{@cat{@cat{@cat{na, to}, po}, co}, tu}}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:oto}
    >macro_expansion<start;3>
     >*rmacro_call@cat C2
      >*brace_arg C1
       >{raw:@cat{@cat{@cat{na, to}, po}, co}}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:tu}
    >macro_expansion<start;4>
     >*rmacro_call@cat C2
      >*brace_arg C1
       >{raw:@cat{@cat{na, to}, po}}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:co}
    >macro_expansion<start;5>
     >*rmacro_call@cat C2
      >*brace_arg C1
       >{raw:@cat{na, to}}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:po}
    >macro_expansion<start;6>
     >*rmacro_call@cat C2
      >*brace_arg C1
       >{raw:na}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:to}
    >macro_expansion<end;6><p:4>
    >macro_expansion<end;5><p:6>

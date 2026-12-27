@@ -16,14 +16,14 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -47,7 +47,7 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
    *normal_command@end C1 l6
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -56,18 +56,18 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
  |target_identifier:{chap-first-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap first node}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{no-return}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:no return}
    *line_arg
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -76,14 +76,14 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
  |target_identifier:{no-return}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:no return}
    *line_arg
    *line_arg
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after: \\n}
 ';

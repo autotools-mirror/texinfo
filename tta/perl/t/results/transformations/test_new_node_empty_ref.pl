@@ -17,7 +17,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l1 {top}
@@ -25,7 +25,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
  |target_identifier:{aa-g}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:aa }
     {normal_text: g}
     {ignorable_space_after:\\n}
@@ -45,17 +45,17 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
  |section_number:{2}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:aa }
     *normal_command@ref C4 l3
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
      *brace_arg C1
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
     {normal_text: g}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
  |target_identifier:{b}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:b}
     {ignorable_space_after: \\n}
  *normal_command@section C2 l5 {b @ref{}}
@@ -74,7 +74,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
  |section_number:{3}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:b }
     *normal_command@ref C1 l5
      *brace_arg
@@ -86,7 +86,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
  |target_identifier:{-_005b_002b1_002b_005d}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:}
     {normal_text: [+1+]}
     {ignorable_space_after:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@ref l7
     {ignorable_space_after:\\n}
   {empty_line:\\n}

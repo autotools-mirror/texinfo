@@ -564,7 +564,7 @@ sub _new_node($$;$$) {
                                                  'type' => 'normal_text'})];
     $empty_node = 1;
   } elsif ($node_tree->{'contents'}->[0]->{'type'}
-                                           eq 'spaces_before_argument') {
+                                           eq 'ignorable_leading_space') {
     $tree_space_before = shift(@{$node_tree->{'contents'}});
   }
 
@@ -643,7 +643,7 @@ sub _new_node($$;$$) {
     } else {
       $space_before
         = Texinfo::TreeElement::new({'text' => ' ',
-                                     'type' => 'spaces_before_argument'});
+                                     'type' => 'ignorable_leading_space'});
     }
 
     @{$node_line_arg->{'contents'}} = ($space_before,

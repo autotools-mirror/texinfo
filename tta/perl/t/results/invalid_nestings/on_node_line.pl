@@ -16,25 +16,25 @@ $result_tree_text{'on_node_line'} = '*document_root C2
  |target_identifier:{a}
   *arguments_line C2
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@ref C4 l1
      *brace_arg C1
      |node_content:A{0|0}
       {normal_text:a}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:b}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:c}
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:filename}
    *line_arg C9
    |manual_content:A{2|2}
    |node_content:A{5|8}
    |normalized_target:{-}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     *normal_command@pxref C4 l1
      *brace_arg C1
@@ -43,7 +43,7 @@ $result_tree_text{'on_node_line'} = '*document_root C2
      *brace_arg
      *brace_arg
      *brace_arg C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:somemanual}
     {normal_text:)}
     {normal_text: }
@@ -59,7 +59,7 @@ $result_tree_text{'on_node_line'} = '*document_root C2
     {normal_text: }
     *normal_command@exdent C1 l1
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:exdent}
       {ignorable_space_after:\\n}
 ';

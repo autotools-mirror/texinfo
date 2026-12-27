@@ -22,7 +22,7 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
     *normal_command@end C1 l5
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -34,10 +34,10 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
      >*brace_arg C1
       >{raw:j}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:k}
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:l}
    {normal_text:second k,\\n}
    {normal_text:third l,\\n}
@@ -52,9 +52,9 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
      >*brace_arg C1
       >{raw:m}
      >*brace_arg C1
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:n}
    {normal_text:second ,\\n}
    {normal_text:third n,\\n}

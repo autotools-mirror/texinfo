@@ -17,7 +17,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l1 {top section}
@@ -25,7 +25,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:part}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{chap_002c-a-chap}
   *arguments_line C1
    *line_arg C6
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     *normal_command@comma C1
      *brace_container
@@ -60,7 +60,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{3}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap, }
     *normal_command@code C1 l5
      *brace_container C1
@@ -72,7 +72,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{a-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a node}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l8 {section}
@@ -81,7 +81,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{truc}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:truc}
     {ignorable_space_after:\\n}
  *normal_command@section C1 l10 {truc}
@@ -100,7 +100,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:truc}
     {ignorable_space_after:\\n}
  *normal_command@node C1 l11 {sub1}
@@ -109,7 +109,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{sub1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sub1}
     {ignorable_space_after:\\n}
  *normal_command@subsection C4 l11 {sub1}
@@ -118,7 +118,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{6}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sub1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{sub2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sub2}
     {ignorable_space_after:\\n}
  *normal_command@subsection C2 l15 {sub2}
@@ -140,12 +140,12 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{7}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sub2}
     {ignorable_space_after: }
     *normal_command@c C1
      *line_following_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {raw:comment}
       {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -155,7 +155,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{section-_005b_002b1_002b_005d}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {normal_text: [+1+]}
     {ignorable_space_after:\\n}
@@ -165,7 +165,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{8}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -175,7 +175,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{section-_005b_002b2_002b_005d}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {normal_text: [+2+]}
     {ignorable_space_after:\\n}
@@ -185,7 +185,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{9}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -195,7 +195,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{-_005b_002b1_002b_005d}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:}
     {normal_text: [+1+]}
     {ignorable_space_after:\\n}
@@ -204,7 +204,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{10}
   *arguments_line C1
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l23 {@asis{} [+2+]}
  |added_element:{1}
@@ -212,7 +212,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |target_identifier:{-_005b_002b2_002b_005d}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@asis C1
      *brace_container
     {normal_text: [+2+]}
@@ -222,14 +222,14 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_number:{11}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@asis C1 l23
      *brace_container
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:}
+   {ignorable_leading_space:}
 ';
 
 

@@ -14,40 +14,40 @@ $result_tree_text{'tab_in_table_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@table C4 l2
     *arguments_line C1
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       *normal_command@code l2
       {ignorable_space_after:\\n}
     *before_item C1
      *preformatted C2
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:in tab\\n}
     *table_entry C2
      *table_term C1
       *normal_command@item C1 l4
        *line_arg C3
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:table item}
         {ignorable_space_after:\\n}
      *table_definition C2
       *preformatted C1
        {normal_text:T\\n}
       *preformatted C2
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:other tab\\n}
     *normal_command@end C1 l7
     |text_arg:{table}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:table}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

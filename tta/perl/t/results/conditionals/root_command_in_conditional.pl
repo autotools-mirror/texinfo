@@ -17,23 +17,23 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
     >*normal_command@ifnottex C1 l1
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
+       >{ignorable_leading_space:\\n}
  *normal_command@node C1 l2 {Getting Started}
  |node_number:{1}
  |target_identifier:{Getting-Started}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Getting Started}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{Tutorial}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Tutorial}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
    *line_arg C3
    |node_content:A{1|1}
@@ -43,10 +43,10 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
     >*normal_command@end C1 l3
     >|text_arg:{ifnottex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
 ';

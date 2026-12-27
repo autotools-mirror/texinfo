@@ -14,7 +14,7 @@ $result_tree_text{'style_not_closed_in_block_command'} = '*document_root C1
   *normal_command@cartouche C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C2
     {normal_text:cartouche }
     *normal_command@code C1 l2
@@ -23,7 +23,7 @@ $result_tree_text{'style_not_closed_in_block_command'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{cartouche}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cartouche}
      {ignorable_space_after:\\n}
 ';

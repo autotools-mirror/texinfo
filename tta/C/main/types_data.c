@@ -12,7 +12,7 @@ const TYPE_DATA type_data[] = {
 {"spaces_before_paragraph", TF_text, CM_NONE},
 {"normal_text", TF_text, CM_NONE},
 {"ignorable_space_after", TF_text | TF_ignorable_text, CM_NONE},
-{"spaces_before_argument", TF_text | TF_leading_space | TF_ignorable_text, CM_NONE},
+{"ignorable_leading_space", TF_text | TF_leading_space | TF_ignorable_text, CM_NONE},
 {"spaces_after_cmd_before_arg", TF_text | TF_ignorable_text, CM_NONE},
 {"ignorable_delimiter", TF_text | TF_ignorable_text, CM_NONE},
 {"document_root", TF_container, CM_NONE},

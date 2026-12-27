@@ -15,7 +15,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
   *preamble C3
    *normal_command@evenheading C1 l2
     *line_arg C17
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@thispage
      {normal_text: }
      *normal_command@thissectionname
@@ -34,7 +34,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
      {ignorable_space_after:\\n}
    *normal_command@evenfooting C1 l3
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@thischapter
      {normal_text: }
      *normal_command@thistitle
@@ -55,7 +55,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l6 {top sectionning}
@@ -63,7 +63,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top sectionning}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -72,7 +72,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C10 l9 {ch--ap}
@@ -81,20 +81,20 @@ $result_tree_text{'custom_headings'} = '*document_root C8
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ch--ap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:after ch--ap first page\\n}
   {empty_line:\\n}
   *normal_command@page C1
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:after ch--ap second page\\n}
@@ -106,7 +106,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
  |target_identifier:{sec1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -117,13 +117,13 @@ $result_tree_text{'custom_headings'} = '*document_root C8
  |target_identifier:{chap-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap 2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@everyheading C1 l23
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:toto }
     *normal_command@|
     {normal_text: titi}
@@ -131,14 +131,14 @@ $result_tree_text{'custom_headings'} = '*document_root C8
   {empty_line:\\n}
   *normal_command@page C1
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:after everyheading before chap 3 first page\\n}
   {empty_line:\\n}
   *normal_command@page C1
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:after everyheading before chap 3 second page\\n}
@@ -150,17 +150,17 @@ $result_tree_text{'custom_headings'} = '*document_root C8
  |target_identifier:{chap-3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap 3}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@everyfooting C1 l37
    *line_arg C9
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:aa }
     *normal_command@|
     {normal_text: bb }

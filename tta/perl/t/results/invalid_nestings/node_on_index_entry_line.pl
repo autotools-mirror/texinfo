@@ -16,7 +16,7 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
   *index_entry_command@cindex C1 l2
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:entry}
     {ignorable_space_after: }
  *normal_command@node C3 l2 {a}
@@ -24,13 +24,13 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
  |target_identifier:{a}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a}
    *line_arg C5
    |manual_content:A{2|2}
    |node_content:A{4|4}
    |normalized_target:{b}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:m}
     {normal_text:)}
@@ -39,7 +39,7 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
    |manual_content:A{2|2}
    |node_content:A{4|4}
    |normalized_target:{c}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:m}
     {normal_text:)}
@@ -48,7 +48,7 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
    |manual_content:A{2|2}
    |node_content:A{4|4}
    |normalized_target:{d}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:h}
     {normal_text:)}

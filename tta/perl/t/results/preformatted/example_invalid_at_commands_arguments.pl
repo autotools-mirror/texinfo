@@ -14,7 +14,7 @@ $result_tree_text{'example_invalid_at_commands_arguments'} = '*document_root C1
   *normal_command@example C2 l1
    *arguments_line C3
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@ref C4 l1
       *brace_arg C1
       |node_content:A{0|0}
@@ -27,24 +27,24 @@ $result_tree_text{'example_invalid_at_commands_arguments'} = '*document_root C1
        {normal_text:d}
      {normal_text: fa}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@anchor C1 l1
      |target_identifier:{an-anchor}
       *brace_arg C1
        {normal_text:an anchor}
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:on example line}
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@center C1 l1
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:in center}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

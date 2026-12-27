@@ -14,7 +14,7 @@ $result_tree_text{'paragraphindent_and_preamble'} = '*document_root C5
    *normal_command@copying C5 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:In copying.\\n}
     {empty_line:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'paragraphindent_and_preamble'} = '*document_root C5
     *normal_command@end C1 l5
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'paragraphindent_and_preamble'} = '*document_root C5
    |global_command_number:{1}
    |misc_args:A{1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:1}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'paragraphindent_and_preamble'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 l12 {test @@paragraphindent in preamble effect in preamble}
@@ -51,7 +51,7 @@ $result_tree_text{'paragraphindent_and_preamble'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:test }
     *normal_command@@
     {normal_text:paragraphindent in preamble effect in preamble}
@@ -65,7 +65,7 @@ $result_tree_text{'paragraphindent_and_preamble'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
  *after_end C1
   {raw:\\n}
 ';

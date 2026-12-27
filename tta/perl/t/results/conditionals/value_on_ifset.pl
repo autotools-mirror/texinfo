@@ -13,18 +13,18 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
   *preamble C3
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:xval}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:x}
      {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:x}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:1}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
     >*normal_command@ifset C1 l4
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >>SOURCEMARKS
        >>value_expansion<start;1><p:1>{x}
         >>*normal_command@value C1
@@ -50,7 +50,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
     >*normal_command@end C1 l6
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
    >*normal_command@ifset C5 l8
     >*arguments_line C1
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:b}
       >{ignorable_space_after:\\n}
     >{raw:@ifset @value{xval}\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
     >*normal_command@end C1 l12
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
 ';

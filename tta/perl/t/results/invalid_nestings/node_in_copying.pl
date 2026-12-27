@@ -14,13 +14,13 @@ $result_tree_text{'node_in_copying'} = '*document_root C2
    *normal_command@copying C1 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
  *normal_command@node C2 l2 {node}
  |node_number:{1}
  |target_identifier:{node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

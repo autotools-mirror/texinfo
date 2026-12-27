@@ -17,7 +17,7 @@ $result_tree_text{'bracketed_arg_no_space'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C2
        *bracketed_arg C1 l1
@@ -49,7 +49,7 @@ $result_tree_text{'bracketed_arg_no_space'} = '*document_root C1
    *normal_command@end C1 l2
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
 ';

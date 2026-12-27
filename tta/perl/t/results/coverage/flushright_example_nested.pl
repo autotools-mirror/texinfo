@@ -14,35 +14,35 @@ $result_tree_text{'flushright_example_nested'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@flushright C3 l2
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *preformatted C2
      {normal_text:in   --- flushright\\n}
      {empty_line:\\n}
     *normal_command@end C1 l5
     |text_arg:{flushright}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:flushright}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@flushright C3 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@example C3 l9
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *preformatted C3
      {normal_text:in   --- example\\n}
      {empty_line:\\n}
@@ -50,13 +50,13 @@ $result_tree_text{'flushright_example_nested'} = '*document_root C1
     *normal_command@end C1 l13
     |text_arg:{example}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:example}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l14
    |text_arg:{flushright}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after:\\n}
 ';

@@ -13,7 +13,7 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
   *preamble C2
    *normal_command@settitle C1 l1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:headings nodes before chapter}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -22,14 +22,14 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
  |target_identifier:{Node-1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Node 1}
     {ignorable_space_after:\\n}
   *normal_command@heading C1 l4
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Topic One}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -38,14 +38,14 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
  |target_identifier:{Node-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Node 2}
     {ignorable_space_after:\\n}
   *normal_command@heading C1 l7
   |global_command_number:{2}
   |heading_number:{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Topic Two}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
  |target_identifier:{Cap-1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Cap 1}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l10 {Chapter One}
@@ -63,14 +63,14 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter One}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l12
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l13
     {normal_text:* }
     *menu_entry_node C1
@@ -94,7 +94,7 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
    *normal_command@end C1 l15
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -103,7 +103,7 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
  |target_identifier:{Cap-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Cap 2}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l18 {Chapter Two}
@@ -112,7 +112,7 @@ $result_tree_text{'headings_nodes_before_chapter'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter Two}
     {ignorable_space_after:\\n}
 ';

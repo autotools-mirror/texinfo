@@ -16,7 +16,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C105 l2 {chap}
@@ -25,14 +25,14 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   *normal_command@xrefname C1 l3
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C38
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Command}
@@ -128,7 +128,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l7
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -139,7 +139,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,1}
    |original_def_cmdname:{defvr}
     *line_arg C36
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Variable}
@@ -216,7 +216,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l11
    |text_arg:{defvr}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defvr}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -227,7 +227,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,2}
    |original_def_cmdname:{deftypefn}
     *line_arg C18
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l13
        {normal_text:Library Function}
@@ -266,7 +266,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l14
    |text_arg:{deftypefn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -277,7 +277,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,3}
    |original_def_cmdname:{deftypefn}
     *line_arg C48
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l16
        {normal_text:Library Function}
@@ -382,7 +382,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l18
    |text_arg:{deftypefn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -393,7 +393,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,4}
    |original_def_cmdname:{deftypefn}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l20
        {normal_text:Library Function}
@@ -413,7 +413,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l21
    |text_arg:{deftypefn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -424,7 +424,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,5}
    |original_def_cmdname:{deftypefn}
     *line_arg C31
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:stacks}
@@ -494,7 +494,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l25
    |text_arg:{deftypefn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -505,7 +505,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,2}
    |original_def_cmdname:{deftypevr}
     *line_arg C34
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l27
        {normal_text:Global Flag}
@@ -578,7 +578,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l29
    |text_arg:{deftypevr}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypevr}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -589,7 +589,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{tp,1}
    |original_def_cmdname:{deftp}
     *line_arg C36
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l31
        {normal_text:Data type}
@@ -666,7 +666,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l33
    |text_arg:{deftp}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftp}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -677,7 +677,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,3}
    |original_def_cmdname:{defcv}
     *line_arg C34
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l35
        {normal_text:Class Option}
@@ -750,7 +750,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l37
    |text_arg:{defcv}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defcv}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -761,7 +761,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,4}
    |original_def_cmdname:{deftypecv}
     *line_arg C36
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l39
        {normal_text:Class Option2}
@@ -840,7 +840,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l41
    |text_arg:{deftypecv}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypecv}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -851,7 +851,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,6}
    |original_def_cmdname:{defop}
     *line_arg C34
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation}
@@ -924,7 +924,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l45
    |text_arg:{defop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -935,7 +935,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,7}
    |original_def_cmdname:{deftypeop}
     *line_arg C36
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation2}
@@ -1014,7 +1014,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l49
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1025,7 +1025,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,8}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation5}
@@ -1055,7 +1055,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l52
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1066,7 +1066,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,9}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation3}
@@ -1096,7 +1096,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l55
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1107,7 +1107,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,10}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation4}
@@ -1137,7 +1137,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l58
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1148,7 +1148,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,11}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation6}
@@ -1178,7 +1178,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l61
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1189,7 +1189,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,12}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation7}
@@ -1219,7 +1219,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l64
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1230,7 +1230,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,13}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation13}
@@ -1260,7 +1260,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l67
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1271,7 +1271,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,14}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation14}
@@ -1301,7 +1301,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l70
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1312,7 +1312,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,15}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation16}
@@ -1342,7 +1342,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l73
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1353,7 +1353,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,16}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation17}
@@ -1383,7 +1383,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l76
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1394,7 +1394,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,17}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation18}
@@ -1424,7 +1424,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l79
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1435,7 +1435,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,18}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation19}
@@ -1465,7 +1465,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l82
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1476,7 +1476,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,19}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation20}
@@ -1506,7 +1506,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l85
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1517,7 +1517,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,20}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Operation21}
@@ -1547,7 +1547,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l88
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1558,7 +1558,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,21}
    |original_def_cmdname:{deftypeop}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C2
        {normal_text:Command}
@@ -1587,7 +1587,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l91
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1598,7 +1598,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,22}
    |original_def_cmdname:{defun}
     *line_arg C11
-     (a){spaces_before_argument: }
+     (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -1623,7 +1623,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l94
    |text_arg:{defun}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defun}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1634,7 +1634,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,23}
    |original_def_cmdname:{deffn}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l96
@@ -1662,7 +1662,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l97
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1673,7 +1673,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,24}
    |original_def_cmdname:{deffn}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l99
@@ -1701,7 +1701,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l100
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1712,7 +1712,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,5}
    |original_def_cmdname:{defvr}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l102
@@ -1740,7 +1740,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l103
    |text_arg:{defvr}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defvr}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1751,7 +1751,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,6}
    |original_def_cmdname:{defvr}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l105
@@ -1779,7 +1779,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l106
    |text_arg:{defvr}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defvr}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1790,7 +1790,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,25}
    |original_def_cmdname:{deftypefn}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l108
@@ -1824,7 +1824,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l109
    |text_arg:{deftypefn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1835,7 +1835,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,26}
    |original_def_cmdname:{deftypefn}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l111
@@ -1869,7 +1869,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l112
    |text_arg:{deftypefn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1880,7 +1880,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,7}
    |original_def_cmdname:{deftypevr}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l114
@@ -1914,7 +1914,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l115
    |text_arg:{deftypevr}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypevr}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1925,7 +1925,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,8}
    |original_def_cmdname:{deftypevr}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l117
@@ -1959,7 +1959,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l118
    |text_arg:{deftypevr}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypevr}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1970,7 +1970,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{tp,2}
    |original_def_cmdname:{deftp}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l120
@@ -1998,7 +1998,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l121
    |text_arg:{deftp}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftp}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2009,7 +2009,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{tp,3}
    |original_def_cmdname:{deftp}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l123
@@ -2037,7 +2037,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l124
    |text_arg:{deftp}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftp}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2048,7 +2048,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,9}
    |original_def_cmdname:{defcv}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l126
@@ -2082,7 +2082,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l127
    |text_arg:{defcv}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defcv}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2093,7 +2093,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{tp,4}
    |original_def_cmdname:{deftp}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l129
@@ -2127,7 +2127,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l130
    |text_arg:{deftp}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftp}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2138,7 +2138,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,10}
    |original_def_cmdname:{deftypecv}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l132
@@ -2178,7 +2178,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l133
    |text_arg:{deftypecv}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypecv}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2189,7 +2189,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{vr,11}
    |original_def_cmdname:{deftypecv}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l135
@@ -2229,7 +2229,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l136
    |text_arg:{deftypecv}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypecv}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2240,7 +2240,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,27}
    |original_def_cmdname:{defop}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l138
@@ -2274,7 +2274,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l139
    |text_arg:{defop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2285,7 +2285,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,28}
    |original_def_cmdname:{defop}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l141
@@ -2319,7 +2319,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l142
    |text_arg:{defop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2330,7 +2330,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,29}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l144
@@ -2370,7 +2370,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l145
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2381,7 +2381,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,30}
    |original_def_cmdname:{deftypeop}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l147
@@ -2421,7 +2421,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l148
    |text_arg:{deftypeop}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2432,7 +2432,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,31}
    |original_def_cmdname:{deftypefn}
     *line_arg C15
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l150
        {normal_text:code then var}
@@ -2472,7 +2472,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l151
    |text_arg:{deftypefn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2483,7 +2483,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    |index_entry:I{fn,32}
    |original_def_cmdname:{deftypefn}
     *line_arg C15
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l153
        {normal_text:var then code}
@@ -2523,7 +2523,7 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
    *normal_command@end C1 l154
    |text_arg:{deftypefn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2531,14 +2531,14 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
   |global_command_number:{1}
   |heading_number:{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Functions}
     {ignorable_space_after:\\n}
   *normal_command@printindex C1 l157
   |global_command_number:{1}
   |misc_args:A{fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2546,14 +2546,14 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
   |global_command_number:{2}
   |heading_number:{3}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Types}
     {ignorable_space_after:\\n}
   *normal_command@printindex C1 l160
   |global_command_number:{2}
   |misc_args:A{tp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:tp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2561,14 +2561,14 @@ $result_tree_text{'all_commands_delimiters_printindex'} = '*document_root C3
   |global_command_number:{3}
   |heading_number:{4}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Variables}
     {ignorable_space_after:\\n}
   *normal_command@printindex C1 l163
   |global_command_number:{3}
   |misc_args:A{vr}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:vr}
     {ignorable_space_after:\\n}
 ';

@@ -22,7 +22,7 @@ FastForward: [U1]
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -42,7 +42,7 @@ Up: [U0]
  |target_identifier:{unnumbered}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:unnumbered}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -64,7 +64,7 @@ Up: [U0]
  |target_identifier:{First-chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:First chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -84,7 +84,7 @@ Up: [U2]
  |target_identifier:{second}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:second}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -106,7 +106,7 @@ Up: [U0]
  |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -126,7 +126,7 @@ Up: [U4]
  |target_identifier:{Section-of-chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Section of chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -147,7 +147,7 @@ Up: [U5]
  |target_identifier:{subsection-1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:subsection 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -168,7 +168,7 @@ Up: [U5]
  |target_identifier:{subsection-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:subsection 2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -187,7 +187,7 @@ Up: [U0]
  |target_identifier:{Chapter-2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter 2}
     {ignorable_space_after:\\n}
 ';

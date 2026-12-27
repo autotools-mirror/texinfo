@@ -20,7 +20,7 @@ $result_tree_text{'text_arguments'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -30,13 +30,13 @@ $result_tree_text{'text_arguments'} = '*document_root C1
    >linemacro_expansion<start;1>
     >*linemacro_call@nospace C3
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:X}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:Y}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:Z}
    *normal_command@bullet C1 l5:@nospace
     *brace_container

@@ -17,7 +17,7 @@ $result_tree_text{'uref_in_ref'} = '*document_root C1
     |node_content:A{0|0}
      {normal_text:(file)node}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cross ref with uref }
      *normal_command@uref C2 l1
       *brace_arg C1
@@ -25,7 +25,7 @@ $result_tree_text{'uref_in_ref'} = '*document_root C1
       *brace_arg C1
        {normal_text:uref1}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:title with uref2 }
      *normal_command@uref C2 l1
       *brace_arg C1
@@ -33,7 +33,7 @@ $result_tree_text{'uref_in_ref'} = '*document_root C1
       *brace_arg C1
        {normal_text:uref2}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:info file with uref3 }
      *normal_command@uref C2 l1
       *brace_arg C1
@@ -41,7 +41,7 @@ $result_tree_text{'uref_in_ref'} = '*document_root C1
       *brace_arg C1
        {normal_text:uref3}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:printed manual with uref4 }
      *normal_command@uref C2 l1
       *brace_arg C1

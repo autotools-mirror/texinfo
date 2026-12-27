@@ -17,7 +17,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:part before}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l6 {top}
@@ -37,14 +37,14 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l9
     {normal_text:* }
     *menu_entry_node C1
@@ -68,7 +68,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
    *normal_command@end C1 l11
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:part I}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |target_identifier:{chap-in-Top-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap in Top node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Part II}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -114,7 +114,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |target_identifier:{part-chapter-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:part chapter node}
     {ignorable_space_after:\\n}
  *normal_command@part C4 l24 {part III}
@@ -123,7 +123,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{6}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:part III}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{7}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter with part node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -146,7 +146,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{8}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Part IV}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -159,7 +159,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{9}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Part V}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -173,7 +173,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |target_identifier:{with-part-no-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:with part no node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -183,7 +183,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{11}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Part VI}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -195,7 +195,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |target_identifier:{node-between-part-and-chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node between part and chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -205,7 +205,7 @@ $result_tree_text{'non_empty_part_no_top_node_output'} = '*document_root C16
  |section_number:{12}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter after part node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

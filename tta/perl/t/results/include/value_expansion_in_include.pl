@@ -13,38 +13,38 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
   *preamble C9
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:testvar}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:incl-incl.txi}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:test - in the variable name, and concatenation of text after.}
      {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:test-var}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:incl-incl.tx}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:test - in the variable name, and concatenation of text before and after.}
      {ignorable_space_after:\\n}
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:test_var}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:ncl-incl.tx}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@node C18 l11 {chap}
@@ -62,7 +62,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     >*normal_command@include C1 l13
     >|text_arg:{incl-incl.txi}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >>SOURCEMARKS
       >>value_expansion<start;1><p:1>{incl-incl.txi}
        >>*normal_command@value C1
@@ -97,7 +97,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
   |input_encoding_name:{utf-8}
   |text_arg:{incl-incl.txi}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{incl-incl.txi}
      >*normal_command@value C1
@@ -116,7 +116,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     >*normal_command@include C1 l18
     >|text_arg:{incl-incl.txi}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >>SOURCEMARKS
       >>value_expansion<start;3><p:1>{incl-incl.tx}
        >>*normal_command@value C1
@@ -140,7 +140,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
   |input_encoding_name:{utf-8}
   |text_arg:{incl-incl.txi}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{incl-incl.tx}
      >*normal_command@value C1
@@ -159,7 +159,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     >*normal_command@include C1 l23
     >|text_arg:{incl-incl.txi}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:incl-incl.txi}
       >>SOURCEMARKS
       >>value_expansion<start;5><p:1>{ncl-incl.tx}
@@ -182,7 +182,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
   |input_encoding_name:{utf-8}
   |text_arg:{incl-incl.txi}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:incl-incl.txi}
     >SOURCEMARKS
     >value_expansion<start;6><p:1>{ncl-incl.tx}

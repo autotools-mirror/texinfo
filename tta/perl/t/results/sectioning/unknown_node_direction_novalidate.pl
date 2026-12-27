@@ -13,19 +13,19 @@ $result_tree_text{'unknown_node_direction_novalidate'} = '*document_root C2
   *preamble C2
    *normal_command@novalidate C1 l1
     *line_following_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {one arg2}
  |node_number:{1}
  |target_identifier:{one-arg2}
   *arguments_line C2
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:one arg2}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{two-arg}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:two arg}
     {ignorable_space_after:\\n}
 ';

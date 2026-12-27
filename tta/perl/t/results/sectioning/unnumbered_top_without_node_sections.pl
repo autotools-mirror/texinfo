@@ -23,7 +23,7 @@ NodeUp: (dir)
  |target_identifier:{a-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a node}
    *line_arg
    *line_arg
@@ -38,7 +38,7 @@ NodeUp: (dir)
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:unnumbered}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -61,7 +61,7 @@ Prev: [U0]
  |target_identifier:{top-section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -80,7 +80,7 @@ NodeUp: (dir)
  |target_identifier:{second}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:second}
    *line_arg
    *line_arg
@@ -96,7 +96,7 @@ NodeUp: (dir)
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

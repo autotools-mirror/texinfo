@@ -14,7 +14,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
    *normal_command@copying C3 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C2
      *normal_command@ref C1 l2
       *brace_arg C1
@@ -25,7 +25,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
     *normal_command@end C1 l3
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 l6 {top}
@@ -42,19 +42,19 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l8
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l10
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l11
     {normal_text:* }
     *menu_entry_node C1
@@ -68,7 +68,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
    *normal_command@end C1 l12
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -77,7 +77,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
  |target_identifier:{GFDL}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:GFDL}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l15 {GFDL}
@@ -86,7 +86,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:GFDL}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

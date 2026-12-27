@@ -31,7 +31,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     *normal_command@end C1 l14
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
   *normal_command@example C3 l18
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C50
     {normal_text:Example\\n}
     {normal_text:Some text }
@@ -169,14 +169,14 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
    *normal_command@end C1 l21
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C5 l23
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C9
     {normal_text:Quotation\\n}
     {normal_text:Some text }
@@ -244,7 +244,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
    *normal_command@end C1 l26
    |text_arg:{quotation}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

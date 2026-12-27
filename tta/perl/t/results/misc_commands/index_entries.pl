@@ -14,21 +14,21 @@ $result_tree_text{'index_entries'} = '*document_root C1
   *index_entry_command@cindex C1 l1
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cindex entry}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defindex C1 l3
   |misc_args:A{truc}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:truc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@trucindex C1 l5
   |index_entry:I{truc,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:index truc}
     {ignorable_space_after:\\n}
 ';

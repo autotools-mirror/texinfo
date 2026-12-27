@@ -14,12 +14,12 @@ $result_tree_text{'multiple_defline'} = '*document_root C1
   *normal_command@defblock C6 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defline C1 l2
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C9
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Funoid}
@@ -42,7 +42,7 @@ $result_tree_text{'multiple_defline'} = '*document_root C1
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *line_arg C12
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Funnyoid}
@@ -69,7 +69,7 @@ $result_tree_text{'multiple_defline'} = '*document_root C1
    *normal_command@end C1 l8
    |text_arg:{defblock}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}
 ';

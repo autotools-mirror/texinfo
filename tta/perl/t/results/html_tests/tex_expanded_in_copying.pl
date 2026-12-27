@@ -14,23 +14,23 @@ $result_tree_text{'tex_expanded_in_copying'} = '*document_root C1
    *normal_command@copying C3 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@tex C3 l2
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
      *rawpreformatted C1
       {normal_text:aa\\n}
      *normal_command@end C1 l4
      |text_arg:{tex}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:tex}
        {ignorable_space_after:\\n}
     *normal_command@end C1 l5
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
 ';

@@ -281,7 +281,7 @@ my %upper_case_commands = (
 
 my %ignorable_space_types;
 foreach my $type (
-            'spaces_before_argument',
+            'ignorable_leading_space',
             'ignorable_space_after',
             'ignorable_delimiter',
     ) {
@@ -2901,7 +2901,7 @@ sub _convert($$) {
       return;
     # ignoreable spaces
     } elsif (exists($ignorable_space_types{$type})) {
-      if ($type eq 'spaces_before_argument'
+      if ($type eq 'ignorable_leading_space'
           and $element->{'text'} =~ /\f/) {
         my $result = _get_form_feeds($element->{'text'});
         _stream_output($self, $result);
@@ -3376,7 +3376,7 @@ sub _convert($$) {
           my $format;
           if (defined($args) and defined($args->[0])) {
             foreach my $content (@{$args->[0]->{'contents'}}) {
-              if ($content->{'type'} ne 'spaces_before_argument'
+              if ($content->{'type'} ne 'ignorable_leading_space'
                   and exists($content->{'text'})) {
                 $format = $content->{'text'};
                 last;
@@ -3972,7 +3972,7 @@ sub _convert($$) {
                     _convert($self, $subelement);
                   }
                   last;
-                } elsif ($content->{'type'} ne 'spaces_before_argument') {
+                } elsif ($content->{'type'} ne 'ignorable_leading_space') {
                   _convert($self, $content);
                   last;
                 }

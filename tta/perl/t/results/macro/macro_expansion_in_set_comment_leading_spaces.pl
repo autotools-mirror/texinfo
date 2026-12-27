@@ -20,7 +20,7 @@ $result_tree_text{'macro_expansion_in_set_comment_leading_spaces'} = '*document_
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,15 +31,15 @@ $result_tree_text{'macro_expansion_in_set_comment_leading_spaces'} = '*document_
       >{raw:v}
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:flag}
     *line_following_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:v}
      {ignorable_space_after: }
      *normal_command@comment C1
       *line_following_arg C3
-       {spaces_before_argument:  }
+       {ignorable_leading_space:  }
        >SOURCEMARKS
        >macro_expansion<end;1><p:1>
        {raw:here}

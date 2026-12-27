@@ -20,7 +20,7 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
     >*normal_command@ifclear C1 l5
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:aa}
        >{ignorable_space_after:\\n}
   *paragraph C2
@@ -38,7 +38,7 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:text\\n  @end ifclear}
       >{ignorable_delimiter:}}
@@ -48,7 +48,7 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
     >*normal_command@end C1 l7:@lm
     >|text_arg:{ifclear}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifclear}
       >>SOURCEMARKS
       >>linemacro_expansion<end;1><p:7>
@@ -59,14 +59,14 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
    >*normal_command@ifset C3 l9
     >*arguments_line C1
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:b}
       >{ignorable_space_after:\\n}
     >{raw:@lm {text\\n}
     >*normal_command@end C1 l11
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
   {empty_line:\\n}

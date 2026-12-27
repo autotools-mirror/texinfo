@@ -16,14 +16,14 @@ $result_tree_text{'menu_title_before_entries'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_comment C1
     *preformatted C1
      {normal_text:Horizontal space\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'menu_title_before_entries'} = '*document_root C3
    *normal_command@end C1 l6
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'menu_title_before_entries'} = '*document_root C3
  |target_identifier:{chap-subnode}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap subnode}
     {ignorable_space_after:\\n}
 ';

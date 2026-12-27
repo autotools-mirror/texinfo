@@ -19,7 +19,7 @@ $result_tree_text{'test_accents_sc_default'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 punctuation_small_case_accents_utf8.texi:l4 {top section}
@@ -27,7 +27,7 @@ $result_tree_text{'test_accents_sc_default'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'test_accents_sc_default'} = '*document_root C5
  |target_identifier:{node-chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:node chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C11 punctuation_small_case_accents_utf8.texi:l7 {chapter}
@@ -45,7 +45,7 @@ $result_tree_text{'test_accents_sc_default'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

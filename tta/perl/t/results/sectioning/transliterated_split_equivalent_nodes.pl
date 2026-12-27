@@ -22,14 +22,14 @@ NodeForward: [U1]
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l3
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -67,7 +67,7 @@ NodeForward: [U1]
    *normal_command@end C1 l7
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -87,7 +87,7 @@ NodeBack: [U0]
  |target_identifier:{_00e3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@~ C1 l9
      *following_arg C1
       {normal_text:a}
@@ -97,7 +97,7 @@ NodeBack: [U0]
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@~ C1 l10
      *following_arg C1
       {normal_text:a}
@@ -120,7 +120,7 @@ NodeBack: [U1]
  |target_identifier:{n}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:n}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -138,7 +138,7 @@ NodeBack: [U2]
  |target_identifier:{_00e2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@^ C1 l14
      *following_arg C1
       {normal_text:a}

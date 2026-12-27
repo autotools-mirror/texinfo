@@ -145,8 +145,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
 
           push_context (ct_base, cmd);
 
-          space_e
-            = new_text_element (ET_spaces_before_argument);
+          space_e = new_text_element (ET_ignorable_leading_space);
 
           add_to_contents_as_array (current, space_e);
 
@@ -546,7 +545,7 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
           || closed_cmd == CM_seealso)
         {
           ELEMENT *e;
-          e = new_text_element (ET_spaces_before_argument);
+          e = new_text_element (ET_ignorable_leading_space);
           add_to_contents_as_array (current, e);
         }
 
@@ -606,7 +605,7 @@ handle_comma (ELEMENT *current, const char **line_inout)
               for (i = 0; i < current->e.c->contents.number; i++)
                 {
                   const ELEMENT *content = current->e.c->contents.list[i];
-                  if (content->type != ET_spaces_before_argument)
+                  if (content->type != ET_ignorable_leading_space)
                     {
                       if (type_data[content->type].flags & TF_text)
                         {

@@ -17,7 +17,7 @@ $result_tree_text{'on_def_line'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C8
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l1
        *normal_command@anchor C1 l1
@@ -44,7 +44,7 @@ $result_tree_text{'on_def_line'} = '*document_root C1
       *def_line_arg C1
        *normal_command@exdent C1 l1
         *line_arg C3
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:exdent}
          {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l2
@@ -52,7 +52,7 @@ $result_tree_text{'on_def_line'} = '*document_root C1
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
     *line_arg C8
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l2
        *normal_command@anchor C1 l2
@@ -79,13 +79,13 @@ $result_tree_text{'on_def_line'} = '*document_root C1
       *def_line_arg C1
        *normal_command@exdent C1 l2
         *line_arg C3
-         {spaces_before_argument: }
+         {ignorable_leading_space: }
          {normal_text:exdentx}
          {ignorable_space_after:\\n}
    *normal_command@end C1 l3
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
 ';

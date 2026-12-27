@@ -16,7 +16,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l7 {Chap1}
@@ -45,7 +45,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
  |target_identifier:{sec}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec}
     {ignorable_space_after:\\n}
  *normal_command@section C4 l12 {sec1}
@@ -66,7 +66,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
  |target_identifier:{chap2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap2}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l17 {Chap2}
@@ -87,7 +87,7 @@ $result_tree_text{'sectioning_test_ref'} = '*document_root C9
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

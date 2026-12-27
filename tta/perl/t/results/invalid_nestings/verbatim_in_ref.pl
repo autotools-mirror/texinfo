@@ -16,7 +16,7 @@ $result_tree_text{'verbatim_in_ref'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -25,16 +25,16 @@ $result_tree_text{'verbatim_in_ref'} = '*document_root C2
     *brace_arg C1
      {normal_text:first}
     *brace_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
   *normal_command@verbatim C3 l4
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:verbat text\\n}
    *normal_command@end C1 l6
    |text_arg:{verbatim}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
   {empty_line:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
    *normal_command@tex C3 l2
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *elided_rawpreformatted C7
      {raw:@anchor{a\\n}
      {raw:\\n}
@@ -28,14 +28,14 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
     *normal_command@end C1 l10
     |text_arg:{tex}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:tex}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@html C3 l12
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C5
      *normal_command@anchor C1 l13
      |target_identifier:{ha-hb}
@@ -54,7 +54,7 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
     *normal_command@end C1 l20
     |text_arg:{html}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}
 ';

@@ -26,9 +26,9 @@ $result_tree_text{'ref_empty_node'} = '*document_root C1
     *brace_arg
     *brace_arg
     *brace_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Manual}
    {normal_text: }
    *normal_command@inforef C3 l2
@@ -39,18 +39,18 @@ $result_tree_text{'ref_empty_node'} = '*document_root C1
    {normal_text:\\n}
    *normal_command@xref C5 l3
     *brace_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Bidule}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Truc}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:file}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Printed}
    {normal_text:.\\n}
 ';

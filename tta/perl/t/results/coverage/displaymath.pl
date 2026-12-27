@@ -16,7 +16,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
   *normal_command@displaymath C7 l2
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {normal_text:--}
    *balanced_braces C1 l3
     {normal_text:{x^i}}
@@ -27,7 +27,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    *normal_command@end C1 l4
    |text_arg:{displaymath}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:displaymath}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
   *normal_command@displaymath C8 l7
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@code C1 l8
     *brace_container C1
      {normal_text:math code}
@@ -54,7 +54,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    *normal_command@end C1 l9
    |text_arg:{displaymath}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:displaymath}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
   *normal_command@displaymath C10 l12
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {normal_text: \\underline}
    *balanced_braces C3 l13
     {normal_text:{}
@@ -87,7 +87,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    *normal_command@end C1 l14
    |text_arg:{displaymath}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:displaymath}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -96,17 +96,17 @@ $result_tree_text{'displaymath'} = '*document_root C1
   *normal_command@displaymath C4 l17
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:comment in displaymath}
      {ignorable_space_after:\\n}
    {normal_text:a/2\\n}
    *normal_command@end C1 l20
    |text_arg:{displaymath}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:displaymath}
      {ignorable_space_after:\\n}
 ';

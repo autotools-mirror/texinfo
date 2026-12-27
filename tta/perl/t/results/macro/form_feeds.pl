@@ -20,7 +20,7 @@ $result_tree_text{'form_feeds'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'form_feeds'} = '*document_root C1
     *normal_command@end C1 l7
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -44,10 +44,10 @@ $result_tree_text{'form_feeds'} = '*document_root C1
     >*macro_call@mymacro C3
      >{spaces_after_cmd_before_arg:  \\f}
      >*brace_arg C2
-      >{spaces_before_argument: \\f }
+      >{ignorable_leading_space: \\f }
       >{raw:arg1\\f}
      >*brace_arg C2
-      >{spaces_before_argument:\\f }
+      >{ignorable_leading_space:\\f }
       >{raw:arg2}
   {empty_line:\\f}
   {spaces_before_paragraph: }
@@ -62,7 +62,7 @@ $result_tree_text{'form_feeds'} = '*document_root C1
    >macro_expansion<start;2>
     >*macro_call_line@oneargmacro C1
      >*line_arg C2
-      >{spaces_before_argument: \\f \\f }
+      >{ignorable_leading_space: \\f \\f }
       >{normal_text:a@{rgline}
    *normal_command@{
    {normal_text:rgline v\\n}

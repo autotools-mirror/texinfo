@@ -14,17 +14,17 @@ $result_tree_text{'bye_on_end_command_line'} = '*document_root C2
   *normal_command@cartouche C3 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:in cartouche.\\n}
    *normal_command@end C1 l3
    |text_arg:{cartouche}
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cartouche}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

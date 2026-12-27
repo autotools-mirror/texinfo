@@ -17,7 +17,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{defun}
     *line_arg C11
-     (a){spaces_before_argument: }
+     (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -48,7 +48,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
    |not_after_command:{1}
    |original_def_cmdname:{deffnx}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l2
        {normal_text:type}
@@ -81,7 +81,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
    *normal_command@end C1 l6
    |text_arg:{defun}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defun}
      {ignorable_space_after:\\n}
 ';

@@ -203,7 +203,7 @@ text_contents_to_plain_text (ELEMENT *e, int *superfluous_arg)
       const ELEMENT *e1 = e->e.c->contents.list[i];
       if (type_data[e1->type].flags & TF_text)
         {
-          if (e1->type == ET_spaces_before_argument
+          if (e1->type == ET_ignorable_leading_space
               || e1->type == ET_ignorable_space_after)
             continue;
           if (e1->e.text->end > 0)
@@ -663,7 +663,7 @@ begin_paragraph (ELEMENT *current)
               && child->e.c->cmd
               && parsed_command_data(child->e.c->cmd).flags & CF_close_paragraph)
             break;
-          /* after an indent there are spaces_before_argument
+          /* after an indent there are ignorable_leading_space
              skip through spaces only text element that could be there */
           if (type_data[child->type].flags & TF_text) {}
           else if (child->e.c->cmd == CM_indent
@@ -831,7 +831,7 @@ merge_text (ELEMENT *current, const char *text, size_t len_text,
   /* Is there a non-whitespace character in the line? */
   if (leading_spaces < len_text)
     {
-      /* empty_line, spaces_before_argument */
+      /* empty_line, ignorable_leading_space */
       if (type_data[last_elt_type].flags & TF_leading_space)
         {
           if (leading_spaces)
@@ -962,7 +962,7 @@ abort_empty_line (ELEMENT *current)
   ELEMENT *last_child = last_contents_child (current);
 
   if (last_child
-      /* empty_line, spaces_before_argument */
+      /* empty_line, ignorable_leading_space */
       && type_data[last_child->type].flags & TF_leading_space)
     {
       do_abort_empty_line (current, last_child);
@@ -1106,10 +1106,10 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
       if (type_data[content->type].flags & TF_text)
         {
           ELEMENT *spaces_element
-            = isolate_leading_spaces_element (ET_spaces_before_argument,
+            = isolate_leading_spaces_element (ET_ignorable_leading_space,
                                               content);
           if (spaces_element == content)
-            spaces_element->type = ET_spaces_before_argument;
+            spaces_element->type = ET_ignorable_leading_space;
           else
             {
               if (spaces_element)
@@ -1134,7 +1134,7 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
         {
           ELEMENT *spaces_element;
 
-          if (last_element->type == ET_spaces_before_argument)
+          if (last_element->type == ET_ignorable_leading_space)
             break;
 
           spaces_element

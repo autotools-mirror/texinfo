@@ -20,14 +20,14 @@ $result_tree_text{'index_nodes'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_nodes.texi:l4
   |element_node:{Top}
   |index_entry:I{cp,1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:entry a}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |global_command_number:{1}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |global_command_number:{2}
   |misc_args:A{fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -54,14 +54,14 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |global_command_number:{3}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 index_nodes.texi:l14
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 index_nodes.texi:l15
     {normal_text:* }
     *menu_entry_node C1
@@ -75,7 +75,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
    *normal_command@end C1 index_nodes.texi:l16
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
  |target_identifier:{chap-first}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap first}
    *line_arg
    *line_arg C1
@@ -95,7 +95,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{Top}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   *paragraph C5
@@ -104,28 +104,28 @@ $result_tree_text{'index_nodes'} = '*document_root C7
    |element_node:{chap-first}
    |index_entry:I{cp,2}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:entry in node}
      {ignorable_space_after:\\n}
    *index_entry_command@cindex C1 index_nodes.texi:l21
    |element_node:{chap-first}
    |index_entry:I{cp,3}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:! entry in node}
      {ignorable_space_after:\\n}
    *index_entry_command@findex C1 index_nodes.texi:l22
    |element_node:{chap-first}
    |index_entry:I{fn,1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:fun in node}
      {ignorable_space_after:\\n}
    *index_entry_command@cindex C1 index_nodes.texi:l23
    |element_node:{chap-first}
    |index_entry:I{cp,4}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:entry in node}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -133,14 +133,14 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |global_command_number:{4}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 index_nodes.texi:l27
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 index_nodes.texi:l28
     {normal_text:* }
     *menu_entry_node C1
@@ -154,7 +154,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
    *normal_command@end C1 index_nodes.texi:l29
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -164,7 +164,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
  |target_identifier:{second}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:second}
    *line_arg
    *line_arg
@@ -176,7 +176,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   *normal_command@menu C4 index_nodes.texi:l32
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 index_nodes.texi:l33
     {normal_text:* }
     *menu_entry_node C1
@@ -200,7 +200,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
    *normal_command@end C1 index_nodes.texi:l35
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -208,7 +208,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |global_command_number:{5}
   |misc_args:A{fn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -217,19 +217,19 @@ $result_tree_text{'index_nodes'} = '*document_root C7
  |target_identifier:{another}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:another}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{a-node}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a node}
    *line_arg C3
    |node_content:A{1|1}
    |normalized_target:{second}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:second}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -237,21 +237,21 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |element_node:{another}
   |index_entry:I{cp,5}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:something}
     {ignorable_space_after:\\n}
   *index_entry_command@findex C1 index_nodes.texi:l42
   |element_node:{another}
   |index_entry:I{fn,2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:somewhere}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_nodes.texi:l43
   |element_node:{another}
   |index_entry:I{cp,6}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:another}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -261,15 +261,15 @@ $result_tree_text{'index_nodes'} = '*document_root C7
  |target_identifier:{a-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a node}
    *line_arg C2
    |node_content:A{1|1}
    |normalized_target:{another}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:another}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C2
    |node_content:A{0|0}
    |normalized_target:{second}
@@ -279,7 +279,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |element_node:{a-node}
   |index_entry:I{cp,7}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:entry after printindex}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -287,7 +287,7 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |global_command_number:{6}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -295,14 +295,14 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |element_node:{a-node}
   |index_entry:I{fn,3}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a function}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_nodes.texi:l51
   |element_node:{a-node}
   |index_entry:I{cp,8}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:a concept a node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -310,13 +310,13 @@ $result_tree_text{'index_nodes'} = '*document_root C7
   |global_command_number:{7}
   |misc_args:A{cp}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

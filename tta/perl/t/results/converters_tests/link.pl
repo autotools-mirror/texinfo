@@ -16,7 +16,7 @@ $result_tree_text{'link'} = '*document_root C4
  |target_identifier:{One}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:One}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l2 {ONEX}
@@ -25,7 +25,7 @@ $result_tree_text{'link'} = '*document_root C4
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ONEX}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'link'} = '*document_root C4
  |target_identifier:{Two}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Two}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'link'} = '*document_root C4
    |global_command_number:{1}
    |misc_args:A{off}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:off}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'link'} = '*document_root C4
     |normalized_target:{One}
      {normal_text:One}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:label}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'link'} = '*document_root C4
    |global_command_number:{2}
    |misc_args:A{on}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:on}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'link'} = '*document_root C4
     |normalized_target:{One}
      {normal_text:One}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:label}
    {normal_text:\\n}
   {empty_line:\\n}

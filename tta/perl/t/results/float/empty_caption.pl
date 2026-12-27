@@ -18,21 +18,21 @@ $result_tree_text{'empty_caption'} = '*document_root C1
   |target_identifier:{b}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:a}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:b}
      {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:In float A, B\\n}
    *normal_command@caption C1 l3
     *brace_command_context
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l4
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -43,20 +43,20 @@ $result_tree_text{'empty_caption'} = '*document_root C1
   |target_identifier:{c}
    *arguments_line C2
     *line_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:c}
      {ignorable_space_after:\\n}
    *paragraph C1
     {normal_text:In float , C\\n}
    *normal_command@shortcaption C1 l8
     *brace_command_context
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -65,19 +65,19 @@ $result_tree_text{'empty_caption'} = '*document_root C1
   |global_command_number:{3}
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In float\\n}
    *normal_command@shortcaption C1 l13
     *brace_command_context
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@caption C1 l14
     *brace_command_context
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l15
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
 ';

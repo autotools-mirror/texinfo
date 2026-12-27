@@ -15,7 +15,7 @@ $result_tree_text{'appendix_translated'} = '*document_root C4
    |global_command_number:{1}
    |text_arg:{es}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:es}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'appendix_translated'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l4 {top}
@@ -32,7 +32,7 @@ $result_tree_text{'appendix_translated'} = '*document_root C4
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -43,14 +43,14 @@ $result_tree_text{'appendix_translated'} = '*document_root C4
  |target_identifier:{dernier}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:dernier}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l8
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

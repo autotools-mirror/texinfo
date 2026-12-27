@@ -14,7 +14,7 @@ $result_tree_text{'example_in_cartouche'} = '*document_root C1
   *normal_command@cartouche C5 l1
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:Normal cartouche\\n}
    {empty_line:\\n}
@@ -23,31 +23,31 @@ $result_tree_text{'example_in_cartouche'} = '*document_root C1
    *normal_command@end C1 l5
    |text_arg:{cartouche}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cartouche}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@cartouche C3 l7
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@example C3 l8
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *preformatted C2
      {normal_text:% pwd\\n}
      {normal_text:/usr/local/share/emacs\\n}
     *normal_command@end C1 l11
     |text_arg:{example}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:example}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{cartouche}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:cartouche}
      {ignorable_space_after:\\n}
 ';

@@ -16,7 +16,7 @@ $result_tree_text{'file_name_conflict_with_section'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {top}
@@ -24,14 +24,14 @@ $result_tree_text{'file_name_conflict_with_section'} = '*document_root C4
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{Chap}
    *brace_arg C1
     {normal_text:Chap}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l5 {Chap}
  |section_heading_number:{1}
@@ -39,7 +39,7 @@ $result_tree_text{'file_name_conflict_with_section'} = '*document_root C4
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
 ';

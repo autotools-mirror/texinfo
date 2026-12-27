@@ -569,28 +569,30 @@ needed.
 =item ignorable_space_after text
 
 Spaces after @-command arguments before a comma, a closing brace or at end of
-line.  Spaces appearing before an @-command that are ignorable (spaces
-appearing before a C<@subentry> on an index command line) and spaces within an
-index @-command before an @-command interrupting the
-index command, when there are only spaces after the interrupting
-@-command.
+line.  Ignorable spaces appearing after an @-command opening or after the
+argument before an @-command, mainly spaces on an index command line
+appearing before a C<@subentry> or before an @-command interrupting the
+index command, such as C<@sortas> when there are only spaces after the
+interrupting @-command.
 
 =item spaces_after_cmd_before_arg text
 
 Spaces following an @-command before the argument (for accent commands)
 or before the opening brace.
 
-=item spaces_before_argument text
+=item ignorable_leading_space text
 
 Spaces following the opening brace of some @-commands with braces and
 bracketed content type, spaces following @-commands for line commands and block
-command taking Texinfo as argument, spaces following comma delimited
-arguments and spaces appearing after an @-command without braces that does not
+command taking Texinfo as argument and spaces following comma delimited
+arguments.
+
+Spaces appearing after an @-command without braces that does not
 take argument on the line, but which is followed by ignorable
 spaces, such as C<@item> in C<@itemize> or C<@multitable>, or C<@noindent>.
-Also spaces appearing after a closing brace, for some rare commands for which
-this space should be ignorable (like C<@caption> or C<@sortas>).
 
+Spaces appearing after a closing brace, for some rare commands for which
+this space should be ignorable (like C<@caption> or C<@sortas>).
 
 =item spaces_before_paragraph
 

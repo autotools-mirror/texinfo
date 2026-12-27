@@ -13,7 +13,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
   *preamble C1
    *normal_command@settitle C1 l1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:heading between}
      {ignorable_space_after:\\n}
  *normal_command@node C1 l2 {Chapter}
@@ -21,7 +21,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
  |target_identifier:{Chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 l3 {Chapter}
@@ -30,7 +30,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Topic}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
  |target_identifier:{Section}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Section}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l8 {Section}
@@ -56,7 +56,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

@@ -20,7 +20,7 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -30,13 +30,13 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mycommand C3
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:@anchor{aa}}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:definite}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:and @code{more}}
   *normal_command@anchor C1 l5:@mycommand
   |target_identifier:{aa}
@@ -57,15 +57,15 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    >linemacro_expansion<start;2><p:10>
     >*linemacro_call@mycommand C3
      >*linemacro_arg C4
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:a\\n  protected}
       >{ignorable_delimiter:}}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:in}
      >*linemacro_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:@var{the\\n call}}
    {normal_text:  protected, in }
    *normal_command@var C1 l9:@mycommand

@@ -18,7 +18,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -29,10 +29,10 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
   |target_identifier:{label}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Text}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:label}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -62,11 +62,11 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
           *brace_container C1
            {normal_text:Note footnote}
          {normal_text:.}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
   |float_type:{Text}
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Text}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
   |float_type:{Text}
   |global_command_number:{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Text}
     {ignorable_space_after:\\n}
 ';

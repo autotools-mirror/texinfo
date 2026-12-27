@@ -15,14 +15,14 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
    |global_command_number:{1}
    |text_arg:{az}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:az}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l2
    |global_command_number:{1}
    |text_arg:{Latn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Latn}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
  *normal_command@top C3 l5 {top}
@@ -39,7 +39,7 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -60,20 +60,20 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{2}
   |text_arg:{sr}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sr}
     {ignorable_space_after:\\n}
   *normal_command@documentscript C1 l11
   |global_command_number:{2}
   |text_arg:{Latn}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Latn}
     {ignorable_space_after:\\n}
   *normal_command@documentlanguagevariant C1 l12
   |global_command_number:{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ekavsk}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -81,27 +81,27 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{3}
   |text_arg:{}
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguagevariant C1 l16
   |global_command_number:{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ijekavsk}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguagevariant C2 l18
   |global_command_number:{3}
    *line_arg C1
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentscript C1 l20
   |global_command_number:{4}
   |text_arg:{Cyrl}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Cyrl}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -109,7 +109,7 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{3}
   |text_arg:{fr}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fr}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -117,7 +117,7 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{4}
   |text_arg:{az}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:az}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -125,14 +125,14 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{5}
   |text_arg:{az}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:az}
     {ignorable_space_after:\\n}
   *normal_command@documentscript C1 l27
   |global_command_number:{5}
   |text_arg:{Cyrl}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Cyrl}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -140,7 +140,7 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{6}
   |text_arg:{Arab}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Arab}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -148,7 +148,7 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{7}
   |text_arg:{Cyrl}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Cyrl}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -156,7 +156,7 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{6}
   |text_arg:{fr_FR}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fr_FR}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -164,21 +164,21 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{7}
   |text_arg:{oc}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:oc}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguagevariant C1 l37
   |global_command_number:{4}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:aranes}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguagevariant C1 l39
   |global_command_number:{5}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:auvern}
     {ignorable_space_after:\\n}
 ';

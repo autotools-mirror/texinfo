@@ -16,7 +16,7 @@ $result_tree_text{'accentenc'} = '*document_root C3
    |input_encoding_name:{iso-8859-1}
    |text_arg:{ISO-8859-1}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ISO-8859-1}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'accentenc'} = '*document_root C3
  |target_identifier:{first}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
  *normal_command@top C77 l4 {top}
@@ -33,7 +33,7 @@ $result_tree_text{'accentenc'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -353,7 +353,7 @@ $result_tree_text{'accentenc'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:arg is command -- @dotless{i} is special-cased for HTML}
     {ignorable_space_after:\\n}
   *paragraph C3
@@ -394,7 +394,7 @@ $result_tree_text{'accentenc'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {raw:arg is command -- @dotless{j}}
     {ignorable_space_after:\\n}
   *paragraph C3

@@ -18,13 +18,13 @@ $result_tree_text{'sp'} = '*document_root C1
   *normal_command@sp C1 l2
   |misc_args:A{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   *normal_command@sp C1 l3
   |misc_args:A{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:2}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -32,7 +32,7 @@ $result_tree_text{'sp'} = '*document_root C1
   *normal_command@sp C1 l4
   |misc_args:A{1}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -42,18 +42,18 @@ $result_tree_text{'sp'} = '*document_root C1
     >*normal_command@ifnottex C1 l6
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
+       >{ignorable_leading_space:\\n}
   *normal_command@sp C1 l7
   >SOURCEMARKS
   >expanded_conditional_command<end;1>
    >*normal_command@end C1 l8
    >|text_arg:{ifnottex}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{normal_text:ifnottex}
      >{ignorable_space_after:\\n}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:2 a number after sp}
     {ignorable_space_after:\\n}
 ';

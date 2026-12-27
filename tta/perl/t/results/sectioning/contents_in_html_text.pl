@@ -17,7 +17,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
  |target_identifier:{Chap1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
  |target_identifier:{Sec-1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Sec 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -50,18 +50,18 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
  |target_identifier:{Chap2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chap2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@shortcontents C1 l9
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@contents C1 l10
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

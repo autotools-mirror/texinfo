@@ -16,7 +16,7 @@ $result_tree_text{'verbatiminclude_and_encoding'} = '*document_root C1
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:utf-8}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'verbatiminclude_and_encoding'} = '*document_root C1
   |input_encoding_name:{utf-8}
   |text_arg:{verbatim_encoded.texi}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:verbatim_encoded.texi}
     {ignorable_space_after:\\n}
 ';

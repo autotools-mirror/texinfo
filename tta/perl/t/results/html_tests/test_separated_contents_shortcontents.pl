@@ -14,14 +14,14 @@ $result_tree_text{'test_separated_contents_shortcontents'} = '*document_root C7
    *normal_command@contents C1 l1
    |global_command_number:{1}
     *line_following_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l4 {top}
@@ -29,7 +29,7 @@ $result_tree_text{'test_separated_contents_shortcontents'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'test_separated_contents_shortcontents'} = '*document_root C7
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l7 {chapter}
@@ -47,7 +47,7 @@ $result_tree_text{'test_separated_contents_shortcontents'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'test_separated_contents_shortcontents'} = '*document_root C7
  |target_identifier:{app}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:app}
     {ignorable_space_after:\\n}
  *normal_command@appendix C3 l10 {appendix}
@@ -65,14 +65,14 @@ $result_tree_text{'test_separated_contents_shortcontents'} = '*document_root C7
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:appendix}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@shortcontents C1 l12
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

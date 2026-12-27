@@ -72,7 +72,7 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
   *normal_command@example C3 l10
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C18
     *normal_command@code C1 l11
      *brace_container C1
@@ -134,14 +134,14 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
    *normal_command@end C1 l20
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l22
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C16
     *normal_command@kbd C1 l23
      *brace_container C1
@@ -199,7 +199,7 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
    *normal_command@end C1 l31
    |text_arg:{display}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:display}
      {ignorable_space_after:\\n}
 ';

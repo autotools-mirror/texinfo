@@ -17,7 +17,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -41,7 +41,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    *normal_command@end C1 l2
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -79,7 +79,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    *normal_command@end C1 l5
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffn}
     *line_arg C12
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -112,11 +112,11 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l7
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -126,7 +126,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |index_entry:I{fn,4}
    |original_def_cmdname:{deffn}
     *line_arg C12
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -149,13 +149,13 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l10
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:and after}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l11
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -165,7 +165,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |index_entry:I{fn,5}
    |original_def_cmdname:{deffn}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:a}
@@ -191,7 +191,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |index_entry:I{fn,6}
    |original_def_cmdname:{deffnx}
     *line_arg C11
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -217,7 +217,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |index_entry:I{fn,7}
    |original_def_cmdname:{deffnx}
     *line_arg C13
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -247,7 +247,7 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
    |index_entry:I{fn,8}
    |original_def_cmdname:{deffnx}
     *line_arg C12
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -270,13 +270,13 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l16
-       {spaces_before_argument:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l17
    |def_command:{deffn}
    |index_entry:I{fn,9}
    |original_def_cmdname:{deffnx}
     *line_arg C12
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -299,13 +299,13 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l17
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:and after}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l18
    |text_arg:{deffn}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
 ';

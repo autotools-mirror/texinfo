@@ -51,7 +51,7 @@ $result_tree_text{'commands'} = '*document_root C1
     *brace_arg C1
      {normal_text:a}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:b}
    {normal_text: }
    *normal_command@code C1 l5
@@ -67,7 +67,7 @@ $result_tree_text{'commands'} = '*document_root C1
   *index_entry_command@cindex C1 l8
   |index_entry:I{cp,1}
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:index entry ``in text\'\' }
     *normal_command@LaTeX C1 l8
      *brace_container
@@ -77,7 +77,7 @@ $result_tree_text{'commands'} = '*document_root C1
   |global_command_number:{1}
   |heading_number:{1}
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:majorheading }
     *normal_command@b C1 l10
      *brace_container C1

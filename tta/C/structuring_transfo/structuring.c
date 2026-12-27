@@ -64,10 +64,10 @@ new_block_command (ELEMENT *element)
 {
   ELEMENT *block_line_arg = new_element (ET_line_arg);
   ELEMENT *arguments_line = new_element (ET_arguments_line);
-  ELEMENT *arg_spaces_before = new_text_element (ET_spaces_before_argument);
+  ELEMENT *arg_spaces_before = new_text_element (ET_ignorable_leading_space);
   ELEMENT *end = new_command_element (CM_end);
   ELEMENT *end_args = new_element (ET_line_arg);
-  ELEMENT *end_spaces_before = new_text_element (ET_spaces_before_argument);
+  ELEMENT *end_spaces_before = new_text_element (ET_ignorable_leading_space);
   ELEMENT *end_spaces_after = new_text_element (ET_ignorable_space_after);
   ELEMENT *command_name_text = new_text_element (ET_normal_text);
   const char *command_name = builtin_command_name (element->e.c->cmd);
@@ -599,7 +599,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
       add_to_contents_as_array (node_tree, empty_text);
       empty_node = 1;
     }
-  else if (node_tree->e.c->contents.list[0]->type == ET_spaces_before_argument)
+  else if (node_tree->e.c->contents.list[0]->type == ET_ignorable_leading_space)
     tree_spaces_before = remove_from_contents (node_tree, 0);
 
   last_content = last_contents_child (node_tree);
@@ -664,7 +664,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
         spaces_before = tree_spaces_before;
       else
         {
-          spaces_before = new_text_element (ET_spaces_before_argument);
+          spaces_before = new_text_element (ET_ignorable_leading_space);
           text_append (spaces_before->e.text, " ");
         }
 

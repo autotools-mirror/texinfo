@@ -19,7 +19,7 @@ $result_tree_text{'contents_at_end_separate_element'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C6 contents_at_end.texi:l4 {Contents at end}
@@ -27,7 +27,7 @@ $result_tree_text{'contents_at_end_separate_element'} = '*document_root C6
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Contents at end}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'contents_at_end_separate_element'} = '*document_root C6
   *normal_command@menu C3 contents_at_end.texi:l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument: \\n}
+     {ignorable_leading_space: \\n}
    *menu_entry C4 contents_at_end.texi:l9
     {normal_text:* }
     *menu_entry_node C1
@@ -51,7 +51,7 @@ $result_tree_text{'contents_at_end_separate_element'} = '*document_root C6
    *normal_command@end C1 contents_at_end.texi:l10
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'contents_at_end_separate_element'} = '*document_root C6
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 contents_at_end.texi:l13 {Chapter 1}
@@ -69,7 +69,7 @@ $result_tree_text{'contents_at_end_separate_element'} = '*document_root C6
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter 1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -79,10 +79,10 @@ $result_tree_text{'contents_at_end_separate_element'} = '*document_root C6
   *normal_command@contents C1 contents_at_end.texi:l17
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

@@ -20,7 +20,7 @@ $result_tree_text{'arg_not_closed'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'arg_not_closed'} = '*document_root C1
    >macro_expansion<start;1><p:5>
     >*macro_call@foo C1
      >*brace_arg C2
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{raw:something\\n}
    >macro_expansion<end;1><p:8>
 ';

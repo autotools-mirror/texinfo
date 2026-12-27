@@ -18,7 +18,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:utf-8}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -28,21 +28,21 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
     >*normal_command@iftex C3 l5
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
+       >{ignorable_leading_space:\\n}
      >{raw:@documentlanguage ja\\n}
      >*normal_command@end C1 l7
      >|text_arg:{iftex}
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:iftex}
        >{ignorable_space_after:\\n}
    >expanded_conditional_command<start;1>
     >*normal_command@iflatex C1 l8
      >*arguments_line C1
       >*line_arg C1
-       >{spaces_before_argument:\\n}
+       >{ignorable_leading_space:\\n}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:@node Top is ignored in TeX and LaTeX, so switch here}
      {ignorable_space_after:\\n}
    *normal_command@documentlanguage C1 l9
@@ -53,11 +53,11 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
     >*normal_command@end C1 l10
     >|text_arg:{iflatex}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:iflatex}
       >{ignorable_space_after:\\n}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:ja}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C5 l13 {Multi language file}
@@ -74,14 +74,14 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Multi language file}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C7 l15
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l16
     {normal_text:* }
     *menu_entry_node C1
@@ -135,7 +135,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    *normal_command@end C1 l21
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -143,7 +143,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
   |global_command_number:{2}
   |text_arg:{ja}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ja}
     {ignorable_space_after:\\n}
  *normal_command@node C1 l24 {chapter ja}
@@ -151,7 +151,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |target_identifier:{chapter-ja}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter ja}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 l25 {ja}
@@ -160,7 +160,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:ja}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -180,7 +180,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    |index_entry:I{vr,1}
    |original_def_cmdname:{defivar}
     *line_arg C9
-     (a){spaces_before_argument: }
+     (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1
@@ -203,7 +203,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    *normal_command@end C1 l29
    |text_arg:{defivar}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defivar}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -211,7 +211,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
   |global_command_number:{3}
   |text_arg:{en}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:en}
     {ignorable_space_after:\\n}
  *normal_command@node C1 l32 {chapter en}
@@ -219,7 +219,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |target_identifier:{chapter-en}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter en}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 l33 {en}
@@ -228,7 +228,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:en}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -248,7 +248,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    |index_entry:I{vr,2}
    |original_def_cmdname:{defivar}
     *line_arg C9
-     (a){spaces_before_argument: }
+     (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1
@@ -271,7 +271,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    *normal_command@end C1 l37
    |text_arg:{defivar}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defivar}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -279,7 +279,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
   |global_command_number:{4}
   |text_arg:{fr_FR}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fr_FR}
     {ignorable_space_after:\\n}
  *normal_command@node C1 l40 {chapter fr_FR}
@@ -287,7 +287,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |target_identifier:{chapter-fr_005fFR}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter fr_FR}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 l41 {fr_FR}
@@ -296,7 +296,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:fr_FR}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -308,7 +308,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    |index_entry:I{vr,3}
    |original_def_cmdname:{defivar}
     *line_arg C9
-     (a){spaces_before_argument: }
+     (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1
@@ -331,7 +331,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
    *normal_command@end C1 l44
    |text_arg:{defivar}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:defivar}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -339,7 +339,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
   |global_command_number:{5}
   |text_arg:{de}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:de}
     {ignorable_space_after:\\n}
  *normal_command@node C1 l47 {chapter de}
@@ -347,7 +347,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |target_identifier:{chapter-de}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter de}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l48 {de}
@@ -356,7 +356,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:de}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -364,7 +364,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
   |global_command_number:{6}
   |text_arg:{pt_BR}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:pt_BR}
     {ignorable_space_after:\\n}
  *normal_command@node C1 l51 {chapter pt_BR}
@@ -372,7 +372,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |target_identifier:{chapter-pt_005fBR}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter pt_BR}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l52 {pt_bR}
@@ -381,7 +381,7 @@ $result_tree_text{'multiple_lang_chapters_latex'} = '*document_root C13
  |section_number:{6}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:pt_bR}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

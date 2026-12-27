@@ -17,7 +17,7 @@ $result_tree_text{'not_closed'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -35,7 +35,7 @@ $result_tree_text{'not_closed'} = '*document_root C1
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
     *line_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -55,7 +55,7 @@ $result_tree_text{'not_closed'} = '*document_root C1
      |index_entry:I{vr,1}
      |original_def_cmdname:{defvar}
       *line_arg C9
-       (a){spaces_before_argument: }
+       (a){ignorable_leading_space: }
        *def_category C1
        |added_for_definition:{1}
         *def_line_arg C1

@@ -16,7 +16,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C30 nodequote.texi:l2
@@ -24,7 +24,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_number:{1}
   *arguments_line C1
    *line_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 nodequote.texi:l4
@@ -33,7 +33,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{normal-node}
      {normal_text:normal node}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:the::caption and a word}
    {normal_text:\\n}
    *normal_command@xref C2 nodequote.texi:l5
@@ -42,7 +42,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{normal-node}
      {normal_text:normal node}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:the::caption}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blah_003ablah}
      {normal_text:blah:blah}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:the::caption and a word}
    {normal_text:\\n}
    *normal_command@xref C2 nodequote.texi:l8
@@ -62,7 +62,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blah_003ablah}
      {normal_text:blah:blah}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:the::caption}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blumpty_002efump}
      {normal_text:blumpty.fump}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:the::caption and a word}
    {normal_text:\\n}
    *normal_command@xref C2 nodequote.texi:l11
@@ -82,7 +82,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blumpty_002efump}
      {normal_text:blumpty.fump}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:the::caption}
    {normal_text:.mrmrmrmmrmrmr\\n}
   {empty_line:\\n}
@@ -146,10 +146,10 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
      {normal_text:pp:qq::rr}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:label}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:man_ual}
     *brace_arg C1
      {normal_text:Book Title}
@@ -162,10 +162,10 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
      {normal_text:pp:qq.rr}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:label}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:man_ual}
     *brace_arg C1
      {normal_text:Book Title}
@@ -178,13 +178,13 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
      {normal_text:ext}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:label}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:man:u.al}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Book Title}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -195,13 +195,13 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
      {normal_text:e:x.t}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:label}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:man:u.al}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Book Title}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -212,20 +212,20 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
      {normal_text:ext}
     *brace_arg
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:la:bel}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:man:u.al}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Book Title}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@menu C8 nodequote.texi:l33
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 nodequote.texi:l34
     {normal_text:* }
     *menu_entry_node C3
@@ -303,7 +303,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
    *normal_command@end C1 nodequote.texi:l40
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -312,7 +312,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |target_identifier:{blah_003ablah}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:blah:blah}
     {ignorable_space_after:\\n}
  *normal_command@chapter C4 nodequote.texi:l43 {blah:blah}
@@ -321,7 +321,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:blah:blah}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -333,7 +333,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |target_identifier:{blumpty_002efump}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:blumpty.fump}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 nodequote.texi:l48 {blumpty.fump}
@@ -342,7 +342,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:blumpty.fump}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -351,13 +351,13 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |target_identifier:{normal-node}
   *arguments_line C4
    *line_arg C2
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:normal node}
    *line_arg C7
    |manual_content:A{2|4}
    |node_content:A{6|6}
    |normalized_target:{direction}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:man}
     *normal_command@comma C1 nodequote.texi:l50
@@ -369,7 +369,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
    |manual_content:A{2|2}
    |node_content:A{4|6}
    |normalized_target:{direct_002cion}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:man_ual}
     {normal_text:)}
@@ -381,7 +381,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
    |manual_content:A{2|2}
    |node_content:A{4|4}
    |normalized_target:{direct_003a_003ai_002eon}
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:man_ual}
     {normal_text:)}
@@ -393,7 +393,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_number:{4}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:normal node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -402,7 +402,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |target_identifier:{secret_002cnode}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@asis C1 nodequote.texi:l53
      *brace_container C1
       {normal_text:secret,node}
@@ -413,7 +413,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_number:{5}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     *normal_command@asis C1 nodequote.texi:l54
      *brace_container C1
       {normal_text:secret,node}
@@ -424,7 +424,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |target_identifier:{top-secret-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top secret node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

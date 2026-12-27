@@ -16,7 +16,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C8 l5 {chapter}
@@ -42,7 +42,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -53,9 +53,9 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |target_identifier:{no-type}
    *arguments_line C2
     *line_arg C1
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:no type}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -64,16 +64,16 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *brace_command_context C1
      *paragraph C1
       {normal_text:no type float}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l10
     *brace_command_context C1
      *paragraph C1
       {normal_text:short no type float}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l11
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -84,10 +84,10 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |target_identifier:{with-type}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Thing}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:with type}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -96,16 +96,16 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *brace_command_context C1
      *paragraph C1
       {normal_text:with type float}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l16
     *brace_command_context C1
      *paragraph C1
       {normal_text:short with type float}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -116,10 +116,10 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |target_identifier:{my-figure}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Figure}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:my figure}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -128,16 +128,16 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *brace_command_context C1
      *paragraph C1
       {normal_text:caption for figure}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l22
     *brace_command_context C1
      *paragraph C1
       {normal_text:short caption for figure}
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
    *normal_command@end C1 l23
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -148,7 +148,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |target_identifier:{refs}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:refs}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -165,7 +165,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{no-type}
      {normal_text:no type}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
    {normal_text:.\\n}
    *normal_command@xref C3 l29
@@ -174,10 +174,10 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{no-type}
      {normal_text:no type}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:three}
    {normal_text:.\\n}
    *normal_command@xref C4 l30
@@ -185,13 +185,13 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{0|0}
      {normal_text:no type}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:three}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:four}
    {normal_text:.\\n}
    *normal_command@xref C5 l31
@@ -199,16 +199,16 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{0|0}
      {normal_text:no type}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:three}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:four}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:five}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -225,7 +225,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{with-type}
      {normal_text:with type}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
    {normal_text:.\\n}
    *normal_command@xref C3 l35
@@ -234,10 +234,10 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{with-type}
      {normal_text:with type}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:three}
    {normal_text:.\\n}
    *normal_command@xref C4 l36
@@ -245,13 +245,13 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{0|0}
      {normal_text:with type}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:three}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:four}
    {normal_text:.\\n}
    *normal_command@xref C5 l37
@@ -259,16 +259,16 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{0|0}
      {normal_text:with type}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:three}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:four}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:five}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -285,7 +285,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{my-figure}
      {normal_text:my figure}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
    {normal_text:.\\n}
    *normal_command@xref C3 l41
@@ -294,10 +294,10 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{my-figure}
      {normal_text:my figure}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:three}
    {normal_text:.\\n}
    *normal_command@xref C4 l42
@@ -305,13 +305,13 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{0|0}
      {normal_text:my figure}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:three}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:four}
    {normal_text:.\\n}
    *normal_command@xref C5 l43
@@ -319,16 +319,16 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{0|0}
      {normal_text:my figure}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:two}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:three}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:four}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:five}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -339,7 +339,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |target_identifier:{lists}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:lists}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -347,19 +347,19 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |float_type:{}
   |global_command_number:{1}
    *line_arg C1
-    {spaces_before_argument: \\n}
+    {ignorable_leading_space: \\n}
   *normal_command@listoffloats C1 l48
   |float_type:{Figure}
   |global_command_number:{2}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Figure}
     {ignorable_space_after:\\n}
   *normal_command@listoffloats C1 l49
   |float_type:{Thing}
   |global_command_number:{3}
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Thing}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

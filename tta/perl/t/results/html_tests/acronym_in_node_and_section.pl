@@ -16,7 +16,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l2 {top}
@@ -24,7 +24,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l5 {chap}
@@ -42,7 +42,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |target_identifier:{sec-define}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec define}
     {ignorable_space_after:\\n}
  *normal_command@section C4 l8 {define}
@@ -60,7 +60,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:define}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
     *brace_arg C1
      {normal_text:GHJ}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Good Hypo Jolly}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |target_identifier:{sec-here-is-GHJ}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:sec here is }
     *normal_command@acronym C1 l12
      *brace_arg C1
@@ -90,7 +90,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |section_number:{4}
   *arguments_line C1
    *line_arg C4
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:here is }
     *normal_command@acronym C1 l13
      *brace_arg C1

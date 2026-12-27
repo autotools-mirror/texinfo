@@ -45,7 +45,7 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
       *brace_container
      {normal_text:A.}
     *brace_arg C7
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@\' C1 l5
       *following_arg C1
        {normal_text:E}

@@ -20,7 +20,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *normal_command@end C1 l7
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *normal_command@end C1 l11
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *normal_command@end C1 l15
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -72,7 +72,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *normal_command@end C1 l19
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -85,14 +85,14 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
     *normal_command@end C1 l23
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@menu C10 l25
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *menu_entry C4 l26
     {normal_text:* }
     *menu_entry_node C3
@@ -260,7 +260,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    *normal_command@end C1 l34
    |text_arg:{menu}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
 ';

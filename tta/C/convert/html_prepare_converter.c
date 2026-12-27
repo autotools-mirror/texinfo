@@ -210,7 +210,7 @@ static enum element_type ignored_types[] = {
     ET_after_end,
     ET_before_beginning,
     ET_spaces_before_paragraph,
-    ET_spaces_before_argument,
+    ET_ignorable_leading_space,
     ET_ignorable_space_after,
     ET_ignorable_delimiter,
     0

@@ -16,12 +16,12 @@ $result_tree_text{'delcomment_followed_by_cpp_line'} = '*document_root C2
   *preamble C3
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:this tests both the del comment and a file without}
      {ignorable_space_after:\\n}
    *normal_command@c C1
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:element.}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'delcomment_followed_by_cpp_line'} = '*document_root C2
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

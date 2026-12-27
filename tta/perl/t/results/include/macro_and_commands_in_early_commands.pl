@@ -20,7 +20,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    *normal_command@setfilename C1 l5
    |text_arg:{macro_i--n_pass@texi_commands.info}
     *line_arg C5
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@begin-file C1
@@ -49,7 +49,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
     *normal_command@end C1 l9
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    |input_encoding_name:{iso-8859-1}
    |text_arg:{ISO-8859-1@}
     *line_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      >SOURCEMARKS
      >macro_expansion<start;2><p:1>
       >*macro_call@latin1 C1
@@ -79,7 +79,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
     *normal_command@end C1 l16
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l19 {top}
@@ -96,7 +96,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
  |target_identifier:{chap}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -114,7 +114,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    >*normal_command@include C1 l23
    >|text_arg:{macro_included.texi}
     >*line_arg C3
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >>SOURCEMARKS
      >>macro_expansion<start;3><p:1>
       >>*macro_call@multiinclude
@@ -129,7 +129,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    >*normal_command@include C1 l23:@multiinclude
    >|text_arg:{inc_@f--ile.texi}
     >*line_arg C5
-     >{spaces_before_argument: }
+     >{ignorable_leading_space: }
      >{normal_text:inc_}
      >*normal_command@@
      >{normal_text:f--ile.texi}
@@ -142,7 +142,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    *normal_command@end C1 macro_included.texi:l3
    |text_arg:{macro}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *paragraph C1
@@ -162,7 +162,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
   |input_encoding_name:{iso-8859-1}
   |text_arg:{inc_@f--ile.texi}
    *line_arg C5
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:inc_}
     *normal_command@@
     {normal_text:f--ile.texi}

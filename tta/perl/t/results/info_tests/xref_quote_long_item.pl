@@ -14,7 +14,7 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
   *normal_command@table C4 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@asis l1
      {ignorable_space_after:\\n}
    *before_item C1
@@ -23,7 +23,7 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l3
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        *normal_command@code C1 l3
         *brace_container C2
          *normal_command@@
@@ -43,17 +43,17 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
         {normal_text: $verbatiminclude)}
        *brace_arg
        *brace_arg C2
-        {spaces_before_argument:\\n}
+        {ignorable_leading_space:\\n}
         {normal_text:Texinfo::Convert::Utils::expand_verbatiminclude}
        *brace_arg C2
-        {spaces_before_argument: }
+        {ignorable_leading_space: }
         {normal_text:tp_api}
       {normal_text:.\\n}
      {empty_line:\\n}
    *normal_command@end C1 l7
    |text_arg:{table}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
 ';

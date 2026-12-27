@@ -17,7 +17,7 @@ $result_tree_text{'macro_definition_in_include'} = '*document_root C1
     >*normal_command@include C1 l1
     >|text_arg:{macro_included.texi}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:macro_included.texi}
       >{ignorable_space_after:\\n}
    *normal_command@macro C3 macro_included.texi:l1
@@ -31,7 +31,7 @@ $result_tree_text{'macro_definition_in_include'} = '*document_root C1
     *normal_command@end C1 macro_included.texi:l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}

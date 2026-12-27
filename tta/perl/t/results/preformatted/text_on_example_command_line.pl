@@ -14,20 +14,20 @@ $result_tree_text{'text_on_example_command_line'} = '*document_root C1
   *normal_command@example C2 l1
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:text on line}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l4
    *arguments_line C1
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:text on line followed by text}
      {ignorable_space_after:\\n}
    *preformatted C1
@@ -35,41 +35,41 @@ $result_tree_text{'text_on_example_command_line'} = '*document_root C1
    *normal_command@end C1 l6
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l8
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:in example\\n}
    *normal_command@end C1 l10
    |text_arg:{example text after end}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example text after end}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l12
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@example C2 l13
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@end C1 l14
     |text_arg:{example text after end example nested in example}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:example text after end example nested in example}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l15
    |text_arg:{example}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
 ';

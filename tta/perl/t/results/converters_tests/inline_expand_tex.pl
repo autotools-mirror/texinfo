@@ -43,7 +43,7 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *brace_arg C1
      {normal_text:tex}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:$\\underlinea < b }
      *normal_command@code C1 l6
       *brace_container C1
@@ -87,7 +87,7 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *brace_arg C1
      {normal_text:tex}
     *brace_arg C4
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:raw $\\underline}
      *balanced_braces C3 l14
       {normal_text:{a < b }

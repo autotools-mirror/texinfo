@@ -14,26 +14,26 @@ $result_tree_text{'insertcopying'} = '*document_root C1
    *normal_command@copying C5 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:License.\\n}
     {empty_line:\\n}
     *normal_command@quotation C3 l4
      *arguments_line C1
       *line_arg C1
-       {spaces_before_argument: \\n}
+       {ignorable_leading_space: \\n}
      *paragraph C1
       {normal_text:You are not allowed.\\n}
      *normal_command@end C1 l6
      |text_arg:{quotation}
       *line_arg C3
-       {spaces_before_argument: }
+       {ignorable_leading_space: }
        {normal_text:quotation}
        {ignorable_space_after:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'insertcopying'} = '*document_root C1
   *normal_command@insertcopying C1 l11
   |global_command_number:{1}
    *line_following_arg C1
-    {spaces_before_argument:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

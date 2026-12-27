@@ -17,7 +17,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
     *brace_arg C1
      {normal_text:xml}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:<sc>xml inlineraw</sc>}
    {normal_text:\\n}
    *normal_command@inlineraw C2 l2
@@ -33,7 +33,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
     *brace_arg C1
      {normal_text:xml}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@env C1 l4
       *brace_container C1
        {normal_text:inlinefmt}
@@ -52,7 +52,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
     *brace_arg C1
      {normal_text:xml}
     *brace_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:xml }
      *normal_command@code C1 l7
       *brace_container C1
@@ -67,7 +67,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
     *elided_brace_command_arg C1
      {raw: html @var{inlinefmtifelse}}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:else html}
    {normal_text:\\n}
 ';

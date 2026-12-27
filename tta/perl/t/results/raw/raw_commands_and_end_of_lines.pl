@@ -16,13 +16,13 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@html C3 l2
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:Surrounded by empty lines.\\n}
     *normal_command@end C1 l4
     |text_arg:{html}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -31,14 +31,14 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@html C3 l7
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C2
      {normal_text:in block\\n}
      {normal_text:in block l2\\n}
     *normal_command@end C1 l10
     |text_arg:{html}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}
    {normal_text:end commands on a line.\\n}
@@ -48,13 +48,13 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@html C3 l13
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in block\\n}
     *normal_command@end C1 l15
     |text_arg:{html}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}
    {normal_text:end commands on a line.\\n}
@@ -64,13 +64,13 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@html C3 l18
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in block\\n}
     *normal_command@end C1 l20
     |text_arg:{html after the closing command.}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:html after the closing command.}
       {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -79,13 +79,13 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@html C3 l22
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in block\\n}
     *normal_command@end C1 l24
     |text_arg:{html}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}
    {normal_text:. A symbol on a line.\\n}
@@ -95,26 +95,26 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@html C3 l27
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in block\\n}
     *normal_command@end C1 l29
     |text_arg:{html. A symbol after the closing command.}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:html. A symbol after the closing command.}
       {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@tex C3 l31
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    *rawpreformatted C1
     {normal_text:Surrounded by empty lines.\\n}
    *normal_command@end C1 l33
    |text_arg:{tex}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:tex}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -123,13 +123,13 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@tex C3 l36
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in block\\n}
     *normal_command@end C1 l38
     |text_arg:{tex}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:tex}
       {ignorable_space_after:\\n}
    {normal_text:end commands on a line.\\n}
@@ -139,13 +139,13 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@tex C3 l41
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in block\\n}
     *normal_command@end C1 l43
     |text_arg:{tex}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:tex}
       {ignorable_space_after:\\n}
    {normal_text:end commands on a line.\\n}
@@ -155,13 +155,13 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@tex C3 l46
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in block\\n}
     *normal_command@end C1 l48
     |text_arg:{tex after the closing command.}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:tex after the closing command.}
       {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -170,13 +170,13 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@tex C3 l50
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in block\\n}
     *normal_command@end C1 l52
     |text_arg:{tex}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:tex}
       {ignorable_space_after:\\n}
    {normal_text:. A symbol on a line.\\n}
@@ -186,25 +186,25 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
    *normal_command@tex C3 l55
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in block\\n}
     *normal_command@end C1 l57
     |text_arg:{tex. A symbol after the closing command.}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:tex. A symbol after the closing command.}
       {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@verbatim C3 l59
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:Surrounded by empty lines.\\n}
    *normal_command@end C1 l61
    |text_arg:{verbatim}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -213,12 +213,12 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
   *normal_command@verbatim C3 l64
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:in block\\n}
    *normal_command@end C1 l66
    |text_arg:{verbatim}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
   *paragraph C1
@@ -229,12 +229,12 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
   *normal_command@verbatim C3 l69
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:in block\\n}
    *normal_command@end C1 l71
    |text_arg:{verbatim}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
   *paragraph C1
@@ -245,12 +245,12 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
   *normal_command@verbatim C3 l74
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:in block\\n}
    *normal_command@end C1 l76
    |text_arg:{verbatim after the closing command.}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim after the closing command.}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -259,12 +259,12 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
   *normal_command@verbatim C3 l78
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:in block\\n}
    *normal_command@end C1 l80
    |text_arg:{verbatim}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
   *paragraph C1
@@ -275,12 +275,12 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
   *normal_command@verbatim C3 l83
    *arguments_line C1
     *line_arg C1
-     {spaces_before_argument:\\n}
+     {ignorable_leading_space:\\n}
    {raw:in block\\n}
    *normal_command@end C1 l85
    |text_arg:{verbatim. A symbol after the closing command.}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:verbatim. A symbol after the closing command.}
      {ignorable_space_after:\\n}
 ';

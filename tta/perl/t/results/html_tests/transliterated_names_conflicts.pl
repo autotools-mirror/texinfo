@@ -26,7 +26,7 @@ NodeForward: [U1]
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 transliterated_names_conflicts.texi:l4 {Same transliterated names}
@@ -34,7 +34,7 @@ NodeForward: [U1]
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Same transliterated names}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -58,7 +58,7 @@ NodeBack: [U0]
  |target_identifier:{Pr_00e9s}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Prés}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 transliterated_names_conflicts.texi:l7 {Prés}
@@ -67,7 +67,7 @@ NodeBack: [U0]
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Prés}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -87,7 +87,7 @@ NodeBack: [U1]
  |target_identifier:{Other-node}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Other node}
     {ignorable_space_after:\\n}
  *normal_command@chapter C7 transliterated_names_conflicts.texi:l10 {Other chapter}
@@ -96,7 +96,7 @@ NodeBack: [U1]
  |section_number:{3}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Other chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -104,7 +104,7 @@ NodeBack: [U1]
   |target_identifier:{Pr_00eas}
    *brace_arg C1
     {normal_text:Prês}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C3 transliterated_names_conflicts.texi:l14
   |float_number:{2.1}
@@ -113,10 +113,10 @@ NodeBack: [U1]
   |target_identifier:{Pr_00e8s}
    *arguments_line C2
     *line_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Figure}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:Près}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -124,13 +124,13 @@ NodeBack: [U1]
    *normal_command@end C1 transliterated_names_conflicts.texi:l16
    |text_arg:{float}
     *line_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1
-   {spaces_before_argument:\\n}
+   {ignorable_leading_space:\\n}
 ';
 
 

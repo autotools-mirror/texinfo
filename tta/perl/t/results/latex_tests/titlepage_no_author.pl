@@ -14,16 +14,16 @@ $result_tree_text{'titlepage_no_author'} = '*document_root C5
    *normal_command@titlepage C3 l1
     *arguments_line C1
      *line_arg C1
-      {spaces_before_argument:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@title C1 l2
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:Some manual tested}
       {ignorable_space_after:\\n}
     *normal_command@end C1 l3
     |text_arg:{titlepage}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:titlepage}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'titlepage_no_author'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@top C2 l6 {section top}
@@ -40,7 +40,7 @@ $result_tree_text{'titlepage_no_author'} = '*document_root C5
  |section_number:{1}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:section top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'titlepage_no_author'} = '*document_root C5
  |target_identifier:{chapter}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l9 {Chapter}
@@ -58,7 +58,7 @@ $result_tree_text{'titlepage_no_author'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *line_arg C3
-    {spaces_before_argument: }
+    {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

@@ -20,16 +20,16 @@ $result_tree_text{'macro_expansion_end_in_conditional_line'} = '*document_root C
     *normal_command@end C1 l3
     |text_arg:{macro}
      *line_arg C3
-      {spaces_before_argument: }
+      {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C2
     *line_following_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:flag}
     *line_following_arg C3
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      {raw:1}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_line'} = '*document_root C
     >*normal_command@ifset C1 l7:@begincond
      >*arguments_line C1
       >*line_arg C3
-       >{spaces_before_argument: }
+       >{ignorable_leading_space: }
        >{normal_text:flag}
        >>SOURCEMARKS
        >>macro_expansion<end;1><p:2>
@@ -53,7 +53,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_line'} = '*document_root C
     >*normal_command@end C1 l9
     >|text_arg:{ifset}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
 ';

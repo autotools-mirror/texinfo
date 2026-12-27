@@ -17,7 +17,7 @@ $result_tree_text{'simple'} = '*document_root C1
     >*normal_command@include C1 l1
     >|text_arg:{inc_file.texi}
      >*line_arg C3
-      >{spaces_before_argument: }
+      >{ignorable_leading_space: }
       >{normal_text:inc_file.texi}
       >{ignorable_space_after:\\n}
   *paragraph C1

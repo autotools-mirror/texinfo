@@ -15,7 +15,7 @@ $result_tree_text{'verb_in_xref'} = '*document_root C1
   |target_identifier:{point}
    *brace_arg C1
     {normal_text:point}
-  {spaces_before_argument:\\n}
+  {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C2 l3
@@ -24,7 +24,7 @@ $result_tree_text{'verb_in_xref'} = '*document_root C1
     |normalized_target:{point}
      {normal_text:point}
     *brace_arg C2
-     {spaces_before_argument: }
+     {ignorable_leading_space: }
      *normal_command@verb C1 l3
       *brace_container C6
        {ignorable_delimiter:*}
