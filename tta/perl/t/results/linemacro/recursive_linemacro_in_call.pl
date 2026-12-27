@@ -14,8 +14,20 @@ $result_tree_text{'recursive_linemacro_in_call'} = '*document_root C1
    *normal_command@linemacro C3 l1
    |formal_args:A{arg|other}
    |macro_name:{anorecurse}
-    *arguments_line C1
-     {macro_line: anorecurse {arg, other}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:anorecurse}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:arg}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:other}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:\\arg\\ d \\other\\\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}

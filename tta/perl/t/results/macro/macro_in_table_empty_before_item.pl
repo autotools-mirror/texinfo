@@ -15,7 +15,10 @@ $result_tree_text{'macro_in_table_empty_before_item'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{emptymacro}
     *arguments_line C1
-     {macro_line: emptymacro\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:emptymacro}
+      {ignorable_space_after:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *line_arg C3

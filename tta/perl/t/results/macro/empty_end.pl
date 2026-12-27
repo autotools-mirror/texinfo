@@ -12,10 +12,20 @@ $result_tree_text{'empty_end'} = '*document_root C1
  *before_node_section C1
   *preamble C1
    *normal_command@macro C3 l1
-   |formal_args:A{aaa}
    |macro_name:{foo}
-    *arguments_line C1
-     {macro_line: foo {aaa, }\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:foo}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:aaa}
+     *line_following_arg C4
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:in foo\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -32,7 +42,10 @@ in foo
 
 $result_texts{'empty_end'} = '';
 
-$result_errors{'empty_end'} = '';
+$result_errors{'empty_end'} = '* E l1|bad or empty @macro formal argument: 
+ bad or empty @macro formal argument: 
+
+';
 
 $result_nodes_list{'empty_end'} = '';
 

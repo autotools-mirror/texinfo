@@ -15,7 +15,10 @@ $result_tree_text{'test_image'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{files-char}
     *arguments_line C1
-     {macro_line: files-char\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:files-char}
+      {ignorable_space_after:\\n}
     {raw:@image{f@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :} ,,,,.ext@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :}}\\n}
     {raw:\\n}
     {raw:In text @image{f@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :} ,1in, 1cm, alt @b{@^{@dotless{i}}--le@/.@.}  a@*<"%@@@verb{:  < & @ % " :}  ,.ext@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :}}.\\n}

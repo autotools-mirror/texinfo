@@ -14,8 +14,14 @@ $result_tree_text{'empty_macro_in_text_no_arg'} = '*document_root C1
    *normal_command@macro C2 l1
    |formal_args:A{}
    |macro_name:{texnl}
-    *arguments_line C1
-     {macro_line: texnl{}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:texnl}
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *line_arg C3
@@ -35,7 +41,10 @@ $result_tree_text{'empty_macro_in_text_no_arg'} = '*document_root C1
   |formal_args:A{}
   |macro_name:{texnltwo}
    *arguments_line C1
-    {macro_line: texnltwo\\n}
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:texnltwo}
+     {ignorable_space_after:\\n}
    *normal_command@end C1 l7
    |text_arg:{macro}
     *line_arg C3

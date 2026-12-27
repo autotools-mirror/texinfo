@@ -14,8 +14,18 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
    *normal_command@rmacro C3 l1
    |formal_args:A{a|b}
    |macro_name:{cat}
-    *arguments_line C1
-     {macro_line: cat{a,b}\\n}
+    *arguments_line C3
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:cat}
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:a}
+     *line_following_arg C4
+      {ignorable_delimiter:,}
+      {raw:b}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:\\a\\\\b\\\\n}
     *normal_command@end C1 l3
     |text_arg:{rmacro}

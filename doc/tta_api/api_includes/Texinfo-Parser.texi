@@ -486,7 +486,7 @@ definition command automatically inserted category (for example @emph{Function} 
 @node Texinfo@asis{::}Parser Types for command and user-defined macro call elements
 @subsubsection Types for command and user-defined macro call elements
 
-Builtin @@-commands have the @emph{normal_type} set.
+Builtin @@-commands have there type set to @emph{normal_command}.
 Other types can be associated with @@-commands, when the @@-command name
 can be user-defined.  The following are the possible values of @code{type} for tree
 elements for @@-commands and user-defined macro call elements.
@@ -564,21 +564,14 @@ surrounding texts during the parsing phase.
 
 An empty line (possibly containing whitespace characters only).
 
-@item macro_line
-@anchor{Texinfo@asis{::}Parser macro_line}
-
-Text appearing on a @code{@@macro}, @code{@@linemacro} or @code{@@rmacro} line after
-the @@-command, including the leading space and the newline.  In the
-@emph{arguments_line} container @@-command.
-
 @item normal_text
 @anchor{Texinfo@asis{::}Parser normal_text}
 
 The default type for text elements.  Used when a more specific type is not
 needed.
 
-@item ignorable_space_after text
-@anchor{Texinfo@asis{::}Parser ignorable_space_after text}
+@item ignorable_space_after
+@anchor{Texinfo@asis{::}Parser ignorable_space_after}
 
 Spaces after @@-command arguments before a comma, a closing brace or at end of
 line.  Ignorable spaces appearing after an @@-command opening or after the
@@ -587,14 +580,14 @@ appearing before a @code{@@subentry} or before an @@-command interrupting the
 index command, such as @code{@@sortas} when there are only spaces after the
 interrupting @@-command.
 
-@item space_after_cmd_before_arg text
-@anchor{Texinfo@asis{::}Parser space_after_cmd_before_arg text}
+@item space_after_cmd_before_arg
+@anchor{Texinfo@asis{::}Parser space_after_cmd_before_arg}
 
 Spaces following an @@-command before the argument (for accent commands)
 or before the opening brace.
 
-@item ignorable_leading_space text
-@anchor{Texinfo@asis{::}Parser ignorable_leading_space text}
+@item ignorable_leading_space
+@anchor{Texinfo@asis{::}Parser ignorable_leading_space}
 
 Spaces following the opening brace of some @@-commands with braces and
 bracketed content type, spaces following @@-commands for line commands and block
@@ -621,7 +614,8 @@ Text in an environment where it should be kept as is (in @code{@@verbatim},
 whose arguments aren't subject to the usual macro expansion.  For example
 @code{@@set}, @code{@@unmacro}, @code{@@comment}.
 
-Also macro and linemacro call arguments texts.  In that case, not directly in
+Also macro and linemacro definition name, formal arguments and call arguments texts.
+Call arguments texts are not directly in
 the tree, as the macro calls are replaced by the expansion of the macro bodies.
 
 @item untranslated
@@ -634,7 +628,9 @@ leads to prepending text such as ``Function''.
 @item ignorable_delimiter
 @anchor{Texinfo@asis{::}Parser ignorable_delimiter}
 
-Delimiter character used to quote @code{@@verb} argument.
+Delimiter character used to quote @code{@@verb} argument.  Braces enclosing
+user-defined linemacro call arguments.  @code{@@macro} definition line
+braces, commas and trailing text after the closing brace.
 
 @end table
 
@@ -761,7 +757,7 @@ arguments separated by commas, each argument is in one @emph{line_arg} container
 @emph{line_following_arg} is used for raw line commands that take the code
 on the rest of the line as their argument.  If there are several arguments
 separated by spaces, for @code{@@set}, each argument is in one @emph{line_following_arg}
-container.
+container.  Also used for user-defined linemacro calls.
 
 @emph{following_arg} is used for the accent @@-commands argument that did not use
 braces but instead followed the @@-command, possibly after a space, as

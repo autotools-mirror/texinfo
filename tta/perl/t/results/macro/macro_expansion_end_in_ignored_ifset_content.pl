@@ -15,7 +15,10 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
    |formal_args:A{}
    |macro_name:{beginifsetcontent}
     *arguments_line C1
-     {macro_line: beginifsetcontent\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:beginifsetcontent}
+      {ignorable_space_after:\\n}
     {raw:@ifset a\\n}
     {raw:going \\n}
     *normal_command@end C1 l4

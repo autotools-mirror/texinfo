@@ -14,8 +14,20 @@ $result_tree_text{'verb_with_arobase_in_macro_call'} = '*document_root C1
    *normal_command@macro C4 l1
    |formal_args:A{a|b}
    |macro_name:{showarg}
-    *arguments_line C1
-     {macro_line: showarg {a, b}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:showarg}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:a}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:b}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:first: \\a\\\\n}
     {raw:second: \\b\\\\n}
     *normal_command@end C1 l4

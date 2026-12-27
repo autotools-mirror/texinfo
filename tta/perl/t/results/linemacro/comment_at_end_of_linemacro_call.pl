@@ -14,8 +14,20 @@ $result_tree_text{'comment_at_end_of_linemacro_call'} = '*document_root C1
    *normal_command@linemacro C4 l1
    |formal_args:A{a|b}
    |macro_name:{lm}
-    *arguments_line C1
-     {macro_line: lm {a, b}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:lm}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:a}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:b}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:c \\a\\ d\\n}
     {raw:\\b\\\\n}
     *normal_command@end C1 l4

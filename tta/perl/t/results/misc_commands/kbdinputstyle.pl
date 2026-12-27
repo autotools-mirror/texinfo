@@ -15,7 +15,10 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{codekbdmacro}
     *arguments_line C1
-     {macro_line: codekbdmacro\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:codekbdmacro}
+      {ignorable_space_after:\\n}
     {raw:@code{in code out of example @code{in nested code}}.\\n}
     {raw:@kbd{kbd out of example}.\\n}
     {raw:@code{kbd @kbd{in code}}.\\n}

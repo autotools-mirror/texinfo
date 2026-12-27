@@ -14,8 +14,14 @@ $result_tree_text{'nested_macro_call'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{}
    |macro_name:{machin}
-    *arguments_line C1
-     {macro_line: machin{}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:machin}
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:(machin)\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -27,8 +33,14 @@ $result_tree_text{'nested_macro_call'} = '*document_root C1
    *normal_command@macro C4 l5
    |formal_args:A{}
    |macro_name:{truc}
-    *arguments_line C1
-     {macro_line: truc{}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:truc}
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@machin{}\\n}
     {raw:\\n}
     *normal_command@end C1 l8

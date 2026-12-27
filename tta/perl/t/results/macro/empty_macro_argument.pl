@@ -14,8 +14,14 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{}
    |macro_name:{mymacro}
-    *arguments_line C1
-     {macro_line: mymacro{}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:mymacro}
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:text\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -51,8 +57,15 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
   *normal_command@macro C3 l7
   |formal_args:A{arg}
   |macro_name:{mytwo}
-   *arguments_line C1
-    {macro_line: mytwo{arg}\\n}
+   *arguments_line C2
+    *line_following_arg C2
+     {ignorable_leading_space: }
+     {raw:mytwo}
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:arg}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:X\\arg\\X\\n}
    *normal_command@end C1 l9
    |text_arg:{macro}

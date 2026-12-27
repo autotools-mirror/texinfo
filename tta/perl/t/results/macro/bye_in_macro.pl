@@ -15,7 +15,10 @@ $result_tree_text{'bye_in_macro'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{byeinmacro}
     *arguments_line C1
-     {macro_line: byeinmacro\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:byeinmacro}
+      {ignorable_space_after:\\n}
     {raw:Text\\n}
     {raw:@bye\\n}
     {raw:\\n}

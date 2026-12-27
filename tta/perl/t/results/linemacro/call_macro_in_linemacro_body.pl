@@ -14,8 +14,20 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
    *normal_command@linemacro C5 l1
    |formal_args:A{a|b}
    |macro_name:{lm}
-    *arguments_line C1
-     {macro_line: lm {a, b}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:lm}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:a}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:b}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@mymacro{@code{}\\n}
     {raw:@var{\\a\\}\\n}
     {raw:now second arg: \\b\\}\\n}
@@ -29,8 +41,20 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
    *normal_command@macro C5 l7
    |formal_args:A{c|d}
    |macro_name:{mymacro}
-    *arguments_line C1
-     {macro_line: mymacro {c, d}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mymacro}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:c}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:d}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@table \\c\\\\n}
     {raw:@item \\d\\\\n}
     {raw:@end table\\n}

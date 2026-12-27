@@ -14,8 +14,15 @@ $result_tree_text{'include_after_empty_line_arg'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{body}
    |macro_name:{mymacro}
-    *arguments_line C1
-     {macro_line: mymacro{body}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:mymacro}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:body}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@code{\\body\\}\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

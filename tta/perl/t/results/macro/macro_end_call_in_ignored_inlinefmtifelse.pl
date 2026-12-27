@@ -15,7 +15,10 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse'} = '*document_root
    |formal_args:A{}
    |macro_name:{inlinefirstfmt}
     *arguments_line C1
-     {macro_line: inlinefirstfmt\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:inlinefirstfmt}
+      {ignorable_space_after:\\n}
     {raw:Toto @inlinefmtifelse{tex, before\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

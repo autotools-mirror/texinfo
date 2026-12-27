@@ -15,7 +15,10 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{inlinefirstarg}
     *arguments_line C1
-     {macro_line: inlinefirstarg\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:inlinefirstarg}
+      {ignorable_space_after:\\n}
     {raw:ex, before, after\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

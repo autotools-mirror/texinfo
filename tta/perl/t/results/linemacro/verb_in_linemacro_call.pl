@@ -14,8 +14,28 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
    *normal_command@linemacro C6 l1
    |formal_args:A{a|b|c|d}
    |macro_name:{mycommand}
-    *arguments_line C1
-     {macro_line: mycommand {a, b, c, d}\\n}
+    *arguments_line C5
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mycommand}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:a}
+     *line_following_arg C3
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:b}
+     *line_following_arg C3
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:c}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:d}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:first \\a\\\\n}
     {raw:second \\b\\\\n}
     {raw:third \\c\\\\n}

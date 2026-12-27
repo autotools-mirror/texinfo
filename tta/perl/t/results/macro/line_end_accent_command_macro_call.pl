@@ -14,8 +14,15 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{}
    |macro_name:{expand}
-    *arguments_line C1
-     {macro_line: expand {}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:expand}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@center A @ringaccent \\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -44,8 +51,15 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
   *normal_command@macro C3 l8
   |formal_args:A{}
   |macro_name:{nospace}
-   *arguments_line C1
-    {macro_line: nospace {}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:nospace}
+     {ignorable_space_after: }
+    *line_following_arg C3
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:@center B @ringaccent\\n}
    *normal_command@end C1 l10
    |text_arg:{macro}

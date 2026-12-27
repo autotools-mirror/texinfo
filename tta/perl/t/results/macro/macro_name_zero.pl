@@ -15,7 +15,10 @@ $result_tree_text{'macro_name_zero'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{0}
     *arguments_line C1
-     {macro_line: 0\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:0}
+      {ignorable_space_after:\\n}
     {raw:in macro\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

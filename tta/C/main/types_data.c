@@ -20,7 +20,6 @@ const TYPE_DATA type_data[] = {
 {"untranslated", TF_text, CM_NONE},
 {"internal_menu_star", TF_text, CM_NONE},
 {"internal_spaces_before_brace_in_index", TF_text, CM_NONE},
-{"macro_line", TF_text, CM_NONE},
 {"document_root", TF_container, CM_NONE},
 {"root_line", TF_container, CM_NONE},
 {"before_node_section", TF_container, CM_NONE},

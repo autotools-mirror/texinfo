@@ -14,8 +14,23 @@ $result_tree_text{'protect_in_body_line_arg'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{arg1|arg2}
    |macro_name:{macroone}
-    *arguments_line C1
-     {macro_line: macroone { arg1 , arg2 }\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:macroone}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {ignorable_leading_space: }
+      {raw:arg1}
+      {ignorable_space_after: }
+     *line_following_arg C6
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:arg2}
+      {ignorable_space_after: }
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:result: @emph{\\arg1\\} protected \\\\ -> \\\\arg1\\\\ @emph{\\arg2\\}\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

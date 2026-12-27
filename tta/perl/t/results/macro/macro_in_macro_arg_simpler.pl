@@ -15,7 +15,10 @@ $result_tree_text{'macro_in_macro_arg_simpler'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{macrooneone}
     *arguments_line C1
-     {macro_line: macrooneone\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:macrooneone}
+      {ignorable_space_after:\\n}
     {raw:a, macro2\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -27,8 +30,19 @@ $result_tree_text{'macro_in_macro_arg_simpler'} = '*document_root C1
    *normal_command@macro C4 l5
    |formal_args:A{text|arg}
    |macro_name:{macrothree}
-    *arguments_line C1
-     {macro_line: macrothree{text, arg}\\n}
+    *arguments_line C3
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:macrothree}
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:text}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:arg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:\\text\\\\n}
     {raw:&&&& \\arg\\\\n}
     *normal_command@end C1 l8

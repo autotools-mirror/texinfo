@@ -15,7 +15,10 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{cp}
     *arguments_line C1
-     {macro_line: cp\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:cp}
+      {ignorable_space_after:\\n}
     {raw:cp\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -27,7 +30,10 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{fn}
     *arguments_line C1
-     {macro_line: fn \\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:fn}
+      {ignorable_space_after: \\n}
     {raw:fn\\n}
     *normal_command@end C1 l6
     |text_arg:{macro}
@@ -39,7 +45,10 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{syncodeindexcommand}
     *arguments_line C1
-     {macro_line: syncodeindexcommand \\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:syncodeindexcommand}
+      {ignorable_space_after: \\n}
     {raw:@syncodeindex\\n}
     *normal_command@end C1 l9
     |text_arg:{macro}
@@ -81,7 +90,10 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{truc}
     *arguments_line C1
-     {macro_line: truc \\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:truc}
+      {ignorable_space_after: \\n}
     {raw:truc\\n}
     *normal_command@end C1 l16
     |text_arg:{macro}
@@ -110,7 +122,10 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
   |formal_args:A{}
   |macro_name:{trucindexcommand}
    *arguments_line C1
-    {macro_line: trucindexcommand \\n}
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:trucindexcommand}
+     {ignorable_space_after: \\n}
    {raw:@trucindex\\n}
    *normal_command@end C1 l24
    |text_arg:{macro}
@@ -123,7 +138,10 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
   |formal_args:A{}
   |macro_name:{codeidx}
    *arguments_line C1
-    {macro_line: codeidx \\n}
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:codeidx}
+     {ignorable_space_after: \\n}
    {raw:codeidx\\n}
    *normal_command@end C1 l28
    |text_arg:{macro}
@@ -149,7 +167,10 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
   |formal_args:A{}
   |macro_name:{defcodeindexentry}
    *arguments_line C1
-    {macro_line: defcodeindexentry \\n}
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:defcodeindexentry}
+     {ignorable_space_after: \\n}
    {raw:a @var{index entry} t@\'e @^{@dotless{i}}\\n}
    *normal_command@end C1 l34
    |text_arg:{macro}

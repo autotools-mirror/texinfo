@@ -15,7 +15,10 @@ $result_tree_text{'macro_end_call_in_ignored_raw'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{startraw}
     *arguments_line C1
-     {macro_line: startraw\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:startraw}
+      {ignorable_space_after:\\n}
     {raw:@tex\\n}
     {raw:inT\\n}
     *normal_command@end C1 l4

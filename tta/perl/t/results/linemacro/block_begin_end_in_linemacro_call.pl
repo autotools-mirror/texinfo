@@ -14,8 +14,16 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
    *normal_command@linemacro C3 l1
    |formal_args:A{a}
    |macro_name:{lm}
-    *arguments_line C1
-     {macro_line: lm {a}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:lm}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:a}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:b \\a\\ a\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
@@ -150,8 +158,20 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
    *normal_command@macro C6 l34:@lm
    |formal_args:A{e|f}
    |macro_name:{mymac}
-    *arguments_line C1
-     {macro_line: mymac {e, f}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mymac}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:e}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:f}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:args \\e\\|\\f\\|\\n}
     {raw:@defline @lm {\\e\\} {\\f\\}\\n}
     {raw: a}

@@ -1424,49 +1424,127 @@ sub _parse_macro_command_line($$$$$;$) {
     = Texinfo::TreeElement::new({'type' => 'arguments_line',
                                  'parent' => $macro});
   $macro->{'contents'} = [$arguments];
-  my $macro_line
-    = Texinfo::TreeElement::new({'type' => 'macro_line', 'text' => $line});
-  $arguments->{'contents'} = [$macro_line];
+
+  # either the macro name, or the full line in case of error
+  my $macro_argument
+    = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+                                 'parent' => $arguments,
+                                 'contents' => []});
+  $arguments->{'contents'} = [$macro_argument];
 
   # REMACRO
   my $macro_name;
-  if ($line =~ s/^\s+([[:alnum:]][[:alnum:]_-]*)//) {
-    $macro_name = $1;
+  my $leading_spaces;
+  if ($line =~ s/^(\s+)([[:alnum:]][[:alnum:]_-]*)//) {
+    $leading_spaces = $1;
+    $macro_name = $2;
   } else {
     _line_error($self, sprintf(
                __("\@%s requires a name"), $command), $source_info);
+    push @{$macro_argument->{'contents'}},
+        Texinfo::TreeElement::new({'type' => 'raw', 'text' => $line});
     return $macro;
   }
+
+  push @{$macro_argument->{'contents'}},
+          Texinfo::TreeElement::new({'type' => 'ignorable_leading_space',
+                                    'text' => $leading_spaces}),
+          Texinfo::TreeElement::new({'type' => 'raw',
+                                     'text' => $macro_name});
 
   if ($line ne '' and $line !~ /^([{@]|\s)/) {
     _line_error($self, sprintf(
-                    __("bad name for \@%s"), $command), $source_info);
+                  __("bad name for \@%s"), $command), $source_info);
+    my $remaining
+     = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+                                 'parent' => $arguments,
+                                 'contents' => [
+        Texinfo::TreeElement::new({'type' => 'raw', 'text' => $line})
+     ]});
+    push @{$arguments->{'contents'}}, $remaining;
     return $macro;
   }
 
-  print STDERR "MACRO \@$command $macro_name\n"
-                           if ($self->{'conf'}->{'DEBUG'});
-
   $macro->{'extra'} = {'macro_name' => $macro_name};
+  print STDERR "MACRO \@$command $macro_name\n"
+                         if ($self->{'conf'}->{'DEBUG'});
 
   my $args_def = $line;
-  $args_def =~ s/^\s*//;
+  if ($args_def =~ s/^(\s+)//) {
+    push @{$macro_argument->{'contents'}},
+     Texinfo::TreeElement::new({'type' => 'ignorable_space_after',
+                                'text' => $1});
+  }
 
   my @args;
-  if ($args_def =~ s/^{\s*(.*?)\s*}\s*//) {
-    @args = split(/\s*,\s*/, $1);
+  my $line_arg;
+  if ($args_def =~ s/^{(\s*(.*?)\s*)}//) {
+    @args = split(/,/, $1);
+    $line_arg = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+                                           'parent' => $arguments,
+                                           'contents' => [
+           Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                      'text' => '{'})
+          ]});
+    push @{$arguments->{'contents'}}, $line_arg;
   }
 
   my $invalid_syntax;
   my @formal_args;
-  foreach my $formal_arg (@args) {
-    push @formal_args, $formal_arg;
-    if ($formal_arg !~ /^[\w\-]+$/) {
+  for (my $i = 0; $i < scalar(@args); $i++) {
+    my $arg = $args[$i];
+    my $formal_arg;
+    if ($i != 0) {
+      $line_arg = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+                                             'parent' => $arguments,
+                                             'contents' => [
+           Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                      'text' => ','})
+          ]});
+      push @{$arguments->{'contents'}}, $line_arg;
+    }
+    if ($arg =~ s/^(\s+)//) {
+      push @{$line_arg->{'contents'}},
+         Texinfo::TreeElement::new({'type' => 'ignorable_leading_space',
+                                    'text' => $1});
+    }
+    my $trailing_space;
+    if ($arg =~ s/(\s+)$//) {
+      $trailing_space = $1;
+    }
+    if ($arg =~ /^([\w\-]+)$/) {
+      $formal_arg = $1;
+    }
+    if ($arg ne '') {
+      push @{$line_arg->{'contents'}},
+         Texinfo::TreeElement::new({'type' => 'raw', 'text' => $arg});
+    }
+    if (defined($trailing_space)) {
+      push @{$line_arg->{'contents'}},
+         Texinfo::TreeElement::new({'type' => 'ignorable_space_after',
+                                    'text' => $trailing_space});
+    }
+    if (!defined($formal_arg)) {
+      # TODO give the argument number ($i + 1)?
       _line_error($self, sprintf(__("bad or empty \@%s formal argument: %s"),
-                                 $command, $formal_arg), $source_info);
+                                 $command, $arg), $source_info);
       $invalid_syntax = 1;
+    } else {
+      push @formal_args, $formal_arg;
     }
   }
+
+  if (defined($line_arg)) {
+    push @{$line_arg->{'contents'}},
+        Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                   'text' => '}'});
+    if ($args_def =~ s/^(\s+)//) {
+      push @{$line_arg->{'contents'}},
+          Texinfo::TreeElement::new({'type' => 'ignorable_space_after',
+                                      'text' => $1});
+    }
+  }
+
   # accept an @-command after the arguments in case there is a @c or
   # @comment
   if ($args_def =~ /^\s*[^\@]/) {
@@ -1476,6 +1554,18 @@ sub _parse_macro_command_line($$$$$;$) {
                                $command, $no_eol_args),
                        $source_info);
     $invalid_syntax = 1;
+  }
+
+  if ($args_def ne '') {
+    if (!defined($line_arg)) {
+      $line_arg = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+                                             'parent' => $arguments,
+                                             'contents' => []});
+      push @{$arguments->{'contents'}}, $line_arg;
+    }
+    push @{$line_arg->{'contents'}},
+      Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                 'text' => $args_def});
   }
 
   if (!$invalid_syntax) {

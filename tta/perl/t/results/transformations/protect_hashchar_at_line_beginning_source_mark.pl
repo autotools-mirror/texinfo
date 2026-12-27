@@ -16,8 +16,15 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    *normal_command@macro C3 cpp_directives_line_value_macro.texi:l2
    |formal_args:A{}
    |macro_name:{vvv}
-    *arguments_line C1
-     {macro_line: vvv {}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:vvv}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:#line 30 "toto"\\n}
     *normal_command@end C1 cpp_directives_line_value_macro.texi:l4
     |text_arg:{macro}
@@ -41,8 +48,15 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
   *normal_command@macro C3 cpp_directives_line_value_macro.texi:l8
   |formal_args:A{}
   |macro_name:{machash}
-   *arguments_line C1
-    {macro_line: machash {}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:machash}
+     {ignorable_space_after: }
+    *line_following_arg C3
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:#\\n}
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l10
    |text_arg:{macro}
@@ -66,8 +80,16 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
   *normal_command@macro C3 cpp_directives_line_value_macro.texi:l14
   |formal_args:A{arg}
   |macro_name:{numberfileflag}
-   *arguments_line C1
-    {macro_line: numberfileflag {arg}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:numberfileflag}
+     {ignorable_space_after: }
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:arg}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:\\arg\\ "titi" 3\\arg\\\\n}
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l16
    |text_arg:{macro}

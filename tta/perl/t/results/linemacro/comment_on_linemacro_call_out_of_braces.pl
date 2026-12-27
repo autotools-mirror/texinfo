@@ -14,8 +14,24 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
    *normal_command@linemacro C5 l1
    |formal_args:A{a|b|c}
    |macro_name:{lm}
-    *arguments_line C1
-     {macro_line: lm {a, b, c}\\n}
+    *arguments_line C4
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:lm}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:a}
+     *line_following_arg C3
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:b}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:c}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:first |\\a\\|\\n}
     {raw:second |\\b\\|\\n}
     {raw:third |\\c\\|\\n}

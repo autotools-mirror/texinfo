@@ -36,6 +36,7 @@ definfoenclose_command               command    definfoenclose_command
 # command without a special type
 normal_command                       command
 
+
 # Text elements types
 empty_line                                text,leading_space
 # macro body, ignored inline and block arg, lineraw command arg, verb,
@@ -65,8 +66,6 @@ internal_menu_star                         text
 # on @*index commands line before brace specific @-command
 internal_spaces_before_brace_in_index      text
 
-# TODO remove
-macro_line                                 text
 
 # Containers
 document_root                        container

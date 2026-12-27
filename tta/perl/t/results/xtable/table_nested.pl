@@ -15,7 +15,10 @@ $result_tree_text{'table_nested'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{myvtable}
     *arguments_line C1
-     {macro_line: myvtable\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:myvtable}
+      {ignorable_space_after:\\n}
     {raw:@vtable @asis\\n}
     {raw:@item first item\\n}
     {raw:@itemx second itemx\\n}

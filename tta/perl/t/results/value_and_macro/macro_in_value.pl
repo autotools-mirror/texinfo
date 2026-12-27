@@ -15,7 +15,10 @@ $result_tree_text{'macro_in_value'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{ab}
     *arguments_line C1
-     {macro_line: ab\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:ab}
+      {ignorable_space_after:\\n}
     {raw:a\\n}
     {raw:\\n}
     {raw:b\\n}

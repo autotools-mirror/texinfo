@@ -17,7 +17,10 @@ $result_tree_text{'recursive_call_in_rmacro'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{rec}
     *arguments_line C1
-     {macro_line: rec\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:rec}
+      {ignorable_space_after:\\n}
     {raw:@rec{}\\n}
     *normal_command@end C1 l4
     |text_arg:{rmacro}

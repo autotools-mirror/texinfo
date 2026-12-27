@@ -14,8 +14,20 @@ $result_tree_text{'macro_name_with_hyphen'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{arg-one|arg2}
    |macro_name:{macro-one}
-    *arguments_line C1
-     {macro_line: macro-one {arg-one, arg2}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:macro-one}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:arg-one}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:arg2}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:This \\arg-one\\ and that \\arg2\\.\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

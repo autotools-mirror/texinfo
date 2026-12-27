@@ -14,8 +14,18 @@ $result_tree_text{'protect_comma_macro_line'} = '*document_root C1
    *normal_command@macro C6 l1
    |formal_args:A{arg}
    |macro_name:{macrotwo}
-    *arguments_line C1
-     {macro_line: macrotwo { arg }\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:macrotwo}
+      {ignorable_space_after: }
+     *line_following_arg C6
+      {ignorable_delimiter:{}
+      {ignorable_leading_space: }
+      {raw:arg}
+      {ignorable_space_after: }
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:we get \\arg\\ and another \\arg\\\\n}
     {raw:and another one on another line \\arg\\\\n}
     {raw:\\n}

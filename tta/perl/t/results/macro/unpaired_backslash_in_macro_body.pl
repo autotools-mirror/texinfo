@@ -14,8 +14,16 @@ $result_tree_text{'unpaired_backslash_in_macro_body'} = '*document_root C1
    *normal_command@macro C4 l1
    |formal_args:A{arg}
    |macro_name:{mymacro}
-    *arguments_line C1
-     {macro_line: mymacro {arg}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mymacro}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:arg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:In macro \\not arg\\n}
     {raw:not paired\\n}
     *normal_command@end C1 l4

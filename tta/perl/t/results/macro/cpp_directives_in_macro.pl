@@ -16,8 +16,15 @@ $result_tree_text{'cpp_directives_in_macro'} = '*document_root C1
    *normal_command@macro C3 cpp_directives_in_macro.texi:l2
    |formal_args:A{out}
    |macro_name:{simplemacro}
-    *arguments_line C1
-     {macro_line: simplemacro{out}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:simplemacro}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:out}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:\\out\\\\n}
     *normal_command@end C1 cpp_directives_in_macro.texi:l4
     |text_arg:{macro}

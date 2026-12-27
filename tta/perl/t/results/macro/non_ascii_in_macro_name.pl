@@ -12,8 +12,12 @@ $result_tree_text{'non_ascii_in_macro_name'} = '*document_root C1
  *before_node_section C2
   *preamble C2
    *normal_command@macro C3 l1
-    *arguments_line C1
-     {macro_line: parenbrève {a}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:parenbr}
+     *line_following_arg C1
+      {raw:ève {a}\\n}
     {raw:(@`{\\a\\})\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

@@ -14,8 +14,16 @@ $result_tree_text{'no_macrobody'} = '*document_root C1
    *normal_command@macro C2 l1
    |formal_args:A{arg}
    |macro_name:{nomacrobody}
-    *arguments_line C1
-     {macro_line: nomacrobody {arg}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:nomacrobody}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:arg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *line_arg C3

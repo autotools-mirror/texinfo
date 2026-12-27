@@ -14,8 +14,24 @@ $result_tree_text{'spaces_after_command_in_call'} = '*document_root C1
    *normal_command@linemacro C5 l1
    |formal_args:A{first|second|rest}
    |macro_name:{mylinecommand}
-    *arguments_line C1
-     {macro_line: mylinecommand {first, second, rest}\\n}
+    *arguments_line C4
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mylinecommand}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:first}
+     *line_following_arg C3
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:second}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:rest}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@defblock\\n}
     {raw:@defline category \\first\\ A \\second\\ B \\rest\\\\n}
     {raw:@end defblock\\n}

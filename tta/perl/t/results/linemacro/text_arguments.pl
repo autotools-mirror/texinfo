@@ -14,8 +14,23 @@ $result_tree_text{'text_arguments'} = '*document_root C1
    *normal_command@linemacro C3 l1
    |formal_args:A{one|two|three}
    |macro_name:{nospace}
-    *arguments_line C1
-     {macro_line: nospace{one, two, three}\\n}
+    *arguments_line C4
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:nospace}
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:one}
+     *line_following_arg C3
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:two}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:three}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:\\three\\@bullet{}\\two\\@minus{}\\one\\\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}

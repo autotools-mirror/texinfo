@@ -26,7 +26,10 @@ $result_tree_text{'macro_definition_in_include'} = '*document_root C1
    >SOURCEMARKS
    >include<end;1>
     *arguments_line C1
-     {macro_line: themacro\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:themacro}
+      {ignorable_space_after:\\n}
     {raw:in themacro\\n}
     *normal_command@end C1 macro_included.texi:l3
     |text_arg:{macro}

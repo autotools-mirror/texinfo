@@ -23,8 +23,18 @@ $result_tree_text{'value_in_macro_body'} = '*document_root C1
    *normal_command@macro C3 l3
    |formal_args:A{arg}
    |macro_name:{testvaluebody}
-    *arguments_line C1
-     {macro_line: testvaluebody { arg }\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:testvaluebody}
+      {ignorable_space_after: }
+     *line_following_arg C6
+      {ignorable_delimiter:{}
+      {ignorable_leading_space: }
+      {raw:arg}
+      {ignorable_space_after: }
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:result: @emph{\\@value{bodyarg}\\  }\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}

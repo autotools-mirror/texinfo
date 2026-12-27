@@ -15,7 +15,10 @@ $result_tree_text{'macro_for_dot_in_menu_not_separator'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{macrodot}
     *arguments_line C1
-     {macro_line: macrodot\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:macrodot}
+      {ignorable_space_after:\\n}
     {raw:.\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

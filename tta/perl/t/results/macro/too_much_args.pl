@@ -14,8 +14,20 @@ $result_tree_text{'too_much_args'} = '*document_root C1
    *normal_command@macro C4 l1
    |formal_args:A{first|second}
    |macro_name:{twoargs}
-    *arguments_line C1
-     {macro_line: twoargs {first, second}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:twoargs}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:first}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:second}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:first arg: \\first\\\\n}
     {raw:second arg: \\second\\\\n}
     *normal_command@end C1 l4

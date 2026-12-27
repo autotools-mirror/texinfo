@@ -15,7 +15,10 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{mymacro}
     *arguments_line C1
-     {macro_line: mymacro\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mymacro}
+      {ignorable_space_after:\\n}
     {raw:Some text @*\\n}
     {raw:more text. @\\n}
     {raw:Even more text. @* not at eol.\\n}

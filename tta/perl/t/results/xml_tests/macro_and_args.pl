@@ -14,8 +14,21 @@ $result_tree_text{'macro_and_args'} = '*document_root C1
    *normal_command@macro C2 l1
    |formal_args:A{aaa|2b-bb}
    |macro_name:{good}
-    *arguments_line C1
-     {macro_line: good { aaa, 2b-bb}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:good}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_leading_space: }
+      {raw:aaa}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:2b-bb}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *line_arg C3
@@ -25,8 +38,25 @@ $result_tree_text{'macro_and_args'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@macro C2 l4
    |macro_name:{bad}
-    *arguments_line C1
-     {macro_line: bad { ggg"@@^_ ff, nnn_b, ccc v}\\n}
+    *arguments_line C4
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:bad}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_leading_space: }
+      {raw:ggg"@@^_ ff}
+     *line_following_arg C3
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:nnn_b}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:ccc v}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *line_arg C3
@@ -64,10 +94,10 @@ $result_sectioning_root{'macro_and_args'} = '';
 $result_headings_list{'macro_and_args'} = '';
 
 
-$result_converted{'xml'}->{'macro_and_args'} = '<macro name="good" line=" good { aaa, 2b-bb}" endspaces=" "><formalarg>aaa</formalarg><formalarg>2b-bb</formalarg>
+$result_converted{'xml'}->{'macro_and_args'} = '<macro name="good" line=" good { aaa, 2b-bb}" endspaces=" "><formalarg>aaa</formalarg><formalarg>2b-bb</formalarg> 
 </macro>
 
-<macro name="bad" line=" bad { ggg&quot;@@^_ ff, nnn_b, ccc v}" endspaces=" ">
+<macro name="bad" line=" bad { ggg&quot;@@^_ ff, nnn_b, ccc v}" endspaces=" "> 
 </macro>
 ';
 

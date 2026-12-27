@@ -14,8 +14,15 @@ $result_tree_text{'macro_one_arg_end_of_file'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{arg}
    |macro_name:{onearg}
-    *arguments_line C1
-     {macro_line: onearg{arg}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:onearg}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:arg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:Arg \\arg\\.\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

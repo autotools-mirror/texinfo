@@ -27,8 +27,15 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
    *normal_command@macro C3 l6
    |formal_args:A{field}
    |macro_name:{cdfRef}
-    *arguments_line C1
-     {macro_line: cdfRef{field}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:cdfRef}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:field}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@ref{\\field\\ (Compact Disc fields)}\\n}
     *normal_command@end C1 l8
     |text_arg:{macro}

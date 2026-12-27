@@ -76,8 +76,16 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
   *normal_command@macro C3 l15
   |formal_args:A{g}
   |macro_name:{aaa}
-   *arguments_line C1
-    {macro_line: aaa {g}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:aaa}
+     {ignorable_space_after: }
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:g}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:ll /g/\\n}
    *normal_command@end C1 l17
    |text_arg:{macro}

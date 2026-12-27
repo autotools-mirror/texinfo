@@ -15,7 +15,10 @@ $result_tree_text{'macro_expansion_end_in_conditional_end'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{beginendcond}
     *arguments_line C1
-     {macro_line: beginendcond\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:beginendcond}
+      {ignorable_space_after:\\n}
     {raw:@ifset flag\\n}
     {raw:Defined\\n}
     {raw:@end if\\n}

@@ -70,7 +70,10 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   |formal_args:A{}
   |macro_name:{macr}
    *arguments_line C1
-    {macro_line: macr\\n}
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:macr}
+     {ignorable_space_after:\\n}
    {raw:# line 7 "k"\\n}
    *normal_command@end C1 g_f:l55
    |text_arg:{macro}
@@ -103,7 +106,10 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   |formal_args:A{}
   |macro_name:{macrtwo}
    *arguments_line C1
-    {macro_line: macrtwo\\n}
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:macrtwo}
+     {ignorable_space_after:\\n}
    {raw:line before\\n}
    {raw:# line 666 "x"\\n}
    *normal_command@end C1 g_f:l66

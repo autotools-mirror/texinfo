@@ -14,8 +14,15 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{arg}
    |macro_name:{macrotwo}
-    *arguments_line C1
-     {macro_line: macrotwo{arg}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:macrotwo}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:arg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:coucou \\arg\\ after arg\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -27,8 +34,15 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    *normal_command@macro C6 l5
    |formal_args:A{}
    |macro_name:{macrofour}
-    *arguments_line C1
-     {macro_line: macrofour {}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:macrofour}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:1\\n}
     {raw:2\\n}
     {raw:3\\n}
@@ -43,8 +57,19 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    *normal_command@macro C4 l12
    |formal_args:A{text|arg}
    |macro_name:{macrothree}
-    *arguments_line C1
-     {macro_line: macrothree{text, arg}\\n}
+    *arguments_line C3
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:macrothree}
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:text}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:arg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:\\text\\\\n}
     {raw:&&&& \\arg\\\\n}
     *normal_command@end C1 l15
@@ -129,8 +154,16 @@ $result_tree_text{'complex_argument'} = '*document_root C1
   *normal_command@macro C3 l38:@macrothree
   |formal_args:A{truc}
   |macro_name:{macroseven}
-   *arguments_line C1
-    {macro_line: macroseven {truc}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:macroseven}
+     {ignorable_space_after: }
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:truc}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:@emph{\\truc\\}\\n}
    *normal_command@end C1 l38:@macrothree
    |text_arg:{macro}

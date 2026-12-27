@@ -14,8 +14,20 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
    *normal_command@linemacro C3 l1
    |formal_args:A{a|b}
    |macro_name:{inside}
-    *arguments_line C1
-     {macro_line: inside {a, b}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:inside}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:a}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:b}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:inside {\\a\\ operator \\b\\}\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
@@ -27,8 +39,24 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
    *normal_command@linemacro C4 l5
    |formal_args:A{one|two|three}
    |macro_name:{outside}
-    *arguments_line C1
-     {macro_line: outside {one, two, three}\\n}
+    *arguments_line C4
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:outside}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:one}
+     *line_following_arg C3
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:two}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:three}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@defline \\one\\ {\\two\\} \\three\\\\n}
     {raw:@cindex \\two\\\\n}
     *normal_command@end C1 l8

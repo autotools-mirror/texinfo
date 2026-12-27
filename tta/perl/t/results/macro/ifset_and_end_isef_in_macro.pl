@@ -14,8 +14,15 @@ $result_tree_text{'ifset_and_end_isef_in_macro'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{}
    |macro_name:{beginifset}
-    *arguments_line C1
-     {macro_line: beginifset {}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:beginifset}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@ifset a\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -27,8 +34,15 @@ $result_tree_text{'ifset_and_end_isef_in_macro'} = '*document_root C1
    *normal_command@macro C3 l5
    |formal_args:A{}
    |macro_name:{endifset}
-    *arguments_line C1
-     {macro_line: endifset {}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:endifset}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@end ifset\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}

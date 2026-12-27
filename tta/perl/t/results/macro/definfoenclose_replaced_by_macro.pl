@@ -21,8 +21,16 @@ $result_tree_text{'definfoenclose_replaced_by_macro'} = '*document_root C1
    *normal_command@macro C3 l3
    |formal_args:A{arg}
    |macro_name:{phoo}
-    *arguments_line C1
-     {macro_line: phoo {arg}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:phoo}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:arg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:||\\arg\\||\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}

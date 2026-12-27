@@ -14,8 +14,16 @@ $result_tree_text{'ifset_in_macro_set'} = '*document_root C1
    *normal_command@macro C5 l1
    |formal_args:A{arg}
    |macro_name:{note}
-    *arguments_line C1
-     {macro_line: note {arg}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:note}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:arg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@ifset notes \\n}
     {raw:\\arg\\\\n}
     {raw:@end ifset\\n}

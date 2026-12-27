@@ -135,10 +135,11 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
 {
   const char *line = *line_inout;
   const char *pline = line;
-  ELEMENT *macro, *arguments, *macro_line;
+  ELEMENT *macro, *arguments, *macro_argument, *raw_text, *space_or_delimiter;
   char *name;
   const char *args_ptr;
   STRING_LIST *formal_args;
+  ELEMENT *line_arg = 0;
 
   /* NOTE macro element is block command, but it has extra misc_args like
      lineraw line commands */
@@ -148,24 +149,43 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
   arguments = new_element (ET_arguments_line);
   add_to_element_contents (macro, arguments);
 
-  macro_line = new_text_element (ET_macro_line);
-  text_append (macro_line->e.text, line);
-  add_to_contents_as_array (arguments, macro_line);
+  macro_argument = new_element (ET_line_following_arg);
+  add_to_element_contents (arguments, macro_argument);
 
-  pline += strspn (pline, whitespace_chars);
+  size_t leading_spaces_len = strspn (pline, whitespace_chars);
+  pline += leading_spaces_len;
   name = read_command_name (&pline);
 
-  if (!name)
+  if (!name || leading_spaces_len == 0)
     {
       line_error ("@%s requires a name", command_name (cmd));
+      raw_text = new_text_element (ET_raw);
+      text_append (raw_text->e.text, line);
+      add_to_contents_as_array (macro_argument, raw_text);
       return macro;
     }
+
+  space_or_delimiter = new_text_element (ET_ignorable_leading_space);
+  text_append_n (space_or_delimiter->e.text, line, leading_spaces_len);
+
+  raw_text = new_text_element (ET_raw);
+  text_append (raw_text->e.text, name);
+
+  add_to_contents_as_array (macro_argument, space_or_delimiter);
+  add_to_contents_as_array (macro_argument, raw_text);
 
   if (*pline && *pline != '{' && *pline != '@'
       && !strchr (whitespace_chars, *pline))
     {
       line_error ("bad name for @%s", command_name (cmd));
       free (name);
+
+      macro_argument = new_element (ET_line_following_arg);
+      raw_text = new_text_element (ET_raw);
+      text_append (raw_text->e.text, pline);
+      add_to_contents_as_array (macro_argument, raw_text);
+      add_to_element_contents (arguments, macro_argument);
+
       return macro;
     }
 
@@ -176,7 +196,16 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
   formal_args = new_string_list ();
 
   args_ptr = pline;
-  args_ptr += strspn (args_ptr, whitespace_chars);
+  leading_spaces_len = strspn (args_ptr, whitespace_chars);
+
+  if (leading_spaces_len)
+    {
+      space_or_delimiter = new_text_element (ET_ignorable_space_after);
+      text_append_n (space_or_delimiter->e.text, args_ptr, leading_spaces_len);
+      add_to_contents_as_array (macro_argument, space_or_delimiter);
+
+      args_ptr += leading_spaces_len;
+    }
 
   int invalid_syntax = 0;
 
@@ -185,27 +214,51 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
       /* Either error or no args. */
       goto check_trailing;
     }
+  if (!strchr (args_ptr, '}'))
+    {
+      /* no closing brace */
+      goto check_trailing;
+    }
   args_ptr++;
 
+  line_arg = new_element (ET_line_following_arg);
+  space_or_delimiter = new_text_element (ET_ignorable_delimiter);
+  text_append_n (space_or_delimiter->e.text, "{", 1);
+  add_to_contents_as_array (line_arg, space_or_delimiter);
+  add_to_element_contents (arguments, line_arg);
+
+  unsigned int arg_nr = 0;
   while (1)
     {
-      /* args_ptr is after a '{' or ','.  INDEX holds the number of
-         the macro argument */
+      /* args_ptr is after a '{' or ','. */
 
       const char *q, *q2;
 
-      args_ptr += strspn (args_ptr, whitespace_chars);
+      if (arg_nr != 0)
+        {
+          line_arg = new_element (ET_line_following_arg);
+          space_or_delimiter = new_text_element (ET_ignorable_delimiter);
+          text_append_n (space_or_delimiter->e.text, ",", 1);
+          add_to_contents_as_array (line_arg, space_or_delimiter);
+          add_to_element_contents (arguments, line_arg);
+        }
+
+      leading_spaces_len = strspn (args_ptr, whitespace_chars);
+
+      if (leading_spaces_len)
+        {
+          space_or_delimiter = new_text_element (ET_ignorable_leading_space);
+          text_append_n (space_or_delimiter->e.text, args_ptr,
+                         leading_spaces_len);
+          add_to_contents_as_array (line_arg, space_or_delimiter);
+
+          args_ptr += leading_spaces_len;
+        }
 
       /* Find end of current argument. */
       q = args_ptr;
-      while (*q != '\0' && *q != ',' && *q != '}')
+      while (*q != ',' && *q != '}')
         q++;
-
-      if (!*q)
-        {
-          /* End of string reached before closing brace. */
-          goto check_trailing;
-        }
 
       /* Disregard trailing whitespace. */
       q2 = q;
@@ -214,8 +267,9 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
 
       if (q2 == args_ptr)
         {
-          /* argument is completely whitespace */
-          if (*q == ',')
+          /* argument is completely whitespace.
+             Warn only if the part in brace is not completely empty. */
+          if (arg_nr != 0 || *q != '}')
             {
               line_error ("bad or empty @%s formal argument: ",
                           command_name(cmd));
@@ -227,6 +281,11 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
         {
           char *args_string = strndup (args_ptr, q2 - args_ptr);
           add_string (formal_args, args_string);
+
+          raw_text = new_text_element (ET_raw);
+          text_append_n (raw_text->e.text, args_ptr, q2 - args_ptr);
+          add_to_contents_as_array (line_arg, raw_text);
+
           free (args_string);
 
           /* Check the argument name. */
@@ -247,10 +306,36 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
             }
         }
 
+      if (q2 < q)
+        {
+          space_or_delimiter = new_text_element (ET_ignorable_space_after);
+          text_append_n (space_or_delimiter->e.text, q2, q - q2);
+          add_to_contents_as_array (line_arg, space_or_delimiter);
+        }
+
       args_ptr = q + 1;
 
       if (*q == '}')
         break;
+
+      arg_nr++;
+    }
+
+  if (line_arg)
+    {
+      space_or_delimiter = new_text_element (ET_ignorable_delimiter);
+      text_append_n (space_or_delimiter->e.text, "}", 1);
+      add_to_contents_as_array (line_arg, space_or_delimiter);
+
+      size_t after_arg_space_len = strspn (args_ptr, whitespace_chars);
+      if (after_arg_space_len)
+        {
+          space_or_delimiter = new_text_element (ET_ignorable_space_after);
+          text_append_n (space_or_delimiter->e.text, args_ptr,
+                         after_arg_space_len);
+          add_to_contents_as_array (line_arg, space_or_delimiter);
+          args_ptr += after_arg_space_len;
+        }
     }
 
  check_trailing:
@@ -269,6 +354,19 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
       free (argument_str);
       invalid_syntax = 1;
     }
+
+  if (*args_ptr)
+    {
+      if (!line_arg)
+        {
+          line_arg = new_element (ET_line_following_arg);
+          add_to_element_contents (arguments, line_arg);
+        }
+      raw_text = new_text_element (ET_ignorable_delimiter);
+      text_append (raw_text->e.text, args_ptr);
+      add_to_contents_as_array (line_arg, raw_text);
+    }
+
   if (!invalid_syntax)
     add_extra_string_list (macro, AI_key_formal_args, formal_args);
   else
@@ -639,7 +737,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
          content in argument.
          clang proposes to remove the "j < argument->e.c->contents.number"
          if always true.  It is safer and clearer to keep this condition,
-         so initialize to remove the unknown for the compiler. 
+         so initialize to remove the unknown for the compiler.
        */
       ELEMENT *argument_content = 0;
       size_t j;

@@ -16,8 +16,14 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
    *normal_command@macro C10 l2
    |formal_args:A{}
    |macro_name:{conditionals}
-    *arguments_line C1
-     {macro_line: conditionals{}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:conditionals}
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@ifset somevar\\n}
     {raw:@ifset anothervar\\n}
     {raw:Both somevar and anothervar are set.\\n}

@@ -31,8 +31,14 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   *normal_command@macro C3 l4
   |formal_args:A{}
   |macro_name:{othermacro}
-   *arguments_line C1
-    {macro_line: othermacro{}\\n}
+   *arguments_line C2
+    *line_following_arg C2
+     {ignorable_leading_space: }
+     {raw:othermacro}
+    *line_following_arg C3
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:Other macro\\n}
    *normal_command@end C1 l6
    |text_arg:{macro}

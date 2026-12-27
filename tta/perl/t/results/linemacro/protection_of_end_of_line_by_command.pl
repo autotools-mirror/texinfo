@@ -14,8 +14,16 @@ $result_tree_text{'protection_of_end_of_line_by_command'} = '*document_root C1
    *normal_command@linemacro C3 l1
    |formal_args:A{one}
    |macro_name:{lm}
-    *arguments_line C1
-     {macro_line: lm {one}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:lm}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:one}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:\\one\\bullet{}\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}

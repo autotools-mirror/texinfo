@@ -14,8 +14,15 @@ $result_tree_text{'simple_imbricated_macro_rmacro'} = '*document_root C1
    *normal_command@macro C6 l1
    |formal_args:A{}
    |macro_name:{truc}
-    *arguments_line C1
-     {macro_line: truc {}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:truc}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:truc.\\n}
     {raw:@rmacro bidule {}\\n}
     {raw:bidule.\\n}
@@ -36,8 +43,15 @@ $result_tree_text{'simple_imbricated_macro_rmacro'} = '*document_root C1
    *normal_command@rmacro C3 l8:@truc
    |formal_args:A{}
    |macro_name:{bidule}
-    *arguments_line C1
-     {macro_line: bidule {}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:bidule}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:bidule.\\n}
     *normal_command@end C1 l8:@truc
     |text_arg:{rmacro}

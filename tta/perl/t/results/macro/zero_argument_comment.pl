@@ -14,8 +14,15 @@ $result_tree_text{'zero_argument_comment'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{}
    |macro_name:{foo}
-    *arguments_line C1
-     {macro_line: foo {}@c foo c\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:foo}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_delimiter:@c foo c\\n}
     {raw:in foo\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -27,8 +34,12 @@ $result_tree_text{'zero_argument_comment'} = '*document_root C1
    *normal_command@macro C3 l5
    |formal_args:A{}
    |macro_name:{abar}
-    *arguments_line C1
-     {macro_line: abar@comment bar comment\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:abar}
+     *line_following_arg C1
+      {ignorable_delimiter:@comment bar comment\\n}
     {raw:in bar\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}

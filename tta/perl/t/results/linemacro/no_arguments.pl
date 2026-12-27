@@ -15,7 +15,10 @@ $result_tree_text{'no_arguments'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{noarg}
     *arguments_line C1
-     {macro_line: noarg\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:noarg}
+      {ignorable_space_after:\\n}
     {raw:Body.\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}

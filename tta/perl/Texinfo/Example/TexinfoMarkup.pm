@@ -1349,8 +1349,9 @@ sub _convert($$;$) {
             }
           }
         }
-        # through arguments_line type and macro_line type
-        my $line = $element->{'contents'}->[0]->{'contents'}->[0]->{'text'};
+        # get back the line in Texinfo through the arguments_line
+        my $line = Texinfo::Convert::Texinfo::convert_contents_to_texinfo(
+                                                 $element->{'contents'}->[0]);
         chomp($line);
         if ($line ne '') {
           push @$attribute, ['line', $line];

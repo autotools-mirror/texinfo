@@ -31,8 +31,16 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   *normal_command@macro C8 l4
   |formal_args:A{nr}
   |macro_name:{testallowcodebreakspara}
-   *arguments_line C1
-    {macro_line: testallowcodebreakspara {nr}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:testallowcodebreakspara}
+     {ignorable_space_after: }
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:nr}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:Out of code --- out-of-code.\\n}
    {raw:@code{1aaa} @code{2aaa-} @code{-3bbb} @code{4aaa-bbb} \\n}
    {raw:@code{ 5aaa-bb} @code{6aaa-bb } @code{ccc 7aaa-bbb} @code{ccc 8aaa-bbb ddd}\\n}
@@ -49,8 +57,14 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   *normal_command@macro C6 l13
   |formal_args:A{}
   |macro_name:{testallowcodebreaksexample}
-   *arguments_line C1
-    {macro_line: testallowcodebreaksexample{}\\n}
+   *arguments_line C2
+    *line_following_arg C2
+     {ignorable_leading_space: }
+     {raw:testallowcodebreaksexample}
+    *line_following_arg C3
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:\\n}
    {raw:@example\\n}
    {raw:@code{in-example}\\n}

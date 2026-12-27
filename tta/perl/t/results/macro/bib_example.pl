@@ -800,8 +800,15 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@macro C3 my-bib-macros.texi:l162
    |formal_args:A{node}
    |macro_name:{mybibsetrefnode}
-    *arguments_line C1
-     {macro_line: mybibsetrefnode{node}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:mybibsetrefnode}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:node}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@set mybibrefnode \\node\\\\n}
     *normal_command@end C1 my-bib-macros.texi:l164
     |text_arg:{macro}
@@ -824,8 +831,14 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@macro C3 my-bib-macros.texi:l169
    |formal_args:A{}
    |macro_name:{mybibnode}
-    *arguments_line C1
-     {macro_line: mybibnode{}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:mybibnode}
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@value{mybibrefnode}\\n}
     *normal_command@end C1 my-bib-macros.texi:l171
     |text_arg:{macro}
@@ -848,8 +861,15 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@macro C7 my-bib-macros.texi:l176
    |formal_args:A{node}
    |macro_name:{mybibusetable}
-    *arguments_line C1
-     {macro_line: mybibusetable{node}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:mybibusetable}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:node}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@set mybibtable true\\n}
     {raw:@ifset mybiblist\\n}
     {raw:@clear mybiblist\\n}
@@ -876,8 +896,15 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@macro C7 my-bib-macros.texi:l187
    |formal_args:A{node}
    |macro_name:{mybibuselist}
-    *arguments_line C1
-     {macro_line: mybibuselist{node}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:mybibuselist}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:node}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@set mybiblist true\\n}
     {raw:@ifset mybibtable\\n}
     {raw:@clear mybibtable\\n}
@@ -900,8 +927,15 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@macro C10 my-bib-macros.texi:l198
    |formal_args:A{ref}
    |macro_name:{mybibcite}
-    *arguments_line C1
-     {macro_line: mybibcite{ref}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:mybibcite}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:ref}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@ifclear mybibrefnode\\n}
     {raw:@mybibmakeref{mybibsetrefnode was not used, \\ref\\}\\n}
     {raw:@end ifclear\\n}
@@ -920,8 +954,19 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@macro C3 my-bib-macros.texi:l209
    |formal_args:A{node|ref}
    |macro_name:{mybibmakeref}
-    *arguments_line C1
-     {macro_line: mybibmakeref{node, ref}\\n}
+    *arguments_line C3
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:mybibmakeref}
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:node}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:ref}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:(See item [\\ref\\] in @ref{\\node\\, \\ref\\}.)\\n}
     *normal_command@end C1 my-bib-macros.texi:l211
     |text_arg:{macro}
@@ -939,8 +984,15 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@macro C16 my-bib-macros.texi:l215
    |formal_args:A{ref}
    |macro_name:{mybibitem}
-    *arguments_line C1
-     {macro_line: mybibitem{ref}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:mybibitem}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:ref}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@ifclear mybiblist\\n}
     {raw:@ifclear mybibtable\\n}
     {raw:@set mybiblist true\\n}

@@ -15,7 +15,10 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    |formal_args:A{}
    |macro_name:{begin-file}
     *arguments_line C1
-     {macro_line: begin-file\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:begin-file}
+      {ignorable_space_after:\\n}
     {raw:macro_in_pass\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -26,8 +29,16 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    *normal_command@macro C3 l4
    |formal_args:A{ext}
    |macro_name:{end-file-name}
-    *arguments_line C1
-     {macro_line: end-file-name {ext}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:end-file-name}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:ext}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:texi_commands.\\ext\\\\n}
     *normal_command@end C1 l6
     |text_arg:{macro}
@@ -59,7 +70,10 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    |formal_args:A{}
    |macro_name:{latin1}
     *arguments_line C1
-     {macro_line: latin1 \\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:latin1}
+      {ignorable_space_after: \\n}
     {raw:ISO-8859-1\\n}
     *normal_command@end C1 l12
     |text_arg:{macro}
@@ -72,7 +86,10 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    |formal_args:A{}
    |macro_name:{documentencoding-command}
     *arguments_line C1
-     {macro_line: documentencoding-command\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:documentencoding-command}
+      {ignorable_space_after:\\n}
     {raw:@documentencoding\\n}
     *normal_command@end C1 l16
     |text_arg:{macro}
@@ -104,7 +121,10 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    |formal_args:A{}
    |macro_name:{multiinclude}
     *arguments_line C1
-     {macro_line: multiinclude\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:multiinclude}
+      {ignorable_space_after:\\n}
     {raw:macro_included.texi\\n}
     {raw:@include inc_file.texi\\n}
     *normal_command@end C1 l23
@@ -166,7 +186,10 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
      >>macro_expansion<end;5><p:13>
      >{ignorable_space_after:\\n}
    *arguments_line C1
-    {macro_line: themacro\\n}
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:themacro}
+     {ignorable_space_after:\\n}
    {raw:in themacro\\n}
    *normal_command@end C1 macro_included.texi:l3
    |text_arg:{macro}

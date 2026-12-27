@@ -14,8 +14,16 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{a}
    |macro_name:{mymac}
-    *arguments_line C1
-     {macro_line: mymac {a}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mymac}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:a}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@set flag \\a\\ @comment in \\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -27,8 +35,16 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
    *normal_command@macro C3 l5
    |formal_args:A{b}
    |macro_name:{callmymac}
-    *arguments_line C1
-     {macro_line: callmymac {b}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:callmymac}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:b}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@mymac{\\b\\} here\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}

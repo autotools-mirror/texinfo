@@ -14,8 +14,20 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
    *normal_command@linemacro C3 l1
    |formal_args:A{param|type}
    |macro_name:{param}
-    *arguments_line C1
-     {macro_line: param {param, type}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:param}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:param}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:type}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@defline Parameter @var{\\param\\} @code{ : \\type\\}\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
@@ -26,8 +38,20 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
    *normal_command@linemacro C3 l4
    |formal_args:A{param|type}
    |macro_name:{returns}
-    *arguments_line C1
-     {macro_line: returns {param, type}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:returns}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:param}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:type}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@defline {Return Value} @var{\\param\\} @code{ : \\type\\}\\n}
     *normal_command@end C1 l6
     |text_arg:{linemacro}
@@ -38,8 +62,16 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
    *normal_command@linemacro C3 l7
    |formal_args:A{exception}
    |macro_name:{raises}
-    *arguments_line C1
-     {macro_line: raises {exception}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:raises}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:exception}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@defline {Exception} \\exception\\\\n}
     *normal_command@end C1 l9
     |text_arg:{linemacro}

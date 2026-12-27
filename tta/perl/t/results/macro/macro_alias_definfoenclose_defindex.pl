@@ -50,8 +50,16 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *normal_command@macro C3 l7
   |formal_args:A{arg}
   |macro_name:{phooindex}
-   *arguments_line C1
-    {macro_line: phooindex {arg}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:phooindex}
+     {ignorable_space_after: }
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:arg}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:||\\arg\\||\\n}
    *normal_command@end C1 l9
    |text_arg:{macro}
@@ -126,8 +134,16 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *normal_command@macro C3 l24
   |formal_args:A{arg}
   |macro_name:{phooindex}
-   *arguments_line C1
-    {macro_line: phooindex {arg}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:phooindex}
+     {ignorable_space_after: }
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:arg}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:!!\\arg\\!!\\n}
    *normal_command@end C1 l26
    |text_arg:{macro}
@@ -162,8 +178,16 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *normal_command@macro C3 l32
   |formal_args:A{arg}
   |macro_name:{phooindex}
-   *arguments_line C1
-    {macro_line: phooindex {arg}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:phooindex}
+     {ignorable_space_after: }
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:arg}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:!!\\arg\\!!\\n}
    *normal_command@end C1 l34
    |text_arg:{macro}
@@ -238,8 +262,16 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *normal_command@macro C3 l49
   |formal_args:A{arg}
   |macro_name:{phooindex}
-   *arguments_line C1
-    {macro_line: phooindex {arg}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:phooindex}
+     {ignorable_space_after: }
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:arg}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:%%\\arg\\%%\\n}
    *normal_command@end C1 l51
    |text_arg:{macro}

@@ -14,8 +14,24 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
    *normal_command@linemacro C5 l1
    |formal_args:A{first|second|rest}
    |macro_name:{mylinecommand}
-    *arguments_line C1
-     {macro_line: mylinecommand {first, second, rest}\\n}
+    *arguments_line C4
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mylinecommand}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:first}
+     *line_following_arg C3
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:second}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:rest}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@defblock\\n}
     {raw:@defline category {\\first\\} A \\second\\ B \\rest\\\\n}
     {raw:@end defblock\\n}
@@ -29,8 +45,16 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
    *normal_command@macro C3 l7
    |formal_args:A{arg1}
    |macro_name:{mymac}
-    *arguments_line C1
-     {macro_line: mymac {arg1}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mymac}
+      {ignorable_space_after: }
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:arg1}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@samp{arg1}\\n}
     *normal_command@end C1 l9
     |text_arg:{macro}
@@ -42,8 +66,20 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
    *normal_command@linemacro C3 l11
    |formal_args:A{name|rest}
    |macro_name:{mylinemac}
-    *arguments_line C1
-     {macro_line: mylinemac {name, rest}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mylinemac}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:name}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:rest}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:{\\name\\} \\rest\\\\n}
     *normal_command@end C1 l13
     |text_arg:{linemacro}

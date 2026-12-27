@@ -15,7 +15,10 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
    |formal_args:A{}
    |macro_name:{quotes}
     *arguments_line C1
-     {macro_line: quotes\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:quotes}
+      {ignorable_space_after:\\n}
     {raw:``simple-double--three---four----\'\' `simple\' quotedblleft: @quotedblleft{} @*\\n}
     {raw:code: @code{``simple-double--three---four----\'\' `simple\' quotedblleft: @quotedblleft{}} @*\\n}
     {raw:asis: @asis{``simple-double--three---four----\'\' `simple\' quotedblleft: @quotedblleft{}} @*\\n}
@@ -33,7 +36,10 @@ $result_tree_text{'codequoteundirected_codequotebacktick'} = '*document_root C5
    |formal_args:A{}
    |macro_name:{allquotes}
     *arguments_line C1
-     {macro_line: allquotes\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:allquotes}
+      {ignorable_space_after:\\n}
     {raw:@quotes{}\\n}
     {raw:\\n}
     {raw:@example\\n}

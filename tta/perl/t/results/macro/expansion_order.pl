@@ -14,8 +14,15 @@ $result_tree_text{'expansion_order'} = '*document_root C1
    *normal_command@macro C3 l1
    |formal_args:A{arg}
    |macro_name:{bidule}
-    *arguments_line C1
-     {macro_line: bidule{arg}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:bidule}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:arg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@machin{}\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -28,7 +35,10 @@ $result_tree_text{'expansion_order'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{machin}
     *arguments_line C1
-     {macro_line: machin\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:machin}
+      {ignorable_space_after:\\n}
     {raw:\\\\arg\\\\\\n}
     {raw:\\n}
     *normal_command@end C1 l8

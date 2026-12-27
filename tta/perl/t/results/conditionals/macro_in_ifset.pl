@@ -16,8 +16,15 @@ $result_tree_text{'macro_in_ifset'} = '*document_root C1
    *normal_command@macro C3 l2
    |formal_args:A{}
    |macro_name:{truc}
-    *arguments_line C1
-     {macro_line: truc {}\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:truc}
+      {ignorable_space_after: }
+     *line_following_arg C3
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:truc\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}

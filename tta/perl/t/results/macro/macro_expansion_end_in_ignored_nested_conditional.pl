@@ -15,7 +15,10 @@ $result_tree_text{'macro_expansion_end_in_ignored_nested_conditional'} = '*docum
    |formal_args:A{}
    |macro_name:{beginnestedcond}
     *arguments_line C1
-     {macro_line: beginnestedcond\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:beginnestedcond}
+      {ignorable_space_after:\\n}
     {raw:@ifset a\\n}
     {raw:@ifset b\\n}
     {raw:GG\\n}

@@ -17,7 +17,10 @@ $result_tree_text{'text_before_after'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{mymacro}
     *arguments_line C1
-     {macro_line: mymacro\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:mymacro}
+      {ignorable_space_after:\\n}
     {raw:in macro\\n}
     *normal_command@end C1 l3
     |text_arg:{macro after}

@@ -14,8 +14,15 @@ $result_tree_text{'macro_with_error_at_end_line_after_macro'} = '*document_root 
    *normal_command@macro C3 l1
    |formal_args:A{string}
    |macro_name:{witherror}
-    *arguments_line C1
-     {macro_line: witherror{string}\\n}
+    *arguments_line C2
+     *line_following_arg C2
+      {ignorable_leading_space: }
+      {raw:witherror}
+     *line_following_arg C4
+      {ignorable_delimiter:{}
+      {raw:string}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@center\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

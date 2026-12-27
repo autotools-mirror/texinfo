@@ -13,7 +13,8 @@ $result_tree_text{'bad_argument'} = '*document_root C1
   *preamble C7
    *normal_command@macro C3 l1
     *arguments_line C1
-     {macro_line:\\n}
+     *line_following_arg C1
+      {raw:\\n}
     {raw:in macro\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
@@ -24,8 +25,13 @@ $result_tree_text{'bad_argument'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@rmacro C3 l5
    |macro_name:{abar}
-    *arguments_line C1
-     {macro_line: abar aaa\\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:abar}
+      {ignorable_space_after: }
+     *line_following_arg C1
+      {ignorable_delimiter:aaa\\n}
     {raw:in\\n}
     *normal_command@end C1 l7
     |text_arg:{rmacro}
@@ -36,8 +42,17 @@ $result_tree_text{'bad_argument'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@macro C3 l9
    |macro_name:{aftername}
-    *arguments_line C1
-     {macro_line: aftername {ggg} more  \\n}
+    *arguments_line C2
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:aftername}
+      {ignorable_space_after: }
+     *line_following_arg C5
+      {ignorable_delimiter:{}
+      {raw:ggg}
+      {ignorable_delimiter:}}
+      {ignorable_space_after: }
+      {ignorable_delimiter:more  \\n}
     {raw:in macro\\n}
     *normal_command@end C1 l11
     |text_arg:{macro}
@@ -48,7 +63,8 @@ $result_tree_text{'bad_argument'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@macro C3 l13
     *arguments_line C1
-     {macro_line: #badname\\n}
+     *line_following_arg C1
+      {raw: #badname\\n}
     {raw:in #\\n}
     *normal_command@end C1 l15
     |text_arg:{macro}

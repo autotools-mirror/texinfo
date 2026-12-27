@@ -32,8 +32,16 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
   *normal_command@macro C3 l4
   |formal_args:A{TEXT}
   |macro_name:{funindex}
-   *arguments_line C1
-    {macro_line: funindex {TEXT}\\n}
+   *arguments_line C2
+    *line_following_arg C3
+     {ignorable_leading_space: }
+     {raw:funindex}
+     {ignorable_space_after: }
+    *line_following_arg C4
+     {ignorable_delimiter:{}
+     {raw:TEXT}
+     {ignorable_delimiter:}}
+     {ignorable_space_after:\\n}
    {raw:@findex \\TEXT\\\\n}
    *normal_command@end C1 l6
    |text_arg:{macro}

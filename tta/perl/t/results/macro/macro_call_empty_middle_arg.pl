@@ -14,8 +14,24 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    *normal_command@macro C5 l1
    |formal_args:A{aa|bb|cc}
    |macro_name:{threea}
-    *arguments_line C1
-     {macro_line: threea {aa, bb, cc}\\n}
+    *arguments_line C4
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:threea}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:aa}
+     *line_following_arg C3
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:bb}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:cc}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:first \\aa\\,\\n}
     {raw:second \\bb\\,\\n}
     {raw:third \\cc\\,\\n}

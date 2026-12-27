@@ -15,7 +15,10 @@ $result_tree_text{'closing_brace_in_macro_call_in_ignored_inline'} = '*document_
    |formal_args:A{}
    |macro_name:{closebrace}
     *arguments_line C1
-     {macro_line: closebrace\\n}
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:closebrace}
+      {ignorable_space_after:\\n}
     {raw:}\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}

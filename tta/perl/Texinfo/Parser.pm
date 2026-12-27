@@ -489,7 +489,7 @@ C<@defun>).
 
 =head3 Types for command and user-defined macro call elements
 
-Builtin @-commands have the I<normal_type> set.
+Builtin @-commands have there type set to I<normal_command>.
 Other types can be associated with @-commands, when the @-command name
 can be user-defined.  The following are the possible values of C<type> for tree
 elements for @-commands and user-defined macro call elements.
@@ -555,18 +555,12 @@ surrounding texts during the parsing phase.
 
 An empty line (possibly containing whitespace characters only).
 
-=item macro_line
-
-Text appearing on a C<@macro>, C<@linemacro> or C<@rmacro> line after
-the @-command, including the leading space and the newline.  In the
-I<arguments_line> container @-command.
-
 =item normal_text
 
 The default type for text elements.  Used when a more specific type is not
 needed.
 
-=item ignorable_space_after text
+=item ignorable_space_after
 
 Spaces after @-command arguments before a comma, a closing brace or at end of
 line.  Ignorable spaces appearing after an @-command opening or after the
@@ -575,12 +569,12 @@ appearing before a C<@subentry> or before an @-command interrupting the
 index command, such as C<@sortas> when there are only spaces after the
 interrupting @-command.
 
-=item space_after_cmd_before_arg text
+=item space_after_cmd_before_arg
 
 Spaces following an @-command before the argument (for accent commands)
 or before the opening brace.
 
-=item ignorable_leading_space text
+=item ignorable_leading_space
 
 Spaces following the opening brace of some @-commands with braces and
 bracketed content type, spaces following @-commands for line commands and block
@@ -605,7 +599,8 @@ C<@verb>, C<@macro> body) and in argument to some special line commands
 whose arguments aren't subject to the usual macro expansion.  For example
 C<@set>, C<@unmacro>, C<@comment>.
 
-Also macro and linemacro call arguments texts.  In that case, not directly in
+Also macro and linemacro definition name, formal arguments and call arguments texts.
+Call arguments texts are not directly in
 the tree, as the macro calls are replaced by the expansion of the macro bodies.
 
 =item untranslated
@@ -616,7 +611,9 @@ leads to prepending text such as ``Function''.
 
 =item ignorable_delimiter
 
-Delimiter character used to quote C<@verb> argument.
+Delimiter character used to quote C<@verb> argument.  Braces enclosing
+user-defined linemacro call arguments.  C<@macro> definition line
+braces, commas and trailing text after the closing brace.
 
 =back
 

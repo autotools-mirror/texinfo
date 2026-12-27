@@ -14,8 +14,20 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    *normal_command@linemacro C5 l1
    |formal_args:A{first|rest}
    |macro_name:{test}
-    *arguments_line C1
-     {macro_line: test {first, rest}\\n}
+    *arguments_line C3
+     *line_following_arg C3
+      {ignorable_leading_space: }
+      {raw:test}
+      {ignorable_space_after: }
+     *line_following_arg C2
+      {ignorable_delimiter:{}
+      {raw:first}
+     *line_following_arg C5
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+      {raw:rest}
+      {ignorable_delimiter:}}
+      {ignorable_space_after:\\n}
     {raw:@deffn Function \\first\\ \\rest\\\\n}
     {raw:something\\n}
     {raw:@end deffn\\n}
