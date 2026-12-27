@@ -658,7 +658,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:.}
       >SOURCEMARKS
       >macro_expansion<end;5><p:1>
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l28
    |text_arg:{float}
     *line_arg C3

@@ -37,7 +37,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *brace_command_context C1
      *paragraph C1
       {normal_text:AAAAAAAAAAAAAAAA BBBBB CCCCCCCCCCC}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l5
    |text_arg:{float}
     *line_arg C3
@@ -62,7 +62,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *brace_command_context C1
      *paragraph C1
       {normal_text:AAAAAAAAAAAAAAAA BBBBBB CCCCCCCCCCC}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
     *line_arg C3

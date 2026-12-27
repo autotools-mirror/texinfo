@@ -50,7 +50,7 @@ $result_tree_text{'file_name_conflict_with_Top'} = '*document_root C5
   |target_identifier:{index}
    *brace_arg C1
     {normal_text:index}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
 ';
 
 

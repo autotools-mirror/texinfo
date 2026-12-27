@@ -35,7 +35,7 @@ $result_tree_text{'command_in_node_redirection'} = '*document_root C3
   |target_identifier:{yyyy}
    *brace_arg C1
     {normal_text:yyyy}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
 ';
 
 

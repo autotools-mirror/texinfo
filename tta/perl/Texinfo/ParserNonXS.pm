@@ -370,9 +370,7 @@ foreach my $type ('brace_arg', 'brace_container') {
 
 # To keep in sync with XS main/element_types.txt leading_space flag
 my %leading_space_types;
-foreach my $type ('empty_line',
-        'spaces_before_argument',
-        'spaces_after_close_brace') {
+foreach my $type ('empty_line', 'spaces_before_argument') {
   $leading_space_types{$type} = 1;
 }
 
@@ -3160,7 +3158,7 @@ sub _set_non_ignored_space_in_index_before_command($) {
     } elsif (defined($pending_spaces_element)
              and not ((exists($element->{'cmdname'})
                        and $in_index_commands{$element->{'cmdname'}})
-                      or $element->{'type'} eq 'spaces_after_close_brace')
+                      or $element->{'type'} eq 'spaces_before_argument')
              and (! _check_empty_expansion([$element]))) {
       $pending_spaces_element->{'type'} = 'normal_text';
       $pending_spaces_element = undef;
@@ -3345,6 +3343,9 @@ sub _isolate_leading_trailing($$;$) {
     my $last_element = $current->{'contents'}->[$i];
     if (exists($last_element->{'text'})) {
       my $e_type = $last_element->{'type'};
+      # not necessarily at the beginning of contents, if the
+      # spaces_before_argument appears after a command with space ignored after
+      # its close brace
       if ($e_type eq 'spaces_before_argument') {
         return;
       }
@@ -6955,7 +6956,7 @@ sub _handle_close_brace($$$) {
 
     if ($command_ignore_space_after{$closed_cmdname}) {
       push @{$current->{'contents'}},
-         Texinfo::TreeElement::new({'type' => 'spaces_after_close_brace',
+         Texinfo::TreeElement::new({'type' => 'spaces_before_argument',
                                     'text' => '',});
     }
 

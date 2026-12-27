@@ -82,7 +82,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
        |target_identifier:{label2}
         *brace_arg C1
          {normal_text:label2}
-       {spaces_after_close_brace: }
+       {spaces_before_argument: }
        {normal_text:label2}
        {spaces_after_argument:\\n}
     *table_definition C2

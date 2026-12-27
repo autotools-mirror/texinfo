@@ -73,7 +73,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
      *brace_container C1
       {normal_text:(}
     {normal_text:manual2) name2}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l13

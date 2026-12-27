@@ -29,7 +29,7 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
     |target_identifier:{toto}
      *brace_arg C1
       {normal_text:toto}
-    {spaces_after_argument:\\n}
+    {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:a\\n}

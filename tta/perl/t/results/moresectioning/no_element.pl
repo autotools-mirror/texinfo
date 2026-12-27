@@ -30,7 +30,7 @@ $result_tree_text{'no_element'} = '*document_root C1
   |target_identifier:{An-anchor}
    *brace_arg C1
     {normal_text:An anchor}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to the anchor:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'no_element'} = '*document_root C1
      |target_identifier:{Anchor-in-footnote}
       *brace_arg C1
        {normal_text:Anchor in footnote}
-     {spaces_after_close_brace:\\n}
+     {spaces_before_argument:\\n}
      {empty_line:\\n}
      *paragraph C3
       {normal_text:Ref to main text anchor\\n}

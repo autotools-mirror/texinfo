@@ -348,7 +348,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
   |target_identifier:{_0028mtexinfo_0029Cross-References}
    *brace_arg C1
     {normal_text:(mtexinfo)Cross References}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 test_refs.texi:l68 {other nodes}
  |node_number:{2}

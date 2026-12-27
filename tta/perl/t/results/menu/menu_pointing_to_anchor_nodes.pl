@@ -35,7 +35,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
   |target_identifier:{An-anchor}
    *brace_arg C1
     {normal_text:An anchor}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   *normal_command@namedanchor C2 l7
   |target_identifier:{_0021Named_0021}
    *brace_arg C1
@@ -43,7 +43,7 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
    *brace_arg C2
     {spaces_before_argument: }
     {normal_text:named title}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l9
    *arguments_line C1

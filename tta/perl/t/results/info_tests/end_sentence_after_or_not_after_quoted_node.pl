@@ -72,22 +72,22 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
   |target_identifier:{aaa}
    *brace_arg C1
     {normal_text:aaa}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   *normal_command@anchor C1 l11
   |target_identifier:{aaB}
    *brace_arg C1
     {normal_text:aaB}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   *normal_command@anchor C1 l12
   |target_identifier:{c_002edd}
    *brace_arg C1
     {normal_text:c.dd}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   *normal_command@anchor C1 l13
   |target_identifier:{c_002edD}
    *brace_arg C1
     {normal_text:c.dD}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
 ';
 
 

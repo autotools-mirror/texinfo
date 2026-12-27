@@ -64,12 +64,12 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *brace_command_context C1
      *paragraph C1
       {normal_text:no type float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l10
     *brace_command_context C1
      *paragraph C1
       {normal_text:short no type float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l11
    |text_arg:{float}
     *line_arg C3
@@ -96,12 +96,12 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *brace_command_context C1
      *paragraph C1
       {normal_text:with type float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l16
     *brace_command_context C1
      *paragraph C1
       {normal_text:short with type float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l17
    |text_arg:{float}
     *line_arg C3
@@ -128,12 +128,12 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *brace_command_context C1
      *paragraph C1
       {normal_text:caption for figure}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l22
     *brace_command_context C1
      *paragraph C1
       {normal_text:short caption for figure}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l23
    |text_arg:{float}
     *line_arg C3

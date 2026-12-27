@@ -45,7 +45,7 @@ $result_tree_text{'css_in_node_redirection_page'} = '*document_root C3
    |target_identifier:{spot}
     *brace_arg C1
      {normal_text:spot}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
 ';
 
 

@@ -65,7 +65,7 @@ $result_tree_text{'block_commands'} = '*document_root C1
      {empty_line:\\n}
      *paragraph C1
       {normal_text:in caption}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l17
    |text_arg:{float}
     *line_arg C3

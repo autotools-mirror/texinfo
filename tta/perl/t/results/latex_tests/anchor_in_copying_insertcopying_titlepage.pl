@@ -48,7 +48,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
      *brace_arg C1
      |element_region:{titlepage}
       {normal_text:a in titlepage}
-    {spaces_after_close_brace:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@insertcopying C1 l10
     |global_command_number:{1}
      *line_following_arg C1

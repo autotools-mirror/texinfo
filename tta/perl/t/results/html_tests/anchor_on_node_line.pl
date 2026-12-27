@@ -39,7 +39,7 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
     |target_identifier:{iln}
      *brace_arg C1
       {normal_text:iln}
-    {spaces_after_close_brace: }
+    {spaces_before_argument: }
     {normal_text:a}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
     |target_identifier:{cnl}
      *brace_arg C1
       {normal_text:cnl}
-    {spaces_after_close_brace: }
+    {spaces_before_argument: }
     {normal_text:b}
     {spaces_after_argument:\\n}
  *normal_command@chapter C6 l7 {chap}

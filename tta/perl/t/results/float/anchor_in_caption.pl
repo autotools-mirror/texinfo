@@ -59,7 +59,7 @@ $result_tree_text{'anchor_in_caption'} = '*document_root C3
       |target_identifier:{in-anchor}
        *brace_arg C1
         {normal_text:in anchor}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
     *line_arg C3

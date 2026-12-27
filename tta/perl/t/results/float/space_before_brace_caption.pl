@@ -66,7 +66,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
     *brace_command_context C1
      *paragraph C1
       {normal_text:about something}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l10
    |text_arg:{float}
     *line_arg C3
@@ -89,7 +89,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
     *brace_command_context C1
      *paragraph C1
       {normal_text:no label}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l15
    |text_arg:{float}
     *line_arg C3
@@ -116,7 +116,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
     *brace_command_context C1
      *paragraph C1
       {normal_text:no type}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l20
    |text_arg:{float}
     *line_arg C3
@@ -137,7 +137,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
     *brace_command_context C1
      *paragraph C1
       {normal_text:nothing}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l25
    |text_arg:{float}
     *line_arg C3

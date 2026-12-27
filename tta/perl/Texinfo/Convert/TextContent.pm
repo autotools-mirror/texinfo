@@ -56,7 +56,6 @@ my %ignored_types;
 foreach my $type (
             'space_at_end_menu_node',
             'spaces_before_paragraph',
-            'spaces_after_close_brace',
             'spaces_after_cmd_before_arg',
             'spaces_before_argument',
             'spaces_after_argument',

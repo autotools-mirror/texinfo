@@ -32,7 +32,7 @@ $result_tree_text{'example_invalid_at_commands_arguments'} = '*document_root C1
      |target_identifier:{an-anchor}
       *brace_arg C1
        {normal_text:an anchor}
-     {spaces_after_close_brace: }
+     {spaces_before_argument: }
      {normal_text:on example line}
     *line_arg C2
      {spaces_before_argument: }

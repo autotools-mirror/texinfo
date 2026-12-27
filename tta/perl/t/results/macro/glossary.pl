@@ -349,7 +349,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    |target_identifier:{id2}
     *brace_arg C1
      {normal_text:id2}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    {normal_text:text2\\n}
    >SOURCEMARKS
    >macro_expansion<end;6><p:5>

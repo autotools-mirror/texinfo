@@ -41,7 +41,7 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
         {spaces_before_argument: }
         {normal_text:tex}
         {spaces_after_argument:\\n}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l8
    |text_arg:{float}
     *line_arg C3

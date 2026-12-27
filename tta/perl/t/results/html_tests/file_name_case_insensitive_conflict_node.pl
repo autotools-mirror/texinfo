@@ -50,7 +50,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_node'} = '*document_root 
   |target_identifier:{fOO}
    *brace_arg C1
     {normal_text:fOO}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Foo}
  |node_number:{3}

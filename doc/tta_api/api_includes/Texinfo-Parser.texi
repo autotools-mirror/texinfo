@@ -582,12 +582,6 @@ the @@-command, including the leading space and the newline.  In the
 The default type for text elements.  Used when a more specific type is not
 needed.
 
-@item spaces_after_close_brace
-@anchor{Texinfo@asis{::}Parser spaces_after_close_brace}
-
-Spaces appearing after a closing brace, for some rare commands for which
-this space should be ignorable (like @code{@@caption} or @code{@@sortas}).
-
 @item spaces_after_argument text
 @anchor{Texinfo@asis{::}Parser spaces_after_argument text}
 
@@ -613,6 +607,8 @@ command taking Texinfo as argument, spaces following comma delimited
 arguments and spaces appearing after an @@-command without braces that does not
 take argument on the line, but which is followed by ignorable
 spaces, such as @code{@@item} in @code{@@itemize} or @code{@@multitable}, or @code{@@noindent}.
+Also spaces appearing after a closing brace, for some rare commands for which
+this space should be ignorable (like @code{@@caption} or @code{@@sortas}).
 
 @item spaces_before_paragraph
 @anchor{Texinfo@asis{::}Parser spaces_before_paragraph}

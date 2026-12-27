@@ -66,7 +66,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   |target_identifier:{aa}
    *brace_arg C1
     {normal_text:aa}
-  {spaces_after_close_brace:\\f}
+  {spaces_before_argument:\\f}
   *paragraph C6
    {normal_text:something }
    *normal_command@email C2 l17
@@ -237,7 +237,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
      *paragraph C1
       {normal_text:cation }
      {empty_line:\\f}
-   {spaces_after_close_brace: \\f }
+   {spaces_before_argument: \\f }
    *paragraph C1
     {normal_text:Toto\\n}
    *normal_command@shortcaption C1 l39
@@ -250,7 +250,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
      *paragraph C1
       {normal_text:shortcaption }
      {empty_line:\\f}
-   {spaces_after_close_brace: \\f }
+   {spaces_before_argument: \\f }
    *paragraph C1
     {normal_text:After shc\\n}
    *normal_command@end C1 l40
@@ -432,26 +432,26 @@ aa
 
    ‘middle in code’
 
-   something fff <aaa>(1) (2).
+   something fff <aaa>(1) (2).
 
    See chap node
 
      in example
 
-                             around center
+                             around center
                                in center
 
    ‘ in indicateurl’
 
- -- truc: machin bidule chose arg
- -- xtruc: xmachin xbidule xchose xarg
+ -- truc: machin bidule chose arg
+ -- xtruc: xmachin xbidule xchose xarg
      T
 
 a float
 Toto
 After shc
 
-within
+within
 
 cation
 
@@ -469,7 +469,7 @@ type 1
    (1) f1
 
 
-   (2) gg
+   (2) gg
 
    jj
 
@@ -650,8 +650,8 @@ cc \\par{}
 \\texttt{middle in code}
 
 \\label{anchor:aa}%
-\\par{}something \\href{mailto:aaa}{fff}\\footnote{ f1 \\par{}
-} \\footnote{gg\\par{}
+\\par{}something \\href{mailto:aaa}{\\par{}fff}\\footnote{ f1 \\par{}
+} \\footnote{\\par{}gg\\par{}
 jj}.
 
 See \\hyperref[anchor:chap-node]{[chapnode], page~\\pageref*{anchor:chap-node}}
@@ -663,7 +663,7 @@ See \\hyperref[anchor:chap-node]{[chapnode], page~\\pageref*{anchor:chap-node}}
 \\end{Texinfoindented}
 
 \\begin{center}
-around center
+\\par{}around center
 \\end{center}
 \\begin{center}
 in center
@@ -675,7 +675,7 @@ in center
 \\smallbreak
 \\noindent\\begin{tabularx}{\\linewidth}{@{}Xr}
 \\rightskip=5em plus 1 fill \\hangindent=2em \\hyphenpenalty=10000
-\\texttt{machin \\EmbracOn{}\\textnormal{\\textsl{bidule  chose arg}}\\EmbracOff{}}& [truc]
+\\texttt{machin \\EmbracOn{}\\textnormal{\\textsl{bidule  \\par{}chose arg}}\\EmbracOff{}}& [\\par{}truc]
 \\end{tabularx}
 
 \\index[fn]{machin@\\texttt{machin}}%
@@ -683,7 +683,7 @@ in center
 \\smallbreak
 \\noindent\\begin{tabularx}{\\linewidth}{@{}Xr}
 \\rightskip=5em plus 1 fill \\hangindent=2em \\hyphenpenalty=10000
-\\texttt{xmachin \\EmbracOn{}\\textnormal{\\textsl{xbidule  xchose xarg}}\\EmbracOff{}}& [xtruc]
+\\texttt{xmachin \\EmbracOn{}\\textnormal{\\textsl{xbidule  \\par{}xchose xarg}}\\EmbracOff{}}& [\\par{}xtruc]
 \\end{tabularx}
 
 \\index[fn]{xmachin@\\texttt{xmachin}}%
@@ -694,9 +694,9 @@ T
 
 \\begin{TexinfoFloat}
 a float
-\\caption[shc within \\par{}
+\\caption[\\par{}shc within \\par{}
  shortcaption \\par{}
-]{within \\par{}
+]{\\par{}within \\par{}
  cation \\par{}
 }
 \\par{}Toto

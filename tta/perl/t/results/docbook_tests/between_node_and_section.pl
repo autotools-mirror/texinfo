@@ -61,7 +61,7 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
   |target_identifier:{Old-name}
    *brace_arg C1
     {normal_text:Old name}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
  *normal_command@section C1 l10 {sec2}
  |section_heading_number:{1.2}
  |section_level:{2}

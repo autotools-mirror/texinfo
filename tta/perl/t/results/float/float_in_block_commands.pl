@@ -32,7 +32,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *brace_command_context C1
       *paragraph C1
        {normal_text:float in example}
-    {spaces_after_close_brace:}
+    {spaces_before_argument:}
     *preformatted C1
      {normal_text:\\n}
     *normal_command@end C1 l4
@@ -69,7 +69,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *brace_command_context C1
       *paragraph C1
        {normal_text:float in quotation}
-    {spaces_after_close_brace:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@end C1 l10
     |text_arg:{float}
      *line_arg C3
@@ -104,7 +104,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *brace_command_context C1
       *paragraph C1
        {normal_text:float in cartouche}
-    {spaces_after_close_brace:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@end C1 l16
     |text_arg:{float}
      *line_arg C3

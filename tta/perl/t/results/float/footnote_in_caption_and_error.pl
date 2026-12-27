@@ -61,7 +61,7 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
         *paragraph C2
          {normal_text:in footnote }
          *normal_command@error l8
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
     *line_arg C3

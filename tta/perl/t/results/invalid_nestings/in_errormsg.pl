@@ -17,7 +17,7 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
   |target_identifier:{in-ref}
    *brace_arg C1
     {normal_text:in ref}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   *paragraph C3
    {normal_text:Text. }
    *normal_command@errormsg C1 l3
@@ -26,7 +26,7 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
      |target_identifier:{in-anchor}
       *brace_arg C1
        {normal_text:in anchor}
-     {spaces_after_close_brace: }
+     {spaces_before_argument: }
      *normal_command@ref C1 l3
       *brace_arg C1
       |node_content:A{0|0}

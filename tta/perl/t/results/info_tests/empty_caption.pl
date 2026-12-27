@@ -38,7 +38,7 @@ $result_tree_text{'empty_caption'} = '*document_root C2
     {normal_text:aa\\n}
    *normal_command@caption C1 l6
     *brace_command_context
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l7
    |text_arg:{float}
     *line_arg C3

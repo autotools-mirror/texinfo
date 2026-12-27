@@ -131,7 +131,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
   |target_identifier:{myanchor}
    *brace_arg C1
     {normal_text:myanchor}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
 ';
 
 

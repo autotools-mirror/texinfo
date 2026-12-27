@@ -99,7 +99,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    |target_identifier:{in-nodescription}
     *brace_arg C1
      {normal_text:in nodescription}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    {empty_line:\\n}
    *paragraph C8
     *normal_command@ref C1 l17
@@ -149,7 +149,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
      *brace_command_context C1
       *paragraph C1
        {normal_text:Cap1}
-    {spaces_after_close_brace:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@end C1 l24
     |text_arg:{float}
      *line_arg C3

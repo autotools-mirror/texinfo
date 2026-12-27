@@ -50,7 +50,7 @@ $result_tree_text{'namedanchor_in_redirection_file'} = '*document_root C5
   |target_identifier:{notitle}
    *brace_arg C1
     {normal_text:notitle}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@namedanchor C2 l9
   |target_identifier:{the-spot}
@@ -59,7 +59,7 @@ $result_tree_text{'namedanchor_in_redirection_file'} = '*document_root C5
    *brace_arg C2
     {spaces_before_argument: }
     {normal_text:named in a way}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
 ';
 
 

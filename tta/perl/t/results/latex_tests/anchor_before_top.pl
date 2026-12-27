@@ -17,7 +17,7 @@ $result_tree_text{'anchor_before_top'} = '*document_root C5
   |target_identifier:{a-before-Top}
    *brace_arg C1
     {normal_text:a before Top}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}

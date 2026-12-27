@@ -31,13 +31,13 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   *normal_command@anchor C1 l5
    *brace_arg C1
     {normal_text:node1}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{anchor1}
    *brace_arg C1
     {normal_text:anchor1}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C8 l9 {anchor1}
  |node_number:{3}

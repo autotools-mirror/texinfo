@@ -40,7 +40,7 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
    |target_identifier:{equal-point}
     *brace_arg C1
      {normal_text:equal point}
-   {spaces_after_close_brace: }
+   {spaces_before_argument: }
    {normal_text:\\frac}
    *balanced_braces C1 l6
     {normal_text:{a}}
@@ -51,7 +51,7 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
    |target_identifier:{displm-point}
     *brace_arg C1
      {normal_text:displm point}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l7
    |text_arg:{displaymath}
     *line_arg C3

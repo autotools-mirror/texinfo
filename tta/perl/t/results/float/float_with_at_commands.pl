@@ -59,7 +59,7 @@ $result_tree_text{'float_with_at_commands'} = '*document_root C1
        *following_arg C1
         {normal_text:e}
       {normal_text:e est importante}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l6
    |text_arg:{float}

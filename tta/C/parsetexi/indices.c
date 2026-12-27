@@ -313,11 +313,12 @@ set_non_ignored_space_in_index_before_command (ELEMENT *content)
         }
       else if (pending_spaces_element)
         {
-          if (! (!(type_data[e->type].flags & TF_text)
-                 && (e->e.c->cmd == CM_sortas
-                     || e->e.c->cmd == CM_subentry
-                     || e->e.c->cmd == CM_seeentry
-                     || e->e.c->cmd == CM_seealso))
+          if (! ((!(type_data[e->type].flags & TF_text)
+                  && (e->e.c->cmd == CM_sortas
+                      || e->e.c->cmd == CM_subentry
+                      || e->e.c->cmd == CM_seeentry
+                      || e->e.c->cmd == CM_seealso))
+                  || e->type == ET_spaces_before_argument)
               && (! check_space_element (e)))
             {
               pending_spaces_element->type = ET_normal_text;

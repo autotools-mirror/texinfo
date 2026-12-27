@@ -261,7 +261,6 @@ foreach my $block_command ('copying', 'titlepage', 'documentdescription',
 
 my %ignored_text_types;
 foreach my $text_type (
-            'spaces_after_close_brace',
             'spaces_before_paragraph',
             'spaces_before_argument',
             'spaces_after_argument'

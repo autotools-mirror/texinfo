@@ -2067,21 +2067,11 @@ align_lines (CONVERTER *self, int max_column, enum align_directions direction,
           /* if there is a newline, we leave it for the next block of code. */
           size_t leading_spaces
              = strspn (t->text, whitespace_chars_except_newline);
+          /* remove spaces only if there are only spaces. */
           if (leading_spaces < t->end)
-            {
-              size_t remaining = t->end - leading_spaces;
-              TEXT tmp;
-              text_init (&tmp);
-              text_append_n (&tmp, t->text + leading_spaces,
-                             remaining);
-              text_destroy (t);
-              pending_text->text = tmp;
-              break;
-            }
+            break;
           else if (leading_spaces > 0)
-            {
-              text_reset (t);
-            }
+            text_reset (t);
         }
       for (j = line->number; j > 0; j--)
         {
@@ -4039,13 +4029,12 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
       else if (
                /* not ignored as menu manual formatting is kept as is */
                /* || type == ET_space_at_end_menu_node */
-               type == ET_spaces_after_close_brace
-               || type == ET_spaces_before_argument
+               type == ET_spaces_before_argument
                || type == ET_spaces_after_argument
                || type == ET_ignorable_delimiter
               )
         {
-          if (type == ET_spaces_after_close_brace
+          if (type == ET_spaces_before_argument
               && strchr (element->e.text->text, '\f'))
             {
               char *result = get_form_feeds (element->e.text->text);

@@ -28,7 +28,7 @@ $result_tree_text{'empty_caption'} = '*document_root C1
     {normal_text:In float A, B\\n}
    *normal_command@caption C1 l3
     *brace_command_context
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l4
    |text_arg:{float}
     *line_arg C3
@@ -52,7 +52,7 @@ $result_tree_text{'empty_caption'} = '*document_root C1
     {normal_text:In float , C\\n}
    *normal_command@shortcaption C1 l8
     *brace_command_context
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
     *line_arg C3
@@ -70,10 +70,10 @@ $result_tree_text{'empty_caption'} = '*document_root C1
     {normal_text:In float\\n}
    *normal_command@shortcaption C1 l13
     *brace_command_context
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@caption C1 l14
     *brace_command_context
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l15
    |text_arg:{float}
     *line_arg C3

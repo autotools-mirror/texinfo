@@ -283,7 +283,6 @@ my %ignorable_space_types;
 foreach my $type (
             # not ignored as menu manual formatting is kept as is
             #'space_at_end_menu_node',
-            'spaces_after_close_brace',
             'spaces_before_argument',
             'spaces_after_argument',
             'ignorable_delimiter',
@@ -1610,6 +1609,7 @@ sub _align_lines($$$$) {
       last if (defined($pending_text->[1])
                and $pending_text->[1]->{'conv_type'} eq 'protected_text');
       # if there is a newline, we leave it for the next block of code.
+      # remove spaces only if there are only spaces.
       $pending_text->[0] =~ s/^([^\S\r\n]*)$//;
       if ($pending_text->[0] ne '') {
         last;
@@ -2903,7 +2903,7 @@ sub _convert($$) {
       return;
     # ignoreable spaces
     } elsif (exists($ignorable_space_types{$type})) {
-      if ($type eq 'spaces_after_close_brace'
+      if ($type eq 'spaces_before_argument'
           and $element->{'text'} =~ /\f/) {
         my $result = _get_form_feeds($element->{'text'});
         _stream_output($self, $result);

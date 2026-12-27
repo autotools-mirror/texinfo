@@ -31,7 +31,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
       *brace_arg C1
       |element_region:{copying}
        {normal_text:a in copying}
-     {spaces_after_close_brace:\\n}
+     {spaces_before_argument:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
      *line_arg C3
@@ -63,7 +63,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   |target_identifier:{a-in-top}
    *brace_arg C1
     {normal_text:a in top}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Paragraph }
@@ -118,7 +118,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
       |target_identifier:{a-in-caption}
        *brace_arg C1
         {normal_text:a in caption}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l26
    |text_arg:{float}
     *line_arg C3
@@ -229,7 +229,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
     *brace_command_context C1
      *paragraph C1
       {normal_text:Caption Main}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l49
    |text_arg:{float}
     *line_arg C3

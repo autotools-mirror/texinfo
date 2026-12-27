@@ -59,7 +59,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
      |target_identifier:{foo}
       *brace_arg C1
        {normal_text:foo}
-     {spaces_after_close_brace:\\n}
+     {spaces_before_argument:\\n}
      *paragraph C3
       {normal_text:Some text about }
       *normal_command@samp C1 l10
@@ -79,7 +79,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
      |target_identifier:{Foo}
       *brace_arg C1
        {normal_text:Foo}
-     {spaces_after_close_brace:\\n}
+     {spaces_before_argument:\\n}
      *paragraph C3
       {normal_text:Some text about }
       *normal_command@samp C1 l14

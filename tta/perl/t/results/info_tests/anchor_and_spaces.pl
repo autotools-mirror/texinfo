@@ -31,7 +31,7 @@ $result_tree_text{'anchor_and_spaces'} = '*document_root C3
   |target_identifier:{anchor-0}
    *brace_arg C1
     {normal_text:anchor 0}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Now }

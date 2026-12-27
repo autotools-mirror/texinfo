@@ -21,7 +21,7 @@ $result_tree_text{'anchor_in_titlepage_titlepage'} = '*document_root C5
      *brace_arg C1
      |element_region:{titlepage}
       {normal_text:in titlepage}
-    {spaces_after_close_brace:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@end C1 l4
     |text_arg:{titlepage}
      *line_arg C3

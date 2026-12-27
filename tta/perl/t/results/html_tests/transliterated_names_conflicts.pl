@@ -104,7 +104,7 @@ NodeBack: [U1]
   |target_identifier:{Pr_00eas}
    *brace_arg C1
     {normal_text:Prês}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@float C3 transliterated_names_conflicts.texi:l14
   |float_number:{2.1}

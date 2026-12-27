@@ -50,7 +50,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
   |target_identifier:{myanchor}
    *brace_arg C1
     {normal_text:myanchor}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Chapter 2}
  |node_number:{3}

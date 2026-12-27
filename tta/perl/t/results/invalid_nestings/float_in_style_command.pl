@@ -34,7 +34,7 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
     *brace_command_context C1
      *paragraph C1
       {normal_text:Caption}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l5
    |text_arg:{float}
     *line_arg C3

@@ -31,7 +31,7 @@ $result_tree_text{'caption_in_example'} = '*document_root C1
      *brace_command_context C1
       *paragraph C1
        {normal_text:caption}
-    {spaces_after_close_brace:}
+    {spaces_before_argument:}
     *preformatted C3
      {normal_text:\\n}
      {empty_line:\\n}

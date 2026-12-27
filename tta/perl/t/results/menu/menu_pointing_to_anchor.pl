@@ -35,7 +35,7 @@ $result_tree_text{'menu_pointing_to_anchor'} = '*document_root C3
   |target_identifier:{An-anchor}
    *brace_arg C1
     {normal_text:An anchor}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l8
    *arguments_line C1

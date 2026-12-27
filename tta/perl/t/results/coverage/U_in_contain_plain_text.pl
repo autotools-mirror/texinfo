@@ -85,7 +85,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
         *normal_command@U C1 l9
          *brace_arg C1
           {normal_text:1E2B}
-    {spaces_after_argument:\\n}
+    {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l11
   |global_command_number:{1}

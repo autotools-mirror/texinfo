@@ -80,7 +80,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
       *normal_command@var C1 l9
        *brace_container C1
         {normal_text:in var}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l10
    |text_arg:{float}
     *line_arg C3

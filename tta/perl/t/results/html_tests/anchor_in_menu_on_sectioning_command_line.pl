@@ -31,7 +31,7 @@ $result_tree_text{'anchor_in_menu_on_sectioning_command_line'} = '*document_root
     |target_identifier:{ggg}
      *brace_arg C1
       {normal_text:ggg}
-    {spaces_after_close_brace: }
+    {spaces_before_argument: }
     {normal_text:after}
     {spaces_after_argument:\\n}
   {empty_line:\\n}

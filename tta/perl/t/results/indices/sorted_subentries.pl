@@ -293,7 +293,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
         *normal_command@sortas C1 l27
          *brace_arg C1
           {normal_text:A}
-        {spaces_after_argument:\\n}
+        {spaces_before_argument:\\n}
   *index_entry_command@cindex C1 l28
   |element_node:{chapter-second}
   |index_entry:I{cp,18}

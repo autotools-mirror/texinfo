@@ -62,7 +62,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
           *brace_container C1
            {normal_text:Note footnote}
          {normal_text:.}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l12
    |text_arg:{float}
     *line_arg C3

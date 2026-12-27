@@ -63,7 +63,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
       *brace_container C1
        {normal_text:code in hyphenation}
      {normal_text: text}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@key C1 l9
     *brace_container C2
      *normal_command@code C1 l9
@@ -85,7 +85,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
         *brace_container C1
          {normal_text:code in sortas}
        {normal_text: text}
-     {spaces_after_argument:\\n}
+     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *line_following_arg C3
@@ -118,7 +118,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
        {spaces_before_argument: }
        {normal_text:cross in hyphenation}
      {normal_text: text}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@key C1 l15
     *brace_container C2
      *normal_command@ref C2 l15
@@ -150,7 +150,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
          {spaces_before_argument: }
          {normal_text:cross in sortas}
        {normal_text: text}
-     {spaces_after_argument:\\n}
+     {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l18
   |global_command_number:{1}

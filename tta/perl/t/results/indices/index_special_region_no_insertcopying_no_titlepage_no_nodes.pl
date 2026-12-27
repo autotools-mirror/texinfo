@@ -31,7 +31,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      *brace_arg C1
      |element_region:{copying}
       {normal_text:Copying information}
-    {spaces_after_close_brace:\\n}
+    {spaces_before_argument:\\n}
     {empty_line:\\n}
     *paragraph C4
      {normal_text:This is a test manual, trivially and explicitly in the public\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
         *brace_arg C1
         |element_region:{copying}
          {normal_text:Public domain reference}
-       {spaces_after_close_brace: }
+       {spaces_before_argument: }
        *paragraph C2
         {normal_text:The public\\n}
         {normal_text:domain is something you should allready know\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      *brace_arg C1
      |element_region:{titlepage}
       {normal_text:Titlepage anchor}
-    {spaces_after_close_brace:\\n}
+    {spaces_before_argument:\\n}
     {empty_line:\\n}
     *paragraph C3
      {normal_text:This is the titlepage}
@@ -117,7 +117,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
         *brace_arg C1
         |element_region:{titlepage}
          {normal_text:Titlepage footnote anchor}
-       {spaces_after_close_brace:\\n}
+       {spaces_before_argument:\\n}
        *paragraph C1
         {normal_text:This is a fine document.\\n}
        {empty_line:\\n}

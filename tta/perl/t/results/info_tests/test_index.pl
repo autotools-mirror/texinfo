@@ -632,7 +632,7 @@ $result_tree_text{'test_index'} = '*document_root C13
   |target_identifier:{a-counting-anchor}
    *brace_arg C1
     {normal_text:a counting anchor}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *line_following_arg C1

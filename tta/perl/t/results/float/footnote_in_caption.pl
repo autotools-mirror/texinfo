@@ -60,7 +60,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
        *brace_command_context C1
         *paragraph C1
          {normal_text:in footnote}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
     *line_arg C3

@@ -627,7 +627,6 @@ my $non_floating_float_environment = 'Texinfononfloatingfloat';
 my %ignorable_space_types;
 foreach my $type (
             #'space_at_end_menu_node',
-            'spaces_after_close_brace',
             'spaces_before_argument',
             'spaces_after_argument',
             'ignorable_delimiter',
@@ -3195,7 +3194,7 @@ sub _convert($$) {
 
   # in ignorable spaces, keep only form feeds.
   if (exists($self->{'ignorable_space_types'}->{$type})) {
-    if ($type eq 'spaces_after_close_brace') {
+    if ($type eq 'spaces_before_argument') {
       if ($element->{'text'} =~ /\f/) {
         $result = '\par{}';
       }

@@ -61,7 +61,7 @@ $result_tree_text{'filenameconflictwithspecialelement'} = '*document_root C5
   |target_identifier:{filenameconflictwithspecialelement-fot}
    *brace_arg C1
     {normal_text:filenameconflictwithspecialelement fot}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
 ';
 

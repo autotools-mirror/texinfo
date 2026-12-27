@@ -165,7 +165,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *brace_command_context C1
       *paragraph C1
        {normal_text:in caption}
-    {spaces_after_close_brace:\\n}
+    {spaces_before_argument:\\n}
     *normal_command@end C1 l40
     |text_arg:{float}
      *line_arg C3

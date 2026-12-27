@@ -34,7 +34,7 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
      {spaces_before_argument: }
      {normal_text:a-b c-d}
      {spaces_after_argument: }
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@indicateurl C1 l3
     *brace_container C1
      {normal_text: http://example.com }

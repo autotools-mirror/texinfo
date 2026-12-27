@@ -290,7 +290,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
       |input_encoding_name:{utf-8}
        *brace_arg C1
         {normal_text:in_caption_para}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l60
    |text_arg:{float}
     *line_arg C3

@@ -31,7 +31,7 @@ $result_tree_text{'file_name_conflict_with_section'} = '*document_root C4
   |target_identifier:{Chap}
    *brace_arg C1
     {normal_text:Chap}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l5 {Chap}
  |section_heading_number:{1}

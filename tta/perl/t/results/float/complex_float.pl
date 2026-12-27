@@ -252,7 +252,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
      |target_identifier:{Anchor-in-caption}
       *brace_arg C1
        {normal_text:Anchor in caption}
-     {spaces_after_close_brace:\\n}
+     {spaces_before_argument:\\n}
      {empty_line:\\n}
      *paragraph C1
       {normal_text:A table.\\n}
@@ -413,7 +413,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@AE C1 l84
        *brace_container
       {normal_text:.\\n}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    {empty_line:\\n}
    *normal_command@shortcaption C1 l87
     *brace_command_context C1
@@ -458,7 +458,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@AE C1 l87
        *brace_container
       {normal_text:.}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l89
    |text_arg:{float}
@@ -628,7 +628,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
      |target_identifier:{Anchor-in-caption-2}
       *brace_arg C1
        {normal_text:Anchor in caption 2}
-     {spaces_after_close_brace:\\n}
+     {spaces_before_argument:\\n}
      {empty_line:\\n}
      *paragraph C6
       {normal_text:A ref 2.\\n}
@@ -689,7 +689,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@AE C1 l131
        *brace_container
       {normal_text:.\\n}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l134
    |text_arg:{float}

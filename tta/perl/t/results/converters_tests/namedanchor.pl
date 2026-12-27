@@ -37,7 +37,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     *normal_command@emph C1 l4
      *brace_container C1
       {normal_text:n in Top}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
  |node_number:{2}
@@ -62,7 +62,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      *brace_arg C2
       {spaces_before_argument: }
       {normal_text:There}
-    {spaces_after_close_brace: }
+    {spaces_before_argument: }
     {normal_text:after}
     {spaces_after_argument:\\n}
   {empty_line:\\n}
@@ -70,21 +70,21 @@ $result_tree_text{'namedanchor'} = '*document_root C11
   |target_identifier:{in-chap-no-name}
    *brace_arg C1
     {normal_text:in chap no name}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   *normal_command@namedanchor C2 l10
   |target_identifier:{in-chap-empty-name}
    *brace_arg C1
     {normal_text:in chap empty name}
    *brace_arg C1
     {spaces_before_argument: }
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@namedanchor C2 l12
   |target_identifier:{chap-space-before-brace-no-name}
    {spaces_after_cmd_before_arg: }
    *brace_arg C1
     {normal_text:chap space before brace no name}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Empty namedanchor\\n}
@@ -100,7 +100,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *brace_arg C2
     {spaces_before_argument: }
     {normal_text:here we are}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   *normal_command@namedanchor C3 l18
   |target_identifier:{space-before-brace}
    {spaces_after_cmd_before_arg:  }
@@ -109,7 +109,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *brace_arg C2
     {spaces_before_argument: }
     {normal_text:point}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {secc1}
  |node_number:{3}

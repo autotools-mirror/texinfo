@@ -104,12 +104,12 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
      |target_identifier:{inanchor}
       *brace_arg C1
        {normal_text:inanchor}
-     {spaces_after_close_brace: }
+     {spaces_before_argument: }
      *normal_command@hyphenation C1 l8
      |global_command_number:{1}
       *brace_arg C1
        {normal_text:hyphena-te}
-     {spaces_after_close_brace:\\n}
+     {spaces_before_argument:\\n}
      *normal_command@U C1 l9
       *brace_arg C1
        {normal_text:00ff}

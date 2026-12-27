@@ -32,7 +32,7 @@ $result_tree_text{'end_sentence_upper_case_in_ref'} = '*document_root C3
   |target_identifier:{LINKS}
    *brace_arg C1
     {normal_text:LINKS}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Some text known to work correctly, define function is available cut }

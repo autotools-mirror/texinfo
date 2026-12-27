@@ -66,7 +66,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
   |target_identifier:{spot}
    *brace_arg C1
     {normal_text:spot}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   *index_entry_command@cpindex C1 l14
   |index_entry:I{cp,1}
    *line_arg C3

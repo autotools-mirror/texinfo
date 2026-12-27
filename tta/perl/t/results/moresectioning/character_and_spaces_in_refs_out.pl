@@ -198,7 +198,7 @@ NodeBack: [U0]
   |target_identifier:{_0028texinfo_0029Cross-References}
    *brace_arg C1
     {normal_text:(texinfo)Cross References}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
 U2 unit{C2}{N:other nodes}{s:@chapter 2 Chapter with nodes}
 unit_directions:D[next->[U3]|prev->[U1]]

@@ -570,11 +570,6 @@ I<arguments_line> container @-command.
 The default type for text elements.  Used when a more specific type is not
 needed.
 
-=item spaces_after_close_brace
-
-Spaces appearing after a closing brace, for some rare commands for which
-this space should be ignorable (like C<@caption> or C<@sortas>).
-
 =item spaces_after_argument text
 
 Spaces after @-command arguments before a comma, a closing brace or at end of
@@ -597,6 +592,9 @@ command taking Texinfo as argument, spaces following comma delimited
 arguments and spaces appearing after an @-command without braces that does not
 take argument on the line, but which is followed by ignorable
 spaces, such as C<@item> in C<@itemize> or C<@multitable>, or C<@noindent>.
+Also spaces appearing after a closing brace, for some rare commands for which
+this space should be ignorable (like C<@caption> or C<@sortas>).
+
 
 =item spaces_before_paragraph
 

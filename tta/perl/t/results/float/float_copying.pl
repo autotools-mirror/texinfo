@@ -49,7 +49,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
             *brace_arg C1
             |element_region:{copying}
              {normal_text:caption copying footnote anchor}
-           {spaces_after_close_brace:\\n}
+           {spaces_before_argument:\\n}
           {empty_line:\\n}
           *index_entry_command@cindex C1 l12
           |element_region:{copying}
@@ -82,7 +82,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
         *brace_arg C1
         |element_region:{copying}
          {normal_text:public domain anchor}
-       {spaces_after_close_brace:\\n}
+       {spaces_before_argument:\\n}
        *index_entry_command@cindex C1 l20
        |element_region:{copying}
        |index_entry:I{cp,2}
@@ -97,7 +97,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
          {spaces_before_argument: }
          {normal_text:indexed caption function}
          {spaces_after_argument:\\n}
-     {spaces_after_close_brace:\\n}
+     {spaces_before_argument:\\n}
      *normal_command@end C1 l23
      |text_arg:{float}
       *line_arg C3

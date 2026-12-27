@@ -53,7 +53,7 @@ $result_tree_text{'anchor_in_chapter_and_contents'} = '*document_root C5
     |target_identifier:{point}
      *brace_arg C1
       {normal_text:point}
-    {spaces_after_close_brace: }
+    {spaces_before_argument: }
     {normal_text:after anchor}
     {spaces_after_argument:\\n}
 ';

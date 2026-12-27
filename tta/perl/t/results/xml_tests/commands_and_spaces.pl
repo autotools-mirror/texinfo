@@ -166,7 +166,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
     *brace_command_context C1
      *paragraph C1
       {normal_text:Short}
-   {spaces_after_close_brace:  }
+   {spaces_before_argument:  }
    *paragraph C1
     {normal_text:g.\\n}
    *normal_command@end C1 l32

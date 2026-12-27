@@ -49,14 +49,14 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
       {normal_text:An example of float caption}
       *normal_command@enddots C1 l6
        *brace_container
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l7
     *brace_command_context C1
      *paragraph C2
       *normal_command@TeX C1 l7
        *brace_container
       {normal_text: and someething}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l8
    |text_arg:{float}
     *line_arg C3
@@ -79,12 +79,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C No label}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l14
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC No label}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l15
    |text_arg:{float}
     *line_arg C3
@@ -110,12 +110,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C No type}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l21
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC No type}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l22
    |text_arg:{float}
     *line_arg C3
@@ -174,12 +174,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C No label, no type, but caption and shortcaption.}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l39
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC No label, no type, but caption and shortcaption.}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l40
    |text_arg:{float}
     *line_arg C3
@@ -205,12 +205,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C No type 2}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l46
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC No type 2}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l47
    |text_arg:{float}
     *line_arg C3
@@ -238,12 +238,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C A warning}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l53
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC A warning}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l54
    |text_arg:{float}
     *line_arg C3
@@ -350,7 +350,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C Text in chapter}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l71
    |text_arg:{float}
     *line_arg C3
@@ -378,7 +378,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
       {normal_text:An example of float caption, no shortcaption}
       *normal_command@enddots C1 l74
        *brace_container
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l75
    |text_arg:{float}
     *line_arg C3
@@ -430,7 +430,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
        *following_arg C1
         {normal_text:e}
       {normal_text:me}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l81
    |text_arg:{float}
     *line_arg C3
@@ -456,12 +456,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C No type in chapter}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l87
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC No type in chapter}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l88
    |text_arg:{float}
     *line_arg C3
@@ -489,12 +489,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C A warning in chapter}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l94
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC A warning in chapter}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l95
    |text_arg:{float}
     *line_arg C3
@@ -621,12 +621,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC unnumbered float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@caption C1 l119
     *brace_command_context C1
      *paragraph C1
       {normal_text:C unnumbered float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l120
    |text_arg:{float}
     *line_arg C3
@@ -651,12 +651,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C No type in unnumbered}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l125
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC No type in unnumbered}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l126
    |text_arg:{float}
     *line_arg C3
@@ -702,12 +702,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC Section within unnumbered}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@caption C1 l136
     *brace_command_context C1
      *paragraph C1
       {normal_text:C Section within unnumbered}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l137
    |text_arg:{float}
     *line_arg C3
@@ -772,12 +772,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC Chapter with subsec}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@caption C1 l148
     *brace_command_context C1
      *paragraph C1
       {normal_text:C Chapter with subsec}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l149
    |text_arg:{float}
     *line_arg C3
@@ -821,12 +821,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC unnumbered sec float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@caption C1 l157
     *brace_command_context C1
      *paragraph C1
       {normal_text:C unnumbered sec float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l158
    |text_arg:{float}
     *line_arg C3
@@ -852,12 +852,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:C No type in unnumbered subsec in chapter}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@shortcaption C1 l164
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC No type in unnumbered subsec in chapter}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l165
    |text_arg:{float}
     *line_arg C3
@@ -903,12 +903,12 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     *brace_command_context C1
      *paragraph C1
       {normal_text:SC appendix sec float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@caption C1 l174
     *brace_command_context C1
      *paragraph C1
       {normal_text:C appendix sec float}
-   {spaces_after_close_brace:\\n}
+   {spaces_before_argument:\\n}
    *normal_command@end C1 l175
    |text_arg:{float}
     *line_arg C3

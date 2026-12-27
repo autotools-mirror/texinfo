@@ -831,7 +831,7 @@ merge_text (ELEMENT *current, const char *text, size_t len_text,
   /* Is there a non-whitespace character in the line? */
   if (leading_spaces < len_text)
     {
-      /* empty_line, spaces_before_argument, spaces_after_close_brace */
+      /* empty_line, spaces_before_argument */
       if (type_data[last_elt_type].flags & TF_leading_space)
         {
           if (leading_spaces)
@@ -962,7 +962,7 @@ abort_empty_line (ELEMENT *current)
   ELEMENT *last_child = last_contents_child (current);
 
   if (last_child
-      /* empty_line, spaces_after_close_brace */
+      /* empty_line, spaces_before_argument */
       && type_data[last_child->type].flags & TF_leading_space)
     {
       do_abort_empty_line (current, last_child);

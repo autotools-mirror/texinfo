@@ -10,7 +10,6 @@ const TYPE_DATA type_data[] = {
 {"space_at_end_menu_node", TF_text, CM_NONE},
 {"empty_line", TF_text | TF_leading_space, CM_NONE},
 {"raw", TF_text, CM_NONE},
-{"spaces_after_close_brace", TF_text | TF_leading_space | TF_ignorable_text, CM_NONE},
 {"spaces_before_paragraph", TF_text, CM_NONE},
 {"normal_text", TF_text, CM_NONE},
 {"spaces_after_argument", TF_text | TF_ignorable_text, CM_NONE},

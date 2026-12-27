@@ -76,7 +76,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
     |target_identifier:{anchor-in-html}
      *brace_arg C1
       {normal_text:anchor in html}
-    {spaces_after_close_brace:\\n}
+    {spaces_before_argument:\\n}
    *normal_command@end C1 l14
    |text_arg:{html}
     *line_arg C3

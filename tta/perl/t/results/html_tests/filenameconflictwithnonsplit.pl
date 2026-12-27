@@ -32,7 +32,7 @@ $result_tree_text{'filenameconflictwithnonsplit'} = '*document_root C3
   |target_identifier:{filenameconflictwithnonsplit}
    *brace_arg C1
     {normal_text:filenameconflictwithnonsplit}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
 ';
 

@@ -92,7 +92,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {normal_text:ankh }
     *normal_command@*
     {normal_text: p}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:text }

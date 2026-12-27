@@ -25,7 +25,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
       *brace_arg C1
       |element_region:{copying}
        {normal_text:Copying information}
-     {spaces_after_close_brace:\\n}
+     {spaces_before_argument:\\n}
     {empty_line:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}

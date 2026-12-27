@@ -535,6 +535,7 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
       /* this should set current to brace_command->e.c->parent */
       current = close_brace_command (brace_command, 0, 0, 0);
 
+      /* command_ignore_space_after in Perl */
       if (closed_cmd == CM_anchor
           || closed_cmd == CM_namedanchor
           || closed_cmd == CM_hyphenation
@@ -545,7 +546,7 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
           || closed_cmd == CM_seealso)
         {
           ELEMENT *e;
-          e = new_text_element (ET_spaces_after_close_brace);
+          e = new_text_element (ET_spaces_before_argument);
           add_to_contents_as_array (current, e);
         }
 

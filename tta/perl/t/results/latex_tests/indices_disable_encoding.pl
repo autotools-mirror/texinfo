@@ -143,7 +143,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
         {normal_text:a!"}
         *normal_command@@
         {normal_text:b}
-      {spaces_after_close_brace: }
+      {spaces_before_argument: }
       {normal_text:sub}
       *normal_command@math C1 l17
        *brace_arg C3
@@ -178,7 +178,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
         *normal_command@" C1 l17
          *brace_container C1
           {normal_text:o}
-      {spaces_after_argument:\\n}
+      {spaces_before_argument:\\n}
   *index_entry_command@cindex C1 l18
   |element_node:{chapter}
   |index_entry:I{cp,8}
@@ -199,7 +199,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     *normal_command@sortas C1 l19
      *brace_arg C1
       {normal_text:\\cmd}
-    {spaces_after_argument:\\n}
+    {spaces_before_argument:\\n}
   {empty_line:\\n}
   *normal_command@clear C1
    *line_following_arg C3

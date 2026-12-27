@@ -176,7 +176,7 @@ $result_tree_text{'character_and_spaces_in_refs'} = '*document_root C11
   |target_identifier:{_0028texinfo_0029Cross-References}
    *brace_arg C1
     {normal_text:(texinfo)Cross References}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 character_and_spaces_in_refs_text.texi:l29 {other nodes}
  |node_number:{3}

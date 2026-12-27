@@ -22,7 +22,7 @@ $result_tree_text{'top_is_an_anchor'} = '*document_root C1
   |target_identifier:{Top}
    *brace_arg C1
     {normal_text:Top}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
 ';
 
 

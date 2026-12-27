@@ -50,7 +50,7 @@ $result_tree_text{'add_lower_case_redirection_file_names'} = '*document_root C7
   |target_identifier:{Up-and-Down}
    *brace_arg C1
     {normal_text:Up and Down}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {section}
  |node_number:{3}
@@ -74,7 +74,7 @@ $result_tree_text{'add_lower_case_redirection_file_names'} = '*document_root C7
   |target_identifier:{lowerc}
    *brace_arg C1
     {normal_text:lowerc}
-  {spaces_after_close_brace:\\n}
+  {spaces_before_argument:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@xref C1 l14
