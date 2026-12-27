@@ -733,17 +733,6 @@ braces but instead followed the @-command, possibly after a space, as
   @~n
   @ringaccent A
 
-For example
-
- @code{in code}
-
-leads to
-
- {'cmdname' => 'code', 'type' => 'normal_command',
-  'contents' => [{'type' => 'brace_container',
-                  'contents' => [{'type' => 'normal_text',
-                                  'text' => 'in code'}]}]}
-
 =item bracketed_arg
 
 Bracketed argument.  On definition command and on C<@multitable> line.
@@ -917,11 +906,11 @@ Normalized argument of C<@documentencoding>.  For C<@documentencoding>
 itself, and also for @-command arguments that name a file, which could make
 use of the document encoding at the location they are defined.
 
-=item not_in_source
+=item added_for_definition
 
-Set if the element is not in the Texinfo input code, but is inserted
-as a default for @-command argument or as a definition command automatically
-inserted category (for example I<Function> for C<@defun>).
+Set if the element is not in the Texinfo input code, but is inserted as a
+definition command automatically inserted category (for example I<Function> for
+C<@defun>).
 
 =item element_node
 
