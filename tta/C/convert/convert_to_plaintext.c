@@ -1589,6 +1589,7 @@ info_cache_node_names (CONVERTER *self, NODE_RELATIONS_LIST *nodes_list,
       const TEXT pending_word = para_add_pending_word (0);
       stream_output_n (self, pending_word.text, pending_word.end);
       result = stream_to_text (self);
+
       normalize_top_node_name_text (&result);
       node_name->width = para_counter ();
       node_name->string = result;

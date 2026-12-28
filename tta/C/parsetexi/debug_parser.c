@@ -121,7 +121,13 @@ print_element_debug_parser (const ELEMENT *e, int print_parent)
   else
     {
       if (e->e.c->cmd)
-        text_printf (&text, "@%s", debug_parser_command_name (e->e.c->cmd));
+        {
+          if (e->e.c->command_name)
+            text_printf (&text, "@%s", e->e.c->command_name);
+          else
+            text_printf (&text, "@%s",
+                         debug_parser_command_name (e->e.c->cmd));
+        }
       if (e->e.c->contents.number)
         text_printf (&text, "[C%d]", e->e.c->contents.number);
 
@@ -132,8 +138,14 @@ print_element_debug_parser (const ELEMENT *e, int print_parent)
             text_printf (&text, "(%s)",
                          type_data[e->e.c->parent->type].name);
           if (e->e.c->parent->e.c->cmd)
-            text_printf (&text, "@%s",
-                         command_name (e->e.c->parent->e.c->cmd));
+            {
+              if (e->e.c->parent->e.c->command_name)
+                text_printf (&text, "@%s",
+                             e->e.c->parent->e.c->command_name);
+              else
+                text_printf (&text, "@%s",
+                             command_name (e->e.c->parent->e.c->cmd));
+            }
         }
     }
   return text.text;

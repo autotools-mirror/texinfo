@@ -41,4 +41,6 @@ enum command_id add_texinfo_command (const char *name);
 void remove_texinfo_command (enum command_id cmd);
 void wipe_user_commands (void);
 
+const char *parser_element_command_name (const ELEMENT *e);
+
 #endif

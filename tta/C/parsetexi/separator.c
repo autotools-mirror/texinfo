@@ -177,7 +177,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
           current = arg;
         }
       debug_nonl ("C|OPENED @%s, remaining: %d ",
-                  command_name (current->e.c->parent->e.c->cmd),
+                  parser_element_command_name (current->e.c->parent),
                   counter_value (&count_remaining_args,
                                  current->e.c->parent) > 0 ?
                    counter_value (&count_remaining_args,
@@ -294,7 +294,8 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
                && current->type != ET_elided_brace_command_arg)
         isolate_leading_trailing (current, 1);
 
-      debug ("C|CLOSING(brace) @%s", parsed_command_data(closed_cmd).cmdname);
+      debug ("C|CLOSING(brace) @%s",
+             parser_element_command_name (brace_command));
 
       CONST_ELEMENT_LIST *args = get_non_empty_brace_args (brace_command);
 

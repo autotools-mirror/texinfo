@@ -144,7 +144,7 @@ close_all_style_commands (ELEMENT *current,
                                                   == BRACE_context))
     {
       debug ("C|CLOSING(all_style_commands) @%s",
-             command_name(current->e.c->parent->e.c->cmd));
+             parser_element_command_name (current->e.c->parent));
 
       if (current->type == ET_brace_container
           || current->type == ET_brace_arg)

@@ -1,5 +1,19 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/parsetexi/commands.c (parser_element_command_name), 
+	tta/C/parsetexi/debug_parser.c (print_element_debug_parser): add
+	parser_element_command_name that uses command_name in element for the
+	command name.  This is useful for definfoenclos'ed commands that have
+	their command id set to the generic command id right away and have the
+	actual name in the command_name field.  Use command_name in
+	print_element_debug_parser too.
+
+	* tta/C/parsetexi/close.c (close_all_style_commands),
+	tta/C/parsetexi/separator.c (handle_open_brace, handle_close_brace):
+	call parser_element_command_name for debug messages.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Texinfo/Convert/InfoNonXS.pm (format_ref): use args list
 	instead of contents for node argument.  Rename $node_arg variable as
 	$arg_node.

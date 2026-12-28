@@ -142,3 +142,10 @@ close_preformatted_command (enum command_id cmd_id)
           && parsed_command_data(cmd_id).flags & CF_close_paragraph;
 }
 
+const char *
+parser_element_command_name (const ELEMENT *e)
+{
+  if (e->e.c->command_name)
+    return e->e.c->command_name;
+  return command_name (e->e.c->cmd);
+}
