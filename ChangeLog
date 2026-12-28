@@ -1,5 +1,18 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/parsetexi/end_line.c (end_line_starting_block)
+	(end_line_misc_line), tta/perl/Texinfo/ParserNonXS.pm
+	(_end_line_misc_line, _end_line_starting_block): remove specific code
+	for def commands that is not needed.  Check that the parent command is
+	a def command to determine that _end_line_def_line should be called.
+
+	* tta/C/main/utils.c (element_is_def_line): replace EF_def_line flag
+	by a call to element_is_def_line that check that an element is
+	a definition line by checking the type and command flags.  Remove
+	EF_def_line flag.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	replace def_line container by arguments_line container
 
 	* tta/C/main/element_types.txt, tta/C/parsetexi/handle_commands.c

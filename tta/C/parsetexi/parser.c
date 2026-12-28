@@ -1397,7 +1397,7 @@ check_valid_nesting (ELEMENT *current, enum command_id cmd)
              command. */
           ELEMENT *d = current;
           while (d->e.c->parent
-                 && !(d->e.c->parent->flags & EF_def_line))
+                 && !element_is_def_line (d->e.c->parent))
             d = d->e.c->parent;
           invalid_parent = d->e.c->parent->e.c->parent;
         }

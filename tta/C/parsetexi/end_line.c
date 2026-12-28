@@ -820,9 +820,7 @@ end_line_starting_block (ELEMENT *current)
 
   enum command_id command = CM_NONE;
 
-  if (current->e.c->parent->flags & EF_def_line)
-    command = current->e.c->parent->e.c->parent->e.c->cmd;
-  else if (current->e.c->parent->e.c->cmd)
+  if (current->e.c->parent->e.c->cmd)
     command = current->e.c->parent->e.c->cmd;
   else if (current->e.c->parent->e.c->parent
            && current->e.c->parent->e.c->parent->e.c->cmd)
@@ -835,7 +833,7 @@ end_line_starting_block (ELEMENT *current)
   if (parsed_command_data(command).flags & CF_contain_basic_inline)
       (void) pop_command_list (&nesting_context.basic_inline_stack_block);
 
-  if (current->e.c->parent->flags & EF_def_line)
+  if (parsed_command_data(command).flags & CF_def)
     return end_line_def_line (current);
 
   isolate_leading_trailing (current, 0);
@@ -1257,7 +1255,7 @@ end_line_misc_line (ELEMENT *current)
           || (parsed_command_data(data_cmd).flags & CF_variadic)))
     counter_pop (&count_remaining_args);
 
-  if (current->e.c->parent->flags & EF_def_line)
+  if (parsed_command_data(data_cmd).flags & CF_def)
     return end_line_def_line (current);
 
   isolate_leading_trailing (current, 0);
@@ -2069,7 +2067,7 @@ end_line (ELEMENT *current)
       if (current_context () == ct_def)
         {
           while (current->e.c->parent
-                 && !(current->e.c->parent->flags & EF_def_line))
+                 && !element_is_def_line (current->e.c->parent))
             {
               current = close_current (current, 0, 0);
             }

@@ -68,8 +68,10 @@ gather_def_item (ELEMENT *current, enum command_id next_command)
   for (pos = contents_count; pos > 0; pos--)
     {
       ELEMENT *last_child = current->e.c->contents.list[pos -1];
-      if (last_child->flags & EF_def_line
-          || last_child->type == ET_arguments_line)
+      /* exclude text (probably empty lines) for element_is_def_line */
+      if (!(type_data[last_child->type].flags & TF_text)
+          && (element_is_def_line (last_child)
+              || last_child->type == ET_arguments_line))
         break;
     }
 

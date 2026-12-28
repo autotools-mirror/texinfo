@@ -3996,8 +3996,7 @@ sub _end_line_misc_line($$$) {
     delete $command_element->{'remaining_args'};
   }
 
-  if (exists($current->{'parent'}->{'extra'})
-      and exists($current->{'parent'}->{'extra'}->{'def_command'})) {
+  if (exists($def_commands{$data_cmdname})) {
     $current = _end_line_def_line($self, $current, $source_info);
     return $current;
   }
@@ -4586,16 +4585,11 @@ sub _end_line_starting_block($$$) {
   my $document = $self->{'document'};
 
   my $command;
-  if (exists($current->{'parent'}->{'extra'})
-      and exists($current->{'parent'}->{'extra'}->{'def_command'})) {
+  if (exists($current->{'parent'}->{'cmdname'})) {
+    $command = $current->{'parent'}->{'cmdname'};
+  } elsif (exists($current->{'parent'}->{'parent'})
+           and exists($current->{'parent'}->{'parent'}->{'cmdname'})) {
     $command = $current->{'parent'}->{'parent'}->{'cmdname'};
-  } else {
-    if (exists($current->{'parent'}->{'cmdname'})) {
-      $command = $current->{'parent'}->{'cmdname'};
-    } elsif (exists($current->{'parent'}->{'parent'})
-             and exists($current->{'parent'}->{'parent'}->{'cmdname'})) {
-      $command = $current->{'parent'}->{'parent'}->{'cmdname'};
-    }
   }
   $command = '' if !defined($command);
 
@@ -4603,8 +4597,7 @@ sub _end_line_starting_block($$$) {
     pop @{$self->{'nesting_context'}->{'basic_inline_stack_block'}};
   }
 
-  if (exists($current->{'parent'}->{'extra'})
-      and exists($current->{'parent'}->{'extra'}->{'def_command'})) {
+  if (exists($def_commands{$command})) {
     $current = _end_line_def_line($self, $current, $source_info);
     return $current;
   }

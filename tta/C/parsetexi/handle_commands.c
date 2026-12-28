@@ -978,8 +978,6 @@ handle_line_command (ELEMENT *current, const char **line_inout,
                   add_extra_string (command_e, AI_key_def_command, base_name);
                 }
 
-              command_e->flags |= EF_def_line;
-
               cmdname = current->e.c->cmd;
               if (cmdname != CM_defblock)
                 after_paragraph = check_no_text (current);
@@ -1166,11 +1164,10 @@ handle_block_command (ELEMENT *current, const char **line_inout,
       def_line = new_element (ET_arguments_line);
       def_line->e.c->source_info = current_source_info;
 
+      /* allows to have a treatement similar with def*x. */
       add_extra_string_dup (def_line, AI_key_def_command, command_name(cmd));
       add_extra_string_dup (def_line, AI_key_original_def_cmdname,
                             command_name(cmd));
-      /* TODO remove */
-      def_line->flags |= EF_def_line;
       /* Check txidefnamenospace flag */
       val = fetch_value ("txidefnamenospace");
       if (val)

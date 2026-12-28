@@ -2500,6 +2500,21 @@ locate_file_in_dirs (const char *filename,
 
 
 
+/* In Perl $current->{'parent'}->{'extra'}->{'def_command'} check */
+int
+element_is_def_line (const ELEMENT *element)
+{
+  if (/* definition block command arguments_line */
+      (element->type == ET_arguments_line
+       && command_data[element->e.c->parent->e.c->cmd].flags & CF_def)
+      || /* definition line command */
+         (command_data[element->e.c->cmd].flags & CF_line
+          && command_data[element->e.c->cmd].flags & CF_def))
+    return 1;
+
+  return 0;
+}
+
 /* ALTIMP perl/Texinfo/Common.pm */
 const ELEMENT *
 block_line_argument_command (const ELEMENT *block_line_arg)

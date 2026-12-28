@@ -187,7 +187,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
   else if (current->e.c->parent
            && ((current->e.c->parent->e.c->parent
                 && current->e.c->parent->e.c->parent->e.c->cmd == CM_multitable)
-               || current->e.c->parent->flags & EF_def_line))
+               || element_is_def_line (current->e.c->parent)))
     {
       ELEMENT *b;
       abort_empty_line (current);
