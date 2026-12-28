@@ -4180,7 +4180,9 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
   /* %ignored_types in Plaintext.pm */
   if (type == ET_after_end
       || type == ET_before_beginning
-      || type == ET_arguments_line)
+      || type == ET_arguments_line
+      || type == ET_def_line
+     )
     return;
 
   /* check for ignored command */
@@ -4196,35 +4198,47 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
         return;
     }
 
-  index_entry_info
-    = lookup_extra_index_entry (element, AI_key_index_entry);
-  if (index_entry_info && !self_plaintext->multiple_pass
-      && !self_plaintext->in_copying_header)
+  if (!self_plaintext->multiple_pass && !self_plaintext->in_copying_header)
     {
-      size_t entry_index_nr
-       = index_number_index_by_name (&self->sorted_index_names,
-                                     index_entry_info->index_name);
+      const ELEMENT *element_for_index;
 
-      INDEX_ENTRY_INFO *entry_info
-         = &self_plaintext->index_entry_conversion_info
-           [entry_index_nr -1][index_entry_info->number -1];
+      if (cmd != CM_NONE && command_data[cmd].flags & CF_block
+          && command_data[cmd].flags & CF_def && cmd != CM_defblock
+          && element->e.c->contents.number > 0)
+        element_for_index = element->e.c->contents.list[0];
+      else
+        element_for_index = element;
 
-      COUNT_CONTEXT *count_context
-        = top_(count_context) (&self_plaintext->count_context);
-      int *line_location = (int *) malloc (sizeof (int));
-      *line_location = count_context->lines;
+      index_entry_info
+       = lookup_extra_index_entry (element_for_index, AI_key_index_entry);
 
-      add_(index_entry_location) (&count_context->index_entry_locations,
-                                  line_location);
-      entry_info->location = line_location;
+      if (index_entry_info)
+        {
+          size_t entry_index_nr
+           = index_number_index_by_name (&self->sorted_index_names,
+                                         index_entry_info->index_name);
 
-   /* this covers the special case for index entry not associated with a
-      node but seen.  This will be an index entry in @copying,
-      in @insertcopying.
-      This also covers the case of an index entry in a node added by a
-      @footnote with footnotestyle separate. */
-      if (self_plaintext->current_node)
-        entry_info->node = self_plaintext->current_node;
+          INDEX_ENTRY_INFO *entry_info
+             = &self_plaintext->index_entry_conversion_info
+               [entry_index_nr -1][index_entry_info->number -1];
+
+          COUNT_CONTEXT *count_context
+            = top_(count_context) (&self_plaintext->count_context);
+          int *line_location = (int *) malloc (sizeof (int));
+          *line_location = count_context->lines;
+
+          add_(index_entry_location) (&count_context->index_entry_locations,
+                                      line_location);
+          entry_info->location = line_location;
+
+       /* this covers the special case for index entry not associated with a
+          node but seen.  This will be an index entry in @copying,
+          in @insertcopying.
+          This also covers the case of an index entry in a node added by a
+          @footnote with footnotestyle separate. */
+          if (self_plaintext->current_node)
+            entry_info->node = self_plaintext->current_node;
+        }
     }
 
   if (type == ET_index_entry_command)
@@ -5266,8 +5280,12 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                     }
                 }
             }
-
-          if (cmd == CM_quotation || cmd == CM_smallquotation)
+          if (cmd_data->flags & CF_def)
+            {
+              if (cmd != CM_defblock && element->e.c->contents.number > 0)
+                convert_def_line (self, element->e.c->contents.list[0]);
+            }
+          else if (cmd == CM_quotation || cmd == CM_smallquotation)
             {
               DOCUMENT_CONTEXT *document_context
                 = top_(document_context) (&self_plaintext->document_context);
@@ -6081,11 +6099,6 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
               push_count_context (&self_plaintext->count_context);
             }
         }
-    }
-  else if (type == ET_def_line)
-    {
-      convert_def_line (self, element);
-      return;
     }
   else if (type == ET_menu_entry)
     {

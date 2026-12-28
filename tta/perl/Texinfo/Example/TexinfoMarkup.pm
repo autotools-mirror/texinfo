@@ -944,7 +944,7 @@ sub _convert($$;$) {
                     .$arg.$end_space
                     .$self->txi_markup_close_element('sectiontitle')
                     .$closed_section_element.$end_line;
-        } elsif ($Texinfo::Commands::def_commands{$cmdname}) {
+        } elsif (exists($Texinfo::Commands::def_commands{$cmdname})) {
           $result .= _convert_def_line($self, $element);
           return $result;
         } else {
@@ -1380,7 +1380,11 @@ sub _convert($$;$) {
             and $element->{'contents'}->[0]->{'type'} eq 'arguments_line') {
           $arguments_line = $element->{'contents'}->[0];
         }
-        if (defined($arguments_line)) {
+        if (exists($Texinfo::Commands::def_commands{$cmdname})) {
+          if (exists($element->{'contents'})) {
+            $result .= _convert_def_line($self, $element->{'contents'}->[0]);
+          }
+        } elsif (defined($arguments_line)) {
           my $arguments_list = $arguments_line->{'contents'};
           my $variadic_element = undef;
           my $last_empty_element;
@@ -1550,8 +1554,8 @@ sub _convert($$;$) {
         .= $self->txi_markup_open_element($type_elements{$element->{'type'}},
                                           $attribute);
     } elsif ($element->{'type'} eq 'def_line') {
-      $result .= _convert_def_line($self, $element);
-      return $result;
+      # TODO remove when def_line does not exist anymore
+      return '';
     # case of bracketed in def line not corresponding to a def* argument
     # by itself, for example, in the following '{a b}{c d}' is the
     # argument, it is not a bracketed by itself, but contains two

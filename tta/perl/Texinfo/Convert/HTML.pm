@@ -5542,6 +5542,12 @@ sub _convert_def_command($$$$$) {
 
   push @classes, 'def-block';
 
+  if ($cmdname ne 'defblock' and exists($command->{'contents'})) {
+    my $arguments_line = $command->{'contents'}->[0];
+    my $def_line = _convert_def_line_type($self, 'def def_line', $arguments_line, '');
+    $content = $def_line . $content;
+  }
+
   if (!$self->get_conf('DEF_TABLE')) {
     return $self->html_attribute_class('dl', \@classes).">\n"
                                         . $content ."</dl>\n";
@@ -5719,7 +5725,8 @@ sub default_type_open($$) {
 foreach my $type (
             'after_end',
             'before_beginning',
-            'arguments_line') {
+            'arguments_line',
+            'def_line') {
   $default_types_conversion{$type} = undef;
 }
 
@@ -6588,8 +6595,6 @@ sub _get_copiable_anchor($$) {
   }
   return undef;
 }
-
-$default_types_conversion{'def_line'} = \&_convert_def_line_type;
 
 sub _convert_def_item_type($$$$) {
   my ($self, $type, $element, $content) = @_;

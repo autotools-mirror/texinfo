@@ -637,7 +637,8 @@ my %ignored_types;
 foreach my $type (
             'after_end',
             'before_beginning',
-            'arguments_line') {
+            'arguments_line',
+            'def_line') {
   $ignored_types{$type} = 1;
 }
 
@@ -4212,7 +4213,11 @@ sub _convert($$) {
         push @{$self->{'formatting_context'}->[-1]->{'table_command_format'}},
                 $description_command_format;
       }
-      if ($cmdname eq 'quotation' or $cmdname eq 'smallquotation') {
+      if (exists($def_commands{$cmdname})) {
+        if ($cmdname ne 'defblock' and exists($element->{'contents'})) {
+          $result .= _convert_def_line($self, $element->{'contents'}->[0]);
+        }
+      } elsif ($cmdname eq 'quotation' or $cmdname eq 'smallquotation') {
         # to collect quotation authors elements
         push @{$self->{'formatting_context'}->[-1]->{'quotations_authors'}}, [];
         # arguments_line type element
@@ -4728,10 +4733,7 @@ sub _convert($$) {
     $result .= _index_entry($self, $element);
     return $result;
   }
-  if ($element->{'type'} eq 'def_line') {
-    $result .= _convert_def_line($self, $element);
-    return $result;
-  } elsif ($element->{'type'} eq 'def_item') {
+  if ($element->{'type'} eq 'def_item') {
     $result .= "\\begin{Texinfoindented}\n";
     # Remove vertical space and start paragaph, avoiding adding
     # more vertical space.

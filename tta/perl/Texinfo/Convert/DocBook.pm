@@ -248,6 +248,7 @@ foreach my $type (
             'after_end',
             'before_beginning',
             'arguments_line',
+            'def_line',
   ) {
   $ignored_types{$type} = 1;
 }
@@ -1808,6 +1809,13 @@ sub _convert($$;$) {
       } elsif ($cmdname eq 'itemize') {
         push @format_elements, 'itemizedlist';
         #push @attributes, " mark=\"\"";
+      } elsif (exists($Texinfo::Commands::def_commands{$cmdname})) {
+        if ($cmdname ne 'defblock' and exists($element->{'contents'})) {
+          my $def_line_result = _convert_def_line($self, $element->{'contents'}->[0]);
+          if (defined($def_line_result)) {
+            $appended .= $def_line_result;
+          }
+        }
       } elsif ($cmdname eq 'multitable') {
         push @format_elements, "informaltable";
         push @attributes, '';
@@ -1952,12 +1960,6 @@ sub _convert($$;$) {
   } elsif ($e_type eq 'preformatted') {
     $result .= "<$self->{'document_context'}->[-1]->{'preformatted_stack'}->[-1]>";
     $self->{'document_context'}->[-1]->{'in_preformatted'} = 1;
-  } elsif ($e_type eq 'def_line') {
-    my $def_line_result = _convert_def_line($self, $element);
-    if (defined($def_line_result)) {
-      $result .= $def_line_result;
-    }
-    return $result;
   } elsif ($e_type eq 'table_term') {
     # should be closed by the @item.  Allows to have the index entries in
     # term, which is better than out.

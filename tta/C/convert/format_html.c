@@ -11581,7 +11581,7 @@ html_convert_def_command (CONVERTER *self, const enum command_id cmd,
 
   if (command_data[cmd].flags & CF_line)
     { /* def*x and def*line commands */
-      html_convert_def_line_type (self, ET_def_line, element, content, result);
+      html_convert_def_line_type (self, ET_arguments_line, element, content, result);
       return;
     }
 
@@ -11631,20 +11631,26 @@ html_convert_def_command (CONVERTER *self, const enum command_id cmd,
     {
       open_element_with_class (self, "dl", classes, result);
       text_append_n (result, "\n", 1);
-      if (content)
-        text_append (result, content);
-      text_append_n (result, "</dl>\n", 6);
     }
   else
     {
       open_element_with_class (self, "table", classes, result);
       text_append_n (result, "\n", 1);
-      if (content)
-        text_append (result, content);
-      text_append_n (result, "</table>\n", 9);
     }
-
   destroy_string_list (classes);
+
+  /* def* line */
+  if (cmd != CM_defblock && element->e.c->contents.number > 0)
+    html_convert_def_line_type (self, ET_arguments_line,
+                                element->e.c->contents.list[0], 0, result);
+
+  if (content)
+    text_append (result, content);
+
+  if (self->conf->DEF_TABLE.o.integer <= 0)
+    text_append_n (result, "</dl>\n", 6);
+  else
+    text_append_n (result, "</table>\n", 9);
 }
 
 
@@ -12800,8 +12806,8 @@ static_class(category_def, category-def)
 
 #undef static_class
 
-/* directly registered for 'def_line' type, and called in definition
-   commands formatting function for @def*x and @def*line */
+/* called in definition commands formatting function */
+/* TODO remove type and content arguments, change name */
 void
 html_convert_def_line_type (CONVERTER *self, const enum element_type type,
                             const ELEMENT *element, const char *content,

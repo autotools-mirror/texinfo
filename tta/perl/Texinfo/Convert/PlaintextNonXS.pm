@@ -292,7 +292,9 @@ my %ignored_types;
 foreach my $type (
             'after_end',
             'before_beginning',
-            'arguments_line') {
+            'arguments_line',
+            'def_line'
+            ) {
   $ignored_types{$type} = 1;
 }
 
@@ -2967,32 +2969,40 @@ sub _convert($$) {
   my $cmdname = $element->{'cmdname'};
   if (defined($cmdname)) {
     return if (exists($self->{'ignored_commands'}->{$cmdname}));
-
   }
 
-  if (exists($element->{'extra'})
-      and exists($element->{'extra'}->{'index_entry'})
-      and !$self->{'multiple_pass'} and !$self->{'in_copying_header'}) {
-
-    # Save the line offset.
-
-    my $location = {
-        'lines' => $self->{'count_context'}->[-1]->{'lines'},
-      };
-    push @{$self->{'count_context'}->[-1]->{'index_entry_locations'}},
-      $location;
-
-    my $index_entry_info = {'location' => $location};
-
-    # this covers the special case for index entry not associated with a
-    # node but seen.  This will be an index entry in @copying,
-    # in @insertcopying.
-    # This also covers the case of an index entry in a node added by a
-    # @footnote with footnotestyle separate.
-    if (exists($self->{'current_node'})) {
-      $index_entry_info->{'node'} = $self->{'current_node'};
+  if (!$self->{'multiple_pass'} and !$self->{'in_copying_header'}) {
+    my $element_for_index;
+    if (defined($cmdname) and exists($block_commands{$cmdname})
+        and exists($def_commands{$cmdname})
+        and $cmdname ne 'defblock' and exists($element->{'contents'})) {
+      $element_for_index = $element->{'contents'}->[0];
+    } else {
+      $element_for_index = $element;
     }
-    $self->{'index_entry_info'}->{$element} = $index_entry_info;
+    if (exists($element_for_index->{'extra'})
+        and exists($element_for_index->{'extra'}->{'index_entry'})) {
+
+      # Save the line offset.
+
+      my $location = {
+          'lines' => $self->{'count_context'}->[-1]->{'lines'},
+        };
+      push @{$self->{'count_context'}->[-1]->{'index_entry_locations'}},
+        $location;
+
+      my $index_entry_info = {'location' => $location};
+
+      # this covers the special case for index entry not associated with a
+      # node but seen.  This will be an index entry in @copying,
+      # in @insertcopying.
+      # This also covers the case of an index entry in a node added by a
+      # @footnote with footnotestyle separate.
+      if (exists($self->{'current_node'})) {
+        $index_entry_info->{'node'} = $self->{'current_node'};
+      }
+      $self->{'index_entry_info'}->{$element_for_index} = $index_entry_info;
+    }
   }
 
   if ($type eq 'index_entry_command') {
@@ -3590,6 +3600,11 @@ sub _convert($$) {
           }
         }
       }
+      if (exists($def_commands{$cmdname})) {
+        if ($cmdname ne 'defblock' and exists($element->{'contents'})) {
+          _convert_def_line($self, $element->{'contents'}->[0]);
+        }
+      }
       if ($cmdname eq 'quotation' or $cmdname eq 'smallquotation') {
         push @{$self->{'document_context'}->[-1]->{'quotations_authors'}}, [];
         # arguments_line type element
@@ -4094,9 +4109,6 @@ sub _convert($$) {
                                          'pending_text' => [['']]};
       }
     }
-  } elsif ($type eq 'def_line') {
-    _convert_def_line($self, $element);
-    return;
   } elsif ($type eq 'menu_entry') {
     my $entry_name_seen = 0;
     my $menu_entry_node;

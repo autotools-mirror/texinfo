@@ -114,7 +114,8 @@ my %ignored_types;
 foreach my $type (
             'after_end',
             'before_beginning',
-            'arguments_line') {
+            'arguments_line',
+            'def_line') {
   $ignored_types{$type} = 1;
 }
 
@@ -561,8 +562,7 @@ sub _convert($$) {
     }
   }
 
-  return '' if (!($element->{'type'} eq 'def_line')
-     and ($ignored_types{$element->{'type'}}
+  return '' if ($ignored_types{$element->{'type'}}
           or (defined($cmdname)
              and (exists($ignored_brace_commands{$cmdname})
                  or exists($ignored_block_commands{$cmdname})
@@ -575,7 +575,7 @@ sub _convert($$) {
                      and !exists($formatted_line_commands{$data_cmdname})
                      and !exists($def_commands{$data_cmdname})
                      and ($data_cmdname ne 'sp'
-                          and $data_cmdname ne 'verbatiminclude'))))));
+                          and $data_cmdname ne 'verbatiminclude')))));
 
   my $result = '';
   if (defined($cmdname)) {
@@ -751,6 +751,11 @@ sub _convert($$) {
       $result =~ s/, $//;
       chomp ($result);
       $result .= "\n" if ($result =~ /\S/);
+    } elsif (exists($Texinfo::Commands::block_commands{$cmdname})
+             and exists($def_commands{$cmdname}) and $cmdname ne 'defblock') {
+      if (exists($element->{'contents'})) {
+        $result .= _convert_def_line($options, $element->{'contents'}->[0]);
+      }
     } elsif (exists($Texinfo::Commands::sectioning_heading_commands{$cmdname})) {
       my $line_arg;
       if (exists($Texinfo::Commands::root_commands{$cmdname})) {
@@ -824,10 +829,7 @@ sub _convert($$) {
   }
 
   # containers
-  if ($element->{'type'} eq 'def_line') {
-    $result = _convert_def_line($options, $element);
-    return $result;
-  } elsif ($element->{'type'} eq 'untranslated_def_line_arg') {
+  if ($element->{'type'} eq 'untranslated_def_line_arg') {
     my $tree;
     my $category_text = $element->{'contents'}->[0]->{'text'};
     my $translation_context;

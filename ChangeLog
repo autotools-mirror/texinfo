@@ -1,3 +1,20 @@
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
+	convert block @def* command line when converting the command
+
+	* tta/C/convert/convert_to_plaintext.c
+	(convert_to_plaintext_internal), tta/C/convert/format_html.c
+	(html_convert_def_command), tta/C/convert/html_prepare_converter.c
+	(ignored_types, types_internal_conversion_table),
+	tta/C/main/convert_to_text.c (convert_to_text_internal),
+	tta/perl/Texinfo/Convert/DocBook.pm (%ignored_types, _convert),
+	tta/perl/Texinfo/Convert/HTML.pm (_convert_def_command),
+	tta/perl/Texinfo/Convert/LaTeX.pm (%ignored_types, _convert),
+	tta/perl/Texinfo/Convert/PlaintextNonXS.pm (%ignored_types, _convert),
+	tta/perl/Texinfo/Convert/Text.pm (%ignored_types, _convert): ignore
+	def_line type instead of converting it.  Instead, convert def* lines
+	when converting the command.
+
 2026-12-27  Patrice Dumas  <pertusus@free.fr>
 
 	select HTML formatting function for text elements using their type

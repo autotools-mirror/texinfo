@@ -623,7 +623,9 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
       || data_cmd == CM_seealso
       || element->type == ET_after_end
       || element->type == ET_before_beginning
-      || element->type == ET_arguments_line)
+      || element->type == ET_arguments_line
+      || element->type == ET_def_line
+     )
     return;
 
   if (data_cmd)
@@ -936,6 +938,14 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
               free (args_line.text);
             }
         }
+      else if (command_data[data_cmd].flags & CF_block
+               && command_data[data_cmd].flags & CF_def
+               && data_cmd != CM_defblock)
+        {
+          if (element->e.c->contents.number > 0)
+            convert_def_line (element->e.c->contents.list[0],
+                              text_options, result);
+        }
       else if (command_data[data_cmd].flags & CF_sectioning_heading)
         {
           const ELEMENT *line_arg;
@@ -1049,12 +1059,7 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
     }
 
   /* containers */
-  if (element->type == ET_def_line)
-    {
-      convert_def_line (element, text_options, result);
-      return;
-    }
-   else if (element->type == ET_untranslated_def_line_arg)
+  if (element->type == ET_untranslated_def_line_arg)
     {
       ELEMENT *tree = 0;
       const char *category_text = element->e.c->contents.list[0]->e.text->text;

@@ -209,6 +209,7 @@ static enum element_type ignored_types[] = {
     ET_arguments_line,
     ET_after_end,
     ET_before_beginning,
+    ET_def_line,
     0
 };
 
@@ -2494,7 +2495,6 @@ static const TYPE_INTERNAL_CONVERSION types_internal_conversion_table[] = {
   {ET_menu_comment, &html_convert_menu_comment_type},
   {ET_before_item, &html_convert_before_item_type},
   {ET_table_term, &html_convert_table_term_type},
-  {ET_def_line, &html_convert_def_line_type},
   {ET_def_item, &html_convert_def_item_type},
   {ET_inter_def_item, &html_convert_def_item_type},
   {ET_before_defline, &html_convert_def_item_type},
