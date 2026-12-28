@@ -19,7 +19,8 @@ info_TEXINFOS = texinfo.texi info-stnd.texi texi2any_api.texi \
                 texinfo_swig.texi
 texinfo_TEXINFOS = pod2texi.texi
 texi2any_api_TEXINFOS = html_default_commands_args.texi
-DISTCLEANFILES = texinfo.info* info-stnd.info* texi2any_api.info*
+DISTCLEANFILES = texinfo.info* info-stnd.info* texi2any_api.info* \
+                texinfo_swig.info*
 
 TEXINFO_TEX = texinfo.tex
 
