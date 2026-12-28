@@ -1,3 +1,9 @@
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/convert/convert_html.c (html_convert_tree_append): do not use
+	a temporary TEXT variable to get debugging information on the text
+	added, instead record the previous location in result TEXT.
+
 2026-12-28  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* tta/perl/t/html_tests.t (spaces_in_line_break_in_verb_w):

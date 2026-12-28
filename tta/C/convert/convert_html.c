@@ -1378,7 +1378,6 @@ html_convert_tree_append (CONVERTER *self, const ELEMENT *element,
 
   if (type_data[element->type].flags & TF_text)
     {
-      TEXT text_result;
       if (self_html->current_types_conversion_function[element->type].status
                                                      == FRS_status_ignored)
         {
@@ -1389,13 +1388,13 @@ html_convert_tree_append (CONVERTER *self, const ELEMENT *element,
           goto out;
         }
 
-      text_init (&text_result);
-      text_append (&text_result, "");
+      size_t prev_end;
+      if (self->conf->DEBUG.o.integer > 0)
+        prev_end = result->end;
 
       /* already converted to html, keep it as is, assume it cannot be NULL */
       if (element->type == ET__converted)
-        text_append_n (&text_result, element->e.text->text,
-                       element->e.text->end);
+        text_append_n (result, element->e.text->text, element->e.text->end);
       else
         {
           if (!self_html->current_types_conversion_function[element->type]
@@ -1403,7 +1402,7 @@ html_convert_tree_append (CONVERTER *self, const ELEMENT *element,
             {
               if (self->conf->DEBUG.o.integer > 0)
                 {
-                  fprintf (stderr, "C|NO CONVERSION FOR TEXT  %s\n",
+                  fprintf (stderr, "C|NO CONVERSION FOR TEXT %s\n",
                            command_type.text);
                 }
               goto out;
@@ -1412,16 +1411,15 @@ html_convert_tree_append (CONVERTER *self, const ELEMENT *element,
           (*(self_html->current_types_conversion_function[element->type]
                                                            .type_conversion))
                     (self, element->type, element, element->e.text->text,
-                                                              &text_result);
+                                                              result);
         }
+
 
       if (self->conf->DEBUG.o.integer > 0)
         {
-          fprintf (stderr, "C|DO TEXT => `%s'\n", text_result.text);
+          fprintf (stderr, "C|DO TEXT => `%s'\n", result->text + prev_end);
         }
 
-      ADD(text_result.text);
-      free (text_result.text);
       goto out;
     }
 
