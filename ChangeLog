@@ -1,5 +1,9 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	* po/POTFILES.in: remove ManipulateTreeNonXS.pm.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	* doc/Makefile.am (DISTCLEANFILES): add texinfo_swig.info*.
 
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
