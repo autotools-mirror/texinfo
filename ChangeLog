@@ -1,5 +1,15 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/ParserNonXS.pm (_get_parser_info): rename
+	get_parser_info as _get_parser_info.
+
+	* tta/perl/Texinfo/StructuringNonXS.pm
+	(_section_direction_associated_node): rename
+	section_direction_associated_node as
+	_section_direction_associated_node.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/parsetexi/commands.c (parser_element_command_name), 
 	tta/C/parsetexi/debug_parser.c (print_element_debug_parser): add
 	parser_element_command_name that uses command_name in element for the

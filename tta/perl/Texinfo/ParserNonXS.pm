@@ -920,7 +920,7 @@ sub _input_push_file($$;$) {
 # Note that less is set in pure C code, because there is no such
 # constraint, the tree is always available and can be accessed directly from
 # set_document_options, therefore they are not in global_info fields.
-sub get_parser_info($) {
+sub _get_parser_info($) {
   my $self = shift;
 
   my $document = $self->{'document'};
@@ -1113,7 +1113,7 @@ sub _parse_texi_document($) {
 
   _rearrange_tree_beginning($document, $before_node_section);
 
-  get_parser_info($self);
+  _get_parser_info($self);
 
   return $document;
 }

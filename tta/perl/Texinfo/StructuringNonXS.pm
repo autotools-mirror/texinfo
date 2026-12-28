@@ -732,8 +732,7 @@ sub _new_node($$;$$) {
 # from section_directions.  It could also be from
 # toplevel_directions if going through parts, except for @top
 # prev and next.
-# TODO document?
-sub section_direction_associated_node($$) {
+sub _section_direction_associated_node($$) {
   my ($section_relations, $direction) = @_;
 
   foreach my $direction_base ('section', 'toplevel') {
@@ -879,7 +878,7 @@ sub insert_nodes_for_sectioning_commands($;$) {
         # remove the up node automatic directions to get a correct automatic
         # menu.
         my $up_node_relations
-          = section_direction_associated_node($section_relations, 'up');
+          = _section_direction_associated_node($section_relations, 'up');
         if (defined($up_node_relations)) {
           my $up_node = $up_node_relations->{'element'};
           if (!exists($up_node_relations->{'menus'})) {
@@ -1343,7 +1342,7 @@ sub check_node_tree_menu_structure($) {
               next if (!_node_automatic_directions($menu_node));
 
               my $section_up_node
-                = section_direction_associated_node($section_relations, 'up');
+                = _section_direction_associated_node($section_relations, 'up');
               if (!defined($section_up_node)) {
                 $document->document_line_warn(
     sprintf(__("node `%s' in menu in `%s' but not under it in sectioning"),
@@ -1772,7 +1771,7 @@ sub construct_nodes_tree($) {
             }
 
             my $direction_associated_node
-              = section_direction_associated_node($direction_relation,
+              = _section_direction_associated_node($direction_relation,
                                                    $direction);
             if ($direction_associated_node) {
               $node_relations->{'node_directions'} = {}
