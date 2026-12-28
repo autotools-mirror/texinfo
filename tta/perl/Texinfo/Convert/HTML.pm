@@ -5517,8 +5517,204 @@ foreach my $contents_command (@contents_commands) {
   $default_commands_conversion{$contents_command} = \&_convert_contents_command;
 }
 
+sub _def_line_conversion($$) {
+  my ($self, $element) = @_;
+
+  if (in_string($self)) {
+    # should probably never happen
+    return &{$self->formatting_function('format_protect_text')}($self,
+     Texinfo::Convert::Text::convert_to_text(
+      $element, $self->{'convert_text_options'}));
+  }
+
+  my $index_label = '';
+  my $index_id = $self->command_id($element);
+  # since in_multiple_conversions returning true while multi_expanded_region
+  # returns undef can only happen when expanding target and heading commands
+  # text, in which there should not be @def*, using one function
+  # or the other in the conddition should not give a different result.
+  if (defined($index_id) and $index_id ne ''
+      and !in_multiple_conversions($self)) {
+    $index_label = " id=\"$index_id\"";
+  }
+  my ($category_element, $class_element,
+      $type_element, $name_element, $arguments)
+         = Texinfo::Convert::Utils::definition_arguments_content($element);
+
+  my $original_def_cmdname = $element->{'extra'}->{'original_def_cmdname'};
+  my $original_command_name;
+  my $alias_class;
+  if (exists($Texinfo::Common::def_aliases{$original_def_cmdname})) {
+    $original_command_name = $Texinfo::Common::def_aliases{$original_def_cmdname};
+    $alias_class = "$original_def_cmdname-alias-$original_command_name";
+  } else {
+    $original_command_name = $original_def_cmdname;
+  }
+
+  my $def_command = $element->{'extra'}->{'def_command'};
+  my $base_command_name;
+  if (exists($Texinfo::Common::def_aliases{$def_command})) {
+    $base_command_name
+        = $Texinfo::Common::def_aliases{$def_command};
+  } else {
+    $base_command_name = $def_command;
+  }
+
+  my @classes = ();
+  push @classes, $original_command_name;
+  if (defined($alias_class)) {
+    push @classes, $alias_class;
+  }
+  if ($base_command_name ne $original_command_name) {
+    push @classes, "def-cmd-$base_command_name";
+  }
+
+  push @classes, 'def-line';
+
+  my $def_call = '';
+  if (defined($type_element)) {
+    my $explanation = "DEF_TYPE $def_command";
+    my $type_text = $self->set_context_convert_tree($type_element,
+                                          $CTXF_code, $explanation);
+    if ($type_text ne '') {
+      $def_call .= $self->html_attribute_class('code', ['def-type']).'>'.
+          $type_text .'</code>';
+    }
+    if (($base_command_name eq 'deftypefn'
+         or $base_command_name eq 'deftypeop')
+        and $self->get_conf('deftypefnnewline')
+        and $self->get_conf('deftypefnnewline') eq 'on') {
+      $def_call .= $self->get_info('line_break_element') . ' ';
+    } elsif ($type_text ne '') {
+      $def_call .= ' ';
+    }
+  }
+
+  if (defined($name_element)) {
+    my $def_name_text = $self->set_context_convert_tree($name_element,
+                                  $CTXF_code, "DEF_NAME $def_command");
+
+    $def_call .= $self->html_attribute_class('strong', ['def-name']).'>'.
+       $def_name_text .'</strong>';
+  }
+
+  if (defined($arguments)) {
+    my $explanation = "DEF_ARGS $def_command";
+  # arguments not only metasyntactic variables
+  # (deftypefn, deftypevr, deftypeop, deftypecv)
+    if (exists($Texinfo::Common::def_no_var_arg_commands{$base_command_name})) {
+      my $arguments_formatted = $self->set_context_convert_tree($arguments,
+                                                   $CTXF_code, $explanation);
+      if ($arguments_formatted =~ /\S/) {
+        $def_call .= ' ' unless($element->{'extra'}->{'omit_def_name_space'});
+        $def_call .= $self->html_attribute_class('code',
+                                      ['def-code-arguments']).'>'
+                          . $arguments_formatted.'</code>';
+      }
+    } else {
+      # only metasyntactic variable arguments (deffn, defvr, deftp, defop, defcv)
+      # Has an effect only for @def* in @example and similar block
+      # commands that sets code expansion.
+      my $arguments_formatted = $self->set_context_convert_tree($arguments,
+                                                 $CTXF_normal, $explanation);
+      if ($arguments_formatted =~ /\S/) {
+        $def_call .= ' ' unless($element->{'extra'}->{'omit_def_name_space'});
+        $def_call .= $self->html_attribute_class('var',
+                               ['def-var-arguments']).'>'
+              . $arguments_formatted .'</var>';
+      }
+    }
+  }
+
+  if ($self->get_conf('DEF_TABLE')) {
+    my $category_result = '';
+    my $def_category_tree
+      = Texinfo::Convert::Utils::definition_category_tree($element,
+                                     $self->{'current_lang_translations'},
+                                     $self->get_conf('DEBUG'), $self);
+    $category_result
+      = $self->convert_tree($def_category_tree)
+        if (defined($def_category_tree));
+
+    return $self->html_attribute_class('tr', \@classes)
+      . "$index_label>".$self->html_attribute_class('td', ['call-def']).'>'
+      . $def_call . '</td>'.$self->html_attribute_class('td', ['category-def'])
+      . '>' . '[' . $category_result . ']' . "</td></tr>\n";
+  }
+
+  my $result = $self->html_attribute_class('dt', \@classes) . "$index_label>";
+
+  if (defined($category_element)) {
+    my $e_category_tree;
+    if (defined($class_element)) {
+      my $substrings = {'category' => $category_element,
+                        'class' => $class_element};
+      if ($base_command_name eq 'deftypeop'
+          and defined($type_element)
+          and $self->get_conf('deftypefnnewline')
+          and $self->get_conf('deftypefnnewline') eq 'on') {
+        $e_category_tree = $self->cdt('{category} on @code{{class}}:@* ',
+                                      $substrings);
+      } elsif ($base_command_name eq 'defop'
+               or $base_command_name eq 'deftypeop') {
+        $e_category_tree = $self->cdt('{category} on @code{{class}}: ',
+                                      $substrings);
+      } elsif ($base_command_name eq 'defcv'
+               or $base_command_name eq 'deftypecv') {
+        $e_category_tree = $self->cdt('{category} of @code{{class}}: ',
+                                      $substrings);
+      }
+    } else {
+      my $substrings = {'category' => $category_element};
+      if (defined($type_element)
+          and ($base_command_name eq 'deftypefn'
+               or $base_command_name eq 'deftypeop')
+          and $self->get_conf('deftypefnnewline')
+          and $self->get_conf('deftypefnnewline') eq 'on') {
+        # TODO if in @def* in @example and with @deftypefnnewline
+        # on there is no effect of @deftypefnnewline on, as @* in
+        # preformatted environment becomes an end of line, but the def*
+        # line is not in a preformatted environment.  There should be
+        # an explicit <br> in that case.  Probably requires changing
+        # the conversion of @* in a @def* line in preformatted, nothing
+        # really specific of @deftypefnnewline on.
+        $e_category_tree = $self->cdt('{category}:@* ', $substrings);
+      } else {
+        $e_category_tree = $self->cdt('{category}: ', $substrings);
+      }
+    }
+    if (defined($e_category_tree)) {
+      my $open = $self->html_attribute_class('span', ['category-def']);
+      if ($open ne '') {
+        $result .= $open.'>';
+      }
+      my $explanation = "DEF_CATEGORY $def_command";
+      $result .= $self->convert_tree($e_category_tree, $explanation);
+      if ($open ne '') {
+        $result .= '</span>';
+      }
+    }
+  }
+
+  my $anchor = _get_copiable_anchor($self, $index_id);
+  if (defined($anchor)) {
+    $result .= '<span>';
+  }
+  $result .= $def_call;
+  if (defined($anchor)) {
+    $result .= $anchor . '</span>';
+  }
+  $result .= "</dt>\n";
+
+  return $result;
+}
+
 sub _convert_def_command($$$$$) {
   my ($self, $cmdname, $command, $args, $content) = @_;
+
+  if (exists($line_commands{$cmdname})) {
+    return _def_line_conversion($self, $command);
+  }
 
   $content = '' if (!defined($content));
 
@@ -5544,7 +5740,7 @@ sub _convert_def_command($$$$$) {
 
   if ($cmdname ne 'defblock' and exists($command->{'contents'})) {
     my $arguments_line = $command->{'contents'}->[0];
-    my $def_line = _convert_def_line_type($self, 'def def_line', $arguments_line, '');
+    my $def_line = _def_line_conversion($self, $arguments_line);
     $content = $def_line . $content;
   }
 
@@ -5564,11 +5760,7 @@ sub _convert_def_command($$$$$) {
 my %default_types_conversion;
 
 foreach my $cmdname (keys(%def_commands), 'defblock') {
-  if (exists($line_commands{$cmdname})) {
-    $default_commands_conversion{$cmdname} = \&_convert_def_line_type;
-  } else {
-    $default_commands_conversion{$cmdname} = \&_convert_def_command;
-  }
+  $default_commands_conversion{$cmdname} = \&_convert_def_command;
 }
 
 
@@ -6392,198 +6584,6 @@ sub _convert_table_term_type($$$$) {
 }
 
 $default_types_conversion{'table_term'} = \&_convert_table_term_type;
-
-sub _convert_def_line_type($$$$) {
-  my ($self, $type, $element, $content) = @_;
-
-  if (in_string($self)) {
-    # should probably never happen
-    return &{$self->formatting_function('format_protect_text')}($self,
-     Texinfo::Convert::Text::convert_to_text(
-      $element, $self->{'convert_text_options'}));
-  }
-
-  my $index_label = '';
-  my $index_id = $self->command_id($element);
-  # since in_multiple_conversions returning true while multi_expanded_region
-  # returns undef can only happen when expanding target and heading commands
-  # text, in which there should not be @def*, using one function
-  # or the other in the conddition should not give a different result.
-  if (defined($index_id) and $index_id ne ''
-      and !in_multiple_conversions($self)) {
-    $index_label = " id=\"$index_id\"";
-  }
-  my ($category_element, $class_element,
-      $type_element, $name_element, $arguments)
-         = Texinfo::Convert::Utils::definition_arguments_content($element);
-
-  my $original_def_cmdname = $element->{'extra'}->{'original_def_cmdname'};
-  my $original_command_name;
-  my $alias_class;
-  if (exists($Texinfo::Common::def_aliases{$original_def_cmdname})) {
-    $original_command_name = $Texinfo::Common::def_aliases{$original_def_cmdname};
-    $alias_class = "$original_def_cmdname-alias-$original_command_name";
-  } else {
-    $original_command_name = $original_def_cmdname;
-  }
-
-  my $def_command = $element->{'extra'}->{'def_command'};
-  my $base_command_name;
-  if (exists($Texinfo::Common::def_aliases{$def_command})) {
-    $base_command_name
-        = $Texinfo::Common::def_aliases{$def_command};
-  } else {
-    $base_command_name = $def_command;
-  }
-
-  my @classes = ();
-  push @classes, $original_command_name;
-  if (defined($alias_class)) {
-    push @classes, $alias_class;
-  }
-  if ($base_command_name ne $original_command_name) {
-    push @classes, "def-cmd-$base_command_name";
-  }
-
-  push @classes, 'def-line';
-
-  my $def_call = '';
-  if (defined($type_element)) {
-    my $explanation = "DEF_TYPE $def_command";
-    my $type_text = $self->set_context_convert_tree($type_element,
-                                          $CTXF_code, $explanation);
-    if ($type_text ne '') {
-      $def_call .= $self->html_attribute_class('code', ['def-type']).'>'.
-          $type_text .'</code>';
-    }
-    if (($base_command_name eq 'deftypefn'
-         or $base_command_name eq 'deftypeop')
-        and $self->get_conf('deftypefnnewline')
-        and $self->get_conf('deftypefnnewline') eq 'on') {
-      $def_call .= $self->get_info('line_break_element') . ' ';
-    } elsif ($type_text ne '') {
-      $def_call .= ' ';
-    }
-  }
-
-  if (defined($name_element)) {
-    my $def_name_text = $self->set_context_convert_tree($name_element,
-                                  $CTXF_code, "DEF_NAME $def_command");
-
-    $def_call .= $self->html_attribute_class('strong', ['def-name']).'>'.
-       $def_name_text .'</strong>';
-  }
-
-  if (defined($arguments)) {
-    my $explanation = "DEF_ARGS $def_command";
-  # arguments not only metasyntactic variables
-  # (deftypefn, deftypevr, deftypeop, deftypecv)
-    if (exists($Texinfo::Common::def_no_var_arg_commands{$base_command_name})) {
-      my $arguments_formatted = $self->set_context_convert_tree($arguments,
-                                                   $CTXF_code, $explanation);
-      if ($arguments_formatted =~ /\S/) {
-        $def_call .= ' ' unless($element->{'extra'}->{'omit_def_name_space'});
-        $def_call .= $self->html_attribute_class('code',
-                                      ['def-code-arguments']).'>'
-                          . $arguments_formatted.'</code>';
-      }
-    } else {
-      # only metasyntactic variable arguments (deffn, defvr, deftp, defop, defcv)
-      # Has an effect only for @def* in @example and similar block
-      # commands that sets code expansion.
-      my $arguments_formatted = $self->set_context_convert_tree($arguments,
-                                                 $CTXF_normal, $explanation);
-      if ($arguments_formatted =~ /\S/) {
-        $def_call .= ' ' unless($element->{'extra'}->{'omit_def_name_space'});
-        $def_call .= $self->html_attribute_class('var',
-                               ['def-var-arguments']).'>'
-              . $arguments_formatted .'</var>';
-      }
-    }
-  }
-
-  if ($self->get_conf('DEF_TABLE')) {
-    my $category_result = '';
-    my $def_category_tree
-      = Texinfo::Convert::Utils::definition_category_tree($element,
-                                     $self->{'current_lang_translations'},
-                                     $self->get_conf('DEBUG'), $self);
-    $category_result
-      = $self->convert_tree($def_category_tree)
-        if (defined($def_category_tree));
-
-    return $self->html_attribute_class('tr', \@classes)
-      . "$index_label>".$self->html_attribute_class('td', ['call-def']).'>'
-      . $def_call . '</td>'.$self->html_attribute_class('td', ['category-def'])
-      . '>' . '[' . $category_result . ']' . "</td></tr>\n";
-  }
-
-  my $result = $self->html_attribute_class('dt', \@classes) . "$index_label>";
-
-  if (defined($category_element)) {
-    my $e_category_tree;
-    if (defined($class_element)) {
-      my $substrings = {'category' => $category_element,
-                        'class' => $class_element};
-      if ($base_command_name eq 'deftypeop'
-          and defined($type_element)
-          and $self->get_conf('deftypefnnewline')
-          and $self->get_conf('deftypefnnewline') eq 'on') {
-        $e_category_tree = $self->cdt('{category} on @code{{class}}:@* ',
-                                      $substrings);
-      } elsif ($base_command_name eq 'defop'
-               or $base_command_name eq 'deftypeop') {
-        $e_category_tree = $self->cdt('{category} on @code{{class}}: ',
-                                      $substrings);
-      } elsif ($base_command_name eq 'defcv'
-               or $base_command_name eq 'deftypecv') {
-        $e_category_tree = $self->cdt('{category} of @code{{class}}: ',
-                                      $substrings);
-      }
-    } else {
-      my $substrings = {'category' => $category_element};
-      if (defined($type_element)
-          and ($base_command_name eq 'deftypefn'
-               or $base_command_name eq 'deftypeop')
-          and $self->get_conf('deftypefnnewline')
-          and $self->get_conf('deftypefnnewline') eq 'on') {
-        # TODO if in @def* in @example and with @deftypefnnewline
-        # on there is no effect of @deftypefnnewline on, as @* in
-        # preformatted environment becomes an end of line, but the def*
-        # line is not in a preformatted environment.  There should be
-        # an explicit <br> in that case.  Probably requires changing
-        # the conversion of @* in a @def* line in preformatted, nothing
-        # really specific of @deftypefnnewline on.
-        $e_category_tree = $self->cdt('{category}:@* ', $substrings);
-      } else {
-        $e_category_tree = $self->cdt('{category}: ', $substrings);
-      }
-    }
-    if (defined($e_category_tree)) {
-      my $open = $self->html_attribute_class('span', ['category-def']);
-      if ($open ne '') {
-        $result .= $open.'>';
-      }
-      my $explanation = "DEF_CATEGORY $def_command";
-      $result .= $self->convert_tree($e_category_tree, $explanation);
-      if ($open ne '') {
-        $result .= '</span>';
-      }
-    }
-  }
-
-  my $anchor = _get_copiable_anchor($self, $index_id);
-  if (defined($anchor)) {
-    $result .= '<span>';
-  }
-  $result .= $def_call;
-  if (defined($anchor)) {
-    $result .= $anchor . '</span>';
-  }
-  $result .= "</dt>\n";
-
-  return $result;
-}
 
 sub _get_copiable_anchor($$) {
   my ($self, $id) = @_;

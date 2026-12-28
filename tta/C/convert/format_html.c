@@ -11564,10 +11564,416 @@ html_convert_contents_command (CONVERTER *self, const enum command_id cmd,
     }
 }
 
-void
-html_convert_def_line_type (CONVERTER *self, const enum element_type type,
-                            const ELEMENT *element, const char *content,
-                            TEXT *result);
+#define static_class(name, class) \
+static char * name ##_array[] = {#class}; \
+static const STRING_LIST name ##_classes = {name ##_array, 1, 1};
+
+static_class(def_type, def-type)
+static_class(def_name, def-name)
+static_class(def_code_arguments, def-code-arguments)
+static_class(def_var_arguments, def-var-arguments)
+static_class(call_def, call-def)
+static_class(category_def, category-def)
+
+#undef static_class
+
+/* called in definition commands formatting function */
+static void
+def_line_conversion (CONVERTER *self, const ELEMENT *element, TEXT *result)
+{
+  HTML_CONVERTER_STATE *self_html = self->html_converter;
+  const char *index_id;
+  PARSED_DEF *parsed_def;
+  STRING_LIST *classes;
+  char *attribute_class;
+  char *alias_class = 0;
+  enum command_id original_def_cmd;
+  enum command_id def_cmd;
+  enum command_id original_cmd = 0;
+  enum command_id base_cmd = 0;
+  TEXT def_call;
+  char *anchor;
+
+  if (html_in_string (self))
+    {
+      /* should probably never happen */
+      char *text;
+      text = convert_to_text (element, self->convert_text_options);
+      format_protect_text (self, text, result);
+      free (text);
+    }
+
+  index_id = html_command_id (self, element);
+
+  parsed_def = definition_arguments_content (element);
+
+  if (element->e.c->cmd)
+    original_def_cmd = element->e.c->cmd;
+  else
+    {
+      if (element->e.c->parent)
+        original_def_cmd = element->e.c->parent->e.c->cmd;
+      else
+        {
+          /* If the tree is a copy, there is no parent, for instance in
+             user-defined translations with @def* commands, which would
+             be quite unusual, but is tested in tests.
+           */
+          const char *original_def_cmdname
+            = lookup_extra_string (element, AI_key_original_def_cmdname);
+          original_def_cmd = lookup_builtin_command (original_def_cmdname);
+        }
+    }
+
+  if (command_data[original_def_cmd].flags & CF_def_alias)
+    {
+      int i;
+      for (i = 0; def_aliases[i].alias ; i++)
+        {
+          if (def_aliases[i].alias == original_def_cmd)
+            {
+              original_cmd = def_aliases[i].command;
+              break;
+            }
+        }
+
+      xasprintf (&alias_class, "%s-alias-%s",
+                    builtin_command_name (original_def_cmd),
+                    builtin_command_name (original_cmd));
+    }
+  else
+    original_cmd = original_def_cmd;
+
+  /* parent is defblock, we do not put it in class */
+  if (element->e.c->cmd == CM_defline || element->e.c->cmd == CM_deftypeline)
+    def_cmd = element->e.c->cmd;
+  else
+  /* the parent is the def both for def* def_line and def*x */
+    {
+      if (element->e.c->parent)
+        def_cmd = element->e.c->parent->e.c->cmd;
+      else
+        {
+          /* If the tree is a copy, there is no parent, for instance in
+             user-defined translations with @def* commands, which would
+             be quite unusual, but is tested in tests.
+           */
+          const char *def_command
+            = lookup_extra_string (element, AI_key_def_command);
+          def_cmd = lookup_builtin_command (def_command);
+        }
+    }
+
+  if (command_data[def_cmd].flags & CF_def_alias)
+    {
+      int i;
+      for (i = 0; def_aliases[i].alias ; i++)
+        {
+          if (def_aliases[i].alias == def_cmd)
+            {
+              base_cmd = def_aliases[i].command;
+              break;
+            }
+        }
+    }
+  else
+    base_cmd = def_cmd;
+
+  classes = new_string_list ();
+
+  add_string (classes, builtin_command_name (original_cmd));
+  if (alias_class)
+    {
+      add_string (classes, alias_class);
+      free (alias_class);
+    }
+  if (base_cmd != original_cmd)
+    {
+      char *class;
+      xasprintf (&class, "def-cmd-%s", builtin_command_name (base_cmd));
+      add_string (classes, class);
+      free (class);
+    }
+
+  add_string (classes, "def-line");
+
+  text_init (&def_call);
+  text_append (&def_call, "");
+  if (parsed_def->type)
+    {
+      TEXT type_text;
+      char *explanation;
+
+      xasprintf (&explanation, "DEF_TYPE %s", builtin_command_name (def_cmd));
+
+      html_set_code_context (self, 1);
+      type_text = html_convert_tree_explanation (self, parsed_def->type,
+                                                 explanation);
+      html_pop_code_context (self);
+
+      free (explanation);
+
+      if (type_text.end > 0)
+        {
+          char *attribute_class = html_attribute_class (self, "code",
+                                                        &def_type_classes);
+          text_append (&def_call, attribute_class);
+          free (attribute_class);
+          text_append_n (&def_call, ">", 1);
+          text_append_n (&def_call, type_text.text, type_text.end);
+          text_append_n (&def_call, "</code>", 7);
+        }
+      if ((base_cmd == CM_deftypefn || base_cmd == CM_deftypeop)
+          && self->conf->deftypefnnewline.o.string
+          && !strcmp (self->conf->deftypefnnewline.o.string, "on"))
+        {
+          text_append_n (&def_call, self_html->line_break_element.string,
+                                    self_html->line_break_element.len);
+          text_append_n (&def_call, " ", 1);
+        }
+      else if (type_text.end > 0)
+        text_append_n (&def_call, " ", 1);
+      free (type_text.text);
+    }
+
+  if (parsed_def->name)
+    {
+      char *attribute_class = html_attribute_class (self, "strong",
+                                                    &def_name_classes);
+      char *explanation;
+      xasprintf (&explanation, "DEF_NAME %s", builtin_command_name (def_cmd));
+
+      text_append (&def_call, attribute_class);
+      free (attribute_class);
+      text_append_n (&def_call, ">", 1);
+
+      html_set_code_context (self, 1);
+      html_convert_tree_append (self, parsed_def->name,
+                                &def_call, explanation);
+      html_pop_code_context (self);
+
+      text_append_n (&def_call, "</strong>", 9);
+      free (explanation);
+    }
+
+  if (parsed_def->args)
+    {
+      TEXT args_formatted;
+      char *explanation;
+      xasprintf (&explanation, "DEF_ARGS %s", builtin_command_name (def_cmd));
+   /* arguments not only metasyntactic variables
+      (deftypefn, deftypevr, deftypeop, deftypecv) */
+      /* Texinfo::Common::def_no_var_arg_commands{$base_command_name} */
+      if (strlen (builtin_command_name (base_cmd)) >= 7
+          && !memcmp (builtin_command_name (base_cmd), "deftype", 7))
+        {
+          /* this is a newly created element */
+          add_tree_to_build (self, parsed_def->args);
+
+          html_set_code_context (self, 1);
+          args_formatted = html_convert_tree_explanation (self,
+                                                          parsed_def->args,
+                                                          explanation);
+          html_pop_code_context (self);
+
+          remove_tree_to_build (self, parsed_def->args);
+
+          if (args_formatted.text[
+                  strspn (args_formatted.text, whitespace_chars)] != '\0')
+            {
+              char *attribute_class = html_attribute_class (self, "code",
+                                              &def_code_arguments_classes);
+              int omit_def_name_space = (element->flags & EF_omit_def_name_space);
+              if (!omit_def_name_space)
+                text_append_n (&def_call, " ", 1);
+              text_append (&def_call, attribute_class);
+              free (attribute_class);
+              text_append_n (&def_call, ">", 1);
+              text_append_n (&def_call, args_formatted.text,
+                                        args_formatted.end);
+              text_append_n (&def_call, "</code>", 7);
+            }
+        }
+      else
+        {
+          html_set_code_context (self, 0);
+          args_formatted = html_convert_tree_explanation (self,
+                                      parsed_def->args, explanation);
+          html_pop_code_context (self);
+          if (args_formatted.text[
+                  strspn (args_formatted.text, whitespace_chars)] != '\0')
+            {
+              char *attribute_class = html_attribute_class (self, "var",
+                                              &def_var_arguments_classes);
+              int omit_def_name_space = (element->flags & EF_omit_def_name_space);
+              if (!omit_def_name_space)
+                text_append_n (&def_call, " ", 1);
+              text_append (&def_call, attribute_class);
+              free (attribute_class);
+              text_append_n (&def_call, ">", 1);
+              text_append_n (&def_call, args_formatted.text,
+                                        args_formatted.end);
+              text_append_n (&def_call, "</var>", 6);
+            }
+        }
+      free (explanation);
+      free (args_formatted.text);
+    }
+
+  if (self->conf->DEF_TABLE.o.integer > 0)
+    {
+      CONVERTER_CDT_TREE converter_cdt_tree = {self, &html_cdt_tree};
+      ELEMENT *def_category_tree
+         = definition_category_tree (element,
+                            self->current_lang_translations,
+                            self->conf->DEBUG.o.integer,
+                            &converter_cdt_tree);
+
+      attribute_class = html_attribute_class (self, "tr", classes);
+      destroy_string_list (classes);
+      text_append (result, attribute_class);
+      free (attribute_class);
+      if (index_id && strlen (index_id) && !html_in_multiple_conversions (self))
+        text_printf (result, " id=\"%s\"", index_id);
+      text_append_n (result, ">", 1);
+
+      attribute_class = html_attribute_class (self, "td",
+                                               &call_def_classes);
+      text_append (result, attribute_class);
+      free (attribute_class);
+      text_append_n (result, ">", 1);
+      text_append_n (result, def_call.text, def_call.end);
+      free (def_call.text);
+      text_append_n (result, "</td>", 5);
+
+      attribute_class = html_attribute_class (self, "td",
+                                              &category_def_classes);
+      text_append (result, attribute_class);
+      free (attribute_class);
+      text_append_n (result, ">[", 2);
+
+      if (def_category_tree)
+        {
+          add_tree_to_build (self, def_category_tree);
+          html_convert_tree_append (self, def_category_tree, result, 0);
+          remove_tree_to_build (self, def_category_tree);
+          destroy_element_and_children (def_category_tree);
+        }
+      text_append_n (result, "]</td></tr>\n", 12);
+
+      destroy_parsed_def (parsed_def);
+      return;
+    }
+
+  attribute_class = html_attribute_class (self, "dt", classes);
+  destroy_string_list (classes);
+  text_append (result, attribute_class);
+  free (attribute_class);
+  if (index_id && strlen (index_id) && !html_in_multiple_conversions (self))
+    text_printf (result, " id=\"%s\"", index_id);
+  text_append_n (result, ">", 1);
+
+  if (parsed_def->category)
+    {
+      ELEMENT *e_category_tree = 0;
+      NAMED_STRING_ELEMENT_LIST *substrings
+                                   = new_named_string_element_list ();
+      ELEMENT *category_copy = copy_element_tree (parsed_def->category);
+
+      add_element_to_named_string_element_list (substrings,
+                                            "category", category_copy);
+      if (parsed_def->class)
+        {
+          ELEMENT *class_copy = copy_element_tree (parsed_def->class);
+          add_element_to_named_string_element_list (substrings,
+                                            "class", class_copy);
+
+          if (base_cmd == CM_deftypeop && parsed_def->type
+              && self->conf->deftypefnnewline.o.string
+              && !strcmp (self->conf->deftypefnnewline.o.string, "on"))
+            {
+               e_category_tree
+                  = html_cdt_tree ("{category} on @code{{class}}:@* ",
+                                   self, substrings, 0);
+            }
+          else if (base_cmd == CM_defop || base_cmd == CM_deftypeop)
+            {
+               e_category_tree
+                  = html_cdt_tree ("{category} on @code{{class}}: ",
+                                   self, substrings, 0);
+            }
+          else if (base_cmd == CM_defcv || base_cmd == CM_deftypecv)
+            {
+               e_category_tree
+                  = html_cdt_tree ("{category} of @code{{class}}: ",
+                                   self, substrings, 0);
+            }
+        }
+      else
+        {
+          if ((base_cmd == CM_deftypefn || base_cmd == CM_deftypeop)
+              && parsed_def->type
+              && self->conf->deftypefnnewline.o.string
+              && !strcmp (self->conf->deftypefnnewline.o.string, "on"))
+            {
+              e_category_tree
+                  = html_cdt_tree ("{category}:@* ",
+                                   self, substrings, 0);
+            }
+          else
+            {
+              e_category_tree
+                  = html_cdt_tree ("{category}: ",
+                                   self, substrings, 0);
+            }
+        }
+      destroy_named_string_element_list (substrings);
+
+      if (e_category_tree)
+        {
+          char *attribute_open = html_attribute_class (self, "span",
+                                             &category_def_classes);
+          size_t open_len = strlen (attribute_open);
+          char *explanation;
+
+          xasprintf (&explanation, "DEF_CATEGORY %s",
+                     builtin_command_name (def_cmd));
+
+          if (open_len)
+            {
+              text_append_n (result, attribute_open, open_len);
+              text_append_n (result, ">", 1);
+            }
+          free (attribute_open);
+          add_tree_to_build (self, e_category_tree);
+          html_convert_tree_append (self, e_category_tree, result, explanation);
+          remove_tree_to_build (self, e_category_tree);
+          destroy_element_and_children (e_category_tree);
+          if (open_len)
+            text_append_n (result, "</span>", 7);
+          free (explanation);
+        }
+    }
+
+  destroy_parsed_def (parsed_def);
+
+  anchor = get_copiable_anchor (self, index_id);
+
+  if (anchor)
+    text_append_n (result, "<span>", 6);
+
+  text_append_n (result, def_call.text, def_call.end);
+  free (def_call.text);
+  if (anchor)
+    {
+      text_append (result, anchor);
+      text_append_n (result, "</span>", 7);
+    }
+
+  text_append_n (result, "</dt>\n", 6);
+
+  free (anchor);
+}
 
 void
 html_convert_def_command (CONVERTER *self, const enum command_id cmd,
@@ -11581,7 +11987,7 @@ html_convert_def_command (CONVERTER *self, const enum command_id cmd,
 
   if (command_data[cmd].flags & CF_line)
     { /* def*x and def*line commands */
-      html_convert_def_line_type (self, ET_arguments_line, element, content, result);
+      def_line_conversion (self, element, result);
       return;
     }
 
@@ -11641,8 +12047,7 @@ html_convert_def_command (CONVERTER *self, const enum command_id cmd,
 
   /* def* line */
   if (cmd != CM_defblock && element->e.c->contents.number > 0)
-    html_convert_def_line_type (self, ET_arguments_line,
-                                element->e.c->contents.list[0], 0, result);
+    def_line_conversion (self, element->e.c->contents.list[0], result);
 
   if (content)
     text_append (result, content);
@@ -12791,420 +13196,6 @@ html_convert_table_term_type (CONVERTER *self, const enum element_type type,
       text_append (result, "<dt>");
       text_append (result, content);
     }
-}
-
-#define static_class(name, class) \
-static char * name ##_array[] = {#class}; \
-static const STRING_LIST name ##_classes = {name ##_array, 1, 1};
-
-static_class(def_type, def-type)
-static_class(def_name, def-name)
-static_class(def_code_arguments, def-code-arguments)
-static_class(def_var_arguments, def-var-arguments)
-static_class(call_def, call-def)
-static_class(category_def, category-def)
-
-#undef static_class
-
-/* called in definition commands formatting function */
-/* TODO remove type and content arguments, change name */
-void
-html_convert_def_line_type (CONVERTER *self, const enum element_type type,
-                            const ELEMENT *element, const char *content,
-                            TEXT *result)
-{
-  HTML_CONVERTER_STATE *self_html = self->html_converter;
-  const char *index_id;
-  PARSED_DEF *parsed_def;
-  STRING_LIST *classes;
-  char *attribute_class;
-  char *alias_class = 0;
-  enum command_id original_def_cmd;
-  enum command_id def_cmd;
-  enum command_id original_cmd = 0;
-  enum command_id base_cmd = 0;
-  TEXT def_call;
-  char *anchor;
-
-  if (html_in_string (self))
-    {
-      /* should probably never happen */
-      char *text;
-      text = convert_to_text (element, self->convert_text_options);
-      format_protect_text (self, text, result);
-      free (text);
-    }
-
-  index_id = html_command_id (self, element);
-
-  parsed_def = definition_arguments_content (element);
-
-  if (element->e.c->cmd)
-    original_def_cmd = element->e.c->cmd;
-  else
-    {
-      if (element->e.c->parent)
-        original_def_cmd = element->e.c->parent->e.c->cmd;
-      else
-        {
-          /* If the tree is a copy, there is no parent, for instance in
-             user-defined translations with @def* commands, which would
-             be quite unusual, but is tested in tests.
-           */
-          const char *original_def_cmdname
-            = lookup_extra_string (element, AI_key_original_def_cmdname);
-          original_def_cmd = lookup_builtin_command (original_def_cmdname);
-        }
-    }
-
-  if (command_data[original_def_cmd].flags & CF_def_alias)
-    {
-      int i;
-      for (i = 0; def_aliases[i].alias ; i++)
-        {
-          if (def_aliases[i].alias == original_def_cmd)
-            {
-              original_cmd = def_aliases[i].command;
-              break;
-            }
-        }
-
-      xasprintf (&alias_class, "%s-alias-%s",
-                    builtin_command_name (original_def_cmd),
-                    builtin_command_name (original_cmd));
-    }
-  else
-    original_cmd = original_def_cmd;
-
-  /* parent is defblock, we do not put it in class */
-  if (element->e.c->cmd == CM_defline || element->e.c->cmd == CM_deftypeline)
-    def_cmd = element->e.c->cmd;
-  else
-  /* the parent is the def both for def* def_line and def*x */
-    {
-      if (element->e.c->parent)
-        def_cmd = element->e.c->parent->e.c->cmd;
-      else
-        {
-          /* If the tree is a copy, there is no parent, for instance in
-             user-defined translations with @def* commands, which would
-             be quite unusual, but is tested in tests.
-           */
-          const char *def_command
-            = lookup_extra_string (element, AI_key_def_command);
-          def_cmd = lookup_builtin_command (def_command);
-        }
-    }
-
-  if (command_data[def_cmd].flags & CF_def_alias)
-    {
-      int i;
-      for (i = 0; def_aliases[i].alias ; i++)
-        {
-          if (def_aliases[i].alias == def_cmd)
-            {
-              base_cmd = def_aliases[i].command;
-              break;
-            }
-        }
-    }
-  else
-    base_cmd = def_cmd;
-
-  classes = new_string_list ();
-
-  add_string (classes, builtin_command_name (original_cmd));
-  if (alias_class)
-    {
-      add_string (classes, alias_class);
-      free (alias_class);
-    }
-  if (base_cmd != original_cmd)
-    {
-      char *class;
-      xasprintf (&class, "def-cmd-%s", builtin_command_name (base_cmd));
-      add_string (classes, class);
-      free (class);
-    }
-
-  add_string (classes, "def-line");
-
-  text_init (&def_call);
-  text_append (&def_call, "");
-  if (parsed_def->type)
-    {
-      TEXT type_text;
-      char *explanation;
-
-      xasprintf (&explanation, "DEF_TYPE %s", builtin_command_name (def_cmd));
-
-      html_set_code_context (self, 1);
-      type_text = html_convert_tree_explanation (self, parsed_def->type,
-                                                 explanation);
-      html_pop_code_context (self);
-
-      free (explanation);
-
-      if (type_text.end > 0)
-        {
-          char *attribute_class = html_attribute_class (self, "code",
-                                                        &def_type_classes);
-          text_append (&def_call, attribute_class);
-          free (attribute_class);
-          text_append_n (&def_call, ">", 1);
-          text_append_n (&def_call, type_text.text, type_text.end);
-          text_append_n (&def_call, "</code>", 7);
-        }
-      if ((base_cmd == CM_deftypefn || base_cmd == CM_deftypeop)
-          && self->conf->deftypefnnewline.o.string
-          && !strcmp (self->conf->deftypefnnewline.o.string, "on"))
-        {
-          text_append_n (&def_call, self_html->line_break_element.string,
-                                    self_html->line_break_element.len);
-          text_append_n (&def_call, " ", 1);
-        }
-      else if (type_text.end > 0)
-        text_append_n (&def_call, " ", 1);
-      free (type_text.text);
-    }
-
-  if (parsed_def->name)
-    {
-      char *attribute_class = html_attribute_class (self, "strong",
-                                                    &def_name_classes);
-      char *explanation;
-      xasprintf (&explanation, "DEF_NAME %s", builtin_command_name (def_cmd));
-
-      text_append (&def_call, attribute_class);
-      free (attribute_class);
-      text_append_n (&def_call, ">", 1);
-
-      html_set_code_context (self, 1);
-      html_convert_tree_append (self, parsed_def->name,
-                                &def_call, explanation);
-      html_pop_code_context (self);
-
-      text_append_n (&def_call, "</strong>", 9);
-      free (explanation);
-    }
-
-  if (parsed_def->args)
-    {
-      TEXT args_formatted;
-      char *explanation;
-      xasprintf (&explanation, "DEF_ARGS %s", builtin_command_name (def_cmd));
-   /* arguments not only metasyntactic variables
-      (deftypefn, deftypevr, deftypeop, deftypecv) */
-      /* Texinfo::Common::def_no_var_arg_commands{$base_command_name} */
-      if (strlen (builtin_command_name (base_cmd)) >= 7
-          && !memcmp (builtin_command_name (base_cmd), "deftype", 7))
-        {
-          /* this is a newly created element */
-          add_tree_to_build (self, parsed_def->args);
-
-          html_set_code_context (self, 1);
-          args_formatted = html_convert_tree_explanation (self,
-                                                          parsed_def->args,
-                                                          explanation);
-          html_pop_code_context (self);
-
-          remove_tree_to_build (self, parsed_def->args);
-
-          if (args_formatted.text[
-                  strspn (args_formatted.text, whitespace_chars)] != '\0')
-            {
-              char *attribute_class = html_attribute_class (self, "code",
-                                              &def_code_arguments_classes);
-              int omit_def_name_space = (element->flags & EF_omit_def_name_space);
-              if (!omit_def_name_space)
-                text_append_n (&def_call, " ", 1);
-              text_append (&def_call, attribute_class);
-              free (attribute_class);
-              text_append_n (&def_call, ">", 1);
-              text_append_n (&def_call, args_formatted.text,
-                                        args_formatted.end);
-              text_append_n (&def_call, "</code>", 7);
-            }
-        }
-      else
-        {
-          html_set_code_context (self, 0);
-          args_formatted = html_convert_tree_explanation (self,
-                                      parsed_def->args, explanation);
-          html_pop_code_context (self);
-          if (args_formatted.text[
-                  strspn (args_formatted.text, whitespace_chars)] != '\0')
-            {
-              char *attribute_class = html_attribute_class (self, "var",
-                                              &def_var_arguments_classes);
-              int omit_def_name_space = (element->flags & EF_omit_def_name_space);
-              if (!omit_def_name_space)
-                text_append_n (&def_call, " ", 1);
-              text_append (&def_call, attribute_class);
-              free (attribute_class);
-              text_append_n (&def_call, ">", 1);
-              text_append_n (&def_call, args_formatted.text,
-                                        args_formatted.end);
-              text_append_n (&def_call, "</var>", 6);
-            }
-        }
-      free (explanation);
-      free (args_formatted.text);
-    }
-
-  if (self->conf->DEF_TABLE.o.integer > 0)
-    {
-      CONVERTER_CDT_TREE converter_cdt_tree = {self, &html_cdt_tree};
-      ELEMENT *def_category_tree
-         = definition_category_tree (element,
-                            self->current_lang_translations,
-                            self->conf->DEBUG.o.integer,
-                            &converter_cdt_tree);
-
-      attribute_class = html_attribute_class (self, "tr", classes);
-      destroy_string_list (classes);
-      text_append (result, attribute_class);
-      free (attribute_class);
-      if (index_id && strlen (index_id) && !html_in_multiple_conversions (self))
-        text_printf (result, " id=\"%s\"", index_id);
-      text_append_n (result, ">", 1);
-
-      attribute_class = html_attribute_class (self, "td",
-                                               &call_def_classes);
-      text_append (result, attribute_class);
-      free (attribute_class);
-      text_append_n (result, ">", 1);
-      text_append_n (result, def_call.text, def_call.end);
-      free (def_call.text);
-      text_append_n (result, "</td>", 5);
-
-      attribute_class = html_attribute_class (self, "td",
-                                              &category_def_classes);
-      text_append (result, attribute_class);
-      free (attribute_class);
-      text_append_n (result, ">[", 2);
-
-      if (def_category_tree)
-        {
-          add_tree_to_build (self, def_category_tree);
-          html_convert_tree_append (self, def_category_tree, result, 0);
-          remove_tree_to_build (self, def_category_tree);
-          destroy_element_and_children (def_category_tree);
-        }
-      text_append_n (result, "]</td></tr>\n", 12);
-
-      destroy_parsed_def (parsed_def);
-      return;
-    }
-
-  attribute_class = html_attribute_class (self, "dt", classes);
-  destroy_string_list (classes);
-  text_append (result, attribute_class);
-  free (attribute_class);
-  if (index_id && strlen (index_id) && !html_in_multiple_conversions (self))
-    text_printf (result, " id=\"%s\"", index_id);
-  text_append_n (result, ">", 1);
-
-  if (parsed_def->category)
-    {
-      ELEMENT *e_category_tree = 0;
-      NAMED_STRING_ELEMENT_LIST *substrings
-                                   = new_named_string_element_list ();
-      ELEMENT *category_copy = copy_element_tree (parsed_def->category);
-
-      add_element_to_named_string_element_list (substrings,
-                                            "category", category_copy);
-      if (parsed_def->class)
-        {
-          ELEMENT *class_copy = copy_element_tree (parsed_def->class);
-          add_element_to_named_string_element_list (substrings,
-                                            "class", class_copy);
-
-          if (base_cmd == CM_deftypeop && parsed_def->type
-              && self->conf->deftypefnnewline.o.string
-              && !strcmp (self->conf->deftypefnnewline.o.string, "on"))
-            {
-               e_category_tree
-                  = html_cdt_tree ("{category} on @code{{class}}:@* ",
-                                   self, substrings, 0);
-            }
-          else if (base_cmd == CM_defop || base_cmd == CM_deftypeop)
-            {
-               e_category_tree
-                  = html_cdt_tree ("{category} on @code{{class}}: ",
-                                   self, substrings, 0);
-            }
-          else if (base_cmd == CM_defcv || base_cmd == CM_deftypecv)
-            {
-               e_category_tree
-                  = html_cdt_tree ("{category} of @code{{class}}: ",
-                                   self, substrings, 0);
-            }
-        }
-      else
-        {
-          if ((base_cmd == CM_deftypefn || base_cmd == CM_deftypeop)
-              && parsed_def->type
-              && self->conf->deftypefnnewline.o.string
-              && !strcmp (self->conf->deftypefnnewline.o.string, "on"))
-            {
-              e_category_tree
-                  = html_cdt_tree ("{category}:@* ",
-                                   self, substrings, 0);
-            }
-          else
-            {
-              e_category_tree
-                  = html_cdt_tree ("{category}: ",
-                                   self, substrings, 0);
-            }
-        }
-      destroy_named_string_element_list (substrings);
-
-      if (e_category_tree)
-        {
-          char *attribute_open = html_attribute_class (self, "span",
-                                             &category_def_classes);
-          size_t open_len = strlen (attribute_open);
-          char *explanation;
-
-          xasprintf (&explanation, "DEF_CATEGORY %s",
-                     builtin_command_name (def_cmd));
-
-          if (open_len)
-            {
-              text_append_n (result, attribute_open, open_len);
-              text_append_n (result, ">", 1);
-            }
-          free (attribute_open);
-          add_tree_to_build (self, e_category_tree);
-          html_convert_tree_append (self, e_category_tree, result, explanation);
-          remove_tree_to_build (self, e_category_tree);
-          destroy_element_and_children (e_category_tree);
-          if (open_len)
-            text_append_n (result, "</span>", 7);
-          free (explanation);
-        }
-    }
-
-  destroy_parsed_def (parsed_def);
-
-  anchor = get_copiable_anchor (self, index_id);
-
-  if (anchor)
-    text_append_n (result, "<span>", 6);
-
-  text_append_n (result, def_call.text, def_call.end);
-  free (def_call.text);
-  if (anchor)
-    {
-      text_append (result, anchor);
-      text_append_n (result, "</span>", 7);
-    }
-
-  text_append_n (result, "</dt>\n", 6);
-
-  free (anchor);
 }
 
 void

@@ -1,5 +1,17 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/Convert/HTML.pm (_convert_def_command): use
+	_convert_def_command for all the def commands; if a def command is a
+	line command, call line command conversion.
+
+	* tta/C/convert/format_html.h, tta/C/convert/format_html.c
+	(def_line_conversion), tta/perl/Texinfo/Convert/HTML.pm
+	(_def_line_conversion): rename convert_def_line_type as
+	def_line_conversion, make the function private and remove the type and
+	content unused arguments.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/parsetexi/end_line.c (end_line_starting_block)
 	(end_line_misc_line), tta/perl/Texinfo/ParserNonXS.pm
 	(_end_line_misc_line, _end_line_starting_block): remove specific code
