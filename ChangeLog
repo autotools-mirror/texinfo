@@ -1,5 +1,30 @@
 2026-12-27  Patrice Dumas  <pertusus@free.fr>
 
+	select HTML formatting function for text elements using their type
+
+	* tta/C/convert/convert_html.c (html_convert_tree_append),
+	tta/C/convert/html_prepare_converter.c (ignored_types)
+	(converted_text_type, types_internal_conversion_table)
+	(html_converter_customize), tta/perl/Texinfo/Convert/HTML.pm
+	(@converted_text_type, %default_types_conversion, _convert): do not
+	use the virtual text type to select test element conversion function,
+	but the type of the text element.  Add a list of converted text types
+	in converted_text_type.  Register formatting function for all the
+	converted text types.  If there is no conversion function for a text
+	type, consider that the string should be ignored.  Do not list the
+	ignored text types.
+
+	* tta/C/main/element_types.txt: remove the virtual text type.
+
+	* tta/perl/t/init/html32.pm: update.
+
+	* doc/texi2any_api.texi (Tree Element Conversion Customization)
+	(Command Tree Element Opening Functions)
+	(Type Tree Element Conversion, Text Tree Elements Conversion):
+	update.
+
+2026-12-27  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/api_for_swig/swig_element_data.h,
 	tta/C/api_for_swig/swig_element_types.h,
 	tta/C/api_for_swig/swig_interface.c, tta/swig/texinfo.i: remove access

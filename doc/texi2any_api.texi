@@ -3305,10 +3305,9 @@ conversion is usually done after formatting the contents of the element,
 but it may sometime be necessary to have some code run when
 the element is first encountered.
 
-For @@-commands with both a command name and a type, the type is used
-as selector for the formating function.  This corresponds to the
-@code{def_line}, @code{definfoenclose_command} and @code{index_entry_command}
-types.
+For @@-commands with another type than @code{normal_command}, the type is used
+as selector for the formating function, not the command name.  This corresponds
+to the @code{definfoenclose_command} and @code{index_entry_command} types.
 
 
 @node Command Tree Element Conversion
@@ -3462,7 +3461,7 @@ User defined functions called when an @@-command element is first encountered
 are registered with @code{texinfo_register_command_opening}.
 In general the possibility to call code at the @@-command opening is not used
 much, as the HTML formatting is in general done when the content appearing
-in the comand is formatted.  In the default conversion functions, this function
+in the command has been formatted.  In the default conversion functions, this function
 is used for @code{@@quotation}, to register prependended text to be output
 with the following inline container, usually a paragraph.  This is described in
 detail with the inline containers formatting (@pxref{Inline Text Containers
@@ -3775,15 +3774,11 @@ my $index_element_id = $converter->command_id($root_command);
 @section Type Tree Element Conversion
 
 All the containers and text Texinfo tree elements
-not handled with command tree elements have a @dfn{type} associated.
+not handled with command tree elements formatting functions are
+selected by their @dfn{type}.
 As for commands tree elements, they can have an opening function and a
 conversion function registered for a type and used.
 Some types may need more specific information too.
-
-For tree elements that contain text, a @code{text} type is used
-to select the formatting functions, irrespective of the actual type of
-such a tree element.  The @code{text} type does not exist in actual
-Texinfo tree elements.
 
 
 @node Type Tree Element Conversion Functions
@@ -3904,33 +3899,6 @@ text container elements to get text to prepend to their content
 
 @node Text Tree Elements Conversion
 @subsection Text Tree Elements Conversion
-
-Tree elements holding text are converted by the function reference registered
-for the @code{text} type conversion irrespective of the actual tree
-element type.  For example, a tree element with type
-@code{spaces_before_paragraph} and text and a tree element without type but
-with text are both converted by the function reference registered for
-@code{text}.
-
-The definition and registration of a conversion function for all
-the tree elements holding text should be along:
-
-@example
-sub my_convert_text($$$$) @{
-  my ($converter, $type, $element, $text) = @@_;
-
-  # ...
-
-  $text = uc($text) if ($converter->in_upper_case());
-
-  # ...
-@}
-
-texinfo_register_type_formatting ('text', \&my_convert_text);
-@end example
-
-The @var{$type} free conversion function argument is the
-actual type of the converted element (can be @code{undef}).
 
 Formatting of text requires to use informative functions on specific
 contexts only relevant for text.  User defined functions should convert

@@ -1398,11 +1398,20 @@ html_convert_tree_append (CONVERTER *self, const ELEMENT *element,
                        element->e.text->end);
       else
         {
-          if (!self_html->current_types_conversion_function[ET_text].type_conversion)
-            fatal ("ET_text conversion function NULL");
+          if (!self_html->current_types_conversion_function[element->type]
+                                                         .type_conversion)
+            {
+              if (self->conf->DEBUG.o.integer > 0)
+                {
+                  fprintf (stderr, "C|NO CONVERSION FOR TEXT  %s\n",
+                           command_type.text);
+                }
+              goto out;
+            }
 
-          (*(self_html->current_types_conversion_function[ET_text].type_conversion))
-                    (self, ET_text, element, element->e.text->text,
+          (*(self_html->current_types_conversion_function[element->type]
+                                                           .type_conversion))
+                    (self, element->type, element, element->e.text->text,
                                                               &text_result);
         }
 

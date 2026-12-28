@@ -163,7 +163,11 @@ sub html32_convert_text($$$$) {
   }
   return $text;
 }
-texinfo_register_type_formatting('text', \&html32_convert_text);
+my @converted_text_type = ('empty_line', 'raw',
+                       'normal_text', 'delimiter', 'spaces');
+foreach my $text_type (@converted_text_type) {
+  texinfo_register_type_formatting($text_type, \&html32_convert_text);
+}
 
 sub html32_convert_explained_command($$$$) {
   my ($self, $cmdname, $command, $args) = @_;

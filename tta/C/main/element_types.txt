@@ -146,11 +146,7 @@ linemacro_call                            command    linemacro_call_command
 
 
 
-# Following types are only for added elements, or groups of types.
-
-# virtual type not corresponding to a specific element in tree, but
-# used for all the elements that hold text, typically in converters.
-text                                      text
+# Following types are for elements added by converters:
 
 # for HTML converter
 _converted                                text

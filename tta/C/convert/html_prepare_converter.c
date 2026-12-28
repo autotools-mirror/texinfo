@@ -209,10 +209,11 @@ static enum element_type ignored_types[] = {
     ET_arguments_line,
     ET_after_end,
     ET_before_beginning,
-    ET_spaces_before_paragraph,
-    ET_ignorable_leading_space,
-    ET_ignorable_space_after,
-    ET_ignorable_delimiter,
+    0
+};
+
+static enum element_type converted_text_type[] = {
+    ET_empty_line, ET_raw, ET_normal_text, ET_delimiter, ET_spaces,
     0
 };
 
@@ -2479,7 +2480,6 @@ typedef struct TYPE_INTERNAL_CONVERSION {
 
 /* associate type to the C function implementing the conversion */
 static const TYPE_INTERNAL_CONVERSION types_internal_conversion_table[] = {
-  {ET_text, &html_convert_text},
   {ET_paragraph, &html_convert_paragraph_type},
   {ET_preformatted, &html_convert_preformatted_type},
   {ET_balanced_braces, &html_convert_balanced_braces_type},
@@ -3109,12 +3109,30 @@ html_converter_customize (CONVERTER *self)
         }
       css_string_type_conversion->formatting_reference = 0;
       css_string_type_conversion->status = FRS_status_internal;
-      if (type == ET_text)
-        css_string_type_conversion->type_conversion
-          = &html_css_string_convert_text;
-      else
-        css_string_type_conversion->type_conversion
+      css_string_type_conversion->type_conversion
           = types_internal_conversion_table[i].type_conversion;
+    }
+
+  for (i = 0; converted_text_type[i]; i++)
+    {
+      enum element_type type = converted_text_type[i];
+      TYPE_CONVERSION_FUNCTION *type_conversion
+         = &self_html->type_conversion_function[type];
+      TYPE_CONVERSION_FUNCTION *css_string_type_conversion
+         = &self_html->css_string_type_conversion_function[type];
+      if (type_conversion->status == FRS_status_default_set
+          || type_conversion->status == FRS_status_none)
+        {
+          if (type_conversion->status == FRS_status_default_set)
+            external_type_conversion_function--;
+          type_conversion->formatting_reference = 0;
+          type_conversion->status = FRS_status_internal;
+          type_conversion->type_conversion = &html_convert_text;
+        }
+      css_string_type_conversion->formatting_reference = 0;
+      css_string_type_conversion->status = FRS_status_internal;
+      css_string_type_conversion->type_conversion
+        = &html_css_string_convert_text;
     }
 
   for (i = 0; types_internal_open_table[i].type_open; i++)

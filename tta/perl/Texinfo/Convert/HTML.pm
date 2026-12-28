@@ -5714,18 +5714,8 @@ sub default_type_open($$) {
   return $default_types_open{$type};
 }
 
-# Ignored commands
-foreach my $type (
-            'spaces_before_paragraph',
-            'ignorable_space_after',
-            # not needed since it is already ignored
-            #'space_after_cmd_before_arg',
-            'ignorable_leading_space',
-            'ignorable_delimiter',
-    ) {
-  $default_types_conversion{$type} = undef;
-}
-
+# containers need to be explicitly ignored, as unknown containers
+# are converted in the default case (by converting their contents).
 foreach my $type (
             'after_end',
             'before_beginning',
@@ -5976,7 +5966,12 @@ sub _convert_text($$$$) {
   return $text;
 }
 
-$default_types_conversion{'text'} = \&_convert_text;
+my @converted_text_type = ('empty_line', 'raw',
+                       'normal_text', 'delimiter', 'spaces');
+
+foreach my $text_type (@converted_text_type) {
+  $default_types_conversion{$text_type} = \&_convert_text;
+}
 
 sub _css_string_convert_text($$$$) {
   my ($self, $type, $element, $text) = @_;
@@ -5999,7 +5994,9 @@ sub _css_string_convert_text($$$$) {
 
   return $text;
 }
-$default_css_string_types_conversion{'text'} = \&_css_string_convert_text;
+foreach my $text_type (@converted_text_type) {
+  $default_css_string_types_conversion{$text_type} = \&_css_string_convert_text;
+}
 
 sub _simplify_text_for_comparison($) {
   my $text = shift;
@@ -8716,11 +8713,16 @@ sub _convert($$;$) {
     # already converted to html, keep it as is
     if ($element->{'type'} eq '_converted') {
       $result = $element->{'text'};
-    } else {
-      $result = &{$self->{'types_conversion'}->{'text'}} ($self,
+    } elsif (exists($self->{'types_conversion'}->{$element->{'type'}})) {
+      $result = &{$self->{'types_conversion'}->{$element->{'type'}}} ($self,
                                                       $element->{'type'},
                                                       $element,
                                                       $element->{'text'});
+    } else {
+      if ($debug) {
+        print STDERR "NO CONVERSION FOR TEXT $command_type\n";
+      }
+      return '';
     }
     print STDERR "DO TEXT => `$result'\n" if $debug;
     return $result;
