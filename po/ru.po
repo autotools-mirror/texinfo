@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: texinfo 7.1.92\n"
 "Report-Msgid-Bugs-To: bug-texinfo@gnu.org\n"
-"POT-Creation-Date: 2026-09-29 15:59+0200\n"
+"POT-Creation-Date: 2026-12-28 17:52+0100\n"
 "PO-Revision-Date: 2025-04-11 11:26+0300\n"
 "Last-Translator: Yuri Kozlov <yuray@komyakino.ru>\n"
 "Language-Team: Russian <gnu@d07.ru>\n"
@@ -179,78 +179,78 @@ msgstr "В этой ноде нет сносок"
 msgid "---------- Footnotes ----------"
 msgstr "----------   Сноски  ----------"
 
-#: info/indices.c:144 info/indices.c:991
+#: info/indices.c:145 info/indices.c:1021
 #, c-format
 msgid "Finding index entries..."
 msgstr "Поиск в алфавитном указателе…"
 
-#: info/indices.c:249
+#: info/indices.c:279
 msgid "Look up a string in the index for this file"
 msgstr "Найти строку в алфавитном указателе для данного файла"
 
-#: info/indices.c:261
+#: info/indices.c:291
 #, c-format
 msgid "No indices found"
 msgstr "Не найден алфавитный указатель"
 
-#: info/indices.c:265
+#: info/indices.c:295
 msgid "Index entry: "
 msgstr "Пункт в алфавитном указателе: "
 
-#: info/indices.c:368 info/indices.c:997
+#: info/indices.c:398 info/indices.c:1027
 #, c-format
 msgid "No indices found."
 msgstr "Не найден алфавитный указатель."
 
-#: info/indices.c:484
+#: info/indices.c:514
 #, c-format
 msgid "Found '%s' in %s. ('\\[next-index-match]' tries to find next.)"
 msgstr ""
 "Найдена «%s» в %s («\\[next-index-match]» находит следующее совпадение)."
 
-#: info/indices.c:494
+#: info/indices.c:524
 msgid ""
 "Go to the next matching index item from the last '\\[index-search]' command"
 msgstr ""
 "Перейти к следующему пункту алфавитного указателя, соответствующему\n"
 "последней команде «\\[index-search]»"
 
-#: info/indices.c:505
+#: info/indices.c:535
 #, c-format
 msgid "No previous index search string"
 msgstr "Строка поиска в алфавитном указателе не была раньше задана"
 
-#: info/indices.c:523
+#: info/indices.c:553
 #, c-format
 msgid "No more index entries containing '%s'"
 msgstr "В алфавитном указателе больше не найдено пунктов, содержащих «%s»"
 
-#: info/indices.c:524
+#: info/indices.c:554
 #, c-format
 msgid "No index entries containing '%s'"
 msgstr "В алфавитном указателе не найдены пункты, содержащие «%s»"
 
-#: info/indices.c:696
+#: info/indices.c:726
 #, c-format
 msgid "Scanning indices of '%s'..."
 msgstr "Поиск в алфавитном указателе файла «%s»…"
 
-#: info/indices.c:756
+#: info/indices.c:786
 msgid "Grovel all known info file's indices for a string and build a menu"
 msgstr ""
 "Запускает поиск строки в алфавитных указателях всех Info-файлов и создаёт "
 "меню"
 
-#: info/indices.c:764 info/indices.c:766
+#: info/indices.c:794 info/indices.c:796
 msgid "Index apropos"
 msgstr "Ключевое слово для поиска"
 
-#: info/indices.c:808
+#: info/indices.c:838
 #, c-format
 msgid "Index entries containing '%s':\n"
 msgstr "В алфавитном указателе найдены пункты, содержащие «%s»:\n"
 
-#: info/indices.c:932
+#: info/indices.c:962
 #, c-format
 msgid ""
 "Virtual Index\n"
@@ -263,15 +263,15 @@ msgstr ""
 "\n"
 "Элементы указателя, совпадающие с «%s»:\n"
 
-#: info/indices.c:979
+#: info/indices.c:1009
 msgid "List all matches of a string in the index"
 msgstr "Список всех совпадений строки в указателе"
 
-#: info/indices.c:1003 info/indices.c:1005
+#: info/indices.c:1033 info/indices.c:1035
 msgid "Index topic"
 msgstr "Указатель тем"
 
-#: info/indices.c:1030
+#: info/indices.c:1060
 #, c-format
 msgid "No index entries containing '%s'."
 msgstr "В алфавитном указателе не найдены пункты, содержащие «%s»."
@@ -281,47 +281,47 @@ msgstr "В алфавитном указателе не найдены пунк�
 msgid "No available info files have '%s' in their indices"
 msgstr "Ни один из info-файлов не содержит «%s» в алфавитных указателях"
 
-#: info/info.c:320 info/session-cmd.c:1998
+#: info/info.c:320 info/session-cmd.c:1973
 #, c-format
 msgid "No menu item '%s' in node '%s'"
 msgstr "Пункт меню «%s» отсутствует в ноде «%s»"
 
-#: info/info.c:476 info/info.c:1255
+#: info/info.c:480 info/info.c:1258
 #, c-format
 msgid "Cannot find node '%s'"
 msgstr "Невозможно найти ноду «%s»"
 
-#: info/info.c:498
+#: info/info.c:502
 #, c-format
 msgid "No program name given"
 msgstr "Не задано имя программы"
 
-#: info/info.c:689
+#: info/info.c:692
 #, c-format
 msgid "invalid number: %s\n"
 msgstr "неверный номер: %s\n"
 
-#: info/info.c:905
+#: info/info.c:908
 #, c-format
 msgid "malformed variable assignment: %s"
 msgstr "неправильное назначение переменной: %s"
 
-#: info/info.c:912 info/infokey.c:566
+#: info/info.c:915 info/infokey.c:566
 #, c-format
 msgid "%s: no such variable"
 msgstr "%s: нет переменной с таким именем"
 
-#: info/info.c:918 info/infokey.c:568
+#: info/info.c:921 info/infokey.c:568
 #, c-format
 msgid "value %s is not valid for variable %s"
 msgstr "значение %s недопустимо для переменной %s"
 
-#: info/info.c:930
+#: info/info.c:933
 #, c-format
 msgid "Try --help for more information.\n"
 msgstr "Попробуйте --help для получения более подробного описания.\n"
 
-#: info/info.c:949 install-info/install-info.c:2301
+#: info/info.c:952 install-info/install-info.c:2339
 #, fuzzy, c-format
 #| msgid ""
 #| "Copyright (C) %s Free Software Foundation, Inc.\n"
@@ -342,12 +342,12 @@ msgstr ""
 "Это свободное ПО: вы можете продавать и распространять его.\n"
 "Нет НИКАКИХ ГАРАНТИЙ до степени, разрешённой законом.\n"
 
-#: info/info.c:1126
+#: info/info.c:1129
 #, c-format
 msgid "no index entries found for '%s'\n"
 msgstr "для «%s» не найдено элементов в именном указателе\n"
 
-#: info/info.c:1169
+#: info/info.c:1172
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [MENU-ITEM...]\n"
@@ -358,76 +358,76 @@ msgstr ""
 "\n"
 "Чтение документации в формате Info.\n"
 
-#: info/info.c:1176
+#: info/info.c:1179
 #, fuzzy
 #| msgid "Input file options:"
 msgid "Frequently-used options:"
 msgstr "Параметры входных файлов:"
 
-#: info/info.c:1177
+#: info/info.c:1180
 #, fuzzy
 #| msgid "    --top                   top for the main manual"
 msgid "  -a, --all                    use all matching manuals"
 msgstr "    --top                   верхушка главного руководства"
 
-#: info/info.c:1178
+#: info/info.c:1181
 msgid ""
 "  -k, --apropos=STRING         look up STRING in all indices of all manuals"
 msgstr ""
 
-#: info/info.c:1179
+#: info/info.c:1182
 msgid "  -d, --directory=DIR          add DIR to INFOPATH"
 msgstr ""
 
-#: info/info.c:1180
+#: info/info.c:1183
 msgid "  -f, --file=MANUAL            specify Info manual to visit"
 msgstr ""
 
-#: info/info.c:1181
+#: info/info.c:1184
 #, fuzzy
 #| msgid "    --help                  display this help and exit"
 msgid "  -h, --help                   display this help and exit"
 msgstr "    --help                  показать эту справку и выйти"
 
-#: info/info.c:1182
+#: info/info.c:1185
 msgid "      --index-search=STRING    go to node pointed by index entry STRING"
 msgstr ""
 
-#: info/info.c:1183
+#: info/info.c:1186
 msgid "  -n, --node=NODENAME          specify nodes in first visited Info file"
 msgstr ""
 
-#: info/info.c:1184
+#: info/info.c:1187
 msgid "  -o, --output=FILE            output selected nodes to FILE"
 msgstr ""
 
-#: info/info.c:1187
+#: info/info.c:1190
 msgid "  -b, --speech-friendly        be friendly to speech synthesizers"
 msgstr ""
 "  -b, --speech-friendly        выводить в формате, удобном для\n"
 "                               синтезаторов речи"
 
-#: info/info.c:1190
+#: info/info.c:1193
 #, fuzzy
 #| msgid "      --force                 preserve output even if errors."
 msgid "      --subnodes               recursively output menu items"
 msgstr "      --force                 сохранять вывод, даже если были ошибки"
 
-#: info/info.c:1191
+#: info/info.c:1194
 msgid "  -v, --variable VAR=VALUE     assign VALUE to Info variable VAR"
 msgstr ""
 
-#: info/info.c:1192
+#: info/info.c:1195
 #, fuzzy
 #| msgid "      --version               display version information and exit."
 msgid "      --version                display version information and exit"
 msgstr "      --version               показать информацию о версии и выйти"
 
-#: info/info.c:1193
+#: info/info.c:1196
 msgid "  -w, --where, --location      print physical location of Info file"
 msgstr ""
 
-#: info/info.c:1197
+#: info/info.c:1200
 #, fuzzy
 #| msgid ""
 #| "\n"
@@ -451,7 +451,7 @@ msgstr ""
 "результат. Все остальные аргументы рассматриваются как имена пунктов\n"
 "меню относительно первой посещённой ноды."
 
-#: info/info.c:1204
+#: info/info.c:1207
 #, fuzzy
 #| msgid ""
 #| "\n"
@@ -461,42 +461,42 @@ msgstr ""
 "\n"
 "Для выдачи справки по привязкам клавиш нажмите H в Info."
 
-#: info/info.c:1207
+#: info/info.c:1210
 #, fuzzy
 #| msgid "Examples:"
 msgid " Examples:"
 msgstr "Примеры:"
 
-#: info/info.c:1208
+#: info/info.c:1211
 msgid "  info                         show top-level dir menu"
 msgstr "  info                         показать меню каталога верхнего уровня"
 
-#: info/info.c:1209
+#: info/info.c:1212
 msgid "  info info-stnd               show the manual for this Info program"
 msgstr ""
 "  info info-stnd               показать справочник по самой программе Info"
 
-#: info/info.c:1210
+#: info/info.c:1213
 msgid "  info emacs                   start at emacs node from top-level dir"
 msgstr ""
 "  info emacs                   начать с ноды emacs в каталоге верхнего уровня"
 
-#: info/info.c:1211
+#: info/info.c:1214
 msgid ""
 "  info emacs buffers           select buffers menu entry in emacs manual"
 msgstr ""
 "  info emacs buffers           выбрать пункт меню buffers в справочнике emacs"
 
-#: info/info.c:1212
+#: info/info.c:1215
 msgid "  info emacs -n Files          start at Files node within emacs manual"
 msgstr "  info emacs -n Files          начать с ноды Files в справочнике emacs"
 
-#: info/info.c:1213
+#: info/info.c:1216
 msgid "  info '(emacs)Files'          alternative way to start at Files node"
 msgstr ""
 "  info '(emacs)Files'          альтернативный способ начать с ноды Files"
 
-#: info/info.c:1214
+#: info/info.c:1217
 msgid ""
 "  info --subnodes -o out.txt emacs\n"
 "                               dump entire emacs manual to out.txt"
@@ -504,34 +504,34 @@ msgstr ""
 "  info --subnodes -o out.txt emacs\n"
 "                               сохранить весь справочник emacs в out.txt"
 
-#: info/info.c:1216
+#: info/info.c:1219
 msgid "  info -f ./foo.info           show file ./foo.info, not searching dir"
 msgstr ""
 "  info -f ./foo.info           показать файл ./foo.info, без поиска в "
 "каталоге"
 
-#: info/info.c:1256
+#: info/info.c:1259
 #, c-format
 msgid "Cannot find node '(%s)%s'"
 msgstr "Невозможно найти ноду «(%s)%s»"
 
-#: info/info.c:1257
+#: info/info.c:1260
 msgid "Point doesn't appear within this window's node!"
 msgstr "Точка находится вне ноды этого окна!"
 
-#: info/info.c:1258
+#: info/info.c:1261
 msgid "No menu in this node"
 msgstr "В этой ноде нет меню"
 
-#: info/info.c:1259
+#: info/info.c:1262
 msgid "No cross references in this node"
 msgstr "В этой ноде нет перекрёстных ссылок"
 
-#: info/info.c:1260
+#: info/info.c:1263
 msgid "Only one window"
 msgstr "Только одно окно"
 
-#: info/info.c:1261
+#: info/info.c:1264
 msgid "Resulting window would be too small"
 msgstr "Получившееся окно было бы слишком маленьким"
 
@@ -739,7 +739,7 @@ msgstr "Показать информацию о КЛАВИШЕ"
 msgid "Describe key: %s"
 msgstr "Описать клавишу: %s"
 
-#: info/infodoc.c:485 info/infodoc.c:522
+#: info/infodoc.c:490 info/infodoc.c:522
 #, c-format
 msgid "%s is undefined"
 msgstr "%s не определено"
@@ -1132,39 +1132,39 @@ msgstr "Выбрать предыдущее окно"
 msgid "Split the current window"
 msgstr "Разделить текущее окно"
 
-#: info/session-cmd.c:1007
+#: info/session-cmd.c:985
 msgid "Delete the current window"
 msgstr "Удалить текущее окно"
 
-#: info/session-cmd.c:1010
+#: info/session-cmd.c:988
 msgid "Cannot delete the last window"
 msgstr "Невозможно удалить последнее окно"
 
-#: info/session-cmd.c:1012
+#: info/session-cmd.c:990
 msgid "Cannot delete a permanent window"
 msgstr "Невозможно удалить постоянное окно"
 
-#: info/session-cmd.c:1043
+#: info/session-cmd.c:1021
 msgid "Delete all other windows"
 msgstr "Удалить все остальные окна"
 
-#: info/session-cmd.c:1089
+#: info/session-cmd.c:1067
 msgid "Grow (or shrink) this window"
 msgstr "Увеличить (или уменьшить) текущее окно"
 
-#: info/session-cmd.c:1100
+#: info/session-cmd.c:1078
 msgid "Divide the available screen space among the visible windows"
 msgstr "Разделить доступное место на экране между видимыми окнами"
 
-#: info/session-cmd.c:1107
+#: info/session-cmd.c:1085
 msgid "Toggle the state of line wrapping in the current window"
 msgstr "Переключить режим разделения строк в текущем окне"
 
-#: info/session-cmd.c:1374
+#: info/session-cmd.c:1352
 msgid "Select this menu item"
 msgstr "Выбрать заданный пункт меню"
 
-#: info/session-cmd.c:1404
+#: info/session-cmd.c:1382
 #, c-format
 msgid "There isn't %d item in this menu"
 msgid_plural "There aren't %d items in this menu"
@@ -1172,391 +1172,391 @@ msgstr[0] "В этом меню нет %d пункта"
 msgstr[1] "В этом меню нет %d пунктов"
 msgstr[2] "В этом меню нет %d пунктов"
 
-#: info/session-cmd.c:1413
+#: info/session-cmd.c:1391
 msgid "Select the last item in this node's menu"
 msgstr "Выбрать последний пункт меню в текущей ноде"
 
-#: info/session-cmd.c:1517
+#: info/session-cmd.c:1495
 #, c-format
 msgid "Menu item (%s): "
 msgstr "Пункт меню (%s): "
 
-#: info/session-cmd.c:1519
+#: info/session-cmd.c:1497
 msgid "Menu item: "
 msgstr "Пункт меню: "
 
-#: info/session-cmd.c:1524
+#: info/session-cmd.c:1502
 #, c-format
 msgid "Follow xref (%s): "
 msgstr "Перейти по ссылке (%s): "
 
-#: info/session-cmd.c:1526
+#: info/session-cmd.c:1504
 msgid "Follow xref: "
 msgstr "Перейти по ссылке: "
 
-#: info/session-cmd.c:1603
+#: info/session-cmd.c:1581
 #, c-format
 msgid "The reference disappeared! (%s)"
 msgstr "Ссылка исчезла! (%s)"
 
-#: info/session-cmd.c:1615
+#: info/session-cmd.c:1593
 msgid "Read a menu item and select its node"
 msgstr "Считать имя пункта меню и перейти к соответствующей ноде"
 
-#: info/session-cmd.c:1640
+#: info/session-cmd.c:1618
 msgid "Read a footnote or cross reference and select its node"
 msgstr "Считать имя ссылки или сноски и перейти к соответствующей ноде"
 
-#: info/session-cmd.c:1663
+#: info/session-cmd.c:1641
 msgid "Move to the start of this node's menu"
 msgstr "Сместиться к началу меню текущей ноды"
 
-#: info/session-cmd.c:1701
+#: info/session-cmd.c:1680
 msgid "Visit as many menu items at once as possible"
 msgstr "Просмотреть одновременно как можно больше нод"
 
-#: info/session-cmd.c:1804
+#: info/session-cmd.c:1779
 msgid "Move to the previous cross reference"
 msgstr "Перейти к предыдущей перекрёстной ссылке"
 
-#: info/session-cmd.c:1848
+#: info/session-cmd.c:1823
 #, fuzzy, c-format
 #| msgid "No cross references in this node"
 msgid "No earlier cross-reference in node"
 msgstr "В этой ноде нет перекрёстных ссылок"
 
-#: info/session-cmd.c:1873
+#: info/session-cmd.c:1848
 msgid "Move to the next cross reference"
 msgstr "Перейти к следующей перекрёстной ссылке"
 
-#: info/session-cmd.c:1914
+#: info/session-cmd.c:1889
 #, fuzzy, c-format
 #| msgid "No cross references in this node"
 msgid "No later cross-reference in node"
 msgstr "В этой ноде нет перекрёстных ссылок"
 
-#: info/session-cmd.c:1940
+#: info/session-cmd.c:1915
 msgid "Select reference or menu item appearing on this line"
 msgstr "Выбрать ссылку или пункт меню, находящийся на данной строке"
 
-#: info/session-cmd.c:1976
+#: info/session-cmd.c:1951
 #, c-format
 msgid "No menu in node '%s'"
 msgstr "В ноде «%s» нет меню"
 
-#: info/session-cmd.c:2023
+#: info/session-cmd.c:1998
 #, c-format
 msgid "Unable to find node referenced by '%s' in '%s'"
 msgstr "Невозможно найти ноду по ссылке «%s» в «%s»"
 
-#: info/session-cmd.c:2079
+#: info/session-cmd.c:2054
 msgid "Read a list of menus starting from dir and follow them"
 msgstr "Считать список меню, начинающийся с dir и проследовать по ним"
 
-#: info/session-cmd.c:2081
+#: info/session-cmd.c:2056
 msgid "Follow menus: "
 msgstr "Проследовать по меню: "
 
-#: info/session-cmd.c:2147
+#: info/session-cmd.c:2122
 #, c-format
 msgid "No '%s' pointer for this node"
 msgstr "Для этой ноды нет указателя «%s»"
 
-#: info/session-cmd.c:2188
+#: info/session-cmd.c:2163
 msgid "Select the Next node"
 msgstr "Перейти на «Следующую» ноду"
 
-#: info/session-cmd.c:2195
+#: info/session-cmd.c:2170
 msgid "Select the Prev node"
 msgstr "Перейти на «Предыдущую» ноду"
 
-#: info/session-cmd.c:2202
+#: info/session-cmd.c:2177
 msgid "Select the Up node"
 msgstr "Перейти на «Верхнюю» ноду"
 
-#: info/session-cmd.c:2208
+#: info/session-cmd.c:2183
 msgid "Select the last node in this file"
 msgstr "Перейти на последнюю ноду в файле"
 
-#: info/session-cmd.c:2235 info/session-cmd.c:2268
+#: info/session-cmd.c:2209 info/session-cmd.c:2241
 msgid "This window has no additional nodes"
 msgstr "Это окно не имеет дополнительных нод"
 
-#: info/session-cmd.c:2241
+#: info/session-cmd.c:2215
 msgid "Select the first node in this file"
 msgstr "Перейти на первую ноду в файле"
 
-#: info/session-cmd.c:2386
+#: info/session-cmd.c:2359
 msgid "No more nodes within this document"
 msgstr "В этом документе больше нет нод"
 
-#: info/session-cmd.c:2427 info/session-cmd.c:2474
+#: info/session-cmd.c:2400 info/session-cmd.c:2447
 msgid "No 'Prev' or 'Up' for this node within this document"
 msgstr "В этом документе нет ссылки «Предыдущая» или «Вверх» для этой ноды"
 
-#: info/session-cmd.c:2487
+#: info/session-cmd.c:2460
 msgid "Move forwards or down through node structure"
 msgstr "Продвигаться вперёд или вниз по структуре нод"
 
-#: info/session-cmd.c:2504
+#: info/session-cmd.c:2477
 msgid "Move backwards or up through node structure"
 msgstr "Продвигаться назад или вверх по структуре нод"
 
-#: info/session-cmd.c:2527
+#: info/session-cmd.c:2500
 msgid "Read a node name and select it"
 msgstr "Считать имя ноды и перейти к ней"
 
-#: info/session-cmd.c:2581 info/session-cmd.c:2585
+#: info/session-cmd.c:2556 info/session-cmd.c:2560
 msgid "Goto node: "
 msgstr "Перейти к ноде: "
 
-#: info/session-cmd.c:2755
+#: info/session-cmd.c:2730
 msgid "Find the node describing program invocation"
 msgstr "Найти ноду, описывающую, как вызывать программу"
 
-#: info/session-cmd.c:2757
+#: info/session-cmd.c:2732
 #, c-format
 msgid "Find Invocation node of [%s]: "
 msgstr "Найти ноду Invocation для [%s]: "
 
-#: info/session-cmd.c:2798
+#: info/session-cmd.c:2773
 msgid "Read a manpage reference and select it"
 msgstr "Считать ссылку на справочную страницу (manpage) и перейти к ней"
 
-#: info/session-cmd.c:2802
+#: info/session-cmd.c:2777
 msgid "Get Manpage: "
 msgstr "Просмотреть справочную страницу (manpage): "
 
-#: info/session-cmd.c:2823
+#: info/session-cmd.c:2798
 msgid "Select the node 'Top' in this file"
 msgstr "Перейти на «Первую» ноду в этом файле"
 
-#: info/session-cmd.c:2829
+#: info/session-cmd.c:2804
 msgid "Select the node '(dir)'"
 msgstr "Перейти на ноду «(dir)»"
 
-#: info/session-cmd.c:2835
+#: info/session-cmd.c:2810
 msgid "Show full file name of node being displayed"
 msgstr "Показать полное имя файла отображаемой ноды"
 
-#: info/session-cmd.c:2852
+#: info/session-cmd.c:2827
 msgid "Select the most recently selected node"
 msgstr "Перейти к последней выбранной ноде"
 
-#: info/session-cmd.c:2857
+#: info/session-cmd.c:2832
 #, c-format
 msgid "No earlier node in history"
 msgstr "В истории нет более ранней ноды"
 
-#: info/session-cmd.c:2861
+#: info/session-cmd.c:2836
 msgid "Read the name of a file and select it"
 msgstr "Считать имя файла и перейти к нему"
 
-#: info/session-cmd.c:2865
+#: info/session-cmd.c:2840
 msgid "Find file: "
 msgstr "Найти файл: "
 
-#: info/session-cmd.c:2882
+#: info/session-cmd.c:2857
 #, c-format
 msgid "Cannot find '%s'"
 msgstr "Невозможно найти «%s»"
 
-#: info/session-cmd.c:2902
+#: info/session-cmd.c:2877
 msgid "Pipe the contents of this node through INFO_PRINT_COMMAND"
 msgstr "Перенаправить содержимое этой ноды на вход команды INFO_PRINT_COMMAND"
 
-#: info/session-cmd.c:2930
+#: info/session-cmd.c:2905
 #, c-format
 msgid "Cannot open pipe to '%s'"
 msgstr "Невозможно открыть канал к «%s»"
 
-#: info/session-cmd.c:2935
+#: info/session-cmd.c:2910
 #, c-format
 msgid "printing node %s..."
 msgstr "печатается нода %s"
 
-#: info/session-cmd.c:2943
+#: info/session-cmd.c:2918
 #, c-format
 msgid "finished printing node %s"
 msgstr "печать ноды %s завершена"
 
-#: info/session-cmd.c:2970
+#: info/session-cmd.c:2945
 msgid "Toggle the usage of regular expressions in searches"
 msgstr "Переключить использование регулярных выражений в поиске"
 
-#: info/session-cmd.c:2974
+#: info/session-cmd.c:2949
 #, c-format
 msgid "Using regular expressions for searches"
 msgstr "Использование регулярных выражений при поиске"
 
-#: info/session-cmd.c:2975
+#: info/session-cmd.c:2950
 #, c-format
 msgid "Using literal strings for searches"
 msgstr "Использование обычных строк при поиске"
 
-#: info/session-cmd.c:3179
+#: info/session-cmd.c:3155
 msgid "Search continued from the end of the document"
 msgstr "Поиск продолжится с конца документа"
 
-#: info/session-cmd.c:3184
+#: info/session-cmd.c:3160
 msgid "Search continued from the beginning of the document"
 msgstr "Поиск продолжится с начала документа"
 
-#: info/session-cmd.c:3201
+#: info/session-cmd.c:3177
 #, c-format
 msgid "Searching subfile %s ..."
 msgstr "Поиск подфайла %s…"
 
-#: info/session-cmd.c:3241 info/session-cmd.c:3510 info/session-cmd.c:3623
+#: info/session-cmd.c:3217 info/session-cmd.c:3527 info/session-cmd.c:3671
 #, c-format
 msgid "Search failed"
 msgstr "Не найдено"
 
-#: info/session-cmd.c:3261
+#: info/session-cmd.c:3237
 #, c-format
 msgid "%s%s%s [%s]: "
 msgstr "%s%s%s [%s]: "
 
-#: info/session-cmd.c:3262 info/session-cmd.c:3268
+#: info/session-cmd.c:3238 info/session-cmd.c:3244
 msgid "Regexp search"
 msgstr "Поиск по регулярным выражениям"
 
-#: info/session-cmd.c:3262 info/session-cmd.c:3268
+#: info/session-cmd.c:3238 info/session-cmd.c:3244
 msgid "Search"
 msgstr "Поиск"
 
-#: info/session-cmd.c:3263 info/session-cmd.c:3269
+#: info/session-cmd.c:3239 info/session-cmd.c:3245
 msgid " case-sensitively"
 msgstr " c учётом регистра"
 
-#: info/session-cmd.c:3264 info/session-cmd.c:3270
+#: info/session-cmd.c:3240 info/session-cmd.c:3246
 msgid " backward"
 msgstr " обратный поиск"
 
-#: info/session-cmd.c:3267
+#: info/session-cmd.c:3243
 #, c-format
 msgid "%s%s%s: "
 msgstr "%s%s%s: "
 
-#: info/session-cmd.c:3287
+#: info/session-cmd.c:3263
 msgid "Search string too short"
 msgstr "Слишком короткая строка поиска"
 
-#: info/session-cmd.c:3481
+#: info/session-cmd.c:3490
 #, c-format
 msgid "Going back to last match from %s"
 msgstr "Переходим обратно к последнему совпадению из %s"
 
-#: info/session-cmd.c:3510 info/session-cmd.c:3623
+#: info/session-cmd.c:3523 info/session-cmd.c:3667
 #, c-format
 msgid "No more matches"
 msgstr "Больше нет совпадений"
 
-#: info/session-cmd.c:3650
+#: info/session-cmd.c:3764
 msgid "Search this node and subnodes for a string"
 msgstr "Искать строку в этой ноде и поднодах"
 
 #. TRANSLATORS: %s is the title of a node.
-#: info/session-cmd.c:3657
+#: info/session-cmd.c:3771
 #, c-format
 msgid "Search under %s: "
 msgstr "Поиск в %s: "
 
-#: info/session-cmd.c:3672
+#: info/session-cmd.c:3787
 msgid "Go to next match in Info sub-tree"
 msgstr "Перейти к следующему совпадению в поддереве Info"
 
-#: info/session-cmd.c:3676 info/session-cmd.c:3688
+#: info/session-cmd.c:3791 info/session-cmd.c:3803
 #, c-format
 msgid "No active search"
 msgstr "Нет активного поиска"
 
-#: info/session-cmd.c:3684
+#: info/session-cmd.c:3799
 msgid "Go to previous match in Info sub-tree"
 msgstr "Перейти к предыдущему совпадению в поддереве Info"
 
-#: info/session-cmd.c:3697
+#: info/session-cmd.c:3812
 msgid "Read a string and search for it case-sensitively"
 msgstr "Считать строку и запустить регистрозависимый поиск"
 
-#: info/session-cmd.c:3702
+#: info/session-cmd.c:3817
 msgid "Read a string and search for it"
 msgstr "Считать строку и запустить поиск"
 
-#: info/session-cmd.c:3708
+#: info/session-cmd.c:3823
 msgid "Read a string and search backward for it"
 msgstr "Считать строку и запустить поиск в обратном направлении"
 
-#: info/session-cmd.c:3716
+#: info/session-cmd.c:3831
 msgid "Repeat last search in the same direction"
 msgstr "Повторить последний поиск в том же направлении"
 
-#: info/session-cmd.c:3730 info/session-cmd.c:3781
+#: info/session-cmd.c:3845 info/session-cmd.c:3896
 msgid "No previous search string"
 msgstr "Нет строки предыдущего поиска"
 
-#: info/session-cmd.c:3767
+#: info/session-cmd.c:3882
 msgid "Repeat last search in the reverse direction"
 msgstr "Повторить последний поиск в обратном направлении"
 
-#: info/session-cmd.c:3820
+#: info/session-cmd.c:3935
 msgid "Clear displayed search matches"
 msgstr "Очистить показанные совпадения поиска"
 
-#: info/session-cmd.c:3836 info/session-cmd.c:3842
+#: info/session-cmd.c:3951 info/session-cmd.c:3957
 msgid "Search interactively for a string as you type it"
 msgstr "Запустить интерактивный поиск по мере ввода строки"
 
-#: info/session-cmd.c:3962
+#: info/session-cmd.c:4077
 msgid "Regexp I-search backward: "
 msgstr "Наращиваемый обратный поиск по регулярному выражению: "
 
-#: info/session-cmd.c:3963
+#: info/session-cmd.c:4078
 msgid "I-search backward: "
 msgstr "Наращиваемый обратный поиск: "
 
-#: info/session-cmd.c:3965
+#: info/session-cmd.c:4080
 msgid "Regexp I-search: "
 msgstr "Наращиваемый поиск по регулярному выражению: "
 
-#: info/session-cmd.c:3966
+#: info/session-cmd.c:4081
 msgid "I-search: "
 msgstr "Наращиваемый поиск: "
 
-#: info/session-cmd.c:3991 info/session-cmd.c:3994
+#: info/session-cmd.c:4106 info/session-cmd.c:4109
 msgid "Failing "
 msgstr "Не найдено "
 
-#: info/session-cmd.c:4361
+#: info/session-cmd.c:4476
 msgid "Cancel current operation"
 msgstr "Отменить выполнение текущей команды"
 
-#: info/session-cmd.c:4367
+#: info/session-cmd.c:4482
 msgid "Display version of Info being run"
 msgstr "Показать версию запущенной Info"
 
-#: info/session-cmd.c:4369
+#: info/session-cmd.c:4484
 #, c-format
 msgid "GNU Info version %s"
 msgstr "GNU Info, версия %s"
 
-#: info/session-cmd.c:4374
+#: info/session-cmd.c:4489
 msgid "Redraw the display"
 msgstr "Перерисовать экран"
 
-#: info/session-cmd.c:4411
+#: info/session-cmd.c:4526
 msgid "Quit using Info"
 msgstr "Выйти из Info"
 
-#: info/session-cmd.c:4427
+#: info/session-cmd.c:4542
 msgid "Run command bound to this key's lowercase variant"
 msgstr "Запустить команду, привязанную к этой клавише в нижнем регистре"
 
-#: info/session-cmd.c:4432
+#: info/session-cmd.c:4547
 msgid "Add this digit to the current numeric argument"
 msgstr "Добавить цифру к текущему числовому аргументу"
 
-#: info/session-cmd.c:4439
+#: info/session-cmd.c:4554
 msgid "Start (or multiply by 4) the current numeric argument"
 msgstr "Начать (или умножить на 4) текущий числовой аргумент"
 
@@ -1718,15 +1718,21 @@ msgid "\tTry `%s --help' for a complete list of options.\n"
 msgstr "\tЗапустите «%s --help» для получения полного списка параметров.\n"
 
 #: install-info/install-info.c:514
+#, fuzzy, c-format
+#| msgid "%s: warning: %s without content\n"
+msgid "%s: warning: --%s is deprecated\n"
+msgstr "%s: предупреждение: %s без содержимого\n"
+
+#: install-info/install-info.c:521
 #, c-format
 msgid "Usage: %s [OPTION]... [INFO-FILE [DIR-FILE]]\n"
 msgstr "Использование: %s [ПАРАМЕТР]… [INFO-ФАЙЛ [DIR-ФАЙЛ]]\n"
 
-#: install-info/install-info.c:516
+#: install-info/install-info.c:523
 msgid "Add or remove entries in INFO-FILE from the Info directory DIR-FILE."
 msgstr "Добавляет или удаляет элементы в INFO-ФАЙЛЕ из Info-каталога DIR-ФАЙЛ."
 
-#: install-info/install-info.c:517
+#: install-info/install-info.c:524
 msgid ""
 "INFO-FILE and DIR-FILE are required unless the --info-file\n"
 "or --dir-file (or --info-dir) options are given, respectively."
@@ -1734,21 +1740,21 @@ msgstr ""
 "INFO-ФАЙЛ и DIR-ФАЙЛ обязательны, если не указаны параметры --info-file\n"
 "или --dir-file (или --info-dir), соответственно."
 
-#: install-info/install-info.c:521
-msgid ""
-"Options:\n"
-" --add-once          add only to first matching section, not all.\n"
-" --align=COL         start description of new entries at column COL.\n"
-" --calign=COL        format second and subsequent description lines to\n"
-"                       start at column COL."
-msgstr ""
-"Параметры:\n"
-" --add-once          добавить только первых совпавший раздел, а не все\n"
-" --align=КОЛ         начать описание новых элементов со столбца КОЛ\n"
-" --calign=КОЛ        форматирование второй и последующих строк описания\n"
-"                     начинается со столбца КОЛ"
-
 #: install-info/install-info.c:528
+#, fuzzy
+#| msgid ""
+#| "\n"
+#| "Options:\n"
+msgid "Options:"
+msgstr ""
+"\n"
+"Параметры:\n"
+
+#: install-info/install-info.c:529
+msgid " --add-once          add only to first matching section, not all."
+msgstr ""
+
+#: install-info/install-info.c:531
 msgid ""
 " --debug             report what is being done.\n"
 " --delete            delete existing entries for INFO-FILE from DIR-FILE;\n"
@@ -1775,7 +1781,7 @@ msgstr ""
 "                     эквивалентно использованию аргумента DIR-ФАЙЛ\n"
 " --dry-run           тоже, что и --test"
 
-#: install-info/install-info.c:541
+#: install-info/install-info.c:544
 msgid ""
 " --entry=TEXT        insert TEXT as an Info directory entry,\n"
 "                      overriding any corresponding entry from DIR-FILE.\n"
@@ -1796,7 +1802,7 @@ msgstr ""
 "                     Если вы не зададите элементы, то будет вставлен текст\n"
 "                     из самого файла Info."
 
-#: install-info/install-info.c:550
+#: install-info/install-info.c:553
 msgid ""
 " --help              display this help and exit.\n"
 " --info-dir=DIR      same as --dir-file=DIR/dir.\n"
@@ -1812,7 +1818,7 @@ msgstr ""
 " --item=ТЕКСТ        тоже, что и --entry=ТЕКСТ\n"
 " --keep-old          не замещать элементы или удалять пустые разделы"
 
-#: install-info/install-info.c:558
+#: install-info/install-info.c:561
 msgid ""
 " --maxwidth, --max-width=COL  wrap description at column COL.\n"
 " --menuentry=TEXT    same as --name=TEXT.\n"
@@ -1828,7 +1834,7 @@ msgstr ""
 " --no-indent         не форматировать новые элементы в файле DIR\n"
 " --quiet             не показывать предупреждения"
 
-#: install-info/install-info.c:566
+#: install-info/install-info.c:569
 msgid ""
 " --regex=R           put this file's entries in all sections that match the\n"
 "                      regular expression R (ignoring case).\n"
@@ -1862,7 +1868,7 @@ msgstr ""
 "                     используется значение по умолчанию из «Miscellaneous».\n"
 " --section Р РАЗ     аналогично --regex=Р --section=РАЗ --add-once"
 
-#: install-info/install-info.c:582
+#: install-info/install-info.c:585
 msgid ""
 " --silent            suppress warnings.\n"
 " --test              suppress updating of DIR-FILE.\n"
@@ -1872,8 +1878,8 @@ msgstr ""
 " --test              не обновлять DIR-ФАЙЛ\n"
 " --version           показать информацию о версии и выйти"
 
-#: install-info/install-info.c:589 Pod-Simple-Texinfo/pod2texi.pl:193
-#: tta/perl/texi2any.pl:1163 tta/C/texi2any.c:2373
+#: install-info/install-info.c:592 Pod-Simple-Texinfo/pod2texi.pl:193
+#: tta/perl/texi2any.pl:1171 tta/C/texi2any.c:2412
 msgid ""
 "Email bug reports to bug-texinfo@gnu.org,\n"
 "general questions and discussion to help-texinfo@gnu.org.\n"
@@ -1883,7 +1889,7 @@ msgstr ""
 "общее обсуждение и вопросы направляйте по адресу help-texinfo@gnu.org.\n"
 "Домашняя страница Texinfo: https://www.gnu.org/software/texinfo/"
 
-#: install-info/install-info.c:615
+#: install-info/install-info.c:618
 #, c-format
 msgid ""
 "This is the file .../info/dir, which contains the\n"
@@ -1918,71 +1924,71 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: install-info/install-info.c:639
+#: install-info/install-info.c:642
 #, c-format
 msgid "%s: could not read (%s) and could not create (%s)"
 msgstr "%s: невозможно прочитать (%s) и создать (%s)"
 
-#: install-info/install-info.c:1184 install-info/install-info.c:1226
+#: install-info/install-info.c:1187 install-info/install-info.c:1229
 #, c-format
 msgid "START-INFO-DIR-ENTRY without matching END-INFO-DIR-ENTRY"
 msgstr "START-INFO-DIR-ENTRY без соответствующего END-INFO-DIR-ENTRY"
 
-#: install-info/install-info.c:1221
+#: install-info/install-info.c:1224
 #, c-format
 msgid "END-INFO-DIR-ENTRY without matching START-INFO-DIR-ENTRY"
 msgstr "END-INFO-DIR-ENTRY без соответствующего START-INFO-DIR-ENTRY"
 
-#: install-info/install-info.c:2126 install-info/install-info.c:2136
+#: install-info/install-info.c:2164 install-info/install-info.c:2174
 #, c-format
 msgid "%s: already have dir file: %s\n"
 msgstr "%s: уже существует файл dir: %s\n"
 
-#: install-info/install-info.c:2232
+#: install-info/install-info.c:2270
 #, c-format
 msgid "%s: Specify the Info file only once.\n"
 msgstr "%s: Можно задать только один Info-файл.\n"
 
-#: install-info/install-info.c:2265
+#: install-info/install-info.c:2303
 #, c-format
 msgid "Extra regular expression specified, ignoring `%s'"
 msgstr "Указано дополнительное регулярное выражение, игнорируется «%s»"
 
-#: install-info/install-info.c:2277
+#: install-info/install-info.c:2315
 #, c-format
 msgid "Error in regular expression `%s': %s"
 msgstr "Ошибка в регулярном выражении «%s»: %s"
 
-#: install-info/install-info.c:2339
+#: install-info/install-info.c:2377
 #, c-format
 msgid "excess command line argument `%s'"
 msgstr "лишний аргумент командной строки «%s»"
 
-#: install-info/install-info.c:2343
+#: install-info/install-info.c:2381
 #, c-format
 msgid "No input file specified; try --help for more information."
 msgstr ""
 "Не задан входной файл; попробуйте --help для получения более подробного "
 "описания."
 
-#: install-info/install-info.c:2345
+#: install-info/install-info.c:2383
 #, c-format
 msgid "No dir file specified; try --help for more information."
 msgstr ""
 "Не задан файл каталога; попробуйте --help для получения более подробного "
 "описания."
 
-#: install-info/install-info.c:2366
+#: install-info/install-info.c:2404
 #, c-format
 msgid "Could not read %s."
 msgstr "Невозможно прочитать %s."
 
-#: install-info/install-info.c:2513
+#: install-info/install-info.c:2551
 #, c-format
 msgid "no info dir entry in `%s'"
 msgstr "в «%s» нет элемента info dir"
 
-#: install-info/install-info.c:2761
+#: install-info/install-info.c:2799
 #, c-format
 msgid "no entries found for `%s'; nothing deleted"
 msgstr "не найдены элементы для «%s»; ничего не удалено"
@@ -2133,8 +2139,8 @@ msgstr "    --unnumbered-sections   не нумеровать разделы"
 msgid "    --version               display version information and exit"
 msgstr "    --version               показать номер версии и завершить работу"
 
-#: Pod-Simple-Texinfo/pod2texi.pl:245 tta/perl/texi2any.pl:1177
-#: tta/C/texi2any.c:1948
+#: Pod-Simple-Texinfo/pod2texi.pl:245 tta/perl/texi2any.pl:1185
+#: tta/C/texi2any.c:1987
 #, fuzzy, c-format, perl-format
 #| msgid ""
 #| "Copyright (C) %s Free Software Foundation, Inc.\n"
@@ -2172,8 +2178,8 @@ msgstr "%s: невозможно создать каталог %s: %s"
 msgid "%s: missing file argument"
 msgstr "%s: пропущен аргумент, задающий файл\n"
 
-#: Pod-Simple-Texinfo/pod2texi.pl:301 tta/perl/texi2any.pl:1639
-#: tta/C/texi2any.c:2661
+#: Pod-Simple-Texinfo/pod2texi.pl:301 tta/perl/texi2any.pl:1658
+#: tta/C/texi2any.c:2697
 #, fuzzy, c-format, perl-format
 #| msgid "Try `%s --help' for more information.\n"
 msgid "Try `%s --help' for more information."
@@ -2191,7 +2197,7 @@ msgid "%s: same manual name `%s' for different files: %s and %s"
 msgstr "%s: одинаковое имя справочника «%s» в разных файлах: %s и %s"
 
 #: Pod-Simple-Texinfo/pod2texi.pl:491 Pod-Simple-Texinfo/pod2texi.pl:605
-#: tta/perl/texi2any.pl:2214 tta/perl/texi2any.pl:2333
+#: tta/perl/texi2any.pl:2232 tta/perl/texi2any.pl:2351
 #, fuzzy, perl-format
 #| msgid "%s: could not open %s for writing: %s\n"
 msgid "%s: could not open %s for writing: %s"
@@ -2204,7 +2210,7 @@ msgid "%s: could not open %s: %s"
 msgstr "%s: невозможно открыть %s: %s\n"
 
 #: Pod-Simple-Texinfo/pod2texi.pl:556 Pod-Simple-Texinfo/pod2texi.pl:654
-#: tta/perl/texi2any.pl:2167 tta/perl/texi2any.pl:2387 tta/C/texi2any.c:1144
+#: tta/perl/texi2any.pl:2185 tta/perl/texi2any.pl:2405 tta/C/texi2any.c:1169
 #, fuzzy, c-format, perl-format
 #| msgid "%s: error on closing %s: %s\n"
 msgid "%s: error on closing %s: %s"
@@ -2228,388 +2234,397 @@ msgstr "%s: ошибка переименования %s: %s\n"
 msgid "%s: error on closing stdout: %s"
 msgstr "%s: ошибка при закрытии stdout: %s\n"
 
-#: tta/perl/Texinfo/Common.pm:472 tta/C/parsetexi/end_line.c:1531
+#: tta/perl/Texinfo/Common.pm:515 tta/C/parsetexi/end_line.c:1475
 #, fuzzy, c-format, perl-format
 #| msgid "%s is not a valid language code"
 msgid "%s is not a valid language argument"
 msgstr "%s не является допустимым кодом языка"
 
-#: tta/perl/Texinfo/Common.pm:476 tta/C/parsetexi/end_line.c:1538
+#: tta/perl/Texinfo/Common.pm:519 tta/C/parsetexi/end_line.c:1482
 #, c-format, perl-format
 msgid "%s is not a valid language code"
 msgstr "%s не является допустимым кодом языка"
 
-#: tta/perl/Texinfo/Common.pm:482 tta/C/parsetexi/end_line.c:1544
+#: tta/perl/Texinfo/Common.pm:525 tta/C/parsetexi/end_line.c:1488
 #, c-format, perl-format
 msgid "%s is not a valid region code"
 msgstr "%s не является допустимым кодом области"
 
-#: tta/perl/Texinfo/Common.pm:559
+#: tta/perl/Texinfo/Common.pm:605
 #, fuzzy, perl-format
 #| msgid "superfluous argument to @%s"
 msgid "superfluous content in number %d argument to @%s"
 msgstr "лишний аргумент для @%s"
 
-#: tta/perl/Texinfo/Common.pm:568 tta/C/parsetexi/end_line.c:1747
+#: tta/perl/Texinfo/Common.pm:614 tta/C/parsetexi/end_line.c:1689
 #, fuzzy, c-format, perl-format
 #| msgid "unknown action `%s'"
 msgid "unknown language variant: `%s'"
 msgstr "неизвестное действие «%s»"
 
-#: tta/perl/Texinfo/Common.pm:573
+#: tta/perl/Texinfo/Common.pm:619
 #, fuzzy, perl-format
 #| msgid "bad argument to @%s"
 msgid "bad number %d argument to @%s"
 msgstr "некорректный аргумент для @%s"
 
-#: tta/perl/Texinfo/Config.pm:202 tta/perl/texi2any.pl:617
+#: tta/perl/Texinfo/Config.pm:215 tta/perl/texi2any.pl:619
 #, perl-format
 msgctxt "program name: warning: warning_message"
 msgid "%s: warning: %s"
 msgstr "%s: предупреждение: %s"
 
-#: tta/perl/Texinfo/Config.pm:210
+#: tta/perl/Texinfo/Config.pm:223
 #, perl-format
 msgctxt "program name: error_message"
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: tta/perl/Texinfo/Config.pm:232
+#: tta/perl/Texinfo/Config.pm:247
 #, perl-format
 msgid "error parsing %s: %s"
 msgstr "ошибка разбора %s: %s"
 
-#: tta/perl/Texinfo/Config.pm:236 tta/C/convert/converter.c:1362
+#: tta/perl/Texinfo/Config.pm:251 tta/C/convert/converter.c:1357
 #, c-format, perl-format
 msgid "error reading %s: %s"
 msgstr "ошибка чтения %s: %s"
 
-#: tta/perl/Texinfo/Config.pm:257
+#: tta/perl/Texinfo/Config.pm:272
 #, perl-format
 msgctxt "init file: error_message"
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: tta/perl/Texinfo/Config.pm:263
+#: tta/perl/Texinfo/Config.pm:278
 #, perl-format
 msgctxt "init file: warning: warning_message"
 msgid "%s: warning: %s"
 msgstr "%s: предупреждение: %s"
 
-#: tta/perl/Texinfo/Config.pm:301
+#: tta/perl/Texinfo/Config.pm:309
 #, perl-format
-msgid "obsolete option: %s"
-msgstr "устаревший параметр: %s"
+msgid "value expected for %s (setting to 0)"
+msgstr ""
 
-#: tta/perl/Texinfo/Config.pm:325
+#: tta/perl/Texinfo/Config.pm:315
+#, perl-format
+msgid "\"%s\" invalid for %s (number expected)"
+msgstr ""
+
+#: tta/perl/Texinfo/Config.pm:323
+#, perl-format
+msgid "\"%s\" invalid for %s (0 or 1 expected)"
+msgstr ""
+
+#: tta/perl/Texinfo/Config.pm:348
 #, perl-format
 msgid "%s: unknown variable %s"
 msgstr "%s: неизвестная переменная %s"
 
-#: tta/perl/Texinfo/Config.pm:348
+#: tta/perl/Texinfo/Config.pm:370
+#, perl-format
+msgid "%s: %s should not be set from an initialization file"
+msgstr ""
+
+#: tta/perl/Texinfo/Config.pm:397
 #, fuzzy, perl-format
 #| msgid "unknown variable from command line: %s\n"
 msgid "unknown variable from command line: %s"
 msgstr "неизвестная переменная командной строки: %s\n"
 
-#: tta/perl/Texinfo/Config.pm:671 tta/perl/Texinfo/Config.pm:712
-#: tta/perl/Texinfo/Config.pm:730 tta/perl/Texinfo/Config.pm:756
-#: tta/perl/Texinfo/Config.pm:781
+#: tta/perl/Texinfo/Config.pm:747 tta/perl/Texinfo/Config.pm:788
+#: tta/perl/Texinfo/Config.pm:806 tta/perl/Texinfo/Config.pm:832
+#: tta/perl/Texinfo/Config.pm:857
 #, fuzzy, perl-format
 #| msgid "%s: unknown formatting context %s\n"
 msgid "%s: unknown formatting context %s"
 msgstr "%s: неизвестный форматирующий контекст %s\n"
 
-#: tta/perl/Texinfo/Config.pm:901
+#: tta/perl/Texinfo/Config.pm:977
 #, fuzzy, perl-format
 #| msgid "%s: unknown special element information type %s\n"
 msgid "%s: unknown special element information type %s"
 msgstr "%s: неизвестный информационный тип специального элемента %s\n"
 
-#: tta/perl/Texinfo/Document.pm:304 tta/C/main/targets.c:133
-#: tta/C/parsetexi/labels.c:122
-#, c-format, perl-format
-msgid "@%s `%s' previously defined"
-msgstr "@%s «%s» было определено раньше"
-
-#: tta/perl/Texinfo/Document.pm:310 tta/C/main/targets.c:139
-#: tta/C/parsetexi/labels.c:128
-#, c-format, perl-format
-msgid "here is the previous definition as @%s"
-msgstr "место предыдущего определения @%s"
-
 #: tta/perl/Texinfo/Convert/ConverterNonXS.pm:294
 #: tta/perl/Texinfo/Convert/ConverterNonXS.pm:310
 #: tta/perl/Texinfo/Convert/ConverterNonXS.pm:331
-#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:190
-#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:225
-#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:260
+#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:192
+#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:227
+#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:262
 #, c-format, perl-format
 msgid "unknown customization variable: %s"
 msgstr "неизвестная переменная настройки: %s"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:250
+#: tta/perl/Texinfo/Convert/Converter.pm:255
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4813
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5071
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5320
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5072
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5368
 #: tta/perl/Texinfo/Convert/InfoNonXS.pm:101
-#: tta/perl/Texinfo/Convert/LaTeX.pm:1202
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:759
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:815
-#: tta/perl/Texinfo/Convert/Text.pm:1122 tta/perl/Texinfo/Example/IXIN.pm:359
-#: tta/perl/texi2any.pl:1865 tta/perl/texi2any.pl:1944
-#: tta/perl/texi2any.pl:2073 tta/C/convert/converter.c:896
-#: tta/C/convert/convert_html.c:2156 tta/C/convert/convert_html.c:2591
-#: tta/C/convert/convert_to_info.c:130
-#: tta/C/convert/convert_to_plaintext.c:7603
-#: tta/C/convert/convert_to_plaintext.c:7698
-#: tta/C/convert/rawtext_converter_api.c:239
+#: tta/perl/Texinfo/Convert/LaTeX.pm:1197
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:750
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:814
+#: tta/perl/Texinfo/Convert/Text.pm:1145 tta/perl/Texinfo/Example/IXIN.pm:359
+#: tta/perl/texi2any.pl:1887 tta/perl/texi2any.pl:1966
+#: tta/perl/texi2any.pl:2091 tta/C/convert/converter.c:891
+#: tta/C/convert/convert_html.c:2114 tta/C/convert/convert_html.c:2549
+#: tta/C/convert/convert_to_info.c:129
+#: tta/C/convert/convert_to_plaintext.c:7485
+#: tta/C/convert/convert_to_plaintext.c:7577
+#: tta/C/convert/rawtext_converter_api.c:238
 #, c-format, perl-format
 msgid "could not open %s for writing: %s"
 msgstr "невозможно открыть %s на запись: %s"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:276
+#: tta/perl/Texinfo/Convert/Converter.pm:281
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4836
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5315
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:399
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:431
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:486
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:577
-#: tta/perl/Texinfo/Convert/LaTeX.pm:1288
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:788
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:837
-#: tta/perl/Texinfo/Convert/Text.pm:1147 tta/perl/Texinfo/Example/IXIN.pm:1042
-#: tta/perl/Texinfo/ParserNonXS.pm:2727 tta/C/convert/converter.c:966
-#: tta/C/convert/convert_html.c:2223 tta/C/convert/convert_html.c:2632
-#: tta/C/convert/convert_to_info.c:557 tta/C/convert/convert_to_info.c:613
-#: tta/C/convert/convert_to_info.c:694 tta/C/convert/convert_to_info.c:825
-#: tta/C/convert/convert_to_plaintext.c:7638
-#: tta/C/convert/convert_to_plaintext.c:7734
-#: tta/C/convert/rawtext_converter_api.c:276 tta/C/parsetexi/input.c:355
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5363
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:411
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:443
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:498
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:620
+#: tta/perl/Texinfo/Convert/LaTeX.pm:1241
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:779
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:831
+#: tta/perl/Texinfo/Convert/Text.pm:1170 tta/perl/Texinfo/Example/IXIN.pm:1042
+#: tta/perl/Texinfo/ParserNonXS.pm:2848 tta/C/convert/converter.c:961
+#: tta/C/convert/convert_html.c:2181 tta/C/convert/convert_html.c:2590
+#: tta/C/convert/convert_to_info.c:561 tta/C/convert/convert_to_info.c:617
+#: tta/C/convert/convert_to_info.c:698 tta/C/convert/convert_to_info.c:890
+#: tta/C/convert/convert_to_plaintext.c:7520
+#: tta/C/convert/convert_to_plaintext.c:7613
+#: tta/C/convert/rawtext_converter_api.c:275 tta/C/parsetexi/input.c:356
 #, c-format, perl-format
 msgid "error on closing %s: %s"
 msgstr "ошибка при закрытии %s: %s"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:1123
-#: tta/perl/Texinfo/Convert/Text.pm:1076 tta/perl/Texinfo/Convert/Text.pm:1098
-#: tta/C/convert/converter.c:1280
+#: tta/perl/Texinfo/Convert/Converter.pm:1120
+#: tta/perl/Texinfo/Convert/Text.pm:1099 tta/perl/Texinfo/Convert/Text.pm:1121
+#: tta/C/convert/converter.c:1275
 #, c-format, perl-format
 msgid "could not create directory `%s': %s"
 msgstr "невозможно создать каталог «%s»: %s"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:1596 tta/C/convert/converter.c:1751
+#: tta/perl/Texinfo/Convert/Converter.pm:1592 tta/C/convert/converter.c:1767
 #, c-format, perl-format
 msgid "error on closing image text file %s: %s"
 msgstr "ошибка при закрытии файла текста изображения %s: %s"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:1605 tta/C/convert/converter.c:1766
+#: tta/perl/Texinfo/Convert/Converter.pm:1601 tta/C/convert/converter.c:1782
 #, c-format, perl-format
 msgid "@image file `%s' unreadable: %s"
 msgstr "невозможно прочитать файл @image «%s»: %s"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1597
-#: tta/perl/Texinfo/Example/ReadDocBook.pm:1600
+#: tta/perl/Texinfo/Convert/DocBook.pm:1607
 #, perl-format
 msgid "@image file `%s' not found, using `%s'"
 msgstr "файл @image «%s» не найден, используется «%s»"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:131
-#: tta/C/convert/html_prepare_converter.c:756
+#: tta/C/convert/html_prepare_converter.c:760
 #, c-format, perl-format
 msgid "not setting an unknown direction: %s"
 msgstr ""
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:139
-#: tta/perl/Texinfo/Convert/HTML.pm:8341
-#: tta/C/convert/html_prepare_converter.c:802
-#: tta/C/convert/html_prepare_converter.c:2634
+#: tta/perl/Texinfo/Convert/HTML.pm:8442
+#: tta/C/convert/html_prepare_converter.c:806
+#: tta/C/convert/html_prepare_converter.c:2636
 #, c-format, perl-format
 msgid "keep direction %s, do not set to `%s'"
 msgstr ""
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:143
-#: tta/C/convert/html_prepare_converter.c:807
+#: tta/C/convert/html_prepare_converter.c:811
 #, c-format, perl-format
 msgid "keep direction %s"
 msgstr ""
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2275
-#: tta/C/convert/html_prepare_converter.c:1021
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2276
+#: tta/C/convert/html_prepare_converter.c:1025
 #, c-format, perl-format
 msgid "could not open html refs config file %s: %s"
 msgstr "невозможно открыть файл настроек ссылок html %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2304
-#: tta/C/convert/html_prepare_converter.c:1131
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2305
+#: tta/C/convert/html_prepare_converter.c:1135
 #, c-format, perl-format
 msgid "missing type"
 msgstr "отсутствует тип"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2308
-#: tta/C/convert/html_prepare_converter.c:1142
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2309
+#: tta/C/convert/html_prepare_converter.c:1146
 #, c-format, perl-format
 msgid "unrecognized type: %s"
 msgstr "нераспознанный тип: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2346
-#: tta/C/convert/html_prepare_converter.c:1241
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2347
+#: tta/C/convert/html_prepare_converter.c:1245
 #, c-format, perl-format
 msgid "error on closing html refs config file %s: %s"
 msgstr "ошибка при закрытии файла настроек ссылок html %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2372
-#: tta/C/convert/html_prepare_converter.c:1284
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2373
+#: tta/C/convert/html_prepare_converter.c:1288
 #, c-format, perl-format
 msgid "could not find html refs config file %s"
 msgstr "невозможно найти файл настроек ссылок html %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2491 tta/perl/texi2any.pl:639
-#: tta/C/convert/html_prepare_converter.c:1521
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2492 tta/perl/texi2any.pl:641
+#: tta/C/convert/html_prepare_converter.c:1525
 #, c-format, perl-format
 msgid "%s directory is deprecated. Use %s instead"
 msgstr "Каталог %s устарел. Используйте вместо него %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2597
-#: tta/C/convert/html_prepare_converter.c:1813
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2598
+#: tta/C/convert/html_prepare_converter.c:1817
 #, c-format, perl-format
 msgid "string not closed in css file"
 msgstr "незакрытая строка в файле css"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2599
-#: tta/C/convert/html_prepare_converter.c:1821
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2600
+#: tta/C/convert/html_prepare_converter.c:1825
 #, c-format, perl-format
 msgid "--css-include ended in comment"
 msgstr "--css-include обрывается в комментарии"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2601
-#: tta/C/convert/html_prepare_converter.c:1829
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2602
+#: tta/C/convert/html_prepare_converter.c:1833
 #, c-format, perl-format
 msgid "@import not finished in css file"
 msgstr "@import не завершена в файле css"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2637
-#: tta/C/convert/html_prepare_converter.c:1884
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2638
+#: tta/C/convert/html_prepare_converter.c:1888
 #, c-format, perl-format
 msgid "CSS file %s not found"
 msgstr "Файл CSS %s не найден"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2649
-#: tta/C/convert/html_prepare_converter.c:1906
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2650
+#: tta/C/convert/html_prepare_converter.c:1910
 #, c-format, perl-format
 msgid "could not open --include-file %s: %s"
 msgstr "невозможно открыть --include-file %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2667
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2668
 #, perl-format
 msgid "error on closing CSS file %s: %s"
 msgstr "ошибка при закрытии файла CSS %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:3693
-#: tta/C/convert/html_prepare_converter.c:5037
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:3694
+#: tta/C/convert/html_prepare_converter.c:5111
 #, c-format, perl-format
 msgid "user-defined node file name not set for `%s'"
 msgstr "задаваемое пользователем имя файла ноды не указано для «%s»"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4003
-#: tta/C/convert/html_prepare_converter.c:5691
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4005
+#: tta/C/convert/html_prepare_converter.c:5766
 #, fuzzy, c-format, perl-format
 #| msgid "Cannot find node '%s'"
 msgid "could not find %s node `%s'"
 msgstr "Невозможно найти ноду «%s»"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4259
-#: tta/C/convert/html_prepare_converter.c:6325
+#: tta/C/convert/html_prepare_converter.c:6395
 #, c-format, perl-format
 msgid "resetting %s file path %s to %s"
 msgstr "замена %s файлового пути %s на %s"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4263
-#: tta/C/convert/html_prepare_converter.c:6335
+#: tta/C/convert/html_prepare_converter.c:6405
 #, c-format, perl-format
 msgid "resetting %s file path from a relative path to %s"
 msgstr "замена %s файлового пути с относительного пути на %s"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4267
-#: tta/C/convert/html_prepare_converter.c:6344
+#: tta/C/convert/html_prepare_converter.c:6414
 #, c-format, perl-format
 msgid "resetting %s file path from %s to a relative path"
 msgstr "замена %s файлового пути с %s на относительный путь"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4509 tta/C/convert/convert_html.c:844
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4509 tta/C/convert/convert_html.c:842
 #, c-format, perl-format
 msgid "handler %d of stage %s priority %s: non-numeric status"
 msgstr "обработчик %d на стадии %s с приоритетом %s: не числовой результат"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4516 tta/C/convert/convert_html.c:856
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4516 tta/C/convert/convert_html.c:854
 #, c-format, perl-format
 msgid "handler %d of stage %s priority %s failed"
 msgstr "ошибка в обработчике %d на стадии %s с приоритетом %s"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4602
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4606 tta/C/convert/convert_html.c:1099
-#: tta/C/convert/convert_html.c:1104
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4606 tta/C/convert/convert_html.c:1097
+#: tta/C/convert/convert_html.c:1102
 #, c-format, perl-format
 msgid "must specify a title with a title command or @top"
 msgstr "должен быть задан заголовок командой заголовка или @top"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4923 tta/C/convert/convert_html.c:3048
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4924 tta/C/convert/convert_html.c:3002
 #, c-format, perl-format
 msgid "@%s `%s' file %s for redirection exists"
 msgstr "@%s «%s» файл перенаправлений %s существует"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4940 tta/C/convert/convert_html.c:3063
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4941 tta/C/convert/convert_html.c:3017
 #, c-format, perl-format
 msgid "conflict with whole document file"
 msgstr "конфликт со всем файлом документации"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4943 tta/C/convert/convert_html.c:3066
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4944 tta/C/convert/convert_html.c:3020
 #, c-format, perl-format
 msgid "conflict with Top file"
 msgstr "конфликт с файлом Top"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4946 tta/C/convert/convert_html.c:3069
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4947 tta/C/convert/convert_html.c:3023
 #, c-format, perl-format
 msgid "conflict with user-defined file"
 msgstr "конфликт с файлом, указанным пользователем"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4949 tta/C/convert/convert_html.c:3072
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4950 tta/C/convert/convert_html.c:3026
 #, c-format, perl-format
 msgid "conflict with unknown node file"
 msgstr "конфликт с файлом неизвестной ноды"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4952 tta/C/convert/convert_html.c:3076
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4953 tta/C/convert/convert_html.c:3030
 #, c-format, perl-format
 msgid "conflict with file without known source"
 msgstr "конфликт с файлом без известного источника"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4960 tta/C/convert/convert_html.c:3090
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4961 tta/C/convert/convert_html.c:3044
 #, c-format, perl-format
 msgctxt "conflict of redirection file with file based on node name"
 msgid "conflict with @%s `%s' file"
 msgstr "конфликт с @%s «%s» файла"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4971 tta/C/convert/convert_html.c:3106
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4972 tta/C/convert/convert_html.c:3060
 #, c-format, perl-format
 msgid "conflict with @%s `%s' redirection file"
 msgstr "конфликт с @%s «%s» файла перенаправлений"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4984 tta/C/convert/convert_html.c:3126
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4985 tta/C/convert/convert_html.c:3080
 #, c-format, perl-format
 msgctxt "conflict of redirection file with file based on section name"
 msgid "conflict with @%s `%s' file"
 msgstr "конфликт с @%s «%s» файла"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4996 tta/C/convert/convert_html.c:3139
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4997 tta/C/convert/convert_html.c:3093
 #, c-format, perl-format
 msgid "conflict with %s special element"
 msgstr "конфликт со специальным элементом %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5079
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5080
 #, perl-format
 msgid "error on closing redirection node file %s: %s"
 msgstr "ошибка при закрытии файла ноды перенаправления %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5259 tta/C/convert/convert_html.c:2679
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5169
+#: tta/C/convert/html_prepare_converter.c:4241
+#, fuzzy, c-format, perl-format
+#| msgid "unknown action `%s'"
+msgid "Unknown KaTeX script: %s"
+msgstr "неизвестное действие «%s»"
+
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5307 tta/C/convert/convert_html.c:2637
 #, c-format, perl-format
 msgid ""
 "cannot use absolute path or URL `%s' for JS_WEBLABELS_FILE when generating "
@@ -2618,237 +2633,238 @@ msgstr ""
 "невозможно использовать абсолютный путь или URL «%s» для JS_WEBLABELS_FILE "
 "при генерации файл меток веба"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5306 tta/C/convert/convert_html.c:2703
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5354 tta/C/convert/convert_html.c:2661
 #, c-format, perl-format
 msgid "overwriting output file with js licences: %s"
 msgstr "перезаписываем выходной файл с лицензиями js: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5356
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5404
 #, perl-format
 msgid "error on copying %s into %s"
 msgstr "ошибка при копировании %s в %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5365 tta/C/convert/convert_html.c:2834
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5413 tta/C/convert/convert_html.c:2792
 #, c-format, perl-format
 msgid "error on creating empty %s: %s"
 msgstr "ошибка при создании пустого %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5370 tta/C/convert/convert_html.c:2846
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5418 tta/C/convert/convert_html.c:2804
 #, c-format, perl-format
 msgid "error on closing empty %s: %s"
 msgstr "ошибка при закрытии пустого %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:641 tta/C/convert/format_html.c:851
+#: tta/perl/Texinfo/Convert/HTML.pm:651 tta/C/convert/format_html.c:874
 #, c-format, perl-format
 msgid "do not set %s suffix in reference for manual `%s'"
 msgstr "не назначать суффикс %s в ссылке у справочника «%s»"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:678 tta/perl/Texinfo/Convert/HTML.pm:684
-#: tta/C/convert/format_html.c:900 tta/C/convert/format_html.c:911
+#: tta/perl/Texinfo/Convert/HTML.pm:688 tta/perl/Texinfo/Convert/HTML.pm:694
+#: tta/C/convert/format_html.c:923 tta/C/convert/format_html.c:934
 #, fuzzy, c-format, perl-format
 #| msgid "no htmlxref.cnf entry found for `%s'"
 msgid "no HTML cross-references entry found for `%s'"
 msgstr "элемент htmlxref.cnf не найден в «%s»"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:2364 tta/perl/ext/epub3.pm:287
-#: tta/C/convert/format_html.c:6844
+#: tta/perl/Texinfo/Convert/HTML.pm:2367 tta/perl/ext/epub3.pm:287
+#: tta/C/convert/format_html.c:6885
 #, c-format, perl-format
 msgid "@image file `%s' (for HTML) not found, using `%s'"
 msgstr "файл @image «%s» (для HTML) не найден, используется «%s»"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:2423 tta/perl/ext/epub3.pm:352
+#: tta/perl/Texinfo/Convert/HTML.pm:2426 tta/perl/ext/epub3.pm:352
 #, perl-format
 msgid "could not copy `%s' to `%s': %s"
 msgstr "невозможно скопировать «%s» в «%s»: %s"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:3530 tta/C/convert/format_html.c:8520
+#: tta/perl/Texinfo/Convert/HTML.pm:3575 tta/C/convert/format_html.c:8664
 #, c-format, perl-format
 msgid "raw format %s is not converted"
 msgstr "неструктурированный формат %s не преобразован"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:5207 tta/C/convert/format_html.c:10933
+#: tta/perl/Texinfo/Convert/HTML.pm:5289 tta/C/convert/format_html.c:11133
 #, c-format, perl-format
 msgid "entry for index `%s' for @printindex %s outside of any node"
 msgstr "пункт для указателя «%s» на @printindex %s вне какой-либо ноды"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:5238 tta/C/convert/format_html.c:10973
+#: tta/perl/Texinfo/Convert/HTML.pm:5320 tta/C/convert/format_html.c:11173
 #, c-format, perl-format
 msgid "entry for index `%s' for @printindex %s outside of any section"
 msgstr "пункт для указателя «%s» на @printindex %s вне какого-либо раздела"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7423 tta/C/convert/format_html.c:4105
+#: tta/perl/Texinfo/Convert/HTML.pm:7512 tta/C/convert/format_html.c:4136
 #, c-format, perl-format
 msgid "%s not meaningful for non-split output"
 msgstr "%s не имеет смысла для не разделяемого вывода"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:8212
+#: tta/perl/Texinfo/Convert/HTML.pm:8313
 #, perl-format
 msgid "Unknown file and id setting function: %s"
 msgstr "Неизвестный файл и id функции настройки: %s"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:8230
+#: tta/perl/Texinfo/Convert/HTML.pm:8331
 #, perl-format
 msgid "Unknown formatting function: %s"
 msgstr "Неизвестная функция форматирования: %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:330
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:333
-#: tta/C/convert/convert_to_info.c:474 tta/C/convert/convert_to_info.c:478
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:342
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:345
+#: tta/C/convert/convert_to_info.c:478 tta/C/convert/convert_to_info.c:482
 #, c-format, perl-format
 msgid "document without nodes"
 msgstr "документ без нод"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:374
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:377
-#: tta/C/convert/convert_to_info.c:520 tta/C/convert/convert_to_info.c:524
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:386
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:389
+#: tta/C/convert/convert_to_info.c:524 tta/C/convert/convert_to_info.c:528
 #, c-format, perl-format
 msgid "document without Top node"
 msgstr "документ без ноды Top"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:413
-#: tta/C/convert/convert_to_info.c:581
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:425
+#: tta/C/convert/convert_to_info.c:585
 #, c-format, perl-format
 msgid "rename %s failed: %s"
 msgstr "ошибка переименования %s: %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:528
-#: tta/C/convert/convert_to_info.c:750
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:559
+#: tta/C/convert/convert_to_info.c:790
 #, c-format, perl-format
 msgid "@%s output more than once: %s"
 msgstr "вывод @%s более одного раза: %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:614
-#: tta/C/convert/convert_to_info.c:1331
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:794
+#: tta/C/convert/convert_to_info.c:1574
 #, c-format, perl-format
 msgid "@%s outside of any node"
 msgstr "@%s вне какой-либо ноды"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:739
-#: tta/C/convert/convert_to_info.c:1037
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:913
+#: tta/C/convert/convert_to_info.c:1281
 #, c-format, perl-format
 msgid "@%s cross-reference name should not contain `:'"
 msgstr "имя перекрёстной ссылки @%s не содержит «:»"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:841
-#: tta/C/convert/convert_to_info.c:1181
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1016
+#: tta/C/convert/convert_to_info.c:1424
 #, c-format, perl-format
 msgid "@%s node name should not contain `%s'"
 msgstr "имя ноды @%s не должно содержать «%s»"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:912
-#: tta/C/convert/convert_to_info.c:1288
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1084
+#: tta/C/convert/convert_to_info.c:1531
 #, c-format, perl-format
 msgid "`.' or `,' must follow @xref, not %s"
 msgstr "после «.» или «,» должен следовать @xref, а не %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:916
-#: tta/C/convert/convert_to_info.c:1297
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1088
+#: tta/C/convert/convert_to_info.c:1540
 #, c-format
 msgid "`.' or `,' must follow @xref"
 msgstr "после «.» или «,» должен следовать @xref"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:964
-#: tta/C/convert/convert_to_info.c:1386
-#, c-format, perl-format
-msgid "@node name should not contain `,': %s"
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1151
+#: tta/C/convert/convert_to_info.c:1645
+#, fuzzy, c-format, perl-format
+#| msgid "@node name should not contain `,': %s"
+msgid "node name should not contain `,': %s"
 msgstr "имя @node не должно содержать «,»: %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1021
-#: tta/C/convert/convert_to_info.c:1482
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1217
+#: tta/C/convert/convert_to_info.c:1755
 #, c-format, perl-format
 msgid "@node %s name should not contain `,': %s"
 msgstr "имя @node %s не должно содержать «,»: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:3549
+#: tta/perl/Texinfo/Convert/LaTeX.pm:3496
 #, perl-format
 msgid "\\verb delimiter `%s' (for LaTeX) used in text `%s'"
 msgstr "использование разделителя \\verb «%s» (для LaTeX) в тексте «%s»"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:3590
+#: tta/perl/Texinfo/Convert/LaTeX.pm:3534
 #, perl-format
 msgid "@image file `%s' (for LaTeX) not found"
 msgstr "файл @image «%s» (для LaTeX) не найден"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5146
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5061
 #, fuzzy, perl-format
 #| msgid "tex4ht.pm: could not open %s: %s"
 msgid "math to images: could not open %s: %s"
 msgstr "tex4ht.pm: невозможно открыть %s: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5235
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5146
 #, fuzzy, perl-format
 #| msgid "tex4ht.pm: chdir %s failed: %s"
 msgid "math to images: chdir %s failed: %s"
 msgstr "tex4ht.pm: ошибка при выполнении chdir %s: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5243
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5154
 #, fuzzy, perl-format
 #| msgid "tex4ht.pm: output file missing: %s"
 msgid "math to images: output file missing: %s"
 msgstr "tex4ht.pm: отсутствует имя выходного файла: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5269
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5180
 #, fuzzy, perl-format
 #| msgid "tex4ht.pm: command failed: %s"
 msgid "math to images: command failed: %s"
 msgstr "tex4ht.pm: ошибка при выполнении команды: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5274
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5185
 #, fuzzy, perl-format
 #| msgid "tex4ht.pm: closing communication failed: %s: %s"
 msgid "math to images: closing communication failed: %s: %s"
 msgstr "tex4ht.pm: ошибка при закрытии связи: %s: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5290
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5201
 #, fuzzy, perl-format
 #| msgid "tex4ht.pm: output file missing: %s"
 msgid "math to images: dvi file missing: %s"
 msgstr "tex4ht.pm: отсутствует имя выходного файла: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5305
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5216
 #, perl-format
 msgid "math to images: system `%s' failed: %d\n"
 msgstr ""
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5312
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5223
 #, fuzzy, perl-format
 #| msgid "tex4ht.pm: unable to return to initial directory: %s"
 msgid "math to images: unable to return to initial directory: %s"
 msgstr "tex4ht.pm: невозможно вернуться в начальный каталог: %s"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:671
-#: tta/C/convert/convert_to_plaintext.c:7476
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:663
+#: tta/C/convert/convert_to_plaintext.c:7354
 #, c-format, perl-format
 msgid "%s: output incompatible with split"
 msgstr "%s: вывод несовместим с разделением"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2069
-#: tta/C/convert/convert_to_plaintext.c:2869
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2055
+#: tta/C/convert/convert_to_plaintext.c:2730
 #, c-format, perl-format
 msgid "Index entry in @%s with : produces invalid Info: %s"
 msgstr "Пункт в алфавитном указателе @%s с : создаёт некорректный Info: %s"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2110
-#: tta/perl/Texinfo/ParserNonXS.pm:3727
-#: tta/C/convert/convert_to_plaintext.c:2949 tta/C/parsetexi/indices.c:314
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2096
+#: tta/perl/Texinfo/ParserNonXS.pm:3856
+#: tta/C/convert/convert_to_plaintext.c:2810 tta/C/parsetexi/indices.c:293
 #, c-format, perl-format
 msgid "entry for index `%s' outside of any node"
 msgstr "элементе для именного указателя «%s» вне какой-либо ноды"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2126
-#: tta/C/convert/convert_to_plaintext.c:3007
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2113
+#: tta/C/convert/convert_to_plaintext.c:2868
 #, c-format, perl-format
 msgid "node name with index entries should not contain `%s'"
 msgstr "имя ноды с алфавитными указателями не должно содержать «%s»"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2445
-#: tta/C/convert/convert_to_plaintext.c:3515
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2434
+#: tta/C/convert/convert_to_plaintext.c:3395
 #, c-format, perl-format
 msgid "could not find @image file `%s.txt' nor alternate text"
 msgstr "невозможно найти файл @image «%s.txt» или альтернативный текст"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3145
-#: tta/C/convert/convert_to_plaintext.c:4607
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3121
+#: tta/C/convert/convert_to_plaintext.c:4477
 #, c-format
 msgid ""
 "@strong{Note...} produces a spurious cross-reference in Info; reword to "
@@ -2857,364 +2873,364 @@ msgstr ""
 "@strong{Note…} создаёт в Info ложную перекрестную ссылку; перефразируйте "
 "текст, чтобы избежать этого"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4199
-#: tta/C/convert/convert_to_plaintext.c:6374
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4156
+#: tta/C/convert/convert_to_plaintext.c:6204
 #, c-format, perl-format
 msgid "menu entry node name should not contain `%s'"
 msgstr "имя ноды элемента меню не должно содержать «%s»"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4210
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4172
 msgid "menu entry node name should not contain `:'"
 msgstr "имя ноды элемента меню не должно содержать «:»"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4243
-#: tta/C/convert/convert_to_plaintext.c:6430
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4216
+#: tta/C/convert/convert_to_plaintext.c:6286
 #, c-format
 msgid "menu entry name should not contain `:'"
 msgstr "имя элемента меню не должно содержать «:»"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:514 tta/C/main/convert_utils.c:654
+#: tta/perl/Texinfo/Convert/Utils.pm:522 tta/C/main/convert_utils.c:663
 #, c-format, perl-format
 msgid "could not read %s: %s"
 msgstr "невозможно прочитать %s: %s"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:536 tta/C/main/convert_utils.c:708
+#: tta/perl/Texinfo/Convert/Utils.pm:545 tta/C/main/convert_utils.c:717
 #, c-format, perl-format
 msgid "error on closing @verbatiminclude file %s: %s"
 msgstr "ошибка при закрытии файла @verbatiminclude %s: %s"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:543 tta/perl/Texinfo/ParserNonXS.pm:3981
-#: tta/C/main/convert_utils.c:720
+#: tta/perl/Texinfo/Convert/Utils.pm:552 tta/perl/Texinfo/ParserNonXS.pm:4095
+#: tta/C/main/convert_utils.c:729
 #, c-format, perl-format
 msgid "@%s: could not find %s"
 msgstr "@%s: невозможно найти %s"
 
-#: tta/perl/Texinfo/Indices.pm:333 tta/C/main/manipulate_indices.c:610
+#: tta/perl/Texinfo/Indices.pm:334 tta/C/main/manipulate_indices.c:630
 #, c-format, perl-format
 msgid "empty index key in @%s"
 msgstr "пустой ключ алфавитного указателя в @%s"
 
-#: tta/perl/Texinfo/Indices.pm:358
+#: tta/perl/Texinfo/Indices.pm:359
 #, perl-format
 msgid "empty index sub entry %d key in @%s"
 msgstr "пустой нижележащий ключ %d алфавитного указателя в @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:988 tta/C/parsetexi/parser_api.c:182
+#: tta/perl/Texinfo/ParserNonXS.pm:984 tta/C/parsetexi/parser_api.c:187
 #, c-format, perl-format
 msgid "could not open %s: %s"
 msgstr "невозможно открыть %s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1275 tta/C/parsetexi/parser.c:372
+#: tta/perl/Texinfo/ParserNonXS.pm:1285 tta/C/parsetexi/parser.c:369
 #, fuzzy, c-format, perl-format
 #| msgid "multiple @%s"
 msgid "multiple %s (@%s)"
 msgstr "несколько @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1278
-#: tta/perl/Texinfo/StructuringNonXS.pm:581 tta/C/parsetexi/parser.c:375
-#: tta/C/structuring_transfo/structuring.c:1053
+#: tta/perl/Texinfo/ParserNonXS.pm:1288
+#: tta/perl/Texinfo/StructuringNonXS.pm:1201 tta/C/parsetexi/parser.c:372
+#: tta/C/structuring_transfo/structuring.c:1832
 #, c-format, perl-format
 msgid "multiple @%s"
 msgstr "несколько @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1425 tta/perl/Texinfo/ParserNonXS.pm:4678
-#: tta/C/parsetexi/end_line.c:1096 tta/C/parsetexi/end_line.c:1105
-#: tta/C/parsetexi/macro.c:158
+#: tta/perl/Texinfo/ParserNonXS.pm:1443 tta/perl/Texinfo/ParserNonXS.pm:4783
+#: tta/C/parsetexi/end_line.c:1085 tta/C/parsetexi/end_line.c:1094
+#: tta/C/parsetexi/macro.c:161
 #, c-format, perl-format
 msgid "@%s requires a name"
 msgstr "@%s нужно указать имя"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1432 tta/perl/Texinfo/ParserNonXS.pm:4716
-#: tta/perl/Texinfo/ParserNonXS.pm:8214 tta/perl/Texinfo/ParserNonXS.pm:8227
-#: tta/perl/Texinfo/ParserNonXS.pm:8241 tta/C/parsetexi/end_line.c:1140
-#: tta/C/parsetexi/macro.c:166
+#: tta/perl/Texinfo/ParserNonXS.pm:1457 tta/perl/Texinfo/ParserNonXS.pm:4821
+#: tta/perl/Texinfo/ParserNonXS.pm:8334 tta/perl/Texinfo/ParserNonXS.pm:8345
+#: tta/perl/Texinfo/ParserNonXS.pm:8357 tta/C/parsetexi/end_line.c:1129
+#: tta/C/parsetexi/macro.c:180
 #, c-format, perl-format
 msgid "bad name for @%s"
 msgstr "некорректное имя для @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1453 tta/C/parsetexi/macro.c:239
+#: tta/perl/Texinfo/ParserNonXS.pm:1529 tta/C/parsetexi/macro.c:299
 #, c-format, perl-format
 msgid "bad or empty @%s formal argument: %s"
 msgstr "неверный или пустой формальный аргумент @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1463 tta/C/parsetexi/macro.c:266
+#: tta/perl/Texinfo/ParserNonXS.pm:1553 tta/C/parsetexi/macro.c:352
 #, c-format, perl-format
 msgid "bad syntax for @%s argument: %s"
 msgstr "неверный синтаксис аргумента @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1605 tta/C/parsetexi/close.c:92
-#, c-format, perl-format
-msgid "@end %s seen before @%s closing brace"
-msgstr "@end %s перед закрывающей скобкой @%s"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:1609 tta/C/parsetexi/close.c:97
-#, c-format, perl-format
-msgid "@%s seen before @%s closing brace"
-msgstr "@%s перед закрывающей скобкой @%s"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:1613 tta/perl/Texinfo/ParserNonXS.pm:2874
-#: tta/perl/Texinfo/ParserNonXS.pm:2983 tta/C/parsetexi/close.c:102
-#: tta/C/parsetexi/macro.c:350 tta/C/parsetexi/macro.c:510
-#, c-format, perl-format
-msgid "@%s missing closing brace"
-msgstr "@%s пропущена закрывающая скобка"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:1617 tta/C/parsetexi/close.c:108
+#: tta/perl/Texinfo/ParserNonXS.pm:1725 tta/C/parsetexi/close.c:108
 #, c-format, perl-format
 msgid "@%s missing closing delimiter sequence: %s}"
 msgstr "@%s отсутствует закрывающая разделительная последовательность: %s}"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1905 tta/C/parsetexi/multitable.c:77
+#: tta/perl/Texinfo/ParserNonXS.pm:1731 tta/C/parsetexi/close.c:117
+#, c-format, perl-format
+msgid "@end %s seen before @%s closing brace"
+msgstr "@end %s перед закрывающей скобкой @%s"
+
+#: tta/perl/Texinfo/ParserNonXS.pm:1735 tta/C/parsetexi/close.c:122
+#, c-format, perl-format
+msgid "@%s seen before @%s closing brace"
+msgstr "@%s перед закрывающей скобкой @%s"
+
+#: tta/perl/Texinfo/ParserNonXS.pm:1739 tta/perl/Texinfo/ParserNonXS.pm:2998
+#: tta/perl/Texinfo/ParserNonXS.pm:3107 tta/C/parsetexi/close.c:127
+#: tta/C/parsetexi/macro.c:454 tta/C/parsetexi/macro.c:614
+#, c-format, perl-format
+msgid "@%s missing closing brace"
+msgstr "@%s пропущена закрывающая скобка"
+
+#: tta/perl/Texinfo/ParserNonXS.pm:2022 tta/C/parsetexi/multitable.c:78
 #, c-format, perl-format
 msgid "@itemx should not begin @%s"
 msgstr "@itemx не должен начинаться с @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2052 tta/C/parsetexi/multitable.c:214
+#: tta/perl/Texinfo/ParserNonXS.pm:2167 tta/C/parsetexi/multitable.c:215
 #, c-format
 msgid "@itemx must follow @item"
 msgstr "@itemx должен следовать за @item"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2214 tta/C/parsetexi/close.c:378
+#: tta/perl/Texinfo/ParserNonXS.pm:2326 tta/C/parsetexi/close.c:396
 #, c-format, perl-format
 msgid "@%s has text but no @item"
 msgstr "@%s содержит текст, но не @item"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2270 tta/C/parsetexi/close.c:442
+#: tta/perl/Texinfo/ParserNonXS.pm:2395 tta/C/parsetexi/close.c:472
 #, c-format, perl-format
 msgid "`@end' expected `%s', but saw `%s'"
 msgstr "ожидалось «@end» с «%s», встречено «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2274 tta/C/parsetexi/close.c:448
+#: tta/perl/Texinfo/ParserNonXS.pm:2399 tta/C/parsetexi/close.c:478
 #, c-format, perl-format
 msgid "@%s seen before @end %s"
 msgstr "@%s перед @end %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2278 tta/C/parsetexi/close.c:455
+#: tta/perl/Texinfo/ParserNonXS.pm:2403 tta/C/parsetexi/close.c:485
 #, c-format, perl-format
 msgid "no matching `@end %s'"
 msgstr "нет парной «@end %s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2302 tta/perl/Texinfo/ParserNonXS.pm:2307
-#: tta/perl/Texinfo/ParserNonXS.pm:6750 tta/C/parsetexi/close.c:482
-#: tta/C/parsetexi/close.c:492 tta/C/parsetexi/separator.c:223
+#: tta/perl/Texinfo/ParserNonXS.pm:2427 tta/perl/Texinfo/ParserNonXS.pm:2432
+#: tta/perl/Texinfo/ParserNonXS.pm:6850 tta/C/parsetexi/close.c:512
+#: tta/C/parsetexi/close.c:522 tta/C/parsetexi/separator.c:229
 #, c-format, perl-format
 msgid "misplaced {"
 msgstr "здесь не должно быть {"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2342 tta/perl/Texinfo/ParserNonXS.pm:4623
-#: tta/perl/Texinfo/ParserNonXS.pm:5000 tta/perl/Texinfo/ParserNonXS.pm:7571
-#: tta/perl/Texinfo/ParserNonXS.pm:7660 tta/perl/Texinfo/ParserNonXS.pm:7697
-#: tta/C/parsetexi/close.c:537 tta/C/parsetexi/end_line.c:1019
-#: tta/C/parsetexi/end_line.c:2118 tta/C/parsetexi/parser.c:2122
-#: tta/C/parsetexi/parser.c:2239 tta/C/parsetexi/parser.c:2290
+#: tta/perl/Texinfo/ParserNonXS.pm:2466 tta/perl/Texinfo/ParserNonXS.pm:4728
+#: tta/perl/Texinfo/ParserNonXS.pm:5102 tta/perl/Texinfo/ParserNonXS.pm:7653
+#: tta/perl/Texinfo/ParserNonXS.pm:7739 tta/perl/Texinfo/ParserNonXS.pm:7776
+#: tta/C/parsetexi/close.c:571 tta/C/parsetexi/end_line.c:1008
+#: tta/C/parsetexi/end_line.c:2062 tta/C/parsetexi/parser.c:2132
+#: tta/C/parsetexi/parser.c:2248 tta/C/parsetexi/parser.c:2298
 #, c-format, perl-format
 msgid "@%s expected braces"
 msgstr "@%s подразумевает фигурные скобки"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2398
+#: tta/perl/Texinfo/ParserNonXS.pm:2520
 #, perl-format
 msgid "unmatched `%c%s'"
 msgstr "непарная «%c%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2818 tta/C/parsetexi/macro.c:378
+#: tta/perl/Texinfo/ParserNonXS.pm:2941 tta/C/parsetexi/macro.c:482
 #, c-format, perl-format
 msgid "use %s instead of %s in macro arg"
 msgstr "в параметре макроса используйте %s вместо %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2851 tta/C/parsetexi/macro.c:431
+#: tta/perl/Texinfo/ParserNonXS.pm:2975 tta/C/parsetexi/macro.c:535
 #, c-format, perl-format
 msgid "macro `%s' called with too many args"
 msgstr "макрос «%s» вызван с излишними аргументами"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2886 tta/C/parsetexi/macro.c:447
+#: tta/perl/Texinfo/ParserNonXS.pm:3010 tta/C/parsetexi/macro.c:551
 #, c-format, perl-format
 msgid "macro `%s' declared without argument called with an argument"
 msgstr "макрос «%s», объявленный без аргумента, вызван с аргументом"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3089 tta/C/parsetexi/macro.c:723
+#: tta/perl/Texinfo/ParserNonXS.pm:3217 tta/C/parsetexi/macro.c:840
 #, c-format, perl-format
 msgid "\\ in @%s expansion followed `%s' instead of parameter name or \\"
 msgstr "\\ в раскрытии @%s следует «%s», а не имя параметра или \\"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3916 tta/perl/Texinfo/ParserNonXS.pm:4175
-#: tta/perl/Texinfo/ParserNonXS.pm:8278 tta/C/parsetexi/end_line.c:149
-#: tta/C/parsetexi/end_line.c:1299 tta/C/parsetexi/end_line.c:1709
+#: tta/perl/Texinfo/ParserNonXS.pm:4030 tta/perl/Texinfo/ParserNonXS.pm:4294
+#: tta/perl/Texinfo/ParserNonXS.pm:8393 tta/C/parsetexi/end_line.c:148
+#: tta/C/parsetexi/end_line.c:1288 tta/C/parsetexi/end_line.c:1650
 #, c-format, perl-format
 msgid "@%s missing argument"
 msgstr "@%s пропущен аргумент"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3930 tta/C/parsetexi/end_line.c:1317
+#: tta/perl/Texinfo/ParserNonXS.pm:4044 tta/C/parsetexi/end_line.c:1307
 #, c-format, perl-format
 msgid "unknown @end %s"
 msgstr "неизвестный @end %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3948 tta/perl/Texinfo/ParserNonXS.pm:4111
-#: tta/perl/Texinfo/ParserNonXS.pm:4635 tta/perl/Texinfo/ParserNonXS.pm:8421
-#: tta/perl/Texinfo/ParserNonXS.pm:8459 tta/perl/Texinfo/ParserNonXS.pm:8493
-#: tta/perl/Texinfo/ParserNonXS.pm:8602 tta/C/parsetexi/end_line.c:403
-#: tta/C/parsetexi/end_line.c:481 tta/C/parsetexi/end_line.c:1037
-#: tta/C/parsetexi/end_line.c:1621
+#: tta/perl/Texinfo/ParserNonXS.pm:4062 tta/perl/Texinfo/ParserNonXS.pm:4225
+#: tta/perl/Texinfo/ParserNonXS.pm:4740 tta/perl/Texinfo/ParserNonXS.pm:8536
+#: tta/perl/Texinfo/ParserNonXS.pm:8574 tta/perl/Texinfo/ParserNonXS.pm:8608
+#: tta/perl/Texinfo/ParserNonXS.pm:8718 tta/C/parsetexi/end_line.c:402
+#: tta/C/parsetexi/end_line.c:480 tta/C/parsetexi/end_line.c:1026
+#: tta/C/parsetexi/end_line.c:1565
 #, c-format, perl-format
 msgid "bad argument to @%s: %s"
 msgstr "неверный аргумент для @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3976
+#: tta/perl/Texinfo/ParserNonXS.pm:4090
 #, perl-format
 msgid "@%s: could not open %s: %s"
 msgstr "@%s: невозможно открыть %s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4007 tta/C/parsetexi/end_line.c:1412
+#: tta/perl/Texinfo/ParserNonXS.pm:4121 tta/C/parsetexi/end_line.c:1402
 #, c-format, perl-format
 msgid "bad encoding name `%s'"
 msgstr "некорректное имя кодировки «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4013 tta/C/parsetexi/end_line.c:1447
+#: tta/perl/Texinfo/ParserNonXS.pm:4127 tta/C/parsetexi/end_line.c:1437
 #, c-format, perl-format
 msgid "encoding `%s' is not a canonical texinfo encoding"
 msgstr "кодировка «%s» не является каноничной кодировкой texinfo"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4044 tta/C/parsetexi/end_line.c:1514
+#: tta/perl/Texinfo/ParserNonXS.pm:4158 tta/C/parsetexi/end_line.c:1458
 #, c-format, perl-format
 msgid "unhandled encoding name `%s'"
 msgstr "необработанное имя кодировки «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4085 tta/C/parsetexi/end_line.c:1578
+#: tta/perl/Texinfo/ParserNonXS.pm:4199 tta/C/parsetexi/end_line.c:1522
 #, fuzzy, c-format, perl-format
 #| msgid "bad syntax for @%s argument: %s"
 msgid "bad language script argument `%s'"
 msgstr "неверный синтаксис аргумента @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4089 tta/C/parsetexi/end_line.c:1584
+#: tta/perl/Texinfo/ParserNonXS.pm:4203 tta/C/parsetexi/end_line.c:1528
 #, fuzzy, c-format, perl-format
 #| msgid "unknown action `%s'"
 msgid "unknown language script name `%s'"
 msgstr "неизвестное действие «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4140 tta/perl/Texinfo/ParserNonXS.pm:6806
-#: tta/C/parsetexi/end_line.c:1665 tta/C/parsetexi/separator.c:298
+#: tta/perl/Texinfo/ParserNonXS.pm:4260 tta/perl/Texinfo/ParserNonXS.pm:6906
+#: tta/C/parsetexi/end_line.c:1609 tta/C/parsetexi/separator.c:304
 #, c-format, perl-format
 msgid "empty argument in @%s"
 msgstr "пустой аргумент в @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4258 tta/perl/Texinfo/ParserNonXS.pm:4265
-#: tta/C/parsetexi/end_line.c:1852 tta/C/parsetexi/end_line.c:1861
+#: tta/perl/Texinfo/ParserNonXS.pm:4377 tta/perl/Texinfo/ParserNonXS.pm:4384
+#: tta/C/parsetexi/end_line.c:1800 tta/C/parsetexi/end_line.c:1809
 #, c-format, perl-format
 msgid "ignoring multiple @%s"
 msgstr "игнорируется многократный @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4319
+#: tta/perl/Texinfo/ParserNonXS.pm:4438
 #, perl-format
 msgid "@%s after the first element"
 msgstr "@%s после первого элемента"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4328
+#: tta/perl/Texinfo/ParserNonXS.pm:4447
 #, perl-format
 msgid "@%s only meaningful on a @multitable line"
 msgstr "@%s имеет смысл только в строке @multitable"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4369
+#: tta/perl/Texinfo/ParserNonXS.pm:4488
 #, perl-format
 msgid "@node precedes @%s, but parts may not be associated with nodes"
 msgstr "@node стоит до @%s, но части не могут быть связаны с нодами"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4407 tta/C/parsetexi/end_line.c:806
+#: tta/perl/Texinfo/ParserNonXS.pm:4527 tta/C/parsetexi/end_line.c:804
 #, c-format, perl-format
 msgid "missing category for @%s"
 msgstr "пропущена категория для @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4453 tta/C/parsetexi/end_line.c:800
+#: tta/perl/Texinfo/ParserNonXS.pm:4572 tta/C/parsetexi/end_line.c:798
 #, c-format, perl-format
 msgid "missing name for @%s"
 msgstr "пропущено имя для @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4534 tta/perl/Texinfo/ParserNonXS.pm:4665
-#: tta/C/parsetexi/end_line.c:908 tta/C/parsetexi/end_line.c:1077
+#: tta/perl/Texinfo/ParserNonXS.pm:4646 tta/perl/Texinfo/ParserNonXS.pm:4770
+#: tta/C/parsetexi/end_line.c:904 tta/C/parsetexi/end_line.c:1066
 #, c-format, perl-format
 msgid "unexpected argument on @%s line: %s"
 msgstr "неожиданный аргумент на строке @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4543 tta/C/parsetexi/end_line.c:917
+#: tta/perl/Texinfo/ParserNonXS.pm:4655 tta/C/parsetexi/end_line.c:913
 #, c-format
 msgid "empty multitable"
 msgstr "пустая мультитаблица"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4583 tta/perl/Texinfo/ParserNonXS.pm:6938
-#: tta/perl/Texinfo/ParserNonXS.pm:8282 tta/C/parsetexi/end_line.c:152
-#: tta/C/parsetexi/end_line.c:962 tta/C/parsetexi/separator.c:487
+#: tta/perl/Texinfo/ParserNonXS.pm:4694 tta/perl/Texinfo/ParserNonXS.pm:7028
+#: tta/perl/Texinfo/ParserNonXS.pm:8397 tta/C/parsetexi/end_line.c:151
+#: tta/C/parsetexi/end_line.c:961 tta/C/parsetexi/separator.c:481
 #, c-format, perl-format
 msgid "superfluous argument to @%s"
 msgstr "лишний аргумент для @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4587 tta/perl/Texinfo/ParserNonXS.pm:4591
-#: tta/perl/Texinfo/ParserNonXS.pm:8273 tta/perl/Texinfo/ParserNonXS.pm:8317
-#: tta/C/parsetexi/end_line.c:145 tta/C/parsetexi/end_line.c:972
-#: tta/C/parsetexi/end_line.c:976
+#: tta/perl/Texinfo/ParserNonXS.pm:4698 tta/perl/Texinfo/ParserNonXS.pm:4702
+#: tta/perl/Texinfo/ParserNonXS.pm:8388 tta/perl/Texinfo/ParserNonXS.pm:8432
+#: tta/C/parsetexi/end_line.c:144 tta/C/parsetexi/end_line.c:971
+#: tta/C/parsetexi/end_line.c:975
 #, c-format, perl-format
 msgid "bad argument to @%s"
 msgstr "некорректный аргумент для @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4608 tta/C/parsetexi/end_line.c:1004
+#: tta/perl/Texinfo/ParserNonXS.pm:4716 tta/C/parsetexi/end_line.c:994
 #, c-format, perl-format
 msgid "accent command `@%s' not allowed as @%s argument"
 msgstr "выделенная команда «@%s» недопустима как аргумент @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4639 tta/C/parsetexi/end_line.c:1043
+#: tta/perl/Texinfo/ParserNonXS.pm:4744 tta/C/parsetexi/end_line.c:1032
 #, c-format, perl-format
 msgid "missing @%s argument"
 msgstr "пропущен аргумент @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4647 tta/C/parsetexi/end_line.c:1053
+#: tta/perl/Texinfo/ParserNonXS.pm:4752 tta/C/parsetexi/end_line.c:1042
 #, c-format, perl-format
 msgid "command @%s not accepting argument in brace should not be on @%s line"
 msgstr ""
 "команды @%s, не принимающей аргументов в скобках, не должно быть в строке @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5050 tta/C/parsetexi/labels.c:62
+#: tta/perl/Texinfo/ParserNonXS.pm:5152 tta/C/parsetexi/labels.c:55
 #, c-format, perl-format
 msgid "syntax for an external node used for `%s'"
 msgstr "синтаксис для внешней ноды используется для «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5059 tta/C/parsetexi/labels.c:72
+#: tta/perl/Texinfo/ParserNonXS.pm:5161 tta/C/parsetexi/labels.c:64
 #, c-format, perl-format
 msgid "empty node name after expansion `%s'"
 msgstr "пустое имя ноды после раскрытия «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5099 tta/C/parsetexi/menus.c:59
+#: tta/perl/Texinfo/ParserNonXS.pm:5203 tta/C/parsetexi/menus.c:66
 #, c-format, perl-format
 msgid "empty menu entry name in `%s'"
 msgstr "пустое имя элемента меню в «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5108 tta/C/parsetexi/menus.c:74
+#: tta/perl/Texinfo/ParserNonXS.pm:5215 tta/C/parsetexi/menus.c:84
 #, c-format
 msgid "empty node name in menu entry"
 msgstr "пустое имя ноды в элементе меню"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5309 tta/C/parsetexi/parser.c:1407
+#: tta/perl/Texinfo/ParserNonXS.pm:5412 tta/C/parsetexi/parser.c:1405
 #, c-format, perl-format
 msgid "@%s should not appear in @%s"
 msgstr "@%s не должен появляться в @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5320 tta/C/parsetexi/parser.c:1421
+#: tta/perl/Texinfo/ParserNonXS.pm:5423 tta/C/parsetexi/parser.c:1419
 #, c-format, perl-format
 msgid "@%s should not appear anywhere inside caption"
 msgstr "@%s не должен появляться внутри заголовка"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5337 tta/C/parsetexi/parser.c:1475
+#: tta/perl/Texinfo/ParserNonXS.pm:5440 tta/C/parsetexi/parser.c:1473
 #, c-format, perl-format
 msgid "@%s should not appear anywhere inside @%s"
 msgstr "@%s не должен появляться внутри @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5363 tta/C/parsetexi/parser.c:1490
+#: tta/perl/Texinfo/ParserNonXS.pm:5466 tta/C/parsetexi/parser.c:1488
 #, c-format, perl-format
 msgid "@%s should not appear on @%s line"
 msgstr "@%s не должен появляться в строке @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5377 tta/C/parsetexi/parser.c:1505
+#: tta/perl/Texinfo/ParserNonXS.pm:5480 tta/C/parsetexi/parser.c:1503
 #, c-format, perl-format
 msgid "@%s should not appear in @%s block"
 msgstr "@%s не должен появляться в блоке @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5431 tta/C/parsetexi/macro.c:848
+#: tta/perl/Texinfo/ParserNonXS.pm:5534 tta/C/parsetexi/macro.c:968
 #, c-format, perl-format
 msgid ""
 "macro call nested too deeply (set MAX_MACRO_CALL_NESTING to override; "
@@ -3223,104 +3239,93 @@ msgstr ""
 "вызов макроса вложен слишком глубоко (можно изменить через "
 "MAX_MACRO_CALL_NESTING; текущее значение: %d)"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5442 tta/C/parsetexi/macro.c:838
+#: tta/perl/Texinfo/ParserNonXS.pm:5545 tta/C/parsetexi/macro.c:958
 #, c-format, perl-format
 msgid "recursive call of macro %s is not allowed; use @rmacro if needed"
 msgstr ""
 "рекурсивный вызов макроса %s не допускается; если нужно, используйте @rmacro"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5484 tta/C/parsetexi/macro.c:886
+#: tta/perl/Texinfo/ParserNonXS.pm:5584 tta/C/parsetexi/macro.c:1011
 #, c-format, perl-format
 msgid ""
 "@%s defined with zero or more than one argument should be invoked with {}"
 msgstr ""
 "@%s определён с нулём или более чем одним аргументом, должен вызываться с {}"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5790 tta/C/parsetexi/handle_commands.c:363
+#: tta/perl/Texinfo/ParserNonXS.pm:5909 tta/C/parsetexi/handle_commands.c:390
 #, c-format, perl-format
 msgid "@%s should only appear in heading or footing"
 msgstr "@%s должен появляться только в заголовке или нижнем колонтитуле"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5797
+#: tta/perl/Texinfo/ParserNonXS.pm:5916
 #, perl-format
 msgid "@%s should only appear in math context"
 msgstr "@%s должен появляться только в совпадающем контексте"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5834 tta/perl/Texinfo/ParserNonXS.pm:5842
-#: tta/C/parsetexi/handle_commands.c:418 tta/C/parsetexi/handle_commands.c:427
+#: tta/perl/Texinfo/ParserNonXS.pm:5954 tta/perl/Texinfo/ParserNonXS.pm:5962
+#: tta/C/parsetexi/handle_commands.c:445 tta/C/parsetexi/handle_commands.c:454
 #, c-format, perl-format
 msgid "@%s not meaningful inside `@%s' block"
 msgstr "@%s не имеет смысла внутри блока «@%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5849 tta/C/parsetexi/handle_commands.c:443
+#: tta/perl/Texinfo/ParserNonXS.pm:5969 tta/C/parsetexi/handle_commands.c:470
 #, c-format, perl-format
 msgid "@%s in empty multitable"
 msgstr "@%s в пустой мультитаблице"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5855 tta/C/parsetexi/handle_commands.c:451
+#: tta/perl/Texinfo/ParserNonXS.pm:5974 tta/C/parsetexi/handle_commands.c:478
 #, c-format
 msgid "@tab before @item"
 msgstr "@tab перед @item"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5858 tta/C/parsetexi/handle_commands.c:455
+#: tta/perl/Texinfo/ParserNonXS.pm:5977 tta/C/parsetexi/handle_commands.c:482
 #, c-format, perl-format
 msgid "too many columns in multitable item (max %d)"
 msgstr "слишком много столбцов в мультитабличном элементе (максимум %d)"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5895 tta/C/parsetexi/handle_commands.c:497
+#: tta/perl/Texinfo/ParserNonXS.pm:6016 tta/C/parsetexi/handle_commands.c:523
 #, c-format
 msgid "ignoring @tab outside of multitable"
 msgstr "@tab вне мультитаблицы игнорирован"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5899 tta/perl/Texinfo/ParserNonXS.pm:6229
-#: tta/C/parsetexi/handle_commands.c:502 tta/C/parsetexi/handle_commands.c:933
+#: tta/perl/Texinfo/ParserNonXS.pm:6020 tta/perl/Texinfo/ParserNonXS.pm:6315
+#: tta/C/parsetexi/handle_commands.c:528 tta/C/parsetexi/handle_commands.c:870
 #, c-format, perl-format
 msgid "@%s outside of table or list"
 msgstr "@%s вне таблицы или списка"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5911 tta/C/parsetexi/handle_commands.c:517
+#: tta/perl/Texinfo/ParserNonXS.pm:6033 tta/C/parsetexi/handle_commands.c:543
 #, c-format, perl-format
 msgid "@%s is useless inside of a paragraph"
 msgstr "@%s бесполезен внутри параграфа"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6084 tta/C/parsetexi/handle_commands.c:745
+#: tta/perl/Texinfo/ParserNonXS.pm:6188 tta/C/parsetexi/handle_commands.c:707
 #, c-format, perl-format
 msgid "@%s not allowed inside `@copying' block"
 msgstr "@%s не допускается внутри блока «@copying»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6163 tta/perl/Texinfo/ParserNonXS.pm:6174
-#: tta/C/parsetexi/handle_commands.c:849 tta/C/parsetexi/handle_commands.c:862
+#: tta/perl/Texinfo/ParserNonXS.pm:6258 tta/C/parsetexi/handle_commands.c:800
 #, c-format, perl-format
 msgid "remaining argument on @%s line: %s"
 msgstr "оставшийся аргумент в строке @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6246 tta/C/parsetexi/handle_commands.c:959
-#, c-format
-msgid "multiple node @nodedescription"
-msgstr "несколько нод @nodedescription"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:6252 tta/C/parsetexi/handle_commands.c:964
-#, c-format
-msgid "@nodedescription outside of any node"
-msgstr "@nodedescription вне какой-либо ноды"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:6259 tta/perl/Texinfo/ParserNonXS.pm:6583
-#: tta/C/parsetexi/handle_commands.c:1383
+#: tta/perl/Texinfo/ParserNonXS.pm:6344 tta/perl/Texinfo/ParserNonXS.pm:6669
+#: tta/C/parsetexi/handle_commands.c:1313
 #, c-format, perl-format
 msgid "@%s should only appear in an index entry"
 msgstr "@%s должен появляться только в пункте алфавитного указателя"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6276 tta/C/parsetexi/handle_commands.c:992
+#: tta/perl/Texinfo/ParserNonXS.pm:6361 tta/C/parsetexi/handle_commands.c:927
 #, c-format
 msgid "no more than two levels of index subentry are allowed"
 msgstr "допускается не более двух уровней вложенности индексных подэлементов"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6319 tta/C/parsetexi/handle_commands.c:1076
+#: tta/perl/Texinfo/ParserNonXS.pm:6404 tta/C/parsetexi/handle_commands.c:1009
 #, c-format, perl-format
 msgid "must be after `@%s' to use `@%s'"
 msgstr "должно быть после «@%s», чтобы использовать «@%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6376 tta/C/parsetexi/handle_commands.c:1136
+#: tta/perl/Texinfo/ParserNonXS.pm:6460 tta/C/parsetexi/handle_commands.c:1069
 #, fuzzy, c-format
 #| msgid ""
 #| "@author not meaningful outside `@titlepage' and `@quotation' environments"
@@ -3329,143 +3334,133 @@ msgid ""
 "`@quotation' environments"
 msgstr "@author не имеет смысла вне окружения «@titlepage» или «@quotation»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6380 tta/C/parsetexi/handle_commands.c:1140
+#: tta/perl/Texinfo/ParserNonXS.pm:6464 tta/C/parsetexi/handle_commands.c:1073
 #, c-format
 msgid "@dircategory after first node"
 msgstr "@dircategory после первой ноды"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6490 tta/C/parsetexi/handle_commands.c:1276
+#: tta/perl/Texinfo/ParserNonXS.pm:6575 tta/C/parsetexi/handle_commands.c:1209
 #, c-format
 msgid "@direntry after first node"
 msgstr "@direntry после первой ноды"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6501 tta/C/parsetexi/handle_commands.c:1281
+#: tta/perl/Texinfo/ParserNonXS.pm:6586 tta/C/parsetexi/handle_commands.c:1214
 #, c-format
 msgid "@menu in invalid context"
 msgstr "@menu в неверном контексте"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6514 tta/C/parsetexi/handle_commands.c:1302
-#, c-format
-msgid "multiple node @nodedescriptionblock"
-msgstr "несколько нод @nodedescriptionblock"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:6520 tta/C/parsetexi/handle_commands.c:1307
-#, c-format
-msgid "@nodedescriptionblock outside of any node"
-msgstr "@nodedescriptionblock вне какой-либо ноды"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:6638 tta/C/parsetexi/separator.c:90
+#: tta/perl/Texinfo/ParserNonXS.pm:6720 tta/C/parsetexi/separator.c:89
 #, c-format
 msgid "@verb without associated character"
 msgstr "@verb без соответствующего символа"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6659 tta/C/parsetexi/separator.c:125
+#: tta/perl/Texinfo/ParserNonXS.pm:6754 tta/C/parsetexi/separator.c:132
 #, c-format, perl-format
 msgid "@%s is not meaningful outside `@float' environment"
 msgstr "@%s не имеет смысла вне окружения «@float»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6663 tta/C/parsetexi/separator.c:130
+#: tta/perl/Texinfo/ParserNonXS.pm:6758 tta/C/parsetexi/separator.c:137
 #, c-format, perl-format
 msgid "@%s should be right below `@float'"
 msgstr "@%s должен быть сразу после «@float»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6839 tta/C/parsetexi/separator.c:328
+#: tta/perl/Texinfo/ParserNonXS.pm:6932 tta/C/parsetexi/separator.c:332
 #, c-format, perl-format
 msgid "command @%s missing a node or external manual argument"
 msgstr "у команда @%s отсутствует нода или внешний указанный вручную аргумент"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6864 tta/C/parsetexi/separator.c:382
+#: tta/perl/Texinfo/ParserNonXS.pm:6956 tta/C/parsetexi/separator.c:377
 #, c-format, perl-format
 msgid "in @%s empty cross reference name after expansion `%s'"
 msgstr "в @%s указана пустое имя перекрёстной ссылки после раскрытого «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6874 tta/C/parsetexi/separator.c:401
+#: tta/perl/Texinfo/ParserNonXS.pm:6966 tta/C/parsetexi/separator.c:395
 #, c-format, perl-format
 msgid "in @%s empty cross reference title after expansion `%s'"
 msgstr ""
 "в @%s указан пустой заголовок перекрёстной ссылки после раскрытого «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6886 tta/C/parsetexi/separator.c:415
+#: tta/perl/Texinfo/ParserNonXS.pm:6977 tta/C/parsetexi/separator.c:409
 #, c-format
 msgid "@image missing filename argument"
 msgstr "после @image пропущен аргумент, задающий файл"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6901 tta/perl/Texinfo/ParserNonXS.pm:7691
-#: tta/C/parsetexi/parser.c:2282 tta/C/parsetexi/separator.c:432
+#: tta/perl/Texinfo/ParserNonXS.pm:6992 tta/perl/Texinfo/ParserNonXS.pm:7770
+#: tta/C/parsetexi/parser.c:2290 tta/C/parsetexi/separator.c:426
 #, c-format, perl-format
 msgid "@dotless expects `i' or `j' as argument, not `%s'"
 msgstr "@dotless ожидает в качестве аргумента «i» или «j», а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6912 tta/C/parsetexi/separator.c:444
+#: tta/perl/Texinfo/ParserNonXS.pm:7002 tta/C/parsetexi/separator.c:438
 #, c-format, perl-format
 msgid "@%s missing first argument"
 msgstr "у @%s пропущен первый аргумент"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6925 tta/C/parsetexi/separator.c:464
+#: tta/perl/Texinfo/ParserNonXS.pm:7015 tta/C/parsetexi/separator.c:458
 #, c-format
 msgid "no argument specified for @U"
 msgstr "не задан аргумент для @U"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6928 tta/C/parsetexi/separator.c:473
+#: tta/perl/Texinfo/ParserNonXS.pm:7018 tta/C/parsetexi/separator.c:467
 #, c-format, perl-format
 msgid "non-hex digits in argument for @U: %s"
 msgstr "найдены не шестнадцатеричные цифры в аргументе для @U: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6933 tta/C/parsetexi/separator.c:478
+#: tta/perl/Texinfo/ParserNonXS.pm:7023 tta/C/parsetexi/separator.c:472
 #, c-format, perl-format
 msgid "fewer than four hex digits in argument for @U: %s"
 msgstr ""
 "количество шестнадцатеричных цифр в аргументе больше четырёх для @U : %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6954 tta/C/parsetexi/separator.c:499
+#: tta/perl/Texinfo/ParserNonXS.pm:7044 tta/C/parsetexi/separator.c:493
 #, c-format, perl-format
 msgid "argument for @U exceeds Unicode maximum 0x10FFFF: %s"
 msgstr "аргумент @U превышает максимальное значение 0x10FFFF Юникода: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6965 tta/C/parsetexi/separator.c:514
+#: tta/perl/Texinfo/ParserNonXS.pm:7055 tta/C/parsetexi/separator.c:508
 #, c-format, perl-format
 msgid "command @%s does not accept arguments"
 msgstr "команда @%s не допускает аргументов"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7000 tta/C/parsetexi/separator.c:566
+#: tta/perl/Texinfo/ParserNonXS.pm:7089 tta/C/parsetexi/separator.c:562
 #, c-format, perl-format
 msgid "misplaced }"
 msgstr "здесь не должно быть }"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7218 tta/perl/Texinfo/ParserNonXS.pm:7308
-#: tta/perl/Texinfo/ParserNonXS.pm:8109 tta/C/parsetexi/parser.c:1535
-#: tta/C/parsetexi/parser.c:1690 tta/C/parsetexi/parser.c:2790
+#: tta/perl/Texinfo/ParserNonXS.pm:7308 tta/perl/Texinfo/ParserNonXS.pm:7398
+#: tta/perl/Texinfo/ParserNonXS.pm:8206 tta/C/parsetexi/parser.c:1533
+#: tta/C/parsetexi/parser.c:1690 tta/C/parsetexi/parser.c:2822
 #, c-format, perl-format
 msgid "expected @end %s"
 msgstr "ожидался @end %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7238 tta/perl/Texinfo/ParserNonXS.pm:7326
-#: tta/C/parsetexi/parser.c:1595 tta/C/parsetexi/parser.c:1728
+#: tta/perl/Texinfo/ParserNonXS.pm:7328 tta/perl/Texinfo/ParserNonXS.pm:7416
+#: tta/C/parsetexi/parser.c:1593 tta/C/parsetexi/parser.c:1728
 #, c-format, perl-format
 msgid "@end %s should only appear at the beginning of a line"
 msgstr "@end %s должен появляться только в начале строки"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7245 tta/C/parsetexi/parser.c:1611
+#: tta/perl/Texinfo/ParserNonXS.pm:7335 tta/C/parsetexi/parser.c:1609
 #, c-format, perl-format
 msgid "macro `%s' previously defined"
 msgstr "макрос «%s» был определён раньше"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7248 tta/C/parsetexi/parser.c:1614
+#: tta/perl/Texinfo/ParserNonXS.pm:7338 tta/C/parsetexi/parser.c:1612
 #, c-format, perl-format
 msgid "here is the previous definition of `%s'"
 msgstr "место предыдущего определения «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7255 tta/C/parsetexi/parser.c:1621
+#: tta/perl/Texinfo/ParserNonXS.pm:7345 tta/C/parsetexi/parser.c:1619
 #, c-format, perl-format
 msgid "redefining Texinfo language command: @%s"
 msgstr "переопределение команды языка Texinfo: @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7459 tta/C/parsetexi/parser.c:1964
+#: tta/perl/Texinfo/ParserNonXS.pm:7548 tta/C/parsetexi/parser.c:1974
 #, c-format
 msgid "unexpected @"
 msgstr "неожиданный символ @"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7513 tta/C/parsetexi/parser.c:2045
+#: tta/perl/Texinfo/ParserNonXS.pm:7602 tta/C/parsetexi/parser.c:2055
 #, c-format, perl-format
 msgid ""
 "value call nested too deeply (set MAX_MACRO_CALL_NESTING to override; "
@@ -3474,387 +3469,438 @@ msgstr ""
 "вызов макроса вложен слишком глубоко (можно изменить через "
 "MAX_MACRO_CALL_NESTING; текущее значение: %d)"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7584 tta/C/parsetexi/parser.c:2157
+#: tta/perl/Texinfo/ParserNonXS.pm:7666 tta/C/parsetexi/parser.c:2167
 #, c-format, perl-format
 msgid "unknown command `%s'"
 msgstr "неизвестная команда «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7619 tta/C/parsetexi/parser.c:2190
+#: tta/perl/Texinfo/ParserNonXS.pm:7701 tta/C/parsetexi/parser.c:2200
 #, c-format, perl-format
 msgid "command `@%s' must not be followed by new line"
 msgstr "после команды «@%s» не должно быть новой строки"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7728 tta/C/parsetexi/parser.c:2361
+#: tta/perl/Texinfo/ParserNonXS.pm:7807 tta/C/parsetexi/parser.c:2369
 #, c-format, perl-format
 msgid "undefined flag: %s"
 msgstr "неопределенный флаг: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7747 tta/C/parsetexi/parser.c:2401
+#: tta/perl/Texinfo/ParserNonXS.pm:7826 tta/C/parsetexi/parser.c:2409
 #, c-format, perl-format
 msgid "bad syntax for @%s"
 msgstr "некорректный синтаксис для @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7755 tta/C/parsetexi/parser.c:2411
+#: tta/perl/Texinfo/ParserNonXS.pm:7836 tta/C/parsetexi/parser.c:2431
+#: tta/C/parsetexi/parser.c:2442
 #, c-format, perl-format
 msgid "@%s is obsolete"
 msgstr "@%s устарела"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7779 tta/C/parsetexi/parser.c:2439
+#: tta/perl/Texinfo/ParserNonXS.pm:7839 tta/C/parsetexi/parser.c:2434
+#, c-format, perl-format
+msgid "further warnings for @%s suppressed"
+msgstr ""
+
+#: tta/perl/Texinfo/ParserNonXS.pm:7865 tta/C/parsetexi/parser.c:2471
 #, c-format, perl-format
 msgid "@%s should only appear at the beginning of a line"
 msgstr "@%s должен появляться только в начале строки"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7930 tta/C/parsetexi/parser.c:2592
+#: tta/perl/Texinfo/ParserNonXS.pm:8029 tta/C/parsetexi/parser.c:2624
 #, c-format
 msgid "superfluous arguments for node"
 msgstr "лишние аргументы у ноды"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8211 tta/C/parsetexi/handle_commands.c:262
+#: tta/perl/Texinfo/ParserNonXS.pm:8331 tta/C/parsetexi/handle_commands.c:306
 #, c-format
 msgid "@set requires a name"
 msgstr "@set нужно указать имя"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8224 tta/C/parsetexi/handle_commands.c:296
+#: tta/perl/Texinfo/ParserNonXS.pm:8342 tta/C/parsetexi/handle_commands.c:333
 #, c-format
 msgid "@clear requires a name"
 msgstr "@clear нужно указать имя"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8238 tta/C/parsetexi/handle_commands.c:326
+#: tta/perl/Texinfo/ParserNonXS.pm:8354 tta/C/parsetexi/handle_commands.c:356
 #, c-format
 msgid "@unmacro requires a name"
 msgstr "@unmacro нужно указать имя"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8298 tta/C/parsetexi/end_line.c:208
+#: tta/perl/Texinfo/ParserNonXS.pm:8413 tta/C/parsetexi/end_line.c:207
 #, c-format, perl-format
 msgid "environment command %s as argument to @alias"
 msgstr "команда окружения %s в качестве аргумента для @alias"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8307 tta/C/parsetexi/end_line.c:217
+#: tta/perl/Texinfo/ParserNonXS.pm:8422 tta/C/parsetexi/end_line.c:216
 #, c-format, perl-format
 msgid "recursive alias definition of %s through %s ignored"
 msgstr "игнорируется рекурсивное определение псевдонима с %s по %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8334 tta/C/parsetexi/end_line.c:288
+#: tta/perl/Texinfo/ParserNonXS.pm:8449 tta/C/parsetexi/end_line.c:287
 #, c-format, perl-format
 msgid "cannot redefine with @definfoenclose: %s"
 msgstr "невозможно переопределить @definfoenclose: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8358 tta/C/parsetexi/end_line.c:311
+#: tta/perl/Texinfo/ParserNonXS.pm:8473 tta/C/parsetexi/end_line.c:310
 #, c-format, perl-format
 msgid "bad argument to @definfoenclose"
 msgstr "некорректный аргумент для @definfoenclose"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8364 tta/C/parsetexi/end_line.c:322
+#: tta/perl/Texinfo/ParserNonXS.pm:8479 tta/C/parsetexi/end_line.c:321
 #, c-format
 msgid "empty @columnfractions"
 msgstr "пустой @columnfractions"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8372 tta/C/parsetexi/end_line.c:342
+#: tta/perl/Texinfo/ParserNonXS.pm:8487 tta/C/parsetexi/end_line.c:341
 #, c-format, perl-format
 msgid "column fraction not a number: %s"
 msgstr "часть столбца не является числом: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8381 tta/C/parsetexi/end_line.c:362
+#: tta/perl/Texinfo/ParserNonXS.pm:8496 tta/C/parsetexi/end_line.c:361
 #, c-format, perl-format
 msgid "@sp arg must be numeric, not `%s'"
 msgstr "@sp аргумент должен быть числовым, а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8393 tta/C/parsetexi/end_line.c:408
+#: tta/perl/Texinfo/ParserNonXS.pm:8508 tta/C/parsetexi/end_line.c:407
 #, c-format, perl-format
 msgid "reserved index name %s"
 msgstr "зарезервированное имя алфавитного указателя %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8434 tta/C/parsetexi/end_line.c:449
+#: tta/perl/Texinfo/ParserNonXS.pm:8549 tta/C/parsetexi/end_line.c:448
 #, c-format, perl-format
 msgid "unknown source index in @%s: %s"
 msgstr "неизвестный источник алфавитного указателя в @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8437 tta/C/parsetexi/end_line.c:452
+#: tta/perl/Texinfo/ParserNonXS.pm:8552 tta/C/parsetexi/end_line.c:451
 #, c-format, perl-format
 msgid "unknown destination index in @%s: %s"
 msgstr "неизвестное назначение алфавитного указателя в @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8453 tta/C/parsetexi/end_line.c:472
+#: tta/perl/Texinfo/ParserNonXS.pm:8568 tta/C/parsetexi/end_line.c:471
 #, c-format, perl-format
 msgid "@%s leads to a merging of %s in itself, ignoring"
 msgstr "@%s ведёт к слиянию %s с самим собой, игнорируется"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8470 tta/C/parsetexi/end_line.c:500
+#: tta/perl/Texinfo/ParserNonXS.pm:8585 tta/C/parsetexi/end_line.c:499
 #, c-format, perl-format
 msgid "unknown index `%s' in @printindex"
 msgstr "неизвестный алфавитный указатель «%s» в @printindex"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8478 tta/C/parsetexi/end_line.c:507
+#: tta/perl/Texinfo/ParserNonXS.pm:8593 tta/C/parsetexi/end_line.c:506
 #, c-format, perl-format
 msgid "printing an index `%s' merged in another one, `%s'"
 msgstr "выводится алфавитный указатель «%s», объединённый в другой — «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8486 tta/C/parsetexi/end_line.c:513
+#: tta/perl/Texinfo/ParserNonXS.pm:8601 tta/C/parsetexi/end_line.c:512
 #, c-format, perl-format
 msgid "printindex before document beginning: @printindex %s"
 msgstr "printindex до начала документа: @printindex %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8500 tta/C/parsetexi/end_line.c:546
+#: tta/perl/Texinfo/ParserNonXS.pm:8615 tta/C/parsetexi/end_line.c:545
 #, c-format, perl-format
 msgid "Only @fonttextsize 10 or 11 is supported, not `%s'"
 msgstr "Поддерживаются только @fonttextsize 10 или 11, а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8508 tta/C/parsetexi/end_line.c:557
+#: tta/perl/Texinfo/ParserNonXS.pm:8623 tta/C/parsetexi/end_line.c:556
 #, c-format, perl-format
 msgid "@footnotestyle arg must be `separate' or `end', not `%s'"
 msgstr ""
 "значением аргумента @footnotestyle должно быть «separate» или «end», а не "
 "«%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8516 tta/C/parsetexi/end_line.c:569
+#: tta/perl/Texinfo/ParserNonXS.pm:8631 tta/C/parsetexi/end_line.c:568
 #, c-format, perl-format
 msgid "@setchapternewpage arg must be `on', `off' or `odd', not `%s'"
 msgstr ""
 "значением аргумента @setchapternewpage должно быть «on», «off» или «odd», а "
 "не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8524 tta/C/parsetexi/end_line.c:580
+#: tta/perl/Texinfo/ParserNonXS.pm:8639 tta/C/parsetexi/end_line.c:579
 #, c-format, perl-format
 msgid "bad argument to @need: %s"
 msgstr "неверный аргумент для @need: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8534 tta/perl/Texinfo/ParserNonXS.pm:8539
-#: tta/C/parsetexi/end_line.c:590
+#: tta/perl/Texinfo/ParserNonXS.pm:8650 tta/perl/Texinfo/ParserNonXS.pm:8655
+#: tta/C/parsetexi/end_line.c:589
 #, c-format, perl-format
 msgid "@paragraphindent arg must be numeric/`none'/`asis', not `%s'"
 msgstr ""
 "@paragraphindent аргумент должен быть числовым/«none»/«asis», а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8547 tta/C/parsetexi/end_line.c:601
+#: tta/perl/Texinfo/ParserNonXS.pm:8663 tta/C/parsetexi/end_line.c:600
 #, c-format, perl-format
 msgid "@firstparagraphindent arg must be `none' or `insert', not `%s'"
 msgstr ""
 "@firstparagraphindent аргумент должен быть «none» или «insert», а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8557 tta/C/parsetexi/end_line.c:611
+#: tta/perl/Texinfo/ParserNonXS.pm:8673 tta/C/parsetexi/end_line.c:610
 #, c-format, perl-format
 msgid "@exampleindent arg must be numeric/`asis', not `%s'"
 msgstr "@exampleindent аргумент должен быть числовым/«asis», а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8569 tta/C/parsetexi/end_line.c:627
+#: tta/perl/Texinfo/ParserNonXS.pm:8685 tta/C/parsetexi/end_line.c:626
 #, c-format, perl-format
 msgid "expected @%s on or off, not `%s'"
 msgstr "ожидался @%s on или off, а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8578 tta/C/parsetexi/end_line.c:647
+#: tta/perl/Texinfo/ParserNonXS.pm:8694 tta/C/parsetexi/end_line.c:646
 #, c-format, perl-format
 msgid "@kbdinputstyle arg must be `code'/`example'/`distinct', not `%s'"
 msgstr ""
 "@kbdinputstyle аргумент должен быть «code»/«example»/«distinct», а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8586 tta/C/parsetexi/end_line.c:659
+#: tta/perl/Texinfo/ParserNonXS.pm:8702 tta/C/parsetexi/end_line.c:658
 #, c-format, perl-format
 msgid "@allowcodebreaks arg must be `true' or `false', not `%s'"
 msgstr "@allowcodebreaks аргумент должен быть «true» или «false», а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8594 tta/C/parsetexi/end_line.c:671
+#: tta/perl/Texinfo/ParserNonXS.pm:8710 tta/C/parsetexi/end_line.c:670
 #, c-format, perl-format
 msgid "@urefbreakstyle arg must be `after'/`before'/`none', not `%s'"
 msgstr ""
 "@urefbreakstyle аргумент должен быть «after»/«before»/«none», а не «%s»"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8612 tta/C/parsetexi/end_line.c:534
+#: tta/perl/Texinfo/ParserNonXS.pm:8728 tta/C/parsetexi/end_line.c:533
 #, c-format, perl-format
 msgid "@%s arg must be `top' or `bottom', not `%s'"
 msgstr "@%s аргумент должен быть «top» или «bottom», а не «%s»"
 
-#: tta/perl/Texinfo/Report.pm:74 tta/C/main/errors.c:149
+#: tta/perl/Texinfo/Report.pm:74 tta/C/main/errors.c:148
 #, c-format, perl-format
 msgctxt "Texinfo source file warning in macro"
 msgid "warning: %s (possibly involving @%s)"
 msgstr "предупреждение: %s (возможно привлекает @%s)"
 
-#: tta/perl/Texinfo/Report.pm:78 tta/C/main/errors.c:156
+#: tta/perl/Texinfo/Report.pm:78 tta/C/main/errors.c:155
 #, c-format, perl-format
 msgctxt "Texinfo source file error in macro"
 msgid "%s (possibly involving @%s)"
 msgstr "%s (возможно привлекает @%s)"
 
-#: tta/perl/Texinfo/Report.pm:84 tta/C/main/errors.c:176
+#: tta/perl/Texinfo/Report.pm:84 tta/C/main/errors.c:175
 #, c-format, perl-format
 msgctxt "Texinfo source file warning"
 msgid "warning: %s"
 msgstr "предупреждение: %s"
 
-#: tta/perl/Texinfo/Report.pm:137 tta/C/main/errors.c:253
+#: tta/perl/Texinfo/Report.pm:137 tta/C/main/errors.c:252
 #, c-format, perl-format
 msgctxt "whole document warning"
 msgid "%s: warning: %s"
 msgstr "%s: предупреждение: %s"
 
-#: tta/perl/Texinfo/Report.pm:145 tta/C/main/errors.c:273
+#: tta/perl/Texinfo/Report.pm:145 tta/C/main/errors.c:272
 #, c-format, perl-format
 msgctxt "whole document warning"
 msgid "warning: %s"
 msgstr "предупреждение: %s"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:112
-#: tta/C/structuring_transfo/structuring.c:156
+#: tta/perl/Texinfo/StructuringNonXS.pm:116
+#: tta/C/structuring_transfo/structuring.c:162
 #, c-format, perl-format
 msgid "raising the section level of @%s which is too low"
 msgstr "повышается уровень раздел @%s, так как слишком мал"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:165
-#: tta/C/structuring_transfo/structuring.c:238
+#: tta/perl/Texinfo/StructuringNonXS.pm:169
+#: tta/C/structuring_transfo/structuring.c:244
 #, c-format, perl-format
 msgid "no chapter-level command before @%s"
 msgstr "отсутствует команда chapter-level до @%s"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:170
-#: tta/C/structuring_transfo/structuring.c:245
+#: tta/perl/Texinfo/StructuringNonXS.pm:174
+#: tta/C/structuring_transfo/structuring.c:251
 #, c-format, perl-format
 msgid "lowering the section level of @%s appearing after a lower element"
 msgstr ""
 "понижается уровень раздела @%s, появившегося после понижающего элемента"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:290
-#: tta/C/structuring_transfo/structuring.c:416
+#: tta/perl/Texinfo/StructuringNonXS.pm:295
+#: tta/C/structuring_transfo/structuring.c:422
 #, c-format, perl-format
 msgid "no sectioning command associated with @%s"
 msgstr "отсутствует команда раздела, связанная с @%s"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:339
-#: tta/C/structuring_transfo/structuring.c:491
+#: tta/perl/Texinfo/StructuringNonXS.pm:317 tta/C/main/targets.c:77
+#: tta/C/main/targets.c:189
+#, c-format, perl-format
+msgid "@%s `%s' previously defined"
+msgstr "@%s «%s» было определено раньше"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:323 tta/C/main/targets.c:84
+#: tta/C/main/targets.c:195
+#, c-format, perl-format
+msgid "here is the previous definition as @%s"
+msgstr "место предыдущего определения @%s"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:437
+#: tta/C/structuring_transfo/structuring.c:508
 #, c-format, perl-format
 msgid "@%s `%s' already added target"
 msgstr ""
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:343
-#: tta/perl/Texinfo/TransformationsNonXS.pm:463
-#: tta/C/structuring_transfo/structuring.c:496
-#: tta/C/structuring_transfo/transformations.c:811
+#: tta/perl/Texinfo/StructuringNonXS.pm:441
+#: tta/perl/Texinfo/StructuringNonXS.pm:718
+#: tta/C/structuring_transfo/structuring.c:513
+#: tta/C/structuring_transfo/structuring.c:764
 #, fuzzy, c-format, perl-format
 #| msgid "bad name for @%s"
 msgid "added for @%s"
 msgstr "некорректное имя для @%s"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:384
-#: tta/C/structuring_transfo/structuring.c:527
+#: tta/perl/Texinfo/StructuringNonXS.pm:712
+#: tta/C/structuring_transfo/structuring.c:758
+#, fuzzy, c-format, perl-format
+#| msgid "@%s `%s' previously defined"
+msgid "@%s `%s' already added node"
+msgstr "@%s «%s» было определено раньше"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:824
+#: tta/C/structuring_transfo/structuring.c:1028
+#, fuzzy, c-format, perl-format
+#| msgid "@%s `%s' previously defined"
+msgid "@%s `%s' already found target"
+msgstr "@%s «%s» было определено раньше"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:828
+#: tta/C/structuring_transfo/structuring.c:1033
+#, fuzzy, c-format, perl-format
+#| msgid "found file %s"
+msgid "found @%s"
+msgstr "файл %s найден"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:900
+#: tta/C/structuring_transfo/structuring.c:1182
+#, c-format, perl-format
+msgid "modifying node relations of `%s' to reference `%s'"
+msgstr ""
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:970
+#: tta/C/structuring_transfo/structuring.c:1259
 #, c-format, perl-format
 msgid "@%s not empty"
 msgstr "@%s не пуст"
 
+#: tta/perl/Texinfo/StructuringNonXS.pm:991
+#: tta/C/structuring_transfo/structuring.c:1289
+#, c-format
+msgid "multiple node @nodedescription"
+msgstr "несколько нод @nodedescription"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:1002
+#: tta/C/structuring_transfo/structuring.c:1303
+#, c-format
+msgid "multiple node @nodedescriptionblock"
+msgstr "несколько нод @nodedescriptionblock"
+
 #  здесь %s может быть `cross' или `menu'
-#: tta/perl/Texinfo/StructuringNonXS.pm:409 tta/perl/Texinfo/Structuring.pm:163
-#: tta/C/structuring_transfo/structuring.c:550
-#: tta/C/structuring_transfo/structuring.c:2101
+#: tta/perl/Texinfo/StructuringNonXS.pm:1029
+#: tta/perl/Texinfo/Structuring.pm:170
+#: tta/C/structuring_transfo/structuring.c:1328
+#: tta/C/structuring_transfo/structuring.c:2880
 #, c-format, perl-format
 msgid "@%s reference to nonexistent node `%s'"
 msgstr "@%s ссылается на несуществующую ноду «%s»"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:417
-#: tta/C/structuring_transfo/structuring.c:564
+#: tta/perl/Texinfo/StructuringNonXS.pm:1037
+#: tta/C/structuring_transfo/structuring.c:1341
 #, c-format, perl-format
 msgid "@%s entry node name `%s' different from %s name `%s'"
 msgstr "@%s имя появившейся ноды «%s» отличается от %s имени «%s»"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:531
-#: tta/C/structuring_transfo/structuring.c:965
+#: tta/perl/Texinfo/StructuringNonXS.pm:1151
+#: tta/C/structuring_transfo/structuring.c:1744
 #, c-format, perl-format
 msgid "node `%s' unreferenced"
 msgstr "узел «%s» не имеет ссылки"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:542
-#: tta/C/structuring_transfo/structuring.c:982
+#: tta/perl/Texinfo/StructuringNonXS.pm:1162
+#: tta/C/structuring_transfo/structuring.c:1761
 #, fuzzy, c-format, perl-format
 #| msgid "node `%s' appears in its own menus"
 msgid "node `%s' not in menu"
 msgstr "нода «%s» появляется в своих собственных меню"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:756
-#: tta/C/structuring_transfo/structuring.c:1334
+#: tta/perl/Texinfo/StructuringNonXS.pm:1349
+#: tta/C/structuring_transfo/structuring.c:2086
 #, fuzzy, c-format, perl-format
 #| msgid "node `%s' is %s for `%s' in menu but not in sectioning"
 msgid "node `%s' in menu in `%s' but not under it in sectioning"
 msgstr "нода «%s» соответствует %s для «%s» в меню, но не в разделах"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:763
-#: tta/C/structuring_transfo/structuring.c:1356
+#: tta/perl/Texinfo/StructuringNonXS.pm:1356
+#: tta/C/structuring_transfo/structuring.c:2108
 #, fuzzy, c-format, perl-format
 #| msgid "node %s `%s' in menu `%s' and in sectioning `%s' differ"
 msgid "node `%s' in menu in `%s' but under `%s' in sectioning"
 msgstr "нода %s «%s» в меню «%s» и в разделах «%s» различна"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:848
-#: tta/C/structuring_transfo/structuring.c:1476
+#: tta/perl/Texinfo/StructuringNonXS.pm:1440
+#: tta/C/structuring_transfo/structuring.c:2228
 #, fuzzy, c-format, perl-format
 #| msgid "node `%s' unreferenced"
 msgid "node `%s' in menu where `%s' expected"
 msgstr "узел «%s» не имеет ссылки"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:855
-#: tta/C/structuring_transfo/structuring.c:1489
+#: tta/perl/Texinfo/StructuringNonXS.pm:1447
+#: tta/C/structuring_transfo/structuring.c:2241
 #, fuzzy, c-format, perl-format
 #| msgid "unreferenced node `%s'"
 msgid "unexpected node `%s' in menu"
 msgstr "на ноду «%s» нет ссылок"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:957
-#: tta/C/structuring_transfo/structuring.c:1631
+#: tta/perl/Texinfo/StructuringNonXS.pm:1552
+#: tta/C/structuring_transfo/structuring.c:2388
 #, fuzzy, c-format, perl-format
 #| msgid "node `%s' lacks menu item for `%s' despite being its Up target"
 msgid "node `%s' lacks menu item for `%s' but is above it in sectioning"
 msgstr "нода «%s» не имеет пункта меню для «%s», хотя на неё ссылается цель Up"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:1000
-#: tta/perl/Texinfo/StructuringNonXS.pm:1020
-#: tta/perl/Texinfo/StructuringNonXS.pm:1036
-#: tta/C/structuring_transfo/structuring.c:1703
-#: tta/C/structuring_transfo/structuring.c:1733
-#: tta/C/structuring_transfo/structuring.c:1758
+#: tta/perl/Texinfo/StructuringNonXS.pm:1601
+#: tta/perl/Texinfo/StructuringNonXS.pm:1621
+#: tta/perl/Texinfo/StructuringNonXS.pm:1637
+#: tta/C/structuring_transfo/structuring.c:2469
+#: tta/C/structuring_transfo/structuring.c:2499
+#: tta/C/structuring_transfo/structuring.c:2524
 #, c-format, perl-format
 msgid "node %s pointer for `%s' is `%s' but %s is `%s' in menu"
 msgstr ""
 "нода %s указатель для «%s» соответствует «%s», но %s соответствует «%s» в "
 "меню"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:1213
-#: tta/C/structuring_transfo/structuring.c:1998
+#: tta/perl/Texinfo/StructuringNonXS.pm:1815
+#: tta/C/structuring_transfo/structuring.c:2763
 #, c-format, perl-format
 msgid "%s pointer `%s' (for node `%s') different from %s name `%s'"
 msgstr "%s указатель «%s» (для ноды «%s») отличается от %s с именем «%s»"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:1224
-#: tta/C/structuring_transfo/structuring.c:2019
+#: tta/perl/Texinfo/StructuringNonXS.pm:1826
+#: tta/C/structuring_transfo/structuring.c:2785
 #, c-format, perl-format
 msgid "%s reference to nonexistent `%s'"
 msgstr "%s ссылается на несуществующий «%s»"
 
-#: tta/perl/Texinfo/Structuring.pm:175
-#: tta/C/structuring_transfo/structuring.c:2121
+#: tta/perl/Texinfo/Structuring.pm:181
+#: tta/C/structuring_transfo/structuring.c:2899
 #, c-format, perl-format
 msgid "@%s to `%s', different from %s name `%s'"
 msgstr "@%s на «%s», отличается от %s с именем «%s»"
 
-#: tta/perl/Texinfo/Structuring.pm:680
-#: tta/C/structuring_transfo/structuring.c:2677
+#: tta/perl/Texinfo/Structuring.pm:707
+#: tta/C/structuring_transfo/structuring.c:3467
 #, c-format, perl-format
 msgid "node `%s' appears in its own menus"
 msgstr "нода «%s» появляется в своих собственных меню"
 
-#: tta/perl/Texinfo/TransformationsNonXS.pm:457
-#: tta/C/structuring_transfo/transformations.c:805
-#, fuzzy, c-format, perl-format
-#| msgid "@%s `%s' previously defined"
-msgid "@%s `%s' already added node"
-msgstr "@%s «%s» было определено раньше"
-
-#: tta/perl/Texinfo/Transformations.pm:162
-#: tta/C/structuring_transfo/transformations.c:1606
+#: tta/perl/Texinfo/Transformations.pm:160
+#: tta/C/structuring_transfo/transformations.c:1019
 #, c-format, perl-format
 msgid "could not protect hash character in @%s"
 msgstr "невозможно защитить хэш-символ в @%s"
 
-#: tta/perl/Texinfo/Translations.pm:178 tta/C/main/translations.c:262
+#: tta/perl/Texinfo/Translations.pm:178 tta/C/main/translations.c:280
 msgid "Cannot switch to a locale compatible with document strings translations"
 msgstr ""
 
-#: tta/perl/Texinfo/Translations.pm:184 tta/C/main/translations.c:272
+#: tta/perl/Texinfo/Translations.pm:184 tta/C/main/translations.c:290
 msgid "Cannot find a locale compatible with document strings translations"
 msgstr ""
 
@@ -3941,68 +3987,74 @@ msgstr "epub3.pm: ошибка при добавлении %s в архив"
 msgid "epub3.pm: error writing archive %s"
 msgstr "epub3.pm: ошибка записи в архив %s"
 
-#: tta/perl/ext/highlight_syntax.pm:140 tta/perl/ext/highlight_syntax.pm:415
+#: tta/perl/ext/highlight_syntax.pm:140 tta/perl/ext/highlight_syntax.pm:420
 #, perl-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:176 tta/perl/ext/highlight_syntax.pm:194
+#: tta/perl/ext/highlight_syntax.pm:179 tta/perl/ext/highlight_syntax.pm:197
 #, perl-format
 msgid "%s: %s: cannot parse language line"
 msgstr "%s: %s: невозможно разобрать строку языка"
 
-#: tta/perl/ext/highlight_syntax.pm:205
+#: tta/perl/ext/highlight_syntax.pm:203
+#, fuzzy, perl-format
+#| msgid "tex4ht.pm: closing communication failed: %s: %s"
+msgid "%s: closing communication failed (%s): %s: %s"
+msgstr "tex4ht.pm: ошибка при закрытии связи: %s: %s"
+
+#: tta/perl/ext/highlight_syntax.pm:211
 #, perl-format
 msgid "%s: no highlighted language found"
 msgstr "%s: язык раскраски не найден"
 
-#: tta/perl/ext/highlight_syntax.pm:425
+#: tta/perl/ext/highlight_syntax.pm:430
 #, perl-format
 msgid "%s: error closing input: %s"
 msgstr "%s: ошибка при закрытии ввода: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:436
+#: tta/perl/ext/highlight_syntax.pm:441
 #, perl-format
 msgid "%s: error closing output: %s"
 msgstr "%s: ошибка при закрытии вывода: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:441
+#: tta/perl/ext/highlight_syntax.pm:446
 #, perl-format
 msgid "%s: error closing errors: %s"
 msgstr "%s: ошибка при закрытии потока ошибок: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:449
+#: tta/perl/ext/highlight_syntax.pm:454
 #, perl-format
 msgid "%s: errors: %s"
 msgstr "%s: ошибки: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:453
+#: tta/perl/ext/highlight_syntax.pm:458
 #, perl-format
 msgid "  %s"
 msgstr "  %s"
 
-#: tta/perl/ext/highlight_syntax.pm:501
+#: tta/perl/ext/highlight_syntax.pm:506
 #, fuzzy, perl-format
 #| msgid "highlight_syntax.pm: could not open %s: %s"
 msgid "highlight_syntax.pm: could not make directory %s: %s"
 msgstr "highlight_syntax.pm: невозможно открыть %s: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:526 tta/perl/ext/highlight_syntax.pm:598
+#: tta/perl/ext/highlight_syntax.pm:531 tta/perl/ext/highlight_syntax.pm:603
 #, perl-format
 msgid "highlight_syntax.pm: could not open %s: %s"
 msgstr "highlight_syntax.pm: невозможно открыть %s: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:558 tta/perl/ext/highlight_syntax.pm:654
+#: tta/perl/ext/highlight_syntax.pm:563 tta/perl/ext/highlight_syntax.pm:659
 #, perl-format
 msgid "highlight_syntax.pm: error on closing %s: %s"
 msgstr "highlight_syntax.pm: ошибка при закрытии %s: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:587
+#: tta/perl/ext/highlight_syntax.pm:592
 #, perl-format
 msgid "highlight_syntax.pm: command did not succeed: %s"
 msgstr "highlight_syntax.pm: ошибка выполнения команды: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:633
+#: tta/perl/ext/highlight_syntax.pm:638
 #, perl-format
 msgid ""
 "highlight_syntax.pm: %s: %d separators; expected %d, the number of fragments "
@@ -4011,222 +4063,222 @@ msgstr ""
 "highlight_syntax.pm: %s: %d разделителей; ожидалось %d, количество "
 "фрагментов +1"
 
-#: tta/perl/ext/highlight_syntax.pm:640
+#: tta/perl/ext/highlight_syntax.pm:645
 #, perl-format
 msgid "highlight_syntax.pm: %s: end of @%s item %d not found"
 msgstr "highlight_syntax.pm: %s: не найден конец @%s элемента %d"
 
-#: tta/perl/ext/highlight_syntax.pm:649
+#: tta/perl/ext/highlight_syntax.pm:654
 #, perl-format
 msgid "highlight_syntax.pm: %s: retrieved %d items in HTML; expected %d"
 msgstr "highlight_syntax.pm: %s: получено %d элементов в HTML; ожидалось %d"
 
-#: tta/perl/ext/highlight_syntax.pm:711
+#: tta/perl/ext/highlight_syntax.pm:719
 #, perl-format
 msgid "highlight_syntax.pm: output has HTML item for @%s but no language %s"
 msgstr ""
 "highlight_syntax.pm: в выводе есть элемент HTML для @%s, но нет языка %s"
 
-#: tta/perl/ext/highlight_syntax.pm:807
+#: tta/perl/ext/highlight_syntax.pm:835
 #, perl-format
 msgid "highlight_syntax.pm: output has no HTML item for @%s %s %s"
 msgstr "highlight_syntax.pm: в выводе нет элемента HTML для @%s %s %s"
 
-#: tta/perl/ext/latex2html.pm:119
+#: tta/perl/ext/latex2html.pm:115
 #, perl-format
 msgid "l2h: could not open latex file %s for writing: %s"
 msgstr "l2h: невозможно открыть файл latex %s для записи: %s"
 
-#: tta/perl/ext/latex2html.pm:151
+#: tta/perl/ext/latex2html.pm:147
 #, fuzzy, perl-format
 #| msgid "error on closing frame file %s: %s"
 msgid "l2h: error on closing latex file %s: %s"
 msgstr "ошибка при закрытии файла frame %s: %s"
 
-#: tta/perl/ext/latex2html.pm:381
+#: tta/perl/ext/latex2html.pm:376
 #, perl-format
 msgid "latex2html.pm: processing produced %d items in HTML; expected %d"
 msgstr "latex2html.pm: при работе создано %d пунктов в HTML; ожидалось %d"
 
-#: tta/perl/ext/latex2html.pm:419
+#: tta/perl/ext/latex2html.pm:411
 #, perl-format
 msgid "l2h: L2H_TMP directory contains a dot"
 msgstr "l2h: имя каталога L2H_TMP содержит точку"
 
-#: tta/perl/ext/latex2html.pm:425
+#: tta/perl/ext/latex2html.pm:417
 #, perl-format
 msgid "l2h: current directory contains a dot"
 msgstr "l2h: имя текущего каталога содержит точку"
 
-#: tta/perl/ext/latex2html.pm:432
+#: tta/perl/ext/latex2html.pm:424
 #, perl-format
 msgid "l2h: command not set"
 msgstr "l2h: команда не задана"
 
-#: tta/perl/ext/latex2html.pm:490
+#: tta/perl/ext/latex2html.pm:481
 #, perl-format
 msgid "l2h: command did not succeed: %s"
 msgstr "l2h: ошибка выполнения команды: %s"
 
-#: tta/perl/ext/latex2html.pm:525
+#: tta/perl/ext/latex2html.pm:514
 #, perl-format
 msgid "l2h: could not open %s: %s"
 msgstr "l2h: невозможно открыть %s: %s"
 
-#: tta/perl/ext/latex2html.pm:557
+#: tta/perl/ext/latex2html.pm:546
 #, perl-format
 msgid "latex2html.pm: end of @%s text %d not found"
 msgstr "latex2html.pm: не найден конец @%s текста %d"
 
-#: tta/perl/ext/latex2html.pm:565
+#: tta/perl/ext/latex2html.pm:554
 #, fuzzy, perl-format
 #| msgid "error on closing frame file %s: %s"
 msgid "l2h: error on closing html file %s: %s"
 msgstr "ошибка при закрытии файла frame %s: %s"
 
-#: tta/perl/ext/latex2html.pm:640
+#: tta/perl/ext/latex2html.pm:624
 #, perl-format
 msgid "l2h: could not extract the fragment %d for @%s, text %d, from HTML"
 msgstr "l2h: невозможно извлечь фрагмент %d для @%s, текст %d из HTML"
 
-#: tta/perl/ext/latex2html.pm:707
+#: tta/perl/ext/latex2html.pm:690
 #, fuzzy, perl-format
 #| msgid "l2h: could not compile %s: %s"
 msgid "l2h: could not unlink file %s: %s"
 msgstr "l2h: невозможно скомпилировать %s: %s"
 
-#: tta/perl/ext/latex2html.pm:745
+#: tta/perl/ext/latex2html.pm:728
 #, perl-format
 msgid "l2h: could not compile %s: %s"
 msgstr "l2h: невозможно скомпилировать %s: %s"
 
-#: tta/perl/ext/latex2html.pm:750
+#: tta/perl/ext/latex2html.pm:733
 #, perl-format
 msgid "l2h: could not load %s: %s"
 msgstr "l2h: невозможно загрузить %s: %s"
 
-#: tta/perl/ext/latex2html.pm:754
+#: tta/perl/ext/latex2html.pm:737
 #, perl-format
 msgid "l2h: error loading %s"
 msgstr "l2h: ошибка загрузки %s"
 
-#: tta/perl/ext/latex2html.pm:774
+#: tta/perl/ext/latex2html.pm:758
 #, perl-format
 msgid "l2h: could not open %s for writing: %s"
 msgstr "l2h: невозможно открыть %s для записи: %s"
 
-#: tta/perl/ext/latex2html.pm:805
+#: tta/perl/ext/latex2html.pm:789
 #, fuzzy, perl-format
 #| msgid "error on closing frame file %s: %s"
 msgid "l2h: error on closing cache file %s: %s"
 msgstr "ошибка при закрытии файла frame %s: %s"
 
-#: tta/perl/ext/tex4ht.pm:95
+#: tta/perl/ext/tex4ht.pm:102
 #, perl-format
 msgid "tex4ht.pm: unknown conversion type for math: %s"
 msgstr "tex4ht.pm: неизвестный тип преобразования для math: %s"
 
-#: tta/perl/ext/tex4ht.pm:104
+#: tta/perl/ext/tex4ht.pm:111
 #, perl-format
 msgid "tex4ht.pm: unknown conversion type for @tex: %s"
 msgstr "tex4ht.pm: неизвестный тип преобразования для @tex: %s"
 
-#: tta/perl/ext/tex4ht.pm:113
+#: tta/perl/ext/tex4ht.pm:120
 #, perl-format
 msgid "tex4ht.pm: unknown conversion type for @latex: %s"
 msgstr "tex4ht.pm: неизвестный тип преобразования для @latex: %s"
 
-#: tta/perl/ext/tex4ht.pm:225 tta/perl/ext/tex4ht.pm:407
+#: tta/perl/ext/tex4ht.pm:228 tta/perl/ext/tex4ht.pm:415
 #, perl-format
 msgid "tex4ht.pm: could not open %s: %s"
 msgstr "tex4ht.pm: невозможно открыть %s: %s"
 
-#: tta/perl/ext/tex4ht.pm:306
+#: tta/perl/ext/tex4ht.pm:310
 #, fuzzy, perl-format
 #| msgid "chm.pm: error on closing %s: %s"
 msgid "tex4ht.pm: error on closing %s: %s"
 msgstr "chm.pm: ошибка при закрытии %s: %s"
 
-#: tta/perl/ext/tex4ht.pm:333
+#: tta/perl/ext/tex4ht.pm:336
 #, perl-format
 msgid "tex4ht.pm: chdir %s failed: %s"
 msgstr "tex4ht.pm: ошибка при выполнении chdir %s: %s"
 
-#: tta/perl/ext/tex4ht.pm:347
+#: tta/perl/ext/tex4ht.pm:350
 #, perl-format
 msgid "tex4ht.pm: unable to return to initial directory: %s"
 msgstr "tex4ht.pm: невозможно вернуться в начальный каталог: %s"
 
-#: tta/perl/ext/tex4ht.pm:361
+#: tta/perl/ext/tex4ht.pm:363
 #, perl-format
 msgid "tex4ht.pm: output file missing: %s"
 msgstr "tex4ht.pm: отсутствует имя выходного файла: %s"
 
-#: tta/perl/ext/tex4ht.pm:389
+#: tta/perl/ext/tex4ht.pm:397
 #, perl-format
 msgid "tex4ht.pm: command failed: %s"
 msgstr "tex4ht.pm: ошибка при выполнении команды: %s"
 
-#: tta/perl/ext/tex4ht.pm:394
+#: tta/perl/ext/tex4ht.pm:402
 #, perl-format
 msgid "tex4ht.pm: closing communication failed: %s: %s"
 msgstr "tex4ht.pm: ошибка при закрытии связи: %s: %s"
 
-#: tta/perl/ext/tex4ht.pm:443
+#: tta/perl/ext/tex4ht.pm:451
 #, perl-format
 msgid "tex4ht.pm: end of %s item %d for @%s not found"
 msgstr "tex4ht.pm: не найден конец пункта %s %d для %s"
 
-#: tta/perl/ext/tex4ht.pm:452
+#: tta/perl/ext/tex4ht.pm:460
 #, perl-format
 msgid ""
 "tex4ht.pm: processing produced %d items in HTML; expected %d for format %s"
 msgstr ""
 "tex4ht.pm: при работе создано %d пунктов в HTML; ожидалось %d для формата %s"
 
-#: tta/perl/ext/tex4ht.pm:487
+#: tta/perl/ext/tex4ht.pm:490
 #, perl-format
 msgid "tex4ht.pm: output has no HTML item for @%s %s"
 msgstr "tex4ht.pm: в выводе нет элемента HTML для @%s %s"
 
-#: tta/perl/ext/tex4ht.pm:504
+#: tta/perl/ext/tex4ht.pm:507
 #, perl-format
 msgid "tex4ht.pm: output counter UNDEF; expected %d for @%s"
 msgstr "tex4ht.pm: выходной счётчик UNDEF; ожидался %d для @%s"
 
-#: tta/perl/ext/tex4ht.pm:508
+#: tta/perl/ext/tex4ht.pm:511
 #, perl-format
 msgid "tex4ht.pm: no expected items in the document for @%s"
 msgstr "tex4ht.pm: ожидаемые в документе пункты для @%s отсутствуют"
 
-#: tta/perl/ext/tex4ht.pm:515
+#: tta/perl/ext/tex4ht.pm:518
 #, perl-format
 msgid "tex4ht.pm: processing retrieved %d items in HTML; collected %d for @%s"
 msgstr "tex4ht.pm: при работе получено %d пунктов в HTML; собрано %d для @%s"
 
-#: tta/perl/texi2any.pl:656
+#: tta/perl/texi2any.pl:658
 #, perl-format
 msgid "could not read init file %s"
 msgstr "невозможно причитать файл инициализации %s"
 
-#: tta/perl/texi2any.pl:679
+#: tta/perl/texi2any.pl:681
 #, perl-format
 msgid "could not read extension file %s"
 msgstr "невозможно причитать файл расширения %s"
 
-#: tta/perl/texi2any.pl:957
+#: tta/perl/texi2any.pl:965
 #, fuzzy, perl-format
 #| msgid "ignoring unrecognized TEXINFO_OUTPUT_FORMAT value `%s'\n"
 msgid "ignoring unrecognized TEXINFO_OUTPUT_FORMAT value `%s'"
 msgstr "игнорируется неизвестное значение TEXINFO_OUTPUT_FORMAT «%s»\n"
 
-#: tta/perl/texi2any.pl:1029 tta/C/texi2any.c:2118
+#: tta/perl/texi2any.pl:1037 tta/C/texi2any.c:2157
 #, fuzzy, c-format, perl-format
 #| msgid "Usage: %s [OPTION]... TEXINFO-FILE...\n"
 msgid "Usage: %s [OPTION]... TEXINFO-FILE..."
 msgstr "Использование: %s [ПАРАМЕТР]… ФАЙЛ-TEXINFO…\n"
 
-#: tta/perl/texi2any.pl:1032 tta/C/texi2any.c:2122
+#: tta/perl/texi2any.pl:1040 tta/C/texi2any.c:2161
 #, fuzzy
 #| msgid ""
 #| "Translate Texinfo source documentation to various other formats, by "
@@ -4250,11 +4302,11 @@ msgstr ""
 "Эта программа, обычно, устанавливается по именами «makeinfo» и «texi2any»;\n"
 "её поведение одинаково и не зависит от названия.\n"
 
-#: tta/perl/texi2any.pl:1038 tta/C/texi2any.c:2128
+#: tta/perl/texi2any.pl:1046 tta/C/texi2any.c:2167
 msgid "General options:"
 msgstr "Общие параметры:"
 
-#: tta/perl/texi2any.pl:1039 tta/C/texi2any.c:2131
+#: tta/perl/texi2any.pl:1047 tta/C/texi2any.c:2170
 #, fuzzy
 #| msgid ""
 #| "      --document-language=STR locale to use in translating Texinfo "
@@ -4267,26 +4319,26 @@ msgstr ""
 "      --document-language=СТР локаль перевода ключевых слов Texinfo\n"
 "                              для выходного документа (по умолчанию C)"
 
-#: tta/perl/texi2any.pl:1041 tta/C/texi2any.c:2135
+#: tta/perl/texi2any.pl:1049 tta/C/texi2any.c:2174
 #, fuzzy, c-format, perl-format
 #| msgid "      --error-limit=NUM       quit after NUM errors (default %d)."
 msgid "      --error-limit=NUM       quit after NUM errors (default %d)"
 msgstr ""
 "      --error-limit=КОЛВО     выйти после КОЛВО ошибок (по умолчанию %d)"
 
-#: tta/perl/texi2any.pl:1043 tta/C/texi2any.c:2139
+#: tta/perl/texi2any.pl:1051 tta/C/texi2any.c:2178
 #, fuzzy
 #| msgid "      --force                 preserve output even if errors."
 msgid "      --force                 preserve output even if errors"
 msgstr "      --force                 сохранять вывод, даже если были ошибки"
 
-#: tta/perl/texi2any.pl:1044 tta/C/texi2any.c:2142
+#: tta/perl/texi2any.pl:1052 tta/C/texi2any.c:2181
 #, fuzzy
 #| msgid "      --help                  display this help and exit."
 msgid "      --help                  display this help and exit"
 msgstr "      --help                  показать эту справку и выйти"
 
-#: tta/perl/texi2any.pl:1045 tta/C/texi2any.c:2145
+#: tta/perl/texi2any.pl:1053 tta/C/texi2any.c:2184
 #, fuzzy
 #| msgid ""
 #| "      --no-validate           suppress node cross-reference validation."
@@ -4294,14 +4346,14 @@ msgid "      --no-validate           suppress node cross-reference validation"
 msgstr ""
 "      --no-validate           не производить проверку перекрестных ссылок"
 
-#: tta/perl/texi2any.pl:1046 tta/C/texi2any.c:2148
+#: tta/perl/texi2any.pl:1054 tta/C/texi2any.c:2187
 #, fuzzy
 #| msgid "      --no-warn               suppress warnings (but not errors)."
 msgid "      --no-warn               suppress warnings (but not errors)"
 msgstr ""
 "      --no-warn               не показывать предупреждения (но не ошибки)"
 
-#: tta/perl/texi2any.pl:1047 tta/C/texi2any.c:2151
+#: tta/perl/texi2any.pl:1055 tta/C/texi2any.c:2190
 #, fuzzy
 #| msgid ""
 #| "      --conf-dir=DIR          search also for initialization files in DIR."
@@ -4310,7 +4362,7 @@ msgid ""
 msgstr ""
 "      --conf-dir=КАТ          также искать файлы инициализации в КАТАЛОГЕ"
 
-#: tta/perl/texi2any.pl:1048 tta/C/texi2any.c:2154
+#: tta/perl/texi2any.pl:1056 tta/C/texi2any.c:2193
 #, fuzzy
 #| msgid ""
 #| "      --init-file=FILE        load FILE to modify the default behavior."
@@ -4319,7 +4371,7 @@ msgstr ""
 "      --init-file=ФАЙЛ        загружать ФАЙЛ для изменения поведения\n"
 "                              по умолчанию"
 
-#: tta/perl/texi2any.pl:1049 tta/C/texi2any.c:2157
+#: tta/perl/texi2any.pl:1057 tta/C/texi2any.c:2196
 #, fuzzy
 #| msgid ""
 #| "  -c, --set-customization-variable VAR=VAL  set customization variable "
@@ -4332,60 +4384,60 @@ msgstr ""
 "  -c, --set-customization-variable ПЕР=ЗНАЧ\n"
 "                              задать ПЕРЕМЕННУЮ подстройки равной ЗНАЧЕНИЮ"
 
-#: tta/perl/texi2any.pl:1051 tta/C/texi2any.c:2161
+#: tta/perl/texi2any.pl:1059 tta/C/texi2any.c:2200
 #, fuzzy
 #| msgid "      --trace-includes        print names of included files."
 msgid "      --trace-includes        print names of included files"
 msgstr "      --trace-includes        выводить имена включаемых файлов"
 
-#: tta/perl/texi2any.pl:1052 tta/C/texi2any.c:2164
+#: tta/perl/texi2any.pl:1060 tta/C/texi2any.c:2203
 #, fuzzy
 #| msgid "  -v, --verbose               explain what is being done."
 msgid "  -v, --verbose               explain what is being done"
 msgstr "  -v, --verbose               пояснять действия"
 
-#: tta/perl/texi2any.pl:1053 tta/C/texi2any.c:2167
+#: tta/perl/texi2any.pl:1061 tta/C/texi2any.c:2206
 #, fuzzy
 #| msgid "      --version               display version information and exit."
 msgid "      --version               display version information and exit"
 msgstr "      --version               показать информацию о версии и выйти"
 
-#: tta/perl/texi2any.pl:1055 tta/C/texi2any.c:2170
+#: tta/perl/texi2any.pl:1063 tta/C/texi2any.c:2209
 msgid "Output format selection (default is to produce Info):"
 msgstr "Выбор выходного формата (по умолчанию используется Info):"
 
-#: tta/perl/texi2any.pl:1056 tta/C/texi2any.c:2173
+#: tta/perl/texi2any.pl:1064 tta/C/texi2any.c:2212
 #, fuzzy
 #| msgid "      --docbook               output Docbook XML."
 msgid "      --docbook               output Docbook XML"
 msgstr "      --docbook               выводить в формате Docbook XML"
 
-#: tta/perl/texi2any.pl:1057 tta/C/texi2any.c:2176
+#: tta/perl/texi2any.pl:1065 tta/C/texi2any.c:2215
 #, fuzzy
 #| msgid "      --html                  output HTML."
 msgid "      --html                  output HTML"
 msgstr "      --html                  выводить в формате HTML"
 
-#: tta/perl/texi2any.pl:1058 tta/C/texi2any.c:2179
+#: tta/perl/texi2any.pl:1066 tta/C/texi2any.c:2218
 #, fuzzy
 #| msgid "      --epub3                 output EPUB 3."
 msgid "      --epub3                 output EPUB 3"
 msgstr "      --epub3                 выводить в формате EPUB 3"
 
-#: tta/perl/texi2any.pl:1059 tta/C/texi2any.c:2182
+#: tta/perl/texi2any.pl:1067 tta/C/texi2any.c:2221
 #, fuzzy
 #| msgid "      --latex                 output LaTeX."
 msgid "      --latex                 output LaTeX"
 msgstr "      --latex                 выводить в формате LaTeX"
 
-#: tta/perl/texi2any.pl:1060 tta/C/texi2any.c:2185
+#: tta/perl/texi2any.pl:1068 tta/C/texi2any.c:2224
 #, fuzzy
 #| msgid "      --plaintext             output plain text rather than Info."
 msgid "      --plaintext             output plain text rather than Info"
 msgstr ""
 "      --plaintext             выводить в виде простого текста а не Info"
 
-#: tta/perl/texi2any.pl:1061 tta/C/texi2any.c:2188
+#: tta/perl/texi2any.pl:1069 tta/C/texi2any.c:2227
 #, fuzzy
 #| msgid ""
 #| "      --dvi, --dvipdf, --ps, --pdf  call texi2dvi to generate given "
@@ -4398,11 +4450,11 @@ msgstr ""
 "      --dvi, --dvipdf, --ps, --pdf  вызвать texi2dvi для генерации вывода\n"
 "                                после проверки корректности TEXINFO-FILE"
 
-#: tta/perl/texi2any.pl:1065 tta/C/texi2any.c:2192
+#: tta/perl/texi2any.pl:1073 tta/C/texi2any.c:2231
 msgid "General output options:"
 msgstr "Общие параметры вывода:"
 
-#: tta/perl/texi2any.pl:1067 tta/C/texi2any.c:2195
+#: tta/perl/texi2any.pl:1075 tta/C/texi2any.c:2234
 #, fuzzy
 #| msgid ""
 #| "  -E, --macro-expand=FILE     output macro-expanded source to FILE,\n"
@@ -4414,7 +4466,7 @@ msgstr ""
 "  -E, --macro-expand=ФАЙЛ     вывести в ФАЙЛ исходный текст с раскрытыми\n"
 "                                макросами, игнорируя все @setfilename"
 
-#: tta/perl/texi2any.pl:1070 tta/C/texi2any.c:2199
+#: tta/perl/texi2any.pl:1078 tta/C/texi2any.c:2238
 msgid ""
 "      --no-headers            suppress node separators, Node: lines, and "
 "menus\n"
@@ -4433,7 +4485,7 @@ msgstr ""
 "по\n"
 "                              умолчанию, если создаётся Info"
 
-#: tta/perl/texi2any.pl:1076 tta/C/texi2any.c:2206
+#: tta/perl/texi2any.pl:1084 tta/C/texi2any.c:2245
 #, fuzzy
 #| msgid ""
 #| "      --no-split              suppress any splitting of the output;\n"
@@ -4445,7 +4497,7 @@ msgstr ""
 "      --no-split              подавлять разделение при выводе;\n"
 "                              создавать только один выходной файл"
 
-#: tta/perl/texi2any.pl:1079 tta/C/texi2any.c:2210
+#: tta/perl/texi2any.pl:1087 tta/C/texi2any.c:2249
 #, fuzzy
 #| msgid ""
 #| "      --[no-]number-sections  output chapter and sectioning numbers;\n"
@@ -4457,12 +4509,12 @@ msgstr ""
 "      --[no-]number-sections  выводить номера глав и разделов\n"
 "                              (по умолчанию)"
 
-#: tta/perl/texi2any.pl:1082 tta/C/texi2any.c:2214
+#: tta/perl/texi2any.pl:1090 tta/C/texi2any.c:2253
 msgid ""
 "      --[no-]number-footnotes  number footnotes sequentially; default is on"
 msgstr ""
 
-#: tta/perl/texi2any.pl:1084 tta/C/texi2any.c:2217
+#: tta/perl/texi2any.pl:1092 tta/C/texi2any.c:2256
 #, fuzzy
 #| msgid ""
 #| "  -o, --output=DEST           output to DEST.\n"
@@ -4475,11 +4527,11 @@ msgstr ""
 #| "                                put the output file there.\n"
 #| "                                Otherwise, DEST names the output file."
 msgid ""
-"  -o, --output=DEST           output to DEST.\n"
-"                                With page split output, create DEST as a "
-"directory\n"
-"                                and put the output files there.\n"
-"                                Otherwise, DEST names the output file."
+"  -o, --output=DEST           use DEST as name of output file.\n"
+"                                With split HTML or split plaintext output,\n"
+"                                create DEST as a directory and put the "
+"output\n"
+"                                files there."
 msgstr ""
 "  -o, --output=НАЗН           выводить в НАЗНАЧЕНИЕ\n"
 "                              При раздельном выводе создавать каталог\n"
@@ -4490,7 +4542,7 @@ msgstr ""
 "                              то помещать файл в него; в противном случае\n"
 "                              НАЗНАЧЕНИЕ являются именами выходного файла"
 
-#: tta/perl/texi2any.pl:1089 tta/C/texi2any.c:2223
+#: tta/perl/texi2any.pl:1097 tta/C/texi2any.c:2262
 #, fuzzy
 #| msgid ""
 #| "      --disable-encoding      do not output accented and special "
@@ -4509,19 +4561,19 @@ msgstr ""
 "                              в Info и простой текст, учитывая кодирование "
 "документа"
 
-#: tta/perl/texi2any.pl:1093 tta/C/texi2any.c:2228
+#: tta/perl/texi2any.pl:1101 tta/C/texi2any.c:2267
 #, fuzzy
 #| msgid "      --enable-encoding       override --disable-encoding (default)."
 msgid "      --enable-encoding       override --disable-encoding (default)"
 msgstr ""
 "      --enable-encoding       отменить --disable-encoding (по умолчанию)"
 
-#: tta/perl/texi2any.pl:1095 tta/C/texi2any.c:2231
+#: tta/perl/texi2any.pl:1103 tta/C/texi2any.c:2270
 #, perl-format
 msgid "Options for Info and plain text:"
 msgstr "Параметры для Info и простого текста:"
 
-#: tta/perl/texi2any.pl:1097 tta/C/texi2any.c:2234
+#: tta/perl/texi2any.pl:1105 tta/C/texi2any.c:2273
 #, fuzzy, c-format, perl-format
 #| msgid ""
 #| "      --fill-column=NUM       break Info lines at NUM columns (default "
@@ -4532,7 +4584,7 @@ msgstr ""
 "      --fill-column=ЧИСЛО     разбивать строки Info длиннее ЧИСЛА знаков\n"
 "                              (по умолчанию %d)"
 
-#: tta/perl/texi2any.pl:1099 tta/C/texi2any.c:2238
+#: tta/perl/texi2any.pl:1107 tta/C/texi2any.c:2277
 #, fuzzy, perl-format
 #| msgid ""
 #| "      --footnote-style=STYLE  output footnotes in Info according to "
@@ -4557,7 +4609,7 @@ msgstr ""
 "которой\n"
 "                              они были определены (по умолчанию)"
 
-#: tta/perl/texi2any.pl:1104 tta/C/texi2any.c:2247
+#: tta/perl/texi2any.pl:1112 tta/C/texi2any.c:2286
 #, c-format, perl-format
 msgid ""
 "      --paragraph-indent=VAL  indent Info paragraphs by VAL spaces (default "
@@ -4570,7 +4622,7 @@ msgstr ""
 "                              делать отступы, если «asis» — сохранять\n"
 "                              существующие отступы"
 
-#: tta/perl/texi2any.pl:1108 tta/C/texi2any.c:2253
+#: tta/perl/texi2any.pl:1116 tta/C/texi2any.c:2292
 #, fuzzy, c-format, perl-format
 #| msgid ""
 #| "      --split-size=NUM        split Info files at size NUM (default %d)."
@@ -4579,11 +4631,11 @@ msgstr ""
 "      --split-size=РАЗМЕР     разделять Info на файлы заданного РАЗМЕРА\n"
 "                              (по умолчанию %d)"
 
-#: tta/perl/texi2any.pl:1114 tta/C/texi2any.c:2257
+#: tta/perl/texi2any.pl:1122 tta/C/texi2any.c:2296
 msgid "Options for HTML:"
 msgstr ""
 
-#: tta/perl/texi2any.pl:1115 tta/C/texi2any.c:2260
+#: tta/perl/texi2any.pl:1123 tta/C/texi2any.c:2299
 #, fuzzy
 #| msgid ""
 #| "Options for HTML:\n"
@@ -4598,15 +4650,15 @@ msgstr ""
 "                                читать стандартный ввод, если ФАЙЛ задан как "
 "-.\n"
 
-#: tta/perl/texi2any.pl:1117 tta/C/texi2any.c:2264
+#: tta/perl/texi2any.pl:1125 tta/C/texi2any.c:2303
 msgid "      --css-ref=URL           generate CSS reference to URL"
 msgstr ""
 
-#: tta/perl/texi2any.pl:1118 tta/C/texi2any.c:2267
+#: tta/perl/texi2any.pl:1126 tta/C/texi2any.c:2306
 msgid "      --internal-links=FILE   produce list of internal links in FILE"
 msgstr ""
 
-#: tta/perl/texi2any.pl:1119 tta/C/texi2any.c:2270
+#: tta/perl/texi2any.pl:1127 tta/C/texi2any.c:2309
 #, fuzzy
 #| msgid ""
 #| "      --no-split              suppress any splitting of the output;\n"
@@ -4618,12 +4670,12 @@ msgstr ""
 "      --no-split              подавлять разделение при выводе;\n"
 "                              создавать только один выходной файл"
 
-#: tta/perl/texi2any.pl:1121 tta/C/texi2any.c:2274
+#: tta/perl/texi2any.pl:1129 tta/C/texi2any.c:2313
 msgid ""
 "      --transliterate-file-names  use file names in ASCII transliteration"
 msgstr ""
 
-#: tta/perl/texi2any.pl:1122 tta/C/texi2any.c:2277
+#: tta/perl/texi2any.pl:1130 tta/C/texi2any.c:2316
 #, fuzzy
 #| msgid ""
 #| "      --no-split              suppress any splitting of the output;\n"
@@ -4635,11 +4687,11 @@ msgstr ""
 "      --no-split              подавлять разделение при выводе;\n"
 "                              создавать только один выходной файл"
 
-#: tta/perl/texi2any.pl:1125 tta/C/texi2any.c:2281
+#: tta/perl/texi2any.pl:1133 tta/C/texi2any.c:2320
 msgid "Options for DVI/PS/PDF:"
 msgstr ""
 
-#: tta/perl/texi2any.pl:1126 tta/C/texi2any.c:2284
+#: tta/perl/texi2any.pl:1134 tta/C/texi2any.c:2323
 #, fuzzy
 #| msgid ""
 #| "Options for DVI/PS/PDF:\n"
@@ -4649,17 +4701,17 @@ msgstr ""
 "Параметры для DVI/PS/PDF:\n"
 "      --Xopt=ПАР              передать ПАР в texi2dvi; может повторяться\n"
 
-#: tta/perl/texi2any.pl:1128 tta/C/texi2any.c:2287
+#: tta/perl/texi2any.pl:1136 tta/C/texi2any.c:2326
 msgid "Input file options:"
 msgstr "Параметры входных файлов:"
 
-#: tta/perl/texi2any.pl:1129 tta/C/texi2any.c:2290
+#: tta/perl/texi2any.pl:1137 tta/C/texi2any.c:2329
 #, fuzzy
 #| msgid " -D VAR                       define the variable VAR, as with @set."
 msgid " -D VAR                       define the variable VAR, as with @set"
 msgstr " -D ПЕРЕМЕННАЯ           определить ПЕРЕМЕННУЮ, аналогично @set"
 
-#: tta/perl/texi2any.pl:1130 tta/C/texi2any.c:2293
+#: tta/perl/texi2any.pl:1138 tta/C/texi2any.c:2332
 #, fuzzy
 #| msgid ""
 #| " -D 'VAR VAL'                 define VAR to VAL (one shell argument)."
@@ -4667,7 +4719,7 @@ msgid " -D 'VAR VAL'                 define VAR to VAL (one shell argument)"
 msgstr ""
 " -D 'ПЕР ЗНАЧ'           определить ПЕР равным ЗНАЧ (один аргумент оболочки)"
 
-#: tta/perl/texi2any.pl:1131 tta/C/texi2any.c:2296
+#: tta/perl/texi2any.pl:1139 tta/C/texi2any.c:2335
 #, fuzzy
 #| msgid ""
 #| " -I DIR                       append DIR to the @include search path."
@@ -4675,7 +4727,7 @@ msgid " -I DIR                       append DIR to the @include search path"
 msgstr ""
 " -I КАТАЛОГ              добавить КАТАЛОГ в конец списка поиска @include"
 
-#: tta/perl/texi2any.pl:1132 tta/C/texi2any.c:2299
+#: tta/perl/texi2any.pl:1140 tta/C/texi2any.c:2338
 #, fuzzy
 #| msgid ""
 #| " -P DIR                       prepend DIR to the @include search path."
@@ -4683,136 +4735,136 @@ msgid " -P DIR                       prepend DIR to the @include search path"
 msgstr ""
 " -P КАТАЛОГ              добавить КАТАЛОГ в начало списка поиска @include"
 
-#: tta/perl/texi2any.pl:1133 tta/C/texi2any.c:2302
+#: tta/perl/texi2any.pl:1141 tta/C/texi2any.c:2341
 #, fuzzy
 #| msgid ""
 #| " -U VAR                       undefine the variable VAR, as with @clear."
 msgid " -U VAR                       undefine the variable VAR, as with @clear"
 msgstr " -U ПЕРЕМЕННАЯ           удалить ПЕРЕМЕННУЮ, аналогично @clear"
 
-#: tta/perl/texi2any.pl:1135 tta/C/texi2any.c:2306
+#: tta/perl/texi2any.pl:1143 tta/C/texi2any.c:2345
 msgid "Conditional processing in input:"
 msgstr "Условная обработка ввода:"
 
-#: tta/perl/texi2any.pl:1136 tta/C/texi2any.c:2309
+#: tta/perl/texi2any.pl:1144 tta/C/texi2any.c:2348
 #, fuzzy
 #| msgid "  --no-ifdocbook    do not process @ifdocbook and @docbook text."
 msgid "      --ifdocbook       process @ifdocbook and @docbook"
 msgstr "  --no-ifdocbook    не обрабатывать текст в @ifdocbook и @docbook"
 
-#: tta/perl/texi2any.pl:1137 tta/C/texi2any.c:2312
+#: tta/perl/texi2any.pl:1145 tta/C/texi2any.c:2351
 #, fuzzy
 #| msgid "  --no-ifinfo       do not process @ifinfo text."
 msgid "      --ifepub          process @ifepub"
 msgstr "  --no-ifinfo       не обрабатывать текст в @ifinfo"
 
-#: tta/perl/texi2any.pl:1138 tta/C/texi2any.c:2315
+#: tta/perl/texi2any.pl:1146 tta/C/texi2any.c:2354
 #, fuzzy
 #| msgid "  --ifxml           process @ifxml and @xml."
 msgid "      --ifhtml          process @ifhtml and @html"
 msgstr "  --ifxml           обрабатывать @ifxml и @xml"
 
-#: tta/perl/texi2any.pl:1139 tta/C/texi2any.c:2318
+#: tta/perl/texi2any.pl:1147 tta/C/texi2any.c:2357
 #, fuzzy
 #| msgid "  --no-ifinfo       do not process @ifinfo text."
 msgid "      --ifinfo          process @ifinfo"
 msgstr "  --no-ifinfo       не обрабатывать текст в @ifinfo"
 
-#: tta/perl/texi2any.pl:1140 tta/C/texi2any.c:2321
+#: tta/perl/texi2any.pl:1148 tta/C/texi2any.c:2360
 #, fuzzy
 #| msgid "  --iflatex         process @iflatex and @latex."
 msgid "      --iflatex         process @iflatex and @latex"
 msgstr "  --iflatex           обрабатывать @iflatex и @latex"
 
-#: tta/perl/texi2any.pl:1141 tta/C/texi2any.c:2324
+#: tta/perl/texi2any.pl:1149 tta/C/texi2any.c:2363
 #, fuzzy
 #| msgid "  --no-ifplaintext  do not process @ifplaintext text."
 msgid "      --ifplaintext     process @ifplaintext"
 msgstr "  --no-ifplaintext  не обрабатывать текст в @ifplaintext"
 
-#: tta/perl/texi2any.pl:1142 tta/C/texi2any.c:2327
+#: tta/perl/texi2any.pl:1150 tta/C/texi2any.c:2366
 #, fuzzy
 #| msgid "  --iftex           process @iftex and @tex."
 msgid "      --iftex           process @iftex and @tex"
 msgstr "  --iftex           обрабатывать @iftex и @tex"
 
-#: tta/perl/texi2any.pl:1144 tta/C/texi2any.c:2333
+#: tta/perl/texi2any.pl:1152 tta/C/texi2any.c:2372
 msgid ""
 "  By default, an --ifFORMAT setting is on only when the output format\n"
 "  is FORMAT; for example, --ifhtml is on when outputting HTML.\n"
 "  Also, when --ifFORMAT is on, @ifnotFORMAT text is not processed."
 msgstr ""
 
-#: tta/perl/texi2any.pl:1148 tta/C/texi2any.c:2340
+#: tta/perl/texi2any.pl:1156 tta/C/texi2any.c:2379
 msgid ""
 "  Each --ifFORMAT option may be prefixed with `--no-' to negate it;\n"
 "  for example, --no-ifhtml means not to process @ifhtml or @html text,\n"
 "  and to process @ifnothtml text."
 msgstr ""
 
-#: tta/perl/texi2any.pl:1152 tta/C/texi2any.c:2345
+#: tta/perl/texi2any.pl:1160 tta/C/texi2any.c:2384
 msgid "Examples:"
 msgstr "Примеры:"
 
-#: tta/perl/texi2any.pl:1153 tta/C/texi2any.c:2348
+#: tta/perl/texi2any.pl:1161 tta/C/texi2any.c:2387
 #, fuzzy, c-format, perl-format
 #| msgid "      --xml                   output Texinfo XML."
 msgid "  %s foo.texi                      write Info"
 msgstr "      --xml                   выводить в формате Texinfo XML"
 
-#: tta/perl/texi2any.pl:1154 tta/C/texi2any.c:2351
+#: tta/perl/texi2any.pl:1162 tta/C/texi2any.c:2390
 #, fuzzy, c-format, perl-format
 #| msgid "      --html                  output HTML."
 msgid "  %s --html foo.texi               write HTML"
 msgstr "      --html                  выводить в формате HTML"
 
-#: tta/perl/texi2any.pl:1155 tta/C/texi2any.c:2354
+#: tta/perl/texi2any.pl:1163 tta/C/texi2any.c:2393
 #, fuzzy, c-format, perl-format
 #| msgid "      --docbook               output Docbook XML."
 msgid "  %s --docbook foo.texi            write Docbook XML"
 msgstr "      --docbook               выводить в формате Docbook XML"
 
-#: tta/perl/texi2any.pl:1156 tta/C/texi2any.c:2357
+#: tta/perl/texi2any.pl:1164 tta/C/texi2any.c:2396
 #, fuzzy, c-format, perl-format
 #| msgid "      --plaintext             output plain text rather than Info."
 msgid "  %s --plaintext foo.texi          write plain text to standard output"
 msgstr ""
 "      --plaintext             выводить в виде простого текста а не Info"
 
-#: tta/perl/texi2any.pl:1157 tta/C/texi2any.c:2360
+#: tta/perl/texi2any.pl:1165 tta/C/texi2any.c:2399
 #, c-format, perl-format
 msgid "  %s --pdf foo.texi                write PDF using texi2dvi"
 msgstr ""
 
-#: tta/perl/texi2any.pl:1159 tta/C/texi2any.c:2364
+#: tta/perl/texi2any.pl:1167 tta/C/texi2any.c:2403
 #, c-format, perl-format
 msgid "  %s --html --no-headers foo.texi  write html without node lines, menus"
 msgstr ""
 
-#: tta/perl/texi2any.pl:1160 tta/C/texi2any.c:2367
+#: tta/perl/texi2any.pl:1168 tta/C/texi2any.c:2406
 #, fuzzy, c-format, perl-format
 #| msgid "    --unnumbered-sections   do not number sections"
 msgid "  %s --number-sections foo.texi    write Info with numbered sections"
 msgstr "    --unnumbered-sections   не нумеровать разделы"
 
-#: tta/perl/texi2any.pl:1161 tta/C/texi2any.c:2370
+#: tta/perl/texi2any.pl:1169 tta/C/texi2any.c:2409
 #, c-format, perl-format
 msgid "  %s --no-split foo.texi           write one Info file however big"
 msgstr ""
 
-#: tta/perl/texi2any.pl:1204 tta/C/texi2any.c:1977
+#: tta/perl/texi2any.pl:1212 tta/C/texi2any.c:2016
 #, fuzzy, c-format, perl-format
 #| msgid "%s: --footnote-style arg must be `separate' or `end', not `%s'.\n"
 msgid "%s: --footnote-style arg must be `separate' or `end', not `%s'."
 msgstr ""
 "%s: аргумент --footnote-style должен быть «separate» или «end», а не «%s».\n"
 
-#: tta/perl/texi2any.pl:1211
+#: tta/perl/texi2any.pl:1219
 #, perl-format
 msgid "%s is not a valid split possibility"
 msgstr "%s не является допустимой возможностью разделения"
 
-#: tta/perl/texi2any.pl:1329 tta/C/texi2any.c:2013
+#: tta/perl/texi2any.pl:1338 tta/C/texi2any.c:2052
 #, fuzzy, c-format, perl-format
 #| msgid ""
 #| "%s: --paragraph-indent arg must be numeric/`none'/`asis', not `%s'.\n"
@@ -4821,27 +4873,27 @@ msgstr ""
 "%s: аргумент --paragraph-indent должен быть числовым/«none»/«asis», а не "
 "«%s».\n"
 
-#: tta/perl/texi2any.pl:1516
+#: tta/perl/texi2any.pl:1525
 #, perl-format
 msgid "overwriting file: %s"
 msgstr "перезаписывается файл: %s"
 
-#: tta/perl/texi2any.pl:1568
+#: tta/perl/texi2any.pl:1581
 #, perl-format
 msgid "unknown tree transformation %s"
 msgstr "неизвестное преобразование дерева %s"
 
-#: tta/perl/texi2any.pl:1594
+#: tta/perl/texi2any.pl:1612
 #, perl-format
 msgid "ignoring splitting for converted format %s (for %s)"
 msgstr "игнорируется разделение для преобразованного формата %s (для %s)"
 
-#: tta/perl/texi2any.pl:1598
+#: tta/perl/texi2any.pl:1616
 #, perl-format
 msgid "ignoring splitting for format %s"
 msgstr "игнорируется разделение для формата %s"
 
-#: tta/perl/texi2any.pl:1614 tta/C/texi2any.c:2610
+#: tta/perl/texi2any.pl:1633 tta/C/texi2any.c:2646
 #, fuzzy, c-format, perl-format
 #| msgid ""
 #| "%s: when generating %s, only one input FILE may be specified with -o\n"
@@ -4849,256 +4901,281 @@ msgid "%s: when generating %s, only one input FILE may be specified with -o"
 msgstr ""
 "%s: при генерации %s, можно указать только один входной ФАЙЛ с помощью -o\n"
 
-#: tta/perl/texi2any.pl:1618
+#: tta/perl/texi2any.pl:1637
 msgid "--Xopt option without printed output"
 msgstr "параметр --Xopt без печатного вывода"
 
-#: tta/perl/texi2any.pl:1638 tta/C/texi2any.c:2653
+#: tta/perl/texi2any.pl:1657 tta/C/texi2any.c:2689
 #, fuzzy, c-format, perl-format
 #| msgid "%s: missing file argument.\n"
 msgid "%s: missing file argument."
 msgstr "%s: пропущен аргумент, задающий файл.\n"
 
-#: tta/perl/texi2any.pl:1658
+#: tta/perl/texi2any.pl:1678
 #, perl-format
 msgid "error loading %s: %s"
 msgstr "ошибка загрузки %s: %s"
 
-#: tta/perl/texi2any.pl:1758
+#: tta/perl/texi2any.pl:1780
 #, perl-format
 msgid "input file %s; did you mean %s?"
 msgstr "входной файл %s; имелся в виду %s?"
 
-#: tta/perl/texi2any.pl:1870
+#: tta/perl/texi2any.pl:1892
 #, fuzzy, perl-format
 #| msgid "error on closing frame file %s: %s"
 msgid "error on closing tree dump file %s: %s"
 msgstr "ошибка при закрытии файла frame %s: %s"
 
-#: tta/perl/texi2any.pl:1933
+#: tta/perl/texi2any.pl:1955
 #, fuzzy, perl-format
 #| msgid "error on closing macro expand file %s: %s\n"
 msgid "error on closing macro expand file %s: %s"
 msgstr "ошибка при закрытии расширяющего макрос файла %s: %s\n"
 
-#: tta/perl/texi2any.pl:2079
+#: tta/perl/texi2any.pl:2097
 #, fuzzy, perl-format
 #| msgid "error on closing frame file %s: %s"
 msgid "error on closing structure dump file %s: %s"
 msgstr "ошибка при закрытии файла frame %s: %s"
 
-#: tta/perl/texi2any.pl:2203
+#: tta/perl/texi2any.pl:2221
 #, fuzzy, perl-format
 #| msgid "%s: error on closing internal links file %s: %s\n"
 msgid "%s: error on closing internal links file %s: %s"
 msgstr "%s: ошибка при закрытии файла внутренних ссылок %s: %s\n"
 
-#: tta/perl/texi2any.pl:2321
+#: tta/perl/texi2any.pl:2339
 #, fuzzy, perl-format
 #| msgid "%s: error on closing elements size file %s: %s\n"
 msgid "%s: error on closing elements size file %s: %s"
 msgstr "%s: ошибка при закрытии файла размеров элементов %s: %s\n"
 
-#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1447
+#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1449
 #, fuzzy, c-format
 #| msgid "%s: unknown special element information type %s\n"
 msgid "unknown special unit info: %s"
 msgstr "%s: неизвестный информационный тип специального элемента %s\n"
 
-#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1493
+#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1495
 #, fuzzy, c-format
 #| msgid "%s: unknown special element information type %s\n"
 msgid "unknown special unit info tree: %s"
 msgstr "%s: неизвестный информационный тип специального элемента %s\n"
 
-#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1561
+#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1563
 #, fuzzy, c-format
 #| msgid "unknown destination index in @%s: %s"
 msgid "unknown direction string type: %s"
 msgstr "неизвестное назначение алфавитного указателя в @%s: %s"
 
-#: tta/C/texi2any.c:1107
+#: tta/C/texi2any.c:1132
 #, c-format
 msgid "%s: value \"%s\" invalid for option %s (number expected)"
 msgstr ""
 
-#: tta/C/texi2any.c:1111
+#: tta/C/texi2any.c:1136
 #, c-format
 msgid "%s: value \"%s\" invalid for option %c (number expected)"
 msgstr ""
 
-#: tta/C/texi2any.c:1159
+#: tta/C/texi2any.c:1184
 #, fuzzy, c-format
 #| msgid "%s: error on closing %s: %s\n"
 msgid "%s: error on closing io %s: %s"
 msgstr "%s: ошибка при закрытии %s: %s\n"
 
-#: tta/C/convert/converter.c:1320
+#: tta/C/convert/converter.c:1315
 #, c-format
 msgid "error while opening %s for reading: %s"
 msgstr "ошибка при открытии %s на чтение: %s"
 
-#: tta/C/convert/converter.c:1330
+#: tta/C/convert/converter.c:1325
 #, c-format
 msgid "cannot open %s for writing: %s"
 msgstr "невозможно открыть %s для записи: %s"
 
-#: tta/C/convert/converter.c:1348
+#: tta/C/convert/converter.c:1343
 #, c-format
 msgid "error writing %s: %s"
 msgstr "ошибка записи в %s: %s"
 
-#: tta/C/convert/converter.c:1374
+#: tta/C/convert/converter.c:1369
 #, c-format
 msgid "error closing %s: %s"
 msgstr "ошибка при закрытии %s: %s"
 
-#: tta/C/convert/convert_html.c:2480
+#: tta/C/convert/convert_html.c:2438
 #, c-format
 msgid "%s: %zu registered opened sections not closed"
 msgstr "%s: %zu зарезервированных открытых разделов не закрыто"
 
-#: tta/C/convert/convert_html.c:2490
+#: tta/C/convert/convert_html.c:2448
 #, c-format
 msgid "%zu registered inline contents: %s"
 msgstr "зарегистрировано %zu встроенного содержимого: %s"
 
-#: tta/C/convert/convert_html.c:2507
+#: tta/C/convert/convert_html.c:2465
 #, c-format
 msgid "left inline content associated to %s: '%s'"
 msgstr "отсутствует встроенное содержимое, связанное с %s: «%s»"
 
-#: tta/C/convert/convert_html.c:2514
+#: tta/C/convert/convert_html.c:2472
 #, c-format
 msgid "left inline content of %p: '%s'"
 msgstr "отсутствует встроенное содержимое %p: «%s»"
 
-#: tta/C/convert/convert_html.c:2519
+#: tta/C/convert/convert_html.c:2477
 #, c-format
 msgid "left inline content associated: '%s'"
 msgstr "отсутствует связанное встроенное содержимое: «%s»"
 
-#: tta/C/convert/convert_html.c:2528
+#: tta/C/convert/convert_html.c:2486
 #, c-format
 msgid "%zu pending footnotes"
 msgstr ""
 
-#: tta/C/convert/html_prepare_converter.c:1933
+#: tta/C/convert/html_prepare_converter.c:1937
 #, c-format
 msgid "error on closing CSS file  %s: %s"
 msgstr "ошибка при закрытии файла CSS %s: %s"
 
-#: tta/C/main/manipulate_indices.c:663
+#: tta/C/main/manipulate_indices.c:683
 #, c-format
 msgid "empty index sub entry %zu key in @%s"
 msgstr "пустой нижележащий ключ %zu алфавитного указателя в @%s"
 
-#: tta/C/main/manipulate_indices.c:832
+#: tta/C/main/manipulate_indices.c:851
 #, c-format
 msgid "collation locale not found: %s"
 msgstr "не найдена локаль сортировки: %s"
 
-#: tta/C/parsetexi/close.c:570
+#: tta/C/parsetexi/close.c:604
 #, c-format
 msgid "unmatched `@end %s'"
 msgstr "непарная «@end %s»"
 
-#: tta/C/parsetexi/end_line.c:242
+#: tta/C/parsetexi/end_line.c:241
 #, c-format
 msgid "bad argument to @alias"
 msgstr "некорректный аргумент для @alias"
 
-#: tta/C/parsetexi/end_line.c:492
+#: tta/C/parsetexi/end_line.c:491
 #, c-format
 msgid "bad argument to @printindex: %s"
 msgstr "неверный аргумент для @printindex: %s"
 
-#: tta/C/parsetexi/end_line.c:684
+#: tta/C/parsetexi/end_line.c:683
 #, c-format
 msgid "bad argument to @headings: %s"
 msgstr "неверный аргумент для @headings: %s"
 
-#: tta/C/parsetexi/end_line.c:1337
+#: tta/C/parsetexi/end_line.c:1327
 #, c-format
 msgid "bad argument to @end: %s"
 msgstr "неверный аргумент для @end: %s"
 
-#: tta/C/parsetexi/end_line.c:1356
+#: tta/C/parsetexi/end_line.c:1346
 #, c-format
 msgid "@include: could not find %s"
 msgstr "@include: невозможно найти %s"
 
-#: tta/C/parsetexi/end_line.c:1366
+#: tta/C/parsetexi/end_line.c:1356
 #, c-format
 msgid "@include: could not open %s: %s"
 msgstr "@include: невозможно открыть %s: %s"
 
-#: tta/C/parsetexi/end_line.c:1736
+#: tta/C/parsetexi/end_line.c:1678
 #, fuzzy, c-format
 #| msgid "superfluous argument to @%s"
 msgid "superfluous content in number %zu argument to @%s"
 msgstr "лишний аргумент для @%s"
 
-#: tta/C/parsetexi/end_line.c:1755
+#: tta/C/parsetexi/end_line.c:1697
 #, fuzzy, c-format
 #| msgid "bad argument to @%s"
 msgid "bad number %zu argument to @%s"
 msgstr "некорректный аргумент для @%s"
 
-#: tta/C/parsetexi/end_line.c:1927
+#: tta/C/parsetexi/end_line.c:1875
 #, c-format
 msgid "@setfilename after the first element"
 msgstr "@setfilename после первого элемента"
 
-#: tta/C/parsetexi/end_line.c:1934
+#: tta/C/parsetexi/end_line.c:1882
 #, c-format
 msgid "@columnfractions only meaningful on a @multitable line"
 msgstr "@columnfractions имеет смысл только в строке @multitable"
 
-#: tta/C/parsetexi/end_line.c:1972
+#: tta/C/parsetexi/end_line.c:1920
 #, c-format
 msgid "@part should not be associated with @top"
 msgstr "@part не должен быть связан с @top"
 
-#: tta/C/parsetexi/end_line.c:1985
+#: tta/C/parsetexi/end_line.c:1933
 #, c-format
 msgid "@node precedes @part, but parts may not be associated with nodes"
 msgstr "@node стоит до @part, но части не могут быть связаны с нодами"
 
-#: tta/C/parsetexi/handle_commands.c:265
+#: tta/C/parsetexi/handle_commands.c:309
 #, c-format
 msgid "bad name for @set"
 msgstr "некорректное имя для @set"
 
-#: tta/C/parsetexi/handle_commands.c:300
+#: tta/C/parsetexi/handle_commands.c:336
 #, c-format
 msgid "bad name for @clear"
 msgstr "некорректное имя для @clear"
 
-#: tta/C/parsetexi/handle_commands.c:329
+#: tta/C/parsetexi/handle_commands.c:359
 #, c-format
 msgid "bad name for @unmacro"
 msgstr "некорректное имя для @unmacro"
 
-#: tta/C/parsetexi/handle_commands.c:371
+#: tta/C/parsetexi/handle_commands.c:398
 #, c-format
 msgid "@\\ should only appear in math context"
 msgstr "@\\ должен появляться только в совпадающем контексте"
 
-#: tta/C/parsetexi/handle_commands.c:377
+#: tta/C/parsetexi/handle_commands.c:404
 #, c-format
 msgid "@ should not occur at end of argument to line command"
 msgstr "@ не допускается в конце аргумента строки команды"
 
-#: tta/C/parsetexi/handle_commands.c:975
+#: tta/C/parsetexi/handle_commands.c:910
 #, c-format
 msgid "@subentry should only occur in an index entry"
 msgstr "@subentry должен появляться только в пункте алфавитного указателя"
 
-#: tta/C/parsetexi/macro.c:219
+#: tta/C/parsetexi/macro.c:274
 #, c-format
 msgid "bad or empty @%s formal argument: "
 msgstr "неверный или пустой формальный аргумент @%s: "
+
+#~ msgid ""
+#~ "Options:\n"
+#~ " --add-once          add only to first matching section, not all.\n"
+#~ " --align=COL         start description of new entries at column COL.\n"
+#~ " --calign=COL        format second and subsequent description lines to\n"
+#~ "                       start at column COL."
+#~ msgstr ""
+#~ "Параметры:\n"
+#~ " --add-once          добавить только первых совпавший раздел, а не все\n"
+#~ " --align=КОЛ         начать описание новых элементов со столбца КОЛ\n"
+#~ " --calign=КОЛ        форматирование второй и последующих строк описания\n"
+#~ "                     начинается со столбца КОЛ"
+
+#, perl-format
+#~ msgid "obsolete option: %s"
+#~ msgstr "устаревший параметр: %s"
+
+#, c-format
+#~ msgid "@nodedescription outside of any node"
+#~ msgstr "@nodedescription вне какой-либо ноды"
+
+#, c-format
+#~ msgid "@nodedescriptionblock outside of any node"
+#~ msgstr "@nodedescriptionblock вне какой-либо ноды"
 
 #, fuzzy, c-format
 #~| msgid ""
@@ -6238,13 +6315,6 @@ msgstr "неверный или пустой формальный аргумен
 #~ msgid ""
 #~ "Usually FILE... is specified as `foo.%c%c' for a document `foo.texi'.\n"
 #~ msgstr "Обычно, ФАЙЛ… для документа «foo.texi» задаётся как «foo.%c%c».\n"
-
-#~ msgid ""
-#~ "\n"
-#~ "Options:\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Параметры:\n"
 
 #~ msgid "failure reopening %s"
 #~ msgstr "ошибка повторного открытия %s"

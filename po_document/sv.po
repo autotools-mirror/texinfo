@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GNU texinfo_document 7.2.90\n"
 "Report-Msgid-Bugs-To: bug-texinfo@gnu.org\n"
-"POT-Creation-Date: 2026-09-30 20:55+0200\n"
+"POT-Creation-Date: 2026-12-28 16:52+0100\n"
 "PO-Revision-Date: 2026-01-11 11:12+0000\n"
 "Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -24,60 +24,60 @@ msgstr ""
 msgid "Table of contents"
 msgstr "Innehållsförteckning"
 
-#: tta/perl/Texinfo/Common.pm:333 tta/C/main/utils.c:118
+#: tta/perl/Texinfo/Common.pm:375 tta/C/main/utils.c:118
 msgctxt "category of functions for @defun"
 msgid "Function"
 msgstr "Funktion"
 
 #. TRANSLATORS: category of macros for @defmac
-#: tta/perl/Texinfo/Common.pm:335 tta/C/main/utils.c:120
+#: tta/perl/Texinfo/Common.pm:377 tta/C/main/utils.c:120
 msgid "Macro"
 msgstr "Makro"
 
 #. TRANSLATORS: category of special forms for @defspec
-#: tta/perl/Texinfo/Common.pm:337 tta/C/main/utils.c:122
+#: tta/perl/Texinfo/Common.pm:379 tta/C/main/utils.c:122
 msgid "Special Form"
 msgstr "Specialform"
 
-#: tta/perl/Texinfo/Common.pm:340 tta/C/main/utils.c:124
+#: tta/perl/Texinfo/Common.pm:382 tta/C/main/utils.c:124
 msgctxt "category of variables for @defvar"
 msgid "Variable"
 msgstr "Variabel"
 
 #. TRANSLATORS: category of user-modifiable options for @defopt
-#: tta/perl/Texinfo/Common.pm:342 tta/C/main/utils.c:126
+#: tta/perl/Texinfo/Common.pm:384 tta/C/main/utils.c:126
 msgid "User Option"
 msgstr "Användarinställning"
 
-#: tta/perl/Texinfo/Common.pm:345 tta/C/main/utils.c:128
+#: tta/perl/Texinfo/Common.pm:387 tta/C/main/utils.c:128
 msgctxt "category of functions for @deftypefun"
 msgid "Function"
 msgstr "Funktion"
 
-#: tta/perl/Texinfo/Common.pm:348 tta/C/main/utils.c:131
+#: tta/perl/Texinfo/Common.pm:390 tta/C/main/utils.c:131
 msgctxt "category of variables in typed languages for @deftypevar"
 msgid "Variable"
 msgstr "Variabel"
 
-#: tta/perl/Texinfo/Common.pm:351 tta/C/main/utils.c:134
+#: tta/perl/Texinfo/Common.pm:393 tta/C/main/utils.c:134
 msgctxt ""
 "category of instance variables in object-oriented programming for @defivar"
 msgid "Instance Variable"
 msgstr "Instantsvariabel"
 
-#: tta/perl/Texinfo/Common.pm:354 tta/C/main/utils.c:137
+#: tta/perl/Texinfo/Common.pm:396 tta/C/main/utils.c:137
 msgctxt ""
 "category of instance variables with data type in object-oriented programming "
 "for @deftypeivar"
 msgid "Instance Variable"
 msgstr "Instantsvariabel"
 
-#: tta/perl/Texinfo/Common.pm:357 tta/C/main/utils.c:140
+#: tta/perl/Texinfo/Common.pm:399 tta/C/main/utils.c:140
 msgctxt "category of methods in object-oriented programming for @defmethod"
 msgid "Method"
 msgstr "Metod"
 
-#: tta/perl/Texinfo/Common.pm:360 tta/C/main/utils.c:143
+#: tta/perl/Texinfo/Common.pm:402 tta/C/main/utils.c:143
 msgctxt ""
 "category of methods with data type in object-oriented programming for "
 "@deftypemethod"
@@ -401,8 +401,8 @@ msgstr "Om"
 
 #. TRANSLATORS: association of a method or operation name with a class
 #. in descriptions of object-oriented programming methods or operations.
-#: tta/perl/Texinfo/Indices.pm:256 tta/perl/Texinfo/Convert/Converter.pm:990
-#: tta/C/main/manipulate_indices.c:327
+#: tta/perl/Texinfo/Indices.pm:257 tta/perl/Texinfo/Convert/Converter.pm:995
+#: tta/C/main/manipulate_indices.c:347
 #, perl-brace-format
 msgid "{name} on {class}"
 msgstr "{name} på {class}"
@@ -410,775 +410,780 @@ msgstr "{name} på {class}"
 #. TRANSLATORS: association of a variable or instance variable with
 #. a class in descriptions of object-oriented programming variables or
 #. instance variable.
-#: tta/perl/Texinfo/Indices.pm:264 tta/perl/Texinfo/Convert/Converter.pm:997
-#: tta/C/main/manipulate_indices.c:333
+#: tta/perl/Texinfo/Indices.pm:265 tta/perl/Texinfo/Convert/Converter.pm:1002
+#: tta/C/main/manipulate_indices.c:353
 #, perl-brace-format
 msgid "{name} of {class}"
 msgstr "{name} av {class}"
 
-#: tta/perl/Texinfo/Structuring.pm:441
-#: tta/C/structuring_transfo/structuring.c:2460
+#: tta/perl/Texinfo/Structuring.pm:457
+#: tta/C/structuring_transfo/structuring.c:3244
 #, perl-brace-format
 msgid "Part: {part_title}"
 msgstr "Del: {part_title}"
 
-#: tta/perl/Texinfo/Structuring.pm:453
-#: tta/C/structuring_transfo/structuring.c:2477
+#: tta/perl/Texinfo/Structuring.pm:469
+#: tta/C/structuring_transfo/structuring.c:3261
 msgid "Appendices"
 msgstr "Bilagor"
 
-#: tta/perl/Texinfo/Structuring.pm:510
-#: tta/C/structuring_transfo/structuring.c:2783
+#: tta/perl/Texinfo/Structuring.pm:528
+#: tta/C/structuring_transfo/structuring.c:3573
 msgid " --- The Detailed Node Listing ---"
 msgstr " --- Den detaljerade nodlistningen ---"
 
 #. TRANSLATORS: abbreviation or acronym explanation
-#: tta/perl/t/init/html32.pm:183 tta/perl/Texinfo/Convert/HTML.pm:2149
-#: tta/C/convert/format_html.c:6400
+#: tta/perl/t/init/html32.pm:187 tta/perl/Texinfo/Convert/HTML.pm:2152
+#: tta/C/convert/format_html.c:6441
 #, perl-brace-format
 msgid "{explained_string} ({explanation})"
 msgstr "{explained_string} ({explanation})"
 
 #. TRANSLATORS: expansion of @error{} as Texinfo code
-#: tta/perl/Texinfo/Convert/Converter.pm:110 tta/C/convert/converter.c:222
+#: tta/perl/Texinfo/Convert/Converter.pm:110 tta/C/convert/converter.c:223
 msgid "error@arrow{}"
 msgstr "error@arrow{}"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:1625
-#: tta/perl/Texinfo/Convert/Converter.pm:1688 tta/C/convert/converter.c:1809
-#: tta/C/convert/converter.c:1874
+#: tta/perl/Texinfo/Convert/Converter.pm:1621
+#: tta/perl/Texinfo/Convert/Converter.pm:1687 tta/C/convert/converter.c:1825
+#: tta/C/convert/converter.c:1890
 #, perl-brace-format
 msgid "{float_type} {float_number}"
 msgstr "{float_type} {float_number}"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:1630
-#: tta/perl/Texinfo/Convert/Converter.pm:1690 tta/C/convert/converter.c:1812
-#: tta/C/convert/converter.c:1877
+#: tta/perl/Texinfo/Convert/Converter.pm:1627
+#: tta/perl/Texinfo/Convert/Converter.pm:1689 tta/C/convert/converter.c:1828
+#: tta/C/convert/converter.c:1893
 #, perl-brace-format
 msgid "{float_type}"
 msgstr "{float_type}"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:1634
-#: tta/perl/Texinfo/Convert/Converter.pm:1698 tta/C/convert/converter.c:1815
-#: tta/C/convert/converter.c:1888
+#: tta/perl/Texinfo/Convert/Converter.pm:1631
+#: tta/perl/Texinfo/Convert/Converter.pm:1697 tta/C/convert/converter.c:1831
+#: tta/C/convert/converter.c:1904
 #, perl-brace-format
 msgid "{float_number}"
 msgstr "{float_number}"
 
 #. TRANSLATORS: added before caption
-#: tta/perl/Texinfo/Convert/Converter.pm:1681 tta/C/convert/converter.c:1864
+#: tta/perl/Texinfo/Convert/Converter.pm:1680 tta/C/convert/converter.c:1880
 #, perl-brace-format
 msgid "{float_type} {float_number}: "
 msgstr "{float_type} {float_number}: "
 
 #. TRANSLATORS: added before caption, no float label
-#: tta/perl/Texinfo/Convert/Converter.pm:1684 tta/C/convert/converter.c:1868
+#: tta/perl/Texinfo/Convert/Converter.pm:1683 tta/C/convert/converter.c:1884
 #, perl-brace-format
 msgid "{float_type}: "
 msgstr "{float_type}: "
 
 #. TRANSLATORS: added before caption, no float type
-#: tta/perl/Texinfo/Convert/Converter.pm:1696 tta/C/convert/converter.c:1885
+#: tta/perl/Texinfo/Convert/Converter.pm:1695 tta/C/convert/converter.c:1901
 #, perl-brace-format
 msgid "{float_number}: "
 msgstr "{float_number}: "
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1410
+#: tta/perl/Texinfo/Convert/DocBook.pm:1422
 #, perl-brace-format
 msgid "section ``{section_name}'' in @cite{{book}}"
 msgstr "avsnitt ``{section_name}'' i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1414
+#: tta/perl/Texinfo/Convert/DocBook.pm:1426
 #, perl-brace-format
 msgid "See section ``{section_name}'' in @cite{{book}}"
 msgstr "Se avsnitt ``{section_name}'' i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1418
+#: tta/perl/Texinfo/Convert/DocBook.pm:1430
 #, perl-brace-format
 msgid "see section ``{section_name}'' in @cite{{book}}"
 msgstr "se avsnitt ``{section_name}'' i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1431
+#: tta/perl/Texinfo/Convert/DocBook.pm:1443
 #, perl-brace-format
 msgid "``{node_name}'' in @cite{{book}}"
 msgstr "``{node_name}'' i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1435
+#: tta/perl/Texinfo/Convert/DocBook.pm:1447
 #, perl-brace-format
 msgid "See ``{node_name}'' in @cite{{book}}"
 msgstr "Se ``{node_name}'' in @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1439
+#: tta/perl/Texinfo/Convert/DocBook.pm:1451
 #, perl-brace-format
 msgid "see ``{node_name}'' in @cite{{book}}"
 msgstr "se ``{node_name}'' in @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1445
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2373
-#: tta/perl/Texinfo/Convert/HTML.pm:4748
-#: tta/C/convert/convert_to_plaintext.c:3371 tta/C/convert/format_html.c:8432
+#: tta/perl/Texinfo/Convert/DocBook.pm:1457
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2363
+#: tta/perl/Texinfo/Convert/HTML.pm:4826
+#: tta/C/convert/convert_to_plaintext.c:3251 tta/C/convert/format_html.c:8576
 #, perl-brace-format
 msgid "@cite{{book}}"
 msgstr "@cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1448
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2369
-#: tta/perl/Texinfo/Convert/HTML.pm:4746
-#: tta/C/convert/convert_to_plaintext.c:3365 tta/C/convert/format_html.c:8427
+#: tta/perl/Texinfo/Convert/DocBook.pm:1460
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2359
+#: tta/perl/Texinfo/Convert/HTML.pm:4824
+#: tta/C/convert/convert_to_plaintext.c:3245 tta/C/convert/format_html.c:8571
 #, perl-brace-format
 msgid "See @cite{{book}}"
 msgstr "Se @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1450
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2371
-#: tta/perl/Texinfo/Convert/HTML.pm:4744
-#: tta/C/convert/convert_to_plaintext.c:3368 tta/C/convert/format_html.c:8422
+#: tta/perl/Texinfo/Convert/DocBook.pm:1462
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2361
+#: tta/perl/Texinfo/Convert/HTML.pm:4822
+#: tta/C/convert/convert_to_plaintext.c:3248 tta/C/convert/format_html.c:8566
 #, perl-brace-format
 msgid "see @cite{{book}}"
 msgstr "se @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1464
+#: tta/perl/Texinfo/Convert/DocBook.pm:1476
 #, perl-brace-format
 msgid "section ``{section_name}'' in @file{{manual}}"
 msgstr "avsnitt ``{section_name}'' i @file{{manual}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1468
+#: tta/perl/Texinfo/Convert/DocBook.pm:1480
 #, perl-brace-format
 msgid "See section ``{section_name}'' in @file{{manual}}"
 msgstr "Se avsnitt ``{section_name}'' in @file{{manual}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1472
+#: tta/perl/Texinfo/Convert/DocBook.pm:1484
 #, perl-brace-format
 msgid "see section ``{section_name}'' in @file{{manual}}"
 msgstr "se avsnitt ``{section_name}'' in @file{{manual}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1484
+#: tta/perl/Texinfo/Convert/DocBook.pm:1496
 #, perl-brace-format
 msgid "``{node_name}'' in @file{{manual}}"
 msgstr "``{node_name}'' i @file{{manual}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1488
+#: tta/perl/Texinfo/Convert/DocBook.pm:1500
 #, perl-brace-format
 msgid "See ``{node_name}'' in @file{{manual}}"
 msgstr "Se ``{node_name}'' i @file{{manual}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1492
+#: tta/perl/Texinfo/Convert/DocBook.pm:1504
 #, perl-brace-format
 msgid "see ``{node_name}'' in @file{{manual}}"
 msgstr "se ``{node_name}'' i @file{{manual}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1498
+#: tta/perl/Texinfo/Convert/DocBook.pm:1510
 #, perl-brace-format
 msgid "@file{{manual}}"
 msgstr "@file{{manual}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1502
+#: tta/perl/Texinfo/Convert/DocBook.pm:1514
 #, perl-brace-format
 msgid "See @file{{manual}}"
 msgstr "Se @file{{manual}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1506
+#: tta/perl/Texinfo/Convert/DocBook.pm:1518
 #, perl-brace-format
 msgid "see @file{{manual}}"
 msgstr "se @file{{manual}}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1525
+#: tta/perl/Texinfo/Convert/DocBook.pm:1538
 #, perl-brace-format
 msgid "{title_ref}"
 msgstr "{title_ref}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1530
+#: tta/perl/Texinfo/Convert/DocBook.pm:1543
 #, perl-brace-format
 msgid "See {title_ref}"
 msgstr "Se {title_ref}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1535
+#: tta/perl/Texinfo/Convert/DocBook.pm:1548
 #, perl-brace-format
 msgid "see {title_ref}"
 msgstr "se {title_ref}"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1708
-#: tta/perl/Texinfo/Convert/LaTeX.pm:4093
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3441
-#: tta/C/convert/convert_to_plaintext.c:5086
+#: tta/perl/Texinfo/Convert/DocBook.pm:1706
+#: tta/perl/Texinfo/Convert/LaTeX.pm:3994
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3370
+#: tta/C/convert/convert_to_plaintext.c:4887
 #, perl-brace-format
 msgid "{abbr_or_acronym} ({explanation})"
 msgstr "{abbr_or_acronym} ({explanation})"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1894
-#: tta/perl/Texinfo/Convert/LaTeX.pm:4305
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3662
-#: tta/perl/Texinfo/Convert/HTML.pm:5574
-#: tta/C/convert/convert_to_plaintext.c:5503 tta/C/convert/format_html.c:11529
+#: tta/perl/Texinfo/Convert/DocBook.pm:1900
+#: tta/perl/Texinfo/Convert/LaTeX.pm:4227
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3613
+#: tta/perl/Texinfo/Convert/HTML.pm:5855
+#: tta/C/convert/convert_to_plaintext.c:5311 tta/C/convert/format_html.c:12140
 #, perl-brace-format
 msgid "@b{{quotation_arg}:} "
 msgstr "@b{{quotation_arg}:} "
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:3714
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3365
-#: tta/C/convert/convert_to_plaintext.c:4945
+#: tta/perl/Texinfo/Convert/LaTeX.pm:3645
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3326
+#: tta/C/convert/convert_to_plaintext.c:4796
 #, perl-brace-format
 msgid "{text} ({url})"
 msgstr "{text} ({url})"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:4246
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3559
-#: tta/perl/Texinfo/Convert/HTML.pm:2062
-#: tta/C/convert/convert_to_plaintext.c:5318 tta/C/convert/format_html.c:6215
+#: tta/perl/Texinfo/Convert/LaTeX.pm:4151
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3501
+#: tta/perl/Texinfo/Convert/HTML.pm:2064
+#: tta/C/convert/convert_to_plaintext.c:5123 tta/C/convert/format_html.c:6254
 #, perl-brace-format
 msgid "@{No value for `{value}'@}"
 msgstr "@{Inget värdet för `{value}'@}"
 
 #. TRANSLATORS: quotation author
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5011
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4639
-#: tta/perl/Texinfo/Convert/HTML.pm:4165
-#: tta/C/convert/convert_to_plaintext.c:7106
+#: tta/perl/Texinfo/Convert/LaTeX.pm:4923
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4624
+#: tta/perl/Texinfo/Convert/HTML.pm:4246
+#: tta/C/convert/convert_to_plaintext.c:6970
 #, perl-brace-format
 msgid "@center --- @emph{{author}}"
 msgstr "@center --- @emph{{author}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:1741
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:964
-#: tta/perl/Texinfo/Convert/Utils.pm:571
-#: tta/C/convert/convert_to_plaintext.c:2364 tta/C/convert/format_html.c:2035
-#: tta/C/main/convert_utils.c:442
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:1516
+#: tta/C/convert/convert_to_plaintext.c:1718
+msgid "@t{----------} Footnotes @t{----------}"
+msgstr ""
+
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:1710
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:965
+#: tta/perl/Texinfo/Convert/Utils.pm:580
+#: tta/C/convert/convert_to_plaintext.c:2212 tta/C/convert/format_html.c:2068
+#: tta/C/main/convert_utils.c:451
 #, perl-brace-format
 msgid "Appendix {number} {section_title}"
 msgstr "Appendix {number} {section_title}"
 
 #. TRANSLATORS: numbered section title
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:1745
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:968
-#: tta/perl/Texinfo/Convert/Utils.pm:576
-#: tta/C/convert/convert_to_plaintext.c:2367 tta/C/convert/format_html.c:2041
-#: tta/C/main/convert_utils.c:449
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:1714
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:969
+#: tta/perl/Texinfo/Convert/Utils.pm:585
+#: tta/C/convert/convert_to_plaintext.c:2215 tta/C/convert/format_html.c:2074
+#: tta/C/main/convert_utils.c:458
 #, perl-brace-format
 msgid "{number} {section_title}"
 msgstr "{number} {section_title}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2036
-#: tta/C/convert/convert_to_plaintext.c:2810
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2021
+#: tta/C/convert/convert_to_plaintext.c:2671
 #, perl-brace-format
 msgid "{main_index_entry}, See@: {seeentry}"
 msgstr "{main_index_entry}, Se@: {seeentry}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2048
-#: tta/C/convert/convert_to_plaintext.c:2827
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2033
+#: tta/C/convert/convert_to_plaintext.c:2688
 #, perl-brace-format
 msgid "See also {see_also_entry}"
 msgstr "Se också {see_also_entry}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2097
-#: tta/C/convert/convert_to_plaintext.c:2915
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2083
+#: tta/C/convert/convert_to_plaintext.c:2776
 msgid "(outside of any node)"
 msgstr "(utanför varje annan nod)"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2276
-#: tta/C/convert/convert_to_plaintext.c:3221
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2266
+#: tta/C/convert/convert_to_plaintext.c:3101
 #, perl-brace-format
 msgid "See {name}: ({file}){node}"
 msgstr "Se {name}: ({file}){node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2278
-#: tta/C/convert/convert_to_plaintext.c:3224
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2268
+#: tta/C/convert/convert_to_plaintext.c:3104
 #, perl-brace-format
 msgid "see {name}: ({file}){node}"
 msgstr "se {name}: ({file}){node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2280
-#: tta/C/convert/convert_to_plaintext.c:3227
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2270
+#: tta/C/convert/convert_to_plaintext.c:3107
 #, perl-brace-format
 msgid "{name}: ({file}){node}"
 msgstr "{name}: ({file}){node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2285
-#: tta/C/convert/convert_to_plaintext.c:3233
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2275
+#: tta/C/convert/convert_to_plaintext.c:3113
 #, perl-brace-format
 msgid "See ({file}){node}"
 msgstr "Se ({file}){node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2287
-#: tta/C/convert/convert_to_plaintext.c:3236
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2277
+#: tta/C/convert/convert_to_plaintext.c:3116
 #, perl-brace-format
 msgid "see ({file}){node}"
 msgstr "se ({file}){node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2289
-#: tta/C/convert/convert_to_plaintext.c:3239
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2279
+#: tta/C/convert/convert_to_plaintext.c:3119
 #, perl-brace-format
 msgid "({file}){node}"
 msgstr "({file}){node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2297
-#: tta/C/convert/convert_to_plaintext.c:3254
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2287
+#: tta/C/convert/convert_to_plaintext.c:3134
 #, perl-brace-format
 msgid "See {name}: {node} in @cite{{book}}"
 msgstr "Se {name}: {node} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2299
-#: tta/C/convert/convert_to_plaintext.c:3257
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2289
+#: tta/C/convert/convert_to_plaintext.c:3137
 #, perl-brace-format
 msgid "see {name}: {node} in @cite{{book}}"
 msgstr "se {name}: {node} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2301
-#: tta/C/convert/convert_to_plaintext.c:3260
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2291
+#: tta/C/convert/convert_to_plaintext.c:3140
 #, perl-brace-format
 msgid "{name}: {node} in @cite{{book}}"
 msgstr "{name}: {node} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2306
-#: tta/C/convert/convert_to_plaintext.c:3266
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2296
+#: tta/C/convert/convert_to_plaintext.c:3146
 #, perl-brace-format
 msgid "See {node} in @cite{{book}}"
 msgstr "Se {node} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2308
-#: tta/C/convert/convert_to_plaintext.c:3269
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2298
+#: tta/C/convert/convert_to_plaintext.c:3149
 #, perl-brace-format
 msgid "see {node} in @cite{{book}}"
 msgstr "se {node} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2310
-#: tta/C/convert/convert_to_plaintext.c:3272
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2300
+#: tta/C/convert/convert_to_plaintext.c:3152
 #, perl-brace-format
 msgid "{node} in @cite{{book}}"
 msgstr "{node} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2318
-#: tta/C/convert/convert_to_plaintext.c:3284
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2308
+#: tta/C/convert/convert_to_plaintext.c:3164
 #, perl-brace-format
 msgid "See {name}: {node}"
 msgstr "Se {name}: {node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2320
-#: tta/C/convert/convert_to_plaintext.c:3287
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2310
+#: tta/C/convert/convert_to_plaintext.c:3167
 #, perl-brace-format
 msgid "see {name}: {node}"
 msgstr "se {name}: {node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2322
-#: tta/C/convert/convert_to_plaintext.c:3290
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2312
+#: tta/C/convert/convert_to_plaintext.c:3170
 #, perl-brace-format
 msgid "{name}: {node}"
 msgstr "{name}: {node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2327
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2391
-#: tta/C/convert/convert_to_plaintext.c:3296
-#: tta/C/convert/convert_to_plaintext.c:3400
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2317
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2382
+#: tta/C/convert/convert_to_plaintext.c:3176
+#: tta/C/convert/convert_to_plaintext.c:3280
 #, perl-brace-format
 msgid "See {node}"
 msgstr "Se {node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2329
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2393
-#: tta/C/convert/convert_to_plaintext.c:3299
-#: tta/C/convert/convert_to_plaintext.c:3403
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2319
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2384
+#: tta/C/convert/convert_to_plaintext.c:3179
+#: tta/C/convert/convert_to_plaintext.c:3283
 #, perl-brace-format
 msgid "see {node}"
 msgstr "se {node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2331
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2395
-#: tta/C/convert/convert_to_plaintext.c:3302
-#: tta/C/convert/convert_to_plaintext.c:3406
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2321
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2386
+#: tta/C/convert/convert_to_plaintext.c:3182
+#: tta/C/convert/convert_to_plaintext.c:3286
 #, perl-brace-format
 msgid "{node}"
 msgstr "{node}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2340
-#: tta/C/convert/convert_to_plaintext.c:3320
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2330
+#: tta/C/convert/convert_to_plaintext.c:3200
 #, perl-brace-format
 msgid "See {name}({file})"
 msgstr "Se {name}({file})"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2342
-#: tta/C/convert/convert_to_plaintext.c:3323
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2332
+#: tta/C/convert/convert_to_plaintext.c:3203
 #, perl-brace-format
 msgid "see {name}({file})"
 msgstr "se {name}({file})"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2344
-#: tta/C/convert/convert_to_plaintext.c:3326
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2334
+#: tta/C/convert/convert_to_plaintext.c:3206
 #, perl-brace-format
 msgid "{name}({file})"
 msgstr "{name}({file})"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2349
-#: tta/C/convert/convert_to_plaintext.c:3332
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2339
+#: tta/C/convert/convert_to_plaintext.c:3212
 #, perl-brace-format
 msgid "See ({file})"
 msgstr "Se ({file})"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2351
-#: tta/C/convert/convert_to_plaintext.c:3335
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2341
+#: tta/C/convert/convert_to_plaintext.c:3215
 #, perl-brace-format
 msgid "see ({file})"
 msgstr "se ({file})"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2353
-#: tta/C/convert/convert_to_plaintext.c:3338
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2343
+#: tta/C/convert/convert_to_plaintext.c:3218
 #, perl-brace-format
 msgid "({file})"
 msgstr "({file})"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2360
-#: tta/C/convert/convert_to_plaintext.c:3353
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2350
+#: tta/C/convert/convert_to_plaintext.c:3233
 #, perl-brace-format
 msgid "See {name} in @cite{{book}}"
 msgstr "Se {name} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2362
-#: tta/C/convert/convert_to_plaintext.c:3356
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2352
+#: tta/C/convert/convert_to_plaintext.c:3236
 #, perl-brace-format
 msgid "see {name} in @cite{{book}}"
 msgstr "se {name} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2364
-#: tta/C/convert/convert_to_plaintext.c:3359
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2354
+#: tta/C/convert/convert_to_plaintext.c:3239
 #, perl-brace-format
 msgid "{name} in @cite{{book}}"
 msgstr "{name} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2380
-#: tta/C/convert/convert_to_plaintext.c:3383
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2370
+#: tta/C/convert/convert_to_plaintext.c:3263
 #, perl-brace-format
 msgid "See {name}"
 msgstr "Se {name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2382
-#: tta/C/convert/convert_to_plaintext.c:3386
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2372
+#: tta/C/convert/convert_to_plaintext.c:3266
 #, perl-brace-format
 msgid "see {name}"
 msgstr "se {name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2384
-#: tta/C/convert/convert_to_plaintext.c:3389
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2374
+#: tta/C/convert/convert_to_plaintext.c:3269
 #, perl-brace-format
 msgid "{name}"
 msgstr "{name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2655
-#: tta/C/convert/convert_to_plaintext.c:3861
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2643
+#: tta/C/convert/convert_to_plaintext.c:3745
 #, perl-brace-format
 msgid "@tie{}--- {category}: {name}{arguments}"
 msgstr "@tie{}--- {category}: {name}{arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2658
-#: tta/C/convert/convert_to_plaintext.c:3864
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2646
+#: tta/C/convert/convert_to_plaintext.c:3748
 #, perl-brace-format
 msgid "@tie{}--- {category}: {name} {arguments}"
 msgstr "@tie{}--- {category}: {name} {arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2662
-#: tta/C/convert/convert_to_plaintext.c:3868
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2650
+#: tta/C/convert/convert_to_plaintext.c:3752
 #, perl-brace-format
 msgid "@tie{}--- {category}: {name}"
 msgstr "@tie{}--- {category}: {name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2681
-#: tta/C/convert/convert_to_plaintext.c:3891
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2669
+#: tta/C/convert/convert_to_plaintext.c:3775
 #, perl-brace-format
 msgid "@tie{}--- {category}:@*{type}@*{name}{arguments}"
 msgstr "@tie{}--- {category}:@*{type}@*{name}{arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2685
-#: tta/C/convert/convert_to_plaintext.c:3895
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2673
+#: tta/C/convert/convert_to_plaintext.c:3779
 #, perl-brace-format
 msgid "@tie{}--- {category}:@*{type}@*{name} {arguments}"
 msgstr "@tie{}--- {category}:@*{type}@*{name} {arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2691
-#: tta/C/convert/convert_to_plaintext.c:3902
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2679
+#: tta/C/convert/convert_to_plaintext.c:3786
 #, perl-brace-format
 msgid "@tie{}--- {category}: {type} {name}{arguments}"
 msgstr "@tie{}--- {category}: {type} {name}{arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2695
-#: tta/C/convert/convert_to_plaintext.c:3906
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2683
+#: tta/C/convert/convert_to_plaintext.c:3790
 #, perl-brace-format
 msgid "@tie{}--- {category}: {type} {name} {arguments}"
 msgstr "@tie{}--- {category}: {type} {name} {arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2708
-#: tta/C/convert/convert_to_plaintext.c:3915
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2696
+#: tta/C/convert/convert_to_plaintext.c:3799
 #, perl-brace-format
 msgid "@tie{}--- {category}:@*{type}@*{name}"
 msgstr "@tie{}--- {category}:@*{type}@*{name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2711
-#: tta/C/convert/convert_to_plaintext.c:3918
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2699
+#: tta/C/convert/convert_to_plaintext.c:3802
 #, perl-brace-format
 msgid "@tie{}--- {category}: {type} {name}"
 msgstr "@tie{}--- {category}: {type} {name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2727
-#: tta/C/convert/convert_to_plaintext.c:3937
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2715
+#: tta/C/convert/convert_to_plaintext.c:3821
 #, perl-brace-format
 msgid "@tie{}--- {category} of {class}: {name}{arguments}"
 msgstr "@tie{}--- {category} av {class}: {name}{arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2731
-#: tta/C/convert/convert_to_plaintext.c:3941
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2719
+#: tta/C/convert/convert_to_plaintext.c:3825
 #, perl-brace-format
 msgid "@tie{}--- {category} of {class}: {name} {arguments}"
 msgstr "@tie{}--- {category} av {class}: {name} {arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2735
-#: tta/C/convert/convert_to_plaintext.c:3945
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2723
+#: tta/C/convert/convert_to_plaintext.c:3829
 #, perl-brace-format
 msgid "@tie{}--- {category} of {class}: {name}"
 msgstr "@tie{}--- {category} av {class}: {name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2753
-#: tta/C/convert/convert_to_plaintext.c:3963
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2741
+#: tta/C/convert/convert_to_plaintext.c:3847
 #, perl-brace-format
 msgid "@tie{}--- {category} on {class}: {name}{arguments}"
 msgstr "@tie{}--- {category} om {class}: {name}{arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2757
-#: tta/C/convert/convert_to_plaintext.c:3967
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2745
+#: tta/C/convert/convert_to_plaintext.c:3851
 #, perl-brace-format
 msgid "@tie{}--- {category} on {class}: {name} {arguments}"
 msgstr "@tie{}--- {category} om {class}: {name} {arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2761
-#: tta/C/convert/convert_to_plaintext.c:3971
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2749
+#: tta/C/convert/convert_to_plaintext.c:3855
 #, perl-brace-format
 msgid "@tie{}--- {category} on {class}: {name}"
 msgstr "@tie{}--- {category} om {class}: {name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2782
-#: tta/C/convert/convert_to_plaintext.c:3995
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2770
+#: tta/C/convert/convert_to_plaintext.c:3879
 #, perl-brace-format
 msgid "@tie{}--- {category} on {class}:@*{type}@*{name}{arguments}"
 msgstr "@tie{}--- {category} om {class}:@*{type}@*{name}{arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2787
-#: tta/C/convert/convert_to_plaintext.c:3999
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2775
+#: tta/C/convert/convert_to_plaintext.c:3883
 #, perl-brace-format
 msgid "@tie{}--- {category} on {class}:@*{type}@*{name} {arguments}"
 msgstr "@tie{}--- {category} om {class}:@*{type}@*{name} {arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2794
-#: tta/C/convert/convert_to_plaintext.c:4006
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2782
+#: tta/C/convert/convert_to_plaintext.c:3890
 #, perl-brace-format
 msgid "@tie{}--- {category} on {class}: {type} {name}{arguments}"
 msgstr "@tie{}--- {category} om {class}: {type} {name}{arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2799
-#: tta/C/convert/convert_to_plaintext.c:4010
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2787
+#: tta/C/convert/convert_to_plaintext.c:3894
 #, perl-brace-format
 msgid "@tie{}--- {category} on {class}: {type} {name} {arguments}"
 msgstr "@tie{}--- {category} om {class}: {type} {name} {arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2814
-#: tta/C/convert/convert_to_plaintext.c:4019
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2802
+#: tta/C/convert/convert_to_plaintext.c:3903
 #, perl-brace-format
 msgid "@tie{}--- {category} on {class}:@*{type}@*{name}"
 msgstr "@tie{}--- {category} om {class}:@*{type}@*{name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2818
-#: tta/C/convert/convert_to_plaintext.c:4023
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2806
+#: tta/C/convert/convert_to_plaintext.c:3907
 #, perl-brace-format
 msgid "@tie{}--- {category} on {class}: {type} {name}"
 msgstr "@tie{}--- {category} om {class}: {type} {name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2835
-#: tta/C/convert/convert_to_plaintext.c:4045
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2823
+#: tta/C/convert/convert_to_plaintext.c:3929
 #, perl-brace-format
 msgid "@tie{}--- {category} of {class}: {type} {name}{arguments}"
 msgstr "@tie{}--- {category} av {class}: {type} {name}{arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2840
-#: tta/C/convert/convert_to_plaintext.c:4049
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2828
+#: tta/C/convert/convert_to_plaintext.c:3933
 #, perl-brace-format
 msgid "@tie{}--- {category} of {class}: {type} {name} {arguments}"
 msgstr "@tie{}--- {category} av {class}: {type} {name} {arguments}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2852
-#: tta/C/convert/convert_to_plaintext.c:4054
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2840
+#: tta/C/convert/convert_to_plaintext.c:3938
 #, perl-brace-format
 msgid "@tie{}--- {category} of {class}: {type} {name}"
 msgstr "@tie{}--- {category} av {class}: {type} {name}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3332
-#: tta/C/convert/convert_to_plaintext.c:4886
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3299
+#: tta/C/convert/convert_to_plaintext.c:4743
 #, perl-brace-format
 msgid "{name} @url{{email}}"
 msgstr "{name} @url{{email}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3335
-#: tta/C/convert/convert_to_plaintext.c:4891
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3302
+#: tta/C/convert/convert_to_plaintext.c:4748
 #, perl-brace-format
 msgid "@url{{email}}"
 msgstr "@url{{email}}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3369
-#: tta/C/convert/convert_to_plaintext.c:4950
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3330
+#: tta/C/convert/convert_to_plaintext.c:4801
 #, perl-brace-format
 msgid "@t{<{url}>}"
 msgstr "@t{<{url}>}"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3719
-#: tta/C/convert/convert_to_plaintext.c:5621
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3675
+#: tta/C/convert/convert_to_plaintext.c:5435
 #, perl-brace-format
 msgid "@center @b{{cartouche_arg}}"
 msgstr "@center @b{{cartouche_arg}}"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4585 tta/C/convert/convert_html.c:1074
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4585 tta/C/convert/convert_html.c:1072
 msgid "Untitled Document"
 msgstr "Namnlöst dokument"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4613 tta/C/convert/format_html.c:8190
+#: tta/perl/Texinfo/Convert/HTML.pm:4694 tta/C/convert/format_html.c:8322
 #, perl-brace-format
 msgid "see {reference_name}"
 msgstr "se {reference_name}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4615 tta/C/convert/format_html.c:8195
+#: tta/perl/Texinfo/Convert/HTML.pm:4696 tta/C/convert/format_html.c:8327
 #, perl-brace-format
 msgid "See {reference_name}"
 msgstr "Se {reference_name}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4617 tta/C/convert/format_html.c:8200
+#: tta/perl/Texinfo/Convert/HTML.pm:4698 tta/C/convert/format_html.c:8332
 #, perl-brace-format
 msgid "{reference_name}"
 msgstr "{reference_name}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4710 tta/C/convert/format_html.c:8349
+#: tta/perl/Texinfo/Convert/HTML.pm:4788 tta/C/convert/format_html.c:8493
 #, perl-brace-format
 msgid "see {reference} in @cite{{book}}"
 msgstr "se {reference} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4712 tta/C/convert/format_html.c:8354
+#: tta/perl/Texinfo/Convert/HTML.pm:4790 tta/C/convert/format_html.c:8498
 #, perl-brace-format
 msgid "See {reference} in @cite{{book}}"
 msgstr "Se {reference} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4714 tta/C/convert/format_html.c:8359
+#: tta/perl/Texinfo/Convert/HTML.pm:4792 tta/C/convert/format_html.c:8503
 #, perl-brace-format
 msgid "{reference} in @cite{{book}}"
 msgstr "{reference} i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4721 tta/C/convert/format_html.c:8372
+#: tta/perl/Texinfo/Convert/HTML.pm:4799 tta/C/convert/format_html.c:8516
 #, perl-brace-format
 msgid "see @cite{{book_reference}}"
 msgstr "se @cite{{book_reference}}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4723 tta/C/convert/format_html.c:8377
+#: tta/perl/Texinfo/Convert/HTML.pm:4801 tta/C/convert/format_html.c:8521
 #, perl-brace-format
 msgid "See @cite{{book_reference}}"
 msgstr "Se @cite{{book_reference}}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4725 tta/C/convert/format_html.c:8382
+#: tta/perl/Texinfo/Convert/HTML.pm:4803 tta/C/convert/format_html.c:8526
 #, perl-brace-format
 msgid "@cite{{book_reference}}"
 msgstr "@cite{{book_reference}}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4734 tta/C/convert/format_html.c:8399
+#: tta/perl/Texinfo/Convert/HTML.pm:4812 tta/C/convert/format_html.c:8543
 #, perl-brace-format
 msgid "see `{section}' in @cite{{book}}"
 msgstr "se `{section}' i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4736 tta/C/convert/format_html.c:8404
+#: tta/perl/Texinfo/Convert/HTML.pm:4814 tta/C/convert/format_html.c:8548
 #, perl-brace-format
 msgid "See `{section}' in @cite{{book}}"
 msgstr "Se `{section}' i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4738 tta/C/convert/format_html.c:8409
+#: tta/perl/Texinfo/Convert/HTML.pm:4816 tta/C/convert/format_html.c:8553
 #, perl-brace-format
 msgid "`{section}' in @cite{{book}}"
 msgstr "`{section}' i @cite{{book}}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4755 tta/C/convert/format_html.c:8445
+#: tta/perl/Texinfo/Convert/HTML.pm:4833 tta/C/convert/format_html.c:8589
 #, perl-brace-format
 msgid "see {reference}"
 msgstr "se {reference}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4757 tta/C/convert/format_html.c:8450
+#: tta/perl/Texinfo/Convert/HTML.pm:4835 tta/C/convert/format_html.c:8594
 #, perl-brace-format
 msgid "See {reference}"
 msgstr "Se {reference}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4759 tta/C/convert/format_html.c:8455
+#: tta/perl/Texinfo/Convert/HTML.pm:4837 tta/C/convert/format_html.c:8599
 #, perl-brace-format
 msgid "{reference}"
 msgstr "{reference}"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4765 tta/C/convert/format_html.c:8468
+#: tta/perl/Texinfo/Convert/HTML.pm:4843 tta/C/convert/format_html.c:8612
 #, perl-brace-format
 msgid "see `{section}'"
 msgstr "se `{section}'"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4767 tta/C/convert/format_html.c:8473
+#: tta/perl/Texinfo/Convert/HTML.pm:4845 tta/C/convert/format_html.c:8617
 #, perl-brace-format
 msgid "See `{section}'"
 msgstr "Se `{section}'"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:4769 tta/C/convert/format_html.c:8478
+#: tta/perl/Texinfo/Convert/HTML.pm:4847 tta/C/convert/format_html.c:8622
 #, perl-brace-format
 msgid "`{section}'"
 msgstr "`{section}'"
 
 #. TRANSLATORS: redirect to another index entry
 #. TRANSLATORS: @: is discardable and is used to avoid a msgfmt error
-#: tta/perl/Texinfo/Convert/HTML.pm:5050 tta/C/convert/format_html.c:10655
+#: tta/perl/Texinfo/Convert/HTML.pm:5132 tta/C/convert/format_html.c:10855
 #, perl-brace-format
 msgid "@code{{main_index_entry}}, @emph{See@:} @code{{seeentry}}"
 msgstr "@code{{main_index_entry}}, @emph{See@:} @code{{seeentry}}"
 
 #. TRANSLATORS: redirect to another index entry
 #. TRANSLATORS: @: is discardable and used to avoid a msgfmt error
-#: tta/perl/Texinfo/Convert/HTML.pm:5057 tta/C/convert/format_html.c:10663
+#: tta/perl/Texinfo/Convert/HTML.pm:5139 tta/C/convert/format_html.c:10863
 #, perl-brace-format
 msgid "{main_index_entry}, @emph{See@:} {seeentry}"
 msgstr "{main_index_entry}, @emph{See@:} {seeentry}"
 
 #. TRANSLATORS: refer to another index entry
-#: tta/perl/Texinfo/Convert/HTML.pm:5077 tta/C/convert/format_html.c:10708
+#: tta/perl/Texinfo/Convert/HTML.pm:5159 tta/C/convert/format_html.c:10908
 #, perl-brace-format
 msgid "@emph{See also} @code{{see_also_entry}}"
 msgstr "@emph{See also} @code{{see_also_entry}}"
 
 #. TRANSLATORS: refer to another index entry
-#: tta/perl/Texinfo/Convert/HTML.pm:5082 tta/C/convert/format_html.c:10715
+#: tta/perl/Texinfo/Convert/HTML.pm:5164 tta/C/convert/format_html.c:10915
 #, perl-brace-format
 msgid "@emph{See also} {see_also_entry}"
 msgstr "@emph{See also} {see_also_entry}"
 
 #. TRANSLATORS: before list of letters and symbols grouping index entries
-#: tta/perl/Texinfo/Convert/HTML.pm:5355 tta/perl/Texinfo/Convert/HTML.pm:5375
+#: tta/perl/Texinfo/Convert/HTML.pm:5438 tta/perl/Texinfo/Convert/HTML.pm:5458
 msgid "Jump to"
 msgstr "Hoppa till"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:6449 tta/C/convert/format_html.c:12918
+#: tta/perl/Texinfo/Convert/HTML.pm:5656 tta/C/convert/format_html.c:11896
 #, perl-brace-format
 msgid "{category} on @code{{class}}:@* "
 msgstr "{category} på @code{{class}}:@* "
 
-#: tta/perl/Texinfo/Convert/HTML.pm:6453 tta/C/convert/format_html.c:12924
+#: tta/perl/Texinfo/Convert/HTML.pm:5660 tta/C/convert/format_html.c:11902
 #, perl-brace-format
 msgid "{category} on @code{{class}}: "
 msgstr "{category} på @code{{class}}: "
 
-#: tta/perl/Texinfo/Convert/HTML.pm:6457 tta/C/convert/format_html.c:12930
+#: tta/perl/Texinfo/Convert/HTML.pm:5664 tta/C/convert/format_html.c:11908
 #, perl-brace-format
 msgid "{category} of @code{{class}}: "
 msgstr "{category} av @code{{class}}: "
 
-#: tta/perl/Texinfo/Convert/HTML.pm:6474 tta/C/convert/format_html.c:12942
+#: tta/perl/Texinfo/Convert/HTML.pm:5681 tta/C/convert/format_html.c:11920
 #, perl-brace-format
 msgid "{category}:@* "
 msgstr "{category}:@*  "
 
-#: tta/perl/Texinfo/Convert/HTML.pm:6476 tta/C/convert/format_html.c:12948
+#: tta/perl/Texinfo/Convert/HTML.pm:5683 tta/C/convert/format_html.c:11926
 #, perl-brace-format
 msgid "{category}: "
 msgstr "{category}: "
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7223 tta/C/convert/format_html.c:3618
+#: tta/perl/Texinfo/Convert/HTML.pm:7305 tta/C/convert/format_html.c:3640
 #, perl-brace-format
 msgid ""
 "This document was generated on @emph{@today{}} using "
@@ -1187,52 +1192,52 @@ msgstr ""
 "Detta dokument genererades @emph{@today{}} av @uref{{program_homepage}, "
 "@emph{{program}}}."
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7231 tta/C/convert/format_html.c:3627
+#: tta/perl/Texinfo/Convert/HTML.pm:7315 tta/C/convert/format_html.c:3649
 msgid "This document was generated on @emph{@today{}}."
 msgstr "Detta dokument genererades @emph{@today{}}."
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7271 tta/C/convert/format_html.c:3733
+#: tta/perl/Texinfo/Convert/HTML.pm:7360 tta/C/convert/format_html.c:3764
 msgid "JavaScript license information"
 msgstr "JavaScript-licensinformation"
 
 #. TRANSLATORS: sectioning element title for the page header
-#: tta/perl/Texinfo/Convert/HTML.pm:7332 tta/C/convert/format_html.c:3990
+#: tta/perl/Texinfo/Convert/HTML.pm:7421 tta/C/convert/format_html.c:4021
 #, perl-brace-format
 msgid "{element_text} ({title})"
 msgstr "{element_text} ({title})"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7597
+#: tta/perl/Texinfo/Convert/HTML.pm:7694
 #, perl-brace-format
 msgid "The node you are looking for is at {href}."
 msgstr "Noden du letar efter finns vid {href}."
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7733
+#: tta/perl/Texinfo/Convert/HTML.pm:7834
 msgid "There are no buttons for this document."
 msgstr "Det finns inga knappar för detta dokument."
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7739
+#: tta/perl/Texinfo/Convert/HTML.pm:7840
 msgid "  The buttons in the navigation panels have the following meaning:"
 msgstr "  Knapparna i navigationspanelerna har följande innebörd:"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7758
+#: tta/perl/Texinfo/Convert/HTML.pm:7859
 msgid "Button"
 msgstr "Knapp"
 
 #. TRANSLATORS: button label column header in the navigation help
-#: tta/perl/Texinfo/Convert/HTML.pm:7761
+#: tta/perl/Texinfo/Convert/HTML.pm:7862
 msgid "Name"
 msgstr "Namn"
 
 #. TRANSLATORS: direction description column header in the navigation help
-#: tta/perl/Texinfo/Convert/HTML.pm:7764
+#: tta/perl/Texinfo/Convert/HTML.pm:7865
 msgid "Go to"
 msgstr "Gå till"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7768
+#: tta/perl/Texinfo/Convert/HTML.pm:7869
 msgid "From 1.2.3 go to"
 msgstr "Från 1.2.3 gå till"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7832
+#: tta/perl/Texinfo/Convert/HTML.pm:7933
 msgid ""
 "  where the @strong{ Example } assumes that the current position is at "
 "@strong{ Subsubsection One-Two-Three } of a document of the following "
@@ -1243,107 +1248,107 @@ msgstr ""
 "struktur:"
 
 #. TRANSLATORS: example name of section for section 1
-#: tta/perl/Texinfo/Convert/HTML.pm:7845
+#: tta/perl/Texinfo/Convert/HTML.pm:7946
 msgid "Section One"
 msgstr "Avsnitt ett"
 
 #. TRANSLATORS: example name of section for section 1.1
-#: tta/perl/Texinfo/Convert/HTML.pm:7849
+#: tta/perl/Texinfo/Convert/HTML.pm:7950
 msgid "Subsection One-One"
 msgstr "Underavsnitt Ett-Ett"
 
 #. TRANSLATORS: example name of section for section 1.2
-#: tta/perl/Texinfo/Convert/HTML.pm:7859
+#: tta/perl/Texinfo/Convert/HTML.pm:7960
 msgid "Subsection One-Two"
 msgstr "Underavsnitt Ett-Två"
 
 #. TRANSLATORS: example name of section for section 1.2.1
-#: tta/perl/Texinfo/Convert/HTML.pm:7864
+#: tta/perl/Texinfo/Convert/HTML.pm:7965
 msgid "Subsubsection One-Two-One"
 msgstr "Underunderavsnitt Ett-Två-Ett"
 
 #. TRANSLATORS: example name of section for section 1.2.2
-#: tta/perl/Texinfo/Convert/HTML.pm:7868
+#: tta/perl/Texinfo/Convert/HTML.pm:7969
 msgid "Subsubsection One-Two-Two"
 msgstr "Underunderavsnitt Ett-Två-Två"
 
 #. TRANSLATORS: example name of section for section 1.2.3
-#: tta/perl/Texinfo/Convert/HTML.pm:7872
+#: tta/perl/Texinfo/Convert/HTML.pm:7973
 msgid "Subsubsection One-Two-Three"
 msgstr "Underunderavsnitt Ett-Två-Tre"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7877
+#: tta/perl/Texinfo/Convert/HTML.pm:7978
 msgid "Current Position"
 msgstr "Aktuell position"
 
 #. TRANSLATORS: example name of section for section 1.2.4
-#: tta/perl/Texinfo/Convert/HTML.pm:7881
+#: tta/perl/Texinfo/Convert/HTML.pm:7982
 msgid "Subsubsection One-Two-Four"
 msgstr "Underunderavsnitt Ett-Två-Fyra"
 
 #. TRANSLATORS: example name of section for section 1.3
-#: tta/perl/Texinfo/Convert/HTML.pm:7887
+#: tta/perl/Texinfo/Convert/HTML.pm:7988
 msgid "Subsection One-Three"
 msgstr "Underavsnitt Ett-Tre"
 
 #. TRANSLATORS: example name of section for section 1.4
-#: tta/perl/Texinfo/Convert/HTML.pm:7897
+#: tta/perl/Texinfo/Convert/HTML.pm:7998
 msgid "Subsection One-Four"
 msgstr "Underavsnitt Ett-Fyra"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:206 tta/C/main/convert_utils.c:48
+#: tta/perl/Texinfo/Convert/Utils.pm:206 tta/C/main/convert_utils.c:49
 msgid "January"
 msgstr "Januari"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:207 tta/C/main/convert_utils.c:48
+#: tta/perl/Texinfo/Convert/Utils.pm:207 tta/C/main/convert_utils.c:49
 msgid "February"
 msgstr "Februari"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:208 tta/C/main/convert_utils.c:48
+#: tta/perl/Texinfo/Convert/Utils.pm:208 tta/C/main/convert_utils.c:49
 msgid "March"
 msgstr "Mars"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:209 tta/C/main/convert_utils.c:49
+#: tta/perl/Texinfo/Convert/Utils.pm:209 tta/C/main/convert_utils.c:50
 msgid "April"
 msgstr "April"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:210 tta/C/main/convert_utils.c:49
+#: tta/perl/Texinfo/Convert/Utils.pm:210 tta/C/main/convert_utils.c:50
 msgid "May"
 msgstr "Maj"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:211 tta/C/main/convert_utils.c:49
+#: tta/perl/Texinfo/Convert/Utils.pm:211 tta/C/main/convert_utils.c:50
 msgid "June"
 msgstr "Juni"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:212 tta/C/main/convert_utils.c:49
+#: tta/perl/Texinfo/Convert/Utils.pm:212 tta/C/main/convert_utils.c:50
 msgid "July"
 msgstr "Juli"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:213 tta/C/main/convert_utils.c:50
+#: tta/perl/Texinfo/Convert/Utils.pm:213 tta/C/main/convert_utils.c:51
 msgid "August"
 msgstr "Augusti"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:214 tta/C/main/convert_utils.c:50
+#: tta/perl/Texinfo/Convert/Utils.pm:214 tta/C/main/convert_utils.c:51
 msgid "September"
 msgstr "September"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:215 tta/C/main/convert_utils.c:50
+#: tta/perl/Texinfo/Convert/Utils.pm:215 tta/C/main/convert_utils.c:51
 msgid "October"
 msgstr "Oktober"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:216 tta/C/main/convert_utils.c:51
+#: tta/perl/Texinfo/Convert/Utils.pm:216 tta/C/main/convert_utils.c:52
 msgid "November"
 msgstr "November"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:217 tta/C/main/convert_utils.c:51
+#: tta/perl/Texinfo/Convert/Utils.pm:217 tta/C/main/convert_utils.c:52
 msgid "December"
 msgstr "December"
 
 #. TRANSLATORS: association of a method or operation category with a class
 #. in descriptions of object-oriented programming methods or operations.
-#: tta/perl/Texinfo/Convert/Utils.pm:383 tta/perl/Texinfo/Convert/Utils.pm:387
-#: tta/perl/Texinfo/Convert/Utils.pm:395 tta/C/main/convert_utils.c:882
-#: tta/C/main/convert_utils.c:891
+#: tta/perl/Texinfo/Convert/Utils.pm:385 tta/perl/Texinfo/Convert/Utils.pm:389
+#: tta/perl/Texinfo/Convert/Utils.pm:397 tta/C/main/convert_utils.c:891
+#: tta/C/main/convert_utils.c:900
 #, perl-brace-format
 msgid "{category} on @code{{class}}"
 msgstr "{category} på @code{{class}}"
@@ -1351,15 +1356,15 @@ msgstr "{category} på @code{{class}}"
 #. TRANSLATORS: association of a variable or instance variable with
 #. a class in descriptions of object-oriented programming variables
 #. or instance variable.
-#: tta/perl/Texinfo/Convert/Utils.pm:404 tta/perl/Texinfo/Convert/Utils.pm:409
-#: tta/perl/Texinfo/Convert/Utils.pm:417 tta/C/main/convert_utils.c:919
-#: tta/C/main/convert_utils.c:928
+#: tta/perl/Texinfo/Convert/Utils.pm:406 tta/perl/Texinfo/Convert/Utils.pm:411
+#: tta/perl/Texinfo/Convert/Utils.pm:419 tta/C/main/convert_utils.c:928
+#: tta/C/main/convert_utils.c:937
 #, perl-brace-format
 msgid "{category} of @code{{class}}"
 msgstr "{category} av @code{{class}}"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:442 tta/perl/Texinfo/Convert/Utils.pm:451
-#: tta/C/main/convert_utils.c:396
+#: tta/perl/Texinfo/Convert/Utils.pm:445 tta/perl/Texinfo/Convert/Utils.pm:456
+#: tta/C/main/convert_utils.c:405
 #, perl-brace-format
 msgid "{month} {day}, {year}"
 msgstr "{month} {day}, {year}"

@@ -1,5 +1,9 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	update po files
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	* po/POTFILES.in: remove ManipulateTreeNonXS.pm.
 
 2026-12-28  Patrice Dumas  <pertusus@free.fr>

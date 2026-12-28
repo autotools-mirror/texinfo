@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: texinfo-7.2.90\n"
 "Report-Msgid-Bugs-To: bug-texinfo@gnu.org\n"
-"POT-Creation-Date: 2026-09-29 15:59+0200\n"
+"POT-Creation-Date: 2026-12-28 17:52+0100\n"
 "PO-Revision-Date: 2026-01-13 15:15-0800\n"
 "Last-Translator: Božidar Putanec <bozidarp@yahoo.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
@@ -182,75 +182,75 @@ msgstr "Nema fusnota u ovom čvoru"
 msgid "---------- Footnotes ----------"
 msgstr "----------- Fusnote -----------"
 
-#: info/indices.c:144 info/indices.c:991
+#: info/indices.c:145 info/indices.c:1021
 #, c-format
 msgid "Finding index entries..."
 msgstr "Tražimo unose indeksa..."
 
-#: info/indices.c:249
+#: info/indices.c:279
 msgid "Look up a string in the index for this file"
 msgstr "Traži string u indeksu ove datoteke"
 
-#: info/indices.c:261
+#: info/indices.c:291
 #, c-format
 msgid "No indices found"
 msgstr "Nijedan indeks nije pronađen."
 
-#: info/indices.c:265
+#: info/indices.c:295
 msgid "Index entry: "
 msgstr "Indeksni unos: "
 
-#: info/indices.c:368 info/indices.c:997
+#: info/indices.c:398 info/indices.c:1027
 #, c-format
 msgid "No indices found."
 msgstr "Nijedan indeks nije pronađen."
 
-#: info/indices.c:484
+#: info/indices.c:514
 #, c-format
 msgid "Found '%s' in %s. ('\\[next-index-match]' tries to find next.)"
 msgstr "Pronađen je ‘%s’ u %s. (‘\\[next-index-match]’ pokuša naći sljedeći)"
 
-#: info/indices.c:494
+#: info/indices.c:524
 msgid ""
 "Go to the next matching index item from the last '\\[index-search]' command"
 msgstr ""
 "Idi na sljedeći indeksni unos koji odgovara posljednjoj naredbi ‘\\[index-"
 "search]’"
 
-#: info/indices.c:505
+#: info/indices.c:535
 #, c-format
 msgid "No previous index search string"
 msgstr "Nema prethodnog stringa za pretraživanje indeksa"
 
-#: info/indices.c:523
+#: info/indices.c:553
 #, c-format
 msgid "No more index entries containing '%s'"
 msgstr "Nema više indeksnih unosa koji sadrže ‘%s’."
 
-#: info/indices.c:524
+#: info/indices.c:554
 #, c-format
 msgid "No index entries containing '%s'"
 msgstr "Nema više indeksnih unosa koji sadrže ‘%s’."
 
-#: info/indices.c:696
+#: info/indices.c:726
 #, c-format
 msgid "Scanning indices of '%s'..."
 msgstr "Pregledavamo indekse od ‘%s’..."
 
-#: info/indices.c:756
+#: info/indices.c:786
 msgid "Grovel all known info file's indices for a string and build a menu"
 msgstr "Pretraži sve indekse info datoteke za string i sastavi izbornik"
 
-#: info/indices.c:764 info/indices.c:766
+#: info/indices.c:794 info/indices.c:796
 msgid "Index apropos"
 msgstr "Pretraživanje indeksa"
 
-#: info/indices.c:808
+#: info/indices.c:838
 #, c-format
 msgid "Index entries containing '%s':\n"
 msgstr "Indeksni unosi koji sadrže ‘%s’:\n"
 
-#: info/indices.c:932
+#: info/indices.c:962
 #, c-format
 msgid ""
 "Virtual Index\n"
@@ -263,15 +263,15 @@ msgstr ""
 "\n"
 "Indeksni unosi koji podudaraju ‘%s’:\n"
 
-#: info/indices.c:979
+#: info/indices.c:1009
 msgid "List all matches of a string in the index"
 msgstr "Popis svih podudaranja stringa u indeksu"
 
-#: info/indices.c:1003 info/indices.c:1005
+#: info/indices.c:1033 info/indices.c:1035
 msgid "Index topic"
 msgstr "Tema indeksa"
 
-#: info/indices.c:1030
+#: info/indices.c:1060
 #, c-format
 msgid "No index entries containing '%s'."
 msgstr "Nema indeksnih unosa koji sadrže ‘%s’."
@@ -281,47 +281,47 @@ msgstr "Nema indeksnih unosa koji sadrže ‘%s’."
 msgid "No available info files have '%s' in their indices"
 msgstr "Nijedna od dostupnih info datoteka ne sadrži ‘%s’ u indeksima"
 
-#: info/info.c:320 info/session-cmd.c:1998
+#: info/info.c:320 info/session-cmd.c:1973
 #, c-format
 msgid "No menu item '%s' in node '%s'"
 msgstr "Nema stavke izbornika u čvoru‘%s’ ‘%s’"
 
-#: info/info.c:476 info/info.c:1255
+#: info/info.c:480 info/info.c:1258
 #, c-format
 msgid "Cannot find node '%s'"
 msgstr "Nije moguće pronaći čvor ‘%s’."
 
-#: info/info.c:498
+#: info/info.c:502
 #, c-format
 msgid "No program name given"
 msgstr "Nije navedeno ime programa (npr. info -O cp)"
 
-#: info/info.c:689
+#: info/info.c:692
 #, c-format
 msgid "invalid number: %s\n"
 msgstr "nevaljani broj: %s\n"
 
-#: info/info.c:905
+#: info/info.c:908
 #, c-format
 msgid "malformed variable assignment: %s"
 msgstr "loše formirana namjena varijabli: %s"
 
-#: info/info.c:912 info/infokey.c:566
+#: info/info.c:915 info/infokey.c:566
 #, c-format
 msgid "%s: no such variable"
 msgstr "%s: takva varijabla ne postoji"
 
-#: info/info.c:918 info/infokey.c:568
+#: info/info.c:921 info/infokey.c:568
 #, c-format
 msgid "value %s is not valid for variable %s"
 msgstr "vrijednost %s nije valjana za varijablu %s"
 
-#: info/info.c:930
+#: info/info.c:933
 #, c-format
 msgid "Try --help for more information.\n"
 msgstr "Pokušajte --help za više informacija.\n"
 
-#: info/info.c:949 install-info/install-info.c:2301
+#: info/info.c:952 install-info/install-info.c:2339
 #, c-format
 msgid ""
 "Copyright (C) %s Free Software Foundation, Inc.\n"
@@ -336,12 +336,12 @@ msgstr ""
 "This is free software: you are free to change and redistribute it.\n"
 "There is NO WARRANTY, to the extent permitted by law.\n"
 
-#: info/info.c:1126
+#: info/info.c:1129
 #, c-format
 msgid "no index entries found for '%s'\n"
 msgstr "no index entries found for '%s'\n"
 
-#: info/info.c:1169
+#: info/info.c:1172
 #, c-format
 msgid ""
 "Usage: %s [OPTION]... [MENU-ITEM...]\n"
@@ -352,72 +352,72 @@ msgstr ""
 "\n"
 "Čitanje dokumentacije u Info formatu.\n"
 
-#: info/info.c:1176
+#: info/info.c:1179
 msgid "Frequently-used options:"
 msgstr "Često upotrebljavane opcije:"
 
-#: info/info.c:1177
+#: info/info.c:1180
 msgid "  -a, --all                    use all matching manuals"
 msgstr "  -a, --all                    koristi sve odgovarajuće priručnike"
 
-#: info/info.c:1178
+#: info/info.c:1181
 msgid ""
 "  -k, --apropos=STRING         look up STRING in all indices of all manuals"
 msgstr ""
 "  -k, --apropos=STRING         potraži STRING u svim indeksima svih "
 "priručnika"
 
-#: info/info.c:1179
+#: info/info.c:1182
 msgid "  -d, --directory=DIR          add DIR to INFOPATH"
 msgstr "  -d, --directory=DIR          doda DIR u INFOPATH"
 
-#: info/info.c:1180
+#: info/info.c:1183
 msgid "  -f, --file=MANUAL            specify Info manual to visit"
 msgstr ""
 "  -f, --file=PRIRUČNIK         specifira Info priručnik koji želite posjetiti"
 
-#: info/info.c:1181
+#: info/info.c:1184
 msgid "  -h, --help                   display this help and exit"
 msgstr "  -h  --help                   pokaže ovu pomoć pa iziđe"
 
-#: info/info.c:1182
+#: info/info.c:1185
 msgid "      --index-search=STRING    go to node pointed by index entry STRING"
 msgstr ""
 "      --index-search=STRING    idi na čvor na koji pokazuje unos STRING "
 "indeksa"
 
-#: info/info.c:1183
+#: info/info.c:1186
 msgid "  -n, --node=NODENAME          specify nodes in first visited Info file"
 msgstr ""
 "  -n, --node=IMEČVORA          navede čvorove u prvoj posjećenoj Info "
 "datoteci"
 
-#: info/info.c:1184
+#: info/info.c:1187
 msgid "  -o, --output=FILE            output selected nodes to FILE"
 msgstr "  -o, --output=DATOTEKA        ispiše odabrane čvorove u DATOTEKU"
 
-#: info/info.c:1187
+#: info/info.c:1190
 msgid "  -b, --speech-friendly        be friendly to speech synthesizers"
 msgstr "  -b, --speech-friendly        izlaz prilagoditi sintetizatoru govora"
 
-#: info/info.c:1190
+#: info/info.c:1193
 msgid "      --subnodes               recursively output menu items"
 msgstr "      --subnodes               rekurzivno ispiše stavke izbornika"
 
-#: info/info.c:1191
+#: info/info.c:1194
 msgid "  -v, --variable VAR=VALUE     assign VALUE to Info variable VAR"
 msgstr ""
 "  -v, --variable VAR=VRIJEDNOST  dodijeli VRIJEDNOST Info varijabli VAR"
 
-#: info/info.c:1192
+#: info/info.c:1195
 msgid "      --version                display version information and exit"
 msgstr "      --version                pokaže podatke o inačici i iziđe"
 
-#: info/info.c:1193
+#: info/info.c:1196
 msgid "  -w, --where, --location      print physical location of Info file"
 msgstr "  -w, --where, --location      ispiše fizičku lokaciju Info datoteke"
 
-#: info/info.c:1197
+#: info/info.c:1200
 msgid ""
 "The first non-option argument, if present, is the menu entry to start from;\n"
 "it is searched for in all 'dir' files along INFOPATH.\n"
@@ -433,45 +433,45 @@ msgstr ""
 "Svi preostali argumenti, ako postoje, tretiraju se kao imena stavki\n"
 "izbornika u odnosu na početno posjećeni čvor."
 
-#: info/info.c:1204
+#: info/info.c:1207
 msgid "For a summary of key bindings, type H within Info."
 msgstr "Za popis naredbi (tipke i prečaci) pritisnite H unutar Info."
 
-#: info/info.c:1207
+#: info/info.c:1210
 msgid " Examples:"
 msgstr " Primjeri:"
 
-#: info/info.c:1208
+#: info/info.c:1211
 msgid "  info                         show top-level dir menu"
 msgstr "  info                         pokaže vrh glavnog priručnika"
 
-#: info/info.c:1209
+#: info/info.c:1212
 msgid "  info info-stnd               show the manual for this Info program"
 msgstr "  info info-stnd               pokaže priručnik za taj Info program"
 
-#: info/info.c:1210
+#: info/info.c:1213
 msgid "  info emacs                   start at emacs node from top-level dir"
 msgstr ""
 "  info emacs                   počne na emacs čvoru iz direktorija najviše "
 "razine"
 
-#: info/info.c:1211
+#: info/info.c:1214
 msgid ""
 "  info emacs buffers           select buffers menu entry in emacs manual"
 msgstr ""
 "  info emacs buffers           odabere stavku izbornika za međuspremnike u "
 "priručniku za emacs"
 
-#: info/info.c:1212
+#: info/info.c:1215
 msgid "  info emacs -n Files          start at Files node within emacs manual"
 msgstr ""
 "  info emacs -n Files          počne na Files čvoru unutar emacs priručnika"
 
-#: info/info.c:1213
+#: info/info.c:1216
 msgid "  info '(emacs)Files'          alternative way to start at Files node"
 msgstr "  info '(emacs)Files'          drugi način započinjanja na Files čvoru"
 
-#: info/info.c:1214
+#: info/info.c:1217
 msgid ""
 "  info --subnodes -o out.txt emacs\n"
 "                               dump entire emacs manual to out.txt"
@@ -479,34 +479,34 @@ msgstr ""
 "  info --subnodes -o out.txt emacs\n"
 "                               izbaci cijeli emacs priručnik u out.txt"
 
-#: info/info.c:1216
+#: info/info.c:1219
 msgid "  info -f ./foo.info           show file ./foo.info, not searching dir"
 msgstr ""
 "  info -f ./foo.info           pokaže datoteku ./foo.info, a ne traži "
 "direktorij"
 
-#: info/info.c:1256
+#: info/info.c:1259
 #, c-format
 msgid "Cannot find node '(%s)%s'"
 msgstr "Nije moguće pronaći čvor ‘(%s)%s’."
 
-#: info/info.c:1257
+#: info/info.c:1260
 msgid "Point doesn't appear within this window's node!"
 msgstr "Kursor se ne nalazi unutar čvora ovog prozora!"
 
-#: info/info.c:1258
+#: info/info.c:1261
 msgid "No menu in this node"
 msgstr "Nema izbornika u ovom čvoru"
 
-#: info/info.c:1259
+#: info/info.c:1262
 msgid "No cross references in this node"
 msgstr "Nema unakrsnih poveznica u ovom čvoru"
 
-#: info/info.c:1260
+#: info/info.c:1263
 msgid "Only one window"
 msgstr "Postoji samo jedan prozor"
 
-#: info/info.c:1261
+#: info/info.c:1264
 msgid "Resulting window would be too small"
 msgstr "Nastali prozor bio bi premalen"
 
@@ -719,7 +719,7 @@ msgstr "Ispiši dokumentaciju za TIPKU"
 msgid "Describe key: %s"
 msgstr "Opiši tipku: %s"
 
-#: info/infodoc.c:485 info/infodoc.c:522
+#: info/infodoc.c:490 info/infodoc.c:522
 #, c-format
 msgid "%s is undefined"
 msgstr "%s nije definiran"
@@ -1098,39 +1098,39 @@ msgstr "Otvori prethodni prozor"
 msgid "Split the current window"
 msgstr "Prepolovi aktualni prozor"
 
-#: info/session-cmd.c:1007
+#: info/session-cmd.c:985
 msgid "Delete the current window"
 msgstr "Ukloni aktualni prozor"
 
-#: info/session-cmd.c:1010
+#: info/session-cmd.c:988
 msgid "Cannot delete the last window"
 msgstr "Nije moguće ukloniti jedini prozor"
 
-#: info/session-cmd.c:1012
+#: info/session-cmd.c:990
 msgid "Cannot delete a permanent window"
 msgstr "Nije moguće ukloniti stalni prozor"
 
-#: info/session-cmd.c:1043
+#: info/session-cmd.c:1021
 msgid "Delete all other windows"
 msgstr "Ukloni sve ostale prozore"
 
-#: info/session-cmd.c:1089
+#: info/session-cmd.c:1067
 msgid "Grow (or shrink) this window"
 msgstr "Povećanje (smanjivanje) prozora"
 
-#: info/session-cmd.c:1100
+#: info/session-cmd.c:1078
 msgid "Divide the available screen space among the visible windows"
 msgstr "Razdijeli slobodnu površinu zaslona između vidljivih prozora"
 
-#: info/session-cmd.c:1107
+#: info/session-cmd.c:1085
 msgid "Toggle the state of line wrapping in the current window"
 msgstr "Promjena prikaza redaka dužih od aktualnog prozora"
 
-#: info/session-cmd.c:1374
+#: info/session-cmd.c:1352
 msgid "Select this menu item"
 msgstr "Otvori ovu stavku izbornika"
 
-#: info/session-cmd.c:1404
+#: info/session-cmd.c:1382
 #, c-format
 msgid "There isn't %d item in this menu"
 msgid_plural "There aren't %d items in this menu"
@@ -1138,391 +1138,391 @@ msgstr[0] "U ovom izborniku nema %d stavke"
 msgstr[1] "U ovom izborniku nema %d stavke"
 msgstr[2] "U ovom izborniku nema %d stavki"
 
-#: info/session-cmd.c:1413
+#: info/session-cmd.c:1391
 msgid "Select the last item in this node's menu"
 msgstr "Otvori zadnju stavku izbornik u ovom čvoru"
 
-#: info/session-cmd.c:1517
+#: info/session-cmd.c:1495
 #, c-format
 msgid "Menu item (%s): "
 msgstr "Stavka izbornika (%s): "
 
-#: info/session-cmd.c:1519
+#: info/session-cmd.c:1497
 msgid "Menu item: "
 msgstr "Stavka izbornika: "
 
-#: info/session-cmd.c:1524
+#: info/session-cmd.c:1502
 #, c-format
 msgid "Follow xref (%s): "
 msgstr "Otvori unakrsnu poveznicu na (%s): "
 
-#: info/session-cmd.c:1526
+#: info/session-cmd.c:1504
 msgid "Follow xref: "
 msgstr "Otvori unakrsnu poveznicu: "
 
-#: info/session-cmd.c:1603
+#: info/session-cmd.c:1581
 #, c-format
 msgid "The reference disappeared! (%s)"
 msgstr "Poveznica je nestala! (%s)"
 
-#: info/session-cmd.c:1615
+#: info/session-cmd.c:1593
 msgid "Read a menu item and select its node"
 msgstr "Pročita stavku izbornika i otvori njezin čvor"
 
-#: info/session-cmd.c:1640
+#: info/session-cmd.c:1618
 msgid "Read a footnote or cross reference and select its node"
 msgstr "Pročita fusnotu ili unakrsnu poveznicu i otvori njezin čvor"
 
-#: info/session-cmd.c:1663
+#: info/session-cmd.c:1641
 msgid "Move to the start of this node's menu"
 msgstr "Na početak izbornika ovog čvora"
 
-#: info/session-cmd.c:1701
+#: info/session-cmd.c:1680
 msgid "Visit as many menu items at once as possible"
 msgstr "Posjeti odjednom što je moguće više stavki izbornika"
 
-#: info/session-cmd.c:1804
+#: info/session-cmd.c:1779
 msgid "Move to the previous cross reference"
 msgstr "Na prethodnu unakrsnu poveznicu"
 
-#: info/session-cmd.c:1848
+#: info/session-cmd.c:1823
 #, fuzzy, c-format
 #| msgid "No cross references in this node"
 msgid "No earlier cross-reference in node"
 msgstr "Nema unakrsnih poveznica u ovom čvoru"
 
-#: info/session-cmd.c:1873
+#: info/session-cmd.c:1848
 msgid "Move to the next cross reference"
 msgstr "Na sljedeću unakrsnu poveznicu"
 
-#: info/session-cmd.c:1914
+#: info/session-cmd.c:1889
 #, fuzzy, c-format
 #| msgid "No cross references in this node"
 msgid "No later cross-reference in node"
 msgstr "Nema unakrsnih poveznica u ovom čvoru"
 
-#: info/session-cmd.c:1940
+#: info/session-cmd.c:1915
 msgid "Select reference or menu item appearing on this line"
 msgstr "Otvori poveznicu ili stavku izbornika koja se pojavila u ovom retku"
 
-#: info/session-cmd.c:1976
+#: info/session-cmd.c:1951
 #, c-format
 msgid "No menu in node '%s'"
 msgstr "Nema izbornika u čvoru ‘%s’"
 
-#: info/session-cmd.c:2023
+#: info/session-cmd.c:1998
 #, c-format
 msgid "Unable to find node referenced by '%s' in '%s'"
 msgstr "Nije moguće naći čvor na koji cilja ‘%s’ u ‘%s’"
 
-#: info/session-cmd.c:2079
+#: info/session-cmd.c:2054
 msgid "Read a list of menus starting from dir and follow them"
 msgstr "Pročita popis stavki izbornika počevši od dir i slijedi ih"
 
-#: info/session-cmd.c:2081
+#: info/session-cmd.c:2056
 msgid "Follow menus: "
 msgstr "Slijedi stavke izbornika: "
 
-#: info/session-cmd.c:2147
+#: info/session-cmd.c:2122
 #, c-format
 msgid "No '%s' pointer for this node"
 msgstr "U ovom čvoru nema ‘%s’ pokazivača"
 
-#: info/session-cmd.c:2188
+#: info/session-cmd.c:2163
 msgid "Select the Next node"
 msgstr "Otvori sljedeći čvor"
 
-#: info/session-cmd.c:2195
+#: info/session-cmd.c:2170
 msgid "Select the Prev node"
 msgstr "Otvori prethodni čvor"
 
-#: info/session-cmd.c:2202
+#: info/session-cmd.c:2177
 msgid "Select the Up node"
 msgstr "Otvori nadređeni čvor"
 
-#: info/session-cmd.c:2208
+#: info/session-cmd.c:2183
 msgid "Select the last node in this file"
 msgstr "Otvori posljednji čvor u ovoj datoteci"
 
-#: info/session-cmd.c:2235 info/session-cmd.c:2268
+#: info/session-cmd.c:2209 info/session-cmd.c:2241
 msgid "This window has no additional nodes"
 msgstr "Ovaj prozor nema dodatnih čvorova"
 
-#: info/session-cmd.c:2241
+#: info/session-cmd.c:2215
 msgid "Select the first node in this file"
 msgstr "Otvori prvi čvor u ovoj datoteci"
 
-#: info/session-cmd.c:2386
+#: info/session-cmd.c:2359
 msgid "No more nodes within this document"
 msgstr "U ovom dokumentu nema više čvorova"
 
-#: info/session-cmd.c:2427 info/session-cmd.c:2474
+#: info/session-cmd.c:2400 info/session-cmd.c:2447
 msgid "No 'Prev' or 'Up' for this node within this document"
 msgstr "Ovo je prvi čvor dokumenta"
 
-#: info/session-cmd.c:2487
+#: info/session-cmd.c:2460
 msgid "Move forwards or down through node structure"
 msgstr "Naprijed ili nadolje kroz čitavu strukturu čvorova"
 
-#: info/session-cmd.c:2504
+#: info/session-cmd.c:2477
 msgid "Move backwards or up through node structure"
 msgstr "Natrag ili nagore kroz čitavu strukturu čvorova"
 
-#: info/session-cmd.c:2527
+#: info/session-cmd.c:2500
 msgid "Read a node name and select it"
 msgstr "Pročita ime čvora i otvori ga"
 
-#: info/session-cmd.c:2581 info/session-cmd.c:2585
+#: info/session-cmd.c:2556 info/session-cmd.c:2560
 msgid "Goto node: "
 msgstr "Na čvor: "
 
-#: info/session-cmd.c:2755
+#: info/session-cmd.c:2730
 msgid "Find the node describing program invocation"
 msgstr "Pronađi čvor koji opisuje kako pokrenuti taj program"
 
-#: info/session-cmd.c:2757
+#: info/session-cmd.c:2732
 #, c-format
 msgid "Find Invocation node of [%s]: "
 msgstr "Nađi čvor za pozivanje [%s] za: "
 
-#: info/session-cmd.c:2798
+#: info/session-cmd.c:2773
 msgid "Read a manpage reference and select it"
 msgstr "Pročita unakrsnu poveznicu u Manpage i otvori ju"
 
-#: info/session-cmd.c:2802
+#: info/session-cmd.c:2777
 msgid "Get Manpage: "
 msgstr "Otvori Manpage (priručnik): "
 
-#: info/session-cmd.c:2823
+#: info/session-cmd.c:2798
 msgid "Select the node 'Top' in this file"
 msgstr "Otvori prvi čvor(‘Top’) u ovoj datoteci"
 
-#: info/session-cmd.c:2829
+#: info/session-cmd.c:2804
 msgid "Select the node '(dir)'"
 msgstr "Na glavni čvor sa sadržajem ‘(dir)’"
 
-#: info/session-cmd.c:2835
+#: info/session-cmd.c:2810
 msgid "Show full file name of node being displayed"
 msgstr "Pokaže puni naziv datoteke čvora koji je prikazan"
 
-#: info/session-cmd.c:2852
+#: info/session-cmd.c:2827
 msgid "Select the most recently selected node"
 msgstr "Natrag na posljednji posjećeni čvor"
 
-#: info/session-cmd.c:2857
+#: info/session-cmd.c:2832
 #, c-format
 msgid "No earlier node in history"
 msgstr "U povijesti nema ranijeg čvora"
 
-#: info/session-cmd.c:2861
+#: info/session-cmd.c:2836
 msgid "Read the name of a file and select it"
 msgstr "Nađi specificiranu datoteku i otvori ju"
 
-#: info/session-cmd.c:2865
+#: info/session-cmd.c:2840
 msgid "Find file: "
 msgstr "Nađi datoteku: "
 
-#: info/session-cmd.c:2882
+#: info/session-cmd.c:2857
 #, c-format
 msgid "Cannot find '%s'"
 msgstr "Nije moguće pronaći ‘%s’"
 
-#: info/session-cmd.c:2902
+#: info/session-cmd.c:2877
 msgid "Pipe the contents of this node through INFO_PRINT_COMMAND"
 msgstr "Propusti sadržaj ovog čvora kroz INFO_PRINT_COMMAND"
 
-#: info/session-cmd.c:2930
+#: info/session-cmd.c:2905
 #, c-format
 msgid "Cannot open pipe to '%s'"
 msgstr "Nije moguće otvoriti cijev na ‘%s’"
 
-#: info/session-cmd.c:2935
+#: info/session-cmd.c:2910
 #, c-format
 msgid "printing node %s..."
 msgstr "printamo čvor %s..."
 
-#: info/session-cmd.c:2943
+#: info/session-cmd.c:2918
 #, c-format
 msgid "finished printing node %s"
 msgstr "printanje čvora %s je završeno"
 
-#: info/session-cmd.c:2970
+#: info/session-cmd.c:2945
 msgid "Toggle the usage of regular expressions in searches"
 msgstr "Promjena uporabe regularnih izraza u pretraživanju"
 
-#: info/session-cmd.c:2974
+#: info/session-cmd.c:2949
 #, c-format
 msgid "Using regular expressions for searches"
 msgstr "Za pretraživanje se koristi regularni izraz"
 
-#: info/session-cmd.c:2975
+#: info/session-cmd.c:2950
 #, c-format
 msgid "Using literal strings for searches"
 msgstr "Za pretraživanje se koristi obični tekst"
 
-#: info/session-cmd.c:3179
+#: info/session-cmd.c:3155
 msgid "Search continued from the end of the document"
 msgstr "Pretraga se nastavlja od kraja dokumenta"
 
-#: info/session-cmd.c:3184
+#: info/session-cmd.c:3160
 msgid "Search continued from the beginning of the document"
 msgstr "Pretraga se nastavlja od početka dokumenta"
 
-#: info/session-cmd.c:3201
+#: info/session-cmd.c:3177
 #, c-format
 msgid "Searching subfile %s ..."
 msgstr "Tražimo poddatoteku %s ..."
 
-#: info/session-cmd.c:3241 info/session-cmd.c:3510 info/session-cmd.c:3623
+#: info/session-cmd.c:3217 info/session-cmd.c:3527 info/session-cmd.c:3671
 #, c-format
 msgid "Search failed"
 msgstr "Traženi string nije (više) pronađen"
 
-#: info/session-cmd.c:3261
+#: info/session-cmd.c:3237
 #, c-format
 msgid "%s%s%s [%s]: "
 msgstr "%s%s%s [%s]: "
 
-#: info/session-cmd.c:3262 info/session-cmd.c:3268
+#: info/session-cmd.c:3238 info/session-cmd.c:3244
 msgid "Regexp search"
 msgstr "Traži string (regularni izraz)"
 
-#: info/session-cmd.c:3262 info/session-cmd.c:3268
+#: info/session-cmd.c:3238 info/session-cmd.c:3244
 msgid "Search"
 msgstr "Traži"
 
-#: info/session-cmd.c:3263 info/session-cmd.c:3269
+#: info/session-cmd.c:3239 info/session-cmd.c:3245
 msgid " case-sensitively"
 msgstr " <pazite na slova!>"
 
-#: info/session-cmd.c:3264 info/session-cmd.c:3270
+#: info/session-cmd.c:3240 info/session-cmd.c:3246
 msgid " backward"
 msgstr " unatrag"
 
-#: info/session-cmd.c:3267
+#: info/session-cmd.c:3243
 #, c-format
 msgid "%s%s%s: "
 msgstr "%s%s%s: "
 
-#: info/session-cmd.c:3287
+#: info/session-cmd.c:3263
 msgid "Search string too short"
 msgstr "String za pretraživanje je prekratak"
 
-#: info/session-cmd.c:3481
+#: info/session-cmd.c:3490
 #, c-format
 msgid "Going back to last match from %s"
 msgstr "Vraćanje na zadnje podudaranje od %s"
 
-#: info/session-cmd.c:3510 info/session-cmd.c:3623
+#: info/session-cmd.c:3523 info/session-cmd.c:3667
 #, c-format
 msgid "No more matches"
 msgstr "Nema više podudaranja"
 
-#: info/session-cmd.c:3650
+#: info/session-cmd.c:3764
 msgid "Search this node and subnodes for a string"
 msgstr "Traži string u ovom čvoru i podčvorovima"
 
 #. TRANSLATORS: %s is the title of a node.
-#: info/session-cmd.c:3657
+#: info/session-cmd.c:3771
 #, c-format
 msgid "Search under %s: "
 msgstr "Traži ispod %s: "
 
-#: info/session-cmd.c:3672
+#: info/session-cmd.c:3787
 msgid "Go to next match in Info sub-tree"
 msgstr "Na sljedeći nalaz u Info podstablu"
 
-#: info/session-cmd.c:3676 info/session-cmd.c:3688
+#: info/session-cmd.c:3791 info/session-cmd.c:3803
 #, c-format
 msgid "No active search"
 msgstr "Nema aktivnog traženja"
 
-#: info/session-cmd.c:3684
+#: info/session-cmd.c:3799
 msgid "Go to previous match in Info sub-tree"
 msgstr "Na prethodni nalaz u Info podstablu"
 
-#: info/session-cmd.c:3697
+#: info/session-cmd.c:3812
 msgid "Read a string and search for it case-sensitively"
 msgstr "Traži specificirani string (pazite na slova!)"
 
-#: info/session-cmd.c:3702
+#: info/session-cmd.c:3817
 msgid "Read a string and search for it"
 msgstr "Traži specificirani string"
 
-#: info/session-cmd.c:3708
+#: info/session-cmd.c:3823
 msgid "Read a string and search backward for it"
 msgstr "Traži unatrag specificirani string"
 
-#: info/session-cmd.c:3716
+#: info/session-cmd.c:3831
 msgid "Repeat last search in the same direction"
 msgstr "Ponovi zadnju pretragu u istom smjeru"
 
-#: info/session-cmd.c:3730 info/session-cmd.c:3781
+#: info/session-cmd.c:3845 info/session-cmd.c:3896
 msgid "No previous search string"
 msgstr "Nema stringa od prethodnog traženja"
 
-#: info/session-cmd.c:3767
+#: info/session-cmd.c:3882
 msgid "Repeat last search in the reverse direction"
 msgstr "Ponovi zadnju pretragu u suprotnom smjeru"
 
-#: info/session-cmd.c:3820
+#: info/session-cmd.c:3935
 msgid "Clear displayed search matches"
 msgstr "Poništi isticanje prikazanih nalaza (rezultata pretraživanja)"
 
-#: info/session-cmd.c:3836 info/session-cmd.c:3842
+#: info/session-cmd.c:3951 info/session-cmd.c:3957
 msgid "Search interactively for a string as you type it"
 msgstr "Postupno tražite string dok ga tipkate"
 
-#: info/session-cmd.c:3962
+#: info/session-cmd.c:4077
 msgid "Regexp I-search backward: "
 msgstr "Postupno tražite unatrag regularni izraz: "
 
-#: info/session-cmd.c:3963
+#: info/session-cmd.c:4078
 msgid "I-search backward: "
 msgstr "Postupno tražite unatrag: "
 
-#: info/session-cmd.c:3965
+#: info/session-cmd.c:4080
 msgid "Regexp I-search: "
 msgstr "Postupno tražite regularni izraz: "
 
-#: info/session-cmd.c:3966
+#: info/session-cmd.c:4081
 msgid "I-search: "
 msgstr "Postupno tražite: "
 
-#: info/session-cmd.c:3991 info/session-cmd.c:3994
+#: info/session-cmd.c:4106 info/session-cmd.c:4109
 msgid "Failing "
 msgstr "*Nema više podudaranja* "
 
-#: info/session-cmd.c:4361
+#: info/session-cmd.c:4476
 msgid "Cancel current operation"
 msgstr "Poništi aktualnu operaciju"
 
-#: info/session-cmd.c:4367
+#: info/session-cmd.c:4482
 msgid "Display version of Info being run"
 msgstr "Ispiše inačicu od Info programa"
 
-#: info/session-cmd.c:4369
+#: info/session-cmd.c:4484
 #, c-format
 msgid "GNU Info version %s"
 msgstr "GNU Info inačica %s"
 
-#: info/session-cmd.c:4374
+#: info/session-cmd.c:4489
 msgid "Redraw the display"
 msgstr "Obnovi ovaj prozor"
 
-#: info/session-cmd.c:4411
+#: info/session-cmd.c:4526
 msgid "Quit using Info"
 msgstr "Iziđite iz Info"
 
-#: info/session-cmd.c:4427
+#: info/session-cmd.c:4542
 msgid "Run command bound to this key's lowercase variant"
 msgstr "Izvrši naredbu povezanu na malo slovo ove tipke"
 
-#: info/session-cmd.c:4432
+#: info/session-cmd.c:4547
 msgid "Add this digit to the current numeric argument"
 msgstr "Aktualnom brojčanom argumentu dodajte ovu znamenku"
 
-#: info/session-cmd.c:4439
+#: info/session-cmd.c:4554
 msgid "Start (or multiply by 4) the current numeric argument"
 msgstr "Započni (ili pomnoži s 4) aktualni brojčani argument"
 
@@ -1680,17 +1680,23 @@ msgid "\tTry `%s --help' for a complete list of options.\n"
 msgstr "\tUtipkajte „%s --help” za kompletni popis opcija.\n"
 
 #: install-info/install-info.c:514
+#, fuzzy, c-format
+#| msgid "%s: warning: %s without content"
+msgid "%s: warning: --%s is deprecated\n"
+msgstr "%s: upozorenje: %s je prazan"
+
+#: install-info/install-info.c:521
 #, c-format
 msgid "Usage: %s [OPTION]... [INFO-FILE [DIR-FILE]]\n"
 msgstr "Uporaba: %s [OPCIJA]... [INFO-DATOTEKA [DIR-DATOTEKA]]\n"
 
-#: install-info/install-info.c:516
+#: install-info/install-info.c:523
 msgid "Add or remove entries in INFO-FILE from the Info directory DIR-FILE."
 msgstr ""
 "Dodaje ili uklanja stavke navedene\n"
 "u INFO-DATOTECI iz DIR-DATOTEKE Info direktorija."
 
-#: install-info/install-info.c:517
+#: install-info/install-info.c:524
 msgid ""
 "INFO-FILE and DIR-FILE are required unless the --info-file\n"
 "or --dir-file (or --info-dir) options are given, respectively."
@@ -1699,20 +1705,17 @@ msgstr ""
 "biti specificirana opcija (--info-file ili --dir-file (ili --info-dir))\n"
 "koja ih definira."
 
-#: install-info/install-info.c:521
-msgid ""
-"Options:\n"
-" --add-once          add only to first matching section, not all.\n"
-" --align=COL         start description of new entries at column COL.\n"
-" --calign=COL        format second and subsequent description lines to\n"
-"                       start at column COL."
-msgstr ""
-"Opcije:\n"
-" --add-once          dodati samo prvom podudarnom odlomku, a ne svakom.\n"
-" --align=STUPAC      opis novih stavki započeti na STUPCU.\n"
-" --calign=STUPAC     drugi i slijedeći opisni redci započinju na STUPCU."
-
 #: install-info/install-info.c:528
+#, fuzzy
+#| msgid "Options for HTML:"
+msgid "Options:"
+msgstr "Opcije za HTML:"
+
+#: install-info/install-info.c:529
+msgid " --add-once          add only to first matching section, not all."
+msgstr ""
+
+#: install-info/install-info.c:531
 msgid ""
 " --debug             report what is being done.\n"
 " --delete            delete existing entries for INFO-FILE from DIR-FILE;\n"
@@ -1738,7 +1741,7 @@ msgstr ""
 "                       jednako upotrebi argumenta DIR-DATOTEKA.\n"
 " --dry-run           isto kao --test."
 
-#: install-info/install-info.c:541
+#: install-info/install-info.c:544
 msgid ""
 " --entry=TEXT        insert TEXT as an Info directory entry,\n"
 "                      overriding any corresponding entry from DIR-FILE.\n"
@@ -1760,7 +1763,7 @@ msgstr ""
 "                       navedete nijednu stavku, one se određuju iz podataka\n"
 "                       u samoj Info-datoteci."
 
-#: install-info/install-info.c:550
+#: install-info/install-info.c:553
 msgid ""
 " --help              display this help and exit.\n"
 " --info-dir=DIR      same as --dir-file=DIR/dir.\n"
@@ -1778,7 +1781,7 @@ msgstr ""
 " --keep-old          postojeće stavke ne mijenjati i ne brisati prazne "
 "odlomke."
 
-#: install-info/install-info.c:558
+#: install-info/install-info.c:561
 msgid ""
 " --maxwidth, --max-width=COL  wrap description at column COL.\n"
 " --menuentry=TEXT    same as --name=TEXT.\n"
@@ -1794,7 +1797,7 @@ msgstr ""
 " --no-indent         ne formatirati nove stavke u DIR datoteci.\n"
 " --quiet             izostavi upozorenja."
 
-#: install-info/install-info.c:566
+#: install-info/install-info.c:569
 msgid ""
 " --regex=R           put this file's entries in all sections that match the\n"
 "                      regular expression R (ignoring case).\n"
@@ -1831,7 +1834,7 @@ msgstr ""
 "\"Miscellaneous\".\n"
 " --section R ODLOMAK  ekvivalentno --regex=R --section=ODLOMAK --add-once."
 
-#: install-info/install-info.c:582
+#: install-info/install-info.c:585
 msgid ""
 " --silent            suppress warnings.\n"
 " --test              suppress updating of DIR-FILE.\n"
@@ -1841,8 +1844,8 @@ msgstr ""
 " --test              ne ažurirati DIR-DATOTEKU.\n"
 " --version           prikaži informacije o inačici i iziđi."
 
-#: install-info/install-info.c:589 Pod-Simple-Texinfo/pod2texi.pl:193
-#: tta/perl/texi2any.pl:1163 tta/C/texi2any.c:2373
+#: install-info/install-info.c:592 Pod-Simple-Texinfo/pod2texi.pl:193
+#: tta/perl/texi2any.pl:1171 tta/C/texi2any.c:2412
 msgid ""
 "Email bug reports to bug-texinfo@gnu.org,\n"
 "general questions and discussion to help-texinfo@gnu.org.\n"
@@ -1852,7 +1855,7 @@ msgstr ""
 "general questions and discussion to help-texinfo@gnu.org.\n"
 "Texinfo home page: https://www.gnu.org/software/texinfo/"
 
-#: install-info/install-info.c:615
+#: install-info/install-info.c:618
 #, c-format
 msgid ""
 "This is the file .../info/dir, which contains the\n"
@@ -1889,70 +1892,70 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: install-info/install-info.c:639
+#: install-info/install-info.c:642
 #, c-format
 msgid "%s: could not read (%s) and could not create (%s)"
 msgstr "%s: nije (bilo) moguće čitati (%s) ni napraviti (%s)"
 
-#: install-info/install-info.c:1184 install-info/install-info.c:1226
+#: install-info/install-info.c:1187 install-info/install-info.c:1229
 #, c-format
 msgid "START-INFO-DIR-ENTRY without matching END-INFO-DIR-ENTRY"
 msgstr "START-INFO-DIR-ENTRY nema odgovarajući END-INFO-DIR-ENTRY"
 
-#: install-info/install-info.c:1221
+#: install-info/install-info.c:1224
 #, c-format
 msgid "END-INFO-DIR-ENTRY without matching START-INFO-DIR-ENTRY"
 msgstr "END-INFO-DIR-ENTRY nema odgovarajući START-INFO-DIR-ENTRY"
 
-#: install-info/install-info.c:2126 install-info/install-info.c:2136
+#: install-info/install-info.c:2164 install-info/install-info.c:2174
 #, c-format
 msgid "%s: already have dir file: %s\n"
 msgstr "%s: već ima dir datoteku: %s\n"
 
-#: install-info/install-info.c:2232
+#: install-info/install-info.c:2270
 #, c-format
 msgid "%s: Specify the Info file only once.\n"
 msgstr "%s: Navedi Info-datoteku samo jednom.\n"
 
-#: install-info/install-info.c:2265
+#: install-info/install-info.c:2303
 #, c-format
 msgid "Extra regular expression specified, ignoring `%s'"
 msgstr "Specificiran je suvišni regularni izraz -- „%s” je zanemaren"
 
-#: install-info/install-info.c:2277
+#: install-info/install-info.c:2315
 #, c-format
 msgid "Error in regular expression `%s': %s"
 msgstr "Greška u regularnom izrazu „%s”: %s"
 
-#: install-info/install-info.c:2339
+#: install-info/install-info.c:2377
 #, c-format
 msgid "excess command line argument `%s'"
 msgstr "suvišni argument  „%s” na naredbenom retku"
 
-#: install-info/install-info.c:2343
+#: install-info/install-info.c:2381
 #, c-format
 msgid "No input file specified; try --help for more information."
 msgstr ""
 "Nije specificirana ulazna datoteka; pokušajte --help za više informacija."
 
-#: install-info/install-info.c:2345
+#: install-info/install-info.c:2383
 #, c-format
 msgid "No dir file specified; try --help for more information."
 msgstr ""
 "Nije specificirana „dir” datoteka; pokušajte --help za više informacija."
 
-#: install-info/install-info.c:2366
+#: install-info/install-info.c:2404
 #, c-format
 msgid "Could not read %s."
 msgstr "%s nije (bilo) moguće pročitati."
 
-#: install-info/install-info.c:2513
+#: install-info/install-info.c:2551
 #, c-format
 msgid "no info dir entry in `%s'"
 msgstr ""
 "u „%s” nema stavke info dir (stavka koju treba dodati u „dir” datoteku)"
 
-#: install-info/install-info.c:2761
+#: install-info/install-info.c:2799
 #, c-format
 msgid "no entries found for `%s'; nothing deleted"
 msgstr "nema pronađenih stavki za „%s”; ništa nije izbrisano"
@@ -2097,8 +2100,8 @@ msgstr "    --unnumbered-sections   ne numerira odlomke"
 msgid "    --version               display version information and exit"
 msgstr "    --version               pokaže podatke o inačici i iziđe"
 
-#: Pod-Simple-Texinfo/pod2texi.pl:245 tta/perl/texi2any.pl:1177
-#: tta/C/texi2any.c:1948
+#: Pod-Simple-Texinfo/pod2texi.pl:245 tta/perl/texi2any.pl:1185
+#: tta/C/texi2any.c:1987
 #, c-format, perl-format
 msgid ""
 "Copyright (C) %s Free Software Foundation, Inc.\n"
@@ -2128,8 +2131,8 @@ msgstr "%s: nije (bilo) moguće napraviti direktorij %s: %s"
 msgid "%s: missing file argument"
 msgstr "%s: nedostaje datotečni argument"
 
-#: Pod-Simple-Texinfo/pod2texi.pl:301 tta/perl/texi2any.pl:1639
-#: tta/C/texi2any.c:2661
+#: Pod-Simple-Texinfo/pod2texi.pl:301 tta/perl/texi2any.pl:1658
+#: tta/C/texi2any.c:2697
 #, c-format, perl-format
 msgid "Try `%s --help' for more information."
 msgstr "Pokušajte s „%s --help” za više informacija."
@@ -2145,7 +2148,7 @@ msgid "%s: same manual name `%s' for different files: %s and %s"
 msgstr "%s isto ime priručnika „%s” za različite datoteke: %s i %s"
 
 #: Pod-Simple-Texinfo/pod2texi.pl:491 Pod-Simple-Texinfo/pod2texi.pl:605
-#: tta/perl/texi2any.pl:2214 tta/perl/texi2any.pl:2333
+#: tta/perl/texi2any.pl:2232 tta/perl/texi2any.pl:2351
 #, perl-format
 msgid "%s: could not open %s for writing: %s"
 msgstr "%s: nije (bilo) moguće otvoriti %s za pisanje: %s"
@@ -2156,7 +2159,7 @@ msgid "%s: could not open %s: %s"
 msgstr "%s: nije (bilo) moguće otvoriti %s: %s"
 
 #: Pod-Simple-Texinfo/pod2texi.pl:556 Pod-Simple-Texinfo/pod2texi.pl:654
-#: tta/perl/texi2any.pl:2167 tta/perl/texi2any.pl:2387 tta/C/texi2any.c:1144
+#: tta/perl/texi2any.pl:2185 tta/perl/texi2any.pl:2405 tta/C/texi2any.c:1169
 #, c-format, perl-format
 msgid "%s: error on closing %s: %s"
 msgstr "%s: greška pri zatvaranju %s: %s"
@@ -2176,389 +2179,400 @@ msgstr "%s: nije uspjelo preimenovati %s: %s"
 msgid "%s: error on closing stdout: %s"
 msgstr "%s: greška pri zatvaranju stdout: %s"
 
-#: tta/perl/Texinfo/Common.pm:472 tta/C/parsetexi/end_line.c:1531
+#: tta/perl/Texinfo/Common.pm:515 tta/C/parsetexi/end_line.c:1475
 #, fuzzy, c-format, perl-format
 #| msgid "%s is not a valid language code"
 msgid "%s is not a valid language argument"
 msgstr "%s nije ispravan jezični kȏd"
 
-#: tta/perl/Texinfo/Common.pm:476 tta/C/parsetexi/end_line.c:1538
+#: tta/perl/Texinfo/Common.pm:519 tta/C/parsetexi/end_line.c:1482
 #, c-format, perl-format
 msgid "%s is not a valid language code"
 msgstr "%s nije ispravan jezični kȏd"
 
-#: tta/perl/Texinfo/Common.pm:482 tta/C/parsetexi/end_line.c:1544
+#: tta/perl/Texinfo/Common.pm:525 tta/C/parsetexi/end_line.c:1488
 #, c-format, perl-format
 msgid "%s is not a valid region code"
 msgstr "%s nije ispravan kȏd regije"
 
-#: tta/perl/Texinfo/Common.pm:559
+#: tta/perl/Texinfo/Common.pm:605
 #, fuzzy, perl-format
 #| msgid "superfluous argument to @%s"
 msgid "superfluous content in number %d argument to @%s"
 msgstr "suvišni argument za @%s"
 
-#: tta/perl/Texinfo/Common.pm:568 tta/C/parsetexi/end_line.c:1747
+#: tta/perl/Texinfo/Common.pm:614 tta/C/parsetexi/end_line.c:1689
 #, fuzzy, c-format, perl-format
 #| msgid "unknown action `%s'"
 msgid "unknown language variant: `%s'"
 msgstr "nepoznata akcija „%s”"
 
-#: tta/perl/Texinfo/Common.pm:573
+#: tta/perl/Texinfo/Common.pm:619
 #, fuzzy, perl-format
 #| msgid "bad argument to @%s"
 msgid "bad number %d argument to @%s"
 msgstr "nevaljani argument za @%s"
 
-#: tta/perl/Texinfo/Config.pm:202 tta/perl/texi2any.pl:617
+#: tta/perl/Texinfo/Config.pm:215 tta/perl/texi2any.pl:619
 #, perl-format
 msgctxt "program name: warning: warning_message"
 msgid "%s: warning: %s"
 msgstr "%s: upozorenje: %s"
 
-#: tta/perl/Texinfo/Config.pm:210
+#: tta/perl/Texinfo/Config.pm:223
 #, perl-format
 msgctxt "program name: error_message"
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: tta/perl/Texinfo/Config.pm:232
+#: tta/perl/Texinfo/Config.pm:247
 #, perl-format
 msgid "error parsing %s: %s"
 msgstr "greška pri raščlanbi %s: %s"
 
-#: tta/perl/Texinfo/Config.pm:236 tta/C/convert/converter.c:1362
+#: tta/perl/Texinfo/Config.pm:251 tta/C/convert/converter.c:1357
 #, c-format, perl-format
 msgid "error reading %s: %s"
 msgstr "greška pri učitavanju %s: %s"
 
-#: tta/perl/Texinfo/Config.pm:257
+#: tta/perl/Texinfo/Config.pm:272
 #, perl-format
 msgctxt "init file: error_message"
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: tta/perl/Texinfo/Config.pm:263
+#: tta/perl/Texinfo/Config.pm:278
 #, perl-format
 msgctxt "init file: warning: warning_message"
 msgid "%s: warning: %s"
 msgstr "%s: upozorenje: %s"
 
-#: tta/perl/Texinfo/Config.pm:301
+#: tta/perl/Texinfo/Config.pm:309
 #, perl-format
-msgid "obsolete option: %s"
-msgstr "zastarjela opcija: %s"
+msgid "value expected for %s (setting to 0)"
+msgstr ""
 
-#: tta/perl/Texinfo/Config.pm:325
+#: tta/perl/Texinfo/Config.pm:315
+#, fuzzy, perl-format
+#| msgid "%s: value \"%s\" invalid for option %s (number expected)"
+msgid "\"%s\" invalid for %s (number expected)"
+msgstr "%s: vrijednost \"%s\" ne vrijedi za opciju %s (očekivan je broj)"
+
+#: tta/perl/Texinfo/Config.pm:323
+#, fuzzy, perl-format
+#| msgid "%s: value \"%s\" invalid for option %s (number expected)"
+msgid "\"%s\" invalid for %s (0 or 1 expected)"
+msgstr "%s: vrijednost \"%s\" ne vrijedi za opciju %s (očekivan je broj)"
+
+#: tta/perl/Texinfo/Config.pm:348
 #, perl-format
 msgid "%s: unknown variable %s"
 msgstr "%s: nepoznata varijabla %s"
 
-#: tta/perl/Texinfo/Config.pm:348
+#: tta/perl/Texinfo/Config.pm:370
+#, perl-format
+msgid "%s: %s should not be set from an initialization file"
+msgstr ""
+
+#: tta/perl/Texinfo/Config.pm:397
 #, perl-format
 msgid "unknown variable from command line: %s"
 msgstr "nepoznata varijabla iz naredbenog retka: %s"
 
-#: tta/perl/Texinfo/Config.pm:671 tta/perl/Texinfo/Config.pm:712
-#: tta/perl/Texinfo/Config.pm:730 tta/perl/Texinfo/Config.pm:756
-#: tta/perl/Texinfo/Config.pm:781
+#: tta/perl/Texinfo/Config.pm:747 tta/perl/Texinfo/Config.pm:788
+#: tta/perl/Texinfo/Config.pm:806 tta/perl/Texinfo/Config.pm:832
+#: tta/perl/Texinfo/Config.pm:857
 #, perl-format
 msgid "%s: unknown formatting context %s"
 msgstr "%s: nepoznati kontekst formatiranja %s"
 
-#: tta/perl/Texinfo/Config.pm:901
+#: tta/perl/Texinfo/Config.pm:977
 #, perl-format
 msgid "%s: unknown special element information type %s"
 msgstr "%s: nepoznat tip informacije o posebnom elementu %s"
 
-#: tta/perl/Texinfo/Document.pm:304 tta/C/main/targets.c:133
-#: tta/C/parsetexi/labels.c:122
-#, c-format, perl-format
-msgid "@%s `%s' previously defined"
-msgstr "@%s „%s” je prethodno definiran"
-
-#: tta/perl/Texinfo/Document.pm:310 tta/C/main/targets.c:139
-#: tta/C/parsetexi/labels.c:128
-#, c-format, perl-format
-msgid "here is the previous definition as @%s"
-msgstr "ovdje je prethodna definicija kao @%s"
-
 #: tta/perl/Texinfo/Convert/ConverterNonXS.pm:294
 #: tta/perl/Texinfo/Convert/ConverterNonXS.pm:310
 #: tta/perl/Texinfo/Convert/ConverterNonXS.pm:331
-#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:190
-#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:225
-#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:260
+#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:192
+#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:227
+#: tta/perl/XSTexinfo/convert/ConvertConverterXS.xs:262
 #, c-format, perl-format
 msgid "unknown customization variable: %s"
 msgstr "nepoznata varijabla prilagodbe:%s"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:250
+#: tta/perl/Texinfo/Convert/Converter.pm:255
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4813
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5071
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5320
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5072
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5368
 #: tta/perl/Texinfo/Convert/InfoNonXS.pm:101
-#: tta/perl/Texinfo/Convert/LaTeX.pm:1202
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:759
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:815
-#: tta/perl/Texinfo/Convert/Text.pm:1122 tta/perl/Texinfo/Example/IXIN.pm:359
-#: tta/perl/texi2any.pl:1865 tta/perl/texi2any.pl:1944
-#: tta/perl/texi2any.pl:2073 tta/C/convert/converter.c:896
-#: tta/C/convert/convert_html.c:2156 tta/C/convert/convert_html.c:2591
-#: tta/C/convert/convert_to_info.c:130
-#: tta/C/convert/convert_to_plaintext.c:7603
-#: tta/C/convert/convert_to_plaintext.c:7698
-#: tta/C/convert/rawtext_converter_api.c:239
+#: tta/perl/Texinfo/Convert/LaTeX.pm:1197
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:750
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:814
+#: tta/perl/Texinfo/Convert/Text.pm:1145 tta/perl/Texinfo/Example/IXIN.pm:359
+#: tta/perl/texi2any.pl:1887 tta/perl/texi2any.pl:1966
+#: tta/perl/texi2any.pl:2091 tta/C/convert/converter.c:891
+#: tta/C/convert/convert_html.c:2114 tta/C/convert/convert_html.c:2549
+#: tta/C/convert/convert_to_info.c:129
+#: tta/C/convert/convert_to_plaintext.c:7485
+#: tta/C/convert/convert_to_plaintext.c:7577
+#: tta/C/convert/rawtext_converter_api.c:238
 #, c-format, perl-format
 msgid "could not open %s for writing: %s"
 msgstr "nije (bilo) moguće otvoriti %s za pisanje: %s"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:276
+#: tta/perl/Texinfo/Convert/Converter.pm:281
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4836
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5315
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:399
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:431
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:486
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:577
-#: tta/perl/Texinfo/Convert/LaTeX.pm:1288
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:788
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:837
-#: tta/perl/Texinfo/Convert/Text.pm:1147 tta/perl/Texinfo/Example/IXIN.pm:1042
-#: tta/perl/Texinfo/ParserNonXS.pm:2727 tta/C/convert/converter.c:966
-#: tta/C/convert/convert_html.c:2223 tta/C/convert/convert_html.c:2632
-#: tta/C/convert/convert_to_info.c:557 tta/C/convert/convert_to_info.c:613
-#: tta/C/convert/convert_to_info.c:694 tta/C/convert/convert_to_info.c:825
-#: tta/C/convert/convert_to_plaintext.c:7638
-#: tta/C/convert/convert_to_plaintext.c:7734
-#: tta/C/convert/rawtext_converter_api.c:276 tta/C/parsetexi/input.c:355
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5363
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:411
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:443
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:498
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:620
+#: tta/perl/Texinfo/Convert/LaTeX.pm:1241
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:779
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:831
+#: tta/perl/Texinfo/Convert/Text.pm:1170 tta/perl/Texinfo/Example/IXIN.pm:1042
+#: tta/perl/Texinfo/ParserNonXS.pm:2848 tta/C/convert/converter.c:961
+#: tta/C/convert/convert_html.c:2181 tta/C/convert/convert_html.c:2590
+#: tta/C/convert/convert_to_info.c:561 tta/C/convert/convert_to_info.c:617
+#: tta/C/convert/convert_to_info.c:698 tta/C/convert/convert_to_info.c:890
+#: tta/C/convert/convert_to_plaintext.c:7520
+#: tta/C/convert/convert_to_plaintext.c:7613
+#: tta/C/convert/rawtext_converter_api.c:275 tta/C/parsetexi/input.c:356
 #, c-format, perl-format
 msgid "error on closing %s: %s"
 msgstr "greška pri zatvaranju %s: %s"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:1123
-#: tta/perl/Texinfo/Convert/Text.pm:1076 tta/perl/Texinfo/Convert/Text.pm:1098
-#: tta/C/convert/converter.c:1280
+#: tta/perl/Texinfo/Convert/Converter.pm:1120
+#: tta/perl/Texinfo/Convert/Text.pm:1099 tta/perl/Texinfo/Convert/Text.pm:1121
+#: tta/C/convert/converter.c:1275
 #, c-format, perl-format
 msgid "could not create directory `%s': %s"
 msgstr "nije (bilo) moguće napraviti direktorij „%s”: %s"
 
 # tekstna datoteka slike ili datoteka teksta slike? (TK)
-#: tta/perl/Texinfo/Convert/Converter.pm:1596 tta/C/convert/converter.c:1751
+#: tta/perl/Texinfo/Convert/Converter.pm:1592 tta/C/convert/converter.c:1767
 #, c-format, perl-format
 msgid "error on closing image text file %s: %s"
 msgstr "greška pri zatvaranju %s (datoteka s tekstnim opisom slike): %s"
 
-#: tta/perl/Texinfo/Convert/Converter.pm:1605 tta/C/convert/converter.c:1766
+#: tta/perl/Texinfo/Convert/Converter.pm:1601 tta/C/convert/converter.c:1782
 #, c-format, perl-format
 msgid "@image file `%s' unreadable: %s"
 msgstr "nije moguće pročitati @image datoteku „%s”: %s"
 
-#: tta/perl/Texinfo/Convert/DocBook.pm:1597
-#: tta/perl/Texinfo/Example/ReadDocBook.pm:1600
+#: tta/perl/Texinfo/Convert/DocBook.pm:1607
 #, perl-format
 msgid "@image file `%s' not found, using `%s'"
 msgstr "@image datoteka „%s” nije pronađena, koristimo „%s”"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:131
-#: tta/C/convert/html_prepare_converter.c:756
+#: tta/C/convert/html_prepare_converter.c:760
 #, c-format, perl-format
 msgid "not setting an unknown direction: %s"
 msgstr "ne postavlja nepoznati smjer: %s"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:139
-#: tta/perl/Texinfo/Convert/HTML.pm:8341
-#: tta/C/convert/html_prepare_converter.c:802
-#: tta/C/convert/html_prepare_converter.c:2634
+#: tta/perl/Texinfo/Convert/HTML.pm:8442
+#: tta/C/convert/html_prepare_converter.c:806
+#: tta/C/convert/html_prepare_converter.c:2636
 #, c-format, perl-format
 msgid "keep direction %s, do not set to `%s'"
 msgstr ""
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:143
-#: tta/C/convert/html_prepare_converter.c:807
+#: tta/C/convert/html_prepare_converter.c:811
 #, c-format, perl-format
 msgid "keep direction %s"
 msgstr ""
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2275
-#: tta/C/convert/html_prepare_converter.c:1021
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2276
+#: tta/C/convert/html_prepare_converter.c:1025
 #, c-format, perl-format
 msgid "could not open html refs config file %s: %s"
 msgstr ""
 "nije moguće otvoriti konfiguracijsku datoteku unakrsnih poveznica HTML-a %s: "
 "%s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2304
-#: tta/C/convert/html_prepare_converter.c:1131
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2305
+#: tta/C/convert/html_prepare_converter.c:1135
 #, c-format, perl-format
 msgid "missing type"
 msgstr "nema vrste"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2308
-#: tta/C/convert/html_prepare_converter.c:1142
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2309
+#: tta/C/convert/html_prepare_converter.c:1146
 #, c-format, perl-format
 msgid "unrecognized type: %s"
 msgstr "neprepoznata vrsta: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2346
-#: tta/C/convert/html_prepare_converter.c:1241
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2347
+#: tta/C/convert/html_prepare_converter.c:1245
 #, c-format, perl-format
 msgid "error on closing html refs config file %s: %s"
 msgstr ""
 "greška pri zatvaranju konfiguracijske datoteke unakrsnih poveznica HTML-a "
 "%s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2372
-#: tta/C/convert/html_prepare_converter.c:1284
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2373
+#: tta/C/convert/html_prepare_converter.c:1288
 #, c-format, perl-format
 msgid "could not find html refs config file %s"
 msgstr "nije moguće naći ‘html refs’ konfiguracijsku datoteku %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2491 tta/perl/texi2any.pl:639
-#: tta/C/convert/html_prepare_converter.c:1521
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2492 tta/perl/texi2any.pl:641
+#: tta/C/convert/html_prepare_converter.c:1525
 #, c-format, perl-format
 msgid "%s directory is deprecated. Use %s instead"
 msgstr "%s direktorij je zastario. Umjesto toga koristite %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2597
-#: tta/C/convert/html_prepare_converter.c:1813
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2598
+#: tta/C/convert/html_prepare_converter.c:1817
 #, c-format, perl-format
 msgid "string not closed in css file"
 msgstr "string nije zatvoren u CSS datoteci"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2599
-#: tta/C/convert/html_prepare_converter.c:1821
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2600
+#: tta/C/convert/html_prepare_converter.c:1825
 #, c-format, perl-format
 msgid "--css-include ended in comment"
 msgstr "--css-include završava u komentaru"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2601
-#: tta/C/convert/html_prepare_converter.c:1829
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2602
+#: tta/C/convert/html_prepare_converter.c:1833
 #, c-format, perl-format
 msgid "@import not finished in css file"
 msgstr "@import nije završen u CSS datoteci"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2637
-#: tta/C/convert/html_prepare_converter.c:1884
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2638
+#: tta/C/convert/html_prepare_converter.c:1888
 #, c-format, perl-format
 msgid "CSS file %s not found"
 msgstr "CSS datoteka %s nije pronađena"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2649
-#: tta/C/convert/html_prepare_converter.c:1906
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2650
+#: tta/C/convert/html_prepare_converter.c:1910
 #, c-format, perl-format
 msgid "could not open --include-file %s: %s"
 msgstr "nije (bilo) moguće otvoriti --include-file %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2667
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:2668
 #, perl-format
 msgid "error on closing CSS file %s: %s"
 msgstr "greška pri zatvaranju CSS datoteke %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:3693
-#: tta/C/convert/html_prepare_converter.c:5037
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:3694
+#: tta/C/convert/html_prepare_converter.c:5111
 #, c-format, perl-format
 msgid "user-defined node file name not set for `%s'"
 msgstr "naziv datoteke korisnikom definiranog čvora nije postavljen za „%s”"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4003
-#: tta/C/convert/html_prepare_converter.c:5691
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4005
+#: tta/C/convert/html_prepare_converter.c:5766
 #, c-format, perl-format
 msgid "could not find %s node `%s'"
 msgstr "nije moguće pronaći %s čvor „%s”"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4259
-#: tta/C/convert/html_prepare_converter.c:6325
+#: tta/C/convert/html_prepare_converter.c:6395
 #, c-format, perl-format
 msgid "resetting %s file path %s to %s"
 msgstr "redefiniramo stazu %s datoteke %s na %s"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4263
-#: tta/C/convert/html_prepare_converter.c:6335
+#: tta/C/convert/html_prepare_converter.c:6405
 #, c-format, perl-format
 msgid "resetting %s file path from a relative path to %s"
 msgstr "resetiramo stazu %s datoteke iz relativne staze na %s"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4267
-#: tta/C/convert/html_prepare_converter.c:6344
+#: tta/C/convert/html_prepare_converter.c:6414
 #, c-format, perl-format
 msgid "resetting %s file path from %s to a relative path"
 msgstr "resetiramo stazu %s datoteke iz %s na relativnu stazu"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4509 tta/C/convert/convert_html.c:844
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4509 tta/C/convert/convert_html.c:842
 #, c-format, perl-format
 msgid "handler %d of stage %s priority %s: non-numeric status"
 msgstr "rukovatelj %d faze %s prioriteta %s: nenumerički status"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4516 tta/C/convert/convert_html.c:856
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4516 tta/C/convert/convert_html.c:854
 #, c-format, perl-format
 msgid "handler %d of stage %s priority %s failed"
 msgstr "rukovatelj %d na etapi %s prioriteta %s nije uspješan"
 
 #: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4602
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4606 tta/C/convert/convert_html.c:1099
-#: tta/C/convert/convert_html.c:1104
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4606 tta/C/convert/convert_html.c:1097
+#: tta/C/convert/convert_html.c:1102
 #, c-format, perl-format
 msgid "must specify a title with a title command or @top"
 msgstr "morate navesti naslov naredbom naslova ili @top"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4923 tta/C/convert/convert_html.c:3048
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4924 tta/C/convert/convert_html.c:3002
 #, c-format, perl-format
 msgid "@%s `%s' file %s for redirection exists"
 msgstr "@%s postoji datoteka „%s” %s za preusmjerenje"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4940 tta/C/convert/convert_html.c:3063
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4941 tta/C/convert/convert_html.c:3017
 #, c-format, perl-format
 msgid "conflict with whole document file"
 msgstr "sukob s cijelom datotekom dokumnta"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4943 tta/C/convert/convert_html.c:3066
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4944 tta/C/convert/convert_html.c:3020
 #, c-format, perl-format
 msgid "conflict with Top file"
 msgstr "sukob s datotekom Top"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4946 tta/C/convert/convert_html.c:3069
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4947 tta/C/convert/convert_html.c:3023
 #, c-format, perl-format
 msgid "conflict with user-defined file"
 msgstr "sukob s datotekom definiranom korisnikom"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4949 tta/C/convert/convert_html.c:3072
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4950 tta/C/convert/convert_html.c:3026
 #, c-format, perl-format
 msgid "conflict with unknown node file"
 msgstr "sukob s nepoznatom  datotekom čvora"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4952 tta/C/convert/convert_html.c:3076
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4953 tta/C/convert/convert_html.c:3030
 #, c-format, perl-format
 msgid "conflict with file without known source"
 msgstr "sukob s datotekom iz nepoznatog izvora"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4960 tta/C/convert/convert_html.c:3090
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4961 tta/C/convert/convert_html.c:3044
 #, c-format, perl-format
 msgctxt "conflict of redirection file with file based on node name"
 msgid "conflict with @%s `%s' file"
 msgstr "sukob s datotekom @%s „%s”"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4971 tta/C/convert/convert_html.c:3106
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4972 tta/C/convert/convert_html.c:3060
 #, c-format, perl-format
 msgid "conflict with @%s `%s' redirection file"
 msgstr "sukob s preusmjerenom datotekom @%s „%s”"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4984 tta/C/convert/convert_html.c:3126
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4985 tta/C/convert/convert_html.c:3080
 #, c-format, perl-format
 msgctxt "conflict of redirection file with file based on section name"
 msgid "conflict with @%s `%s' file"
 msgstr "sukob s datotekom @%s „%s”"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4996 tta/C/convert/convert_html.c:3139
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:4997 tta/C/convert/convert_html.c:3093
 #, c-format, perl-format
 msgid "conflict with %s special element"
 msgstr "sukob sa specijalnim elementom %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5079
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5080
 #, perl-format
 msgid "error on closing redirection node file %s: %s"
 msgstr "greška pri zatvaranju %s (datoteka s preusmjernicama za čvorove): %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5259 tta/C/convert/convert_html.c:2679
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5169
+#: tta/C/convert/html_prepare_converter.c:4241
+#, fuzzy, c-format, perl-format
+#| msgid "unknown action `%s'"
+msgid "Unknown KaTeX script: %s"
+msgstr "nepoznata akcija „%s”"
+
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5307 tta/C/convert/convert_html.c:2637
 #, c-format, perl-format
 msgid ""
 "cannot use absolute path or URL `%s' for JS_WEBLABELS_FILE when generating "
@@ -2567,230 +2581,231 @@ msgstr ""
 "nije moguće koristiti apsolutnu stazu ili URL „%s” za JS_WEBLABELS_FILE pri "
 "generiranju oznaka WWW (web) datoteke"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5306 tta/C/convert/convert_html.c:2703
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5354 tta/C/convert/convert_html.c:2661
 #, c-format, perl-format
 msgid "overwriting output file with js licences: %s"
 msgstr "pišemo preko izlazne datoteke s licencijom: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5356
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5404
 #, perl-format
 msgid "error on copying %s into %s"
 msgstr "greška pri kopiranju %s u %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5365 tta/C/convert/convert_html.c:2834
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5413 tta/C/convert/convert_html.c:2792
 #, c-format, perl-format
 msgid "error on creating empty %s: %s"
 msgstr "greška pri stvaranju praznog %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5370 tta/C/convert/convert_html.c:2846
+#: tta/perl/Texinfo/Convert/HTMLNonXS.pm:5418 tta/C/convert/convert_html.c:2804
 #, c-format, perl-format
 msgid "error on closing empty %s: %s"
 msgstr "greška pri zatvaranju praznog %s: %s"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:641 tta/C/convert/format_html.c:851
+#: tta/perl/Texinfo/Convert/HTML.pm:651 tta/C/convert/format_html.c:874
 #, c-format, perl-format
 msgid "do not set %s suffix in reference for manual `%s'"
 msgstr "ne postavljati sufiks %s kao poveznicu za priručnik „%s”"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:678 tta/perl/Texinfo/Convert/HTML.pm:684
-#: tta/C/convert/format_html.c:900 tta/C/convert/format_html.c:911
+#: tta/perl/Texinfo/Convert/HTML.pm:688 tta/perl/Texinfo/Convert/HTML.pm:694
+#: tta/C/convert/format_html.c:923 tta/C/convert/format_html.c:934
 #, c-format, perl-format
 msgid "no HTML cross-references entry found for `%s'"
 msgstr "nije pronađena unakrsna referencija HTML stavke za „%s”"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:2364 tta/perl/ext/epub3.pm:287
-#: tta/C/convert/format_html.c:6844
+#: tta/perl/Texinfo/Convert/HTML.pm:2367 tta/perl/ext/epub3.pm:287
+#: tta/C/convert/format_html.c:6885
 #, c-format, perl-format
 msgid "@image file `%s' (for HTML) not found, using `%s'"
 msgstr "@image datoteka „%s” (za HTML) nije pronađena, koristimo „%s”"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:2423 tta/perl/ext/epub3.pm:352
+#: tta/perl/Texinfo/Convert/HTML.pm:2426 tta/perl/ext/epub3.pm:352
 #, perl-format
 msgid "could not copy `%s' to `%s': %s"
 msgstr "nije (bilo) moguće kopirati „%s” na „%s”: %s"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:3530 tta/C/convert/format_html.c:8520
+#: tta/perl/Texinfo/Convert/HTML.pm:3575 tta/C/convert/format_html.c:8664
 #, c-format, perl-format
 msgid "raw format %s is not converted"
 msgstr "neobrađeni format %s nije pretvoren"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:5207 tta/C/convert/format_html.c:10933
+#: tta/perl/Texinfo/Convert/HTML.pm:5289 tta/C/convert/format_html.c:11133
 #, c-format, perl-format
 msgid "entry for index `%s' for @printindex %s outside of any node"
 msgstr "unos za indeks „%s” za @printindex %s je izvan bilo kojeg čvora"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:5238 tta/C/convert/format_html.c:10973
+#: tta/perl/Texinfo/Convert/HTML.pm:5320 tta/C/convert/format_html.c:11173
 #, c-format, perl-format
 msgid "entry for index `%s' for @printindex %s outside of any section"
 msgstr "unos za indeks „%s” za @printindex %s je izvan bilo kojeg odlomka"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:7423 tta/C/convert/format_html.c:4105
+#: tta/perl/Texinfo/Convert/HTML.pm:7512 tta/C/convert/format_html.c:4136
 #, c-format, perl-format
 msgid "%s not meaningful for non-split output"
 msgstr "%s nema smisla za nerazdijeljeni izlaz"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:8212
+#: tta/perl/Texinfo/Convert/HTML.pm:8313
 #, perl-format
 msgid "Unknown file and id setting function: %s"
 msgstr "Nepoznata funkcija za postavljanje datoteke i ID-a: %s"
 
-#: tta/perl/Texinfo/Convert/HTML.pm:8230
+#: tta/perl/Texinfo/Convert/HTML.pm:8331
 #, perl-format
 msgid "Unknown formatting function: %s"
 msgstr "Nepoznata funkcija formatiranja: %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:330
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:333
-#: tta/C/convert/convert_to_info.c:474 tta/C/convert/convert_to_info.c:478
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:342
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:345
+#: tta/C/convert/convert_to_info.c:478 tta/C/convert/convert_to_info.c:482
 #, c-format, perl-format
 msgid "document without nodes"
 msgstr "dokument bez čvorova"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:374
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:377
-#: tta/C/convert/convert_to_info.c:520 tta/C/convert/convert_to_info.c:524
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:386
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:389
+#: tta/C/convert/convert_to_info.c:524 tta/C/convert/convert_to_info.c:528
 #, c-format, perl-format
 msgid "document without Top node"
 msgstr "dokument nema najviši (Top) čvor"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:413
-#: tta/C/convert/convert_to_info.c:581
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:425
+#: tta/C/convert/convert_to_info.c:585
 #, c-format, perl-format
 msgid "rename %s failed: %s"
 msgstr "preimenovanje %s nije uspjelo: %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:528
-#: tta/C/convert/convert_to_info.c:750
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:559
+#: tta/C/convert/convert_to_info.c:790
 #, c-format, perl-format
 msgid "@%s output more than once: %s"
 msgstr "@%s izvršen je više od jedanput: %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:614
-#: tta/C/convert/convert_to_info.c:1331
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:794
+#: tta/C/convert/convert_to_info.c:1574
 #, c-format, perl-format
 msgid "@%s outside of any node"
 msgstr "@%s je izvan svih čvorova"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:739
-#: tta/C/convert/convert_to_info.c:1037
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:913
+#: tta/C/convert/convert_to_info.c:1281
 #, c-format, perl-format
 msgid "@%s cross-reference name should not contain `:'"
 msgstr "@%s -- unakrsna poveznica ne smije sadržavati „:”"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:841
-#: tta/C/convert/convert_to_info.c:1181
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1016
+#: tta/C/convert/convert_to_info.c:1424
 #, c-format, perl-format
 msgid "@%s node name should not contain `%s'"
 msgstr "@%s -- ime čvora ne smije sadržavati „%s”"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:912
-#: tta/C/convert/convert_to_info.c:1288
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1084
+#: tta/C/convert/convert_to_info.c:1531
 #, c-format, perl-format
 msgid "`.' or `,' must follow @xref, not %s"
 msgstr "„.” ili „,” mora slijediti @xref, a ne %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:916
-#: tta/C/convert/convert_to_info.c:1297
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1088
+#: tta/C/convert/convert_to_info.c:1540
 #, c-format
 msgid "`.' or `,' must follow @xref"
 msgstr "„.” ili „,” mora slijediti @xref"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:964
-#: tta/C/convert/convert_to_info.c:1386
-#, c-format, perl-format
-msgid "@node name should not contain `,': %s"
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1151
+#: tta/C/convert/convert_to_info.c:1645
+#, fuzzy, c-format, perl-format
+#| msgid "@node name should not contain `,': %s"
+msgid "node name should not contain `,': %s"
 msgstr "@node -- ime ne smije sadržavati „,”: %s"
 
-#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1021
-#: tta/C/convert/convert_to_info.c:1482
+#: tta/perl/Texinfo/Convert/InfoNonXS.pm:1217
+#: tta/C/convert/convert_to_info.c:1755
 #, c-format, perl-format
 msgid "@node %s name should not contain `,': %s"
 msgstr "ime @node %s ne smije sadržavati „,”: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:3549
+#: tta/perl/Texinfo/Convert/LaTeX.pm:3496
 #, perl-format
 msgid "\\verb delimiter `%s' (for LaTeX) used in text `%s'"
 msgstr "\\verb graničnik „%s” (za LaTeX) korišten u tekstu `%s'"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:3590
+#: tta/perl/Texinfo/Convert/LaTeX.pm:3534
 #, perl-format
 msgid "@image file `%s' (for LaTeX) not found"
 msgstr "@image datoteka „%s” (za LaTex) nije pronađena"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5146
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5061
 #, perl-format
 msgid "math to images: could not open %s: %s"
 msgstr "math za slike: nije (bilo) moguće otvoriti %s: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5235
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5146
 #, perl-format
 msgid "math to images: chdir %s failed: %s"
 msgstr "math za slike: promjena direktorija na %s nije uspjela: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5243
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5154
 #, perl-format
 msgid "math to images: output file missing: %s"
 msgstr "math za slike: nema izlazne datoteke: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5269
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5180
 #, perl-format
 msgid "math to images: command failed: %s"
 msgstr "math za slike: naredba nije uspjela: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5274
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5185
 #, perl-format
 msgid "math to images: closing communication failed: %s: %s"
 msgstr "math za slike: nije uspjelo završiti razmjenu podataka: %s: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5290
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5201
 #, perl-format
 msgid "math to images: dvi file missing: %s"
 msgstr "math za slike: nedostaje dvi datoteka: %s"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5305
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5216
 #, perl-format
 msgid "math to images: system `%s' failed: %d\n"
 msgstr "math za slike: sustav „%s” nije uspio: %d\n"
 
-#: tta/perl/Texinfo/Convert/LaTeX.pm:5312
+#: tta/perl/Texinfo/Convert/LaTeX.pm:5223
 #, perl-format
 msgid "math to images: unable to return to initial directory: %s"
 msgstr "math za slike: nije moguće vratiti se u početni direktorij: %s"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:671
-#: tta/C/convert/convert_to_plaintext.c:7476
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:663
+#: tta/C/convert/convert_to_plaintext.c:7354
 #, c-format, perl-format
 msgid "%s: output incompatible with split"
 msgstr "%s: izlaz nije kompatibilan s razdiobom"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2069
-#: tta/C/convert/convert_to_plaintext.c:2869
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2055
+#: tta/C/convert/convert_to_plaintext.c:2730
 #, c-format, perl-format
 msgid "Index entry in @%s with : produces invalid Info: %s"
 msgstr "Stavka u indeksu @%s s(a) : proizvela je nevaljani Info: %s"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2110
-#: tta/perl/Texinfo/ParserNonXS.pm:3727
-#: tta/C/convert/convert_to_plaintext.c:2949 tta/C/parsetexi/indices.c:314
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2096
+#: tta/perl/Texinfo/ParserNonXS.pm:3856
+#: tta/C/convert/convert_to_plaintext.c:2810 tta/C/parsetexi/indices.c:293
 #, c-format, perl-format
 msgid "entry for index `%s' outside of any node"
 msgstr "stavka za indeks „%s” je izvan svih čvorova"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2126
-#: tta/C/convert/convert_to_plaintext.c:3007
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2113
+#: tta/C/convert/convert_to_plaintext.c:2868
 #, c-format, perl-format
 msgid "node name with index entries should not contain `%s'"
 msgstr "ime čvora s indeksiranim stavkama ne smije sadržavati „%s”"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2445
-#: tta/C/convert/convert_to_plaintext.c:3515
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:2434
+#: tta/C/convert/convert_to_plaintext.c:3395
 #, c-format, perl-format
 msgid "could not find @image file `%s.txt' nor alternate text"
 msgstr ""
 "nije (bilo) moguće naći ni @image datoteku „%s.txt” ni alternativni tekst"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3145
-#: tta/C/convert/convert_to_plaintext.c:4607
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:3121
+#: tta/C/convert/convert_to_plaintext.c:4477
 #, c-format
 msgid ""
 "@strong{Note...} produces a spurious cross-reference in Info; reword to "
@@ -2799,364 +2814,364 @@ msgstr ""
 "@strong{Note...} proizvodi lažnu Info unakrsnu poveznicu; odaberite drukčiju "
 "riječ da to izbjegnete"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4199
-#: tta/C/convert/convert_to_plaintext.c:6374
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4156
+#: tta/C/convert/convert_to_plaintext.c:6204
 #, c-format, perl-format
 msgid "menu entry node name should not contain `%s'"
 msgstr "ime čvora u stavki izbornika ne smije sadržavati „%s”"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4210
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4172
 msgid "menu entry node name should not contain `:'"
 msgstr "ime čvora u stavki izbornika ne smije sadržavati „:”"
 
-#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4243
-#: tta/C/convert/convert_to_plaintext.c:6430
+#: tta/perl/Texinfo/Convert/PlaintextNonXS.pm:4216
+#: tta/C/convert/convert_to_plaintext.c:6286
 #, c-format
 msgid "menu entry name should not contain `:'"
 msgstr "ime stavke u izbornika ne smije sadržavati „:”"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:514 tta/C/main/convert_utils.c:654
+#: tta/perl/Texinfo/Convert/Utils.pm:522 tta/C/main/convert_utils.c:663
 #, c-format, perl-format
 msgid "could not read %s: %s"
 msgstr "nije (bilo) moguće čitati %s: %s"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:536 tta/C/main/convert_utils.c:708
+#: tta/perl/Texinfo/Convert/Utils.pm:545 tta/C/main/convert_utils.c:717
 #, c-format, perl-format
 msgid "error on closing @verbatiminclude file %s: %s"
 msgstr "greška pri zatvaranju @verbatiminclude datoteke %s: %s"
 
-#: tta/perl/Texinfo/Convert/Utils.pm:543 tta/perl/Texinfo/ParserNonXS.pm:3981
-#: tta/C/main/convert_utils.c:720
+#: tta/perl/Texinfo/Convert/Utils.pm:552 tta/perl/Texinfo/ParserNonXS.pm:4095
+#: tta/C/main/convert_utils.c:729
 #, c-format, perl-format
 msgid "@%s: could not find %s"
 msgstr "@%s: nije (bilo) moguće pronaći %s"
 
-#: tta/perl/Texinfo/Indices.pm:333 tta/C/main/manipulate_indices.c:610
+#: tta/perl/Texinfo/Indices.pm:334 tta/C/main/manipulate_indices.c:630
 #, c-format, perl-format
 msgid "empty index key in @%s"
 msgstr "prazni ključ indeksa u @%s"
 
-#: tta/perl/Texinfo/Indices.pm:358
+#: tta/perl/Texinfo/Indices.pm:359
 #, perl-format
 msgid "empty index sub entry %d key in @%s"
 msgstr "prazni ključ podređenog unosa indeksa %d u @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:988 tta/C/parsetexi/parser_api.c:182
+#: tta/perl/Texinfo/ParserNonXS.pm:984 tta/C/parsetexi/parser_api.c:187
 #, c-format, perl-format
 msgid "could not open %s: %s"
 msgstr "nije (bilo) moguće otvoriti %s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1275 tta/C/parsetexi/parser.c:372
+#: tta/perl/Texinfo/ParserNonXS.pm:1285 tta/C/parsetexi/parser.c:369
 #, c-format, perl-format
 msgid "multiple %s (@%s)"
 msgstr "višestruki %s (@%s)"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1278
-#: tta/perl/Texinfo/StructuringNonXS.pm:581 tta/C/parsetexi/parser.c:375
-#: tta/C/structuring_transfo/structuring.c:1053
+#: tta/perl/Texinfo/ParserNonXS.pm:1288
+#: tta/perl/Texinfo/StructuringNonXS.pm:1201 tta/C/parsetexi/parser.c:372
+#: tta/C/structuring_transfo/structuring.c:1832
 #, c-format, perl-format
 msgid "multiple @%s"
 msgstr "višestruki @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1425 tta/perl/Texinfo/ParserNonXS.pm:4678
-#: tta/C/parsetexi/end_line.c:1096 tta/C/parsetexi/end_line.c:1105
-#: tta/C/parsetexi/macro.c:158
+#: tta/perl/Texinfo/ParserNonXS.pm:1443 tta/perl/Texinfo/ParserNonXS.pm:4783
+#: tta/C/parsetexi/end_line.c:1085 tta/C/parsetexi/end_line.c:1094
+#: tta/C/parsetexi/macro.c:161
 #, c-format, perl-format
 msgid "@%s requires a name"
 msgstr "@%s zahtijeva ime"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1432 tta/perl/Texinfo/ParserNonXS.pm:4716
-#: tta/perl/Texinfo/ParserNonXS.pm:8214 tta/perl/Texinfo/ParserNonXS.pm:8227
-#: tta/perl/Texinfo/ParserNonXS.pm:8241 tta/C/parsetexi/end_line.c:1140
-#: tta/C/parsetexi/macro.c:166
+#: tta/perl/Texinfo/ParserNonXS.pm:1457 tta/perl/Texinfo/ParserNonXS.pm:4821
+#: tta/perl/Texinfo/ParserNonXS.pm:8334 tta/perl/Texinfo/ParserNonXS.pm:8345
+#: tta/perl/Texinfo/ParserNonXS.pm:8357 tta/C/parsetexi/end_line.c:1129
+#: tta/C/parsetexi/macro.c:180
 #, c-format, perl-format
 msgid "bad name for @%s"
 msgstr "loše ime za @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1453 tta/C/parsetexi/macro.c:239
+#: tta/perl/Texinfo/ParserNonXS.pm:1529 tta/C/parsetexi/macro.c:299
 #, c-format, perl-format
 msgid "bad or empty @%s formal argument: %s"
 msgstr "nevaljani ili prazni formalni argument @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1463 tta/C/parsetexi/macro.c:266
+#: tta/perl/Texinfo/ParserNonXS.pm:1553 tta/C/parsetexi/macro.c:352
 #, c-format, perl-format
 msgid "bad syntax for @%s argument: %s"
 msgstr "loša sintaksa argumenta @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1605 tta/C/parsetexi/close.c:92
-#, c-format, perl-format
-msgid "@end %s seen before @%s closing brace"
-msgstr "@end %s je nađen ispred zatvorene zagrade od @%s"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:1609 tta/C/parsetexi/close.c:97
-#, c-format, perl-format
-msgid "@%s seen before @%s closing brace"
-msgstr "@%s je nađen ispred zatvorene zagrade od @%s"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:1613 tta/perl/Texinfo/ParserNonXS.pm:2874
-#: tta/perl/Texinfo/ParserNonXS.pm:2983 tta/C/parsetexi/close.c:102
-#: tta/C/parsetexi/macro.c:350 tta/C/parsetexi/macro.c:510
-#, c-format, perl-format
-msgid "@%s missing closing brace"
-msgstr "@%s nema zatvorene zagrade"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:1617 tta/C/parsetexi/close.c:108
+#: tta/perl/Texinfo/ParserNonXS.pm:1725 tta/C/parsetexi/close.c:108
 #, c-format, perl-format
 msgid "@%s missing closing delimiter sequence: %s}"
 msgstr "@%s nema završnih graničnika: %s}"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:1905 tta/C/parsetexi/multitable.c:77
+#: tta/perl/Texinfo/ParserNonXS.pm:1731 tta/C/parsetexi/close.c:117
+#, c-format, perl-format
+msgid "@end %s seen before @%s closing brace"
+msgstr "@end %s je nađen ispred zatvorene zagrade od @%s"
+
+#: tta/perl/Texinfo/ParserNonXS.pm:1735 tta/C/parsetexi/close.c:122
+#, c-format, perl-format
+msgid "@%s seen before @%s closing brace"
+msgstr "@%s je nađen ispred zatvorene zagrade od @%s"
+
+#: tta/perl/Texinfo/ParserNonXS.pm:1739 tta/perl/Texinfo/ParserNonXS.pm:2998
+#: tta/perl/Texinfo/ParserNonXS.pm:3107 tta/C/parsetexi/close.c:127
+#: tta/C/parsetexi/macro.c:454 tta/C/parsetexi/macro.c:614
+#, c-format, perl-format
+msgid "@%s missing closing brace"
+msgstr "@%s nema zatvorene zagrade"
+
+#: tta/perl/Texinfo/ParserNonXS.pm:2022 tta/C/parsetexi/multitable.c:78
 #, c-format, perl-format
 msgid "@itemx should not begin @%s"
 msgstr "@itemx ne smije započeti @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2052 tta/C/parsetexi/multitable.c:214
+#: tta/perl/Texinfo/ParserNonXS.pm:2167 tta/C/parsetexi/multitable.c:215
 #, c-format
 msgid "@itemx must follow @item"
 msgstr "@itemx mora slijediti @item"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2214 tta/C/parsetexi/close.c:378
+#: tta/perl/Texinfo/ParserNonXS.pm:2326 tta/C/parsetexi/close.c:396
 #, c-format, perl-format
 msgid "@%s has text but no @item"
 msgstr "@%s ima tekst, ali nema @item"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2270 tta/C/parsetexi/close.c:442
+#: tta/perl/Texinfo/ParserNonXS.pm:2395 tta/C/parsetexi/close.c:472
 #, c-format, perl-format
 msgid "`@end' expected `%s', but saw `%s'"
 msgstr "„@end” očekuje „%s”, ali nađen je „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2274 tta/C/parsetexi/close.c:448
+#: tta/perl/Texinfo/ParserNonXS.pm:2399 tta/C/parsetexi/close.c:478
 #, c-format, perl-format
 msgid "@%s seen before @end %s"
 msgstr "@%s je nađen prije @end %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2278 tta/C/parsetexi/close.c:455
+#: tta/perl/Texinfo/ParserNonXS.pm:2403 tta/C/parsetexi/close.c:485
 #, c-format, perl-format
 msgid "no matching `@end %s'"
 msgstr "nema odgovarajućeg „@end %s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2302 tta/perl/Texinfo/ParserNonXS.pm:2307
-#: tta/perl/Texinfo/ParserNonXS.pm:6750 tta/C/parsetexi/close.c:482
-#: tta/C/parsetexi/close.c:492 tta/C/parsetexi/separator.c:223
+#: tta/perl/Texinfo/ParserNonXS.pm:2427 tta/perl/Texinfo/ParserNonXS.pm:2432
+#: tta/perl/Texinfo/ParserNonXS.pm:6850 tta/C/parsetexi/close.c:512
+#: tta/C/parsetexi/close.c:522 tta/C/parsetexi/separator.c:229
 #, c-format, perl-format
 msgid "misplaced {"
 msgstr "{ je zametnut ili je na krivom mjestu"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2342 tta/perl/Texinfo/ParserNonXS.pm:4623
-#: tta/perl/Texinfo/ParserNonXS.pm:5000 tta/perl/Texinfo/ParserNonXS.pm:7571
-#: tta/perl/Texinfo/ParserNonXS.pm:7660 tta/perl/Texinfo/ParserNonXS.pm:7697
-#: tta/C/parsetexi/close.c:537 tta/C/parsetexi/end_line.c:1019
-#: tta/C/parsetexi/end_line.c:2118 tta/C/parsetexi/parser.c:2122
-#: tta/C/parsetexi/parser.c:2239 tta/C/parsetexi/parser.c:2290
+#: tta/perl/Texinfo/ParserNonXS.pm:2466 tta/perl/Texinfo/ParserNonXS.pm:4728
+#: tta/perl/Texinfo/ParserNonXS.pm:5102 tta/perl/Texinfo/ParserNonXS.pm:7653
+#: tta/perl/Texinfo/ParserNonXS.pm:7739 tta/perl/Texinfo/ParserNonXS.pm:7776
+#: tta/C/parsetexi/close.c:571 tta/C/parsetexi/end_line.c:1008
+#: tta/C/parsetexi/end_line.c:2062 tta/C/parsetexi/parser.c:2132
+#: tta/C/parsetexi/parser.c:2248 tta/C/parsetexi/parser.c:2298
 #, c-format, perl-format
 msgid "@%s expected braces"
 msgstr "@%s očekuje vitičaste zagrade"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2398
+#: tta/perl/Texinfo/ParserNonXS.pm:2520
 #, perl-format
 msgid "unmatched `%c%s'"
 msgstr "nespareni „%c%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2818 tta/C/parsetexi/macro.c:378
+#: tta/perl/Texinfo/ParserNonXS.pm:2941 tta/C/parsetexi/macro.c:482
 #, c-format, perl-format
 msgid "use %s instead of %s in macro arg"
 msgstr "u makro argumentu koristi %s umjesto %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2851 tta/C/parsetexi/macro.c:431
+#: tta/perl/Texinfo/ParserNonXS.pm:2975 tta/C/parsetexi/macro.c:535
 #, c-format, perl-format
 msgid "macro `%s' called with too many args"
 msgstr "makro naredba „%s” je pokrenuta s previše argumenata"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:2886 tta/C/parsetexi/macro.c:447
+#: tta/perl/Texinfo/ParserNonXS.pm:3010 tta/C/parsetexi/macro.c:551
 #, c-format, perl-format
 msgid "macro `%s' declared without argument called with an argument"
 msgstr "makro „%s” je deklariran bez argumenata a pokrenut je s argumentom"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3089 tta/C/parsetexi/macro.c:723
+#: tta/perl/Texinfo/ParserNonXS.pm:3217 tta/C/parsetexi/macro.c:840
 #, c-format, perl-format
 msgid "\\ in @%s expansion followed `%s' instead of parameter name or \\"
 msgstr "nakon širenja \\ u @%s slijedi „%s” umjesto imena parametra ili \\"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3916 tta/perl/Texinfo/ParserNonXS.pm:4175
-#: tta/perl/Texinfo/ParserNonXS.pm:8278 tta/C/parsetexi/end_line.c:149
-#: tta/C/parsetexi/end_line.c:1299 tta/C/parsetexi/end_line.c:1709
+#: tta/perl/Texinfo/ParserNonXS.pm:4030 tta/perl/Texinfo/ParserNonXS.pm:4294
+#: tta/perl/Texinfo/ParserNonXS.pm:8393 tta/C/parsetexi/end_line.c:148
+#: tta/C/parsetexi/end_line.c:1288 tta/C/parsetexi/end_line.c:1650
 #, c-format, perl-format
 msgid "@%s missing argument"
 msgstr "@%s nema argumenta"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3930 tta/C/parsetexi/end_line.c:1317
+#: tta/perl/Texinfo/ParserNonXS.pm:4044 tta/C/parsetexi/end_line.c:1307
 #, c-format, perl-format
 msgid "unknown @end %s"
 msgstr "nepoznato @end %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3948 tta/perl/Texinfo/ParserNonXS.pm:4111
-#: tta/perl/Texinfo/ParserNonXS.pm:4635 tta/perl/Texinfo/ParserNonXS.pm:8421
-#: tta/perl/Texinfo/ParserNonXS.pm:8459 tta/perl/Texinfo/ParserNonXS.pm:8493
-#: tta/perl/Texinfo/ParserNonXS.pm:8602 tta/C/parsetexi/end_line.c:403
-#: tta/C/parsetexi/end_line.c:481 tta/C/parsetexi/end_line.c:1037
-#: tta/C/parsetexi/end_line.c:1621
+#: tta/perl/Texinfo/ParserNonXS.pm:4062 tta/perl/Texinfo/ParserNonXS.pm:4225
+#: tta/perl/Texinfo/ParserNonXS.pm:4740 tta/perl/Texinfo/ParserNonXS.pm:8536
+#: tta/perl/Texinfo/ParserNonXS.pm:8574 tta/perl/Texinfo/ParserNonXS.pm:8608
+#: tta/perl/Texinfo/ParserNonXS.pm:8718 tta/C/parsetexi/end_line.c:402
+#: tta/C/parsetexi/end_line.c:480 tta/C/parsetexi/end_line.c:1026
+#: tta/C/parsetexi/end_line.c:1565
 #, c-format, perl-format
 msgid "bad argument to @%s: %s"
 msgstr "loši argument za @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:3976
+#: tta/perl/Texinfo/ParserNonXS.pm:4090
 #, perl-format
 msgid "@%s: could not open %s: %s"
 msgstr "@%s: nije (bilo) moguće otvoriti %s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4007 tta/C/parsetexi/end_line.c:1412
+#: tta/perl/Texinfo/ParserNonXS.pm:4121 tta/C/parsetexi/end_line.c:1402
 #, c-format, perl-format
 msgid "bad encoding name `%s'"
 msgstr "loše ime kodiranja „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4013 tta/C/parsetexi/end_line.c:1447
+#: tta/perl/Texinfo/ParserNonXS.pm:4127 tta/C/parsetexi/end_line.c:1437
 #, c-format, perl-format
 msgid "encoding `%s' is not a canonical texinfo encoding"
 msgstr "kodiranje „%s” nije kanonsko texinfo kodiranje"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4044 tta/C/parsetexi/end_line.c:1514
+#: tta/perl/Texinfo/ParserNonXS.pm:4158 tta/C/parsetexi/end_line.c:1458
 #, c-format, perl-format
 msgid "unhandled encoding name `%s'"
 msgstr "ime kodiranja „%s“ nije moguće obraditi”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4085 tta/C/parsetexi/end_line.c:1578
+#: tta/perl/Texinfo/ParserNonXS.pm:4199 tta/C/parsetexi/end_line.c:1522
 #, fuzzy, c-format, perl-format
 #| msgid "bad syntax for @%s argument: %s"
 msgid "bad language script argument `%s'"
 msgstr "loša sintaksa argumenta @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4089 tta/C/parsetexi/end_line.c:1584
+#: tta/perl/Texinfo/ParserNonXS.pm:4203 tta/C/parsetexi/end_line.c:1528
 #, fuzzy, c-format, perl-format
 #| msgid "unknown action `%s'"
 msgid "unknown language script name `%s'"
 msgstr "nepoznata akcija „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4140 tta/perl/Texinfo/ParserNonXS.pm:6806
-#: tta/C/parsetexi/end_line.c:1665 tta/C/parsetexi/separator.c:298
+#: tta/perl/Texinfo/ParserNonXS.pm:4260 tta/perl/Texinfo/ParserNonXS.pm:6906
+#: tta/C/parsetexi/end_line.c:1609 tta/C/parsetexi/separator.c:304
 #, c-format, perl-format
 msgid "empty argument in @%s"
 msgstr "prazni argument u @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4258 tta/perl/Texinfo/ParserNonXS.pm:4265
-#: tta/C/parsetexi/end_line.c:1852 tta/C/parsetexi/end_line.c:1861
+#: tta/perl/Texinfo/ParserNonXS.pm:4377 tta/perl/Texinfo/ParserNonXS.pm:4384
+#: tta/C/parsetexi/end_line.c:1800 tta/C/parsetexi/end_line.c:1809
 #, c-format, perl-format
 msgid "ignoring multiple @%s"
 msgstr "višestruki @%s je zanemaren"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4319
+#: tta/perl/Texinfo/ParserNonXS.pm:4438
 #, perl-format
 msgid "@%s after the first element"
 msgstr "@%s nakon prvog elementa"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4328
+#: tta/perl/Texinfo/ParserNonXS.pm:4447
 #, perl-format
 msgid "@%s only meaningful on a @multitable line"
 msgstr "@%s ima smisla samo u retku @multitable"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4369
+#: tta/perl/Texinfo/ParserNonXS.pm:4488
 #, perl-format
 msgid "@node precedes @%s, but parts may not be associated with nodes"
 msgstr "@node prethodi @%s, ali dijelovi možda nisu povezani sa čvorovima"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4407 tta/C/parsetexi/end_line.c:806
+#: tta/perl/Texinfo/ParserNonXS.pm:4527 tta/C/parsetexi/end_line.c:804
 #, c-format, perl-format
 msgid "missing category for @%s"
 msgstr "nema kategorije za @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4453 tta/C/parsetexi/end_line.c:800
+#: tta/perl/Texinfo/ParserNonXS.pm:4572 tta/C/parsetexi/end_line.c:798
 #, c-format, perl-format
 msgid "missing name for @%s"
 msgstr "nema imena za @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4534 tta/perl/Texinfo/ParserNonXS.pm:4665
-#: tta/C/parsetexi/end_line.c:908 tta/C/parsetexi/end_line.c:1077
+#: tta/perl/Texinfo/ParserNonXS.pm:4646 tta/perl/Texinfo/ParserNonXS.pm:4770
+#: tta/C/parsetexi/end_line.c:904 tta/C/parsetexi/end_line.c:1066
 #, c-format, perl-format
 msgid "unexpected argument on @%s line: %s"
 msgstr "neočekivani argument u @%s retku: %s"
 
 # ? (TK)
-#: tta/perl/Texinfo/ParserNonXS.pm:4543 tta/C/parsetexi/end_line.c:917
+#: tta/perl/Texinfo/ParserNonXS.pm:4655 tta/C/parsetexi/end_line.c:913
 #, c-format
 msgid "empty multitable"
 msgstr "prazna multi-tablica"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4583 tta/perl/Texinfo/ParserNonXS.pm:6938
-#: tta/perl/Texinfo/ParserNonXS.pm:8282 tta/C/parsetexi/end_line.c:152
-#: tta/C/parsetexi/end_line.c:962 tta/C/parsetexi/separator.c:487
+#: tta/perl/Texinfo/ParserNonXS.pm:4694 tta/perl/Texinfo/ParserNonXS.pm:7028
+#: tta/perl/Texinfo/ParserNonXS.pm:8397 tta/C/parsetexi/end_line.c:151
+#: tta/C/parsetexi/end_line.c:961 tta/C/parsetexi/separator.c:481
 #, c-format, perl-format
 msgid "superfluous argument to @%s"
 msgstr "suvišni argument za @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4587 tta/perl/Texinfo/ParserNonXS.pm:4591
-#: tta/perl/Texinfo/ParserNonXS.pm:8273 tta/perl/Texinfo/ParserNonXS.pm:8317
-#: tta/C/parsetexi/end_line.c:145 tta/C/parsetexi/end_line.c:972
-#: tta/C/parsetexi/end_line.c:976
+#: tta/perl/Texinfo/ParserNonXS.pm:4698 tta/perl/Texinfo/ParserNonXS.pm:4702
+#: tta/perl/Texinfo/ParserNonXS.pm:8388 tta/perl/Texinfo/ParserNonXS.pm:8432
+#: tta/C/parsetexi/end_line.c:144 tta/C/parsetexi/end_line.c:971
+#: tta/C/parsetexi/end_line.c:975
 #, c-format, perl-format
 msgid "bad argument to @%s"
 msgstr "nevaljani argument za @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4608 tta/C/parsetexi/end_line.c:1004
+#: tta/perl/Texinfo/ParserNonXS.pm:4716 tta/C/parsetexi/end_line.c:994
 #, c-format, perl-format
 msgid "accent command `@%s' not allowed as @%s argument"
 msgstr "dijakritička naredba „@%s” nije dopuštena kao @%s argument"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4639 tta/C/parsetexi/end_line.c:1043
+#: tta/perl/Texinfo/ParserNonXS.pm:4744 tta/C/parsetexi/end_line.c:1032
 #, c-format, perl-format
 msgid "missing @%s argument"
 msgstr "nema argumenta @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:4647 tta/C/parsetexi/end_line.c:1053
+#: tta/perl/Texinfo/ParserNonXS.pm:4752 tta/C/parsetexi/end_line.c:1042
 #, c-format, perl-format
 msgid "command @%s not accepting argument in brace should not be on @%s line"
 msgstr ""
 "naredba @%s koja ne prihvaća argument u zagradama ne smije biti u @%s retku"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5050 tta/C/parsetexi/labels.c:62
+#: tta/perl/Texinfo/ParserNonXS.pm:5152 tta/C/parsetexi/labels.c:55
 #, c-format, perl-format
 msgid "syntax for an external node used for `%s'"
 msgstr "sintaksa za vanjski čvor upotrebljena je za „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5059 tta/C/parsetexi/labels.c:72
+#: tta/perl/Texinfo/ParserNonXS.pm:5161 tta/C/parsetexi/labels.c:64
 #, c-format, perl-format
 msgid "empty node name after expansion `%s'"
 msgstr "prazno ime čvora nakon širenja „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5099 tta/C/parsetexi/menus.c:59
+#: tta/perl/Texinfo/ParserNonXS.pm:5203 tta/C/parsetexi/menus.c:66
 #, c-format, perl-format
 msgid "empty menu entry name in `%s'"
 msgstr "prazno ime stavke izbornika u „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5108 tta/C/parsetexi/menus.c:74
+#: tta/perl/Texinfo/ParserNonXS.pm:5215 tta/C/parsetexi/menus.c:84
 #, c-format
 msgid "empty node name in menu entry"
 msgstr "prazno ime čvora u stavci izbornika"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5309 tta/C/parsetexi/parser.c:1407
+#: tta/perl/Texinfo/ParserNonXS.pm:5412 tta/C/parsetexi/parser.c:1405
 #, c-format, perl-format
 msgid "@%s should not appear in @%s"
 msgstr "@%s ne se smije pojaviti u @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5320 tta/C/parsetexi/parser.c:1421
+#: tta/perl/Texinfo/ParserNonXS.pm:5423 tta/C/parsetexi/parser.c:1419
 #, c-format, perl-format
 msgid "@%s should not appear anywhere inside caption"
 msgstr "@%s ne smije biti nigdje unutar potpisa"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5337 tta/C/parsetexi/parser.c:1475
+#: tta/perl/Texinfo/ParserNonXS.pm:5440 tta/C/parsetexi/parser.c:1473
 #, c-format, perl-format
 msgid "@%s should not appear anywhere inside @%s"
 msgstr "@%s ne smije biti nigdje unutar @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5363 tta/C/parsetexi/parser.c:1490
+#: tta/perl/Texinfo/ParserNonXS.pm:5466 tta/C/parsetexi/parser.c:1488
 #, c-format, perl-format
 msgid "@%s should not appear on @%s line"
 msgstr "@%s ne smije biti nigdje na @%s retku"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5377 tta/C/parsetexi/parser.c:1505
+#: tta/perl/Texinfo/ParserNonXS.pm:5480 tta/C/parsetexi/parser.c:1503
 #, c-format, perl-format
 msgid "@%s should not appear in @%s block"
 msgstr "@%s ne smije biti nigdje na @%s bloku"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5431 tta/C/parsetexi/macro.c:848
+#: tta/perl/Texinfo/ParserNonXS.pm:5534 tta/C/parsetexi/macro.c:968
 #, c-format, perl-format
 msgid ""
 "macro call nested too deeply (set MAX_MACRO_CALL_NESTING to override; "
@@ -3165,105 +3180,94 @@ msgstr ""
 "makro poziv je preduboko ugniježđen (redefinirajte MAX_MACRO_CALL_NESTING; "
 "trenutna vrijednost je %d)"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5442 tta/C/parsetexi/macro.c:838
+#: tta/perl/Texinfo/ParserNonXS.pm:5545 tta/C/parsetexi/macro.c:958
 #, c-format, perl-format
 msgid "recursive call of macro %s is not allowed; use @rmacro if needed"
 msgstr ""
 "nije dopušteno rekurzivno pozivanje makro naredbe %s; koristite po potrebi "
 "@rmacro"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5484 tta/C/parsetexi/macro.c:886
+#: tta/perl/Texinfo/ParserNonXS.pm:5584 tta/C/parsetexi/macro.c:1011
 #, c-format, perl-format
 msgid ""
 "@%s defined with zero or more than one argument should be invoked with {}"
 msgstr ""
 "@%s definiran s nula ili više od jednog argumenata treba pokrenuti s {}"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5790 tta/C/parsetexi/handle_commands.c:363
+#: tta/perl/Texinfo/ParserNonXS.pm:5909 tta/C/parsetexi/handle_commands.c:390
 #, c-format, perl-format
 msgid "@%s should only appear in heading or footing"
 msgstr "@%s se smije pojaviti samo u zaglavlju ili podnožju"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5797
+#: tta/perl/Texinfo/ParserNonXS.pm:5916
 #, perl-format
 msgid "@%s should only appear in math context"
 msgstr "@%s se smije pojaviti samo u matematičkom kontekstu"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5834 tta/perl/Texinfo/ParserNonXS.pm:5842
-#: tta/C/parsetexi/handle_commands.c:418 tta/C/parsetexi/handle_commands.c:427
+#: tta/perl/Texinfo/ParserNonXS.pm:5954 tta/perl/Texinfo/ParserNonXS.pm:5962
+#: tta/C/parsetexi/handle_commands.c:445 tta/C/parsetexi/handle_commands.c:454
 #, c-format, perl-format
 msgid "@%s not meaningful inside `@%s' block"
 msgstr "@%s nema smisla unutar „@%s” bloka"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5849 tta/C/parsetexi/handle_commands.c:443
+#: tta/perl/Texinfo/ParserNonXS.pm:5969 tta/C/parsetexi/handle_commands.c:470
 #, c-format, perl-format
 msgid "@%s in empty multitable"
 msgstr "@%s u praznoj multi-tablici"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5855 tta/C/parsetexi/handle_commands.c:451
+#: tta/perl/Texinfo/ParserNonXS.pm:5974 tta/C/parsetexi/handle_commands.c:478
 #, c-format
 msgid "@tab before @item"
 msgstr "@tab prije @item"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5858 tta/C/parsetexi/handle_commands.c:455
+#: tta/perl/Texinfo/ParserNonXS.pm:5977 tta/C/parsetexi/handle_commands.c:482
 #, c-format, perl-format
 msgid "too many columns in multitable item (max %d)"
 msgstr "previše stupaca u stavci multi-tablice (maksimum je %d)"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5895 tta/C/parsetexi/handle_commands.c:497
+#: tta/perl/Texinfo/ParserNonXS.pm:6016 tta/C/parsetexi/handle_commands.c:523
 #, c-format
 msgid "ignoring @tab outside of multitable"
 msgstr "@tab izvan multi-tablice je zanemaren"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5899 tta/perl/Texinfo/ParserNonXS.pm:6229
-#: tta/C/parsetexi/handle_commands.c:502 tta/C/parsetexi/handle_commands.c:933
+#: tta/perl/Texinfo/ParserNonXS.pm:6020 tta/perl/Texinfo/ParserNonXS.pm:6315
+#: tta/C/parsetexi/handle_commands.c:528 tta/C/parsetexi/handle_commands.c:870
 #, c-format, perl-format
 msgid "@%s outside of table or list"
 msgstr "@%s je izvan tablice ili popisa"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:5911 tta/C/parsetexi/handle_commands.c:517
+#: tta/perl/Texinfo/ParserNonXS.pm:6033 tta/C/parsetexi/handle_commands.c:543
 #, c-format, perl-format
 msgid "@%s is useless inside of a paragraph"
 msgstr "@%s je beskoristan unutar paragrafa"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6084 tta/C/parsetexi/handle_commands.c:745
+#: tta/perl/Texinfo/ParserNonXS.pm:6188 tta/C/parsetexi/handle_commands.c:707
 #, c-format, perl-format
 msgid "@%s not allowed inside `@copying' block"
 msgstr "@%s nije dopušten unutar „@copying” bloka"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6163 tta/perl/Texinfo/ParserNonXS.pm:6174
-#: tta/C/parsetexi/handle_commands.c:849 tta/C/parsetexi/handle_commands.c:862
+#: tta/perl/Texinfo/ParserNonXS.pm:6258 tta/C/parsetexi/handle_commands.c:800
 #, c-format, perl-format
 msgid "remaining argument on @%s line: %s"
 msgstr "preostali argumenti u @%s retku: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6246 tta/C/parsetexi/handle_commands.c:959
-#, c-format
-msgid "multiple node @nodedescription"
-msgstr "višestruki čvor @nodedescription"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:6252 tta/C/parsetexi/handle_commands.c:964
-#, c-format
-msgid "@nodedescription outside of any node"
-msgstr "@nodedescription je izvan bilo kojeg čvora"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:6259 tta/perl/Texinfo/ParserNonXS.pm:6583
-#: tta/C/parsetexi/handle_commands.c:1383
+#: tta/perl/Texinfo/ParserNonXS.pm:6344 tta/perl/Texinfo/ParserNonXS.pm:6669
+#: tta/C/parsetexi/handle_commands.c:1313
 #, c-format, perl-format
 msgid "@%s should only appear in an index entry"
 msgstr "@%s se smije pojaviti samo u stavkama indeksa"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6276 tta/C/parsetexi/handle_commands.c:992
+#: tta/perl/Texinfo/ParserNonXS.pm:6361 tta/C/parsetexi/handle_commands.c:927
 #, c-format
 msgid "no more than two levels of index subentry are allowed"
 msgstr "dopušteno je ne više od dvije razine indeksnih pod unosa"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6319 tta/C/parsetexi/handle_commands.c:1076
+#: tta/perl/Texinfo/ParserNonXS.pm:6404 tta/C/parsetexi/handle_commands.c:1009
 #, c-format, perl-format
 msgid "must be after `@%s' to use `@%s'"
 msgstr "mora biti nakon „@%s” da koristite „@%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6376 tta/C/parsetexi/handle_commands.c:1136
+#: tta/perl/Texinfo/ParserNonXS.pm:6460 tta/C/parsetexi/handle_commands.c:1069
 #, c-format
 msgid ""
 "@author not meaningful outside `@titlepage', `@documentinfo' and "
@@ -3272,141 +3276,131 @@ msgstr ""
 "@author nema smisla izvan okruženja „@titlepage”, „@documentinfo” i "
 "„@quotation”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6380 tta/C/parsetexi/handle_commands.c:1140
+#: tta/perl/Texinfo/ParserNonXS.pm:6464 tta/C/parsetexi/handle_commands.c:1073
 #, c-format
 msgid "@dircategory after first node"
 msgstr "@dircategory nakon prvog čvora"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6490 tta/C/parsetexi/handle_commands.c:1276
+#: tta/perl/Texinfo/ParserNonXS.pm:6575 tta/C/parsetexi/handle_commands.c:1209
 #, c-format
 msgid "@direntry after first node"
 msgstr "@direntry nakon prvog čvora"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6501 tta/C/parsetexi/handle_commands.c:1281
+#: tta/perl/Texinfo/ParserNonXS.pm:6586 tta/C/parsetexi/handle_commands.c:1214
 #, c-format
 msgid "@menu in invalid context"
 msgstr "@menu nije u valjanom kontekstu"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6514 tta/C/parsetexi/handle_commands.c:1302
-#, c-format
-msgid "multiple node @nodedescriptionblock"
-msgstr "višestruki čvor @nodedescriptionblock"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:6520 tta/C/parsetexi/handle_commands.c:1307
-#, c-format
-msgid "@nodedescriptionblock outside of any node"
-msgstr "@nodedescriptionblock je izvan svih čvorova"
-
-#: tta/perl/Texinfo/ParserNonXS.pm:6638 tta/C/parsetexi/separator.c:90
+#: tta/perl/Texinfo/ParserNonXS.pm:6720 tta/C/parsetexi/separator.c:89
 #, c-format
 msgid "@verb without associated character"
 msgstr "@verb bez pridruženog znaka"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6659 tta/C/parsetexi/separator.c:125
+#: tta/perl/Texinfo/ParserNonXS.pm:6754 tta/C/parsetexi/separator.c:132
 #, c-format, perl-format
 msgid "@%s is not meaningful outside `@float' environment"
 msgstr "@%s nema smisla izvan okruženja „@float”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6663 tta/C/parsetexi/separator.c:130
+#: tta/perl/Texinfo/ParserNonXS.pm:6758 tta/C/parsetexi/separator.c:137
 #, c-format, perl-format
 msgid "@%s should be right below `@float'"
 msgstr "@%s mora biti odmah ispod „@float”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6839 tta/C/parsetexi/separator.c:328
+#: tta/perl/Texinfo/ParserNonXS.pm:6932 tta/C/parsetexi/separator.c:332
 #, c-format, perl-format
 msgid "command @%s missing a node or external manual argument"
 msgstr "za naredbu @%s nema čvora ili argumenta vanjskog priručnika"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6864 tta/C/parsetexi/separator.c:382
+#: tta/perl/Texinfo/ParserNonXS.pm:6956 tta/C/parsetexi/separator.c:377
 #, c-format, perl-format
 msgid "in @%s empty cross reference name after expansion `%s'"
 msgstr "prazno ime unakrsne poveznice u @%s nakon širenja „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6874 tta/C/parsetexi/separator.c:401
+#: tta/perl/Texinfo/ParserNonXS.pm:6966 tta/C/parsetexi/separator.c:395
 #, c-format, perl-format
 msgid "in @%s empty cross reference title after expansion `%s'"
 msgstr "prazan naslov unakrsne poveznice u @%s nakon širenja „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6886 tta/C/parsetexi/separator.c:415
+#: tta/perl/Texinfo/ParserNonXS.pm:6977 tta/C/parsetexi/separator.c:409
 #, c-format
 msgid "@image missing filename argument"
 msgstr "@image nema, a treba kao argument ime datoteke"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6901 tta/perl/Texinfo/ParserNonXS.pm:7691
-#: tta/C/parsetexi/parser.c:2282 tta/C/parsetexi/separator.c:432
+#: tta/perl/Texinfo/ParserNonXS.pm:6992 tta/perl/Texinfo/ParserNonXS.pm:7770
+#: tta/C/parsetexi/parser.c:2290 tta/C/parsetexi/separator.c:426
 #, c-format, perl-format
 msgid "@dotless expects `i' or `j' as argument, not `%s'"
 msgstr "@dotless očekuje „i” ili „j” kao argument, a ne „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6912 tta/C/parsetexi/separator.c:444
+#: tta/perl/Texinfo/ParserNonXS.pm:7002 tta/C/parsetexi/separator.c:438
 #, c-format, perl-format
 msgid "@%s missing first argument"
 msgstr "@%s nema prvog argumenta"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6925 tta/C/parsetexi/separator.c:464
+#: tta/perl/Texinfo/ParserNonXS.pm:7015 tta/C/parsetexi/separator.c:458
 #, c-format
 msgid "no argument specified for @U"
 msgstr "nijedan argument nije specificiran za @U"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6928 tta/C/parsetexi/separator.c:473
+#: tta/perl/Texinfo/ParserNonXS.pm:7018 tta/C/parsetexi/separator.c:467
 #, c-format, perl-format
 msgid "non-hex digits in argument for @U: %s"
 msgstr "ne-heksadekadske (non-hex) znamenke u argumentu za @U: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6933 tta/C/parsetexi/separator.c:478
+#: tta/perl/Texinfo/ParserNonXS.pm:7023 tta/C/parsetexi/separator.c:472
 #, c-format, perl-format
 msgid "fewer than four hex digits in argument for @U: %s"
 msgstr "manje od četiri heksadekadske znamenke u argumentu za @U: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6954 tta/C/parsetexi/separator.c:499
+#: tta/perl/Texinfo/ParserNonXS.pm:7044 tta/C/parsetexi/separator.c:493
 #, c-format, perl-format
 msgid "argument for @U exceeds Unicode maximum 0x10FFFF: %s"
 msgstr "argument za @U je veći od unikodnog (Unicode) maksimuma 0x10FFFF: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:6965 tta/C/parsetexi/separator.c:514
+#: tta/perl/Texinfo/ParserNonXS.pm:7055 tta/C/parsetexi/separator.c:508
 #, c-format, perl-format
 msgid "command @%s does not accept arguments"
 msgstr "naredba @%s ne prihvaća argumente"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7000 tta/C/parsetexi/separator.c:566
+#: tta/perl/Texinfo/ParserNonXS.pm:7089 tta/C/parsetexi/separator.c:562
 #, c-format, perl-format
 msgid "misplaced }"
 msgstr "} je zametnut ili je na krivom mjestu"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7218 tta/perl/Texinfo/ParserNonXS.pm:7308
-#: tta/perl/Texinfo/ParserNonXS.pm:8109 tta/C/parsetexi/parser.c:1535
-#: tta/C/parsetexi/parser.c:1690 tta/C/parsetexi/parser.c:2790
+#: tta/perl/Texinfo/ParserNonXS.pm:7308 tta/perl/Texinfo/ParserNonXS.pm:7398
+#: tta/perl/Texinfo/ParserNonXS.pm:8206 tta/C/parsetexi/parser.c:1533
+#: tta/C/parsetexi/parser.c:1690 tta/C/parsetexi/parser.c:2822
 #, c-format, perl-format
 msgid "expected @end %s"
 msgstr "očekivan je @end %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7238 tta/perl/Texinfo/ParserNonXS.pm:7326
-#: tta/C/parsetexi/parser.c:1595 tta/C/parsetexi/parser.c:1728
+#: tta/perl/Texinfo/ParserNonXS.pm:7328 tta/perl/Texinfo/ParserNonXS.pm:7416
+#: tta/C/parsetexi/parser.c:1593 tta/C/parsetexi/parser.c:1728
 #, c-format, perl-format
 msgid "@end %s should only appear at the beginning of a line"
 msgstr "@end %s se smije pojaviti samo na početku retka"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7245 tta/C/parsetexi/parser.c:1611
+#: tta/perl/Texinfo/ParserNonXS.pm:7335 tta/C/parsetexi/parser.c:1609
 #, c-format, perl-format
 msgid "macro `%s' previously defined"
 msgstr "makro naredba „%s” je već ranije definirana"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7248 tta/C/parsetexi/parser.c:1614
+#: tta/perl/Texinfo/ParserNonXS.pm:7338 tta/C/parsetexi/parser.c:1612
 #, c-format, perl-format
 msgid "here is the previous definition of `%s'"
 msgstr "ovdje je ranija definicija „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7255 tta/C/parsetexi/parser.c:1621
+#: tta/perl/Texinfo/ParserNonXS.pm:7345 tta/C/parsetexi/parser.c:1619
 #, c-format, perl-format
 msgid "redefining Texinfo language command: @%s"
 msgstr "iznova se definira naredba jezika Texinfo: @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7459 tta/C/parsetexi/parser.c:1964
+#: tta/perl/Texinfo/ParserNonXS.pm:7548 tta/C/parsetexi/parser.c:1974
 #, c-format
 msgid "unexpected @"
 msgstr "neočekivani @"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7513 tta/C/parsetexi/parser.c:2045
+#: tta/perl/Texinfo/ParserNonXS.pm:7602 tta/C/parsetexi/parser.c:2055
 #, c-format, perl-format
 msgid ""
 "value call nested too deeply (set MAX_MACRO_CALL_NESTING to override; "
@@ -3415,377 +3409,428 @@ msgstr ""
 "makro poziv je preduboko ugniježđen (redefinirajte s MAX_MACRO_CALL_NESTING; "
 "trenutna vrijednost je %d)"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7584 tta/C/parsetexi/parser.c:2157
+#: tta/perl/Texinfo/ParserNonXS.pm:7666 tta/C/parsetexi/parser.c:2167
 #, c-format, perl-format
 msgid "unknown command `%s'"
 msgstr "nepoznata naredba „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7619 tta/C/parsetexi/parser.c:2190
+#: tta/perl/Texinfo/ParserNonXS.pm:7701 tta/C/parsetexi/parser.c:2200
 #, c-format, perl-format
 msgid "command `@%s' must not be followed by new line"
 msgstr "nakon naredbe „@%s” ne smije slijediti novi redak"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7728 tta/C/parsetexi/parser.c:2361
+#: tta/perl/Texinfo/ParserNonXS.pm:7807 tta/C/parsetexi/parser.c:2369
 #, c-format, perl-format
 msgid "undefined flag: %s"
 msgstr "nedefinirana zastavica: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7747 tta/C/parsetexi/parser.c:2401
+#: tta/perl/Texinfo/ParserNonXS.pm:7826 tta/C/parsetexi/parser.c:2409
 #, c-format, perl-format
 msgid "bad syntax for @%s"
 msgstr "loša sintaksa za @%s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7755 tta/C/parsetexi/parser.c:2411
+#: tta/perl/Texinfo/ParserNonXS.pm:7836 tta/C/parsetexi/parser.c:2431
+#: tta/C/parsetexi/parser.c:2442
 #, c-format, perl-format
 msgid "@%s is obsolete"
 msgstr "@%s je zastarjelo"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7779 tta/C/parsetexi/parser.c:2439
+#: tta/perl/Texinfo/ParserNonXS.pm:7839 tta/C/parsetexi/parser.c:2434
+#, c-format, perl-format
+msgid "further warnings for @%s suppressed"
+msgstr ""
+
+#: tta/perl/Texinfo/ParserNonXS.pm:7865 tta/C/parsetexi/parser.c:2471
 #, c-format, perl-format
 msgid "@%s should only appear at the beginning of a line"
 msgstr "@%s se smije pojaviti samo na početku retka"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:7930 tta/C/parsetexi/parser.c:2592
+#: tta/perl/Texinfo/ParserNonXS.pm:8029 tta/C/parsetexi/parser.c:2624
 #, c-format
 msgid "superfluous arguments for node"
 msgstr "suvišni argumenti za čvor"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8211 tta/C/parsetexi/handle_commands.c:262
+#: tta/perl/Texinfo/ParserNonXS.pm:8331 tta/C/parsetexi/handle_commands.c:306
 #, c-format
 msgid "@set requires a name"
 msgstr "@set zahtijeva ime"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8224 tta/C/parsetexi/handle_commands.c:296
+#: tta/perl/Texinfo/ParserNonXS.pm:8342 tta/C/parsetexi/handle_commands.c:333
 #, c-format
 msgid "@clear requires a name"
 msgstr "@clear zahtijeva ime"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8238 tta/C/parsetexi/handle_commands.c:326
+#: tta/perl/Texinfo/ParserNonXS.pm:8354 tta/C/parsetexi/handle_commands.c:356
 #, c-format
 msgid "@unmacro requires a name"
 msgstr "@unmacro zahtijeva ime"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8298 tta/C/parsetexi/end_line.c:208
+#: tta/perl/Texinfo/ParserNonXS.pm:8413 tta/C/parsetexi/end_line.c:207
 #, c-format, perl-format
 msgid "environment command %s as argument to @alias"
 msgstr "naredba okruženja %s kao argument za @alias"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8307 tta/C/parsetexi/end_line.c:217
+#: tta/perl/Texinfo/ParserNonXS.pm:8422 tta/C/parsetexi/end_line.c:216
 #, c-format, perl-format
 msgid "recursive alias definition of %s through %s ignored"
 msgstr "ignoriramo rekurzivnu definiciju aliasa od %s do %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8334 tta/C/parsetexi/end_line.c:288
+#: tta/perl/Texinfo/ParserNonXS.pm:8449 tta/C/parsetexi/end_line.c:287
 #, c-format, perl-format
 msgid "cannot redefine with @definfoenclose: %s"
 msgstr "nije moguće redefinirati s @definfoenclose: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8358 tta/C/parsetexi/end_line.c:311
+#: tta/perl/Texinfo/ParserNonXS.pm:8473 tta/C/parsetexi/end_line.c:310
 #, c-format, perl-format
 msgid "bad argument to @definfoenclose"
 msgstr "nevaljani argument za @definfoenclose"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8364 tta/C/parsetexi/end_line.c:322
+#: tta/perl/Texinfo/ParserNonXS.pm:8479 tta/C/parsetexi/end_line.c:321
 #, c-format
 msgid "empty @columnfractions"
 msgstr "prazni @columnfractions"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8372 tta/C/parsetexi/end_line.c:342
+#: tta/perl/Texinfo/ParserNonXS.pm:8487 tta/C/parsetexi/end_line.c:341
 #, c-format, perl-format
 msgid "column fraction not a number: %s"
 msgstr "dio stupca nije broj: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8381 tta/C/parsetexi/end_line.c:362
+#: tta/perl/Texinfo/ParserNonXS.pm:8496 tta/C/parsetexi/end_line.c:361
 #, c-format, perl-format
 msgid "@sp arg must be numeric, not `%s'"
 msgstr "@sp argument mora biti broj, a ne „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8393 tta/C/parsetexi/end_line.c:408
+#: tta/perl/Texinfo/ParserNonXS.pm:8508 tta/C/parsetexi/end_line.c:407
 #, c-format, perl-format
 msgid "reserved index name %s"
 msgstr "rezervirano ime indeksa %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8434 tta/C/parsetexi/end_line.c:449
+#: tta/perl/Texinfo/ParserNonXS.pm:8549 tta/C/parsetexi/end_line.c:448
 #, c-format, perl-format
 msgid "unknown source index in @%s: %s"
 msgstr "nepoznati izvor indeksa u @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8437 tta/C/parsetexi/end_line.c:452
+#: tta/perl/Texinfo/ParserNonXS.pm:8552 tta/C/parsetexi/end_line.c:451
 #, c-format, perl-format
 msgid "unknown destination index in @%s: %s"
 msgstr "nepoznato odredište indeksa u @%s: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8453 tta/C/parsetexi/end_line.c:472
+#: tta/perl/Texinfo/ParserNonXS.pm:8568 tta/C/parsetexi/end_line.c:471
 #, c-format, perl-format
 msgid "@%s leads to a merging of %s in itself, ignoring"
 msgstr "@%s uzrokuje spajanje od %s u samog sebe; zanemareno"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8470 tta/C/parsetexi/end_line.c:500
+#: tta/perl/Texinfo/ParserNonXS.pm:8585 tta/C/parsetexi/end_line.c:499
 #, c-format, perl-format
 msgid "unknown index `%s' in @printindex"
 msgstr "nepoznati indeks „%s” u @printindex"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8478 tta/C/parsetexi/end_line.c:507
+#: tta/perl/Texinfo/ParserNonXS.pm:8593 tta/C/parsetexi/end_line.c:506
 #, c-format, perl-format
 msgid "printing an index `%s' merged in another one, `%s'"
 msgstr "printanje indeksa „%s” spojenog s drugim, „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8486 tta/C/parsetexi/end_line.c:513
+#: tta/perl/Texinfo/ParserNonXS.pm:8601 tta/C/parsetexi/end_line.c:512
 #, c-format, perl-format
 msgid "printindex before document beginning: @printindex %s"
 msgstr "naredba za ispis prije početka dokumenta: @printindex %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8500 tta/C/parsetexi/end_line.c:546
+#: tta/perl/Texinfo/ParserNonXS.pm:8615 tta/C/parsetexi/end_line.c:545
 #, c-format, perl-format
 msgid "Only @fonttextsize 10 or 11 is supported, not `%s'"
 msgstr "Samo @fonttextsize 10 ili 11 su podržani, a ne i „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8508 tta/C/parsetexi/end_line.c:557
+#: tta/perl/Texinfo/ParserNonXS.pm:8623 tta/C/parsetexi/end_line.c:556
 #, c-format, perl-format
 msgid "@footnotestyle arg must be `separate' or `end', not `%s'"
 msgstr "@footnotestyle argument mora biti „separate” ili „end”, a ne i „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8516 tta/C/parsetexi/end_line.c:569
+#: tta/perl/Texinfo/ParserNonXS.pm:8631 tta/C/parsetexi/end_line.c:568
 #, c-format, perl-format
 msgid "@setchapternewpage arg must be `on', `off' or `odd', not `%s'"
 msgstr ""
 "@setchapternewpage argument mora biti „on”, „off” ili „odd”, a ne i „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8524 tta/C/parsetexi/end_line.c:580
+#: tta/perl/Texinfo/ParserNonXS.pm:8639 tta/C/parsetexi/end_line.c:579
 #, c-format, perl-format
 msgid "bad argument to @need: %s"
 msgstr "loši argument za @need: %s"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8534 tta/perl/Texinfo/ParserNonXS.pm:8539
-#: tta/C/parsetexi/end_line.c:590
+#: tta/perl/Texinfo/ParserNonXS.pm:8650 tta/perl/Texinfo/ParserNonXS.pm:8655
+#: tta/C/parsetexi/end_line.c:589
 #, c-format, perl-format
 msgid "@paragraphindent arg must be numeric/`none'/`asis', not `%s'"
 msgstr ""
 "@paragraphindent argument mora biti: broj, „none” ili „asis”, a ne „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8547 tta/C/parsetexi/end_line.c:601
+#: tta/perl/Texinfo/ParserNonXS.pm:8663 tta/C/parsetexi/end_line.c:600
 #, c-format, perl-format
 msgid "@firstparagraphindent arg must be `none' or `insert', not `%s'"
 msgstr ""
 "@firstparagraphindent argument mora biti: „none” ili „insert”, a ne „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8557 tta/C/parsetexi/end_line.c:611
+#: tta/perl/Texinfo/ParserNonXS.pm:8673 tta/C/parsetexi/end_line.c:610
 #, c-format, perl-format
 msgid "@exampleindent arg must be numeric/`asis', not `%s'"
 msgstr "@exampleindent argument mora biti: broj ili „asis”, a ne „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8569 tta/C/parsetexi/end_line.c:627
+#: tta/perl/Texinfo/ParserNonXS.pm:8685 tta/C/parsetexi/end_line.c:626
 #, c-format, perl-format
 msgid "expected @%s on or off, not `%s'"
 msgstr "očekivan je @%s on ili off, a ne „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8578 tta/C/parsetexi/end_line.c:647
+#: tta/perl/Texinfo/ParserNonXS.pm:8694 tta/C/parsetexi/end_line.c:646
 #, c-format, perl-format
 msgid "@kbdinputstyle arg must be `code'/`example'/`distinct', not `%s'"
 msgstr ""
 "@kbdinputstyle argument mora biti: „code”, „example” ili „distinct”, a ne "
 "„%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8586 tta/C/parsetexi/end_line.c:659
+#: tta/perl/Texinfo/ParserNonXS.pm:8702 tta/C/parsetexi/end_line.c:658
 #, c-format, perl-format
 msgid "@allowcodebreaks arg must be `true' or `false', not `%s'"
 msgstr "@allowcodebreaks argument mora biti: „true” ili „false”, a ne „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8594 tta/C/parsetexi/end_line.c:671
+#: tta/perl/Texinfo/ParserNonXS.pm:8710 tta/C/parsetexi/end_line.c:670
 #, c-format, perl-format
 msgid "@urefbreakstyle arg must be `after'/`before'/`none', not `%s'"
 msgstr ""
 "@urefbreakstyle argument mora biti: „after”, „before” ili „none”, a ne „%s”"
 
-#: tta/perl/Texinfo/ParserNonXS.pm:8612 tta/C/parsetexi/end_line.c:534
+#: tta/perl/Texinfo/ParserNonXS.pm:8728 tta/C/parsetexi/end_line.c:533
 #, c-format, perl-format
 msgid "@%s arg must be `top' or `bottom', not `%s'"
 msgstr "@%s argument mora biti „top” ili „bottom”, a ne „%s”"
 
-#: tta/perl/Texinfo/Report.pm:74 tta/C/main/errors.c:149
+#: tta/perl/Texinfo/Report.pm:74 tta/C/main/errors.c:148
 #, c-format, perl-format
 msgctxt "Texinfo source file warning in macro"
 msgid "warning: %s (possibly involving @%s)"
 msgstr "upozorenje: %s (vjerojatno uključuje @%s)"
 
-#: tta/perl/Texinfo/Report.pm:78 tta/C/main/errors.c:156
+#: tta/perl/Texinfo/Report.pm:78 tta/C/main/errors.c:155
 #, c-format, perl-format
 msgctxt "Texinfo source file error in macro"
 msgid "%s (possibly involving @%s)"
 msgstr "%s upozorenje: (vjerojatno uključuje @%s)"
 
-#: tta/perl/Texinfo/Report.pm:84 tta/C/main/errors.c:176
+#: tta/perl/Texinfo/Report.pm:84 tta/C/main/errors.c:175
 #, c-format, perl-format
 msgctxt "Texinfo source file warning"
 msgid "warning: %s"
 msgstr "upozorenje: %s"
 
-#: tta/perl/Texinfo/Report.pm:137 tta/C/main/errors.c:253
+#: tta/perl/Texinfo/Report.pm:137 tta/C/main/errors.c:252
 #, c-format, perl-format
 msgctxt "whole document warning"
 msgid "%s: warning: %s"
 msgstr "%s: upozorenje: %s"
 
-#: tta/perl/Texinfo/Report.pm:145 tta/C/main/errors.c:273
+#: tta/perl/Texinfo/Report.pm:145 tta/C/main/errors.c:272
 #, c-format, perl-format
 msgctxt "whole document warning"
 msgid "warning: %s"
 msgstr "upozorenje: %s"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:112
-#: tta/C/structuring_transfo/structuring.c:156
+#: tta/perl/Texinfo/StructuringNonXS.pm:116
+#: tta/C/structuring_transfo/structuring.c:162
 #, c-format, perl-format
 msgid "raising the section level of @%s which is too low"
 msgstr "podiže se razina odlomka @%s jer je premala"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:165
-#: tta/C/structuring_transfo/structuring.c:238
+#: tta/perl/Texinfo/StructuringNonXS.pm:169
+#: tta/C/structuring_transfo/structuring.c:244
 #, c-format, perl-format
 msgid "no chapter-level command before @%s"
 msgstr "nema naredbe chapter-level prije @%s"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:170
-#: tta/C/structuring_transfo/structuring.c:245
+#: tta/perl/Texinfo/StructuringNonXS.pm:174
+#: tta/C/structuring_transfo/structuring.c:251
 #, c-format, perl-format
 msgid "lowering the section level of @%s appearing after a lower element"
 msgstr "snižava se razina odlomka @%s koja se pojavljuje nakon nižeg elementa"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:290
-#: tta/C/structuring_transfo/structuring.c:416
+#: tta/perl/Texinfo/StructuringNonXS.pm:295
+#: tta/C/structuring_transfo/structuring.c:422
 #, c-format, perl-format
 msgid "no sectioning command associated with @%s"
 msgstr "nema naredbe za odlomke pridružene @%s"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:339
-#: tta/C/structuring_transfo/structuring.c:491
+#: tta/perl/Texinfo/StructuringNonXS.pm:317 tta/C/main/targets.c:77
+#: tta/C/main/targets.c:189
+#, c-format, perl-format
+msgid "@%s `%s' previously defined"
+msgstr "@%s „%s” je prethodno definiran"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:323 tta/C/main/targets.c:84
+#: tta/C/main/targets.c:195
+#, c-format, perl-format
+msgid "here is the previous definition as @%s"
+msgstr "ovdje je prethodna definicija kao @%s"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:437
+#: tta/C/structuring_transfo/structuring.c:508
 #, c-format, perl-format
 msgid "@%s `%s' already added target"
 msgstr ""
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:343
-#: tta/perl/Texinfo/TransformationsNonXS.pm:463
-#: tta/C/structuring_transfo/structuring.c:496
-#: tta/C/structuring_transfo/transformations.c:811
+#: tta/perl/Texinfo/StructuringNonXS.pm:441
+#: tta/perl/Texinfo/StructuringNonXS.pm:718
+#: tta/C/structuring_transfo/structuring.c:513
+#: tta/C/structuring_transfo/structuring.c:764
 #, fuzzy, c-format, perl-format
 #| msgid "bad name for @%s"
 msgid "added for @%s"
 msgstr "loše ime za @%s"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:384
-#: tta/C/structuring_transfo/structuring.c:527
+#: tta/perl/Texinfo/StructuringNonXS.pm:712
+#: tta/C/structuring_transfo/structuring.c:758
+#, fuzzy, c-format, perl-format
+#| msgid "@%s `%s' previously defined"
+msgid "@%s `%s' already added node"
+msgstr "@%s „%s” je prethodno definiran"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:824
+#: tta/C/structuring_transfo/structuring.c:1028
+#, fuzzy, c-format, perl-format
+#| msgid "@%s `%s' previously defined"
+msgid "@%s `%s' already found target"
+msgstr "@%s „%s” je prethodno definiran"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:828
+#: tta/C/structuring_transfo/structuring.c:1033
+#, fuzzy, c-format, perl-format
+#| msgid "found file %s"
+msgid "found @%s"
+msgstr "pronađena je datoteka %s"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:900
+#: tta/C/structuring_transfo/structuring.c:1182
+#, c-format, perl-format
+msgid "modifying node relations of `%s' to reference `%s'"
+msgstr ""
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:970
+#: tta/C/structuring_transfo/structuring.c:1259
 #, c-format, perl-format
 msgid "@%s not empty"
 msgstr "@%s nije prazan"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:409 tta/perl/Texinfo/Structuring.pm:163
-#: tta/C/structuring_transfo/structuring.c:550
-#: tta/C/structuring_transfo/structuring.c:2101
+#: tta/perl/Texinfo/StructuringNonXS.pm:991
+#: tta/C/structuring_transfo/structuring.c:1289
+#, c-format
+msgid "multiple node @nodedescription"
+msgstr "višestruki čvor @nodedescription"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:1002
+#: tta/C/structuring_transfo/structuring.c:1303
+#, c-format
+msgid "multiple node @nodedescriptionblock"
+msgstr "višestruki čvor @nodedescriptionblock"
+
+#: tta/perl/Texinfo/StructuringNonXS.pm:1029
+#: tta/perl/Texinfo/Structuring.pm:170
+#: tta/C/structuring_transfo/structuring.c:1328
+#: tta/C/structuring_transfo/structuring.c:2880
 #, c-format, perl-format
 msgid "@%s reference to nonexistent node `%s'"
 msgstr "%s upućuje na nepostojeći čvor „%s”"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:417
-#: tta/C/structuring_transfo/structuring.c:564
+#: tta/perl/Texinfo/StructuringNonXS.pm:1037
+#: tta/C/structuring_transfo/structuring.c:1341
 #, c-format, perl-format
 msgid "@%s entry node name `%s' different from %s name `%s'"
 msgstr "@%s ime stavke čvora „%s” je različito od %s imena „%s”"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:531
-#: tta/C/structuring_transfo/structuring.c:965
+#: tta/perl/Texinfo/StructuringNonXS.pm:1151
+#: tta/C/structuring_transfo/structuring.c:1744
 #, c-format, perl-format
 msgid "node `%s' unreferenced"
 msgstr "čvor „%s” nema referencije"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:542
-#: tta/C/structuring_transfo/structuring.c:982
+#: tta/perl/Texinfo/StructuringNonXS.pm:1162
+#: tta/C/structuring_transfo/structuring.c:1761
 #, c-format, perl-format
 msgid "node `%s' not in menu"
 msgstr "čvor „%s” nije u izborniku"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:756
-#: tta/C/structuring_transfo/structuring.c:1334
+#: tta/perl/Texinfo/StructuringNonXS.pm:1349
+#: tta/C/structuring_transfo/structuring.c:2086
 #, c-format, perl-format
 msgid "node `%s' in menu in `%s' but not under it in sectioning"
 msgstr "čvor „%s” je u izborniku „%s”, ali nije u odlomcima"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:763
-#: tta/C/structuring_transfo/structuring.c:1356
+#: tta/perl/Texinfo/StructuringNonXS.pm:1356
+#: tta/C/structuring_transfo/structuring.c:2108
 #, c-format, perl-format
 msgid "node `%s' in menu in `%s' but under `%s' in sectioning"
 msgstr "čvor %s je u izborniku „%s”, ali je ispod „%s” u odlomcima"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:848
-#: tta/C/structuring_transfo/structuring.c:1476
+#: tta/perl/Texinfo/StructuringNonXS.pm:1440
+#: tta/C/structuring_transfo/structuring.c:2228
 #, c-format, perl-format
 msgid "node `%s' in menu where `%s' expected"
 msgstr "čvor „%s” je u izborniku gdje se očekuje „%s”"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:855
-#: tta/C/structuring_transfo/structuring.c:1489
+#: tta/perl/Texinfo/StructuringNonXS.pm:1447
+#: tta/C/structuring_transfo/structuring.c:2241
 #, c-format, perl-format
 msgid "unexpected node `%s' in menu"
 msgstr "neočekivani čvor „%s” u izborniku"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:957
-#: tta/C/structuring_transfo/structuring.c:1631
+#: tta/perl/Texinfo/StructuringNonXS.pm:1552
+#: tta/C/structuring_transfo/structuring.c:2388
 #, c-format, perl-format
 msgid "node `%s' lacks menu item for `%s' but is above it in sectioning"
 msgstr ""
 "čvor „%s” ne sadrži stavku izbornika za „%s”, ali je iznad njega u "
 "sekcioniranju"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:1000
-#: tta/perl/Texinfo/StructuringNonXS.pm:1020
-#: tta/perl/Texinfo/StructuringNonXS.pm:1036
-#: tta/C/structuring_transfo/structuring.c:1703
-#: tta/C/structuring_transfo/structuring.c:1733
-#: tta/C/structuring_transfo/structuring.c:1758
+#: tta/perl/Texinfo/StructuringNonXS.pm:1601
+#: tta/perl/Texinfo/StructuringNonXS.pm:1621
+#: tta/perl/Texinfo/StructuringNonXS.pm:1637
+#: tta/C/structuring_transfo/structuring.c:2469
+#: tta/C/structuring_transfo/structuring.c:2499
+#: tta/C/structuring_transfo/structuring.c:2524
 #, c-format, perl-format
 msgid "node %s pointer for `%s' is `%s' but %s is `%s' in menu"
 msgstr "čvor %s pokazivač za „%s” je „%s” ali %s is „%s” u izborniku"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:1213
-#: tta/C/structuring_transfo/structuring.c:1998
+#: tta/perl/Texinfo/StructuringNonXS.pm:1815
+#: tta/C/structuring_transfo/structuring.c:2763
 #, c-format, perl-format
 msgid "%s pointer `%s' (for node `%s') different from %s name `%s'"
 msgstr "%s pokazivač „%s” (za čvor „%s”) razlikuje se od %s imena „%s”"
 
-#: tta/perl/Texinfo/StructuringNonXS.pm:1224
-#: tta/C/structuring_transfo/structuring.c:2019
+#: tta/perl/Texinfo/StructuringNonXS.pm:1826
+#: tta/C/structuring_transfo/structuring.c:2785
 #, c-format, perl-format
 msgid "%s reference to nonexistent `%s'"
 msgstr "%s upućuje na nepostojeći „%s”"
 
-#: tta/perl/Texinfo/Structuring.pm:175
-#: tta/C/structuring_transfo/structuring.c:2121
+#: tta/perl/Texinfo/Structuring.pm:181
+#: tta/C/structuring_transfo/structuring.c:2899
 #, c-format, perl-format
 msgid "@%s to `%s', different from %s name `%s'"
 msgstr "@%s na „%s”, različito od %s imena „%s”"
 
-#: tta/perl/Texinfo/Structuring.pm:680
-#: tta/C/structuring_transfo/structuring.c:2677
+#: tta/perl/Texinfo/Structuring.pm:707
+#: tta/C/structuring_transfo/structuring.c:3467
 #, c-format, perl-format
 msgid "node `%s' appears in its own menus"
 msgstr "čvor „%s” javlja se u vlastitom izborniku"
 
-#: tta/perl/Texinfo/TransformationsNonXS.pm:457
-#: tta/C/structuring_transfo/transformations.c:805
-#, fuzzy, c-format, perl-format
-#| msgid "@%s `%s' previously defined"
-msgid "@%s `%s' already added node"
-msgstr "@%s „%s” je prethodno definiran"
-
-#: tta/perl/Texinfo/Transformations.pm:162
-#: tta/C/structuring_transfo/transformations.c:1606
+#: tta/perl/Texinfo/Transformations.pm:160
+#: tta/C/structuring_transfo/transformations.c:1019
 #, c-format, perl-format
 msgid "could not protect hash character in @%s"
 msgstr "nije (bilo) moguće zaštititi znak za hash u @%s"
 
-#: tta/perl/Texinfo/Translations.pm:178 tta/C/main/translations.c:262
+#: tta/perl/Texinfo/Translations.pm:178 tta/C/main/translations.c:280
 msgid "Cannot switch to a locale compatible with document strings translations"
 msgstr "Nije moguće prebaciti na lokalizaciju kompatibilnu s dokumentom"
 
-#: tta/perl/Texinfo/Translations.pm:184 tta/C/main/translations.c:272
+#: tta/perl/Texinfo/Translations.pm:184 tta/C/main/translations.c:290
 #, fuzzy
 #| msgid ""
 #| "Cannot switch to a locale compatible with document strings translations"
@@ -3875,67 +3920,73 @@ msgstr "epub3.pm: greška pri dodavanju %s arhivi"
 msgid "epub3.pm: error writing archive %s"
 msgstr "epub3.pm: greška pri zapisivanju arhive %s"
 
-#: tta/perl/ext/highlight_syntax.pm:140 tta/perl/ext/highlight_syntax.pm:415
+#: tta/perl/ext/highlight_syntax.pm:140 tta/perl/ext/highlight_syntax.pm:420
 #, perl-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:176 tta/perl/ext/highlight_syntax.pm:194
+#: tta/perl/ext/highlight_syntax.pm:179 tta/perl/ext/highlight_syntax.pm:197
 #, perl-format
 msgid "%s: %s: cannot parse language line"
 msgstr "%s: %s: nije moguće raščlaniti jezični niz"
 
-#: tta/perl/ext/highlight_syntax.pm:205
+#: tta/perl/ext/highlight_syntax.pm:203
+#, fuzzy, perl-format
+#| msgid "tex4ht.pm: closing communication failed: %s: %s"
+msgid "%s: closing communication failed (%s): %s: %s"
+msgstr "tex4ht.pm: nije uspjelo završiti razmjenu podataka: %s: %s"
+
+#: tta/perl/ext/highlight_syntax.pm:211
 #, perl-format
 msgid "%s: no highlighted language found"
 msgstr "%s:nije pronađen istaknuti jezik"
 
-#: tta/perl/ext/highlight_syntax.pm:425
+#: tta/perl/ext/highlight_syntax.pm:430
 #, perl-format
 msgid "%s: error closing input: %s"
 msgstr "%s: greška pri zatvaranju ulaza: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:436
+#: tta/perl/ext/highlight_syntax.pm:441
 #, perl-format
 msgid "%s: error closing output: %s"
 msgstr "%s: greška pri zatvaranju izlaza: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:441
+#: tta/perl/ext/highlight_syntax.pm:446
 #, perl-format
 msgid "%s: error closing errors: %s"
 msgstr "%s: pogreška pri zatvaranju grešaka: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:449
+#: tta/perl/ext/highlight_syntax.pm:454
 #, perl-format
 msgid "%s: errors: %s"
 msgstr "%s: greške: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:453
+#: tta/perl/ext/highlight_syntax.pm:458
 #, perl-format
 msgid "  %s"
 msgstr "  %s"
 
-#: tta/perl/ext/highlight_syntax.pm:501
+#: tta/perl/ext/highlight_syntax.pm:506
 #, perl-format
 msgid "highlight_syntax.pm: could not make directory %s: %s"
 msgstr "highlight_syntax.pm: nije moguće stvoriti direkorij %s: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:526 tta/perl/ext/highlight_syntax.pm:598
+#: tta/perl/ext/highlight_syntax.pm:531 tta/perl/ext/highlight_syntax.pm:603
 #, perl-format
 msgid "highlight_syntax.pm: could not open %s: %s"
 msgstr "highlight_syntax.pm: nije moguće otvoriti %s: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:558 tta/perl/ext/highlight_syntax.pm:654
+#: tta/perl/ext/highlight_syntax.pm:563 tta/perl/ext/highlight_syntax.pm:659
 #, perl-format
 msgid "highlight_syntax.pm: error on closing %s: %s"
 msgstr "highlight_syntax.pm: grešaka na zatvaranju %s: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:587
+#: tta/perl/ext/highlight_syntax.pm:592
 #, perl-format
 msgid "highlight_syntax.pm: command did not succeed: %s"
 msgstr "highlight_syntax.pm: naredba nije uspjela: %s"
 
-#: tta/perl/ext/highlight_syntax.pm:633
+#: tta/perl/ext/highlight_syntax.pm:638
 #, perl-format
 msgid ""
 "highlight_syntax.pm: %s: %d separators; expected %d, the number of fragments "
@@ -3943,171 +3994,171 @@ msgid ""
 msgstr ""
 "highlight_syntax.pm: %s: %d separatori; očekivan %d, broj fragmenata +1"
 
-#: tta/perl/ext/highlight_syntax.pm:640
+#: tta/perl/ext/highlight_syntax.pm:645
 #, perl-format
 msgid "highlight_syntax.pm: %s: end of @%s item %d not found"
 msgstr "highlight_syntax.pm: %s: kraj od @%s stavka %d nije nađena"
 
-#: tta/perl/ext/highlight_syntax.pm:649
+#: tta/perl/ext/highlight_syntax.pm:654
 #, perl-format
 msgid "highlight_syntax.pm: %s: retrieved %d items in HTML; expected %d"
 msgstr ""
 "highlight_syntax.pm: %s: primljeno je %d zapisa u HTML-u; očekivano je %d"
 
-#: tta/perl/ext/highlight_syntax.pm:711
+#: tta/perl/ext/highlight_syntax.pm:719
 #, perl-format
 msgid "highlight_syntax.pm: output has HTML item for @%s but no language %s"
 msgstr ""
 "highlight_syntax.pm: izlaz ima element HTML-a za @%s, ali nema za jezik %s"
 
-#: tta/perl/ext/highlight_syntax.pm:807
+#: tta/perl/ext/highlight_syntax.pm:835
 #, perl-format
 msgid "highlight_syntax.pm: output has no HTML item for @%s %s %s"
 msgstr "highlight_syntax.pm: izlaz nema element HTML-a za @%s %s %s"
 
-#: tta/perl/ext/latex2html.pm:119
+#: tta/perl/ext/latex2html.pm:115
 #, perl-format
 msgid "l2h: could not open latex file %s for writing: %s"
 msgstr "l2h: nije (bilo) moguće otvoriti latex datoteku %s za pisanje: %s"
 
-#: tta/perl/ext/latex2html.pm:151
+#: tta/perl/ext/latex2html.pm:147
 #, perl-format
 msgid "l2h: error on closing latex file %s: %s"
 msgstr "12h: greška pri zatvaranju latex datoteke %s: %s"
 
-#: tta/perl/ext/latex2html.pm:381
+#: tta/perl/ext/latex2html.pm:376
 #, perl-format
 msgid "latex2html.pm: processing produced %d items in HTML; expected %d"
 msgstr ""
 "latex2html.pm: obrada je napravila %d elemenata u HTML-u; očekivano je %d"
 
-#: tta/perl/ext/latex2html.pm:419
+#: tta/perl/ext/latex2html.pm:411
 #, perl-format
 msgid "l2h: L2H_TMP directory contains a dot"
 msgstr "l2h: L2H_TMP direktorij sadrži točku"
 
-#: tta/perl/ext/latex2html.pm:425
+#: tta/perl/ext/latex2html.pm:417
 #, perl-format
 msgid "l2h: current directory contains a dot"
 msgstr "l2h: aktualni direktorij sadrži točku"
 
-#: tta/perl/ext/latex2html.pm:432
+#: tta/perl/ext/latex2html.pm:424
 #, perl-format
 msgid "l2h: command not set"
 msgstr "l2h: naredba nije postavljena"
 
-#: tta/perl/ext/latex2html.pm:490
+#: tta/perl/ext/latex2html.pm:481
 #, perl-format
 msgid "l2h: command did not succeed: %s"
 msgstr "l2h: naredba nije uspjela: %s"
 
-#: tta/perl/ext/latex2html.pm:525
+#: tta/perl/ext/latex2html.pm:514
 #, perl-format
 msgid "l2h: could not open %s: %s"
 msgstr "l2h: nije (bilo) moguće otvoriti %s: %s"
 
-#: tta/perl/ext/latex2html.pm:557
+#: tta/perl/ext/latex2html.pm:546
 #, perl-format
 msgid "latex2html.pm: end of @%s text %d not found"
 msgstr "latex2html.pm: kraj @%s teksta %d nije pronađen"
 
-#: tta/perl/ext/latex2html.pm:565
+#: tta/perl/ext/latex2html.pm:554
 #, perl-format
 msgid "l2h: error on closing html file %s: %s"
 msgstr "12h: greška pri zatvaranju html datoteke %s: %s"
 
-#: tta/perl/ext/latex2html.pm:640
+#: tta/perl/ext/latex2html.pm:624
 #, perl-format
 msgid "l2h: could not extract the fragment %d for @%s, text %d, from HTML"
 msgstr ""
 "l2h: nije (bilo) moguće izdvojiti fragment %d za @%s, tekst %d, iz HTML-a"
 
-#: tta/perl/ext/latex2html.pm:707
+#: tta/perl/ext/latex2html.pm:690
 #, perl-format
 msgid "l2h: could not unlink file %s: %s"
 msgstr "l2h: nije (bilo) moguće ukloniti poveznicu na %s: %s"
 
-#: tta/perl/ext/latex2html.pm:745
+#: tta/perl/ext/latex2html.pm:728
 #, perl-format
 msgid "l2h: could not compile %s: %s"
 msgstr "l2h: nije (bilo) moguće kompilirati %s: %s"
 
-#: tta/perl/ext/latex2html.pm:750
+#: tta/perl/ext/latex2html.pm:733
 #, perl-format
 msgid "l2h: could not load %s: %s"
 msgstr "l2h: nije (bilo) moguće učitati %s: %s"
 
-#: tta/perl/ext/latex2html.pm:754
+#: tta/perl/ext/latex2html.pm:737
 #, perl-format
 msgid "l2h: error loading %s"
 msgstr "l2h: greška učitavanja %s"
 
-#: tta/perl/ext/latex2html.pm:774
+#: tta/perl/ext/latex2html.pm:758
 #, perl-format
 msgid "l2h: could not open %s for writing: %s"
 msgstr "l2h: nije (bilo) moguće otvoriti %s za pisanje: %s"
 
-#: tta/perl/ext/latex2html.pm:805
+#: tta/perl/ext/latex2html.pm:789
 #, perl-format
 msgid "l2h: error on closing cache file %s: %s"
 msgstr "12h: greška pri zatvaranju predmemorijske datoteke %s: %s"
 
-#: tta/perl/ext/tex4ht.pm:95
+#: tta/perl/ext/tex4ht.pm:102
 #, perl-format
 msgid "tex4ht.pm: unknown conversion type for math: %s"
 msgstr "tex4ht.pm: nepoznata vrsta konverzije za matematiku: %s"
 
-#: tta/perl/ext/tex4ht.pm:104
+#: tta/perl/ext/tex4ht.pm:111
 #, perl-format
 msgid "tex4ht.pm: unknown conversion type for @tex: %s"
 msgstr "tex4ht.pm: nepoznata vrsta konverzije za @tex: %s"
 
-#: tta/perl/ext/tex4ht.pm:113
+#: tta/perl/ext/tex4ht.pm:120
 #, perl-format
 msgid "tex4ht.pm: unknown conversion type for @latex: %s"
 msgstr "tex4ht.pm: nepoznata vrsta konverzije za @latex: %s"
 
-#: tta/perl/ext/tex4ht.pm:225 tta/perl/ext/tex4ht.pm:407
+#: tta/perl/ext/tex4ht.pm:228 tta/perl/ext/tex4ht.pm:415
 #, perl-format
 msgid "tex4ht.pm: could not open %s: %s"
 msgstr "tex4ht.pm: nije (bilo) moguće otvoriti %s: %s"
 
-#: tta/perl/ext/tex4ht.pm:306
+#: tta/perl/ext/tex4ht.pm:310
 #, perl-format
 msgid "tex4ht.pm: error on closing %s: %s"
 msgstr "tex4ht.pm: greška pri zatvaranju %s: %s"
 
-#: tta/perl/ext/tex4ht.pm:333
+#: tta/perl/ext/tex4ht.pm:336
 #, perl-format
 msgid "tex4ht.pm: chdir %s failed: %s"
 msgstr "tex4ht.pm: promjena direktorija na %s nije uspjela: %s"
 
-#: tta/perl/ext/tex4ht.pm:347
+#: tta/perl/ext/tex4ht.pm:350
 #, perl-format
 msgid "tex4ht.pm: unable to return to initial directory: %s"
 msgstr "tex4ht.pm: nije moguće vratiti se u početni direktorij: %s"
 
-#: tta/perl/ext/tex4ht.pm:361
+#: tta/perl/ext/tex4ht.pm:363
 #, perl-format
 msgid "tex4ht.pm: output file missing: %s"
 msgstr "tex4ht.pm: nema izlazne datoteke: %s"
 
-#: tta/perl/ext/tex4ht.pm:389
+#: tta/perl/ext/tex4ht.pm:397
 #, perl-format
 msgid "tex4ht.pm: command failed: %s"
 msgstr "tex4ht.pm: naredba nije uspjela: %s"
 
-#: tta/perl/ext/tex4ht.pm:394
+#: tta/perl/ext/tex4ht.pm:402
 #, perl-format
 msgid "tex4ht.pm: closing communication failed: %s: %s"
 msgstr "tex4ht.pm: nije uspjelo završiti razmjenu podataka: %s: %s"
 
-#: tta/perl/ext/tex4ht.pm:443
+#: tta/perl/ext/tex4ht.pm:451
 #, perl-format
 msgid "tex4ht.pm: end of %s item %d for @%s not found"
 msgstr "tex4ht.pm: kraj od %s stavke %d za @%s nije pronađen"
 
-#: tta/perl/ext/tex4ht.pm:452
+#: tta/perl/ext/tex4ht.pm:460
 #, perl-format
 msgid ""
 "tex4ht.pm: processing produced %d items in HTML; expected %d for format %s"
@@ -4115,49 +4166,49 @@ msgstr ""
 "tex4ht.pm: obrada je napravila %d elemenata u HTML-u; očekivano je %d za "
 "format %s"
 
-#: tta/perl/ext/tex4ht.pm:487
+#: tta/perl/ext/tex4ht.pm:490
 #, perl-format
 msgid "tex4ht.pm: output has no HTML item for @%s %s"
 msgstr "tex4ht.pm: izlaz nema element HTML za @%s %s"
 
-#: tta/perl/ext/tex4ht.pm:504
+#: tta/perl/ext/tex4ht.pm:507
 #, perl-format
 msgid "tex4ht.pm: output counter UNDEF; expected %d for @%s"
 msgstr ""
 "tex4ht.pm: izlazno brojilo ima vrijednost UNDEF; očekivano je %d za @%s"
 
-#: tta/perl/ext/tex4ht.pm:508
+#: tta/perl/ext/tex4ht.pm:511
 #, perl-format
 msgid "tex4ht.pm: no expected items in the document for @%s"
 msgstr "tex4ht.pm: nema očekivanih zapisa u dokumentu za @%s"
 
-#: tta/perl/ext/tex4ht.pm:515
+#: tta/perl/ext/tex4ht.pm:518
 #, perl-format
 msgid "tex4ht.pm: processing retrieved %d items in HTML; collected %d for @%s"
 msgstr ""
 "tex4ht.pm: obradom je primljeno %d zapisa u HTML-u; prikupljeno je %d za @%s"
 
-#: tta/perl/texi2any.pl:656
+#: tta/perl/texi2any.pl:658
 #, perl-format
 msgid "could not read init file %s"
 msgstr "nije (bilo) moguće čitati inicijalizacijsku datoteku %s"
 
-#: tta/perl/texi2any.pl:679
+#: tta/perl/texi2any.pl:681
 #, perl-format
 msgid "could not read extension file %s"
 msgstr "nije (bilo) moguće pročitati proširenu datoteku %s"
 
-#: tta/perl/texi2any.pl:957
+#: tta/perl/texi2any.pl:965
 #, perl-format
 msgid "ignoring unrecognized TEXINFO_OUTPUT_FORMAT value `%s'"
 msgstr "ignoriramo neprepoznatu vrijednost „%s” za TEXINFO_OUTPUT_FORMAT"
 
-#: tta/perl/texi2any.pl:1029 tta/C/texi2any.c:2118
+#: tta/perl/texi2any.pl:1037 tta/C/texi2any.c:2157
 #, c-format, perl-format
 msgid "Usage: %s [OPTION]... TEXINFO-FILE..."
 msgstr "Uporaba: %s [OPCIJA]... TEXINFO-DATOTEKA..."
 
-#: tta/perl/texi2any.pl:1032 tta/C/texi2any.c:2122
+#: tta/perl/texi2any.pl:1040 tta/C/texi2any.c:2161
 msgid ""
 "Translate Texinfo source documentation to various other formats, by default\n"
 "Info files suitable for reading online with Emacs or standalone GNU Info.\n"
@@ -4172,11 +4223,11 @@ msgstr ""
 "Taj program se normalno instalira kao „makeinfo” i „texi2any”;\n"
 "ponašanje im je identično i ne ovisi o instaliranom imenu."
 
-#: tta/perl/texi2any.pl:1038 tta/C/texi2any.c:2128
+#: tta/perl/texi2any.pl:1046 tta/C/texi2any.c:2167
 msgid "General options:"
 msgstr "Općenite opcije:"
 
-#: tta/perl/texi2any.pl:1039 tta/C/texi2any.c:2131
+#: tta/perl/texi2any.pl:1047 tta/C/texi2any.c:2170
 msgid ""
 "      --document-language=STR locale to use in translating Texinfo keywords\n"
 "                                for the output document (default C)"
@@ -4186,40 +4237,40 @@ msgstr ""
 "                                ključnih riječi za izlazni dokument (zadano "
 "C)"
 
-#: tta/perl/texi2any.pl:1041 tta/C/texi2any.c:2135
+#: tta/perl/texi2any.pl:1049 tta/C/texi2any.c:2174
 #, c-format, perl-format
 msgid "      --error-limit=NUM       quit after NUM errors (default %d)"
 msgstr "      --error-limit=BROJ      odustane nakon BROJ greški (zadano %d)"
 
-#: tta/perl/texi2any.pl:1043 tta/C/texi2any.c:2139
+#: tta/perl/texi2any.pl:1051 tta/C/texi2any.c:2178
 msgid "      --force                 preserve output even if errors"
 msgstr "      --force                 zadrži (spremi) izlaz iako ima grešaka"
 
-#: tta/perl/texi2any.pl:1044 tta/C/texi2any.c:2142
+#: tta/perl/texi2any.pl:1052 tta/C/texi2any.c:2181
 msgid "      --help                  display this help and exit"
 msgstr "    --help                  pokaže ovu pomoć i iziđe"
 
-#: tta/perl/texi2any.pl:1045 tta/C/texi2any.c:2145
+#: tta/perl/texi2any.pl:1053 tta/C/texi2any.c:2184
 msgid "      --no-validate           suppress node cross-reference validation"
 msgstr ""
 "      --no-validate           potisne provjeru unakrsne referencije čvorova"
 
-#: tta/perl/texi2any.pl:1046 tta/C/texi2any.c:2148
+#: tta/perl/texi2any.pl:1054 tta/C/texi2any.c:2187
 msgid "      --no-warn               suppress warnings (but not errors)"
 msgstr "      --no-warn               potisne upozorenja (ali ne i greške)"
 
-#: tta/perl/texi2any.pl:1047 tta/C/texi2any.c:2151
+#: tta/perl/texi2any.pl:1055 tta/C/texi2any.c:2190
 msgid ""
 "      --conf-dir=DIR          search also for initialization files in DIR"
 msgstr ""
 "      --conf-dir=DIR          pretraži i DIR za inicijalizacijske datoteke"
 
-#: tta/perl/texi2any.pl:1048 tta/C/texi2any.c:2154
+#: tta/perl/texi2any.pl:1056 tta/C/texi2any.c:2193
 msgid "      --init-file=FILE        load FILE to modify the default behavior"
 msgstr ""
 "      --init-file=DATOTEKA    učita DATOTEKU da modificira zadano ponašanje"
 
-#: tta/perl/texi2any.pl:1049 tta/C/texi2any.c:2157
+#: tta/perl/texi2any.pl:1057 tta/C/texi2any.c:2196
 msgid ""
 "  -c, --set-customization-variable VAR=VAL  set customization variable VAR\n"
 "                                to value VAL"
@@ -4228,44 +4279,44 @@ msgstr ""
 "VAR\n"
 "                                na vrijednost VAL"
 
-#: tta/perl/texi2any.pl:1051 tta/C/texi2any.c:2161
+#: tta/perl/texi2any.pl:1059 tta/C/texi2any.c:2200
 msgid "      --trace-includes        print names of included files"
 msgstr "      --trace-includes        ispiše imena uključenih datoteka"
 
-#: tta/perl/texi2any.pl:1052 tta/C/texi2any.c:2164
+#: tta/perl/texi2any.pl:1060 tta/C/texi2any.c:2203
 msgid "  -v, --verbose               explain what is being done"
 msgstr "  -v, --verbose               objašnjava što se radi"
 
-#: tta/perl/texi2any.pl:1053 tta/C/texi2any.c:2167
+#: tta/perl/texi2any.pl:1061 tta/C/texi2any.c:2206
 msgid "      --version               display version information and exit"
 msgstr "      --version               pokaže podatke o inačici i iziđe"
 
-#: tta/perl/texi2any.pl:1055 tta/C/texi2any.c:2170
+#: tta/perl/texi2any.pl:1063 tta/C/texi2any.c:2209
 msgid "Output format selection (default is to produce Info):"
 msgstr "Odabir formata izlaza (zadano. proizvede Info):"
 
-#: tta/perl/texi2any.pl:1056 tta/C/texi2any.c:2173
+#: tta/perl/texi2any.pl:1064 tta/C/texi2any.c:2212
 msgid "      --docbook               output Docbook XML"
 msgstr "      --docbook               izlaz u formatu Docbook XML"
 
-#: tta/perl/texi2any.pl:1057 tta/C/texi2any.c:2176
+#: tta/perl/texi2any.pl:1065 tta/C/texi2any.c:2215
 msgid "      --html                  output HTML"
 msgstr "      --html                  izlaz u formatu HTML"
 
-#: tta/perl/texi2any.pl:1058 tta/C/texi2any.c:2179
+#: tta/perl/texi2any.pl:1066 tta/C/texi2any.c:2218
 msgid "      --epub3                 output EPUB 3"
 msgstr "      --epub3                 izlaz u formatu EPUB 3"
 
-#: tta/perl/texi2any.pl:1059 tta/C/texi2any.c:2182
+#: tta/perl/texi2any.pl:1067 tta/C/texi2any.c:2221
 msgid "      --latex                 output LaTeX"
 msgstr "      --latex                 izlaz u formatu LaTeX"
 
-#: tta/perl/texi2any.pl:1060 tta/C/texi2any.c:2185
+#: tta/perl/texi2any.pl:1068 tta/C/texi2any.c:2224
 msgid "      --plaintext             output plain text rather than Info"
 msgstr ""
 "      --plaintext             izlaz u tekstnom formatu umjesto u Info formatu"
 
-#: tta/perl/texi2any.pl:1061 tta/C/texi2any.c:2188
+#: tta/perl/texi2any.pl:1069 tta/C/texi2any.c:2227
 msgid ""
 "      --dvi, --dvipdf, --ps, --pdf  call texi2dvi to generate given output,\n"
 "                                after checking validity of TEXINFO-FILE"
@@ -4275,11 +4326,11 @@ msgstr ""
 "                                nakon provjere valjanosti datoteke TEXINFO-"
 "FILE"
 
-#: tta/perl/texi2any.pl:1065 tta/C/texi2any.c:2192
+#: tta/perl/texi2any.pl:1073 tta/C/texi2any.c:2231
 msgid "General output options:"
 msgstr "Opće opcije izlaza:"
 
-#: tta/perl/texi2any.pl:1067 tta/C/texi2any.c:2195
+#: tta/perl/texi2any.pl:1075 tta/C/texi2any.c:2234
 msgid ""
 "  -E, --macro-expand=FILE     output macro-expanded source to FILE,\n"
 "                                ignoring any @setfilename"
@@ -4288,7 +4339,7 @@ msgstr ""
 "FILE,\n"
 "                                zanemarujući sve @setfilename"
 
-#: tta/perl/texi2any.pl:1070 tta/C/texi2any.c:2199
+#: tta/perl/texi2any.pl:1078 tta/C/texi2any.c:2238
 msgid ""
 "      --no-headers            suppress node separators, Node: lines, and "
 "menus\n"
@@ -4306,7 +4357,7 @@ msgstr ""
 "                                Također, zadano, ako pravi Info, piše ga na\n"
 "                                standardni izlaz."
 
-#: tta/perl/texi2any.pl:1076 tta/C/texi2any.c:2206
+#: tta/perl/texi2any.pl:1084 tta/C/texi2any.c:2245
 msgid ""
 "      --no-split              suppress any splitting of the output;\n"
 "                                generate only one output file"
@@ -4314,7 +4365,7 @@ msgstr ""
 "      --no-split              priguši dijeljenje izlaza;\n"
 "                                generira samo jednu izlaznu datoteku"
 
-#: tta/perl/texi2any.pl:1079 tta/C/texi2any.c:2210
+#: tta/perl/texi2any.pl:1087 tta/C/texi2any.c:2249
 msgid ""
 "      --[no-]number-sections  output chapter and sectioning numbers;\n"
 "                                default is on"
@@ -4322,14 +4373,14 @@ msgstr ""
 "      --[no-]number-sections  ispisuje brojeve poglavlja i odlomaka;\n"
 "                                to je zadani način"
 
-#: tta/perl/texi2any.pl:1082 tta/C/texi2any.c:2214
+#: tta/perl/texi2any.pl:1090 tta/C/texi2any.c:2253
 msgid ""
 "      --[no-]number-footnotes  number footnotes sequentially; default is on"
 msgstr ""
 "      --[no-]number-footnotes  numerira fusnote sekvencijalno; zadano je "
 "omogućeno"
 
-#: tta/perl/texi2any.pl:1084 tta/C/texi2any.c:2217
+#: tta/perl/texi2any.pl:1092 tta/C/texi2any.c:2256
 #, fuzzy
 #| msgid ""
 #| "  -o, --output=DEST           output to DEST.\n"
@@ -4342,11 +4393,11 @@ msgstr ""
 #| "                                put the output file there.\n"
 #| "                                Otherwise, DEST names the output file."
 msgid ""
-"  -o, --output=DEST           output to DEST.\n"
-"                                With page split output, create DEST as a "
-"directory\n"
-"                                and put the output files there.\n"
-"                                Otherwise, DEST names the output file."
+"  -o, --output=DEST           use DEST as name of output file.\n"
+"                                With split HTML or split plaintext output,\n"
+"                                create DEST as a directory and put the "
+"output\n"
+"                                files there."
 msgstr ""
 "  -o, --output=DEST           izlaz u DEST.\n"
 "                                S dijeljenim izlazom, stvori DEST kao "
@@ -4357,7 +4408,7 @@ msgstr ""
 "                                ili završi s /, smjesti tu datoteke.\n"
 "                                Inače, DEST imenuje izlaznu datoteku."
 
-#: tta/perl/texi2any.pl:1089 tta/C/texi2any.c:2223
+#: tta/perl/texi2any.pl:1097 tta/C/texi2any.c:2262
 msgid ""
 "      --disable-encoding      do not output accented and special characters\n"
 "                                in Info and plain text output based on "
@@ -4370,23 +4421,23 @@ msgstr ""
 "na\n"
 "                                temelju kodiranja dokuementa"
 
-#: tta/perl/texi2any.pl:1093 tta/C/texi2any.c:2228
+#: tta/perl/texi2any.pl:1101 tta/C/texi2any.c:2267
 msgid "      --enable-encoding       override --disable-encoding (default)"
 msgstr "      --enable-encoding       poništi --disable-encoding (zadano)"
 
-#: tta/perl/texi2any.pl:1095 tta/C/texi2any.c:2231
+#: tta/perl/texi2any.pl:1103 tta/C/texi2any.c:2270
 #, perl-format
 msgid "Options for Info and plain text:"
 msgstr "Opcije za Info i obični tekst:"
 
-#: tta/perl/texi2any.pl:1097 tta/C/texi2any.c:2234
+#: tta/perl/texi2any.pl:1105 tta/C/texi2any.c:2273
 #, c-format, perl-format
 msgid ""
 "      --fill-column=NUM       break Info lines at NUM columns (default %d)"
 msgstr ""
 "      --fill-column=NUM       lomi retke u Info na NUM stupcima (zadano %d)"
 
-#: tta/perl/texi2any.pl:1099 tta/C/texi2any.c:2238
+#: tta/perl/texi2any.pl:1107 tta/C/texi2any.c:2277
 #, perl-format
 msgid ""
 "      --footnote-style=STYLE  output footnotes in Info according to STYLE:\n"
@@ -4400,7 +4451,7 @@ msgstr ""
 "                                 „end” stavi na kraj čvora, u\n"
 "                                 kojem su definirane (to je zadano)"
 
-#: tta/perl/texi2any.pl:1104 tta/C/texi2any.c:2247
+#: tta/perl/texi2any.pl:1112 tta/C/texi2any.c:2286
 #, c-format, perl-format
 msgid ""
 "      --paragraph-indent=VAL  indent Info paragraphs by VAL spaces (default "
@@ -4413,18 +4464,18 @@ msgstr ""
 "                                 Ako je VAL „none”, ne uvlači; ako je VAL\n"
 "                                 „asis”, čuva postojeće uvlačenje."
 
-#: tta/perl/texi2any.pl:1108 tta/C/texi2any.c:2253
+#: tta/perl/texi2any.pl:1116 tta/C/texi2any.c:2292
 #, c-format, perl-format
 msgid "      --split-size=NUM        split Info files at size NUM (default %d)"
 msgstr ""
 "      --split-size=NUM        dijeli Info datoteke na NUM veličine (zadano "
 "%d)"
 
-#: tta/perl/texi2any.pl:1114 tta/C/texi2any.c:2257
+#: tta/perl/texi2any.pl:1122 tta/C/texi2any.c:2296
 msgid "Options for HTML:"
 msgstr "Opcije za HTML:"
 
-#: tta/perl/texi2any.pl:1115 tta/C/texi2any.c:2260
+#: tta/perl/texi2any.pl:1123 tta/C/texi2any.c:2299
 msgid ""
 "      --css-include=FILE      include FILE in HTML <style> output;\n"
 "                                read stdin if FILE is -"
@@ -4432,16 +4483,16 @@ msgstr ""
 "      --css-include=DATOTEKA  uključi DATOTEKU u HTML <stil> izlaz;\n"
 "                                ako je DATOTEKA -, čita iz standardnog ulaza"
 
-#: tta/perl/texi2any.pl:1117 tta/C/texi2any.c:2264
+#: tta/perl/texi2any.pl:1125 tta/C/texi2any.c:2303
 msgid "      --css-ref=URL           generate CSS reference to URL"
 msgstr "      --css-ref=URL           generira CSS referenciju za URL"
 
-#: tta/perl/texi2any.pl:1118 tta/C/texi2any.c:2267
+#: tta/perl/texi2any.pl:1126 tta/C/texi2any.c:2306
 msgid "      --internal-links=FILE   produce list of internal links in FILE"
 msgstr ""
 "      --internal-links=DATOTEKA  generira popis internih poveznica u DATOTECI"
 
-#: tta/perl/texi2any.pl:1119 tta/C/texi2any.c:2270
+#: tta/perl/texi2any.pl:1127 tta/C/texi2any.c:2309
 msgid ""
 "      --split=SPLIT           split at SPLIT, where SPLIT may be `chapter',\n"
 "                                `section' or `node'"
@@ -4449,14 +4500,14 @@ msgstr ""
 "      --split=SPLIT           razdvoji pri SPLIT, gdje SPLIT može biti\n"
 "                                „poglavlje”, „odlomak”, ili „čvor”"
 
-#: tta/perl/texi2any.pl:1121 tta/C/texi2any.c:2274
+#: tta/perl/texi2any.pl:1129 tta/C/texi2any.c:2313
 msgid ""
 "      --transliterate-file-names  use file names in ASCII transliteration"
 msgstr ""
 "      --transliterate-file-names  koristi imena datoteka u ASCII "
 "transliteraciji"
 
-#: tta/perl/texi2any.pl:1122 tta/C/texi2any.c:2277
+#: tta/perl/texi2any.pl:1130 tta/C/texi2any.c:2316
 msgid ""
 "      --node-files            produce redirection files for nodes and\n"
 "                                anchors; default is set only if split"
@@ -4465,77 +4516,77 @@ msgstr ""
 "sidra;\n"
 "                                zadano, postavlja se samo ako je razdvojeno"
 
-#: tta/perl/texi2any.pl:1125 tta/C/texi2any.c:2281
+#: tta/perl/texi2any.pl:1133 tta/C/texi2any.c:2320
 msgid "Options for DVI/PS/PDF:"
 msgstr "Opcije za DVI/PS/PDF:"
 
-#: tta/perl/texi2any.pl:1126 tta/C/texi2any.c:2284
+#: tta/perl/texi2any.pl:1134 tta/C/texi2any.c:2323
 msgid "      --Xopt=OPT              pass OPT to texi2dvi; can be repeated"
 msgstr ""
 "      --Xopt=OPT              proslijedi OPT u texi2dvi; može se ponoviti"
 
-#: tta/perl/texi2any.pl:1128 tta/C/texi2any.c:2287
+#: tta/perl/texi2any.pl:1136 tta/C/texi2any.c:2326
 msgid "Input file options:"
 msgstr "Opcije ulazne datoteke:"
 
-#: tta/perl/texi2any.pl:1129 tta/C/texi2any.c:2290
+#: tta/perl/texi2any.pl:1137 tta/C/texi2any.c:2329
 msgid " -D VAR                       define the variable VAR, as with @set"
 msgstr " -D VAR                       definira varijablu VAR, kao i sa @set"
 
-#: tta/perl/texi2any.pl:1130 tta/C/texi2any.c:2293
+#: tta/perl/texi2any.pl:1138 tta/C/texi2any.c:2332
 msgid " -D 'VAR VAL'                 define VAR to VAL (one shell argument)"
 msgstr " -D 'VAR VAL'                 definira VAR na VAL (argument ljuske)"
 
-#: tta/perl/texi2any.pl:1131 tta/C/texi2any.c:2296
+#: tta/perl/texi2any.pl:1139 tta/C/texi2any.c:2335
 msgid " -I DIR                       append DIR to the @include search path"
 msgstr ""
 " -I DIR                       doda DIR na kraj staze pretraživanja @include"
 
-#: tta/perl/texi2any.pl:1132 tta/C/texi2any.c:2299
+#: tta/perl/texi2any.pl:1140 tta/C/texi2any.c:2338
 msgid " -P DIR                       prepend DIR to the @include search path"
 msgstr ""
 " -P DIR                        doda DIR na početak staze pretraživanja "
 "@include"
 
-#: tta/perl/texi2any.pl:1133 tta/C/texi2any.c:2302
+#: tta/perl/texi2any.pl:1141 tta/C/texi2any.c:2341
 msgid " -U VAR                       undefine the variable VAR, as with @clear"
 msgstr " -U VAR                       poništi varijablu VAR, kao i s @clear"
 
-#: tta/perl/texi2any.pl:1135 tta/C/texi2any.c:2306
+#: tta/perl/texi2any.pl:1143 tta/C/texi2any.c:2345
 msgid "Conditional processing in input:"
 msgstr "Uvjetna obrada u ulaznih podataka:"
 
-#: tta/perl/texi2any.pl:1136 tta/C/texi2any.c:2309
+#: tta/perl/texi2any.pl:1144 tta/C/texi2any.c:2348
 msgid "      --ifdocbook       process @ifdocbook and @docbook"
 msgstr "      --ifdocbook       ne obradi @ifdocbook i @docbook tekst"
 
-#: tta/perl/texi2any.pl:1137 tta/C/texi2any.c:2312
+#: tta/perl/texi2any.pl:1145 tta/C/texi2any.c:2351
 #, fuzzy
 #| msgid "      --ifinfo          process @ifinfo"
 msgid "      --ifepub          process @ifepub"
 msgstr "      --ifinfo          obradi @ifinfo"
 
-#: tta/perl/texi2any.pl:1138 tta/C/texi2any.c:2315
+#: tta/perl/texi2any.pl:1146 tta/C/texi2any.c:2354
 msgid "      --ifhtml          process @ifhtml and @html"
 msgstr "      --ifhtml          obradi @ifhtml i @html"
 
-#: tta/perl/texi2any.pl:1139 tta/C/texi2any.c:2318
+#: tta/perl/texi2any.pl:1147 tta/C/texi2any.c:2357
 msgid "      --ifinfo          process @ifinfo"
 msgstr "      --ifinfo          obradi @ifinfo"
 
-#: tta/perl/texi2any.pl:1140 tta/C/texi2any.c:2321
+#: tta/perl/texi2any.pl:1148 tta/C/texi2any.c:2360
 msgid "      --iflatex         process @iflatex and @latex"
 msgstr "      --iflatex         obradi @iflatex i @latex"
 
-#: tta/perl/texi2any.pl:1141 tta/C/texi2any.c:2324
+#: tta/perl/texi2any.pl:1149 tta/C/texi2any.c:2363
 msgid "      --ifplaintext     process @ifplaintext"
 msgstr "      --ifplaintext     obradi @ifplaintext"
 
-#: tta/perl/texi2any.pl:1142 tta/C/texi2any.c:2327
+#: tta/perl/texi2any.pl:1150 tta/C/texi2any.c:2366
 msgid "      --iftex           process @iftex and @tex"
 msgstr "      --iftex           obradi @iftex i @tex"
 
-#: tta/perl/texi2any.pl:1144 tta/C/texi2any.c:2333
+#: tta/perl/texi2any.pl:1152 tta/C/texi2any.c:2372
 msgid ""
 "  By default, an --ifFORMAT setting is on only when the output format\n"
 "  is FORMAT; for example, --ifhtml is on when outputting HTML.\n"
@@ -4546,7 +4597,7 @@ msgstr ""
 "  na primjer, --ifhtml je omogućen kad ispisuje HTML.\n"
 "  Također, kad je --ifFORMAT omogućen, @ifnotFORMAT tekst se ne obrađuje."
 
-#: tta/perl/texi2any.pl:1148 tta/C/texi2any.c:2340
+#: tta/perl/texi2any.pl:1156 tta/C/texi2any.c:2379
 msgid ""
 "  Each --ifFORMAT option may be prefixed with `--no-' to negate it;\n"
 "  for example, --no-ifhtml means not to process @ifhtml or @html text,\n"
@@ -4556,341 +4607,365 @@ msgstr ""
 "  na primjer, --no-ifhtml znači da se @ifhtml ili @html tekst ne obrađi,\n"
 "  a da se obradi @ifnothtml tekst."
 
-#: tta/perl/texi2any.pl:1152 tta/C/texi2any.c:2345
+#: tta/perl/texi2any.pl:1160 tta/C/texi2any.c:2384
 msgid "Examples:"
 msgstr "Primjeri:"
 
-#: tta/perl/texi2any.pl:1153 tta/C/texi2any.c:2348
+#: tta/perl/texi2any.pl:1161 tta/C/texi2any.c:2387
 #, c-format, perl-format
 msgid "  %s foo.texi                      write Info"
 msgstr "  %s foo.texi                      ispiše Info"
 
-#: tta/perl/texi2any.pl:1154 tta/C/texi2any.c:2351
+#: tta/perl/texi2any.pl:1162 tta/C/texi2any.c:2390
 #, c-format, perl-format
 msgid "  %s --html foo.texi               write HTML"
 msgstr "  %s --html foo.texi               ispiše HTML"
 
-#: tta/perl/texi2any.pl:1155 tta/C/texi2any.c:2354
+#: tta/perl/texi2any.pl:1163 tta/C/texi2any.c:2393
 #, c-format, perl-format
 msgid "  %s --docbook foo.texi            write Docbook XML"
 msgstr "  %s --docbook foo.texi            ispiše Docbook XML"
 
-#: tta/perl/texi2any.pl:1156 tta/C/texi2any.c:2357
+#: tta/perl/texi2any.pl:1164 tta/C/texi2any.c:2396
 #, c-format, perl-format
 msgid "  %s --plaintext foo.texi          write plain text to standard output"
 msgstr ""
 "  %s --plaintext foo.texi          ispiše obični tekst na standardni izlaz"
 
-#: tta/perl/texi2any.pl:1157 tta/C/texi2any.c:2360
+#: tta/perl/texi2any.pl:1165 tta/C/texi2any.c:2399
 #, c-format, perl-format
 msgid "  %s --pdf foo.texi                write PDF using texi2dvi"
 msgstr "  %s --pdf foo.texi                ispiše PDF koristeći texi2dvi"
 
-#: tta/perl/texi2any.pl:1159 tta/C/texi2any.c:2364
+#: tta/perl/texi2any.pl:1167 tta/C/texi2any.c:2403
 #, c-format, perl-format
 msgid "  %s --html --no-headers foo.texi  write html without node lines, menus"
 msgstr ""
 "  %s --html --no-headers foo.texi  ispiše html bez redaka čvorova, izbornika"
 
-#: tta/perl/texi2any.pl:1160 tta/C/texi2any.c:2367
+#: tta/perl/texi2any.pl:1168 tta/C/texi2any.c:2406
 #, c-format, perl-format
 msgid "  %s --number-sections foo.texi    write Info with numbered sections"
 msgstr "  %s --number-sections foo.texi    ispiše Info s numeriranim odlomcima"
 
-#: tta/perl/texi2any.pl:1161 tta/C/texi2any.c:2370
+#: tta/perl/texi2any.pl:1169 tta/C/texi2any.c:2409
 #, c-format, perl-format
 msgid "  %s --no-split foo.texi           write one Info file however big"
 msgstr ""
 "  %s --no-split foo.texi           ispiše Info datoteku bez obzira na "
 "veličinu"
 
-#: tta/perl/texi2any.pl:1204 tta/C/texi2any.c:1977
+#: tta/perl/texi2any.pl:1212 tta/C/texi2any.c:2016
 #, c-format, perl-format
 msgid "%s: --footnote-style arg must be `separate' or `end', not `%s'."
 msgstr ""
 "%s: --footnote-style argument mora biti: „separate” ili „end”, a ne „%s”."
 
-#: tta/perl/texi2any.pl:1211
+#: tta/perl/texi2any.pl:1219
 #, perl-format
 msgid "%s is not a valid split possibility"
 msgstr "%s nije valjana mogućnost cijepanja"
 
-#: tta/perl/texi2any.pl:1329 tta/C/texi2any.c:2013
+#: tta/perl/texi2any.pl:1338 tta/C/texi2any.c:2052
 #, c-format, perl-format
 msgid "%s: --paragraph-indent arg must be numeric/`none'/`asis', not `%s'."
 msgstr ""
 "%s: --paragraph-indent argument mora biti: broj/„none”/„asis”, a ne „%s”."
 
-#: tta/perl/texi2any.pl:1516
+#: tta/perl/texi2any.pl:1525
 #, perl-format
 msgid "overwriting file: %s"
 msgstr "pišemo preko datoteke: %s"
 
-#: tta/perl/texi2any.pl:1568
+#: tta/perl/texi2any.pl:1581
 #, perl-format
 msgid "unknown tree transformation %s"
 msgstr "nepoznata transformacija stabla %s"
 
-#: tta/perl/texi2any.pl:1594
+#: tta/perl/texi2any.pl:1612
 #, perl-format
 msgid "ignoring splitting for converted format %s (for %s)"
 msgstr "zanemarujemo dijeljenje za konvertirani format %s (za %s)"
 
-#: tta/perl/texi2any.pl:1598
+#: tta/perl/texi2any.pl:1616
 #, perl-format
 msgid "ignoring splitting for format %s"
 msgstr "zanemarujemo dijeljenje za format %s"
 
-#: tta/perl/texi2any.pl:1614 tta/C/texi2any.c:2610
+#: tta/perl/texi2any.pl:1633 tta/C/texi2any.c:2646
 #, c-format, perl-format
 msgid "%s: when generating %s, only one input FILE may be specified with -o"
 msgstr ""
 "%s: pri stvaranju %s, opcijom -o smije se navesti samo jedna ulazna DATOTEKA"
 
-#: tta/perl/texi2any.pl:1618
+#: tta/perl/texi2any.pl:1637
 msgid "--Xopt option without printed output"
 msgstr "--Xopt opcija bez ispisanog izlaza"
 
-#: tta/perl/texi2any.pl:1638 tta/C/texi2any.c:2653
+#: tta/perl/texi2any.pl:1657 tta/C/texi2any.c:2689
 #, c-format, perl-format
 msgid "%s: missing file argument."
 msgstr "%s: nedostaje datotečni argument."
 
-#: tta/perl/texi2any.pl:1658
+#: tta/perl/texi2any.pl:1678
 #, perl-format
 msgid "error loading %s: %s"
 msgstr "greška pri učitavanju %s: %s"
 
-#: tta/perl/texi2any.pl:1758
+#: tta/perl/texi2any.pl:1780
 #, perl-format
 msgid "input file %s; did you mean %s?"
 msgstr "ulazna datoteka %s; jeste li mislili %s?"
 
-#: tta/perl/texi2any.pl:1870
+#: tta/perl/texi2any.pl:1892
 #, perl-format
 msgid "error on closing tree dump file %s: %s"
 msgstr "greška pri pokušaju zatvaranja dump datoteke stabla %s: %s"
 
-#: tta/perl/texi2any.pl:1933
+#: tta/perl/texi2any.pl:1955
 #, perl-format
 msgid "error on closing macro expand file %s: %s"
 msgstr "greška pri pokušaju zatvaranja datoteke makro definicije %s: %s"
 
-#: tta/perl/texi2any.pl:2079
+#: tta/perl/texi2any.pl:2097
 #, perl-format
 msgid "error on closing structure dump file %s: %s"
 msgstr "greška pri zatvaranju strukturne dump datoteke %s: %s"
 
-#: tta/perl/texi2any.pl:2203
+#: tta/perl/texi2any.pl:2221
 #, perl-format
 msgid "%s: error on closing internal links file %s: %s"
 msgstr "%s: greška pri pokušaju zatvaranja datoteke internih poveznica %s: %s"
 
-#: tta/perl/texi2any.pl:2321
+#: tta/perl/texi2any.pl:2339
 #, perl-format
 msgid "%s: error on closing elements size file %s: %s"
 msgstr ""
 "%s: greška pri pokušaju zatvaranja datoteke s veličinama elemenata %s: %s"
 
-#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1447
+#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1449
 #, fuzzy, c-format
 #| msgid "%s: unknown special element information type %s"
 msgid "unknown special unit info: %s"
 msgstr "%s: nepoznat tip informacije o posebnom elementu %s"
 
-#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1493
+#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1495
 #, fuzzy, c-format
 #| msgid "%s: unknown special element information type %s"
 msgid "unknown special unit info tree: %s"
 msgstr "%s: nepoznat tip informacije o posebnom elementu %s"
 
-#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1561
+#: tta/perl/XSTexinfo/convert/ConvertHTMLXS.xs:1563
 #, fuzzy, c-format
 #| msgid "unknown destination index in @%s: %s"
 msgid "unknown direction string type: %s"
 msgstr "nepoznato odredište indeksa u @%s: %s"
 
-#: tta/C/texi2any.c:1107
+#: tta/C/texi2any.c:1132
 #, c-format
 msgid "%s: value \"%s\" invalid for option %s (number expected)"
 msgstr "%s: vrijednost \"%s\" ne vrijedi za opciju %s (očekivan je broj)"
 
-#: tta/C/texi2any.c:1111
+#: tta/C/texi2any.c:1136
 #, c-format
 msgid "%s: value \"%s\" invalid for option %c (number expected)"
 msgstr "%s: vrijednost \"%s\" ne vrijedi za opciju %c (očekivan je broj)"
 
-#: tta/C/texi2any.c:1159
+#: tta/C/texi2any.c:1184
 #, c-format
 msgid "%s: error on closing io %s: %s"
 msgstr "%s: greška pri zatvaranju io %s: %s"
 
-#: tta/C/convert/converter.c:1320
+#: tta/C/convert/converter.c:1315
 #, c-format
 msgid "error while opening %s for reading: %s"
 msgstr "nije (bilo) moguće otvoriti %s za čitanje: %s"
 
-#: tta/C/convert/converter.c:1330
+#: tta/C/convert/converter.c:1325
 #, c-format
 msgid "cannot open %s for writing: %s"
 msgstr "nije (bilo) moguće otvoriti %s za pisanje: %s"
 
-#: tta/C/convert/converter.c:1348
+#: tta/C/convert/converter.c:1343
 #, c-format
 msgid "error writing %s: %s"
 msgstr "greška pri pisanju %s: %s"
 
-#: tta/C/convert/converter.c:1374
+#: tta/C/convert/converter.c:1369
 #, c-format
 msgid "error closing %s: %s"
 msgstr "greška pri zatvaranju %s: %s"
 
-#: tta/C/convert/convert_html.c:2480
+#: tta/C/convert/convert_html.c:2438
 #, c-format
 msgid "%s: %zu registered opened sections not closed"
 msgstr "%s: %zu registrirane otvorene sekcije nisu zatvorene"
 
-#: tta/C/convert/convert_html.c:2490
+#: tta/C/convert/convert_html.c:2448
 #, c-format
 msgid "%zu registered inline contents: %s"
 msgstr "%zu registrirani ugrađeni podaci: %s"
 
-#: tta/C/convert/convert_html.c:2507
+#: tta/C/convert/convert_html.c:2465
 #, c-format
 msgid "left inline content associated to %s: '%s'"
 msgstr "preostali ugrađeni podaci povezani s %s: ‘%s’"
 
-#: tta/C/convert/convert_html.c:2514
+#: tta/C/convert/convert_html.c:2472
 #, c-format
 msgid "left inline content of %p: '%s'"
 msgstr "preostali pridruženi ugrađeni podaci %p: ‘%s’"
 
-#: tta/C/convert/convert_html.c:2519
+#: tta/C/convert/convert_html.c:2477
 #, c-format
 msgid "left inline content associated: '%s'"
 msgstr "preostali pridruženi ugrađeni podaci: ‘%s’"
 
-#: tta/C/convert/convert_html.c:2528
+#: tta/C/convert/convert_html.c:2486
 #, c-format
 msgid "%zu pending footnotes"
 msgstr "%zu fusnote u redu čekanja"
 
-#: tta/C/convert/html_prepare_converter.c:1933
+#: tta/C/convert/html_prepare_converter.c:1937
 #, c-format
 msgid "error on closing CSS file  %s: %s"
 msgstr "greška pri zatvaranju CSS datoteke  %s: %s"
 
-#: tta/C/main/manipulate_indices.c:663
+#: tta/C/main/manipulate_indices.c:683
 #, c-format
 msgid "empty index sub entry %zu key in @%s"
 msgstr "prazan podunos indeksa %zu ključa u @%s"
 
-#: tta/C/main/manipulate_indices.c:832
+#: tta/C/main/manipulate_indices.c:851
 #, c-format
 msgid "collation locale not found: %s"
 msgstr "nije pronađen usporedni jezik (locale): %s"
 
-#: tta/C/parsetexi/close.c:570
+#: tta/C/parsetexi/close.c:604
 #, c-format
 msgid "unmatched `@end %s'"
 msgstr "nespareni „@end %s”"
 
-#: tta/C/parsetexi/end_line.c:242
+#: tta/C/parsetexi/end_line.c:241
 #, c-format
 msgid "bad argument to @alias"
 msgstr "nevaljani argument za @alias"
 
-#: tta/C/parsetexi/end_line.c:492
+#: tta/C/parsetexi/end_line.c:491
 #, c-format
 msgid "bad argument to @printindex: %s"
 msgstr "loš argument za @printindex: %s"
 
-#: tta/C/parsetexi/end_line.c:684
+#: tta/C/parsetexi/end_line.c:683
 #, c-format
 msgid "bad argument to @headings: %s"
 msgstr "loš argument za @headings: %s"
 
-#: tta/C/parsetexi/end_line.c:1337
+#: tta/C/parsetexi/end_line.c:1327
 #, c-format
 msgid "bad argument to @end: %s"
 msgstr "loš argument za @end: %s"
 
-#: tta/C/parsetexi/end_line.c:1356
+#: tta/C/parsetexi/end_line.c:1346
 #, c-format
 msgid "@include: could not find %s"
 msgstr "@include: nije (bilo) moguće pronaći %s"
 
-#: tta/C/parsetexi/end_line.c:1366
+#: tta/C/parsetexi/end_line.c:1356
 #, c-format
 msgid "@include: could not open %s: %s"
 msgstr "@include: nije (bilo) moguće otvoriti %s: %s"
 
-#: tta/C/parsetexi/end_line.c:1736
+#: tta/C/parsetexi/end_line.c:1678
 #, fuzzy, c-format
 #| msgid "superfluous argument to @%s"
 msgid "superfluous content in number %zu argument to @%s"
 msgstr "suvišni argument za @%s"
 
-#: tta/C/parsetexi/end_line.c:1755
+#: tta/C/parsetexi/end_line.c:1697
 #, fuzzy, c-format
 #| msgid "bad argument to @%s"
 msgid "bad number %zu argument to @%s"
 msgstr "nevaljani argument za @%s"
 
-#: tta/C/parsetexi/end_line.c:1927
+#: tta/C/parsetexi/end_line.c:1875
 #, c-format
 msgid "@setfilename after the first element"
 msgstr "@setfilename nakon prvog elementa"
 
-#: tta/C/parsetexi/end_line.c:1934
+#: tta/C/parsetexi/end_line.c:1882
 #, c-format
 msgid "@columnfractions only meaningful on a @multitable line"
 msgstr "@columnfractions ima smisla samo u retku @multitable"
 
-#: tta/C/parsetexi/end_line.c:1972
+#: tta/C/parsetexi/end_line.c:1920
 #, c-format
 msgid "@part should not be associated with @top"
 msgstr "@part ne bi trebao biti povezan s @top"
 
-#: tta/C/parsetexi/end_line.c:1985
+#: tta/C/parsetexi/end_line.c:1933
 #, c-format
 msgid "@node precedes @part, but parts may not be associated with nodes"
 msgstr "@node prethodi @part, ali dijelovi možda nisu povezani sa čvorovima"
 
-#: tta/C/parsetexi/handle_commands.c:265
+#: tta/C/parsetexi/handle_commands.c:309
 #, c-format
 msgid "bad name for @set"
 msgstr "loše ime za @set"
 
-#: tta/C/parsetexi/handle_commands.c:300
+#: tta/C/parsetexi/handle_commands.c:336
 #, c-format
 msgid "bad name for @clear"
 msgstr "loše ime za @clear"
 
-#: tta/C/parsetexi/handle_commands.c:329
+#: tta/C/parsetexi/handle_commands.c:359
 #, c-format
 msgid "bad name for @unmacro"
 msgstr "loše ime za @unmacro"
 
-#: tta/C/parsetexi/handle_commands.c:371
+#: tta/C/parsetexi/handle_commands.c:398
 #, c-format
 msgid "@\\ should only appear in math context"
 msgstr "@\\ bi se trebao koristiti samo u matematičkom kontekstu"
 
-#: tta/C/parsetexi/handle_commands.c:377
+#: tta/C/parsetexi/handle_commands.c:404
 #, c-format
 msgid "@ should not occur at end of argument to line command"
 msgstr "@ ne bi se trebao koristiti na kraju argumenta naredbi"
 
-#: tta/C/parsetexi/handle_commands.c:975
+#: tta/C/parsetexi/handle_commands.c:910
 #, c-format
 msgid "@subentry should only occur in an index entry"
 msgstr "@subentry bi se trebao koristiti samo u unosu indeksa"
 
-#: tta/C/parsetexi/macro.c:219
+#: tta/C/parsetexi/macro.c:274
 #, c-format
 msgid "bad or empty @%s formal argument: "
 msgstr "nevaljani ili prazni formalni argument @%s: "
+
+#~ msgid ""
+#~ "Options:\n"
+#~ " --add-once          add only to first matching section, not all.\n"
+#~ " --align=COL         start description of new entries at column COL.\n"
+#~ " --calign=COL        format second and subsequent description lines to\n"
+#~ "                       start at column COL."
+#~ msgstr ""
+#~ "Opcije:\n"
+#~ " --add-once          dodati samo prvom podudarnom odlomku, a ne svakom.\n"
+#~ " --align=STUPAC      opis novih stavki započeti na STUPCU.\n"
+#~ " --calign=STUPAC     drugi i slijedeći opisni redci započinju na STUPCU."
+
+#, perl-format
+#~ msgid "obsolete option: %s"
+#~ msgstr "zastarjela opcija: %s"
+
+#, c-format
+#~ msgid "@nodedescription outside of any node"
+#~ msgstr "@nodedescription je izvan bilo kojeg čvora"
+
+#, c-format
+#~ msgid "@nodedescriptionblock outside of any node"
+#~ msgstr "@nodedescriptionblock je izvan svih čvorova"
 
 #, c-format
 #~ msgid "%s:  --paragraph-indent arg must be numeric/`none'/`asis', not `%s'."
