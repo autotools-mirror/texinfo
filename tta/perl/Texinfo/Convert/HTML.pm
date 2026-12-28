@@ -6146,21 +6146,17 @@ sub _convert_text($$$$) {
     $text =~ s/\n/ /g;
     $text =~ s/ +/$non_breaking_space/g;
   } elsif (in_space_protected($self)) {
+    my $line_break_element;
     if (chomp($text)) {
-      my $line_break_element = $self->get_info('line_break_element');
-      # protect spaces in line_break_element formatting.
-      # Note that this case is theoretical right now, as it is not possible
-      # to redefine the line_break_element and there are no spaces
-      # in the possible values.  However this could be a deficiency of the API,
-      # it could be better to be able to redefine line_break_element
-      $line_break_element =~ s/ /\x{1F}/g;
-      $text .= $line_break_element;
+      $line_break_element = $self->get_info('line_break_element');
     }
     # Protect spaces within text
     my $non_breaking_space = $self->get_info('non_breaking_space');
     $text =~ s/ /$non_breaking_space/g;
-    # Revert protected spaces in leading html attribute
-    $text =~ s/\x{1F}/ /g;
+
+    if (defined($line_break_element)) {
+      $text .= $line_break_element;
+    }
   }
   return $text;
 }
