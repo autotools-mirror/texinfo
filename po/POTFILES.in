@@ -44,7 +44,6 @@ tta/perl/Texinfo/Convert/PlaintextNonXS.pm
 tta/perl/Texinfo/Convert/Text.pm
 tta/perl/Texinfo/Convert/Utils.pm
 tta/perl/Texinfo/Example/IXIN.pm
-tta/perl/Texinfo/Example/ReadDocBook.pm
 tta/perl/Texinfo/Indices.pm
 tta/perl/Texinfo/ManipulateTreeNonXS.pm
 tta/perl/Texinfo/ParserNonXS.pm

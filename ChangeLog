@@ -1,5 +1,11 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Makefile.am (dist_convertmodules_DATA), po/POTFILES.in:
+	remove tta/perl/Texinfo/Example/ReadDocBook.pm, it has not been
+	updated for changes in the tree.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	* doc/texi2any_api.texi (Definition Commands Formatting): update.
 
 2026-12-28  Patrice Dumas  <pertusus@free.fr>

@@ -899,21 +899,6 @@ my %formats_table = (
                | $Texinfo::Common::STTF_move_index_entries_after_items
                | $Texinfo::Common::STTF_no_warn_non_empty_parts,
              'module' => 'Texinfo::Convert::DocBook'
-             #'module' => 'Texinfo::Example::ReadDocBook'
-           },
-  # next 2 formats are not documented since they should not be used except
-  # for development/timing
-  'docbooknoreader' => {
-             'flags' => 0
-               | $Texinfo::Common::STTF_move_index_entries_after_items
-               | $Texinfo::Common::STTF_no_warn_non_empty_parts,
-             'module' => 'Texinfo::Convert::DocBook'
-           },
-  'docbookreader' => {
-             'flags' => 0
-               | $Texinfo::Common::STTF_move_index_entries_after_items
-               | $Texinfo::Common::STTF_no_warn_non_empty_parts,
-             'module' => 'Texinfo::Example::ReadDocBook'
            },
   'epub3' => {
             'converted_format' => 'html',

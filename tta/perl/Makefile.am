@@ -169,8 +169,7 @@ dist_convertmodules_DATA = \
  Texinfo/Example/TestReader.pm \
  Texinfo/Example/TexinfoMarkup.pm \
  Texinfo/Example/TexinfoSXML.pm \
- Texinfo/Example/TexinfoXML.pm \
- Texinfo/Example/ReadDocBook.pm
+ Texinfo/Example/TexinfoXML.pm
 
 # extensions used in main program
 extensionsdir = $(converterdatadir)/ext
