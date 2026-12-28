@@ -1,5 +1,9 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	* doc/texi2any_api.texi (Definition Commands Formatting): update.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Texinfo/Convert/HTML.pm (_convert_def_command): use
 	_convert_def_command for all the def commands; if a def command is a
 	line command, call line command conversion.

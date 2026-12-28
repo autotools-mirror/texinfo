@@ -6141,7 +6141,10 @@ be @code{undef}.
 @end deftypefun
 
 @deftypefun {@var{$tree} =} Texinfo::Convert::Utils::definition_category_tree (@var{$def_line}, undef, undef, @var{$converter})
-@var{$def_line} is a @code{def_line} Texinfo tree container. This function
+@var{$def_line} is a Texinfo tree elements holding the definition line argument,
+either a definition line command (such as @code{@@deffnx})
+tree element, or a definition block command (such as @code{@@deffn})
+@code{arguments_line} container.  This function
 returns a Texinfo tree corresponding to the category of the @var{$def_line}
 taking the class into account, if there is one.  @var{$converter} is the
 HTML converter, the arguments with @code{undef} as value in the function call
