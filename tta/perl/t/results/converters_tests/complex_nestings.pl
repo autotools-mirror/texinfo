@@ -53,7 +53,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
    *preformatted C1
     {normal_text:deffs\\n}
    *normal_command@defun C4 l9
-    *def_line C1 l9
+    *arguments_line C1 l9
     |def_command:{defun}
     |element_node:{chap}
     |index_entry:I{fn,1}
@@ -110,7 +110,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
       {ignorable_space_after:\\n}
     *def_item C1
      *normal_command@deffn C3 l11
-      *def_line C1 l11
+      *arguments_line C1 l11
       |def_command:{deffn}
       |element_node:{chap}
       |index_entry:I{fn,3}
@@ -143,7 +143,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
         {ignorable_space_after:\\n}
       *def_item C1
        *normal_command@defvar C5 l12
-        *def_line C1 l12
+        *arguments_line C1 l12
         |def_command:{defvar}
         |element_node:{chap}
         |index_entry:I{vr,1}

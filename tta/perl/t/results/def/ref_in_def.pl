@@ -23,7 +23,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C4 l4
-   *def_line C1 l4
+   *arguments_line C1 l4
    |def_command:{deffn}
    |element_node:{first}
    |index_entry:I{fn,1}

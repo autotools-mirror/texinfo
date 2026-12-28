@@ -37,7 +37,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l6
-   *def_line C1 l6
+   *arguments_line C1 l6
    |def_command:{defivar}
    |documentlanguage:{fr_NOWHERE}
    |element_node:{chap}

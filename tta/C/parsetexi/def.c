@@ -64,7 +64,7 @@ gather_def_item (ELEMENT *current, enum command_id next_command)
     return;
 
   /* Starting from the end, determine the number of elements that are not
-     an ET_def_line */
+     an ET_arguments_line */
   for (pos = contents_count; pos > 0; pos--)
     {
       ELEMENT *last_child = current->e.c->contents.list[pos -1];

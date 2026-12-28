@@ -313,10 +313,9 @@ The first element of block command C<contents> is an I<arguments_line>
 container holding the command arguments appearing on the @-command line,
 similar to node and sectioning command elements.  The I<arguments_line> holds
 I<line_arg> containers for each of the arguments separated by commas,
-similar to line commands.  Definition block commands such as C<@deffn> do not
-follow the same rule and do not have an I<arguments_line> container.
-C<@defblock> command element, however, is like regular block commands, with an
-I<arguments_line> container as first C<contents> element.
+similar to line commands.  Definition block commands such as C<@deffn>
+also have an I<arguments_line> holding a I<line_arg>, which contains the
+definition line elements.
 
 The remaining elements in C<contents> depend on the block command.  Block
 commands like C<@float>, C<@quotation> or C<@flushleft> remaining C<contents>
@@ -338,14 +337,13 @@ line, that contain themselves specific containers.  C<@multitable> contains
 I<multitable_head> and I<multitable_body> containers.  C<@menu> C<contents>
 hold I<menu_entry> and I<menu_comments> container elements.
 
-The definition commands such as C<@deffn> contain a I<def_line> container
-as first C<contents>, may contain an I<inter_def_item> container, also contains
-C<@deffnx> line commands, and ends with a I<def_item> container for the main
-contents of the definition command.  The C<@defblock> commands C<contents> may
-hold a I<before_defline> element after the line arguments, also contains
-line @-commands such as C<@defline> and a I<def_item> container.  The
-I<def_line> container contains a I<line_arg> container,
-which, in turn contains the specific definition line containers such as
+The definition commands such as C<@deffn> may contain an I<inter_def_item>
+container, also contains C<@deffnx> line commands, and ends with a I<def_item>
+container for the main contents of the definition command.  The C<@defblock>
+commands C<contents> may hold a I<before_defline> element after the line
+arguments, also contains line @-commands such as C<@defline> and a I<def_item>
+container.  The I<line_arg> container on definition commands lines contains
+the specific definition line containers such as
 I<def_category>, I<def_arg> and some special text elements such as I<space>.
 
 Raw block commands such as C<@verbatim>, C<@ignore> or C<@macro>
@@ -749,24 +747,22 @@ Bracketed argument.  On definition command and on C<@multitable> line.
 
 =item def_arg
 
-Definition line arguments containers corresponding to the different parts of a
-definition line command.  Contains one C<bracketed_arg>, C<def_line_arg> or
-C<untranslated_def_line_arg> container.
-
-=item def_line
-
-=item def_item
-
-=item inter_def_item
-
-The I<def_line> type is associated with a container within a block definition
-command.  It holds the definition line arguments in I<line_arg>.
+A block definition command contains an I<arguments_line>, which holds the definition
+line arguments in I<line_arg>.
 A C<@def*> @-command line command such as C<@deffnx> or C<@defline>
-also holds the definition line arguments, in I<line_arg>.
+also holds the definition line arguments in I<line_arg>.
 The type of each definition line arguments element describes the meaning of the
 element.  It is one of I<def_category>, I<def_name>, I<def_class>, I<def_type>,
 I<def_arg>, I<def_typearg>, I<spaces> or I<delimiter>, depending on the
 definition.
+
+Definition line arguments containers corresponding to the different parts of a
+definition line command.  Contains one C<bracketed_arg>, C<def_line_arg> or
+C<untranslated_def_line_arg> container.
+
+=item def_item
+
+=item inter_def_item
 
 The container with type I<def_item> holds the definition text content.
 Content appearing before a definition command with a x form is in
@@ -979,14 +975,14 @@ the normalized label, built as specified in the Texinfo documentation in the
 I<HTML Xref> node.  There is also a I<node_content> key with the indices of the
 beginning and end of the node name elements in the label contents.
 
-=item C<def_line>
+=item definition block command C<arguments_line>
 
 =item line definition command
 
 I<def_command> holds the line definition command name, without x if the line
-definition command is an x form of a block definition command.  For a
-C<def_line> container, I<def_command> holds the command name associated
-with the C<def_line>.  I<original_def_cmdname> is the original def command
+definition command is an x form of a block definition command.  For an
+C<arguments_line> container, I<def_command> holds the command name associated
+with the C<arguments_line>.  I<original_def_cmdname> is the original def command
 name.
 
 If the element is a definition line command and is an x form of a block

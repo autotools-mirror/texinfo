@@ -6543,7 +6543,7 @@ sub _handle_block_command($$$$$) {
                                          'type' => 'normal_command',
                                          'contents' => [] });
     my $def_line = Texinfo::TreeElement::new({
-                     'type' => 'def_line',
+                     'type' => 'arguments_line',
                      'parent' => $block,
                      'source_info' => {%$source_info},
                      'extra' =>

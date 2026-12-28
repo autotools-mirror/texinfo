@@ -209,7 +209,6 @@ static enum element_type ignored_types[] = {
     ET_arguments_line,
     ET_after_end,
     ET_before_beginning,
-    ET_def_line,
     0
 };
 

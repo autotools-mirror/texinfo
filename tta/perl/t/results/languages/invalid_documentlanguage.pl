@@ -187,7 +187,7 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l28
-   *def_line C1 l28
+   *arguments_line C1 l28
    |def_command:{defivar}
    |documentlanguage:{az}
    |element_node:{Top}

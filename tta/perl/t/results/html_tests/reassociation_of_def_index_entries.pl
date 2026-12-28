@@ -66,7 +66,7 @@ $result_tree_text{'reassociation_of_def_index_entries'} = '*document_root C9
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defun C4 l9
-   *def_line C1 l9
+   *arguments_line C1 l9
    |def_command:{defun}
    |element_node:{no-node}
    |index_entry:I{fn,1}

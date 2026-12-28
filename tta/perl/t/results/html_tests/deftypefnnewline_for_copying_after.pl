@@ -16,7 +16,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
      *line_arg C1
       {ignorable_leading_space:\\n}
     *normal_command@deftypefun C3 l2
-     *def_line C1 l2
+     *arguments_line C1 l2
      |def_command:{deftypefun}
      |element_region:{copying}
      |index_entry:I{fn,1}
@@ -110,7 +110,7 @@ $result_tree_text{'deftypefnnewline_for_copying_after'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefun C3 l19
-   *def_line C1 l19
+   *arguments_line C1 l19
    |def_command:{deftypefun}
    |element_node:{chap}
    |index_entry:I{fn,2}

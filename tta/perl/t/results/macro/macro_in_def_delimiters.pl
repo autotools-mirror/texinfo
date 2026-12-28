@@ -28,7 +28,7 @@ $result_tree_text{'macro_in_def_delimiters'} = '*document_root C1
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@deffn C1 l5
-   *def_line C1 l5
+   *arguments_line C1 l5
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}

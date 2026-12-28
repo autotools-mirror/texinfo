@@ -21,7 +21,7 @@ $result_tree_text{'menu_in_deffn'} = '*document_root C2
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l3
-   *def_line C1 l3
+   *arguments_line C1 l3
    |def_command:{deffn}
    |element_node:{first}
    |index_entry:I{fn,1}

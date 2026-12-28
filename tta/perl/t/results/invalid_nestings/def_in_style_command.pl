@@ -16,7 +16,7 @@ $result_tree_text{'def_in_style_command'} = '*document_root C1
     *brace_container C1
      {normal_text:\\n}
   *normal_command@defun C3 l2
-   *def_line C1 l2
+   *arguments_line C1 l2
    |def_command:{defun}
    |index_entry:I{fn,1}
    |original_def_cmdname:{defun}

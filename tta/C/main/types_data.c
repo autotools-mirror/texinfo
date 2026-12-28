@@ -47,7 +47,6 @@ const TYPE_DATA type_data[] = {
 {"table_term", TF_container, CM_NONE},
 {"table_definition", TF_container, CM_NONE},
 {"inter_item", TF_container, CM_NONE},
-{"def_line", TF_container, CM_NONE},
 {"def_item", TF_container, CM_NONE},
 {"inter_def_item", TF_container, CM_NONE},
 {"before_defline", TF_container, CM_NONE},

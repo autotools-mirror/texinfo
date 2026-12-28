@@ -115,7 +115,7 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
     *line_arg C1
      {ignorable_leading_space:\\n}
    *normal_command@deffn C3 l27
-    *def_line C1 l27
+    *arguments_line C1 l27
     |def_command:{deffn}
     |index_entry:I{fn,1}
     |original_def_cmdname:{deffn}

@@ -36,7 +36,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defun C4 l7
-   *def_line C1 l7
+   *arguments_line C1 l7
    |def_command:{defun}
    |element_node:{chap}
    |index_entry:I{fn,1}

@@ -624,7 +624,6 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
       || element->type == ET_after_end
       || element->type == ET_before_beginning
       || element->type == ET_arguments_line
-      || element->type == ET_def_line
      )
     return;
 

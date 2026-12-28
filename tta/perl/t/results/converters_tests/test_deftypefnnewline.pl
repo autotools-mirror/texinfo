@@ -62,7 +62,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefun C3 l11
-   *def_line C1 l11
+   *arguments_line C1 l11
    |def_command:{deftypefun}
    |element_node:{chapter}
    |index_entry:I{fn,1}
@@ -97,7 +97,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C3 l15
-   *def_line C1 l15
+   *arguments_line C1 l15
    |def_command:{deftypefn}
    |element_node:{chapter}
    |index_entry:I{fn,2}
@@ -127,7 +127,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l19
-   *def_line C1 l19
+   *arguments_line C1 l19
    |def_command:{deftypeop}
    |element_node:{chapter}
    |index_entry:I{fn,3}
@@ -165,7 +165,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l23
-   *def_line C1 l23
+   *arguments_line C1 l23
    |def_command:{deftypeop}
    |element_node:{chapter}
    |index_entry:I{fn,4}
@@ -199,7 +199,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l27
-   *def_line C1 l27
+   *arguments_line C1 l27
    |def_command:{deftypecv}
    |element_node:{chapter}
    |index_entry:I{vr,1}
@@ -233,7 +233,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l31
-   *def_line C1 l31
+   *arguments_line C1 l31
    |def_command:{deftypecv}
    |element_node:{chapter}
    |index_entry:I{vr,2}
@@ -271,7 +271,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l35
-   *def_line C1 l35
+   *arguments_line C1 l35
    |def_command:{deffn}
    |element_node:{chapter}
    |index_entry:I{fn,5}
@@ -305,7 +305,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefun C3 l41
-   *def_line C1 l41
+   *arguments_line C1 l41
    |def_command:{deftypefun}
    |element_node:{chapter}
    |index_entry:I{fn,6}
@@ -340,7 +340,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C3 l45
-   *def_line C1 l45
+   *arguments_line C1 l45
    |def_command:{deftypefn}
    |element_node:{chapter}
    |index_entry:I{fn,7}
@@ -370,7 +370,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l49
-   *def_line C1 l49
+   *arguments_line C1 l49
    |def_command:{deftypeop}
    |element_node:{chapter}
    |index_entry:I{fn,8}
@@ -408,7 +408,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l53
-   *def_line C1 l53
+   *arguments_line C1 l53
    |def_command:{deftypeop}
    |element_node:{chapter}
    |index_entry:I{fn,9}
@@ -442,7 +442,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l57
-   *def_line C1 l57
+   *arguments_line C1 l57
    |def_command:{deftypecv}
    |element_node:{chapter}
    |index_entry:I{vr,3}
@@ -476,7 +476,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l61
-   *def_line C1 l61
+   *arguments_line C1 l61
    |def_command:{deftypecv}
    |element_node:{chapter}
    |index_entry:I{vr,4}
@@ -514,7 +514,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l65
-   *def_line C1 l65
+   *arguments_line C1 l65
    |def_command:{deffn}
    |element_node:{chapter}
    |index_entry:I{fn,10}

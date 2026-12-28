@@ -135,7 +135,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@deffn C4 l31
-   *def_line C1 l31
+   *arguments_line C1 l31
    |def_command:{deffn}
    |element_node:{chap-node}
    |index_entry:I{fn,1}

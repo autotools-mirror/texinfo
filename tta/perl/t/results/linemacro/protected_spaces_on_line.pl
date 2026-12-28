@@ -48,7 +48,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:(bar, baz)@\\n continuation line}
   *normal_command@deffn C3 l8:@test
-   *def_line C1 l8:@test
+   *arguments_line C1 l8:@test
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
@@ -105,7 +105,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      >{ignorable_leading_space: }
      >{raw:(bar, baz) rest@ and more}
   *normal_command@deffn C3 l10:@test
-   *def_line C1 l10:@test
+   *arguments_line C1 l10:@test
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
@@ -168,7 +168,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      >{ignorable_leading_space: }
      >{raw:(bar, baz)@@}
   *normal_command@deffn C3 l12:@test
-   *def_line C1 l12:@test
+   *arguments_line C1 l12:@test
    |def_command:{deffn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffn}

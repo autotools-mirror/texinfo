@@ -303,7 +303,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l62
-   *def_line C1 l62
+   *arguments_line C1 l62
    |def_command:{deffn}
    |element_node:{a}
    |index_entry:I{fn,1}

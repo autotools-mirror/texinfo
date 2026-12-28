@@ -65,7 +65,7 @@ $result_tree_text{'documentscript_before_documentlanguage'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l12
-   *def_line C1 l12
+   *arguments_line C1 l12
    |def_command:{defivar}
    |documentlanguage:{sr}
    |element_node:{chap}

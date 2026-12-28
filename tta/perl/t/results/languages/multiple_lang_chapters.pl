@@ -173,7 +173,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
      {normal_text:chapter ja}
    {normal_text:.\\n}
   *normal_command@defivar C2 l28
-   *def_line C1 l28
+   *arguments_line C1 l28
    |def_command:{defivar}
    |documentlanguage:{ja}
    |element_node:{chapter-ja}
@@ -241,7 +241,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
      {normal_text:chapter ja}
    {normal_text:.\\n}
   *normal_command@defivar C2 l36
-   *def_line C1 l36
+   *arguments_line C1 l36
    |def_command:{defivar}
    |documentlanguage:{en}
    |element_node:{chapter-en}
@@ -301,7 +301,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l43
-   *def_line C1 l43
+   *arguments_line C1 l43
    |def_command:{defivar}
    |documentlanguage:{fr_FR}
    |element_node:{chapter-fr_005fFR}

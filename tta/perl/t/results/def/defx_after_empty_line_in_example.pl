@@ -16,7 +16,7 @@ $result_tree_text{'defx_after_empty_line_in_example'} = '*document_root C1
     *line_arg C1
      {ignorable_leading_space:\\n}
    *normal_command@deffn C4 l2
-    *def_line C1 l2
+    *arguments_line C1 l2
     |def_command:{deffn}
     |index_entry:I{fn,1}
     |original_def_cmdname:{deffn}

@@ -76,7 +76,7 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l13
-   *def_line C1 l13
+   *arguments_line C1 l13
    |def_command:{defivar}
    |documentlanguage:{sr}
    |element_node:{chap}

@@ -5726,7 +5726,7 @@ foreach my $type (
             'after_end',
             'before_beginning',
             'arguments_line',
-            'def_line') {
+           ) {
   $default_types_conversion{$type} = undef;
 }
 

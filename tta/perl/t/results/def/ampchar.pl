@@ -12,7 +12,7 @@ $result_tree_text{'ampchar'} = '*document_root C1
  *before_node_section C3
   *preamble
   *normal_command@defop C2 l1
-   *def_line C1 l1
+   *arguments_line C1 l1
    |def_command:{defop}
    |index_entry:I{fn,1}
    |original_def_cmdname:{defop}

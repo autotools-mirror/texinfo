@@ -109,7 +109,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C3 l19
-   *def_line C1 l19
+   *arguments_line C1 l19
    |def_command:{deftypefn}
    |element_node:{sec}
    |index_entry:I{fn,1}

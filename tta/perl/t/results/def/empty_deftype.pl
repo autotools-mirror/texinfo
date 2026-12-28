@@ -12,7 +12,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
  *before_node_section C8
   *preamble
   *normal_command@deftypefun C3 l1
-   *def_line C1 l1
+   *arguments_line C1 l1
    |def_command:{deftypefun}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypefun}
@@ -55,7 +55,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defun C3 l5
-   *def_line C1 l5
+   *arguments_line C1 l5
    |def_command:{defun}
    |index_entry:I{fn,2}
    |original_def_cmdname:{defun}
@@ -95,7 +95,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypemethod C3 l9
-   *def_line C1 l9
+   *arguments_line C1 l9
    |def_command:{deftypemethod}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deftypemethod}
@@ -142,7 +142,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defmethod C3 l13
-   *def_line C1 l13
+   *arguments_line C1 l13
    |def_command:{defmethod}
    |index_entry:I{fn,4}
    |original_def_cmdname:{defmethod}

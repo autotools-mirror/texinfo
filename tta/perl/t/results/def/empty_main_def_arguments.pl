@@ -12,7 +12,7 @@ $result_tree_text{'empty_main_def_arguments'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@deffn C2 l1
-   *def_line C1 l1
+   *arguments_line C1 l1
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *line_arg C3

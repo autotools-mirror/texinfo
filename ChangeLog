@@ -1,5 +1,15 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	replace def_line container by arguments_line container
+
+	* tta/C/main/element_types.txt, tta/C/parsetexi/handle_commands.c
+	(handle_block_command), tta/perl/Texinfo/ParserNonXS.pm
+	(_handle_block_command): use arguments_line instead of def_line for
+	the first container in a block definition command.  Remove the
+	def_line type.  Update list of converters ignored types.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	convert block @def* command line when converting the command
 
 	* tta/C/convert/convert_to_plaintext.c

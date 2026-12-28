@@ -115,7 +115,7 @@ foreach my $type (
             'after_end',
             'before_beginning',
             'arguments_line',
-            'def_line') {
+           ) {
   $ignored_types{$type} = 1;
 }
 

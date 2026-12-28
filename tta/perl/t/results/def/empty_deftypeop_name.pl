@@ -12,7 +12,7 @@ $result_tree_text{'empty_deftypeop_name'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@deftypeop C2 l1
-   *def_line C1 l1
+   *arguments_line C1 l1
    |def_command:{deftypeop}
    |original_def_cmdname:{deftypeop}
     *line_arg C7

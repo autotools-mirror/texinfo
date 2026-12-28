@@ -69,7 +69,7 @@ $result_tree_text{'test_index'} = '*document_root C13
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C4 l12
-   *def_line C1 l12
+   *arguments_line C1 l12
    |def_command:{deffn}
    |element_node:{Top}
    |index_entry:I{fn,1}

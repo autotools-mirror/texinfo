@@ -24,7 +24,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
      *line_arg C1
       {ignorable_leading_space:\\n}
     *normal_command@defivar C3 l4
-     *def_line C1 l4
+     *arguments_line C1 l4
      |def_command:{defivar}
      |documentlanguage:{fr}
      |element_region:{copying}
@@ -106,7 +106,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C3 l15
-   *def_line C1 l15
+   *arguments_line C1 l15
    |def_command:{defivar}
    |documentlanguage:{fr}
    |element_node:{chap}
@@ -167,7 +167,7 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C3 l25
-   *def_line C1 l25
+   *arguments_line C1 l25
    |def_command:{defivar}
    |documentlanguage:{hr}
    |element_node:{chap}

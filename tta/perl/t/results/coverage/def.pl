@@ -14,7 +14,7 @@ $result_tree_text{'def'} = '*document_root C1
    {empty_line:\\n}
   *preamble
   *normal_command@deffn C3 l2
-   *def_line C1 l2
+   *arguments_line C1 l2
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
@@ -43,7 +43,7 @@ $result_tree_text{'def'} = '*document_root C1
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l6
-   *def_line C1 l6
+   *arguments_line C1 l6
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
@@ -98,7 +98,7 @@ $result_tree_text{'def'} = '*document_root C1
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C17 l11
-   *def_line C1 l11
+   *arguments_line C1 l11
    |def_command:{deffn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffn}

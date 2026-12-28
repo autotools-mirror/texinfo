@@ -1553,9 +1553,6 @@ sub _convert($$;$) {
       $result
         .= $self->txi_markup_open_element($type_elements{$element->{'type'}},
                                           $attribute);
-    } elsif ($element->{'type'} eq 'def_line') {
-      # TODO remove when def_line does not exist anymore
-      return '';
     # case of bracketed in def line not corresponding to a def* argument
     # by itself, for example, in the following '{a b}{c d}' is the
     # argument, it is not a bracketed by itself, but contains two

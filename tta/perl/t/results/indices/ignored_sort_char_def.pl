@@ -43,7 +43,7 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 l8
-   *def_line C1 l8
+   *arguments_line C1 l8
    |def_command:{defcv}
    |element_node:{chap}
    |index_entry:I{vr,1}
@@ -75,7 +75,7 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 l11
-   *def_line C1 l11
+   *arguments_line C1 l11
    |def_command:{defcv}
    |element_node:{chap}
    |index_entry:I{vr,2}

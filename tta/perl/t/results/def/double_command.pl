@@ -12,7 +12,7 @@ $result_tree_text{'double_command'} = '*document_root C1
  *before_node_section C4
   *preamble
   *normal_command@deffn C3 l1
-   *def_line C1 l1
+   *arguments_line C1 l1
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
@@ -101,7 +101,7 @@ $result_tree_text{'double_command'} = '*document_root C1
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l5
-   *def_line C1 l5
+   *arguments_line C1 l5
    |def_command:{deffn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffn}
@@ -122,7 +122,7 @@ $result_tree_text{'double_command'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@defvr C1 l5
-        *def_line C1 l5
+        *arguments_line C1 l5
         |def_command:{defvr}
         |index_entry:I{vr,1}
         |original_def_cmdname:{defvr}

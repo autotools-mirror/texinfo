@@ -47,7 +47,7 @@ $result_tree_text{'deftypefnnewline_on_in_middle'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefun C3 l7
-   *def_line C1 l7
+   *arguments_line C1 l7
    |def_command:{deftypefun}
    |element_node:{chap}
    |index_entry:I{fn,1}
@@ -90,7 +90,7 @@ $result_tree_text{'deftypefnnewline_on_in_middle'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefun C3 l13
-   *def_line C1 l13
+   *arguments_line C1 l13
    |def_command:{deftypefun}
    |element_node:{chap}
    |index_entry:I{fn,2}

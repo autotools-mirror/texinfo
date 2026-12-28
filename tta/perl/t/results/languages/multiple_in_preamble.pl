@@ -24,7 +24,7 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
      *line_arg C1
       {ignorable_leading_space:\\n}
     *normal_command@defivar C3 l4
-     *def_line C1 l4
+     *arguments_line C1 l4
      |def_command:{defivar}
      |documentlanguage:{hr}
      |element_region:{copying}
@@ -113,7 +113,7 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C3 l17
-   *def_line C1 l17
+   *arguments_line C1 l17
    |def_command:{defivar}
    |documentlanguage:{fr_BE}
    |element_node:{chapter}
@@ -161,7 +161,7 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l23
-   *def_line C1 l23
+   *arguments_line C1 l23
    |def_command:{defivar}
    |documentlanguage:{de}
    |element_node:{chapter}

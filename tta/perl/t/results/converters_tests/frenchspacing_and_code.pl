@@ -79,7 +79,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l18
-   *def_line C1 l18
+   *arguments_line C1 l18
    |def_command:{deftypeop}
    |element_node:{chapter-frenchspacing}
    |index_entry:I{fn,1}
@@ -137,7 +137,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defop C3 l22
-   *def_line C1 l22
+   *arguments_line C1 l22
    |def_command:{defop}
    |element_node:{chapter-frenchspacing}
    |index_entry:I{fn,2}
@@ -238,7 +238,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l38
-   *def_line C1 l38
+   *arguments_line C1 l38
    |def_command:{deftypeop}
    |element_node:{chap-no}
    |index_entry:I{fn,3}
@@ -296,7 +296,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defop C3 l42
-   *def_line C1 l42
+   *arguments_line C1 l42
    |def_command:{defop}
    |element_node:{chap-no}
    |index_entry:I{fn,4}

@@ -25,7 +25,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
       {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@defun C4 l5
-     *def_line C1 l5
+     *arguments_line C1 l5
      |def_command:{defun}
      |element_region:{copying}
      |index_entry:I{fn,2}

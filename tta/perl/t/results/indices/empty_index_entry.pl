@@ -31,7 +31,7 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C2 l5
-   *def_line C1 l5
+   *arguments_line C1 l5
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *line_arg C5

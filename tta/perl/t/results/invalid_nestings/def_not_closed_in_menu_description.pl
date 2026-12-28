@@ -27,7 +27,7 @@ $result_tree_text{'def_not_closed_in_menu_description'} = '*document_root C1
      *preformatted C1
       {normal_text:before deff }
      *normal_command@deffn C2 l2
-      *def_line C1 l2
+      *arguments_line C1 l2
       |def_command:{deffn}
       |index_entry:I{fn,1}
       |original_def_cmdname:{deffn}

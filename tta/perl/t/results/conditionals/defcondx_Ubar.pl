@@ -42,7 +42,7 @@ $result_tree_text{'defcondx_Ubar'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 defxcond.texi:l10
-   *def_line C1 defxcond.texi:l10
+   *arguments_line C1 defxcond.texi:l10
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *line_arg C3

@@ -55,7 +55,7 @@ $result_tree_text{'translation_in_parser_in_translation'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l9
-   *def_line C1 l9
+   *arguments_line C1 l9
    |def_command:{deftypeop}
    |documentlanguage:{fr}
    |element_node:{chap}

@@ -149,8 +149,7 @@ sub _convert($$) {
   }
 
   return ''
-  if ($element->{'type'} ne 'def_line'
-     and (exists($ignored_types{$element->{'type'}}))
+   if (exists($ignored_types{$element->{'type'}})
           or ($element->{'type'} eq 'arguments_line'
               and exists($Texinfo::Commands::blockitem_commands{
                                 $element->{'parent'}->{'cmdname'}}))

@@ -62,7 +62,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defun C3 l10
-   *def_line C1 l10
+   *arguments_line C1 l10
    |def_command:{defun}
    |element_node:{chap}
    |index_entry:I{fn,3}

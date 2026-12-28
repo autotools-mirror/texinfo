@@ -37,7 +37,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defvr C3 l5
-   *def_line C1 l5
+   *arguments_line C1 l5
    |def_command:{defvr}
    |element_node:{chap}
    |index_entry:I{vr,1}
@@ -63,7 +63,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l9
-   *def_line C1 l9
+   *arguments_line C1 l9
    |def_command:{deffn}
    |element_node:{chap}
    |index_entry:I{fn,1}
@@ -93,7 +93,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l13
-   *def_line C1 l13
+   *arguments_line C1 l13
    |def_command:{deffn}
    |element_node:{chap}
    |index_entry:I{fn,2}
@@ -119,7 +119,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C3 l17
-   *def_line C1 l17
+   *arguments_line C1 l17
    |def_command:{deftypefn}
    |element_node:{chap}
    |index_entry:I{fn,3}
@@ -153,7 +153,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C3 l21
-   *def_line C1 l21
+   *arguments_line C1 l21
    |def_command:{deftypefn}
    |element_node:{chap}
    |index_entry:I{fn,4}
@@ -183,7 +183,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l25
-   *def_line C1 l25
+   *arguments_line C1 l25
    |def_command:{deftypeop}
    |element_node:{chap}
    |index_entry:I{fn,5}
@@ -221,7 +221,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l29
-   *def_line C1 l29
+   *arguments_line C1 l29
    |def_command:{deftypeop}
    |element_node:{chap}
    |index_entry:I{fn,6}
@@ -255,7 +255,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypevr C3 l33
-   *def_line C1 l33
+   *arguments_line C1 l33
    |def_command:{deftypevr}
    |element_node:{chap}
    |index_entry:I{vr,2}
@@ -285,7 +285,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C3 l37
-   *def_line C1 l37
+   *arguments_line C1 l37
    |def_command:{defcv}
    |element_node:{chap}
    |index_entry:I{vr,3}
@@ -315,7 +315,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C3 l41
-   *def_line C1 l41
+   *arguments_line C1 l41
    |def_command:{defcv}
    |element_node:{chap}
    |index_entry:I{vr,4}
@@ -349,7 +349,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l45
-   *def_line C1 l45
+   *arguments_line C1 l45
    |def_command:{deftypecv}
    |element_node:{chap}
    |index_entry:I{vr,5}
@@ -383,7 +383,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l49
-   *def_line C1 l49
+   *arguments_line C1 l49
    |def_command:{deftypecv}
    |element_node:{chap}
    |index_entry:I{vr,6}
@@ -421,7 +421,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defop C3 l53
-   *def_line C1 l53
+   *arguments_line C1 l53
    |def_command:{defop}
    |element_node:{chap}
    |index_entry:I{fn,7}
@@ -455,7 +455,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defop C3 l57
-   *def_line C1 l57
+   *arguments_line C1 l57
    |def_command:{defop}
    |element_node:{chap}
    |index_entry:I{fn,8}
@@ -485,7 +485,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftp C3 l61
-   *def_line C1 l61
+   *arguments_line C1 l61
    |def_command:{deftp}
    |element_node:{chap}
    |index_entry:I{tp,1}
@@ -515,7 +515,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defun C3 l65
-   *def_line C1 l65
+   *arguments_line C1 l65
    |def_command:{defun}
    |element_node:{chap}
    |index_entry:I{fn,9}
@@ -546,7 +546,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defmac C3 l69
-   *def_line C1 l69
+   *arguments_line C1 l69
    |def_command:{defmac}
    |element_node:{chap}
    |index_entry:I{fn,10}
@@ -577,7 +577,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defspec C3 l73
-   *def_line C1 l73
+   *arguments_line C1 l73
    |def_command:{defspec}
    |element_node:{chap}
    |index_entry:I{fn,11}
@@ -608,7 +608,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defvar C3 l77
-   *def_line C1 l77
+   *arguments_line C1 l77
    |def_command:{defvar}
    |element_node:{chap}
    |index_entry:I{vr,7}
@@ -635,7 +635,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defvar C3 l81
-   *def_line C1 l81
+   *arguments_line C1 l81
    |def_command:{defvar}
    |element_node:{chap}
    |index_entry:I{vr,8}
@@ -670,7 +670,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defopt C3 l85
-   *def_line C1 l85
+   *arguments_line C1 l85
    |def_command:{defopt}
    |element_node:{chap}
    |index_entry:I{vr,9}
@@ -697,7 +697,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypefun C3 l89
-   *def_line C1 l89
+   *arguments_line C1 l89
    |def_command:{deftypefun}
    |element_node:{chap}
    |index_entry:I{fn,12}
@@ -732,7 +732,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypevar C3 l93
-   *def_line C1 l93
+   *arguments_line C1 l93
    |def_command:{deftypevar}
    |element_node:{chap}
    |index_entry:I{vr,10}
@@ -763,7 +763,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C3 l97
-   *def_line C1 l97
+   *arguments_line C1 l97
    |def_command:{defivar}
    |element_node:{chap}
    |index_entry:I{vr,11}
@@ -794,7 +794,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypeivar C3 l101
-   *def_line C1 l101
+   *arguments_line C1 l101
    |def_command:{deftypeivar}
    |element_node:{chap}
    |index_entry:I{vr,12}
@@ -829,7 +829,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defmethod C3 l105
-   *def_line C1 l105
+   *arguments_line C1 l105
    |def_command:{defmethod}
    |element_node:{chap}
    |index_entry:I{fn,13}
@@ -864,7 +864,7 @@ $result_tree_text{'all_commands_printindex'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deftypemethod C3 l109
-   *def_line C1 l109
+   *arguments_line C1 l109
    |def_command:{deftypemethod}
    |element_node:{chap}
    |index_entry:I{fn,14}

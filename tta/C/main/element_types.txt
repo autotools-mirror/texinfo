@@ -107,7 +107,6 @@ table_entry                                container
 table_term                                 container
 table_definition                           container
 inter_item                                 container
-def_line                                   container
 def_item                                   container
 inter_def_item                             container
 before_defline                             container

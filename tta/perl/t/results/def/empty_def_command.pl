@@ -12,7 +12,7 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
  *before_node_section C4
   *preamble
   *normal_command@deffn C2 l1
-   *def_line C1 l1
+   *arguments_line C1 l1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
@@ -34,7 +34,7 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l4
-   *def_line C1 l4
+   *arguments_line C1 l4
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}

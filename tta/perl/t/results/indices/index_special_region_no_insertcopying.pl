@@ -199,7 +199,7 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
    *line_arg C1
     {ignorable_leading_space:\\n}
   *normal_command@deffn C4 index_special_region_no_insertcopying.texi:l48
-   *def_line C1 index_special_region_no_insertcopying.texi:l48
+   *arguments_line C1 index_special_region_no_insertcopying.texi:l48
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *line_arg C4

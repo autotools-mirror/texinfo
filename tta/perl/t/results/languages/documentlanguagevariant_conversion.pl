@@ -18,7 +18,7 @@ $result_tree_text{'documentlanguagevariant_conversion'} = '*document_root C5
      *line_arg C1
       {ignorable_leading_space:\\n}
     *normal_command@defivar C2 l3
-     *def_line C1 l3
+     *arguments_line C1 l3
      |def_command:{defivar}
      |element_region:{copying}
      |index_entry:I{vr,1}
@@ -123,7 +123,7 @@ $result_tree_text{'documentlanguagevariant_conversion'} = '*document_root C5
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l19
-   *def_line C1 l19
+   *arguments_line C1 l19
    |def_command:{defivar}
    |documentlanguage:{qaa}
    |documentlanguagevariant:A{1234}
@@ -165,7 +165,7 @@ $result_tree_text{'documentlanguagevariant_conversion'} = '*document_root C5
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l24
-   *def_line C1 l24
+   *arguments_line C1 l24
    |def_command:{defivar}
    |documentlanguage:{qaa}
    |element_node:{chap}
@@ -251,7 +251,7 @@ $result_tree_text{'documentlanguagevariant_conversion'} = '*document_root C5
   {empty_line:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l37
-   *def_line C1 l37
+   *arguments_line C1 l37
    |def_command:{defivar}
    |documentlanguage:{qaa}
    |element_node:{chap}

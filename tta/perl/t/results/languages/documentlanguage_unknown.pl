@@ -158,7 +158,7 @@ $result_tree_text{'documentlanguage_unknown'} = '*document_root C6
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@deftypemethod C3 documentlanguage.texi:l32
-   *def_line C1 documentlanguage.texi:l32
+   *arguments_line C1 documentlanguage.texi:l32
    |def_command:{deftypemethod}
    |documentlanguage:{unknown}
    |element_node:{chapter}

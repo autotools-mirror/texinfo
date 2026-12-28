@@ -1163,12 +1163,13 @@ handle_block_command (ELEMENT *current, const char **line_inout,
       block = new_command_element (cmd);
       block->e.c->source_info = current_source_info;
 
-      def_line = new_element (ET_def_line);
+      def_line = new_element (ET_arguments_line);
       def_line->e.c->source_info = current_source_info;
 
       add_extra_string_dup (def_line, AI_key_def_command, command_name(cmd));
       add_extra_string_dup (def_line, AI_key_original_def_cmdname,
                             command_name(cmd));
+      /* TODO remove */
       def_line->flags |= EF_def_line;
       /* Check txidefnamenospace flag */
       val = fetch_value ("txidefnamenospace");

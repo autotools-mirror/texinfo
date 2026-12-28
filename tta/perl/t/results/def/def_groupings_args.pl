@@ -12,7 +12,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
  *before_node_section C6
   *preamble
   *normal_command@deffn C2 l1
-   *def_line C1 l1
+   *arguments_line C1 l1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
@@ -38,7 +38,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C2 l4
-   *def_line C1 l4
+   *arguments_line C1 l4
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *line_arg C3
@@ -58,7 +58,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@deffn C2 l7
-   *def_line C1 l7
+   *arguments_line C1 l7
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}

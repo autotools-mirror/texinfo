@@ -39,7 +39,7 @@ $result_tree_text{'documentlanguage_selection_region_unicode'} = '*document_root
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l7
-   *def_line C1 l7
+   *arguments_line C1 l7
    |def_command:{defivar}
    |element_node:{Top}
    |index_entry:I{vr,1}

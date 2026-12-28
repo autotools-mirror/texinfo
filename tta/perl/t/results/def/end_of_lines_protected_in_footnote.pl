@@ -17,7 +17,7 @@ $result_tree_text{'end_of_lines_protected_in_footnote'} = '*document_root C1
     *brace_command_context C2
      {ignorable_leading_space:\\n}
      *normal_command@deffn C3 l2
-      *def_line C1 l2
+      *arguments_line C1 l2
       |def_command:{deffn}
       |index_entry:I{fn,1}
       |original_def_cmdname:{deffn}

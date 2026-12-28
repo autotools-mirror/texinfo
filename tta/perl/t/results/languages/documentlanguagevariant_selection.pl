@@ -18,7 +18,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
      *line_arg C1
       {ignorable_leading_space:\\n}
     *normal_command@defivar C2 l3
-     *def_line C1 l3
+     *arguments_line C1 l3
      |def_command:{defivar}
      |element_region:{copying}
      |index_entry:I{vr,1}
@@ -114,7 +114,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l16
-   *def_line C1 l16
+   *arguments_line C1 l16
    |def_command:{defivar}
    |documentlanguage:{sr}
    |documentlanguagevariant:A{1959acad|1694acad}
@@ -156,7 +156,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l21
-   *def_line C1 l21
+   *arguments_line C1 l21
    |def_command:{defivar}
    |documentlanguage:{sr}
    |element_node:{chap}
@@ -209,7 +209,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l27
-   *def_line C1 l27
+   *arguments_line C1 l27
    |def_command:{defivar}
    |documentlanguage:{az}
    |element_node:{chap}
@@ -255,7 +255,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l32
-   *def_line C1 l32
+   *arguments_line C1 l32
    |def_command:{defivar}
    |documentlanguage:{az}
    |documentlanguagevariant:A{aluku}

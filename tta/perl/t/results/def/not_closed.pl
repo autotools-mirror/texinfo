@@ -12,7 +12,7 @@ $result_tree_text{'not_closed'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@deffn C3 l1
-   *def_line C1 l1
+   *arguments_line C1 l1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
@@ -50,7 +50,7 @@ $result_tree_text{'not_closed'} = '*document_root C1
      {ignorable_space_after:\\n}
    *def_item C1
     *normal_command@defvar C1 l3
-     *def_line C1 l3
+     *arguments_line C1 l3
      |def_command:{defvar}
      |index_entry:I{vr,1}
      |original_def_cmdname:{defvar}

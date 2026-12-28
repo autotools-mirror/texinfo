@@ -183,7 +183,7 @@ $result_tree_text{'index_special_region'} = '*document_root C7
    *line_arg C1
     {ignorable_leading_space:\\n}
   *normal_command@deffn C4 index_special_region.texi:l45
-   *def_line C1 index_special_region.texi:l45
+   *arguments_line C1 index_special_region.texi:l45
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *line_arg C4

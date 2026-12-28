@@ -24,7 +24,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
      *line_arg C1
       {ignorable_leading_space:\\n}
     *normal_command@defivar C3 l4
-     *def_line C1 l4
+     *arguments_line C1 l4
      |def_command:{defivar}
      |documentlanguage:{fr}
      |element_region:{copying}
@@ -124,7 +124,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C3 l21
-   *def_line C1 l21
+   *arguments_line C1 l21
    |def_command:{defivar}
    |documentlanguage:{de}
    |element_node:{chapter}

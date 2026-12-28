@@ -4181,7 +4181,6 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
   if (type == ET_after_end
       || type == ET_before_beginning
       || type == ET_arguments_line
-      || type == ET_def_line
      )
     return;
 

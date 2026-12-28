@@ -37,7 +37,7 @@ $result_tree_text{'simple_documentlanguage'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l6
-   *def_line C1 l6
+   *arguments_line C1 l6
    |def_command:{defivar}
    |documentlanguage:{fr}
    |element_node:{chap}

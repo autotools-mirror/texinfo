@@ -57,7 +57,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 customize_definition_index_translations.texi:l11
-   *def_line C1 customize_definition_index_translations.texi:l11
+   *arguments_line C1 customize_definition_index_translations.texi:l11
    |def_command:{defcv}
    |element_node:{Chapter}
    |index_entry:I{vr,1}
@@ -84,7 +84,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 customize_definition_index_translations.texi:l14
-   *def_line C1 customize_definition_index_translations.texi:l14
+   *arguments_line C1 customize_definition_index_translations.texi:l14
    |def_command:{defop}
    |element_node:{Chapter}
    |index_entry:I{fn,1}
@@ -136,7 +136,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 customize_definition_index_translations.texi:l21
-   *def_line C1 customize_definition_index_translations.texi:l21
+   *arguments_line C1 customize_definition_index_translations.texi:l21
    |def_command:{defcv}
    |documentlanguage:{fr}
    |element_node:{Chapter-fr}
@@ -164,7 +164,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 customize_definition_index_translations.texi:l24
-   *def_line C1 customize_definition_index_translations.texi:l24
+   *arguments_line C1 customize_definition_index_translations.texi:l24
    |def_command:{defop}
    |documentlanguage:{fr}
    |element_node:{Chapter-fr}
@@ -235,7 +235,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 customize_definition_index_translations.texi:l34
-   *def_line C1 customize_definition_index_translations.texi:l34
+   *arguments_line C1 customize_definition_index_translations.texi:l34
    |def_command:{defcv}
    |documentlanguage:{de}
    |element_node:{Chapter-de}
@@ -263,7 +263,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 customize_definition_index_translations.texi:l37
-   *def_line C1 customize_definition_index_translations.texi:l37
+   *arguments_line C1 customize_definition_index_translations.texi:l37
    |def_command:{defop}
    |documentlanguage:{de}
    |element_node:{Chapter-de}
@@ -316,7 +316,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 customize_definition_index_translations.texi:l44
-   *def_line C1 customize_definition_index_translations.texi:l44
+   *arguments_line C1 customize_definition_index_translations.texi:l44
    |def_command:{defcv}
    |documentlanguage:{de_AT}
    |element_node:{Chapter-de_005fAT}
@@ -344,7 +344,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 customize_definition_index_translations.texi:l47
-   *def_line C1 customize_definition_index_translations.texi:l47
+   *arguments_line C1 customize_definition_index_translations.texi:l47
    |def_command:{defop}
    |documentlanguage:{de_AT}
    |element_node:{Chapter-de_005fAT}
