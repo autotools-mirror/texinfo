@@ -676,7 +676,8 @@ sub output_unit_texi($) {
 
   if ($output_unit->{'unit_type'} eq 'external_node_unit') {
     my $tree = Texinfo::Common::non_leading_trailing_tree(
-      Texinfo::TreeElement::new({'contents' => $unit_command->{'contents'}}));
+      Texinfo::TreeElement::new({'type' => 'generic_container',
+                                 'contents' => $unit_command->{'contents'}}));
     return "_EXT_NODE: "
          . Texinfo::Convert::Texinfo::convert_to_texinfo($tree);
   } elsif ($output_unit->{'unit_type'} eq 'special_unit') {

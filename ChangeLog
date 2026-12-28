@@ -1,5 +1,10 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/OutputUnits.pm (output_unit_texi): add missing type
+	to Texinfo::TreeElement::new call.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/convert/convert_html.c (html_convert_tree_append): do not use
 	a temporary TEXT variable to get debugging information on the text
 	added, instead record the previous location in result TEXT.
