@@ -900,8 +900,7 @@ ccc}
 
 @verb{|aaa  bb
 ccc|}
-', {'init_files' => ['spaces_in_line_breaks.init'],
-    'skip' => $XS_convert ? 'Direct perl data change test' : undef,},
+'
 ],
 ['xhtml_rule_element_already_closed',
 '@node Top

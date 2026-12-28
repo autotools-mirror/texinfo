@@ -1,5 +1,13 @@
 2026-12-28  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* tta/perl/t/html_tests.t (spaces_in_line_break_in_verb_w):
+	Do not run perl init file to use "<br >" instead of "<br>".
+	Run test unconditionally, regardless of whether pure Perl or
+	XS code is in use.
+	* tta/perl/t/init/spaces_in_line_breaks.init: deleted
+
+2026-12-28  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* tta/perl/Texinfo/Convert/HTML.pm (_convert_text):
 	Rewrite code to avoid any possibility of incorrect treatment of
 	$self->get_info('line_break_element') (normally "<br>") in case
