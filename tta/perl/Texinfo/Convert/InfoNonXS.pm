@@ -814,7 +814,7 @@ sub format_ref($$$$) {
 
   my $formatter = $self->{'formatters'}->[-1];
 
-  my $node_arg = $element->{'contents'}->[0];
+  my $arg_node = $args->[0];
 
   # normalize node name, to get a ref with the right formatting
   # NOTE as a consequence, the line numbers appearing in case of errors
@@ -827,17 +827,17 @@ sub format_ref($$$$) {
     $identifiers_target = $self->{'document'}->labels_information();
   }
 
-  if (exists($node_arg->{'extra'})
+  if (exists($arg_node->{'extra'})
       # exclude external nodes, as only internal refs get an extra normalized
-      and defined($node_arg->{'extra'}->{'normalized_target'})
+      and defined($arg_node->{'extra'}->{'normalized_target'})
       # exclude external nodes again, in case internal refs get normalized
       and !defined($args->[3])
       and !defined($args->[4])
       and defined($identifiers_target)
       and exists($identifiers_target->{
-                         $node_arg->{'extra'}->{'normalized_target'}})) {
+                         $arg_node->{'extra'}->{'normalized_target'}})) {
     $target_element
-      = $identifiers_target->{$node_arg->{'extra'}->{'normalized_target'}};
+      = $identifiers_target->{$arg_node->{'extra'}->{'normalized_target'}};
     $label_element
       = Texinfo::Common::get_label_element($target_element);
     # cannot happen, target of references must have contents

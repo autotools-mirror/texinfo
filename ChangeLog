@@ -1,5 +1,11 @@
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/Convert/InfoNonXS.pm (format_ref): use args list
+	instead of contents for node argument.  Rename $node_arg variable as
+	$arg_node.
+
+2026-12-28  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Texinfo/OutputUnits.pm (output_unit_texi): add missing type
 	to Texinfo::TreeElement::new call.
 
