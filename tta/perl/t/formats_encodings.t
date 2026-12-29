@@ -11,8 +11,6 @@ use Texinfo::XSLoader;
 
 require 't/test_utils.pl';
 
-my $XS_convert = Texinfo::XSLoader::XS_modules_enabled();
-
 # do not use @node Top as it is ignored in LaTeX output
 my $accents_text = '@node first
 @top top
@@ -117,212 +115,6 @@ my $weird_accents_text = '@documentencoding ISO-8859-1
 @={@\'{@`{r}}}
 ';
 
-my $at_commands_in_refs_text = '@node Top
-@top Top
-
-@menu
-* @- @{ @}::
-* @  @	 @! @* @. @: .@: @? @@::
-* @atchar{} @lbracechar{} @rbracechar{} @backslashchar{} @hashchar{}::
-* @LaTeX{} @TeX{} @comma{} @dots{} @enddots{}::
-* @error{} @euro{} @exclamdown{}::
-* @ordf{} @ordm{} @questiondown{}::
-* a@tie{}b @today{} @aa{}::
-* @AA{} @ae{} @oe{} @AE{} @OE{} @o{} @O{} @ss{} @l{} @L{} @DH{} @dh{} @th{}::
-* @"{a} @~{e} @^{@dotless{i}} @^{a} @`{a} @\'e @,{c} @={e} @ringaccent{e} @H{e} @ogonek{e}::
-* @dotaccent{e} @u{e} @ubaraccent{e} @udotaccent{e} @v{e} @dotless{j} @tieaccent{ee}::
-* @dotless{i} @`{@=E} @,{@\'C}::
-* @quotedblleft{} @quotedblright{} @quoteleft{} @quoteright{} @quotedblbase{} @quotesinglbase{}::
-* @guillemetleft{} @guillemetright{} @guillemotleft{} @guillemotright{} @guilsinglleft{} @guilsinglright{}::
-* `` \'\' --- -- ` \'::
-* @acronym{AAA, fff} @acronym{AAA} @acronym{BBB}::
-* @abbr{CCC, rrr} @abbr{CCC} @abbr{DDD}::
-* @email{someone@@somewher, the someone} @email{no_explain@@there}::
-* @image{f--ile1}  @image{f--ile,aze,az,alt,e--xt}::
-* @verb{. @ {} . .}::
-* @cite{cite @asis{asis}} @w{in @@w @b{b}} @r{in r} @sc{sc} @strong{str} @t{t} @var{var} @dfn{dfn} @i{i}::
-* @env{env} @code{code} @option{option} @samp{samp} @command{command} @file{file} @kbd{C-x @key{ESC}}::
-* 8.27@dmn{in}::
-* @sansserif{sansserif} @slanted{slanted}::
-* @indicateurl{indicateurl}::
-* @sub{g}H 3@sup{rd}::
-* @url{http://somewhere_aaa} @url{url, text} @uref{/man.cgi/1/ls,,ls}::
-@end menu
-
-@node @- @{ @}
-@chapter @- @{ @}
-
-@node @  @	 @! @* @. @: .@: @? @@
-@chapter @  @	 @! @* @. @: .@: @? @@
-
-@node @atchar{} @lbracechar{} @rbracechar{} @backslashchar{} @hashchar{}
-@chapter @atchar{} @lbracechar{} @rbracechar{} @backslashchar{} @hashchar{}
-
-@node @LaTeX{} @TeX{} @comma{} @dots{} @enddots{}
-@chapter @LaTeX{} @TeX{} @comma{} @dots{} @enddots{}
-
-@node @error{} @euro{} @exclamdown{}
-@chapter @error{} @euro{} @exclamdown{}
-
-@node @ordf{} @ordm{} @questiondown{}
-@chapter @ordf{} @ordm{} @questiondown{}
-
-@node a@tie{}b @today{} @aa{}
-@chapter a@tie{}b @today{} @aa{}
-
-@node @AA{} @ae{} @oe{} @AE{} @OE{} @o{} @O{} @ss{} @l{} @L{} @DH{} @dh{} @th{}
-@chapter @AA{} @ae{} @oe{} @AE{} @OE{} @o{} @O{} @ss{} @l{} @L{} @DH{} @dh{} @th{}
-
-@node @"{a} @~{e} @^{@dotless{i}} @^{a} @`{a} @\'e @,{c} @={e} @ringaccent{e} @H{e} @ogonek{e}
-@chapter  @"{a} @~{e} @^{@dotless{i}} @^{a} @`{a} @\'e @,{c} @={e} @ringaccent{e} @H{e} @ogonek{e}
-
-@node @dotaccent{e} @u{e} @ubaraccent{e} @udotaccent{e} @v{e} @dotless{j} @tieaccent{ee}
-@chapter @dotaccent{e} @u{e} @ubaraccent{e} @udotaccent{e} @v{e} @dotless{j} @tieaccent{ee}
-
-@node @dotless{i} @`{@=E} @,{@\'C}
-@chapter @dotless{i} @`{@=E} @,{@\'C}
-
-@node @quotedblleft{} @quotedblright{} @quoteleft{} @quoteright{} @quotedblbase{} @quotesinglbase{}
-@chapter @quotedblleft{} @quotedblright{} @quoteleft{} @quoteright{} @quotedblbase{} @quotesinglbase{}
-
-@node @guillemetleft{} @guillemetright{} @guillemotleft{} @guillemotright{} @guilsinglleft{} @guilsinglright{}
-@chapter @guillemetleft{} @guillemetright{} @guillemotleft{} @guillemotright{} @guilsinglleft{} @guilsinglright{}
-
-@node `` \'\' --- -- ` \'
-@chapter `` \'\' --- -- ` \'
-
-@node @acronym{AAA, fff} @acronym{AAA} @acronym{BBB}
-@chapter @acronym{AAA, fff} @acronym{AAA} @acronym{BBB}
-
-@node @abbr{CCC, rrr} @abbr{CCC} @abbr{DDD}
-@ifnottex
-@chapter @abbr{CCC, rrr} @abbr{CCC} @abbr{DDD}
-@end ifnottex
-
-@node @email{someone@@somewher, the someone} @email{no_explain@@there}
-@chapter @email{someone@@somewher, the someone} @email{no_explain@@there}
-
-@node @image{f--ile1}  @image{f--ile,aze,az,alt,e--xt}
-@ifnottex
-@chapter @image{f--ile1}  @image{f--ile,aze,az,alt,e--xt}
-@end ifnottex
-
-@node @verb{. @ {} . .}
-@ifnottex
-@chapter @verb{. @ {} . .}
-@end ifnottex
-
-@node @cite{cite @asis{asis}} @w{in @@w @b{b}} @r{in r} @sc{sc} @strong{str} @t{t} @var{var} @dfn{dfn} @i{i}
-@chapter @cite{cite @asis{asis}} @w{in @@w @b{b}} @r{in r} @sc{sc} @strong{str} @t{t} @var{var} @dfn{dfn} @i{i}
-
-@node @env{env} @code{code} @option{option} @samp{samp} @command{command} @file{file} @kbd{C-x @key{ESC}}
-@chapter @env{env} @code{code} @option{option} @samp{samp} @command{command} @file{file} @kbd{C-x @key{ESC}}
-
-@node 8.27@dmn{in}
-@chapter 8.27@dmn{in}
-
-@node @sansserif{sansserif} @slanted{slanted}
-@chapter @sansserif{sansserif} @slanted{slanted}
-
-@node @indicateurl{indicateurl}
-@chapter @indicateurl{indicateurl}
-
-@node @sub{g}H 3@sup{rd}
-@chapter @sub{g}H 3@sup{rd}
-
-@node @url{http://somewhere_aaa} @url{url, text} @uref{/man.cgi/1/ls,,ls}
-@chapter @url{http://somewhere_aaa} @url{url, text} @uref{/man.cgi/1/ls,,ls}
-
-@ref{@- @{ @}}
-
-@ref{@  @	 @! @* @. @: .@: @? @@}
-
-@ref{@atchar{} @lbracechar{} @rbracechar{} @backslashchar{} @hashchar{}}
-
-@ref{@LaTeX{} @TeX{} @comma{} @dots{} @enddots{}}
-
-@ref{@error{} @euro{} @exclamdown{}}
-
-@ref{@ordf{} @ordm{} @questiondown{}}
-
-@ref{a@tie{}b @today{} @aa{}}
-
-@ref{@AA{} @ae{} @oe{} @AE{} @OE{} @o{} @O{} @ss{} @l{} @L{} @DH{} @dh{} @th{}}
-
-@ref{@"{a} @~{e} @^{@dotless{i}} @^{a} @`{a} @\'e @,{c} @={e} @ringaccent{e} @H{e} @ogonek{e}}
-
-@ref{@dotaccent{e} @u{e} @ubaraccent{e} @udotaccent{e} @v{e} @dotless{j} @tieaccent{ee}}
-
-@ref{@dotless{i} @`{@=E} @,{@\'C}}
-
-@ref{@quotedblleft{} @quotedblright{} @quoteleft{} @quoteright{} @quotedblbase{} @quotesinglbase{}}
-
-@ref{@guillemetleft{} @guillemetright{} @guillemotleft{} @guillemotright{} @guilsinglleft{} @guilsinglright{}}
-
-@ref{`` \'\' --- -- ` \'}
-
-@ref{@acronym{AAA, fff} @acronym{AAA} @acronym{BBB}}
-
-@ifnottex
-@ref{@abbr{CCC, rrr} @abbr{CCC} @abbr{DDD}}
-@end ifnottex
-
-@ref{@email{someone@@somewher, the someone} @email{no_explain@@there}}
-
-@ifnottex
-@ref{@image{f--ile1}  @image{f--ile,aze,az,alt,e--xt}}
-
-@ref{@verb{. @ {} . .}}
-@end ifnottex
-
-@ref{@cite{cite @asis{asis}} @w{in @@w @b{b}} @r{in r} @sc{sc} @strong{str} @t{t} @var{var} @dfn{dfn} @i{i}}
-
-@ref{@env{env} @code{code} @option{option} @samp{samp} @command{command} @file{file} @kbd{C-x @key{ESC}}}
-
-@ref{8.27@dmn{in}}
-
-@ref{@sansserif{sansserif} @slanted{slanted}}
-
-@ref{@indicateurl{indicateurl}}
-
-@ref{@sub{g}H 3@sup{rd}}
-
-@ref{@url{http://somewhere_aaa} @url{url, text} @uref{/man.cgi/1/ls,,ls}}
-
-';
-
-# with @-commands with different transliteration in C and Perl
-my $at_commands_in_refs_text_no_translit = $at_commands_in_refs_text .
-'@ref{@bullet{} @copyright{} @equiv{}}
-
-@ref{@geq{} @leq{} @arrow{} @expansion{} @minus{}}
-
-@ref{@point{} @pounds{} @print{} @registeredsymbol{} @result{}}
-
-@ref{@textdegree{} @TH{}}
-
-
-@menu
-* @bullet{} @copyright{} @equiv{}::
-* @geq{} @leq{} @arrow{} @expansion{} @minus{}::
-* @point{} @pounds{} @print{} @registeredsymbol{} @result{}::
-* @textdegree{} @TH{}::
-@end menu
-
-@node @bullet{} @copyright{} @equiv{}
-@section @bullet{} @copyright{} @equiv{}
-
-@node @geq{} @leq{} @arrow{} @expansion{} @minus{}
-@section @geq{} @leq{} @arrow{} @expansion{} @minus{}
-
-@node @point{} @pounds{} @print{} @registeredsymbol{} @result{}
-@section @point{} @pounds{} @print{} @registeredsymbol{} @result{}
-
-@node @textdegree{} @TH{}
-@section @textdegree{} @TH{}
-
-';
-
 my @test_cases = (
 ['documentencoding_utf8_and_insertions',
 '@documentencoding utf-8
@@ -387,7 +179,8 @@ $accents_text, {}, {'ENABLE_ENCODING' => 1, 'OUTPUT_CHARACTERS' => 1}
 "],
 # numerous LaTeX formatting errors
 ['at_commands_in_refs',
-$at_commands_in_refs_text_no_translit,
+# with @-commands with different transliteration in C and Perl
+undef, {'test_file' => 'at_commands_in_refs_full.texi',},
  {},
  {'TEST' => 1}], # TEST => 1 triggers @today constant expansion for diffs
 );
@@ -438,20 +231,17 @@ undef, {'test_file' => 'japanese_shift_jis.texi',
 undef, {'test_file' => 'char_utf8_latin1_in_refs.texi',},
 {'TRANSLITERATE_FILE_NAMES' => 0},
 ],
+# transliteration is tested in tests "other"
 ['char_latin1_latin1_in_refs',
-undef, {'test_file' => 'char_latin1_latin1_in_refs.texi',
-  'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
-# to test transliteration too
-{'TRANSLITERATE_FILE_NAMES' => 1},
+undef, {'test_file' => 'char_latin1_latin1_in_refs.texi',},
+{'TRANSLITERATE_FILE_NAMES' => 0},
 ],
 # This is interesting to test OUTPUT_ENCODING_NAME, but also
 # to have a test with latin1 for formats that specify an output
 # encoding, such as LaTeX
 ['char_latin1_latin1_in_refs_output_encoding_latin1',
-undef, {'test_file' => 'char_latin1_latin1_in_refs.texi',
-  'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
-# to test transliteration too
-{'TRANSLITERATE_FILE_NAMES' => 1,
+undef, {'test_file' => 'char_latin1_latin1_in_refs.texi',},
+{'TRANSLITERATE_FILE_NAMES' => 0,
  'OUTPUT_ENCODING_NAME' => 'ISO-8859-1'},
 ],
 ['char_us_ascii_latin1_in_refs',
@@ -460,27 +250,18 @@ undef, {'test_file' => 'char_us_ascii_latin1_in_refs.texi',},
 {'TRANSLITERATE_FILE_NAMES' => 0},
 ],
 ['at_commands_in_refs_utf8',
-'@setfilename at_commands_in_refs_utf8.info
-@documentencoding utf-8
-
-'.
-$at_commands_in_refs_text,
-{'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
+undef, {'test_file' => 'at_commands_in_refs_utf8.texi',},
+{},
  # TEST => 1 triggers @today constant expansion for diffs
 {'TEST' => 1,
- # interesting to test transliteration too
- 'TRANSLITERATE_FILE_NAMES' => 1}],
+ 'TRANSLITERATE_FILE_NAMES' => 0}],
 ['at_commands_in_refs_latin1',
-'@setfilename at_commands_in_refs_latin1.info
-@documentencoding ISO-8859-15
-
-'.
-$at_commands_in_refs_text,
-{'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
+undef, {'test_file' => 'at_commands_in_refs_latin1.texi',},
+{},
  # TEST => 1 triggers @today constant expansion for diffs
 {'TEST' => 1,
  # interesting to test transliteration too
- 'TRANSLITERATE_FILE_NAMES' => 1}],
+ 'TRANSLITERATE_FILE_NAMES' => 0}],
 );
 
 my %info_tests = (

@@ -197,7 +197,11 @@ type_other_one_perl_test_files_generated_list =  \
     test_scripts/translit_perl_equivalent_transliterated_nodes.sh \
     test_scripts/translit_perl_char_latin2_latin2_in_refs.sh \
     test_scripts/translit_perl_char_us_ascii_latin1_in_refs.sh \
-    test_scripts/translit_perl_char_utf8_latin1_in_refs.sh
+    test_scripts/translit_perl_char_utf8_latin1_in_refs.sh \
+    test_scripts/translit_perl_char_latin1_latin1_in_refs.sh \
+    test_scripts/translit_perl_char_latin1_latin1_in_refs_output_encoding_latin1.sh \
+    test_scripts/translit_perl_at_commands_in_refs_utf8.sh \
+    test_scripts/translit_perl_at_commands_in_refs_latin1.sh
 
 # list of native type base test files
 type_base_one_native_test_files_generated_list =  \
@@ -370,5 +374,9 @@ type_other_one_native_test_files_generated_list =  \
     test_scripts/translit_native_equivalent_transliterated_nodes.sh \
     test_scripts/translit_native_char_latin2_latin2_in_refs.sh \
     test_scripts/translit_native_char_us_ascii_latin1_in_refs.sh \
-    test_scripts/translit_native_char_utf8_latin1_in_refs.sh
+    test_scripts/translit_native_char_utf8_latin1_in_refs.sh \
+    test_scripts/translit_native_char_latin1_latin1_in_refs.sh \
+    test_scripts/translit_native_char_latin1_latin1_in_refs_output_encoding_latin1.sh \
+    test_scripts/translit_native_at_commands_in_refs_utf8.sh \
+    test_scripts/translit_native_at_commands_in_refs_latin1.sh
 

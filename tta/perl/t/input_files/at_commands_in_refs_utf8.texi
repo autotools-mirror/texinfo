@@ -1,0 +1,4 @@
+@setfilename at_commands_in_refs_utf8.info
+@documentencoding utf-8
+
+@include at_commands_in_refs.texi

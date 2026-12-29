@@ -60,3 +60,10 @@ char_us_ascii_latin1_in_refs ../../perl/t/input_files/char_us_ascii_latin1_in_re
 
 char_utf8_latin1_in_refs ../../perl/t/input_files/char_utf8_latin1_in_refs.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1
 
+char_latin1_latin1_in_refs ../../perl/t/input_files/char_latin1_latin1_in_refs.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1
+
+char_latin1_latin1_in_refs_output_encoding_latin1 ../../perl/t/input_files/char_latin1_latin1_in_refs.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1 -c OUTPUT_ENCODING_NAME=ISO-8859-1
+
+at_commands_in_refs_utf8 ../../perl/t/input_files/at_commands_in_refs_utf8.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1
+
+at_commands_in_refs_latin1 ../../perl/t/input_files/at_commands_in_refs_latin1.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1

@@ -860,7 +860,8 @@ sub test($$) {
   }
 
   my $completed_parser_options =
-          {'INCLUDE_DIRECTORIES' => [$srcdir.'/t/include/'],
+          {'INCLUDE_DIRECTORIES' => [$srcdir.'/t/include/',
+                                     $srcdir.'/../tests/'],
             %$parser_options};
   $completed_parser_options->{'DEBUG'} = $debug if (defined($debug));
 

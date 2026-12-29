@@ -1,0 +1,2 @@
+@include at_commands_in_refs.texi
+@include at_commands_in_refs_no_translit.texi

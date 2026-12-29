@@ -1,5 +1,31 @@
 2026-12-29  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Makefile.am (test_files), tta/perl/t/formats_encodings.t
+	(at_commands_in_refs_utf8, at_commands_in_refs_latin1)
+	(at_commands_in_refs), tta/perl/t/test_utils.pl (test),
+	tta/perl/t/include/at_commands_in_refs_no_translit.texi,
+	tta/perl/t/input_files/at_commands_in_refs_full.texi,
+	tta/perl/t/input_files/at_commands_in_refs_latin1.texi,
+	tta/perl/t/input_files/at_commands_in_refs_utf8.texi,
+	tta/tests/at_commands_in_refs.texi, tta/tests/Makefile.am
+	(EXTRA_DIST): replace variables and variables concatenation by input
+	files and @include used.  Put an include file in tests to be able to
+	include it from the command tests.  Add the directory in includes for
+	t/*.t tests.
+
+	* tta/tests/Makefile.onetst, tta/tests/translit/list-of-tests
+	(char_latin1_latin1_in_refs)
+	(char_latin1_latin1_in_refs_output_encoding_latin1)
+	(at_commands_in_refs_utf8, at_commands_in_refs_latin1): add
+	tests with transliteration based on t/formats_encodings.t tests.
+
+	* tta/perl/t/formats_encodings.t (char_latin1_latin1_in_refs)
+	(char_latin1_latin1_in_refs_output_encoding_latin1)
+	(at_commands_in_refs_utf8, at_commands_in_refs_latin1),
+	tta/perl/t/test_files_generated_list.txt: remove transliteration.
+
+2026-12-29  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/tests/Makefile.onetst, tta/tests/translit/list-of-tests
 	(char_latin2_latin2_in_refs, char_us_ascii_latin1_in_refs)
 	(char_utf8_latin1_in_refs): add tests with transliteration based on

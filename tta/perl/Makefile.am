@@ -189,6 +189,7 @@ test_files = \
  t/README \
  t/include/a.txt \
  t/include/aa.txt \
+ t/include/at_commands_in_refs_no_translit.texi \
  t/include/chapter_char_latin2_latin2_in_refs.texi \
  t/include/chapter_chinese_mixed_with_en.texi \
  t/include/chapter_chinese_mixed_with_en_EUC_CN.texi \
@@ -280,6 +281,9 @@ test_files = \
  t/init/unknown_custom_variable.pm \
  t/test_utils.pl \
  t/input_files/all_spaces.texi \
+ t/input_files/at_commands_in_refs_full.texi \
+ t/input_files/at_commands_in_refs_latin1.texi \
+ t/input_files/at_commands_in_refs_utf8.texi \
  t/input_files/bib-example.texi \
  t/input_files/char_utf8_latin1_in_refs.texi \
  t/input_files/char_latin1_latin1_in_refs.texi \
