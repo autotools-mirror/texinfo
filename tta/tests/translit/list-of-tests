@@ -1,7 +1,7 @@
 
 # references without transliteration
 # there are special spaces in test file that requires a Perl recent
-# enough that with /a in regex.
+# enough with /a in regex (> 5.014).
 # there is a CRLF in the test file (tests for a CR that happens to be
 # at the end of the line).
 # CHECK_NORMAL_MENU_STRUCTURE is unset, as the node names in error messages
@@ -18,7 +18,7 @@ in_menu_only_special_spaces_node_menu_info ../../perl/t/input_files/in_menu_only
 
 # reference without transliteration
 # there are special spaces in test file that requires a Perl recent
-# enough that with /a in regex.
+# enough with /a in regex (> 5.014).
 # Errors file needs to be ignored as the node names in error messages are
 # not reproducible, as there are non-ascii characters (in a C locale).
 reference_to_only_special_spaces_node_html_no_translit ../../perl/t/input_files/reference_to_only_special_spaces_node.texi -D 'nonreproducibleerrors Non reproducible errors' -D 'needaregexflag Need collation compatibility' --html
@@ -27,6 +27,24 @@ reference_to_only_special_spaces_node_html ../../perl/t/input_files/reference_to
 
 # transliteration should not make a difference for Info
 reference_to_only_special_spaces_node_info ../../perl/t/input_files/reference_to_only_special_spaces_node.texi -D 'nonreproducibleerrors Non reproducible errors' -D 'needaregexflag Need collation compatibility' --info
+
+
+# reference without transliteration
+# LINE TABULATION special spaces in test file requires a Perl recent
+# enough with this character in /a (> 5.018)
+# there is a CRLF in the test file (tests for a CR that happens to be
+# at the end of the line).
+# NOTE transliteration of some spaces in chapter arguments are different
+# with Perl and iconv, therefore the corresponding Texinfo code is
+# commented out in the input file.  Other differences in other names
+# in transliteration between Perl and iconv remain, such that only
+# pure Perl lead comparable results.
+only_special_spaces_node_html_no_translit ../../perl/t/input_files/only_special_spaces_node.texi -D 'needcrlfleftasis Need CRLF left as is' -D 'needlinetabina Need collation compatibility' --html
+
+only_special_spaces_node_html ../../perl/t/input_files/only_special_spaces_node.texi -D 'needcrlfleftasis Need CRLF left as is' -D 'needlinetabina Need collation compatibility' -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1
+
+# transliteration should not make a difference for Info
+only_special_spaces_node_info ../../perl/t/input_files/only_special_spaces_node.texi -D 'needcrlfleftasis Need CRLF left as is' -D 'needlinetabina Need collation compatibility' --info
 
 
 equivalent_transliterated_nodes equivalent_transliterated_nodes.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1 -c FORMAT_MENU=menu

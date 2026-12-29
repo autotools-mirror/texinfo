@@ -53,6 +53,7 @@ check_need_non_ascii_file_names ()
 }
 
 # also used for need for /a regex flag
+# also used for need for LINE TABULATION in /a
 check_unicode_collate_ok ()
 {
   if echo "$remaining" | grep 'Need collation compatibility' >/dev/null; then

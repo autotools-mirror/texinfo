@@ -189,6 +189,9 @@ type_other_one_perl_test_files_generated_list =  \
     test_scripts/translit_perl_reference_to_only_special_spaces_node_html_no_translit.sh \
     test_scripts/translit_perl_reference_to_only_special_spaces_node_html.sh \
     test_scripts/translit_perl_reference_to_only_special_spaces_node_info.sh \
+    test_scripts/translit_perl_only_special_spaces_node_html_no_translit.sh \
+    test_scripts/translit_perl_only_special_spaces_node_html.sh \
+    test_scripts/translit_perl_only_special_spaces_node_info.sh \
     test_scripts/translit_perl_equivalent_transliterated_nodes.sh
 
 # list of native type base test files
@@ -354,5 +357,8 @@ type_other_one_native_test_files_generated_list =  \
     test_scripts/translit_native_reference_to_only_special_spaces_node_html_no_translit.sh \
     test_scripts/translit_native_reference_to_only_special_spaces_node_html.sh \
     test_scripts/translit_native_reference_to_only_special_spaces_node_info.sh \
+    test_scripts/translit_native_only_special_spaces_node_html_no_translit.sh \
+    test_scripts/translit_native_only_special_spaces_node_html.sh \
+    test_scripts/translit_native_only_special_spaces_node_info.sh \
     test_scripts/translit_native_equivalent_transliterated_nodes.sh
 

@@ -1,5 +1,18 @@
 2026-12-29  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/tests/Makefile.onetst, tta/tests/translit/list-of-tests
+	(only_special_spaces_node_html_no_translit)
+	(only_special_spaces_node_html, only_special_spaces_node_info): add
+	tests based on t/40moresectioning.t
+	only_special_spaces_node_transliterate test.
+
+	* tta/perl/t/40moresectioning.t,
+	tta/perl/t/test_files_generated_list.txt: remove
+	only_special_spaces_node_transliterate test.  Change skip text for
+	CRLF.
+
+2026-12-29  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/tests/translit/Makefile.am (EXTRA_DIST),
 	tta/tests/translit/equivalent_transliterated_nodes.texi,
 	tta/tests/translit/list-of-tests (equivalent_transliterated_nodes),

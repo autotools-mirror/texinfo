@@ -2483,7 +2483,6 @@ t/results/moresectioning/non_automatic_internal_top_node_up.pl
 t/results/moresectioning/non_automatic_top_node_up_and_url.pl
 t/results/moresectioning/non_automatic_top_node_up_url.pl
 t/results/moresectioning/only_special_spaces_node.pl
-t/results/moresectioning/only_special_spaces_node_transliterate.pl
 t/results/moresectioning/placed_things_before_element.pl
 t/results/moresectioning/placed_things_before_element_no_use_node.pl
 t/results/moresectioning/placed_things_before_node.pl
