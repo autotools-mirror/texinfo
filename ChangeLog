@@ -1,5 +1,12 @@
 2026-12-29  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/swig/perl/Makefile.am (all-local, .libs/auto/Texinfo): add the
+	.libs/auto/Texinfo as a target for copying the .libs directory as
+	Texinfo in .libs/auto, to avoid having the rule being triggered each
+	time make is run.
+
+2026-12-29  Patrice Dumas  <pertusus@free.fr>
+
 	escape carriage return in tests text output
 
 	* tta/C/main/debug.c (debug_protect_eol),

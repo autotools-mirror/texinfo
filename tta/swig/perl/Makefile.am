@@ -55,7 +55,9 @@ endif
 #	$(MKDIR_P) .libs/auto
 #	$(LN_S) .. .libs/auto/Texinfo
 
-all-local: Texinfo.la
+all-local: .libs/auto/Texinfo
+
+.libs/auto/Texinfo: Texinfo.la
 	rm -rf .libs/auto
 	cp -pR .libs libs_Texinfo_copy.$$$$ && $(MKDIR_P) .libs/auto && \
 		 mv libs_Texinfo_copy.$$$$ .libs/auto/Texinfo
