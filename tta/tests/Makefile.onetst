@@ -181,6 +181,13 @@ type_other_one_perl_test_files_generated_list =  \
     test_scripts/other_perl_highlight_syntax_example_default_language.sh \
     test_scripts/other_perl_highlight_syntax_example_latin9.sh \
     test_scripts/info_tex_perl_tex_math_info_math_images.sh \
+    test_scripts/translit_perl_equivalent_transliterated_nodes.sh \
+    test_scripts/translit_perl_transliterated_same_labels_no_translit.sh \
+    test_scripts/translit_perl_transliterated_same_labels.sh \
+    test_scripts/translit_perl_transliterated_names_conflicts_no_translit.sh \
+    test_scripts/translit_perl_transliterated_names_conflicts.sh \
+    test_scripts/translit_perl_simple_only_special_spaces_node_no_translit.sh \
+    test_scripts/translit_perl_simple_only_special_spaces_node.sh \
     test_scripts/translit_perl_in_menu_only_special_spaces_node_menu_html_no_translit.sh \
     test_scripts/translit_perl_in_menu_only_special_spaces_node_menu_plaintext_no_translit.sh \
     test_scripts/translit_perl_in_menu_only_special_spaces_node_menu_html.sh \
@@ -194,14 +201,15 @@ type_other_one_perl_test_files_generated_list =  \
     test_scripts/translit_perl_only_special_spaces_node_info.sh \
     test_scripts/translit_perl_some_at_commands_in_ref_nodes_html_no_translit.sh \
     test_scripts/translit_perl_some_at_commands_in_ref_nodes_html.sh \
-    test_scripts/translit_perl_equivalent_transliterated_nodes.sh \
     test_scripts/translit_perl_char_latin2_latin2_in_refs.sh \
     test_scripts/translit_perl_char_us_ascii_latin1_in_refs.sh \
     test_scripts/translit_perl_char_utf8_latin1_in_refs.sh \
     test_scripts/translit_perl_char_latin1_latin1_in_refs.sh \
     test_scripts/translit_perl_char_latin1_latin1_in_refs_output_encoding_latin1.sh \
     test_scripts/translit_perl_at_commands_in_refs_utf8.sh \
-    test_scripts/translit_perl_at_commands_in_refs_latin1.sh
+    test_scripts/translit_perl_at_commands_in_refs_latin1.sh \
+    test_scripts/translit_perl_node_footnote_use_node.sh \
+    test_scripts/translit_perl_node_footnote_use_node_separate.sh
 
 # list of native type base test files
 type_base_one_native_test_files_generated_list =  \
@@ -358,6 +366,13 @@ type_other_one_native_test_files_generated_list =  \
     test_scripts/other_native_highlight_syntax_example_default_language.sh \
     test_scripts/other_native_highlight_syntax_example_latin9.sh \
     test_scripts/info_tex_native_tex_math_info_math_images.sh \
+    test_scripts/translit_native_equivalent_transliterated_nodes.sh \
+    test_scripts/translit_native_transliterated_same_labels_no_translit.sh \
+    test_scripts/translit_native_transliterated_same_labels.sh \
+    test_scripts/translit_native_transliterated_names_conflicts_no_translit.sh \
+    test_scripts/translit_native_transliterated_names_conflicts.sh \
+    test_scripts/translit_native_simple_only_special_spaces_node_no_translit.sh \
+    test_scripts/translit_native_simple_only_special_spaces_node.sh \
     test_scripts/translit_native_in_menu_only_special_spaces_node_menu_html_no_translit.sh \
     test_scripts/translit_native_in_menu_only_special_spaces_node_menu_plaintext_no_translit.sh \
     test_scripts/translit_native_in_menu_only_special_spaces_node_menu_html.sh \
@@ -371,12 +386,13 @@ type_other_one_native_test_files_generated_list =  \
     test_scripts/translit_native_only_special_spaces_node_info.sh \
     test_scripts/translit_native_some_at_commands_in_ref_nodes_html_no_translit.sh \
     test_scripts/translit_native_some_at_commands_in_ref_nodes_html.sh \
-    test_scripts/translit_native_equivalent_transliterated_nodes.sh \
     test_scripts/translit_native_char_latin2_latin2_in_refs.sh \
     test_scripts/translit_native_char_us_ascii_latin1_in_refs.sh \
     test_scripts/translit_native_char_utf8_latin1_in_refs.sh \
     test_scripts/translit_native_char_latin1_latin1_in_refs.sh \
     test_scripts/translit_native_char_latin1_latin1_in_refs_output_encoding_latin1.sh \
     test_scripts/translit_native_at_commands_in_refs_utf8.sh \
-    test_scripts/translit_native_at_commands_in_refs_latin1.sh
+    test_scripts/translit_native_at_commands_in_refs_latin1.sh \
+    test_scripts/translit_native_node_footnote_use_node.sh \
+    test_scripts/translit_native_node_footnote_use_node_separate.sh
 

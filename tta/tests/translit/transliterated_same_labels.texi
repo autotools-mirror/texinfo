@@ -1,0 +1,32 @@
+@node Top
+@top the top
+
+@menu
+@c * @"i::
+@c * @~{@dotless{i}}::
+@c * @^i::
+* umlaut::
+* circumflex::
+@end menu
+
+@node umlaut
+@chapter umlaut
+
+@menu
+* @"i::
+* @~{@dotless{i}}::
+@end menu
+
+@node @"i
+
+@node @~{@dotless{i}}
+
+@node circumflex
+@chapter circumflex
+
+@menu
+* @^i::
+@end menu
+
+@node @^i
+

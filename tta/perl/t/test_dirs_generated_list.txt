@@ -370,16 +370,12 @@ t/results/html_tests/nodedescription_description
 t/results/html_tests/nodedescription_description/res_html
 t/results/html_tests/nodedescription_description_no_use_nodes
 t/results/html_tests/nodedescription_description_no_use_nodes/res_html
-t/results/html_tests/redirection_same_labels
-t/results/html_tests/redirection_same_labels/res_html
 t/results/html_tests/sectioning_check_menu_structure
 t/results/html_tests/sectioning_check_menu_structure/res_html
 t/results/html_tests/set_unit_file_name_filepath
 t/results/html_tests/set_unit_file_name_filepath/res_html
 t/results/html_tests/simple_only_special_spaces_node
 t/results/html_tests/simple_only_special_spaces_node/res_html
-t/results/html_tests/simple_only_special_spaces_node_no_translit_files
-t/results/html_tests/simple_only_special_spaces_node_no_translit_files/res_html
 t/results/html_tests/simple_only_special_spaces_node_test_split_section
 t/results/html_tests/simple_only_special_spaces_node_test_split_section/res_html
 t/results/html_tests/simplest_test_date_in_header
@@ -412,8 +408,6 @@ t/results/html_tests/top_file_name_and_node_name_collision
 t/results/html_tests/top_file_name_and_node_name_collision/res_html
 t/results/html_tests/top_node_top_contents
 t/results/html_tests/top_node_top_contents/res_html
-t/results/html_tests/transliterated_names_conflicts
-t/results/html_tests/transliterated_names_conflicts/res_html
 t/results/html_tests/undef_split_and_big_rule
 t/results/html_tests/undef_split_and_big_rule/res_html
 t/results/htmlxref

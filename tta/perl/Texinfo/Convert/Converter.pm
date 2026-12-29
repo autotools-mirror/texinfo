@@ -649,10 +649,11 @@ sub node_information_filename($$$) {
   my $filename;
   if (defined($normalized)) {
     if ($self->get_conf('TRANSLITERATE_FILE_NAMES')) {
+      my $label_contents = Texinfo::TreeElement::new({'type' => 'generic_container',
+                      'contents' => $label_element->{'contents'}});
       $filename
-  = Texinfo::Convert::NodeNameNormalization::normalize_transliterate_texinfo(
-     Texinfo::TreeElement::new({'type' => 'generic_container',
-                      'contents' => $label_element->{'contents'}}));
+        = Texinfo::Convert::NodeNameNormalization::normalize_transliterate_texinfo(
+                                           $label_contents);
     } else {
       $filename = $normalized;
     }

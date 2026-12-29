@@ -217,12 +217,11 @@ undef, {'test_file' => 'multiple_include_encodings.texi',
 # test fails on solaris11 with recent Perl, with encoding errors.  Could
 # be because of solaris iconv.  Use conversion from EUC-CN as an evidence
 # for problematic iconv even though it is not the actual issue.
-# No test of transliteration, even though it could have been nice
-# because of differences between C and Perl transliterations.
+# No test of transliteration because of differences between C and Perl
+# transliterations.
 undef, {'test_file' => 'japanese_shift_jis.texi',
         'skip' => $Texinfo::Configure::conversion_from_euc_cn ne 'yes'
          ? 'No conversion from EUC-CN assuming errors with shift_jis' : undef,},
-#{'TRANSLITERATE_FILE_NAMES' => 1},
 ],
 # No test of transliteration, even though it could have been nice
 # because of differences between C and Perl transliterations.

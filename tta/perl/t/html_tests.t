@@ -1257,50 +1257,6 @@ my @file_tests = (
 
 @namedanchor{the spot, named in a way}
 '],
-# test that the node name that goes in the redirection file with
-# TRANSLITERATE_FILE_NAMES is reproducible.
-['redirection_same_labels',
-'@node Top
-@top the top
-
-@menu
-@c * @"i::
-@c * @~{@dotless{i}}::
-@c * @^i::
-* umlaut::
-* circumflex::
-@end menu
-
-@node umlaut
-@chapter umlaut
-
-@menu
-* @"i::
-* @~{@dotless{i}}::
-@end menu
-
-@node @"i
-
-@node @~{@dotless{i}}
-
-@node circumflex
-@chapter circumflex
-
-@menu
-* @^i::
-@end menu
-
-@node @^i
-', {'test_split' => 'section',
-    'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
- {'SPLIT' => 'chapter', 'TRANSLITERATE_FILE_NAMES' => 1}],
-['transliterated_names_conflicts',
-  undef,
-  {'test_file' => 'transliterated_names_conflicts.texi',
-   'test_split' => 'node',
-   'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
-  {'SPLIT' => 'node', 'TRANSLITERATE_FILE_NAMES' => 1},
-],
 ['file_name_conflict_with_section',
 '@node Top
 @top top
@@ -1517,9 +1473,12 @@ $check_htmlxref_text
   undef,
   # also tests for node without section command nor directions after
   # a section, and Top without @top and chapter in menu
-  {'test_file' => 'node_footnote.texi', 'CHECK_NORMAL_MENU_STRUCTURE' => 0,
-   'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
-  {'FORMAT_MENU' => 'menu', 'TRANSLITERATE_FILE_NAMES' => 1}
+  {'test_file' => 'node_footnote.texi', 'CHECK_NORMAL_MENU_STRUCTURE' => 0,},
+  # transliteration would have been needed to have the three nodes with the
+  # same transliterations end up in the same file even when split at node,
+  # but transliteration is not reproducible in C/XS.  Transliteration is
+  # tested in tests "other".
+  {'FORMAT_MENU' => 'menu', 'TRANSLITERATE_FILE_NAMES' => 0,},
 ],
 ['node_footnote_end',
   undef,
@@ -1537,11 +1496,12 @@ $check_htmlxref_text
 ],
 ['node_footnote_use_node_separate',
   undef,
-  {'test_file' => 'node_footnote.texi', 'CHECK_NORMAL_MENU_STRUCTURE' => 0,
-   'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
+  {'test_file' => 'node_footnote.texi', 'CHECK_NORMAL_MENU_STRUCTURE' => 0,},
   {'footnotestyle' => 'separate', 'FORMAT_MENU' => 'menu',
-   # needed to have the three nodes with footnotes end up in the same node
-   'TRANSLITERATE_FILE_NAMES' => 1}
+   # transliteration would have been needed to have the three nodes with
+   # footnotes end up in the same node, but transliteration is not reproducible
+   # in C/XS.  Transliteration is tested in tests "other".
+   'TRANSLITERATE_FILE_NAMES' => 0,},
 ],
 ['simplest_test_date_in_header',
   undef,
@@ -1774,33 +1734,20 @@ $css_init_file_texinfo,],
 $css_init_file_texinfo, {'init_files' => ['test_css_info_functions.pm']}],
 # the objective is not to test the init file, the init files allows
 # to remove navigation in output files to have simpler output easier to
-# interpret.  This was set for a bug with div closed in the wrong file.
+# interpret.
 ['simple_only_special_spaces_node',
 undef, {'test_file' => 'simple_only_special_spaces_node.texi',
         'init_files' => ['no_navigation.pm'],
-         # TODO if Windows condition kept, change the message
-         'skip' => ($] < 5.014 or $XS_convert or $^O eq 'MSWin32') ?
-           '/a flag needed or non reproducible transliteration' : undef,
-       },
-       # split at node is needed to test for the bug, not sure about
-       # TRANSLITERATE_FILE_NAMES, but it is interesting anyway to have
-       # it with special spaces.
-       {'SPLIT' => 'node', 'TRANSLITERATE_FILE_NAMES' => 1}],
-# the objective is not to test the init file, the init files allows
-# to remove navigation in output files to have simpler output easier to
-# interpret.
-['simple_only_special_spaces_node_no_translit_files',
-undef, {'test_file' => 'simple_only_special_spaces_node.texi',
-        'init_files' => ['no_navigation.pm'],
-         # TODO if Windows condition kept, change the message
-        'skip' => ($] < 5.014 or $^O eq 'MSWin32') ? 'Perl too old: /a regex flag needed' : undef,
+        'skip' => ($] < 5.014 or $^O eq 'MSWin32') ?
+              '/a regex flag needed or CRLF not left as-is' : undef,
        },
        {'SPLIT' => 'node', 'TRANSLITERATE_FILE_NAMES' => 0}],
 ['simple_only_special_spaces_node_test_split_section',
 undef, {'test_file' => 'simple_only_special_spaces_node.texi',
-         # TODO if Windows condition kept, change the message
-        'skip' => ($] < 5.014 and not $use_XS or $^O eq 'MSWin32')
-                   ? 'Perl too old: /a regex flag needed' : undef,
+         # If XS is used the Perl code requiring /a is not run at all
+         # so the test does not need to be skipped
+        'skip' => (($] < 5.014 and not $use_XS) or $^O eq 'MSWin32')
+                   ? '/a regex flag needed or CRLF not left as-is' : undef,
         'test_split' => 'section',
        },
 ],
