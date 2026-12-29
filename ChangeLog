@@ -1,5 +1,10 @@
 2026-12-29  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/t/09indices.t (test_sorting_symbols): use C collation
+	result as the reference.
+
+2026-12-29  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/tests/Makefile.onetst, tta/tests/translit/Makefile.am
 	(EXTRA_DIST), tta/tests/translit/list-of-tests
 	(transliterated_same_labels_no_translit)
