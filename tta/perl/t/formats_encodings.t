@@ -402,17 +402,9 @@ $latin1_accents_text, {}, {'ENABLE_ENCODING' => 1, 'OUTPUT_CHARACTERS' => 1}
 # and in skip conditions homogeneous blocks, to get readable
 # comparisons of debugging output.
 my @file_tests = (
-['char_us_ascii_latin1_in_refs_no_translit_files',
-undef, {'test_file' => 'char_us_ascii_latin1_in_refs.texi'},
-# to test without transliteration too
-{'TRANSLITERATE_FILE_NAMES' => 0},
-],
-# On NetBSD it seems that there is no transliteration at all
 ['char_latin2_latin2_in_refs',
-undef, {'test_file' => 'char_latin2_latin2_in_refs.texi',
-        'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
-# to test transliteration too
-{'TRANSLITERATE_FILE_NAMES' => 1},
+undef, {'test_file' => 'char_latin2_latin2_in_refs.texi',},
+{'TRANSLITERATE_FILE_NAMES' => 0},
 ],
 ['sample_utf8',
 undef, {'test_file' => 'sample_utf8.texi'},
@@ -441,11 +433,10 @@ undef, {'test_file' => 'japanese_shift_jis.texi',
 ],
 # No test of transliteration, even though it could have been nice
 # because of differences between C and Perl transliterations.
+# transliteration is tested in tests "other"
 ['char_utf8_latin1_in_refs',
-undef, {'test_file' => 'char_utf8_latin1_in_refs.texi',
-  'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
-# to test transliteration too
-{'TRANSLITERATE_FILE_NAMES' => 1},
+undef, {'test_file' => 'char_utf8_latin1_in_refs.texi',},
+{'TRANSLITERATE_FILE_NAMES' => 0},
 ],
 ['char_latin1_latin1_in_refs',
 undef, {'test_file' => 'char_latin1_latin1_in_refs.texi',
@@ -464,10 +455,9 @@ undef, {'test_file' => 'char_latin1_latin1_in_refs.texi',
  'OUTPUT_ENCODING_NAME' => 'ISO-8859-1'},
 ],
 ['char_us_ascii_latin1_in_refs',
-undef, {'test_file' => 'char_us_ascii_latin1_in_refs.texi',
-  'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
-# to test transliteration too
-{'TRANSLITERATE_FILE_NAMES' => 1},
+undef, {'test_file' => 'char_us_ascii_latin1_in_refs.texi',},
+# transliteration is not reproducible, tested in tests "other"
+{'TRANSLITERATE_FILE_NAMES' => 0},
 ],
 ['at_commands_in_refs_utf8',
 '@setfilename at_commands_in_refs_utf8.info

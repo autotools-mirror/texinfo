@@ -52,3 +52,11 @@ some_at_commands_in_ref_nodes_html_no_translit some_at_commands_in_ref_nodes.tex
 some_at_commands_in_ref_nodes_html some_at_commands_in_ref_nodes.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1
 
 equivalent_transliterated_nodes equivalent_transliterated_nodes.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1 -c FORMAT_MENU=menu
+
+# On NetBSD it seems that there is no transliteration at all
+char_latin2_latin2_in_refs ../../perl/t/input_files/char_latin2_latin2_in_refs.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1
+
+char_us_ascii_latin1_in_refs ../../perl/t/input_files/char_us_ascii_latin1_in_refs.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1
+
+char_utf8_latin1_in_refs ../../perl/t/input_files/char_utf8_latin1_in_refs.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1
+
