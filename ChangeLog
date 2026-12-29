@@ -1,5 +1,9 @@
 2026-12-29  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Makefile.am (test_files): remove spaces_in_line_breaks.init.
+
+2026-12-29  Patrice Dumas  <pertusus@free.fr>
+
 	new translit other tests directory for tests needing transliteration
 
 	* tta/tests/run_parser_all.sh
