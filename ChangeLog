@@ -1,5 +1,19 @@
 2026-12-29  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/tests/Makefile.onetst,
+	tta/tests/translit/some_at_commands_in_ref_nodes.texi,
+	tta/tests/translit/Makefile.am (EXTRA_DIST),
+	tta/tests/translit/list-of-tests
+	(some_at_commands_in_ref_nodes_html_no_translit)
+	(some_at_commands_in_ref_nodes_html): add tests based on
+	t/converters_tests.t some_at_commands_in_ref_nodes_transliterate.
+
+	* tta/perl/t/converters_tests.t,
+	tta/perl/t/test_files_generated_list.txt: remove
+	some_at_commands_in_ref_nodes_transliterate test.
+
+2026-12-29  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/tests/Makefile.onetst, tta/tests/translit/list-of-tests
 	(only_special_spaces_node_html_no_translit)
 	(only_special_spaces_node_html, only_special_spaces_node_info): add

@@ -262,7 +262,6 @@ t/results/converters_tests/simplest_test_prefix/res_latex/truc.tex
 t/results/converters_tests/simplest_test_prefix/res_plaintext/simplest_test_prefix.txt
 t/results/converters_tests/simplest_test_prefix/res_xml/truc.xml
 t/results/converters_tests/some_at_commands_in_ref_nodes.pl
-t/results/converters_tests/some_at_commands_in_ref_nodes_transliterate.pl
 t/results/converters_tests/sp_empty_lines_1_no_arg_zero.pl
 t/results/converters_tests/sp_in_example.pl
 t/results/converters_tests/spaces_in_empty_node_names.pl
