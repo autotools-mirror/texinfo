@@ -1,5 +1,13 @@
 2026-12-29  Patrice Dumas  <pertusus@free.fr>
 
+	escape carriage return in tests text output
+
+	* tta/C/main/debug.c (debug_protect_eol),
+	tta/perl/Texinfo/ManipulateTree.pm (_debug_protect_eol): escape
+	carriage returns with a backslash.
+
+2026-12-29  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/t/09indices.t (test_sorting_symbols): use C collation
 	result as the reference.
 

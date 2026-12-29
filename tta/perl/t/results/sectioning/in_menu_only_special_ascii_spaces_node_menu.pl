@@ -33,7 +33,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node_menu'} = '*document_ro
     *line_arg C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 in_menu_only_special_ascii_spaces_node.texi:l5
-    {normal_text:* '."\r".'}
+    {normal_text:* \\r}
     *menu_entry_node
     {normal_text:::}
     *menu_entry_description C1
@@ -56,7 +56,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node_menu'} = '*document_ro
  *normal_command@node C1 in_menu_only_special_ascii_spaces_node.texi:l9
   *arguments_line C1
    *line_arg C1
-    {ignorable_leading_space: '."\r".'\\n}
+    {ignorable_leading_space: \\r\\n}
  *normal_command@chapter C2 in_menu_only_special_ascii_spaces_node.texi:l10 {CARRIAGE RETURN|'."\r".'|}
  |section_heading_number:{1}
  |section_level:{1}
@@ -65,7 +65,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node_menu'} = '*document_ro
   *arguments_line C1
    *line_arg C3
     {ignorable_leading_space: }
-    {normal_text:CARRIAGE RETURN|'."\r".'|}
+    {normal_text:CARRIAGE RETURN|\\r|}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_ascii_spaces_node.texi:l12

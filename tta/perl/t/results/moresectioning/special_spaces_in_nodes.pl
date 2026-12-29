@@ -68,7 +68,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{CARRIAGE-RETURN_007c-_007c}
-     {normal_text:CARRIAGE RETURN|'."\r".'|}
+     {normal_text:CARRIAGE RETURN|\\r|}
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -155,7 +155,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
   *arguments_line C1
    *line_arg C3
     {ignorable_leading_space: }
-    {normal_text:CARRIAGE RETURN|'."\r".'|}
+    {normal_text:CARRIAGE RETURN|\\r|}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 special_spaces_in_nodes.texi:l24 {NEXT LINE (NEL)|| NO-BREAK SPACE| | OGHAM SPACE MARK| |}

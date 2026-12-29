@@ -54,7 +54,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
    {normal_text:|\\n}
   {empty_line:\\n}
   *paragraph C1
-   {normal_text:CARRIAGE RETURN (CR): |'."\r".'|\\n}
+   {normal_text:CARRIAGE RETURN (CR): |\\r|\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:SPACE: | |\\n}

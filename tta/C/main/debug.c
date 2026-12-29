@@ -50,7 +50,7 @@ debug_protect_eol (const char *input_string)
   if (!input_string)
     return strdup ("[NULL]");
 
-  end_of_line = strpbrk (input_string, "\n\t\f");
+  end_of_line = strpbrk (input_string, "\n\t\f\r");
 
   if (end_of_line)
     {
@@ -71,8 +71,10 @@ debug_protect_eol (const char *input_string)
             text_append_n (&text, "\\t", 2);
           else if (*end_of_line == '\f')
             text_append_n (&text, "\\f", 2);
+          else if (*end_of_line == '\r')
+            text_append_n (&text, "\\r", 2);
           p += 1;
-          end_of_line = strpbrk (p, "\n\t\f");
+          end_of_line = strpbrk (p, "\n\t\f\r");
         }
       if (*p)
         {

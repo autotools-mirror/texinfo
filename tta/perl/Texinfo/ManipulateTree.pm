@@ -433,6 +433,7 @@ sub _debug_protect_eol($) {
   $line =~ s/\n/\\n/g;
   $line =~ s/\t/\\t/g;
   $line =~ s/\f/\\f/g;
+  $line =~ s/\r/\\r/g;
   return $line;
 }
 

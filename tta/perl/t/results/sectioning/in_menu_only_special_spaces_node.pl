@@ -52,7 +52,7 @@ $result_tree_text{'in_menu_only_special_spaces_node'} = '*document_root C16
      *preformatted C1
       {normal_text:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l8
-    {normal_text:* '."\r".'}
+    {normal_text:* \\r}
     *menu_entry_node
     {normal_text:::}
     *menu_entry_description C1
@@ -137,7 +137,7 @@ $result_tree_text{'in_menu_only_special_spaces_node'} = '*document_root C16
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l22
   *arguments_line C1
    *line_arg C1
-    {ignorable_leading_space: '."\r".'\\n}
+    {ignorable_leading_space: \\r\\n}
  *normal_command@chapter C2 in_menu_only_special_spaces_node.texi:l23 {CARRIAGE RETURN|'."\r".'|}
  |section_heading_number:{3}
  |section_level:{1}
@@ -146,7 +146,7 @@ $result_tree_text{'in_menu_only_special_spaces_node'} = '*document_root C16
   *arguments_line C1
    *line_arg C3
     {ignorable_leading_space: }
-    {normal_text:CARRIAGE RETURN|'."\r".'|}
+    {normal_text:CARRIAGE RETURN|\\r|}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l25 {  }

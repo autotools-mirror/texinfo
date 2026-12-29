@@ -69,7 +69,7 @@ NodeBack: [U0]
  *normal_command@node C1 simple_only_special_spaces_node.texi:l7
   *arguments_line C1
    *line_arg C1
-    {ignorable_leading_space: '."\r".'\\n}
+    {ignorable_leading_space: \\r\\n}
 U2 unit{C1}{S:@chapter 2 CARRIAGE RETURN|'."\r".'|}
 unit_directions:D[next->[U3]|prev->[U1]]
 UNIT_DIRECTIONS
@@ -89,7 +89,7 @@ Up: [U0]
   *arguments_line C1
    *line_arg C3
     {ignorable_leading_space: }
-    {normal_text:CARRIAGE RETURN|'."\r".'|}
+    {normal_text:CARRIAGE RETURN|\\r|}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
 U3 unit{C2}{S:@chapter 3 THREE-PER-EM SPACE}{n:  }
