@@ -1,0 +1,70 @@
+This is in_menu_only_special_spaces_node.info, produced by texi2any
+version from in_menu_only_special_spaces_node.texi.
+
+
+File: in_menu_only_special_spaces_node.info,  Node: Top,  Next:    ,  Up: (dir)
+
+top
+***
+
+* Menu:
+
+*    ::
+* 	::
+* ::
+*   ::
+* ᠎ ::
+*          　::
+
+
+File: in_menu_only_special_spaces_node.info,  Node:    ,  Next: CHARACTER TABULATION| | FORM FEED| | LINE TABULATION| |,  Prev: Top,  Up: Top
+
+1 EN QUAD| | EM QUAD| | EN SPACE| |
+***********************************
+
+
+File: in_menu_only_special_spaces_node.info,  Node: CHARACTER TABULATION| | FORM FEED| | LINE TABULATION| |,  Next: CARRIAGE RETURN| |,  Prev:    ,  Up: Top
+
+2 CHARACTER TABULATION| | FORM FEED| | LINE TABULATION| |
+*********************************************************
+
+
+File: in_menu_only_special_spaces_node.info,  Node: CARRIAGE RETURN| |,  Next:   ,  Prev: CHARACTER TABULATION| | FORM FEED| | LINE TABULATION| |,  Up: Top
+
+3 CARRIAGE RETURN| |
+********************
+
+
+File: in_menu_only_special_spaces_node.info,  Node:   ,  Next: ᠎ ,  Prev: CARRIAGE RETURN| |,  Up: Top
+
+4 NO-BREAK SPACE| |
+*******************
+
+
+File: in_menu_only_special_spaces_node.info,  Node: ᠎ ,  Next:          　,  Prev:   ,  Up: Top
+
+5 EM SPACE| |
+*************
+
+
+File: in_menu_only_special_spaces_node.info,  Node:          　,  Prev: ᠎ ,  Up: Top
+
+6 THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|
+****************************************************************************************************************************************************************
+
+
+Tag Table:
+Node: Top121
+Node:    315
+Node: CHARACTER TABULATION| | FORM FEED| | LINE TABULATION| |545
+Node: CARRIAGE RETURN| |828
+Node:   1035
+Node: ᠎ 1192
+Node:          　1350
+
+End Tag Table
+
+
+Local Variables:
+coding: utf-8
+End:

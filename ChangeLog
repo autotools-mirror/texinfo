@@ -1,3 +1,30 @@
+2026-12-29  Patrice Dumas  <pertusus@free.fr>
+
+	new translit other tests directory for tests needing transliteration
+
+	* tta/tests/run_parser_all.sh
+	(check_need_reproducible_transliteration, check_crlf_left_as_is)
+	(post_process_output): add detection of transliteration, to run the
+	checks only for pure Perl.  Add detection of CRLF needing to be left
+	as-is, to skip on windows.  Add the possibility to remove errors file
+	if error messages are not reproducible.
+
+	* tta/tests/Makefile.am (other_tests_dirs), autogen.sh,
+	tta/configure.ac (AC_CONFIG_FILES), tta/translit/Makefile.am,
+	tta/translit/list-of-tests: add new other tests directory for tests of
+	transliteration, since transliteration is only reproducible in pure
+	Perl.  Idea from Gavin.
+
+	* tta/tests/Makefile.onetst, tta/translit/list-of-tests: add tests
+	based on in_menu_only_special_spaces_node_menu_transliterate and
+	reference_to_only_special_spaces_node_transliterate t/30sectioning.t
+	tests.
+
+	* tta/perl/t/test_files_generated_list.txt, tta/perl/t/30sectioning.t:
+	remove in_menu_only_special_spaces_node_menu_transliterate and
+	reference_to_only_special_spaces_node_transliterate that are now in
+	tests/translit.  Update skip messages with CRLF needed as-is.
+
 2026-12-29  Gavin Smith <gavinsmith0123@gmail.com>
 
 	* doc/texinfo.texi (HTML Xref Basics, HTML Xref Configuration):

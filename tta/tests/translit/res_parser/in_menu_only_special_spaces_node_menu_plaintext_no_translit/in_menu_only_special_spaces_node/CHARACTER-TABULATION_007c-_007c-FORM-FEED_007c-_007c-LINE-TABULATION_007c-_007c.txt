@@ -1,0 +1,3 @@
+2 CHARACTER TABULATION| | FORM FEED| | LINE TABULATION| |
+*********************************************************
+

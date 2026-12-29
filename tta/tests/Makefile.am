@@ -25,7 +25,7 @@ $(srcdir)/Makefile.onetst: \
 
 base_tests_dirs = formatting encoded nested_formats customization coverage layout
 tex_html_tests_dirs = tex_html
-other_tests_dirs = other info_tex
+other_tests_dirs = other info_tex translit
 
 DIST_SUBDIRS = many_input_files $(base_tests_dirs) $(tex_html_tests_dirs) $(other_tests_dirs)
 SUBDIRS = . many_input_files

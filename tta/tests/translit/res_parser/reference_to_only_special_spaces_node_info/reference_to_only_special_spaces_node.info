@@ -1,0 +1,37 @@
+This is reference_to_only_special_spaces_node.info, produced by texi2any
+version from reference_to_only_special_spaces_node.texi.
+
+
+File: reference_to_only_special_spaces_node.info,  Node: Top,  Next:    ,  Up: (dir)
+
+top
+***
+
+* Menu:
+
+*    ::
+
+
+File: reference_to_only_special_spaces_node.info,  Node:    ,  Next: ,  Prev: Top,  Up: Top
+
+1 EN QUAD| | EM QUAD| | EN SPACE| |
+***********************************
+
+*note    :    .
+
+2 ‘EN QUAD| | EM QUAD| | EN SPACE| |’
+*************************************
+
+*note ‘   ’:    .
+
+
+Tag Table:
+Node: Top131
+Node:    258
+
+End Tag Table
+
+
+Local Variables:
+coding: utf-8
+End:

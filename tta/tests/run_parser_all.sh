@@ -7,11 +7,34 @@
 # are permitted in any medium without royalty provided the copyright
 # notice and this notice are preserved.
 
+check_need_reproducible_transliteration ()
+{
+   if echo "$remaining" | grep 'Need reproducible translit' >/dev/null; then
+     # reproducible transliteration with pure Perl only
+     if test "z$TEXINFO_XS" != "zomit" || test "z$language_type" = znative ; then
+       echo "S: (no reproducible transliteration) $current"
+       return 1
+     fi
+   fi
+   return 0
+}
+
 check_need_recoded_file_names ()
 {
    if echo "$remaining" | grep 'Need recoded file names' >/dev/null; then
      if [ "$no_recoded_file_names" = 'yes' ]; then
        echo "S: (no recoded file names) $current"
+       return 1
+     fi
+   fi
+   return 0
+}
+
+check_crlf_left_as_is ()
+{
+  if echo "$remaining" | grep 'Need CRLF left as is' >/dev/null; then
+     if [ "z$HOST_IS_WINDOWS_VARIABLE" = 'zyes' ]; then
+       echo "S: (CRLF not left as is) $current"
        return 1
      fi
    fi
@@ -29,6 +52,7 @@ check_need_non_ascii_file_names ()
    return 0
 }
 
+# also used for need for /a regex flag
 check_unicode_collate_ok ()
 {
   if echo "$remaining" | grep 'Need collation compatibility' >/dev/null; then
@@ -178,6 +202,9 @@ post_process_output ()
               ${outdir}$dir/*_info_images/*info_math.log \
           ${outdir}$dir/*_info_images/*info_math.dvi
       fi
+    fi
+    if test "$remove_errors" = 'yes' ; then
+      rm -f ${outdir}$dir/$basename.2
     fi
   fi
 }
@@ -430,11 +457,13 @@ while read line; do
 
   skipped_test=no
   check_need_recoded_file_names || skipped_test=yes
+  check_crlf_left_as_is || skipped_test=yes
   check_need_non_ascii_file_names || skipped_test=yes
   check_latex2html_and_tex4ht || skipped_test=yes
   check_info_math2img || skipped_test=yes
   check_unicode_collate_ok || skipped_test=yes
   check_strxfrm_ok || skipped_test=yes
+  check_need_reproducible_transliteration || skipped_test=yes
   if [ "$skipped_test" = 'yes' ] ; then
     if test $one_test = 'yes' ; then
       return_code=77
@@ -445,6 +474,11 @@ while read line; do
   utf8_output_file=no
   if echo "$remaining" | grep 'OUTPUT_FILE_NAME_ENCODING=UTF-8' >/dev/null; then
     utf8_output_file=utf8_output_file
+  fi
+
+  remove_errors=no
+  if echo "$remaining" | grep 'Non reproducible errors' >/dev/null; then
+    remove_errors=yes
   fi
 
   dir=$current

@@ -2835,7 +2835,6 @@ t/results/sectioning/in_menu_only_special_ascii_spaces_node.pl
 t/results/sectioning/in_menu_only_special_ascii_spaces_node_menu.pl
 t/results/sectioning/in_menu_only_special_spaces_node.pl
 t/results/sectioning/in_menu_only_special_spaces_node_menu.pl
-t/results/sectioning/in_menu_only_special_spaces_node_menu_transliterate.pl
 t/results/sectioning/lone_Top_node.pl
 t/results/sectioning/lone_Top_node/res_latex/lone_Top_node.tex
 t/results/sectioning/lone_contents.pl
@@ -2918,7 +2917,6 @@ t/results/sectioning/recursive_self_section_reference.pl
 t/results/sectioning/ref_to_top.pl
 t/results/sectioning/ref_to_unknown_node.pl
 t/results/sectioning/reference_to_only_special_spaces_node.pl
-t/results/sectioning/reference_to_only_special_spaces_node_transliterate.pl
 t/results/sectioning/section_before_after_top_node.pl
 t/results/sectioning/section_before_after_top_node/res_latex/section_before_after_top_node.tex
 t/results/sectioning/section_before_after_top_node_last_node.pl

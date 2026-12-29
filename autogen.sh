@@ -26,7 +26,7 @@ echo "  $cmd"
 $chicken eval $cmd || exit 1
 
 # Generates tta/tests/Makefile.onetst (included by tta/tests/Makefile.am).
-cmd="(cd tta/tests && rm -f test_scripts/*.sh* && ../maintain/regenerate_cmd_tests.sh Makefile.onetst -base 'formatting encoded nested_formats customization coverage layout' -tex_html 'tex_html' -other 'other info_tex')"
+cmd="(cd tta/tests && rm -f test_scripts/*.sh* && ../maintain/regenerate_cmd_tests.sh Makefile.onetst -base 'formatting encoded nested_formats customization coverage layout' -tex_html 'tex_html' -other 'other info_tex translit')"
 echo "  $cmd"
 $chicken eval $cmd || exit 1
 

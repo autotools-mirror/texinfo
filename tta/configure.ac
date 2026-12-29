@@ -637,6 +637,7 @@ AC_CONFIG_FILES([
   tests/tex_html/Makefile
   tests/other/Makefile
   tests/info_tex/Makefile
+  tests/translit/Makefile
   defs
   C/Makefile
   perl/Makefile
