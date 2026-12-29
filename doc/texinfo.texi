@@ -18329,23 +18329,23 @@ the cross-reference refers:
 
 @itemize @bullet
 @item
-If the present manual is split, and the referent manual is also split,
-the directory is @samp{../@var{referent}_html/} and the file is the
+If the present manual is split, and the target manual is also split,
+the directory is @samp{../@var{target}_html/} and the file is the
 expanded node name (described later).
 
 @item
-If the present manual is split, and the referent manual is mono, the
-directory is @samp{../} and the file is @file{@var{referent}.html}.
+If the present manual is split, and the target manual is mono, the
+directory is @samp{../} and the file is @file{@var{target}.html}.
 
 @item
-If the present manual is mono, and the referent manual is split, the
-directory is @file{@var{referent}_html/} and the file is the expanded node
+If the present manual is mono, and the target manual is split, the
+directory is @file{@var{target}_html/} and the file is the expanded node
 name.
 
 @item
-If the present manual is mono, and the referent manual is also mono,
+If the present manual is mono, and the target manual is also mono,
 the directory is @file{./} (or just the empty string), and the file is
-@file{@var{referent}.html}.
+@file{@var{target}.html}.
 
 @end itemize
 
@@ -18376,14 +18376,14 @@ Whether the present manual is output as split or mono is determined by
 how you run @command{texi2any}; the default is to split, with the
 @option{--no-split} option overriding this.
 
-By default, @command{texi2any} generates links to a referent manual using
+By default, @command{texi2any} generates links to a target manual using
 the same form as the present manual: if the present manual is generated
 as split, then links to other manuals are to their split forms by default;
 likewise for mono output.
 
-However, the form of the referent manual (mono or split) should usually
+However, the form of the target manual (mono or split) should usually
 be specified in a configuration file (@pxref{HTML Xref Configuration}).
-This ensures that there is no mismatch between the format of the referent
+This ensures that there is no mismatch between the format of the target
 manual that the generating software assumes, and the format it's actually
 present in.
 
