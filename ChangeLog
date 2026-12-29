@@ -1,3 +1,9 @@
+2026-12-29  Gavin Smith <gavinsmith0123@gmail.com>
+
+	* doc/texinfo.texi (HTML Xref Basics, HTML Xref Configuration):
+	Do not state that http is assumed as the protocol for URLs.  State
+	that the protocol should be included in the htmlxref data.
+
 2026-12-28  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/perl/Texinfo/ParserNonXS.pm (_get_parser_info): rename

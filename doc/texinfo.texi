@@ -18298,9 +18298,9 @@ The algorithm was primarily devised by Patrice Dumas in 2003--04.
 @subsection HTML Cross-reference Link Basics
 @cindex HTML cross-references @subentry link basics
 
-For our purposes, an HTML link consists of four components: a host
-name, a directory part, a file part, and a target part.  We
-always assume the @code{http} protocol.  For example:
+For our purposes, an HTML link consists of five components: a protocol,
+a host name, a directory part, a file part, and a target part.  The
+protocol is always either @code{http} or @code{https}.  For example:
 
 @example
 http://@var{host}/@var{dir}/@var{file}.html#@var{target}
@@ -18313,8 +18313,8 @@ manual name in the cross-reference command in the Texinfo source
 
 In the usual case of HTML manuals published on the World Wide Web, in
 order to have working cross-references, external information is required
-to define the values of @var{host} and @var{dir}.  This is detailed later on
-(@pxref{HTML Xref Configuration}).
+to define the protocol and the values of @var{host} and @var{dir}.  This
+is detailed later on (@pxref{HTML Xref Configuration}).
 
 If no external information is available for a manual, then defaults are
 used for @var{host} and @var{dir} which correspond to cross-reference
@@ -18766,13 +18766,13 @@ hello node    $@{GS@}/hello/manual/html_node/
 @end example
 
 @cindex monolithic manuals, for HTML cross-references
-If the keyword is @code{mono}, @var{urlprefix} gives the host,
+If the keyword is @code{mono}, @var{urlprefix} gives the protocol, host,
 directory, and file name for @var{manual} as one monolithic file.
 
 @cindex split manuals, for HTML cross-references
 If the keyword is @code{node}, @code{section}, or @code{chapter},
-@var{urlprefix} gives the host and directory for @var{manual} split
-into nodes, sections, or chapters, respectively.
+@var{urlprefix} gives the protocol, host, and directory for @var{manual}
+split into nodes, sections, or chapters, respectively.
 
 If @var{urlprefix} is omitted, the elements of the cross-references
 correspond to cross-reference links among a collection of manuals located
