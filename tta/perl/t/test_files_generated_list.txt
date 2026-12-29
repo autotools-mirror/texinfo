@@ -2948,12 +2948,6 @@ t/results/sectioning/top_without_node_nodes.pl
 t/results/sectioning/top_without_node_sections.pl
 t/results/sectioning/top_without_node_texi2html_no_use_nodes.pl
 t/results/sectioning/top_without_node_texi2html_no_use_nodes/res_html/top_without_node_texi2html_no_use_nodes.html
-t/results/sectioning/transliterated_split_equivalent_nodes.pl
-t/results/sectioning/transliterated_split_equivalent_nodes/res_html/_00e2.html
-t/results/sectioning/transliterated_split_equivalent_nodes/res_html/_00e3.html
-t/results/sectioning/transliterated_split_equivalent_nodes/res_html/a.html
-t/results/sectioning/transliterated_split_equivalent_nodes/res_html/index.html
-t/results/sectioning/transliterated_split_equivalent_nodes/res_html/n.html
 t/results/sectioning/two_nodes_at_the_end.pl
 t/results/sectioning/two_nodes_at_the_end_nodes.pl
 t/results/sectioning/two_nodes_at_the_end_nodes/res_html/chapter-1.html

@@ -1,0 +1,17 @@
+\input texinfo.tex
+
+@node top
+
+@menu
+* @~a:: 
+* n::
+* @^a::
+@end menu
+
+@node @~a
+@unnumbered @~a
+
+@node n
+
+@node @^a
+

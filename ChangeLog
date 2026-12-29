@@ -1,5 +1,17 @@
 2026-12-29  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/tests/translit/Makefile.am (EXTRA_DIST),
+	tta/tests/translit/equivalent_transliterated_nodes.texi,
+	tta/tests/translit/list-of-tests (equivalent_transliterated_nodes),
+	tta/tests/Makefile.onetst: add equivalent_transliterated_nodes based
+	on t/30sectioning.t transliterated_split_equivalent_nodes test.
+
+	* tta/perl/t/30sectioning.t, tta/perl/t/test_dirs_generated_list.txt,
+	tta/perl/t/test_files_generated_list.txt: remove
+	transliterated_split_equivalent_nodes test.
+
+2026-12-29  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Makefile.am (test_files): remove spaces_in_line_breaks.init.
 
 2026-12-29  Patrice Dumas  <pertusus@free.fr>

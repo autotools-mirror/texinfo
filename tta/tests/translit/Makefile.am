@@ -1,4 +1,5 @@
 EXTRA_DIST = \
+ equivalent_transliterated_nodes.texi \
  list-of-tests res_parser
 
 DISTCLEANFILES = tests.log tests.out

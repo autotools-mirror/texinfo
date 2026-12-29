@@ -1434,24 +1434,6 @@ my @test_out_files = (
  $double_top_text,
  {},
  {'SPLIT' => 'node'}],
-['transliterated_split_equivalent_nodes',
-'@node top
-
-@menu
-* @~a::
-* n::
-* @^a::
-@end menu
-
-@node @~a
-@unnumbered @~a
-
-@node n
-
-@node @^a
-', {'test_split' => 'node',
-    'skip' => $XS_convert ? 'Non reproducible transliteration' : undef,},
-{'TRANSLITERATE_FILE_NAMES' => 1}],
 # test the texi2html style to test the style for tests
 # interesting to test diverse tree splitting options, and already
 # used for that above.  Since all the options for test_split have

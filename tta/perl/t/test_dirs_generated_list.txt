@@ -890,8 +890,6 @@ t/results/sectioning/top_node_part_top
 t/results/sectioning/top_node_part_top/res_latex
 t/results/sectioning/top_without_node_texi2html_no_use_nodes
 t/results/sectioning/top_without_node_texi2html_no_use_nodes/res_html
-t/results/sectioning/transliterated_split_equivalent_nodes
-t/results/sectioning/transliterated_split_equivalent_nodes/res_html
 t/results/sectioning/two_nodes_at_the_end_nodes
 t/results/sectioning/two_nodes_at_the_end_nodes/res_html
 t/results/sectioning/two_nodes_at_the_end_texi2html

@@ -28,3 +28,5 @@ reference_to_only_special_spaces_node_html ../../perl/t/input_files/reference_to
 # transliteration should not make a difference for Info
 reference_to_only_special_spaces_node_info ../../perl/t/input_files/reference_to_only_special_spaces_node.texi -D 'nonreproducibleerrors Non reproducible errors' -D 'needaregexflag Need collation compatibility' --info
 
+
+equivalent_transliterated_nodes equivalent_transliterated_nodes.texi -D 'needreproducibletranslit Need reproducible translit' --html -c TRANSLITERATE_FILE_NAMES=1 -c FORMAT_MENU=menu
