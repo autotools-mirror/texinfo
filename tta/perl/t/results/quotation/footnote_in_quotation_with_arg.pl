@@ -21,7 +21,7 @@ $result_tree_text{'footnote_in_quotation_with_arg'} = '*document_root C1
     {normal_text:A}
     *normal_command@footnote C1 l2
     |global_command_number:{1}
-     *brace_command_context C1
+     *brace_arg C1
       *paragraph C1
        {normal_text:My feet}
     {normal_text: b.\\n}

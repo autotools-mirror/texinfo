@@ -1054,13 +1054,14 @@ handle_line_command (ELEMENT *current, const char **line_inout,
           while (parent->e.c->parent)
             {
               parent = parent->e.c->parent;
-              enum command_id parent_cmd = parent->e.c->cmd;
-              if (parent->type == ET_brace_command_context)
+              if (command_flags(parent) & CF_brace
+                  && parsed_command_data(parent->e.c->cmd).data
+                                                    == BRACE_context)
                 break;
-              if (parent_cmd == CM_titlepage
-                  || parent_cmd == CM_quotation
-                  || parent_cmd == CM_smallquotation
-                  || parent_cmd == CM_documentinfo)
+              if (parent->e.c->cmd == CM_titlepage
+                  || parent->e.c->cmd == CM_quotation
+                  || parent->e.c->cmd == CM_smallquotation
+                  || parent->e.c->cmd == CM_documentinfo)
                 {
                   found = 1; break;
                 }

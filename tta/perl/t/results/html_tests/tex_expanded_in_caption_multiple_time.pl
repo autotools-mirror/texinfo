@@ -27,7 +27,7 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
    *paragraph C1
     {normal_text:My float.\\n}
    *normal_command@caption C1 l3
-    *brace_command_context C2
+    *brace_arg C2
      {ignorable_leading_space:\\n}
      *normal_command@tex C3 l4
       *arguments_line C1

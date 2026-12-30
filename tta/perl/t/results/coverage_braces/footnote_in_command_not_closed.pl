@@ -17,7 +17,7 @@ $result_tree_text{'footnote_in_command_not_closed'} = '*document_root C1
     *brace_arg C2
      {normal_text:in code}
      *normal_command@footnote C1 l1
-      *brace_command_context C1
+      *brace_arg C1
        *paragraph C1
         {normal_text:in footnote}
 ';

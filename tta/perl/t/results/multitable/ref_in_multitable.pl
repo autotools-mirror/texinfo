@@ -81,7 +81,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
        {normal_text:adsf}
        *normal_command@footnote C1 l11
        |global_command_number:{1}
-        *brace_command_context C1
+        *brace_arg C1
          *paragraph C1
           *normal_command@ref C1 l11
            *brace_arg C2

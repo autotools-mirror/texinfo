@@ -96,7 +96,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
      {normal_text:my node}
    *normal_command@footnote C1 l13
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:in footnote}
    {normal_text:.\\n}

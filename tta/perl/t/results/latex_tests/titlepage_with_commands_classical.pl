@@ -68,7 +68,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
       {normal_text: author}
       *normal_command@footnote C1 l10
       |global_command_number:{1}
-       *brace_command_context C4
+       *brace_arg C4
         *paragraph C2
          {normal_text:Something\\n}
          {normal_text:about the address of author.\\n}

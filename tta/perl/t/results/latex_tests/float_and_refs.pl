@@ -61,12 +61,12 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *paragraph C1
     {normal_text:no type\\n}
    *normal_command@caption C1 l9
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:no type float}
    {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l10
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:short no type float}
    {ignorable_leading_space:\\n}
@@ -93,12 +93,12 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *paragraph C1
     {normal_text:Something with\\n}
    *normal_command@caption C1 l15
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:with type float}
    {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l16
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:short with type float}
    {ignorable_leading_space:\\n}
@@ -125,12 +125,12 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *paragraph C1
     {normal_text:In figure\\n}
    *normal_command@caption C1 l21
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:caption for figure}
    {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l22
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:short caption for figure}
    {ignorable_leading_space:\\n}

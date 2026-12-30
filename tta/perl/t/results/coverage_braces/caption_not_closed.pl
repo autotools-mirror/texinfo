@@ -21,7 +21,7 @@ $result_tree_text{'caption_not_closed'} = '*document_root C2
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l3
-    *brace_command_context C4
+    *brace_arg C4
      *paragraph C1
       {normal_text:Not closed caption\\n}
      {empty_line:\\n}

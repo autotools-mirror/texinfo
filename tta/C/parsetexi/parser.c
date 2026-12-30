@@ -627,17 +627,19 @@ static int
 in_begin_paragraph (const ELEMENT *current)
 {
   /* we want to avoid
-     brace_container, brace_arg, root_line (ct_line),
+     brace_arg, root_line (ct_line),
      paragraphs (ct_paragraph), line_arg (ct_line, ct_def), balanced_braces
-     (only in ct_math, ct_rawpreformatted, ct_inlineraw), block_line_arg
-     (ct_line, ct_def), preformatted (ct_preformatted).
+     (only in ct_math, ct_rawpreformatted, ct_inlineraw), preformatted (ct_preformatted).
    */
   return (begin_paragraph_context (current_context ())
      /* after checking begin_paragraph_context, it remains to check if not
         in brace no_paragraph command that are not context commands,
         outside of paragraph.  Including in commands nested in those commands.
         For example, in @anchor and also in @samp in @anchor */
-          && current->type != ET_brace_arg);
+          && !(current->type == ET_brace_arg
+               && parsed_command_data(current->e.c->parent->e.c->cmd).data
+                                                        != BRACE_context)
+);
 }
 
 /* Start a new paragraph and return it */
@@ -744,23 +746,6 @@ end_paragraph_preformatted (ELEMENT *current,
 
   return current;
 }
-
-/* the element associated with the last internal spaces element added.
-   We know that there can only be one at a time as a non space
-   character should always lead to abort_empty_line or another
-   function being called and the internal space element being
-   removed or put in the internal_space_holder info.
-
-   NOTE internal_space_holder is already unset in abort_empty_line
-   if the internal space element is put in the internal_space_holder.
-   It would be cleaner to unset internal_space_holder in all the
-   cases where the internal space element is removed too, such that
-   when internal_space_holder is set the previous value is 0 and not
-   the previous internal_space_holder, which is now irrelevant as
-   its associated space has disappeared.
-
-const ELEMENT *internal_space_holder;
- */
 
 static void
 do_abort_empty_line (ELEMENT *current, ELEMENT *last_elt)

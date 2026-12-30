@@ -29,7 +29,7 @@ $result_tree_text{'footnote_in_ref'} = '*document_root C2
      {normal_text:Text}
      *normal_command@footnote C1 l3
      |global_command_number:{1}
-      *brace_command_context C3
+      *brace_arg C3
        *paragraph C1
         {normal_text:First para\\n}
        {empty_line:\\n}

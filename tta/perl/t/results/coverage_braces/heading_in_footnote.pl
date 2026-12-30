@@ -15,7 +15,7 @@ $result_tree_text{'heading_in_footnote'} = '*document_root C1
    {normal_text:T}
    *normal_command@footnote C1 l1
    |global_command_number:{1}
-    *brace_command_context C5
+    *brace_arg C5
      {ignorable_leading_space:\\n}
      *paragraph C1
       {normal_text:AAA\\n}

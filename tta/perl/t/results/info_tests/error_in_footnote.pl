@@ -40,7 +40,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
     {normal_text:Float text1\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l8
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C8
       {normal_text:Caption. }
       *normal_command@TeX l8
@@ -53,7 +53,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
       {normal_text:Now footnote}
       *normal_command@footnote C1 l10
       |global_command_number:{1}
-       *brace_command_context C1
+       *brace_arg C1
         *paragraph C5
          *normal_command@LaTeX l10
          {normal_text:. \\n}

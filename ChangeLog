@@ -1,5 +1,24 @@
 2026-12-30  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/ParserNonXS.pm (_abort_empty_line): call
+	_in_begin_paragraph to get the paragraph begin condition.
+
+	* tta/C/parsetexi/handle_commands.c (handle_line_command),
+	tta/C/parsetexi/parser.c (in_begin_paragraph),
+	tta/C/parsetexi/separator.c (handle_close_brace),
+	tta/perl/Texinfo/ParserNonXS.pm (_in_begin_paragraph)
+	(_handle_line_command, _handle_close_brace): use parent command to
+	determine if in brace command context.  Remove
+	%type_without_paragraph.
+
+	* tta/C/main/convert_utils.c (table_item_content_tree),
+	tta/C/main/element_types.txt, tta/C/parsetexi/separator.c
+	(handle_open_brace), tta/perl/Texinfo/Convert/Converter.pm
+	(table_item_content_tree), tta/perl/Texinfo/ParserNonXS.pm
+	(_handle_open_brace): replace brace_command_context by brace_arg.
+
+2026-12-30  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/main/convert_utils.c (table_item_content_tree),
 	tta/C/main/element_types.txt, tta/C/parsetexi/close.c
 	(close_brace_command, close_all_style_commands),

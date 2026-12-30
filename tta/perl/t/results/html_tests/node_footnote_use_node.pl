@@ -106,7 +106,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
    {normal_text:Footnote 1}
    *normal_command@footnote C1 node_footnote.texi:l17
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C2
       {normal_text:foot 1 }
       *normal_command@\' C1 node_footnote.texi:l17
@@ -134,7 +134,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
    {normal_text:Footnote 2}
    *normal_command@footnote C1 node_footnote.texi:l22
    |global_command_number:{2}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C2
       {normal_text:foot 2 }
       *normal_command@^ C1 node_footnote.texi:l22
@@ -203,7 +203,7 @@ $result_tree_text{'node_footnote_use_node'} = '*document_root C8
    {normal_text:Footnote 3}
    *normal_command@footnote C1 node_footnote.texi:l34
    |global_command_number:{3}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C2
       {normal_text:foot 3 }
       *normal_command@` C1 node_footnote.texi:l34

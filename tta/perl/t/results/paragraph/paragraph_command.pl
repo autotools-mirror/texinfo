@@ -57,7 +57,7 @@ $result_tree_text{'paragraph_command'} = '*document_root C1
   *paragraph C2
    *normal_command@footnote C1 l14
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:lone footnote}
    {normal_text:.\\n}

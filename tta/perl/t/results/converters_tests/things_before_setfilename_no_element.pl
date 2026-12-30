@@ -40,7 +40,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
    *paragraph C2
     *normal_command@footnote C1 things_before_setfilename_no_element.texi:l11
     |global_command_number:{1}
-     *brace_command_context C6
+     *brace_arg C6
       *paragraph C1
        {normal_text:In footnote.\\n}
       {empty_line:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
      {normal_text:In float\\n}
     {empty_line:\\n}
     *normal_command@caption C1 things_before_setfilename_no_element.texi:l29
-     *brace_command_context C1
+     *brace_arg C1
       *paragraph C1
        {normal_text:ta caption}
     {ignorable_leading_space:\\n}

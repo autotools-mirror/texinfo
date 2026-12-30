@@ -87,7 +87,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
    *paragraph C1
     {normal_text:In float\\n}
    *normal_command@shortcaption C1 l16
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:shortcaption! After punc}
    {ignorable_leading_space:\\n}
@@ -114,7 +114,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
    *paragraph C1
     {normal_text:In float with caption.\\n}
    *normal_command@caption C1 l21
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:caption! After punc}
    {ignorable_leading_space:\\n}

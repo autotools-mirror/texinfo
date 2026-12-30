@@ -78,7 +78,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
      {normal_text:fff}
    *normal_command@footnote C1 l17
    |global_command_number:{1}
-    *brace_command_context C4
+    *brace_arg C4
      {ignorable_leading_space:\\n}
      {spaces_before_paragraph:\\f }
      *paragraph C1
@@ -87,7 +87,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    {normal_text: }
    *normal_command@footnote C1 l18
    |global_command_number:{2}
-    *brace_command_context C4
+    *brace_arg C4
      {ignorable_leading_space: \\f }
      *paragraph C1
       {normal_text:gg}
@@ -228,7 +228,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *paragraph C1
     {normal_text:a float\\n}
    *normal_command@caption C1 l38
-    *brace_command_context C6
+    *brace_arg C6
      {ignorable_leading_space:\\f }
      *paragraph C1
       {normal_text:within }
@@ -241,7 +241,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *paragraph C1
     {normal_text:Toto\\n}
    *normal_command@shortcaption C1 l39
-    *brace_command_context C6
+    *brace_arg C6
      {ignorable_leading_space:\\f }
      *paragraph C1
       {normal_text:shc within }

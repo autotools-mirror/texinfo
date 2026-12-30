@@ -120,7 +120,7 @@ $result_tree_text{'commands_in_sc'} = '*document_root C5
      {normal_text: }
      *normal_command@footnote C1 l9
      |global_command_number:{1}
-      *brace_command_context C1
+      *brace_arg C1
        *paragraph C1
         {normal_text:infootnote}
      {normal_text: }

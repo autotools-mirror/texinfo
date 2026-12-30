@@ -65,7 +65,7 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
    {normal_text:AAA}
    *normal_command@footnote C1 l8
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C6
       {normal_text:jdhfmqsdf\\n}
       {normal_text:dsf\\n}

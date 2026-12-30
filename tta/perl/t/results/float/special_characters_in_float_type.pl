@@ -72,7 +72,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
    *paragraph C1
     {normal_text:F\\n}
    *normal_command@caption C1 l9
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C4
       {normal_text:float A < " `` ` \' \' \\aaa }
       *normal_command@.

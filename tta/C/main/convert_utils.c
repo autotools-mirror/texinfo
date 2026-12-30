@@ -1145,28 +1145,20 @@ table_item_content_tree (CONVERTER *self, const ELEMENT *element)
           if (end)
             add_extra_string_dup (command, AI_key_infoenclose_end, end);
         }
+      arg = new_element_added (tree, ET_brace_arg);
       if (command_data[data_cmd].data == BRACE_context)
         {
-    /* This corresponds to a bogus @*table line with command line @footnote
-       or @math.  We do not really care about the formatting of the result
+    /* This corresponds to a bogus @*table line with command like @footnote.
+       We do not really care about the formatting of the result
        but we want to avoid debug messages, so we setup expected trees
        for those @-commands. */
-          arg = new_element_added (tree, ET_brace_command_context);
-          if (cmd == CM_math)
-            {
-              add_to_contents_as_array (arg, element->e.c->contents.list[0]);
-            }
-          else
-            {
-              ELEMENT *paragraph = new_element_added (tree, ET_paragraph);
-              add_to_contents_as_array (paragraph,
-                                        element->e.c->contents.list[0]);
-              add_to_contents_as_array (arg, paragraph);
-            }
+          ELEMENT *paragraph = new_element_added (tree, ET_paragraph);
+          add_to_contents_as_array (paragraph,
+                                    element->e.c->contents.list[0]);
+          add_to_contents_as_array (arg, paragraph);
         }
       else
         {
-          arg = new_element_added (tree, ET_brace_arg);
           add_to_contents_as_array (arg, element->e.c->contents.list[0]);
         }
       add_to_contents_as_array (command, arg);

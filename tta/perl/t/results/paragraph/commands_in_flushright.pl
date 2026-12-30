@@ -162,7 +162,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      {normal_text:in float\\n}
     {empty_line:\\n}
     *normal_command@caption C1 l39
-     *brace_command_context C1
+     *brace_arg C1
       *paragraph C1
        {normal_text:in caption}
     {ignorable_leading_space:\\n}

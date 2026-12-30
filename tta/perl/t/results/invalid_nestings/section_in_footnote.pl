@@ -16,7 +16,7 @@ $result_tree_text{'section_in_footnote'} = '*document_root C2
   *paragraph C2
    {normal_text:Text}
    *normal_command@footnote C1 l2
-    *brace_command_context C2
+    *brace_arg C2
      {ignorable_leading_space:\\n}
      {empty_line:\\n}
  *normal_command@section C1 l4 {a section}

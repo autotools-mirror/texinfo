@@ -65,7 +65,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    {normal_text:Text}
    *normal_command@footnote C1 l10
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C2
       {normal_text:Go }
       *normal_command@samp C1 l10

@@ -234,7 +234,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    {normal_text:T}
    *normal_command@footnote C1 l45
    |global_command_number:{1}
-    *brace_command_context C3
+    *brace_arg C3
      {ignorable_leading_space:\\n}
      *normal_command@image C1 l46
      |input_encoding_name:{utf-8}
@@ -247,7 +247,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    {normal_text:U}
    *normal_command@footnote C1 l49
    |global_command_number:{2}
-    *brace_command_context C3
+    *brace_arg C3
      {ignorable_leading_space:\\n}
      *paragraph C3
       {normal_text:Some t\\n}
@@ -279,7 +279,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    {normal_text:\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l59
-    *brace_command_context C2
+    *brace_arg C2
      *normal_command@image C1 l59
      |input_encoding_name:{utf-8}
       *brace_arg C1

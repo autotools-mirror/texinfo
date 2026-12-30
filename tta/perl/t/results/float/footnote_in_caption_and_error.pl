@@ -52,12 +52,12 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
    *paragraph C1
     {normal_text:In float.\\n}
    *normal_command@caption C1 l8
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C2
       {normal_text:in caption}
       *normal_command@footnote C1 l8
       |global_command_number:{1}
-       *brace_command_context C1
+       *brace_arg C1
         *paragraph C2
          {normal_text:in footnote }
          *normal_command@error l8

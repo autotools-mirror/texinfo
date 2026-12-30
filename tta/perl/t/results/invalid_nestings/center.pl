@@ -27,7 +27,7 @@ $result_tree_text{'center'} = '*document_root C1
       {normal_text:in anchor}
     *normal_command@footnote C1 l1
     |global_command_number:{1}
-     *brace_command_context C1
+     *brace_arg C1
       *paragraph C1
        {normal_text:footnote}
     {ignorable_space_after:\\n}

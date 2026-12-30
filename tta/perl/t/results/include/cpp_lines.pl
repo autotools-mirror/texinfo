@@ -187,7 +187,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    {normal_text:a}
    *normal_command@footnote C1 g_f:l83
    |global_command_number:{1}
-    *brace_command_context C2
+    *brace_arg C2
      {ignorable_leading_space:\\n}
      >SOURCEMARKS
      >line_directive<6><p:1>{#line 25 "footnote"\\n}
@@ -199,7 +199,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    {normal_text:a}
    *normal_command@footnote C1 footnote:l28
    |global_command_number:{2}
-    *brace_command_context C3
+    *brace_arg C3
      {ignorable_leading_space:\\n}
      >SOURCEMARKS
      >line_directive<7><p:1>{#line 35 "footnote2"\\n}

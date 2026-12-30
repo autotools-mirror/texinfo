@@ -22,7 +22,7 @@ $result_tree_text{'thischapter_in_footnote_in_evenfooting'} = '*document_root C1
        {normal_text:GG}
        *normal_command@footnote C1 l2
        |global_command_number:{1}
-        *brace_command_context C1
+        *brace_arg C1
          *paragraph C2
           {normal_text:bb }
           *normal_command@thischapter
@@ -31,7 +31,7 @@ $result_tree_text{'thischapter_in_footnote_in_evenfooting'} = '*document_root C1
      {normal_text: }
      *normal_command@footnote C1 l2
      |global_command_number:{2}
-      *brace_command_context C1
+      *brace_arg C1
        *paragraph C2
         {normal_text:cc }
         *normal_command@thissection

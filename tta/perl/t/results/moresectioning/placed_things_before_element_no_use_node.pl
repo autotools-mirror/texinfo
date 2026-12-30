@@ -38,7 +38,7 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
   *paragraph C2
    *normal_command@footnote C1 l9
    |global_command_number:{1}
-    *brace_command_context C6
+    *brace_arg C6
      *paragraph C1
       {normal_text:In footnote.\\n}
      {empty_line:\\n}

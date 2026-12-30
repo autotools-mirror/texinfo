@@ -110,7 +110,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     {normal_text:. Footnote}
     *normal_command@footnote C1 l17
     |global_command_number:{1}
-     *brace_command_context C1
+     *brace_arg C1
       *paragraph C1
        {normal_text:in footnote}
     {normal_text:. Some text to see\\n}
@@ -146,7 +146,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
       {normal_text:float_image}
     {normal_text:\\n}
     *normal_command@caption C1 l23
-     *brace_command_context C1
+     *brace_arg C1
       *paragraph C1
        {normal_text:Cap1}
     {ignorable_leading_space:\\n}

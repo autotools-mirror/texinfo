@@ -63,7 +63,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
     {normal_text:HH\\n}
    *normal_command@caption C2 l9
     {space_after_cmd_before_arg: }
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:about something}
    {ignorable_leading_space:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
     {normal_text:GG\\n}
    *normal_command@shortcaption C2 l14
     {space_after_cmd_before_arg: }
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:no label}
    {ignorable_leading_space:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
     {normal_text:II\\n}
    *normal_command@caption C2 l19
     {space_after_cmd_before_arg: }
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:no type}
    {ignorable_leading_space:\\n}
@@ -134,7 +134,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
     {normal_text:JJ\\n}
    *normal_command@caption C2 l24
     {space_after_cmd_before_arg: }
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:nothing}
    {ignorable_leading_space:\\n}

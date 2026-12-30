@@ -85,7 +85,6 @@ generic_container                    container
 
 # @-commands arguments containers
 arguments_line                       container
-brace_command_context                container
 brace_arg                            container
 line_arg                             container
 following_arg                        container

@@ -546,7 +546,7 @@ $result_tree_text{'test_image'} = '*document_root C3
     >macro_expansion<end;4><p:1>
    {empty_line:\\n}
    *normal_command@caption C1 l27
-    *brace_command_context C5
+    *brace_arg C5
      {normal_text:}
      >SOURCEMARKS
      >macro_expansion<start;5>

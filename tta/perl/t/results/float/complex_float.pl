@@ -179,7 +179,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     {normal_text:A footnote.\\n}
     *normal_command@footnote C1 l47
     |global_command_number:{1}
-     *brace_command_context C1
+     *brace_arg C1
       *paragraph C1
        {normal_text:footnote Text with features}
     {normal_text:.\\n}
@@ -227,7 +227,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     {normal_text:.\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l51
-    *brace_command_context C20
+    *brace_arg C20
      {ignorable_leading_space: }
      *paragraph C4
       {normal_text:An example of float caption}
@@ -367,7 +367,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:A footnote.\\n}
       *normal_command@footnote C1 l82
       |global_command_number:{2}
-       *brace_command_context C1
+       *brace_arg C1
         *paragraph C1
          {normal_text:footnote Text with features caption}
       {normal_text:.\\n}
@@ -416,7 +416,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
    {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@shortcaption C1 l87
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C17
       *normal_command@TeX C1 l87
        *brace_arg
@@ -503,7 +503,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     {normal_text:Float text of a float with a lot of features.\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l98
-    *brace_command_context C20
+    *brace_arg C20
      {ignorable_leading_space: }
      *paragraph C4
       {normal_text:An example of float caption}
@@ -643,7 +643,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:A footnote 2.\\n}
       *normal_command@footnote C1 l129
       |global_command_number:{3}
-       *brace_command_context C1
+       *brace_arg C1
         *paragraph C1
          {normal_text:footnote Text with features caption 2}
       {normal_text:.\\n}

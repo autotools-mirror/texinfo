@@ -71,7 +71,7 @@ NodeBack: [U0]
   *paragraph C2
    *normal_command@footnote C1 l7
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:in fchap 1}
    {normal_text:\\n}
@@ -108,7 +108,7 @@ NodeBack: [U1]
   *paragraph C2
    *normal_command@footnote C1 l12
    |global_command_number:{2}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:in fchap 2}
    {normal_text:\\n}

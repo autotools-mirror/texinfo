@@ -30,7 +30,7 @@ $result_tree_text{'empty_commands'} = '*document_root C1
     *brace_arg
    *normal_command@footnote C1 l3
    |global_command_number:{1}
-    *brace_command_context
+    *brace_arg
    {normal_text: }
    *normal_command@~ C1 l3
     *brace_arg

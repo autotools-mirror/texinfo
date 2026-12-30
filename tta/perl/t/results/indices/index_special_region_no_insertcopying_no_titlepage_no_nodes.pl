@@ -38,7 +38,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      {normal_text:domain}
      *normal_command@footnote C1 index_special_region_no_insertcopying.texi:l9
      |global_command_number:{1}
-      *brace_command_context C5
+      *brace_arg C5
        *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l9
        |target_identifier:{Public-domain-reference}
         *brace_arg C1
@@ -111,7 +111,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      {normal_text:This is the titlepage}
      *normal_command@footnote C1 index_special_region_no_insertcopying.texi:l27
      |global_command_number:{2}
-      *brace_command_context C5
+      *brace_arg C5
        *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l27
        |target_identifier:{Titlepage-footnote-anchor}
         *brace_arg C1

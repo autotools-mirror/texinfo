@@ -76,7 +76,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   *paragraph C2
    *normal_command@footnote C1 l18
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C2
       {normal_text:in footnote }
       *normal_command@anchor C1 l18
@@ -111,7 +111,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
       {normal_text:a in float}
     {normal_text:.\\n}
    *normal_command@caption C1 l25
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C2
       {normal_text:Caption Flist. }
       *normal_command@anchor C1 l25
@@ -226,7 +226,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
    *paragraph C1
     {normal_text:In Main\\n}
    *normal_command@caption C1 l48
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:Caption Main}
    {ignorable_leading_space:\\n}

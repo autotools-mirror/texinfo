@@ -23,20 +23,20 @@ $result_tree_text{'punctuation_and_footnotes_frenchspacing'} = '*document_root C
    {normal_text:Text.}
    *normal_command@footnote C1 l3
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:after period}
    {normal_text: Sentence \\n}
    {normal_text:end.}
    *normal_command@footnote C1 l4
    |global_command_number:{2}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:after period double}
    {normal_text:  S2.}
    *normal_command@footnote C1 l4
    |global_command_number:{3}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:after period triple}
    {normal_text:   S3.\\n}
@@ -45,20 +45,20 @@ $result_tree_text{'punctuation_and_footnotes_frenchspacing'} = '*document_root C
    {normal_text:No PERIOD.}
    *normal_command@footnote C1 l6
    |global_command_number:{4}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:no period}
    {normal_text: worD.}
    *normal_command@footnote C1 l6
    |global_command_number:{5}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:no period double}
    {normal_text:  w2 \\n}
    {normal_text:wW.}
    *normal_command@footnote C1 l7
    |global_command_number:{6}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:no period triple}
    {normal_text:   S3.\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'punctuation_and_footnotes_frenchspacing'} = '*document_root C
    *normal_command@.
    *normal_command@footnote C1 l9
    |global_command_number:{7}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:after forced period}
    {normal_text: Sentence \\n}
@@ -76,7 +76,7 @@ $result_tree_text{'punctuation_and_footnotes_frenchspacing'} = '*document_root C
    *normal_command@.
    *normal_command@footnote C1 l10
    |global_command_number:{8}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:after forced period double}
    {normal_text:  S2 \\n}
@@ -84,7 +84,7 @@ $result_tree_text{'punctuation_and_footnotes_frenchspacing'} = '*document_root C
    *normal_command@.
    *normal_command@footnote C1 l11
    |global_command_number:{9}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:after forced period triple}
    {normal_text:   S3.\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'punctuation_and_footnotes_frenchspacing'} = '*document_root C
    *normal_command@:
    *normal_command@footnote C1 l13
    |global_command_number:{10}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:after forced no period}
    {normal_text: Sentence \\n}
@@ -102,7 +102,7 @@ $result_tree_text{'punctuation_and_footnotes_frenchspacing'} = '*document_root C
    *normal_command@:
    *normal_command@footnote C1 l14
    |global_command_number:{11}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:after forced no period double}
    {normal_text:  S2 \\n}
@@ -110,7 +110,7 @@ $result_tree_text{'punctuation_and_footnotes_frenchspacing'} = '*document_root C
    *normal_command@:
    *normal_command@footnote C1 l15
    |global_command_number:{12}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:after forced no period triple}
    {normal_text:   S3.\\n}

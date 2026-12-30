@@ -74,7 +74,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
     {normal_text:<b>in b}
     *normal_command@footnote C1 l12
     |global_command_number:{1}
-     *brace_command_context C1
+     *brace_arg C1
       *paragraph C1
        {normal_text:in footnote}
     {normal_text:.</b>\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
      {normal_text:in kbd before tex}
    *normal_command@footnote C1 l15
    |global_command_number:{2}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:second footnote}
    {normal_text:.\\n}

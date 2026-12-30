@@ -31,7 +31,7 @@ $result_tree_text{'filenameconflictwithspecialelement'} = '*document_root C5
   *paragraph C2
    *normal_command@footnote C1 l4
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:a footnote}
    {normal_text:\\n}

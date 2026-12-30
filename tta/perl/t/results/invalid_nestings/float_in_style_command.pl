@@ -31,7 +31,7 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
    *paragraph C1
     {normal_text:in float\\n}
    *normal_command@caption C1 l4
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:Caption}
    {ignorable_leading_space:\\n}

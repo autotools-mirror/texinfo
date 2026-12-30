@@ -68,7 +68,7 @@ $result_tree_text{'in_table'} = '*document_root C3
          {normal_text:in anchor}
        *normal_command@footnote C1 l9
        |global_command_number:{1}
-        *brace_command_context C1
+        *brace_arg C1
          *paragraph C1
           {normal_text:footnote}
        {normal_text: }
@@ -82,7 +82,7 @@ $result_tree_text{'in_table'} = '*document_root C3
       {normal_text:in item}
       *normal_command@footnote C1 l10
       |global_command_number:{2}
-       *brace_command_context C1
+       *brace_arg C1
         *paragraph C1
          {normal_text:footnote in item}
       {normal_text:\\n}

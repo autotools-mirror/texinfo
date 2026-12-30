@@ -361,13 +361,6 @@ my @set_flag_index_char_ignore = (
    ['txiindexatsignignore', '@'],
 );
 
-# after checking that the context is in begin_paragraph_contexts, the list
-# of types in which paragraphs are not started.
-my %type_without_paragraph;
-foreach my $type ('brace_arg') {
-  $type_without_paragraph{$type} = 1;
-};
-
 # To keep in sync with XS main/element_types.txt leading_space flag
 my %leading_space_types;
 foreach my $type ('empty_line', 'ignorable_leading_space') {
@@ -1584,7 +1577,9 @@ sub _in_begin_paragraph($$) {
   # preformatted (ct_preformatted).
   my ($self, $current) = @_;
   return ($begin_paragraph_contexts{_top_context($self)}
-          and not ($type_without_paragraph{$current->{'type'}}));
+          and not ($current->{'type'} eq 'brace_arg'
+                   and $self->{'brace_commands'}->{
+                    $current->{'parent'}->{'cmdname'}} ne 'context'));
 }
 
 # start a paragraph.
@@ -3311,9 +3306,7 @@ sub _abort_empty_line($$) {
         }
         delete $popped_element->{'source_marks'};
       } elsif ($type eq 'empty_line') {
-        # exactly the same condition as to begin a paragraph
-        if ($begin_paragraph_contexts{_top_context($self)}
-            and not $type_without_paragraph{$current->{'type'}}) {
+        if (_in_begin_paragraph($self, $current)) {
           $last_element->{'type'} = 'spaces_before_paragraph';
         } else {
           $last_element->{'type'} = 'normal_text';
@@ -6444,15 +6437,18 @@ sub _handle_line_command($$$$$$) {
       my $found;
       while (exists($parent->{'parent'})) {
         $parent = $parent->{'parent'};
-        last if ($parent->{'type'} eq 'brace_command_context');
         my $parent_cmdname = $parent->{'cmdname'};
-        if (defined($parent_cmdname)
-            and ($parent_cmdname eq 'titlepage'
-                 or $parent_cmdname eq 'quotation'
-                 or $parent_cmdname eq 'smallquotation'
-                 or $parent_cmdname eq 'documentinfo')) {
-          $found = 1;
-          last;
+        if (defined($parent_cmdname)) {
+          if (exists($self->{'brace_commands'}->{$parent_cmdname})
+              and $self->{'brace_commands'}->{$parent_cmdname} eq 'context') {
+            last;
+          } elsif ($parent_cmdname eq 'titlepage'
+                   or $parent_cmdname eq 'quotation'
+                   or $parent_cmdname eq 'smallquotation'
+                   or $parent_cmdname eq 'documentinfo') {
+            $found = 1;
+            last;
+          }
         }
       }
       if (!$found) {
@@ -6733,7 +6729,7 @@ sub _handle_open_brace($$$$) {
         push @{$current->{'contents'}}, $delimiter_element;
       }
     } elsif ($self->{'brace_commands'}->{$command} eq 'context') {
-      my $arg = Texinfo::TreeElement::new({'type' => 'brace_command_context',
+      my $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
                                            'parent' => $current});
       push @{$current->{'contents'}}, $arg;
       $current = $arg;
@@ -6851,7 +6847,9 @@ sub _handle_close_brace($$$) {
   # For footnote and caption closing, when there is a paragraph inside.
   # This makes the brace command the parent element.
   if (exists($current->{'parent'})
-      and $current->{'parent'}->{'type'} eq 'brace_command_context'
+      and $current->{'parent'}->{'type'} eq 'brace_arg'
+      and $self->{'brace_commands'}->{
+         $current->{'parent'}->{'parent'}->{'cmdname'}} eq 'context'
       and $current->{'type'} eq 'paragraph') {
     _abort_empty_line($self, $current);
     print STDERR "IN BRACE_COMMAND_CONTEXT end paragraph\n"

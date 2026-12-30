@@ -156,14 +156,14 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    *paragraph C1
     {normal_text:f\\n}
    *normal_command@caption C1 l30
-    *brace_command_context C2
+    *brace_arg C2
      {ignorable_leading_space: }
      *paragraph C1
       {normal_text:In caption }
    *paragraph C1
     {normal_text:j.\\n}
    *normal_command@shortcaption C1 l31
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:Short}
    {ignorable_leading_space:  }
@@ -279,7 +279,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    {normal_text:T}
    *normal_command@footnote C1 l56
    |global_command_number:{1}
-    *brace_command_context C2
+    *brace_arg C2
      {ignorable_leading_space:  }
      *paragraph C1
       {normal_text:a}

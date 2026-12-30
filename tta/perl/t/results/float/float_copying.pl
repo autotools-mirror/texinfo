@@ -35,12 +35,12 @@ $result_tree_text{'float_copying'} = '*document_root C5
       {normal_text:the author abandon his copyright.\\n}
      {empty_line:\\n}
      *normal_command@caption C1 l8
-      *brace_command_context C6
+      *brace_arg C6
        *paragraph C3
         {normal_text:The Public Domain notice}
         *normal_command@footnote C1 l8
         |global_command_number:{1}
-         *brace_command_context C8
+         *brace_arg C8
           {ignorable_leading_space:\\n}
           *paragraph C3
            {normal_text:The caption copying footnote\\n}

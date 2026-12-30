@@ -15,7 +15,7 @@ $result_tree_text{'footnote'} = '*document_root C1
    {normal_text:text}
    *normal_command@footnote C1 l1
    |global_command_number:{1}
-    *brace_command_context C3
+    *brace_arg C3
      *paragraph C1
       {normal_text:in footnote.\\n}
      {empty_line:\\n}

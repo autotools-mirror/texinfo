@@ -60,12 +60,12 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
      {normal_text:b}
      {ignorable_space_after:\\n}
    *normal_command@caption C1 l8
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:caption 1}
    {ignorable_leading_space:\\n}
    *normal_command@caption C1 l9
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:multiple}
    {ignorable_leading_space:\\n}
@@ -90,12 +90,12 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
      {normal_text:d}
      {ignorable_space_after:\\n}
    *normal_command@shortcaption C1 l13
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:shortcaption 1}
    {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l14
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:multiple shortc 1}
    {ignorable_leading_space:\\n}
@@ -104,7 +104,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
     {normal_text:Something.\\n}
    {empty_line:\\n}
    *normal_command@shortcaption C1 l18
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C1
       {normal_text:another}
    {ignorable_leading_space:\\n}

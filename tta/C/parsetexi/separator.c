@@ -114,7 +114,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
           ELEMENT *space_e;
           int n;
 
-          arg = new_element (ET_brace_command_context);
+          arg = new_element (ET_brace_arg);
           add_to_element_contents (current, arg);
           current = arg;
           if (cmd == CM_caption || cmd == CM_shortcaption)
@@ -253,7 +253,9 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
   /* For footnote and caption closing, when there is a paragraph inside.
      This makes the brace command the parent element. */
   if (current->e.c->parent
-      && current->e.c->parent->type == ET_brace_command_context
+      && current->e.c->parent->type == ET_brace_arg
+      && parsed_command_data(current->e.c->parent->e.c->parent->e.c->cmd).data
+                                                    == BRACE_context
       && current->type == ET_paragraph)
     {
       abort_empty_line (current);

@@ -38,7 +38,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
    {normal_text:In top node}
    *normal_command@footnote C1 l5
    |global_command_number:{1}
-    *brace_command_context C1
+    *brace_arg C1
      *paragraph C3
       {normal_text:in footnote\\n}
       *normal_command@anchor C1 l6

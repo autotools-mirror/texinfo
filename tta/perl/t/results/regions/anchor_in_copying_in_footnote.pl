@@ -20,7 +20,7 @@ $result_tree_text{'anchor_in_copying_in_footnote'} = '*document_root C3
      {normal_text:Copying}
      *normal_command@footnote C1 l3
      |global_command_number:{1}
-      *brace_command_context C2
+      *brace_arg C2
        {ignorable_leading_space:\\n}
        *paragraph C3
         {normal_text:In footnote.\\n}

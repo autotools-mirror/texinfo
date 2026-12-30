@@ -36,7 +36,7 @@ $result_tree_text{'on_def_line'} = '*document_root C1
       *def_line_arg C1
        *normal_command@footnote C1 l1
        |global_command_number:{1}
-        *brace_command_context C1
+        *brace_arg C1
          *paragraph C1
           {normal_text:footnote}
      {spaces: }
@@ -71,7 +71,7 @@ $result_tree_text{'on_def_line'} = '*document_root C1
       *def_line_arg C1
        *normal_command@footnote C1 l2
        |global_command_number:{2}
-        *brace_command_context C1
+        *brace_arg C1
          *paragraph C1
           {normal_text:footnotex}
      {spaces: }

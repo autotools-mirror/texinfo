@@ -53,7 +53,7 @@ $result_tree_text{'no_element'} = '*document_root C1
   *paragraph C2
    *normal_command@footnote C1 l13
    |global_command_number:{1}
-    *brace_command_context C6
+    *brace_arg C6
      *paragraph C1
       {normal_text:In footnote.\\n}
      {empty_line:\\n}
