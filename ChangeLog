@@ -1,3 +1,21 @@
+2026-12-30  Patrice Dumas  <pertusus@free.fr>
+
+	* tta/C/main/convert_utils.c (table_item_content_tree),
+	tta/C/main/element_types.txt, tta/C/parsetexi/close.c
+	(close_brace_command, close_all_style_commands),
+	tta/C/parsetexi/parser.c (in_begin_paragraph),
+	tta/C/parsetexi/separator.c (handle_open_brace),
+	tta/perl/Texinfo/Common.pm (get_verb_delimiter),
+	tta/perl/Texinfo/Convert/Converter.pm (table_item_content_tree),
+	tta/perl/Texinfo/ParserNonXS.pm (%type_without_paragraph)
+	(_close_brace_command, _close_all_style_commands, _handle_open_brace):
+	replace brace_container by brace_arg.  Update other elements creations
+	and converters.
+
+	* tta/perl/Texinfo/Convert/Texinfo.pm
+	(root_heading_command_to_texinfo): remove a condition that is always
+	strue. 
+
 2026-12-29  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/swig/perl/Makefile.am (all-local, .libs/auto/Texinfo): add the

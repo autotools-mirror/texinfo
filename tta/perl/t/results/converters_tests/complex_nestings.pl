@@ -76,13 +76,13 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
       *def_arg C1
        *def_line_arg C1
         *normal_command@var C1 l9
-         *brace_container C1
+         *brace_arg C1
           {normal_text:arg}
       {spaces: }
       *def_arg C1
        *def_line_arg C1
         *normal_command@dots C1 l9
-         *brace_container
+         *brace_arg
       {ignorable_space_after:\\n}
     *normal_command@defunx C1 l10
     |def_command:{defun}

@@ -63,7 +63,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
      *paragraph C3
       {normal_text:Some text about }
       *normal_command@samp C1 l10
-       *brace_container C1
+       *brace_arg C1
         {normal_text:foo}
       {normal_text:\\n}
      {empty_line:\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
      *paragraph C3
       {normal_text:Some text about }
       *normal_command@samp C1 l14
-       *brace_container C1
+       *brace_arg C1
         {normal_text:Foo}
       {normal_text:\\n}
      {empty_line:\\n}

@@ -34,7 +34,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      {normal_text:f}
      {normal_text:)}
      *normal_command@asis C1 l4
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a:}
     {normal_text:::}
     *menu_entry_description C1
@@ -44,7 +44,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     {normal_text:* }
     *menu_entry_name C1
      *normal_command@asis C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:name:}
     {normal_text:: }
     *menu_entry_node C4
@@ -72,7 +72,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      {normal_text:f}
      {normal_text:)}
      *normal_command@asis C1 l6
-      *brace_container C1
+      *brace_arg C1
        {normal_text:node. }
     {normal_text:. }
     *menu_entry_description C1
@@ -91,7 +91,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      {normal_text:f}
      {normal_text:)}
      *normal_command@asis C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:node,n}
     {normal_text:. }
     *menu_entry_description C1
@@ -110,7 +110,7 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      {normal_text:f}
      {normal_text:)}
      *normal_command@asis C1 l8
-      *brace_container C1
+      *brace_arg C1
        {normal_text:node\\tn}
     {normal_text:. }
     *menu_entry_description C1

@@ -53,7 +53,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@TH C1 l7
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l9
@@ -62,7 +62,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@l C1 l9
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l11

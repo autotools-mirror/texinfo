@@ -14,7 +14,7 @@ $result_tree_text{'end_of_line'} = '*document_root C1
   *paragraph C3
    {normal_text:verb at end of line }
    *normal_command@verb C1 l1
-    *brace_container C4
+    *brace_arg C4
      {raw:\\n}
      {raw:\\n}
      {raw:@{ in verb at end of line @c comment\\n}

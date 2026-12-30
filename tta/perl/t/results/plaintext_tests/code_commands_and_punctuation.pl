@@ -13,11 +13,11 @@ $result_tree_text{'code_commands_and_punctuation'} = '*document_root C1
   *preamble
   *paragraph C4
    *normal_command@code C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:AA}
    {normal_text:. }
    *normal_command@samp C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aa}
    {normal_text:. After.\\n}
 ';

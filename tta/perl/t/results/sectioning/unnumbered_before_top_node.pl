@@ -36,7 +36,7 @@ This: [U0]
   {empty_line:\\n}
   *normal_command@titlefont C1 l6
   |global_command_number:{1}
-   *brace_container C1
+   *brace_arg C1
     {normal_text:Title titlefont}
   {normal_text:\\n}
 ';

@@ -18,22 +18,22 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *line_arg C1
      {ignorable_leading_space:\\n}
    *normal_command@strong C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text:``simple-double--three---four----\'\'}
    {normal_text: }
    *normal_command@w C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aa}
    {normal_text:\\n}
    {normal_text:`}
    *normal_command@w C1 l4
-    *brace_container
+    *brace_arg
    {normal_text:`simple-double-}
    *normal_command@w C1 l4
-    *brace_container
+    *brace_arg
    {normal_text:-three---four----\'}
    *normal_command@w C1 l4
-    *brace_container
+    *brace_arg
    {normal_text:\'}
    *normal_command@*
    {normal_text:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
      {normal_text:u}
    {normal_text: }
    *normal_command@" C1 l8
-    *brace_container C1
+    *brace_arg C1
      {normal_text:U}
    {normal_text: }
    *normal_command@~ C1 l8
@@ -77,34 +77,34 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
      {normal_text:i}
    {normal_text: }
    *normal_command@\' C1 l8
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@dotless C1 l8
-    *brace_container C1
+    *brace_arg C1
      {normal_text:i}
    {normal_text: }
    *normal_command@dotless C1 l8
-    *brace_container C1
+    *brace_arg C1
      {normal_text:j}
    {normal_text: }
    *normal_command@` C1 l8
-    *brace_container C1
+    *brace_arg C1
      *normal_command@= C1 l8
       *following_arg C1
        {normal_text:E}
    {normal_text:\\n}
    *normal_command@l C1 l9
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@, C1 l9
-    *brace_container C1
+    *brace_arg C1
      *normal_command@\' C1 l9
       *following_arg C1
        {normal_text:C}
    {normal_text: }
    *normal_command@, C1 l9
-    *brace_container C1
+    *brace_arg C1
      *normal_command@\' C1 l9
       *following_arg C1
        {normal_text:C}
@@ -114,46 +114,46 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
      {normal_text:c}
    {normal_text: }
    *normal_command@H C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: }
    *normal_command@dotaccent C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: }
    *normal_command@ringaccent C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: }
    *normal_command@tieaccent C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text:\\n}
    *normal_command@u C1 l10
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: }
    *normal_command@ubaraccent C1 l10
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: }
    *normal_command@udotaccent C1 l10
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: }
    *normal_command@v C1 l10
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: }
    *normal_command@ogonek C1 l10
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: a}
    *normal_command@sup C1 l10
-    *brace_container C1
+    *brace_arg C1
      {normal_text:h}
    *normal_command@sub C1 l10
-    *brace_container C1
+    *brace_arg C1
      {normal_text:l}
    {normal_text:\\n}
    *normal_command@*
@@ -183,7 +183,7 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
    *normal_command@/
    {normal_text:\\n}
    *normal_command@today C1 l13
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@end C1 l14
    |text_arg:{displaymath}
@@ -197,116 +197,116 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *line_arg C1
      {ignorable_leading_space:\\n}
    *normal_command@click C1 l17
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@U C1 l18
     *brace_arg C1
      {normal_text:0075}
    {normal_text:\\n}
    *normal_command@TeX C1 l19
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@LaTeX C1 l19
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@bullet C1 l19
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@copyright C1 l19
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@dots C1 l19
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@enddots C1 l19
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@equiv C1 l19
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@error C1 l20
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@expansion C1 l20
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@minus C1 l20
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@point C1 l20
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@print C1 l20
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@result C1 l20
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@aa C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@AA C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@ae C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@oe C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@AE C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@OE C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@o C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@O C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@ss C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@l C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@L C1 l21
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@DH C1 l21
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@TH C1 l22
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@dh C1 l22
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@th C1 l22
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@exclamdown C1 l22
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@questiondown C1 l22
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@pounds C1 l22
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@registeredsymbol C1 l23
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@ordf C1 l23
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@ordm C1 l23
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@comma C1 l23
-    *brace_container
+    *brace_arg
    {normal_text: \\n}
    *normal_command@end C1 l24
    |text_arg:{displaymath}
@@ -320,55 +320,55 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *line_arg C1
      {ignorable_leading_space:\\n}
    *normal_command@quotedblleft C1 l27
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@quotedblright C1 l27
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@quoteleft C1 l28
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@quoteright C1 l28
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@quotedblbase C1 l28
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@quotesinglbase C1 l28
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@guillemetleft C1 l28
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@guillemetright C1 l29
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@guillemotleft C1 l29
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@guillemotright C1 l29
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@guilsinglleft C1 l29
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@guilsinglright C1 l30
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@textdegree C1 l30
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@euro C1 l30
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@arrow C1 l30
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@leq C1 l30
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@geq C1 l30
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@end C1 l31
    |text_arg:{displaymath}

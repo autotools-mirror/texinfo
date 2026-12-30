@@ -71,7 +71,7 @@ $result_tree_text{'spaces_after_command_in_call'} = '*document_root C1
       *def_line_arg C1
        *normal_command@code C2 l7:@mylinecommand
         {space_after_cmd_before_arg: }
-        *brace_container C1
+        *brace_arg C1
          {normal_text:d}
      {spaces: }
      *def_arg C1

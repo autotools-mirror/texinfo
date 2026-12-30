@@ -46,7 +46,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
      *normal_command@|
      {normal_text: }
      *normal_command@code C1 l3
-      *brace_container C1
+      *brace_arg C1
        *normal_command@thischaptername
      {ignorable_space_after:\\n}
    {empty_line:\\n}

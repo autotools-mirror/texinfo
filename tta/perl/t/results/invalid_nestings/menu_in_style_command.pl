@@ -22,7 +22,7 @@ $result_tree_text{'menu_in_style_command'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1

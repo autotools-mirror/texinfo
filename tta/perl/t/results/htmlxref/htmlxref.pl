@@ -62,7 +62,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l12
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw: a  node }
      {ignorable_delimiter::}
@@ -96,7 +96,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l18
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter:;}
      {raw::}
      {ignorable_delimiter:;}
@@ -126,7 +126,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l24
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw:Top}
      {ignorable_delimiter::}
@@ -168,7 +168,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l32
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw:../manual/doc.texi}
      {ignorable_delimiter::}
@@ -208,7 +208,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l40
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw:!_"#$%&\'()*+-.}
      {ignorable_delimiter::}
@@ -234,7 +234,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l45
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw:/;<=>?[\\]^_`|~}
      {ignorable_delimiter::}
@@ -261,7 +261,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l50
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw:Top}
      {ignorable_delimiter::}
@@ -288,7 +288,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l55
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw: local   node}
      {ignorable_delimiter::}
@@ -320,7 +320,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
     {ignorable_space_after:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l61
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw:(mtexinfo)Cross References}
      {ignorable_delimiter::}
@@ -398,7 +398,7 @@ $result_tree_text{'htmlxref'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l75
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw:Top}
      {ignorable_delimiter::}

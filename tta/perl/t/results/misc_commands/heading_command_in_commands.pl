@@ -15,7 +15,7 @@ $result_tree_text{'heading_command_in_commands'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@code C1 l2
-    *brace_container C2
+    *brace_arg C2
      {normal_text:\\n}
      *normal_command@everyheading C1 l3
       *line_arg C3

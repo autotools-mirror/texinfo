@@ -57,37 +57,37 @@ $result_tree_text{'weird_accents'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@= C1 l9
-    *brace_container C1
+    *brace_arg C1
      *normal_command@~ C1 l9
-      *brace_container C1
+      *brace_arg C1
        *normal_command@dotless C1 l9
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@= C1 l11
-    *brace_container C1
+    *brace_arg C1
      *normal_command@, C1 l11
-      *brace_container C1
+      *brace_arg C1
        *normal_command@~ C1 l11
-        *brace_container C1
+        *brace_arg C1
          {normal_text:n}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@= C1 l13
-    *brace_container C1
+    *brace_arg C1
      *normal_command@ubaraccent C1 l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@^ C1 l15
-    *brace_container C1
+    *brace_arg C1
      *normal_command@udotaccent C1 l15
-      *brace_container C1
+      *brace_arg C1
        *normal_command@` C1 l15
         *following_arg C1
          {normal_text:r}
@@ -95,11 +95,11 @@ $result_tree_text{'weird_accents'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@= C1 l17
-    *brace_container C1
+    *brace_arg C1
      *normal_command@\' C1 l17
-      *brace_container C1
+      *brace_arg C1
        *normal_command@` C1 l17
-        *brace_container C1
+        *brace_arg C1
          {normal_text:r}
    {normal_text:\\n}
 ';

@@ -141,14 +141,14 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
     {ignorable_leading_space: }
     {normal_text:toto is there:: and the }
     *normal_command@emph C1 l18
-     *brace_container C1
+     *brace_arg C1
       {normal_text:is a description}
     *normal_command@w C1 l18
-     *brace_container C1
+     *brace_arg C1
       {normal_text:slightly long}
     {normal_text: and }
     *normal_command@verb C1 l18
-     *brace_container C3
+     *brace_arg C3
       {ignorable_delimiter::}
       {raw:vv somewhat}
       {ignorable_delimiter::}

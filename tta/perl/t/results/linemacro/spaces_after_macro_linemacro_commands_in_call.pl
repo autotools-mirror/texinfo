@@ -126,7 +126,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
        *normal_command@samp C1 l15:@mymac
        >SOURCEMARKS
        >macro_expansion<end;1>
-        *brace_container C1
+        *brace_arg C1
          {normal_text:arg1}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l15:@mylinecommand

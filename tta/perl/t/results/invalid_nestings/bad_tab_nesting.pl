@@ -31,7 +31,7 @@ $result_tree_text{'bad_tab_nesting'} = '*document_root C1
       *paragraph C2
        {normal_text:truc\\n}
        *normal_command@code C1 l3
-        *brace_container
+        *brace_arg
      *normal_command@tab C2 l3
      |cell_number:{2}
       {ignorable_leading_space: }

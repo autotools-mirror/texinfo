@@ -47,7 +47,7 @@ $result_tree_text{'verb_delimiter_not_ascii'} = '*document_root C5
     {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@verb C1 l6
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter:ê}
      {raw: some text }
      {ignorable_delimiter:ê}

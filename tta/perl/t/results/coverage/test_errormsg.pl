@@ -21,7 +21,7 @@ $result_tree_text{'test_errormsg'} = '*document_root C1
        {normal_text:e}
      {normal_text: }
      *normal_command@code C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:code}
    {normal_text:\\n}
    *normal_command@errormsg C1 l3

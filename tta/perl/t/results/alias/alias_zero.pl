@@ -20,7 +20,7 @@ $result_tree_text{'alias_zero'} = '*document_root C1
   *paragraph C2
    *normal_command@strong C1 l2
    |alias_of:{0}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:g}
    {normal_text:.\\n}
 ';

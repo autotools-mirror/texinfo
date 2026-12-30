@@ -55,7 +55,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@samp C1 l13
-     *brace_container C1
+     *brace_arg C1
       *normal_command@{
     {ignorable_space_after:\\n}
   {empty_line:\\n}

@@ -13,59 +13,59 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
   *preamble
   *paragraph C16
    *normal_command@code C1 l1
-    *brace_container C2
+    *brace_arg C2
      {normal_text:aA }
      *normal_command@kbd C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:fg}
    {normal_text:.\\n}
    *normal_command@code C1 l2
-    *brace_container C2
+    *brace_arg C2
      {normal_text:cc }
      *normal_command@code C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:gg}
    {normal_text:.\\n}
    *normal_command@command C1 l3
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in command }
      *normal_command@kbd C1 l3
-      *brace_container C1
+      *brace_arg C1
        {normal_text:fg}
    {normal_text:\\n}
    *normal_command@code C1 l4
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in code }
      *normal_command@command C1 l4
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in command}
    {normal_text:\\n}
    *normal_command@samp C1 l5
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in samp }
      *normal_command@code C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in code}
    {normal_text:\\n}
    *normal_command@code C1 l6
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in code }
      *normal_command@samp C1 l6
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in samp}
    {normal_text:\\n}
    *normal_command@var C1 l7
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in var }
      *normal_command@code C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in code}
    {normal_text:\\n}
    *normal_command@code C1 l8
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in code }
      *normal_command@var C1 l8
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in var}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -75,60 +75,60 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *preformatted C18
     *normal_command@code C1 l11
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in code}
     {normal_text:\\n}
     *normal_command@code C1 l12
-     *brace_container C2
+     *brace_arg C2
       {normal_text:aA }
       *normal_command@kbd C1 l12
-       *brace_container C1
+       *brace_arg C1
         {normal_text:fg}
     {normal_text:\\n}
     *normal_command@kbd C1 l13
-     *brace_container C1
+     *brace_arg C1
       {normal_text:hh}
     {normal_text:\\n}
     *normal_command@command C1 l14
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in command }
       *normal_command@kbd C1 l14
-       *brace_container C1
+       *brace_arg C1
         {normal_text:fg}
     {normal_text:\\n}
     *normal_command@code C1 l15
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in code }
       *normal_command@command C1 l15
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in command}
     {normal_text:\\n}
     *normal_command@samp C1 l16
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in samp }
       *normal_command@code C1 l16
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in code}
     {normal_text:\\n}
     *normal_command@code C1 l17
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in code }
       *normal_command@samp C1 l17
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in samp}
     {normal_text:\\n}
     *normal_command@var C1 l18
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in var }
       *normal_command@code C1 l18
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in code}
     {normal_text:\\n}
     *normal_command@code C1 l19
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in code }
       *normal_command@var C1 l19
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in var}
     {normal_text:\\n}
    *normal_command@end C1 l20
@@ -144,56 +144,56 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *preformatted C16
     *normal_command@kbd C1 l23
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in disp}
     {normal_text:\\n}
     *normal_command@code C1 l24
-     *brace_container C2
+     *brace_arg C2
       {normal_text:aA }
       *normal_command@kbd C1 l24
-       *brace_container C1
+       *brace_arg C1
         {normal_text:fg}
     {normal_text:\\n}
     *normal_command@command C1 l25
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in command }
       *normal_command@kbd C1 l25
-       *brace_container C1
+       *brace_arg C1
         {normal_text:fg}
     {normal_text:\\n}
     *normal_command@code C1 l26
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in code }
       *normal_command@command C1 l26
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in command}
     {normal_text:\\n}
     *normal_command@samp C1 l27
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in samp }
       *normal_command@code C1 l27
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in code}
     {normal_text:\\n}
     *normal_command@code C1 l28
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in code }
       *normal_command@samp C1 l28
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in samp}
     {normal_text:\\n}
     *normal_command@var C1 l29
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in var }
       *normal_command@code C1 l29
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in code}
     {normal_text:\\n}
     *normal_command@code C1 l30
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in code }
       *normal_command@var C1 l30
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in var}
     {normal_text:\\n}
    *normal_command@end C1 l31

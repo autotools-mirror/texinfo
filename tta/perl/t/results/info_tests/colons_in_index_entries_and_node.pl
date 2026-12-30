@@ -31,11 +31,11 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
     |normalized_target:{One_003a_003anode_002c-with-entries_002e}
      {normal_text:One}
      *normal_command@asis C1 l4
-      *brace_container C1
+      *brace_arg C1
        {normal_text:::}
      {normal_text:node}
      *normal_command@comma C1 l4
-      *brace_container
+      *brace_arg
      {normal_text: with entries.}
     {normal_text:::}
     *menu_entry_description C1
@@ -66,11 +66,11 @@ $result_tree_text{'colons_in_index_entries_and_node'} = '*document_root C4
     {ignorable_leading_space: }
     {normal_text:One}
     *normal_command@asis C1 l8
-     *brace_container C1
+     *brace_arg C1
       {normal_text:::}
     {normal_text:node}
     *normal_command@comma C1 l8
-     *brace_container
+     *brace_arg
     {normal_text: with entries.}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

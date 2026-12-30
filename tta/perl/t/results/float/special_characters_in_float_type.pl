@@ -58,7 +58,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
      *normal_command@.
      {normal_text: --- }
      *normal_command@var C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in var}
     *line_arg C6
      {ignorable_leading_space: }
@@ -66,7 +66,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
      *normal_command@.
      {normal_text: --- }
      *normal_command@var C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in var}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -78,7 +78,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
       *normal_command@.
       {normal_text: --- }
       *normal_command@var C1 l9
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in var}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l10
@@ -97,7 +97,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
     *normal_command@.
     {normal_text: --- }
     *normal_command@var C1 l12
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in var}
     {ignorable_space_after:\\n}
 ';

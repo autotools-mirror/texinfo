@@ -25,12 +25,12 @@ $result_tree_text{'multitable_prototypes'} = '*document_root C1
      *bracketed_arg C3 l1
       {normal_text:j }
       *normal_command@code C1 l1
-       *brace_container C1
+       *brace_arg C1
         {normal_text:some code}
       {normal_text: }
      {normal_text: }
      *normal_command@var C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:cmd}
      {normal_text:gg hh j}
      {ignorable_space_after: \\n}
@@ -53,7 +53,7 @@ $result_tree_text{'multitable_prototypes'} = '*document_root C1
       *paragraph C3
        {normal_text:k }
        *normal_command@samp C1 l4
-        *brace_container C1
+        *brace_arg C1
          {normal_text:same samp}
        {normal_text:\\n}
       {ignorable_leading_space: }

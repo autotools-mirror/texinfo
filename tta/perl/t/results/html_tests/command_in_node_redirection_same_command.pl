@@ -27,7 +27,7 @@ $result_tree_text{'command_in_node_redirection_same_command'} = '*document_root 
     {ignorable_leading_space: }
     {normal_text:t }
     *normal_command@r C1 l2
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in r}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'command_in_node_redirection_same_command'} = '*document_root 
   |target_identifier:{ancher}
    *brace_arg C1
     *normal_command@r C1 l4
-     *brace_container C1
+     *brace_arg C1
       {normal_text:ancher}
   {ignorable_leading_space:\\n}
 ';

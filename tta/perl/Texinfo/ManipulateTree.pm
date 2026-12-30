@@ -729,7 +729,7 @@ sub _new_asis_command_with_text($$$) {
   }
 
   push @{$new_command->{'contents'}},
-        Texinfo::TreeElement::new({'type' => 'brace_container',
+        Texinfo::TreeElement::new({'type' => 'brace_arg',
                                    'parent' => $new_command});
   push @{$new_command->{'contents'}->[0]->{'contents'}},
     Texinfo::TreeElement::new({'text' => $text, 'type' => $text_type});
@@ -766,7 +766,7 @@ sub _protect_text($$) {
             my $e = Texinfo::TreeElement::new({'cmdname' => 'comma',
                                             'type' => 'normal_command'});
             my $brace_container
-              = Texinfo::TreeElement::new({'type' => 'brace_container',
+              = Texinfo::TreeElement::new({'type' => 'brace_arg',
                                            'parent' => $e});
             $e->{'contents'} = [$brace_container];
             $current_position = Texinfo::Common::relocate_source_marks(

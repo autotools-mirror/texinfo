@@ -41,7 +41,7 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:@code{something @comment in} out}
    *normal_command@code C1 l5:@lm
-    *brace_container C2
+    *brace_arg C2
      {normal_text:something }
      *normal_command@comment C1
       *line_following_arg C3

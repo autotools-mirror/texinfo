@@ -74,11 +74,11 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *paragraph C5
      {normal_text:deffn no var for }
      *normal_command@var C1 l8
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a---rg1}
      {normal_text: and }
      *normal_command@var C1 l8
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a--rg2}
      {normal_text:\\n}
    *normal_command@end C1 l9
@@ -107,24 +107,24 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l11
-        *brace_container C1
+        *brace_arg C1
          {normal_text:a---rg1}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l11
-        *brace_container C1
+        *brace_arg C1
          {normal_text:a--rg2}
      {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C5
      {normal_text:deffn explict var for }
      *normal_command@var C1 l12
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a---rg1}
      {normal_text: and }
      *normal_command@var C1 l12
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a--rg2}
      {normal_text:\\n}
    *normal_command@end C1 l13
@@ -153,28 +153,28 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l15
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l15
-          *brace_container C1
+          *brace_arg C1
            {normal_text:a---rg1}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l15
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l15
-          *brace_container C1
+          *brace_arg C1
            {normal_text:a--rg2}
      {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C5
      {normal_text:deffn r slanted for }
      *normal_command@var C1 l16
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a---rg1}
      {normal_text: and }
      *normal_command@var C1 l16
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a--rg2}
      {normal_text:\\n}
    *normal_command@end C1 l17
@@ -251,7 +251,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l20
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -264,7 +264,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l20
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -272,7 +272,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l20
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -304,7 +304,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l21
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -317,7 +317,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l21
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -325,7 +325,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l21
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -357,7 +357,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l22
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -370,7 +370,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l22
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -378,7 +378,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l22
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -410,7 +410,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l23
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -423,7 +423,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l23
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -431,7 +431,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l23
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -463,7 +463,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l24
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -476,7 +476,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l24
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -484,7 +484,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l24
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -516,9 +516,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l25
-        *brace_container C1
+        *brace_arg C1
          *normal_command@b C1 l25
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -531,9 +531,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l25
-        *brace_container C1
+        *brace_arg C1
          *normal_command@b C1 l25
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -541,9 +541,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l25
-        *brace_container C1
+        *brace_arg C1
          *normal_command@b C1 l25
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -575,9 +575,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l26
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l26
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -590,9 +590,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l26
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l26
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -600,9 +600,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l26
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l26
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -634,9 +634,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l27
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l27
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -649,9 +649,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l27
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l27
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -659,9 +659,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l27
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l27
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -693,9 +693,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l28
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l28
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -708,9 +708,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l28
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l28
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -718,9 +718,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l28
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l28
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -752,9 +752,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l29
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l29
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -767,9 +767,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l29
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l29
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -777,9 +777,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l29
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l29
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -811,9 +811,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l30
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l30
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -826,9 +826,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l30
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l30
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -836,9 +836,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l30
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l30
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -870,9 +870,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l31
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l31
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -885,9 +885,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l31
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l31
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -895,9 +895,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l31
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l31
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -929,9 +929,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l32
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l32
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -944,9 +944,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l32
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l32
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -954,9 +954,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l32
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l32
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -988,9 +988,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l33
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l33
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -1003,9 +1003,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l33
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l33
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      *def_arg C1
       *def_line_arg C1
@@ -1013,9 +1013,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l33
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l33
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]]}
      {delimiter:)}
      {spaces: }
@@ -1077,7 +1077,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l38
-        *brace_container C1
+        *brace_arg C1
          {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1103,7 +1103,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l39
-        *brace_container C1
+        *brace_arg C1
          {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1129,7 +1129,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l40
-        *brace_container C1
+        *brace_arg C1
          {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1155,7 +1155,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l41
-        *brace_container C1
+        *brace_arg C1
          {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1181,7 +1181,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l42
-        *brace_container C1
+        *brace_arg C1
          {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1207,9 +1207,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l43
-        *brace_container C1
+        *brace_arg C1
          *normal_command@b C1 l43
-          *brace_container C1
+          *brace_arg C1
            {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1235,9 +1235,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l44
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l44
-          *brace_container C1
+          *brace_arg C1
            {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1263,9 +1263,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l45
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l45
-          *brace_container C1
+          *brace_arg C1
            {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1291,9 +1291,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l46
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l46
-          *brace_container C1
+          *brace_arg C1
            {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1319,9 +1319,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l47
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l47
-          *brace_container C1
+          *brace_arg C1
            {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1347,9 +1347,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l48
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l48
-          *brace_container C1
+          *brace_arg C1
            {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1375,9 +1375,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l49
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l49
-          *brace_container C1
+          *brace_arg C1
            {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1403,9 +1403,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l50
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l50
-          *brace_container C1
+          *brace_arg C1
            {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1431,9 +1431,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l51
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l51
-          *brace_container C1
+          *brace_arg C1
            {normal_text:va---riable}
      {spaces: }
      *def_arg C1
@@ -1465,16 +1465,16 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        *normal_command@t C1 l55
-        *brace_container C1
+        *brace_arg C1
          {normal_text:.ft}
      {spaces: }
      {delimiter:[}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l55
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l55
-          *brace_container C1
+          *brace_arg C1
            {normal_text:font}
      {delimiter:]}
      {ignorable_space_after:\\n}
@@ -1489,21 +1489,21 @@ $result_tree_text{'definition_commands'} = '*document_root C5
       *def_line_arg C3
        {normal_text:Escape}
        *normal_command@tie C1 l56
-        *brace_container
+        *brace_arg
        {normal_text:sequence}
      {spaces: }
      *def_name C1
       *def_line_arg C3
        *normal_command@t C1 l56
-        *brace_container C1
+        *brace_arg C1
          {normal_text:\\f}
        *normal_command@r C1 l56
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l56
-          *brace_container C1
+          *brace_arg C1
            {normal_text:f}
        *normal_command@t C1 l56
-        *brace_container
+        *brace_arg
      {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l57
    |def_command:{deffn}
@@ -1516,21 +1516,21 @@ $result_tree_text{'definition_commands'} = '*document_root C5
       *def_line_arg C3
        {normal_text:Escape}
        *normal_command@tie C1 l57
-        *brace_container
+        *brace_arg
        {normal_text:sequence}
      {spaces: }
      *def_name C1
       *def_line_arg C3
        *normal_command@t C1 l57
-        *brace_container C1
+        *brace_arg C1
          {normal_text:\\f(}
        *normal_command@r C1 l57
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l57
-          *brace_container C1
+          *brace_arg C1
            {normal_text:fn}
        *normal_command@t C1 l57
-        *brace_container
+        *brace_arg
      {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l58
    |def_command:{deffn}
@@ -1543,39 +1543,39 @@ $result_tree_text{'definition_commands'} = '*document_root C5
       *def_line_arg C3
        {normal_text:Escape}
        *normal_command@tie C1 l58
-        *brace_container
+        *brace_arg
        {normal_text:sequence}
      {spaces: }
      *def_name C1
       *def_line_arg C3
        *normal_command@t C1 l58
-        *brace_container C1
+        *brace_arg C1
          {normal_text:\\f[}
        *normal_command@r C1 l58
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l58
-          *brace_container C1
+          *brace_arg C1
            {normal_text:font}
        *normal_command@t C1 l58
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l58
-        *brace_container C1
+        *brace_arg C1
          {normal_text:\\f[}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l58
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l58
-          *brace_container C1
+          *brace_arg C1
            {normal_text:font}
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l58
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l59
@@ -1592,33 +1592,33 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        *normal_command@t C1 l59
-        *brace_container C1
+        *brace_arg C1
          {normal_text:\\n[.sty]}
      {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C13
      {normal_text:The }
      *normal_command@code C1 l60
-      *brace_container C1
+      *brace_arg C1
        {normal_text:ft}
      {normal_text: request and the }
      *normal_command@code C1 l60
-      *brace_container C1
+      *brace_arg C1
        {normal_text:\\f}
      {normal_text: escape change the current font\\n}
      {normal_text:to }
      *normal_command@var C1 l61
-      *brace_container C1
+      *brace_arg C1
        {normal_text:font}
      {normal_text: (one-character name}
      *normal_command@tie C1 l61
-      *brace_container
+      *brace_arg
      *normal_command@var C1 l61
-      *brace_container C1
+      *brace_arg C1
        {normal_text:f}
      {normal_text:, two-character name\\n}
      *normal_command@var C1 l62
-      *brace_container C1
+      *brace_arg C1
        {normal_text:fn}
      {normal_text:).\\n}
    *normal_command@end C1 l63
@@ -1650,59 +1650,59 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l65
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l65
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l65
-          *brace_container C1
+          *brace_arg C1
            *normal_command@slanted C1 l65
-            *brace_container C1
+            *brace_arg C1
              {normal_text:[}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l65
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {spaces: }
      {delimiter:,}
@@ -1710,59 +1710,59 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l65
-          *brace_container C1
+          *brace_arg C1
            {normal_text:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l65
-          *brace_container C1
+          *brace_arg C1
            {normal_text:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l65
-          *brace_container C1
+          *brace_arg C1
            *normal_command@slanted C1 l65
-            *brace_container C1
+            *brace_arg C1
              {normal_text:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l65
-          *brace_container C1
+          *brace_arg C1
            {normal_text:,}
      {spaces: }
      {delimiter:]}
@@ -1770,59 +1770,59 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l65
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l65
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l65
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l65
-          *brace_container C1
+          *brace_arg C1
            *normal_command@slanted C1 l65
-            *brace_container C1
+            *brace_arg C1
              {normal_text:]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l65
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l65
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {ignorable_space_after:\\n}
    *normal_command@defspecx C1 l66
@@ -1847,51 +1847,51 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l66
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l66
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l66
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l66
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l66
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l66
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l66
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l66
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[]}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l66
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l66
-          *brace_container C1
+          *brace_arg C1
            *normal_command@slanted C1 l66
-            *brace_container C1
+            *brace_arg C1
              {normal_text:[]}
      {ignorable_space_after:\\n}
    *def_item C1
@@ -1932,7 +1932,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l70
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:,}
      {spaces: }
@@ -1943,21 +1943,21 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l70
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:)}
      {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C6
      *normal_command@dots C1 l71
-      *brace_container
+      *brace_arg
      {normal_text: with var for }
      *normal_command@var C1 l71
-      *brace_container C1
+      *brace_arg C1
        {normal_text:f---oo}
      {normal_text: and }
      *normal_command@var C1 l71
-      *brace_container C1
+      *brace_arg C1
        {normal_text:b--ar}
      {normal_text:\\n}
    *normal_command@end C1 l72
@@ -1995,9 +1995,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l74
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l74
-          *brace_container C1
+          *brace_arg C1
            {normal_text:f---oo}
      {delimiter:,}
      {spaces: }
@@ -2008,23 +2008,23 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l74
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l74
-          *brace_container C1
+          *brace_arg C1
            {normal_text:b--ar}
      {delimiter:)}
      {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C6
      *normal_command@dots C1 l75
-      *brace_container
+      *brace_arg
      {normal_text: with r slanted for }
      *normal_command@var C1 l75
-      *brace_container C1
+      *brace_arg C1
        {normal_text:f---oo}
      {normal_text: and }
      *normal_command@var C1 l75
-      *brace_container C1
+      *brace_arg C1
        {normal_text:b--ar}
      {normal_text:\\n}
    *normal_command@end C1 l76
@@ -2062,7 +2062,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    *def_item C1
     *paragraph C2
      *normal_command@dots C1 l80
-      *brace_container
+      *brace_arg
      {normal_text:\\n}
    *normal_command@end C1 l81
    |text_arg:{defcv}
@@ -2090,7 +2090,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l83
-        *brace_container C1
+        *brace_arg C1
          {normal_text:int}
      {spaces: }
      *def_name C1
@@ -2100,7 +2100,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    *def_item C1
     *paragraph C2
      *normal_command@dots C1 l84
-      *brace_container
+      *brace_arg
      {normal_text:\\n}
    *normal_command@end C1 l85
    |text_arg:{deftypecv}
@@ -2141,7 +2141,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
       *def_arg C1
        *def_line_arg C1
         *normal_command@var C1 l88
-         *brace_container C1
+         *brace_arg C1
           {normal_text:foo}
       {delimiter:,}
       {spaces: }
@@ -2152,21 +2152,21 @@ $result_tree_text{'definition_commands'} = '*document_root C5
       *def_arg C1
        *def_line_arg C1
         *normal_command@var C1 l88
-         *brace_container C1
+         *brace_arg C1
           {normal_text:bar}
       {delimiter:)}
       {ignorable_space_after:\\n}
     *def_item C1
      *paragraph C6
       *normal_command@dots C1 l89
-       *brace_container
+       *brace_arg
       {normal_text: for }
       *normal_command@var C1 l89
-       *brace_container C1
+       *brace_arg C1
         {normal_text:foo}
       {normal_text: and }
       *normal_command@var C1 l89
-       *brace_container C1
+       *brace_arg C1
         {normal_text:bar}
       {normal_text:\\n}
     *normal_command@end C1 l90
@@ -2214,15 +2214,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    *def_item C1
     *paragraph C6
      *normal_command@code C1 l94
-      *brace_container C1
+      *brace_arg C1
        {normal_text:apply}
      {normal_text: calls no var }
      *normal_command@var C1 l94
-      *brace_container C1
+      *brace_arg C1
        {normal_text:function}
      {normal_text: with }
      *normal_command@var C1 l94
-      *brace_container C1
+      *brace_arg C1
        {normal_text:arguments}
      {normal_text:\\n}
    *normal_command@end C1 l95
@@ -2256,9 +2256,9 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l97
-        *brace_container C1
+        *brace_arg C1
          *normal_command@b C1 l97
-          *brace_container C1
+          *brace_arg C1
            {normal_text:&rest}
      {spaces: }
      *def_arg C1
@@ -2269,11 +2269,11 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *paragraph C5
      {normal_text:explicit keyword marking, no var }
      *normal_command@var C1 l98
-      *brace_container C1
+      *brace_arg C1
        {normal_text:function}
      {normal_text: with }
      *normal_command@var C1 l98
-      *brace_container C1
+      *brace_arg C1
        {normal_text:arguments}
      {normal_text:\\n}
    *normal_command@end C1 l99
@@ -2306,19 +2306,19 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l101
-        *brace_container C1
+        *brace_arg C1
          {normal_text:int}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l101
-        *brace_container C1
+        *brace_arg C1
          {normal_text:a--b}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l101
-        *brace_container C1
+        *brace_arg C1
          {normal_text:v--ar1}
      {delimiter:,}
      {spaces: }
@@ -2329,21 +2329,21 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l101
-        *brace_container C1
+        *brace_arg C1
          {normal_text:--}
      {spaces: }
      {delimiter:(}
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l101
-        *brace_container C1
+        *brace_arg C1
          {normal_text:type o--ther}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l101
-        *brace_container C1
+        *brace_arg C1
          {normal_text:v---ar2}
      {spaces:  }
      >SOURCEMARKS
@@ -2352,14 +2352,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l102
-        *brace_container C1
+        *brace_arg C1
          {normal_text:float}
      {spaces: }
      {delimiter:[}
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l102
-        *brace_container C1
+        *brace_arg C1
          {normal_text:var4}
      {delimiter:]}
      {delimiter:]}
@@ -2403,7 +2403,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l106
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -2415,7 +2415,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l106
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -2451,12 +2451,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l107
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l107
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2467,12 +2467,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l107
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l107
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -2507,12 +2507,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l108
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l108
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2523,12 +2523,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l108
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l108
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -2563,12 +2563,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l109
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l109
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2579,12 +2579,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l109
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l109
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -2619,12 +2619,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l110
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l110
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2635,12 +2635,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l110
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l110
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -2675,12 +2675,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l111
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l111
-        *brace_container C1
+        *brace_arg C1
          {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2691,12 +2691,12 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l111
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l111
-        *brace_container C1
+        *brace_arg C1
          {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -2731,14 +2731,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l112
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l112
-        *brace_container C1
+        *brace_arg C1
          *normal_command@b C1 l112
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2749,14 +2749,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l112
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l112
-        *brace_container C1
+        *brace_arg C1
          *normal_command@b C1 l112
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -2791,14 +2791,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l113
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l113
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l113
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2809,14 +2809,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l113
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l113
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l113
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -2851,14 +2851,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l114
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l114
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l114
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2869,14 +2869,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l114
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l114
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l114
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -2911,14 +2911,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l115
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l115
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l115
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2929,14 +2929,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l115
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l115
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l115
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -2971,14 +2971,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l116
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l116
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l116
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -2989,14 +2989,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l116
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l116
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l116
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -3031,14 +3031,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l117
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l117
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l117
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -3049,14 +3049,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l117
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l117
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l117
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -3091,14 +3091,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l118
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l118
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l118
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -3109,14 +3109,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l118
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l118
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l118
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -3151,14 +3151,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l119
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l119
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l119
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -3169,14 +3169,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l119
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l119
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l119
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -3211,14 +3211,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l120
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l120
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l120
-          *brace_container C1
+          *brace_arg C1
            {normal_text:[}
      {delimiter:,}
      {spaces: }
@@ -3229,14 +3229,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l120
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l120
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l120
-          *brace_container C1
+          *brace_arg C1
            {normal_text:]}
      {delimiter:)}
      {spaces: }
@@ -3282,7 +3282,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l124
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3294,7 +3294,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l124
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3326,13 +3326,13 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l125
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l125
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3344,7 +3344,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l125
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3376,13 +3376,13 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l126
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l126
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3394,7 +3394,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l126
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3426,13 +3426,13 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@slanted C1 l127
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l127
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3444,7 +3444,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l127
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3476,13 +3476,13 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l128
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l128
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3494,7 +3494,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l128
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3526,13 +3526,13 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l129
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l129
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3544,7 +3544,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l129
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3576,15 +3576,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l130
-        *brace_container C1
+        *brace_arg C1
          *normal_command@b C1 l130
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l130
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3596,7 +3596,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l130
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3628,15 +3628,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l131
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l131
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l131
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3648,7 +3648,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l131
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3680,15 +3680,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l132
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l132
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l132
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3700,7 +3700,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l132
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3732,15 +3732,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l133
-        *brace_container C1
+        *brace_arg C1
          *normal_command@code C1 l133
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l133
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3752,7 +3752,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l133
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3784,15 +3784,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@r C1 l134
-        *brace_container C1
+        *brace_arg C1
          *normal_command@t C1 l134
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l134
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3804,7 +3804,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l134
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3836,15 +3836,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l135
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l135
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l135
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3856,7 +3856,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l135
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3888,15 +3888,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l136
-        *brace_container C1
+        *brace_arg C1
          *normal_command@var C1 l136
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l136
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3908,7 +3908,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l136
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3940,15 +3940,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l137
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l137
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l137
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -3960,7 +3960,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l137
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}
@@ -3992,15 +3992,15 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@t C1 l138
-        *brace_container C1
+        *brace_arg C1
          *normal_command@slanted C1 l138
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i--nt}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l138
-        *brace_container C1
+        *brace_arg C1
          {normal_text:f---oo}
      {delimiter:[}
      {delimiter:,}
@@ -4012,7 +4012,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l138
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b--ar}
      {delimiter:]}
      {delimiter:)}

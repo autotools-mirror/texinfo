@@ -35,7 +35,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
     *brace_arg C3
      {ignorable_leading_space: }
      *normal_command@env C1 l4
-      *brace_container C1
+      *brace_arg C1
        {normal_text:inlinefmt}
      {normal_text:, xml}
    {normal_text:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'inline_commands'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:xml }
      *normal_command@code C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:inlinefmtifelse}
     *elided_brace_command_arg C1
      {raw: else xml}

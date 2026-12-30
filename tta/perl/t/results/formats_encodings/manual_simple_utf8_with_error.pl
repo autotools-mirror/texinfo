@@ -59,7 +59,7 @@ $result_tree_text{'manual_simple_utf8_with_error'} = '*document_root C6
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@value C1
-   *brace_container C1
+   *brace_arg C1
     {normal_text:non_connùe}
   {normal_text:\\n}
 ';

@@ -14,7 +14,7 @@ $result_tree_text{'w_end_sentence'} = '*document_root C1
   *paragraph C2
    {normal_text:a. }
    *normal_command@w C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:b}
 ';
 

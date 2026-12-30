@@ -13,29 +13,29 @@ $result_tree_text{'accent_with_text'} = '*document_root C1
   *preamble
   *paragraph C10
    *normal_command@u C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:--a}
    {normal_text: }
    *normal_command@dotless C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:--b}
    {normal_text: }
    *normal_command@^ C1 l1
-    *brace_container C2
+    *brace_arg C2
      {normal_text:--}
      *normal_command@dotless C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
    {normal_text: }
    *normal_command@^ C1 l1
-    *brace_container C2
+    *brace_arg C2
      {normal_text:--}
      *normal_command@dotless C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:j}
    {normal_text: }
    *normal_command@^ C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:--a}
    {normal_text:\\n}
 ';

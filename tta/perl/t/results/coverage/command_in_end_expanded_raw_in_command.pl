@@ -21,7 +21,7 @@ $result_tree_text{'command_in_end_expanded_raw_in_command'} = '*document_root C1
       *line_arg C3
        {ignorable_leading_space: }
        *normal_command@code C1 l3
-        *brace_container C1
+        *brace_arg C1
          {normal_text:tex}
        {ignorable_space_after:\\n}
 ';

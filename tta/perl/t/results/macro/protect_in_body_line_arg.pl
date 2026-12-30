@@ -45,15 +45,15 @@ $result_tree_text{'protect_in_body_line_arg'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@macroone
    *normal_command@emph C1 l5:@macroone
-    *brace_container
+    *brace_arg
    {normal_text: protected \\ -> \\arg1\\ }
    *normal_command@emph C1 l5:@macroone
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@samp C1 l5
-    *brace_container C1
+    *brace_arg C1
      {normal_text:f\\irst arg}
    {normal_text:, second arg\\n}
 ';

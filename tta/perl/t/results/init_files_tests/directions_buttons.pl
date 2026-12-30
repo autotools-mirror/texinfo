@@ -67,7 +67,7 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@code C1 l11
-     *brace_container C1
+     *brace_arg C1
       {normal_text:append}
     {normal_text:ix}
     {ignorable_space_after:\\n}

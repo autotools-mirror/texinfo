@@ -23,7 +23,7 @@ $result_tree_text{'command_in_end_expanded_raw_command_after'} = '*document_root
       {ignorable_leading_space: }
       {normal_text:tex}
       *normal_command@asis C1 l3
-       *brace_container C1
+       *brace_arg C1
         {normal_text:asis}
       {ignorable_space_after:\\n}
 ';

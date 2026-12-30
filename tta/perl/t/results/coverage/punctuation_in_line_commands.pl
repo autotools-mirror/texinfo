@@ -151,7 +151,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@titlefont C1 l30
   |global_command_number:{1}
-   *brace_container C1
+   *brace_arg C1
     {normal_text:titlefont! After punc}
   {normal_text:\\n}
   {empty_line:\\n}

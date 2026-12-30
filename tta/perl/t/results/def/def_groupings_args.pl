@@ -26,7 +26,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
       *def_line_arg C3
        {normal_text:b}
        *normal_command@code C1 l1
-        *brace_container C1
+        *brace_arg C1
          {normal_text:aa}
        {normal_text:c}
      {ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
       *def_line_arg C2
        {normal_text:a}
        *normal_command@samp C1 l4
-        *brace_container C1
+        *brace_arg C1
          {normal_text:g1}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l5
@@ -67,7 +67,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
      *def_category C1
       *def_line_arg C2
        *normal_command@var C1 l7
-        *brace_container C1
+        *brace_arg C1
          {normal_text:var}
        {normal_text:c}
      {spaces: }
@@ -75,7 +75,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
       *bracketed_arg C2 l7
        {normal_text:br }
        *normal_command@samp C1 l7
-        *brace_container C1
+        *brace_arg C1
          {normal_text:s}
      {spaces: }
      *def_arg C1
@@ -84,7 +84,7 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l7
-        *brace_container C1
+        *brace_arg C1
          {normal_text:arg}
      {delimiter:)}
      {ignorable_space_after:\\n}

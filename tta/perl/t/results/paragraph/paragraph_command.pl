@@ -17,13 +17,13 @@ $result_tree_text{'paragraph_command'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@b C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aaa}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@dotless C1 l5
-    *brace_container C1
+    *brace_arg C1
      {normal_text:i}
    {normal_text: also dotless i.\\n}
   {empty_line:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'paragraph_command'} = '*document_root C1
    *definfoenclose_command@foo C1 l12
    |infoenclose_begin:{\\}
    |infoenclose_end:{//}
-    *brace_container C2
+    *brace_arg C2
      *normal_command@@
      {normal_text:definfoenclose}
    {normal_text: should work at the beginning of a new paragraph.\\n}

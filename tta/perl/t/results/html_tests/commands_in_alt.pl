@@ -20,7 +20,7 @@ $result_tree_text{'commands_in_alt'} = '*document_root C1
    *brace_arg C2
     {normal_text:alt -- }
     *normal_command@b C1 l1
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in b}
   {normal_text:\\n}
   {empty_line:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'commands_in_alt'} = '*document_root C1
      *brace_arg C2
       {normal_text:alt -- }
       *normal_command@b C1 l4
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in b}
     {normal_text:\\n}
    *normal_command@end C1 l5

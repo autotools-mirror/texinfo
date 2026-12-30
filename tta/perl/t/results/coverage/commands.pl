@@ -15,7 +15,7 @@ $result_tree_text{'commands'} = '*document_root C1
    *normal_command@@
    {normal_text: }
    *normal_command@TeX C1 l1
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@\\n
    *normal_command@" C1 l2
@@ -23,13 +23,13 @@ $result_tree_text{'commands'} = '*document_root C1
      {normal_text:e}
    {normal_text: }
    *normal_command@^ C1 l2
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
    {normal_text: }
    *normal_command@~ C1 l2
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: }
    *normal_command@ringaccent C2 l2
@@ -40,10 +40,10 @@ $result_tree_text{'commands'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C10
    *normal_command@clicksequence C1 l4
-    *brace_container C3
+    *brace_arg C3
      {normal_text:File }
      *normal_command@click C1 l4
-      *brace_container
+      *brace_arg
      {normal_text: Open}
    *normal_command@.
    {normal_text:\\n}
@@ -55,12 +55,12 @@ $result_tree_text{'commands'} = '*document_root C1
      {normal_text:b}
    {normal_text: }
    *normal_command@code C1 l5
-    *brace_container C1
+    *brace_arg C1
      {normal_text:code --- -- \'\' ``}
    {normal_text:\\n}
    {normal_text:--- -- \'\' ``. }
    *normal_command@sc C1 l6
-    *brace_container C1
+    *brace_arg C1
      {normal_text:small caps}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'commands'} = '*document_root C1
     {ignorable_leading_space: }
     {normal_text:index entry ``in text\'\' }
     *normal_command@LaTeX C1 l8
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@majorheading C1 l10
@@ -80,7 +80,7 @@ $result_tree_text{'commands'} = '*document_root C1
     {ignorable_leading_space: }
     {normal_text:majorheading }
     *normal_command@b C1 l10
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in b}
     {ignorable_space_after:\\n}
 ';

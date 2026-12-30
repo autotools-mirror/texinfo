@@ -44,7 +44,7 @@ $result_tree_text{'ref_tests'} = '*document_root C2
      {normal_text:m}
    {normal_text: after ref.\\n}
    *normal_command@code C1 l6
-    *brace_container C1
+    *brace_arg C1
      *normal_command@ref C4 l6
       *brace_arg C1
       |node_content:A{0|0}
@@ -83,7 +83,7 @@ $result_tree_text{'ref_tests'} = '*document_root C2
      {normal_text:m}
    {normal_text: after ref.\\n}
    *normal_command@code C1 l11
-    *brace_container C1
+    *brace_arg C1
      *normal_command@ref C4 l11
       *brace_arg C1
       |node_content:A{0|0}

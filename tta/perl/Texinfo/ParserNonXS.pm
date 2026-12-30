@@ -364,7 +364,7 @@ my @set_flag_index_char_ignore = (
 # after checking that the context is in begin_paragraph_contexts, the list
 # of types in which paragraphs are not started.
 my %type_without_paragraph;
-foreach my $type ('brace_arg', 'brace_container') {
+foreach my $type ('brace_arg') {
   $type_without_paragraph{$type} = 1;
 };
 
@@ -1578,10 +1578,10 @@ sub _parse_macro_command_line($$$$$;$) {
 # return true if in a context where paragraphs are to be started.
 sub _in_begin_paragraph($$) {
   # we want to avoid
-  # brace_container, brace_arg (also in ct_math), root_line (ct_line),
+  # brace_arg (also in ct_math), root_line (ct_line),
   # paragraphs (ct_paragraph), line_arg (ct_line, ct_def), balanced_braces
-  # (only in ct_math, ct_rawpreformatted, ct_inlineraw), block_line_arg
-  # (ct_line, ct_def), preformatted (ct_preformatted).
+  # (only in ct_math, ct_rawpreformatted, ct_inlineraw),
+  # preformatted (ct_preformatted).
   my ($self, $current) = @_;
   return ($begin_paragraph_contexts{_top_context($self)}
           and not ($type_without_paragraph{$current->{'type'}}));
@@ -1714,7 +1714,7 @@ sub _close_brace_command($$$;$$$) {
   if (defined($verb_delimiter)) {
     if ($missing_brace) {
       foreach my $content (@{$current->{'contents'}}) {
-        if ($content->{'type'} eq 'brace_container') {
+        if ($content->{'type'} eq 'brace_arg') {
           push @{$content->{'contents'}},
             Texinfo::TreeElement::new({'text' => $verb_delimiter,
                                     'type' => 'ignorable_delimiter'});
@@ -1811,8 +1811,7 @@ sub _close_all_style_commands($$$;$$) {
     print STDERR "CLOSING(all_style_commands) "
       ."\@$current->{'parent'}->{'cmdname'}\n"
          if ($self->{'conf'}->{'DEBUG'});
-    if ($current->{'type'} eq 'brace_container'
-         or $current->{'type'} eq 'brace_arg') {
+    if ($current->{'type'} eq 'brace_arg') {
       my $brace_command = $current->{'parent'};
       my $closed_cmdname = $brace_command->{'cmdname'};
       my $brace_command_type = $self->{'brace_commands'}->{$closed_cmdname};
@@ -2533,8 +2532,9 @@ sub _merge_text($$$;$) {
   # paragraphs are only started in empty lines or in context brace
   # commands, if there is nothing in the current element, cannot
   # be in a case where a paragraph is started.
-  # Also, elements without anything in them are only brace_container
-  # or menu_entry_name, otherwise there is always some kind of element
+  # TODO still true?
+  # Also, elements without anything in them are rare,
+  # there is often some kind of element
   # leading added for leading spaces when the element is created
   if (!exists($current->{'contents'})) {
     my $new_element = Texinfo::TreeElement::new({'text' => $text,
@@ -5500,13 +5500,13 @@ sub _new_value_element($$;$$) {
                                              'type' => 'normal_command',
                                              'contents' => [] });
   $value_elt->{'parent'} = $current if (defined($current));
-  my $brace_container
-    = Texinfo::TreeElement::new({'type' => 'brace_container',
+  my $argument
+    = Texinfo::TreeElement::new({'type' => 'brace_arg',
                                  'contents' => [], 'parent' => $value_elt});
   push @{$value_elt->{'contents'}}, $spaces_element
     if (defined($spaces_element));
-  push @{$value_elt->{'contents'}}, $brace_container;
-  push @{$brace_container->{'contents'}},
+  push @{$value_elt->{'contents'}}, $argument;
+  push @{$argument->{'contents'}},
             Texinfo::TreeElement::new({'text' => $flag,
                                        'type' => 'normal_text'});
   return $value_elt;
@@ -6702,7 +6702,7 @@ sub _handle_open_brace($$$$) {
       if (defined($self->{'basic_inline_commands'})
           and $self->{'basic_inline_commands'}->{$command});
     if ($command eq 'verb') {
-      my $arg = Texinfo::TreeElement::new({'type' => 'brace_container',
+      my $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
                                            'parent' => $current});
       push @{$current->{'contents'}}, $arg;
       $current = $arg;
@@ -6776,23 +6776,14 @@ sub _handle_open_brace($$$$) {
       $line =~ s/([ \t\cK\f]*)//;
       $spaces_e->{'text'} = $1;
     } else {
-      # Commands that disregard leading whitespace.
       my $arg;
-      if ($brace_commands{$command}
-          and ($brace_commands{$command} eq 'arguments'
-               or $brace_commands{$command} eq 'inline')) {
-        $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
-                                          'parent' => $current});
-
-        if ($command eq 'inlineraw') {
-          _push_context($self, 'ct_inlineraw', $command);
-        } elsif ($math_commands{$command}) {
-          _push_context($self, 'ct_math', $command);
-        }
-      } else {
-        $arg = Texinfo::TreeElement::new({'type' => 'brace_container',
-                                          'parent' => $current});
+      if ($command eq 'inlineraw') {
+        _push_context($self, 'ct_inlineraw', $command);
+      } elsif ($math_commands{$command}) {
+        _push_context($self, 'ct_math', $command);
       }
+      $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
+                                        'parent' => $current});
       push @{$current->{'contents'}}, $arg;
       $current = $arg;
     }
@@ -7099,8 +7090,7 @@ sub _handle_comma($$$$) {
   # type corresponds to three possible containers: in brace commands,
   # line of block command (float or example) or line (node).
   #my $type = $current->{'type'};
-  #die ("type: $type\n") if ($type ne 'brace_container'
-  #                          and $type ne 'brace_arg'
+  #die ("type: $type\n") if ($type ne 'brace_arg'
   #                          and $type ne 'line_arg');
   my $command_element;
   my $argument = $current->{'parent'};
@@ -7967,7 +7957,7 @@ sub _process_remaining_on_line($$$$) {
     substr($line, 0, 1) = '';
     ($current, $line)
        = _handle_open_brace($self, $current, $line, $source_info);
-    # in @verb. type should be 'brace_container'
+    # in @verb. type should be 'brace_arg'
     if (exists($current->{'parent'})
         and exists($current->{'parent'}->{'cmdname'})
         and $current->{'parent'}->{'cmdname'} eq 'verb') {

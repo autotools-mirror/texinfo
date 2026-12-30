@@ -69,7 +69,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
      *paragraph C2
       {normal_text:Go }
       *normal_command@samp C1 l10
-       *brace_container C1
+       *brace_arg C1
         {normal_text:s}
    {normal_text:\\n}
   {empty_line:\\n}

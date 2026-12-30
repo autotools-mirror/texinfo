@@ -19,7 +19,7 @@ $result_tree_text{'uref_accented_letter'} = '*document_root C1
       *following_arg C1
        {normal_text:a}
      *normal_command@ogonek C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
    {normal_text:\\n}
 ';

@@ -19,7 +19,7 @@ $result_tree_text{'incorrect_allowcodebreaks_argument'} = '*document_root C1
      {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@code C1 l2
-    *brace_container C1
+    *brace_arg C1
      {normal_text:b a}
    {normal_text:\\n}
 ';

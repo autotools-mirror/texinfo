@@ -33,7 +33,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@code C1 l3
-      *brace_container C1
+      *brace_arg C1
        {normal_text:this}
      {ignorable_space_after: }
  *normal_command@section C3 l3 {second}

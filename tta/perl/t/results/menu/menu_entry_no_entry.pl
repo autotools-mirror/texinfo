@@ -33,12 +33,12 @@ $result_tree_text{'menu_entry_no_entry'} = '*document_root C1
        {ignorable_space_after:\\n}
      {normal_text:* a4}
      *normal_command@b C1 l6
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {normal_text:: \\n}
      {normal_text:* a5}
      *normal_command@b C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:b}
      {normal_text:: }
      *normal_command@c C1

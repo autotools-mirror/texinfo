@@ -32,7 +32,6 @@ const TYPE_DATA type_data[] = {
 {"generic_container", TF_container, CM_NONE},
 {"arguments_line", TF_container, CM_NONE},
 {"brace_command_context", TF_container, CM_NONE},
-{"brace_container", TF_container, CM_NONE},
 {"brace_arg", TF_container, CM_NONE},
 {"line_arg", TF_container, CM_NONE},
 {"following_arg", TF_container, CM_NONE},

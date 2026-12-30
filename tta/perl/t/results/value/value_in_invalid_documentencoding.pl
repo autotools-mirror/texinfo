@@ -27,7 +27,7 @@ $result_tree_text{'value_in_invalid_documentencoding'} = '*document_root C1
      >SOURCEMARKS
      >value_expansion<start;1><p:1>{bad}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:badvalue}
      {normal_text:bad}
      >SOURCEMARKS

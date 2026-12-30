@@ -41,21 +41,21 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
    >SOURCEMARKS
    >value_expansion<start;3>{@syncodeindex}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:syncodeindex_command}
     *line_arg C3
      {ignorable_leading_space: }
      >SOURCEMARKS
      >value_expansion<start;1><p:1>{cp}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:cp}
      {normal_text:cp fn}
      >SOURCEMARKS
      >value_expansion<end;1><p:2>
      >value_expansion<start;2><p:3>{fn}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:fn}
      >value_expansion<end;2><p:5>
      {ignorable_space_after:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
      >SOURCEMARKS
      >value_expansion<start;4><p:1>{truc}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:truc}
      {normal_text:truc}
      >SOURCEMARKS
@@ -119,7 +119,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;5><p:1>{codeidx}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:codeidx}
     {normal_text:codeidx}
     >SOURCEMARKS
@@ -156,7 +156,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
   >SOURCEMARKS
   >value_expansion<start;6><p:1>{@trucindex}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:trucindex_command}
   *index_entry_command@trucindex C1 l25
   |element_node:{chap}
@@ -176,11 +176,11 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;7><p:1>{a @var{index entry} t@\'e @^{@dotless{i}}}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:defcodeindex_entry}
     {normal_text:a }
     *normal_command@var C1 l27
-     *brace_container C1
+     *brace_arg C1
       {normal_text:index entry}
     {normal_text: t}
     *normal_command@\' C1 l27
@@ -190,9 +190,9 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     *normal_command@^ C1 l27
     >SOURCEMARKS
     >value_expansion<end;7>
-     *brace_container C1
+     *brace_arg C1
       *normal_command@dotless C1 l27
-       *brace_container C1
+       *brace_arg C1
         {normal_text:i}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -204,7 +204,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;8><p:1>{truc}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:truc}
     {normal_text:truc kindex}
     >SOURCEMARKS
@@ -219,7 +219,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;9><p:7>{codeidx}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:codeidx}
     >value_expansion<end;9><p:14>
     {ignorable_space_after:\\n}
@@ -234,7 +234,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;10><p:1>{truc}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:truc}
     {normal_text:truc}
     >SOURCEMARKS
@@ -251,7 +251,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;11><p:1>{cp}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:cp}
     {normal_text:cp}
     >SOURCEMARKS

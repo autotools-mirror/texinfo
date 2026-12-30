@@ -45,13 +45,13 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:a simple @code{\\narg}\\n}
    *normal_command@code C1 l8:@macrotwo
-    *brace_container C2
+    *brace_arg C2
      {normal_text:\\n}
      {normal_text:arg}
    {normal_text:\\n}
    {normal_text: and re a simple }
    *normal_command@code C1 l8:@macrotwo
-    *brace_container C2
+    *brace_arg C2
      {normal_text:\\n}
      {normal_text:arg}
    {normal_text:\\n}

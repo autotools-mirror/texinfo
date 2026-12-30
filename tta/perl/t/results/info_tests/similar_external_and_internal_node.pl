@@ -34,7 +34,7 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
     *brace_arg C1
     |node_content:A{0|0}
      *normal_command@emph C1 l3
-      *brace_container C1
+      *brace_arg C1
        {normal_text:aa}
     *brace_arg
     *brace_arg
@@ -45,7 +45,7 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
     *brace_arg C1
     |node_content:A{0|0}
      *normal_command@var C1 l4
-      *brace_container C1
+      *brace_arg C1
        {normal_text:aa}
     *brace_arg
     *brace_arg
@@ -58,7 +58,7 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
     |node_content:A{0|0}
     |normalized_target:{aa}
      *normal_command@emph C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:aa}
    {normal_text:.\\n}
    *normal_command@xref C1 l6
@@ -66,7 +66,7 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
     |node_content:A{0|0}
     |normalized_target:{aa}
      *normal_command@var C1 l6
-      *brace_container C1
+      *brace_arg C1
        {normal_text:aa}
    {normal_text:.\\n}
 ';

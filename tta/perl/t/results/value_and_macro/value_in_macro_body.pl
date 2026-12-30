@@ -53,12 +53,12 @@ $result_tree_text{'value_in_macro_body'} = '*document_root C1
    *normal_command@emph C1 l7:@testvaluebody
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_container C1
+    *brace_arg C1
      {normal_text:\\\\arg\\  }
      >SOURCEMARKS
      >value_expansion<start;1><p:1>{\\arg\\}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:bodyarg}
      >value_expansion<end;1><p:6>
    {normal_text:\\n}

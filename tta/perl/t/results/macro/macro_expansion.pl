@@ -75,7 +75,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
      >*brace_arg C1
       >{raw:aaa @samp{a macro , } bbb}
    *normal_command@samp C1 l11:@macroone
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a macro , }
    {normal_text: bbb and \\n}
   *normal_command@verbatim C3 l11:@macroone

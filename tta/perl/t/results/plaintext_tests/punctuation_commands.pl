@@ -31,10 +31,10 @@ $result_tree_text{'punctuation_commands'} = '*document_root C1
   *paragraph C5
    {normal_text:Enddots}
    *normal_command@enddots C1 l4
-    *brace_container
+    *brace_arg
    {normal_text: Enddots}
    *normal_command@enddots C1 l4
-    *brace_container
+    *brace_arg
    {normal_text:  GBBB.\\n}
   {empty_line:\\n}
   *paragraph C13
@@ -49,7 +49,7 @@ $result_tree_text{'punctuation_commands'} = '*document_root C1
    {normal_text:\\n}
    {normal_text:Enddots}
    *normal_command@enddots C1 l9
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    {normal_text:End.\\n}
   {empty_line:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'punctuation_commands'} = '*document_root C1
    {normal_text:\\n}
    {normal_text:Enddots}
    *normal_command@enddots C1 l16
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    {normal_text:End.\\n}
   {empty_line:\\n}

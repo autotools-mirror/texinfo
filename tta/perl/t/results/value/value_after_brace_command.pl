@@ -36,9 +36,9 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;1><p:1>{{a}}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:bracedletter}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text:\\n}
    *normal_command@ringaccent C1 l5
@@ -48,7 +48,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{@unknown}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:unknowncmd}
    {normal_text:\\n}
    *normal_command@^ C2 l6
@@ -58,9 +58,9 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;3><p:1>{{a}}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:bracedletter}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text:\\n}
    *normal_command@^ C1 l7
@@ -70,7 +70,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{@unknown}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:unknowncmd}
    {normal_text:\\n}
    *normal_command@code C2 l8
@@ -80,9 +80,9 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;5><p:1>{{a}}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:bracedletter}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text:\\n}
    *normal_command@code C1 l9
@@ -92,7 +92,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;6><p:1>{@unknown}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:unknowncmd}
    {normal_text:\\n}
 ';

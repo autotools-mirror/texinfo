@@ -43,7 +43,7 @@ $result_tree_text{'macro_in_value'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1><p:8>{@ab}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:flagab}
    >macro_expansion<start;1><p:8>
     >*macro_call@ab

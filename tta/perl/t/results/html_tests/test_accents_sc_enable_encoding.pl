@@ -58,85 +58,85 @@ $result_tree_text{'test_accents_sc_enable_encoding'} = '*document_root C5
      {normal_text:e}
    {normal_text:, --- }
    *normal_command@dfn C1 punctuation_small_case_accents_utf8.texi:l11
-    *brace_container C1
+    *brace_arg C1
      {normal_text:def}
    {normal_text: -- }
    *normal_command@code C1 punctuation_small_case_accents_utf8.texi:l11
-    *brace_container C1
+    *brace_arg C1
      {normal_text:in code}
    {normal_text:. }
    *normal_command@samp C1 punctuation_small_case_accents_utf8.texi:l11
-    *brace_container C1
+    *brace_arg C1
      {normal_text:in samp}
    {normal_text: aé. }
    *normal_command@comma C1 punctuation_small_case_accents_utf8.texi:l11
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@exclamdown C1 punctuation_small_case_accents_utf8.texi:l11
-    *brace_container
+    *brace_arg
    {normal_text:. }
    *normal_command@dots C1 punctuation_small_case_accents_utf8.texi:l11
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C26
    *normal_command@geq C1 punctuation_small_case_accents_utf8.texi:l13
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@enddots C1 punctuation_small_case_accents_utf8.texi:l13
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@AA C1 punctuation_small_case_accents_utf8.texi:l13
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@\' C1 punctuation_small_case_accents_utf8.texi:l13
     *following_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@dotaccent C1 punctuation_small_case_accents_utf8.texi:l13
-    *brace_container C1
+    *brace_arg C1
      {normal_text:A}
    {normal_text: }
    *normal_command@l C1 punctuation_small_case_accents_utf8.texi:l13
-    *brace_container
+    *brace_arg
    {normal_text:. }
    *normal_command@copyright C1 punctuation_small_case_accents_utf8.texi:l13
-    *brace_container
+    *brace_arg
    {normal_text:. }
    *normal_command@error C1 punctuation_small_case_accents_utf8.texi:l13
-    *brace_container
+    *brace_arg
    {normal_text:.\\n}
    *normal_command@quotedblleft C1 punctuation_small_case_accents_utf8.texi:l14
-    *brace_container
+    *brace_arg
    {normal_text: in quotes }
    *normal_command@quotedblright C1 punctuation_small_case_accents_utf8.texi:l14
-    *brace_container
+    *brace_arg
    {normal_text:. }
    *normal_command@expansion C1 punctuation_small_case_accents_utf8.texi:l14
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@minus C1 punctuation_small_case_accents_utf8.texi:l15
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@registeredsymbol C1 punctuation_small_case_accents_utf8.texi:l15
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *paragraph C26
    *normal_command@u C1 punctuation_small_case_accents_utf8.texi:l18
-    *brace_container C1
+    *brace_arg C1
      {normal_text:--a}
    {normal_text:\\n}
    *normal_command@^ C1 punctuation_small_case_accents_utf8.texi:l19
-    *brace_container C1
+    *brace_arg C1
      {normal_text:--a}
    {normal_text:\\n}
    *normal_command@aa C1 punctuation_small_case_accents_utf8.texi:l20
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@AA C1 punctuation_small_case_accents_utf8.texi:l20
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@^ C1 punctuation_small_case_accents_utf8.texi:l20
     *following_arg C1
@@ -147,43 +147,43 @@ $result_tree_text{'test_accents_sc_enable_encoding'} = '*document_root C5
      {normal_text:E}
    {normal_text: }
    *normal_command@~ C1 punctuation_small_case_accents_utf8.texi:l20
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 punctuation_small_case_accents_utf8.texi:l20
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
    {normal_text: }
    *normal_command@dotless C1 punctuation_small_case_accents_utf8.texi:l20
-    *brace_container C1
+    *brace_arg C1
      {normal_text:i}
    {normal_text: }
    *normal_command@udotaccent C1 punctuation_small_case_accents_utf8.texi:l20
-    *brace_container C1
+    *brace_arg C1
      {normal_text:r}
    {normal_text: }
    *normal_command@v C1 punctuation_small_case_accents_utf8.texi:l20
-    *brace_container C1
+    *brace_arg C1
      *normal_command@\' C1 punctuation_small_case_accents_utf8.texi:l20
-      *brace_container C1
+      *brace_arg C1
        {normal_text:r}
    {normal_text: }
    *normal_command@= C1 punctuation_small_case_accents_utf8.texi:l20
-    *brace_container C1
+    *brace_arg C1
      *normal_command@, C1 punctuation_small_case_accents_utf8.texi:l20
-      *brace_container C1
+      *brace_arg C1
        *normal_command@~ C1 punctuation_small_case_accents_utf8.texi:l20
-        *brace_container C1
+        *brace_arg C1
          {normal_text:n}
    {normal_text:.\\n}
    *normal_command@equiv C1 punctuation_small_case_accents_utf8.texi:l21
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@sc C1 punctuation_small_case_accents_utf8.texi:l22
-    *brace_container C17
+    *brace_arg C17
      *normal_command@aa C1 punctuation_small_case_accents_utf8.texi:l22
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@AA C1 punctuation_small_case_accents_utf8.texi:l22
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@^ C1 punctuation_small_case_accents_utf8.texi:l22
       *following_arg C1
@@ -194,31 +194,31 @@ $result_tree_text{'test_accents_sc_enable_encoding'} = '*document_root C5
        {normal_text:E}
      {normal_text: }
      *normal_command@~ C1 punctuation_small_case_accents_utf8.texi:l22
-      *brace_container C1
+      *brace_arg C1
        *normal_command@dotless C1 punctuation_small_case_accents_utf8.texi:l22
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {normal_text: }
      *normal_command@dotless C1 punctuation_small_case_accents_utf8.texi:l22
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
      {normal_text: }
      *normal_command@udotaccent C1 punctuation_small_case_accents_utf8.texi:l22
-      *brace_container C1
+      *brace_arg C1
        {normal_text:r}
      {normal_text: }
      *normal_command@v C1 punctuation_small_case_accents_utf8.texi:l22
-      *brace_container C1
+      *brace_arg C1
        *normal_command@\' C1 punctuation_small_case_accents_utf8.texi:l22
-        *brace_container C1
+        *brace_arg C1
          {normal_text:r}
      {normal_text: }
      *normal_command@= C1 punctuation_small_case_accents_utf8.texi:l22
-      *brace_container C1
+      *brace_arg C1
        *normal_command@, C1 punctuation_small_case_accents_utf8.texi:l22
-        *brace_container C1
+        *brace_arg C1
          *normal_command@~ C1 punctuation_small_case_accents_utf8.texi:l22
-          *brace_container C1
+          *brace_arg C1
            {normal_text:n}
    {normal_text:.\\n}
   {empty_line:\\n}

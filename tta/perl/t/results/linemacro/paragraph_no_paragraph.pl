@@ -63,7 +63,7 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    *normal_command@code C1 l5:@mycommand
    >SOURCEMARKS
    >linemacro_expansion<end;1>
-    *brace_container C1
+    *brace_arg C1
      {normal_text:more}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    *normal_command@var C1 l9:@mycommand
    >SOURCEMARKS
    >linemacro_expansion<end;2>
-    *brace_container C2
+    *brace_arg C2
      {normal_text:the\\n}
      {normal_text: call}
    {normal_text:\\n}

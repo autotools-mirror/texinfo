@@ -1113,7 +1113,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
        >*brace_arg
      >value_expansion<start;1>{References}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:mybibrefnode}
      >value_expansion<end;1><p:10>
      >macro_expansion<end;3><p:10>
@@ -1204,7 +1204,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
        >*brace_arg
      >value_expansion<start;2>{References}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:mybibrefnode}
      >value_expansion<end;2><p:10>
      >macro_expansion<end;6><p:10>
@@ -1237,7 +1237,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
       >*brace_arg
     >value_expansion<start;3><p:1>{References}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:mybibrefnode}
     {normal_text:References}
     >SOURCEMARKS
@@ -1259,7 +1259,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@w C1 bib-example.texi:l49
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    *before_item C1
     {empty_line:\\n}

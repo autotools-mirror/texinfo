@@ -36,7 +36,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:a:}
     *normal_command@comma C1 l4
-     *brace_container
+     *brace_arg
     {normal_text:b}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l5 {a:@comma{}b}
@@ -48,7 +48,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:a:}
     *normal_command@comma C1 l5
-     *brace_container
+     *brace_arg
     {normal_text:b}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
      |normalized_target:{a_003a_002cb}
       {normal_text:a:}
       *normal_command@comma C1 l9
-       *brace_container
+       *brace_arg
       {normal_text:b}
     {normal_text: after\\n}
     {normal_text:more text\\n}

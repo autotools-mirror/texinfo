@@ -56,34 +56,34 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
     >*brace_arg
   *paragraph C8
    *normal_command@code C1 l20:@codekbdmacro
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in code out of example }
      *normal_command@code C1 l20:@codekbdmacro
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in nested code}
    {normal_text:.\\n}
    *normal_command@kbd C1 l20:@codekbdmacro
    |kbd_code:{1}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:kbd out of example}
    {normal_text:.\\n}
    *normal_command@code C1 l20:@codekbdmacro
-    *brace_container C2
+    *brace_arg C2
      {normal_text:kbd }
      *normal_command@kbd C1 l20:@codekbdmacro
      |kbd_code:{1}
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in code}
    {normal_text:.\\n}
    *normal_command@code C1 l20:@codekbdmacro
-    *brace_container C2
+    *brace_arg C2
      {normal_text:for nesting }
      *normal_command@r C1 l20:@codekbdmacro
-      *brace_container C2
+      *brace_arg C2
        {normal_text:r in code }
        *normal_command@kbd C1 l20:@codekbdmacro
        |kbd_code:{1}
-        *brace_container C1
+        *brace_arg C1
          {normal_text:in r in code}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -95,35 +95,35 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *preformatted C8
     *normal_command@code C1 l20:@codekbdmacro
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in code in example }
       *normal_command@code C1 l20:@codekbdmacro
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in nested code}
     {normal_text:.\\n}
     *normal_command@kbd C1 l20:@codekbdmacro
     |kbd_code:{1}
-     *brace_container C1
+     *brace_arg C1
       {normal_text:kbd in example}
     {normal_text:.\\n}
     *normal_command@code C1 l20:@codekbdmacro
-     *brace_container C3
+     *brace_arg C3
       {normal_text:kbd }
       *normal_command@kbd C1 l20:@codekbdmacro
       |kbd_code:{1}
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in code}
       {normal_text: in example}
     {normal_text:.\\n}
     *normal_command@code C1 l20:@codekbdmacro
-     *brace_container C2
+     *brace_arg C2
       {normal_text:for nesting in example }
       *normal_command@r C1 l20:@codekbdmacro
-       *brace_container C2
+       *brace_arg C2
         {normal_text:r in code in example }
         *normal_command@kbd C1 l20:@codekbdmacro
         |kbd_code:{1}
-         *brace_container C1
+         *brace_arg C1
           {normal_text:in r in code in example}
     {normal_text:\\n}
    *normal_command@end C1 l20:@codekbdmacro
@@ -153,34 +153,34 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
     >*brace_arg
   *paragraph C8
    *normal_command@code C1 l26:@codekbdmacro
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in code out of example }
      *normal_command@code C1 l26:@codekbdmacro
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in nested code}
    {normal_text:.\\n}
    *normal_command@kbd C1 l26:@codekbdmacro
    |kbd_code:{1}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:kbd out of example}
    {normal_text:.\\n}
    *normal_command@code C1 l26:@codekbdmacro
-    *brace_container C2
+    *brace_arg C2
      {normal_text:kbd }
      *normal_command@kbd C1 l26:@codekbdmacro
      |kbd_code:{1}
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in code}
    {normal_text:.\\n}
    *normal_command@code C1 l26:@codekbdmacro
-    *brace_container C2
+    *brace_arg C2
      {normal_text:for nesting }
      *normal_command@r C1 l26:@codekbdmacro
-      *brace_container C2
+      *brace_arg C2
        {normal_text:r in code }
        *normal_command@kbd C1 l26:@codekbdmacro
        |kbd_code:{1}
-        *brace_container C1
+        *brace_arg C1
          {normal_text:in r in code}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -192,32 +192,32 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *preformatted C8
     *normal_command@code C1 l26:@codekbdmacro
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in code in example }
       *normal_command@code C1 l26:@codekbdmacro
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in nested code}
     {normal_text:.\\n}
     *normal_command@kbd C1 l26:@codekbdmacro
-     *brace_container C1
+     *brace_arg C1
       {normal_text:kbd in example}
     {normal_text:.\\n}
     *normal_command@code C1 l26:@codekbdmacro
-     *brace_container C3
+     *brace_arg C3
       {normal_text:kbd }
       *normal_command@kbd C1 l26:@codekbdmacro
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in code}
       {normal_text: in example}
     {normal_text:.\\n}
     *normal_command@code C1 l26:@codekbdmacro
-     *brace_container C2
+     *brace_arg C2
       {normal_text:for nesting in example }
       *normal_command@r C1 l26:@codekbdmacro
-       *brace_container C2
+       *brace_arg C2
         {normal_text:r in code in example }
         *normal_command@kbd C1 l26:@codekbdmacro
-         *brace_container C1
+         *brace_arg C1
           {normal_text:in r in code in example}
     {normal_text:\\n}
    *normal_command@end C1 l26:@codekbdmacro
@@ -247,31 +247,31 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
     >*brace_arg
   *paragraph C8
    *normal_command@code C1 l32:@codekbdmacro
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in code out of example }
      *normal_command@code C1 l32:@codekbdmacro
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in nested code}
    {normal_text:.\\n}
    *normal_command@kbd C1 l32:@codekbdmacro
-    *brace_container C1
+    *brace_arg C1
      {normal_text:kbd out of example}
    {normal_text:.\\n}
    *normal_command@code C1 l32:@codekbdmacro
-    *brace_container C2
+    *brace_arg C2
      {normal_text:kbd }
      *normal_command@kbd C1 l32:@codekbdmacro
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in code}
    {normal_text:.\\n}
    *normal_command@code C1 l32:@codekbdmacro
-    *brace_container C2
+    *brace_arg C2
      {normal_text:for nesting }
      *normal_command@r C1 l32:@codekbdmacro
-      *brace_container C2
+      *brace_arg C2
        {normal_text:r in code }
        *normal_command@kbd C1 l32:@codekbdmacro
-        *brace_container C1
+        *brace_arg C1
          {normal_text:in r in code}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -283,32 +283,32 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *preformatted C8
     *normal_command@code C1 l32:@codekbdmacro
-     *brace_container C2
+     *brace_arg C2
       {normal_text:in code in example }
       *normal_command@code C1 l32:@codekbdmacro
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in nested code}
     {normal_text:.\\n}
     *normal_command@kbd C1 l32:@codekbdmacro
-     *brace_container C1
+     *brace_arg C1
       {normal_text:kbd in example}
     {normal_text:.\\n}
     *normal_command@code C1 l32:@codekbdmacro
-     *brace_container C3
+     *brace_arg C3
       {normal_text:kbd }
       *normal_command@kbd C1 l32:@codekbdmacro
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in code}
       {normal_text: in example}
     {normal_text:.\\n}
     *normal_command@code C1 l32:@codekbdmacro
-     *brace_container C2
+     *brace_arg C2
       {normal_text:for nesting in example }
       *normal_command@r C1 l32:@codekbdmacro
-       *brace_container C2
+       *brace_arg C2
         {normal_text:r in code in example }
         *normal_command@kbd C1 l32:@codekbdmacro
-         *brace_container C1
+         *brace_arg C1
           {normal_text:in r in code in example}
     {normal_text:\\n}
    *normal_command@end C1 l32:@codekbdmacro

@@ -30,14 +30,14 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     {normal_text:* }
     *menu_entry_name C1
      *normal_command@asis C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:truc:}
     {normal_text:: }
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{nodename_002e-a}
      *normal_command@asis C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:nodename. a}
     {normal_text:\\n}
    *menu_entry C6 l6
@@ -50,7 +50,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     |normalized_target:{node_002ccomma}
      {normal_text:node}
      *normal_command@comma C1 l6
-      *brace_container
+      *brace_arg
      {normal_text:comma}
     {normal_text:, }
     *menu_entry_description C1
@@ -62,7 +62,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{bidule_003a}
      *normal_command@asis C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:bidule:}
     {normal_text:::}
     *menu_entry_description C1
@@ -82,7 +82,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l10
-     *brace_container C1
+     *brace_arg C1
       {normal_text:nodename. a}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:node}
     *normal_command@comma C1 l12
-     *brace_container
+     *brace_arg
     {normal_text:comma}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l14
-     *brace_container C1
+     *brace_arg C1
       {normal_text:bidule:}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -115,12 +115,12 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{nodename_002e-a}
      *normal_command@asis C1 l16
-      *brace_container C1
+      *brace_arg C1
        {normal_text:nodename. a}
     *brace_arg C2
      {ignorable_leading_space: }
      *normal_command@asis C1 l16
-      *brace_container C1
+      *brace_arg C1
        {normal_text:truc:}
    {normal_text:. }
    *normal_command@ref C2 l16
@@ -129,7 +129,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     |normalized_target:{node_002ccomma}
      {normal_text:node}
      *normal_command@comma C1 l16
-      *brace_container
+      *brace_arg
      {normal_text:comma}
     *brace_arg C2
      {ignorable_leading_space: }
@@ -140,7 +140,7 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{bidule_003a}
      *normal_command@asis C1 l17
-      *brace_container C1
+      *brace_arg C1
        {normal_text:bidule:}
    {normal_text:.\\n}
 ';

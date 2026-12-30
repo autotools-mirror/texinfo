@@ -72,7 +72,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
         {normal_text:e}
       {normal_text:e des n}
       *normal_command@oe C1
-       *brace_container
+       *brace_arg
       {normal_text:uds ---}
       {normal_text:\\n}
       {empty_line:\\n}

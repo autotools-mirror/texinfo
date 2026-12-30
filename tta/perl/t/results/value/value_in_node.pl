@@ -68,7 +68,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
      >SOURCEMARKS
      >value_expansion<start;1>{Node 1}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:node1}
      >value_expansion<end;1><p:6>
     {normal_text:  ::}
@@ -91,7 +91,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{Node 1}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:node1}
     {normal_text:Node 1}
     >SOURCEMARKS
@@ -140,7 +140,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
      >SOURCEMARKS
      >value_expansion<start;3>{Section 1.1}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:sec1}
      >value_expansion<end;3><p:11>
     {normal_text:::}
@@ -184,7 +184,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
      >SOURCEMARKS
      >value_expansion<start;4>{Node 1}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:node1}
      >value_expansion<end;4><p:6>
    {normal_text:.\\n}

@@ -48,7 +48,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C40
    *normal_command@code C1 l7
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -61,7 +61,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:f--ile}
    {normal_text:\\n}
    *normal_command@code C1 l8
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -76,7 +76,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:l--i}
    {normal_text:\\n}
    *normal_command@code C1 l9
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -92,7 +92,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:l--e}
    {normal_text:\\n}
    *normal_command@code C1 l10
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -109,7 +109,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:alt}
    {normal_text:\\n}
    *normal_command@code C1 l11
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -127,7 +127,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:e--xt}
    {normal_text:\\n}
    *normal_command@code C1 l12
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -148,7 +148,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:e--xt}
    {normal_text:\\n}
    *normal_command@code C1 l13
-    *brace_container C4
+    *brace_arg C4
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -167,7 +167,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
     *brace_arg
    {normal_text:\\n}
    *normal_command@code C1 l14
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -185,7 +185,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:a--lt}
    {normal_text:\\n}
    *normal_command@code C1 l15
-    *brace_container C20
+    *brace_arg C20
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -211,7 +211,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
    |input_encoding_name:{utf-8}
     *brace_arg C3
      *normal_command@file C1 l15
-      *brace_container C1
+      *brace_arg C1
        {normal_text:f--ile}
      *normal_command@@
      *normal_command@.
@@ -223,7 +223,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:alt}
     *brace_arg C3
      *normal_command@file C1 l15
-      *brace_container C1
+      *brace_arg C1
        {normal_text:file ext}
      {normal_text: e--xt}
      *normal_command@}
@@ -245,7 +245,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {ignorable_leading_space:\\n}
    *preformatted C36
     *normal_command@code C1 l19
-     *brace_container C5
+     *brace_arg C5
       *normal_command@@
       {normal_text:image}
       *normal_command@{
@@ -258,7 +258,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:f--ile}
     {normal_text:\\n}
     *normal_command@code C1 l20
-     *brace_container C5
+     *brace_arg C5
       *normal_command@@
       {normal_text:image}
       *normal_command@{
@@ -273,7 +273,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:l--i}
     {normal_text:\\n}
     *normal_command@code C1 l21
-     *brace_container C5
+     *brace_arg C5
       *normal_command@@
       {normal_text:image}
       *normal_command@{
@@ -289,7 +289,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:l--e}
     {normal_text:\\n}
     *normal_command@code C1 l22
-     *brace_container C5
+     *brace_arg C5
       *normal_command@@
       {normal_text:image}
       *normal_command@{
@@ -306,7 +306,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:alt}
     {normal_text:\\n}
     *normal_command@code C1 l23
-     *brace_container C5
+     *brace_arg C5
       *normal_command@@
       {normal_text:image}
       *normal_command@{
@@ -324,7 +324,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:e--xt}
     {normal_text:\\n}
     *normal_command@code C1 l24
-     *brace_container C5
+     *brace_arg C5
       *normal_command@@
       {normal_text:image}
       *normal_command@{
@@ -345,7 +345,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:e--xt}
     {normal_text:\\n}
     *normal_command@code C1 l25
-     *brace_container C5
+     *brace_arg C5
       *normal_command@@
       {normal_text:image}
       *normal_command@{
@@ -363,7 +363,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:a--lt}
     {normal_text:\\n}
     *normal_command@code C1 l26
-     *brace_container C20
+     *brace_arg C20
       *normal_command@@
       {normal_text:image}
       *normal_command@{
@@ -389,7 +389,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
     |input_encoding_name:{utf-8}
      *brace_arg C3
       *normal_command@file C1 l26
-       *brace_container C1
+       *brace_arg C1
         {normal_text:f--ile}
       *normal_command@@
       *normal_command@.
@@ -401,7 +401,7 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:alt}
      *brace_arg C3
       *normal_command@file C1 l26
-       *brace_container C1
+       *brace_arg C1
         {normal_text:file ext}
       {normal_text: e--xt}
       *normal_command@}

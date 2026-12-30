@@ -15,7 +15,7 @@ $result_tree_text{'braces_for_line_command'} = '*document_root C1
     *line_arg C4
      {normal_text:In title }
      *normal_command@sc C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:my string}
      {normal_text: NEXT}
      {ignorable_space_after:\\n}

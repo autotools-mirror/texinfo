@@ -26,7 +26,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      {ignorable_leading_space: }
      {normal_text:``category---}
      *normal_command@var C1 direntry_dircategory.texi:l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:th  ere}
      {normal_text:?\'\'}
      {ignorable_space_after:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
       *preformatted C3
        {normal_text:``hello---}
        *normal_command@var C1 direntry_dircategory.texi:l7
-        *brace_container C1
+        *brace_arg C1
          {normal_text:there}
        {normal_text:?\'\'\\n}
     *normal_command@end C1 direntry_dircategory.texi:l8

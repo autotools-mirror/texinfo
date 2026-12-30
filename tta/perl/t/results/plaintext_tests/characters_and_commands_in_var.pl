@@ -13,25 +13,25 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
   *preamble
   *paragraph C8
    *normal_command@var C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aaa}
    {normal_text:. }
    *normal_command@var C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:dlksfjf ) }
    {normal_text:. }
    *normal_command@var C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:(fdfdsfsd}
    {normal_text:. }
    *normal_command@var C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:sqdq,qdsdsq}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@var C1 l3
-    *brace_container C3
+    *brace_arg C3
      {normal_text:somethingf  }
      *normal_command@c C1
       *line_following_arg C3
@@ -43,14 +43,14 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@var C1 l6
-    *brace_container C8
+    *brace_arg C8
      {normal_text:AA}
      *normal_command@, C1 l6
       *following_arg C1
        {normal_text:c}
      {normal_text: }
      *normal_command@u C1 l6
-      *brace_container C1
+      *brace_arg C1
        {normal_text:r}
      {normal_text: }
      *normal_command@` C1 l6
@@ -58,7 +58,7 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
        {normal_text:e}
      {normal_text: }
      *normal_command@aa C1 l6
-      *brace_container
+      *brace_arg
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
@@ -71,7 +71,7 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
       {normal_text:dsf\\n}
       {normal_text:ds }
       *normal_command@var C1 l10
-       *brace_container C1
+       *brace_arg C1
         {normal_text:rrrr , azeeaz}
       {normal_text:\\n}
       {normal_text:end footnote}

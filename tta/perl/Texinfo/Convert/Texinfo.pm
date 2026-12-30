@@ -145,9 +145,6 @@ sub root_heading_command_to_texinfo($) {
     if (($element->{'cmdname'} eq 'node'
          or exists($sectioning_heading_commands{$element->{'cmdname'}}))
         and $element->{'contents'}->[0]->{'type'} eq 'arguments_line'
-        # Should always be true
-        and $element->{'contents'}->[0]->{'contents'}->[0]->{'type'}
-                                                           eq 'line_arg'
         and exists(
               $element->{'contents'}->[0]->{'contents'}->[0]->{'contents'})) {
       my $heading_content = $element->{'contents'}->[0]->{'contents'}->[0];

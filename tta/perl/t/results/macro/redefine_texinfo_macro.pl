@@ -40,7 +40,7 @@ $result_tree_text{'redefine_texinfo_macro'} = '*document_root C1
    *normal_command@emph C1 l5:@code
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_container C1
+    *brace_arg C1
      {normal_text:code}
    {normal_text:\\n}
 ';

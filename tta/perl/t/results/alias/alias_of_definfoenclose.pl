@@ -30,7 +30,7 @@ $result_tree_text{'alias_of_definfoenclose'} = '*document_root C1
    |alias_of:{new}
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aa}
    {normal_text:\\n}
 ';

@@ -55,153 +55,153 @@ $result_tree_text{'combined_fonts'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C12
    *normal_command@code C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:c--ode}
    {normal_text:, }
    *normal_command@dfn C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:d--fn}
    {normal_text:, }
    *normal_command@var C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:v--ar}
    {normal_text:, }
    *normal_command@strong C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:s--trong}
    {normal_text:, }
    *normal_command@kbd C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:k--bd}
    {normal_text:, }
    *normal_command@samp C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:s--amp}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C12
    *normal_command@code C1 l11
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dfn C1 l11
-      *brace_container C1
+      *brace_arg C1
        {normal_text:d--fn in code}
    {normal_text:\\n}
    *normal_command@var C1 l12
-    *brace_container C1
+    *brace_arg C1
      *normal_command@code C1 l12
-      *brace_container C1
+      *brace_arg C1
        {normal_text:c--ode in var}
    {normal_text:\\n}
    *normal_command@code C1 l13
-    *brace_container C1
+    *brace_arg C1
      *normal_command@var C1 l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:v--ar in code}
    {normal_text:\\n}
    *normal_command@strong C1 l14
-    *brace_container C1
+    *brace_arg C1
      *normal_command@kbd C1 l14
-      *brace_container C1
+      *brace_arg C1
        {normal_text:k--bd in strong}
    {normal_text:\\n}
    *normal_command@samp C1 l15
-    *brace_container C1
+    *brace_arg C1
      *normal_command@strong C1 l15
-      *brace_container C1
+      *brace_arg C1
        {normal_text:s--trong in samp}
    {normal_text:\\n}
    *normal_command@strong C1 l16
-    *brace_container C1
+    *brace_arg C1
      *normal_command@samp C1 l16
-      *brace_container C1
+      *brace_arg C1
        {normal_text:s--amp in strong}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@cite C1 l18
-    *brace_container C1
+    *brace_arg C1
      {normal_text:c--ite}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@code C1 l20
-    *brace_container C1
+    *brace_arg C1
      *normal_command@cite C1 l20
-      *brace_container C1
+      *brace_arg C1
        {normal_text:c--ite in code}
    {normal_text:\\n}
    *normal_command@cite C1 l21
-    *brace_container C1
+    *brace_arg C1
      *normal_command@code C1 l21
-      *brace_container C1
+      *brace_arg C1
        {normal_text:c--ode in cite}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@code C1 l23
-    *brace_container C1
+    *brace_arg C1
      {normal_text:c--ode}
    {normal_text: }
    *normal_command@slanted C1 l23
-    *brace_container C1
+    *brace_arg C1
      {normal_text:s--lanted}
    {normal_text: }
    *normal_command@b C1 l23
-    *brace_container C1
+    *brace_arg C1
      {normal_text:b--}
    {normal_text: }
    *normal_command@t C1 l23
-    *brace_container C1
+    *brace_arg C1
      {normal_text:t--}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C16
    *normal_command@code C1 l25
-    *brace_container C1
+    *brace_arg C1
      *normal_command@slanted C1 l25
-      *brace_container C1
+      *brace_arg C1
        {normal_text:s--lanted in code}
    {normal_text:\\n}
    *normal_command@slanted C1 l26
-    *brace_container C1
+    *brace_arg C1
      *normal_command@code C1 l26
-      *brace_container C1
+      *brace_arg C1
        {normal_text:c--ode in slanted}
    {normal_text:\\n}
    *normal_command@b C1 l27
-    *brace_container C1
+    *brace_arg C1
      *normal_command@slanted C1 l27
-      *brace_container C1
+      *brace_arg C1
        {normal_text:s--lanted in b}
    {normal_text:\\n}
    *normal_command@slanted C1 l28
-    *brace_container C1
+    *brace_arg C1
      *normal_command@b C1 l28
-      *brace_container C1
+      *brace_arg C1
        {normal_text:b-- in slanted}
    {normal_text:\\n}
    *normal_command@t C1 l29
-    *brace_container C1
+    *brace_arg C1
      *normal_command@slanted C1 l29
-      *brace_container C1
+      *brace_arg C1
        {normal_text:s--lanted in t}
    {normal_text:\\n}
    *normal_command@slanted C1 l30
-    *brace_container C1
+    *brace_arg C1
      *normal_command@t C1 l30
-      *brace_container C1
+      *brace_arg C1
        {normal_text:t-- in slanted}
    {normal_text:\\n}
    *normal_command@t C1 l31
-    *brace_container C1
+    *brace_arg C1
      *normal_command@var C1 l31
-      *brace_container C1
+      *brace_arg C1
        {normal_text:v--ar in t}
    {normal_text:\\n}
    *normal_command@var C1 l32
-    *brace_container C1
+    *brace_arg C1
      *normal_command@t C1 l32
-      *brace_container C1
+      *brace_arg C1
        {normal_text:t-- in var}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -211,11 +211,11 @@ $result_tree_text{'combined_fonts'} = '*document_root C5
      {ignorable_leading_space:\\n}
    *preformatted C4
     *normal_command@var C1 l35
-     *brace_container C1
+     *brace_arg C1
       {normal_text:v--ar in example}
     {normal_text:\\n}
     *normal_command@cite C1 l36
-     *brace_container C1
+     *brace_arg C1
       {normal_text:c--ite in example}
     {normal_text:\\n}
    *normal_command@end C1 l37

@@ -21,7 +21,7 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
     *brace_arg C2
      {normal_text:else }
      *normal_command@code C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:html}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
     *brace_arg C2
      {normal_text:else }
      *normal_command@emph C1 l3
-      *brace_container C1
+      *brace_arg C1
        {normal_text:plaintext}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:xml }
      *normal_command@env C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:else}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:else }
      *normal_command@strong C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:docbook spaces}
      {normal_text: }
    {normal_text:.\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
      {raw:if @var{tex}}
     *brace_arg C2
      *normal_command@var C1 l9
-      *brace_container C1
+      *brace_arg C1
        {normal_text:else}
      {normal_text: tex}
    {normal_text:.\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
      {raw:if @sc{latex}}
     *brace_arg C2
      *normal_command@sc C1 l11
-      *brace_container C1
+      *brace_arg C1
        {normal_text:else}
      {normal_text: latex}
    {normal_text:.\\n}

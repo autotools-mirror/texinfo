@@ -54,10 +54,10 @@ $result_tree_text{'text_arguments'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:Z}
    *normal_command@bullet C1 l5:@nospace
-    *brace_container
+    *brace_arg
    {normal_text:Y}
    *normal_command@minus C1 l5:@nospace
-    *brace_container
+    *brace_arg
    {normal_text:X\\n}
    >SOURCEMARKS
    >linemacro_expansion<end;1><p:1>

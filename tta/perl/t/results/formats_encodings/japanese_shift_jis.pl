@@ -65,12 +65,12 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
    *paragraph C3
     {normal_text:Copyright }
     *normal_command@copyright C1 japanese_shift_jis.texi:l12
-     *brace_container
+     *brace_arg
     {normal_text: 1999--2008 著作者一同\\n}
    {empty_line:\\n}
    *paragraph C2
     *normal_command@emph C1 japanese_shift_jis.texi:l14
-     *brace_container C3
+     *brace_arg C3
       {normal_text:The translation of the following copyright notice is provided\\n}
       {normal_text:for courtesy to non-English speakers, but only the notice in English\\n}
       {normal_text:legally counts.}
@@ -78,7 +78,7 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
    {empty_line:\\n}
    *paragraph C2
     *normal_command@emph C1 japanese_shift_jis.texi:l18
-     *brace_container C2
+     *brace_arg C2
       {normal_text:以下は英語を話さない人々のための著作権についての注意書きです。しかしながら、\\n}
       {normal_text:英語で書かれた注意書きだけが法的に有効です。}
     {normal_text:\\n}

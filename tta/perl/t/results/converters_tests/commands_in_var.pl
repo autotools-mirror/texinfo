@@ -48,17 +48,17 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C1
    *normal_command@var C1 l7
-    *brace_container C38
+    *brace_arg C38
      {normal_text:a }
      *normal_command@~ C1 l7
       *following_arg C1
        {normal_text:n}
      {normal_text: }
      *normal_command@aa C1 l7
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@TeX C1 l7
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@image C1 l7
      |input_encoding_name:{utf-8}
@@ -95,7 +95,7 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
        {raw:}
       *brace_arg C1
        *normal_command@verb C1 l8
-        *brace_container C3
+        *brace_arg C3
          {ignorable_delimiter:!}
          {raw:inverb}
          {ignorable_delimiter:!}

@@ -119,7 +119,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {ignorable_leading_space: }
     {normal_text:arg1 }
     *normal_command@comma C1 l10
-     *brace_container
+     *brace_arg
     {normal_text: arg2}
    *line_arg C3
    |node_content:A{1|2}
@@ -134,7 +134,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
    |normalized_target:{comma-in-strong_002c}
     {ignorable_leading_space: }
     *normal_command@strong C1 l10
-     *brace_container C1
+     *brace_arg C1
       {normal_text:comma in strong,}
     {ignorable_space_after: }
     *normal_command@c C1

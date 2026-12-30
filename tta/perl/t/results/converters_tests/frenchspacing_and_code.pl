@@ -61,7 +61,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l12
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a: b! gg; h}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -117,13 +117,13 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l18
-        *brace_container C1
+        *brace_arg C1
          {normal_text:v: g. h}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l18
-        *brace_container C1
+        *brace_arg C1
          {normal_text:code? is: k}
      {ignorable_space_after:\\n}
    *def_item C1
@@ -171,13 +171,13 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l22
-        *brace_container C1
+        *brace_arg C1
          {normal_text:vv: g? b}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l22
-        *brace_container C1
+        *brace_arg C1
          {normal_text:vcode? is: a}
      {ignorable_space_after:\\n}
    *def_item C1
@@ -220,7 +220,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l32
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a: b! gg; hn}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -276,13 +276,13 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l38
-        *brace_container C1
+        *brace_arg C1
          {normal_text:v: g. h}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l38
-        *brace_container C1
+        *brace_arg C1
          {normal_text:code? is: k}
      {ignorable_space_after:\\n}
    *def_item C1
@@ -330,13 +330,13 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l42
-        *brace_container C1
+        *brace_arg C1
          {normal_text:vv: g? b}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l42
-        *brace_container C1
+        *brace_arg C1
          {normal_text:vcode? is: a}
      {ignorable_space_after:\\n}
    *def_item C1

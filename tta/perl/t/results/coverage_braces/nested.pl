@@ -14,10 +14,10 @@ $result_tree_text{'nested'} = '*document_root C1
   *paragraph C3
    {normal_text:type the characters }
    *normal_command@kbd C1 l1
-    *brace_container C2
+    *brace_arg C2
      {normal_text:l o g o u t }
      *normal_command@key C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:RET}
    {normal_text:.}
 ';

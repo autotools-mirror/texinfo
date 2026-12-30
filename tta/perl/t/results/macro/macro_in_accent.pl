@@ -78,7 +78,7 @@ $result_tree_text{'macro_in_accent'} = '*document_root C1
      {normal_text:a}
    {normal_text:.\\n}
    *normal_command@~ C1 l12
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
      >SOURCEMARKS
      >macro_expansion<start;4>

@@ -18,10 +18,10 @@ $result_tree_text{'commands_and_punctuation'} = '*document_root C1
    *normal_command@:
    {normal_text: Now dots }
    *normal_command@dots C1 l1
-    *brace_container
+    *brace_arg
    {normal_text: and enddots }
    *normal_command@enddots C1 l1
-    *brace_container
+    *brace_arg
    {normal_text: and}
 ';
 

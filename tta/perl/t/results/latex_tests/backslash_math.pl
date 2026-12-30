@@ -18,7 +18,7 @@ $result_tree_text{'backslash_math'} = '*document_root C1
      *normal_command@\\
      {normal_text: b }
      *normal_command@backslashchar C1 l1
-      *brace_container
+      *brace_arg
      {normal_text: c}
    {normal_text:.\\n}
 ';

@@ -23,7 +23,7 @@ $result_tree_text{'inlinefmt_with_empty_line'} = '*document_root C1
      {empty_line:\\n}
   *paragraph C3
    *normal_command@lbracechar C1 l3
-    *brace_container
+    *brace_arg
    {normal_text:  a.  Now html\\n}
    *normal_command@inlinefmt C2 l4
    |inline_index:{1}

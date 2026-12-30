@@ -17,7 +17,7 @@ $result_tree_text{'titlefont_in_example'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *normal_command@titlefont C1 l2
    |global_command_number:{1}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:Title}
    *preformatted C2
     {normal_text:\\n}

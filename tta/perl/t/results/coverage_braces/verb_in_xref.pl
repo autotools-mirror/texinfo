@@ -26,7 +26,7 @@ $result_tree_text{'verb_in_xref'} = '*document_root C1
     *brace_arg C2
      {ignorable_leading_space: }
      *normal_command@verb C1 l3
-      *brace_container C6
+      *brace_arg C6
        {ignorable_delimiter:*}
        {raw:with\\n}
        {raw:verb\\n}

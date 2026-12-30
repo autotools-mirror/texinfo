@@ -54,7 +54,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
      *def_item C1
       *paragraph C2
        *normal_command@error C1 l5
-        *brace_container
+        *brace_arg
        {normal_text:\\n}
      *normal_command@end C1 l6
      |text_arg:{defivar}
@@ -154,7 +154,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
    *def_item C1
     *paragraph C2
      *normal_command@error C1 l22
-      *brace_container
+      *brace_arg
      {normal_text:\\n}
    *normal_command@end C1 l23
    |text_arg:{defivar}

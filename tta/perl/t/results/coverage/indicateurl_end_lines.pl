@@ -13,14 +13,14 @@ $result_tree_text{'indicateurl_end_lines'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@indicateurl C1 l1
-    *brace_container C2
+    *brace_arg C2
      {normal_text:http://begin\\n}
      {normal_text:continue on other line}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@indicateurl C1 l4
-    *brace_container C2
+    *brace_arg C2
      {normal_text:http://begin2\\n}
      {empty_line:\\n}
   *paragraph C1

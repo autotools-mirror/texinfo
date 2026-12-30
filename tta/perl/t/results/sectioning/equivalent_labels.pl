@@ -24,7 +24,7 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
   |target_identifier:{anch}
    *brace_arg C1
     *normal_command@samp C1 l3
-     *brace_container C1
+     *brace_arg C1
       {normal_text:anch}
   *paragraph C1
    {normal_text:.\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
     |node_content:A{0|0}
     |normalized_target:{floa}
      *normal_command@code C1 l11
-      *brace_container C1
+      *brace_arg C1
        {normal_text:floa}
     {normal_text:::}
     *menu_entry_description C1

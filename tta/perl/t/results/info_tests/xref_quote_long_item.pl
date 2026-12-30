@@ -25,7 +25,7 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
       *line_arg C3
        {ignorable_leading_space: }
        *normal_command@code C1 l3
-        *brace_container C2
+        *brace_arg C2
          *normal_command@@
          {normal_text:verbatiminclude}
        {ignorable_space_after:\\n}
@@ -36,10 +36,10 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
        |node_content:A{0|4}
         {normal_text:Texinfo::Convert::Utils $tree = expand_verbatiminclude($registrar}
         *normal_command@comma C1 l4
-         *brace_container
+         *brace_arg
         {normal_text: $configuration_information}
         *normal_command@comma C1 l4
-         *brace_container
+         *brace_arg
         {normal_text: $verbatiminclude)}
        *brace_arg
        *brace_arg C2

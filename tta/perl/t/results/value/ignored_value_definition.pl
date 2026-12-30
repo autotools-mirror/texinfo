@@ -33,7 +33,7 @@ $result_tree_text{'ignored_value_definition'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1>{outside}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:aa}
    >value_expansion<end;1><p:7>
 ';

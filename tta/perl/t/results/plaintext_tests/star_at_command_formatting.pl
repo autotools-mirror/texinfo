@@ -75,11 +75,11 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
    {normal_text:text\\n}
    {normal_text:Followed by empty asis and a space }
    *normal_command@asis C1 l16:@mymacro
-    *brace_container
+    *brace_arg
    {normal_text: \\n}
    {normal_text:Followed by asis with space and a space }
    *normal_command@asis C1 l16:@mymacro
-    *brace_container C1
+    *brace_arg C1
      {normal_text: }
    {normal_text: \\n}
    {normal_text:And now with * empty }
@@ -87,7 +87,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
    {normal_text:asis: }
    *normal_command@*
    *normal_command@asis C1 l16:@mymacro
-    *brace_container
+    *brace_arg
    {normal_text: \\n}
    {normal_text:And now with * asis with space }
    *normal_command@@
@@ -95,7 +95,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
    *normal_command@*
    {normal_text: }
    *normal_command@asis C1 l16:@mymacro
-    *brace_container C1
+    *brace_arg C1
      {normal_text: }
    {normal_text:\\n}
    {normal_text:And end para.\\n}
@@ -143,11 +143,11 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     {normal_text:text\\n}
     {normal_text:Followed by empty asis and a space }
     *normal_command@asis C1 l20:@mymacro
-     *brace_container
+     *brace_arg
     {normal_text: \\n}
     {normal_text:Followed by asis with space and a space }
     *normal_command@asis C1 l20:@mymacro
-     *brace_container C1
+     *brace_arg C1
       {normal_text: }
     {normal_text: \\n}
     {normal_text:And now with * empty }
@@ -155,7 +155,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     {normal_text:asis: }
     *normal_command@*
     *normal_command@asis C1 l20:@mymacro
-     *brace_container
+     *brace_arg
     {normal_text: \\n}
     {normal_text:And now with * asis with space }
     *normal_command@@
@@ -163,7 +163,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     *normal_command@*
     {normal_text: }
     *normal_command@asis C1 l20:@mymacro
-     *brace_container C1
+     *brace_arg C1
       {normal_text: }
     {normal_text:\\n}
     {normal_text:And end para.\\n}
@@ -218,11 +218,11 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     {normal_text:text\\n}
     {normal_text:Followed by empty asis and a space }
     *normal_command@asis C1 l25:@mymacro
-     *brace_container
+     *brace_arg
     {normal_text: \\n}
     {normal_text:Followed by asis with space and a space }
     *normal_command@asis C1 l25:@mymacro
-     *brace_container C1
+     *brace_arg C1
       {normal_text: }
     {normal_text: \\n}
     {normal_text:And now with * empty }
@@ -230,7 +230,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     {normal_text:asis: }
     *normal_command@*
     *normal_command@asis C1 l25:@mymacro
-     *brace_container
+     *brace_arg
     {normal_text: \\n}
     {normal_text:And now with * asis with space }
     *normal_command@@
@@ -238,7 +238,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     *normal_command@*
     {normal_text: }
     *normal_command@asis C1 l25:@mymacro
-     *brace_container C1
+     *brace_arg C1
       {normal_text: }
     {normal_text:\\n}
     {normal_text:And end para.\\n}

@@ -66,7 +66,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
       {normal_text:a}
     {normal_text: }
     *normal_command@" C1 l10
-     *brace_container C1
+     *brace_arg C1
       {normal_text:o}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l11
@@ -131,7 +131,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
       {normal_text:a}
     {normal_text: }
     *normal_command@" C1 l17
-     *brace_container C1
+     *brace_arg C1
       {normal_text:o}
     {ignorable_space_after: }
     *normal_command@subentry C1 l17
@@ -158,7 +158,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
         {normal_text:a}
       {normal_text: }
       *normal_command@" C1 l17
-       *brace_container C1
+       *brace_arg C1
         {normal_text:o}
       {ignorable_space_after: }
       *normal_command@seealso C1 l17
@@ -176,7 +176,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
           {normal_text:a}
         {normal_text: }
         *normal_command@" C1 l17
-         *brace_container C1
+         *brace_arg C1
           {normal_text:o}
       {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 l18
@@ -214,7 +214,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:\\some\\command for }
     *normal_command@file C1 l23
-     *brace_container C1
+     *brace_arg C1
       {normal_text:file}
     {ignorable_space_after: }
     *normal_command@c C1
@@ -230,11 +230,11 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:the }
     *normal_command@r C1 l25
-     *brace_container C1
+     *brace_arg C1
       {normal_text:person}
     {normal_text: index }
     *normal_command@file C1 l25
-     *brace_container C1
+     *brace_arg C1
       {normal_text:aa}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

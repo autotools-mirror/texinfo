@@ -85,55 +85,55 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      >*brace_arg C1
       >{raw:0}
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:1aaa}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:2aaa-}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:-3bbb}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:4aaa-bbb}
    {normal_text: \\n}
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text: 5aaa-bb}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:6aaa-bb }
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:ccc 7aaa-bbb}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:ccc 8aaa-bbb ddd}
    {normal_text:\\n}
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:9aaa-bbb rrr_vv}
    {normal_text:\\n}
    *normal_command@samp C1 l21:@testallowcodebreakspara
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_container C9
+    *brace_arg C9
      {normal_text:fff-- --- minus}
      *normal_command@minus C1 l21:@testallowcodebreakspara
-      *brace_container
+      *brace_arg
      {normal_text:b aa-tt}
      *normal_command@\' C1 l21:@testallowcodebreakspara
       *following_arg C1
        {normal_text:e}
      {normal_text:ff_gg aa}
      *normal_command@r C1 l21:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:r-oman}
      {normal_text: \\n}
      {normal_text:anc-hor}
@@ -153,7 +153,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@code C1 l22:@testallowcodebreaksexample
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in-example}
     {normal_text:\\n}
    *normal_command@end C1 l22:@testallowcodebreaksexample
@@ -181,55 +181,55 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      >*brace_arg C1
       >{raw:1}
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:1aaa}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:2aaa-}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:-3bbb}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:4aaa-bbb}
    {normal_text: \\n}
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text: 5aaa-bb}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:6aaa-bb }
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:ccc 7aaa-bbb}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:ccc 8aaa-bbb ddd}
    {normal_text:\\n}
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:9aaa-bbb rrr_vv}
    {normal_text:\\n}
    *normal_command@samp C1 l26:@testallowcodebreakspara
    >SOURCEMARKS
    >macro_expansion<end;3>
-    *brace_container C9
+    *brace_arg C9
      {normal_text:fff-- --- minus}
      *normal_command@minus C1 l26:@testallowcodebreakspara
-      *brace_container
+      *brace_arg
      {normal_text:b aa-tt}
      *normal_command@\' C1 l26:@testallowcodebreakspara
       *following_arg C1
        {normal_text:e}
      {normal_text:ff_gg aa}
      *normal_command@r C1 l26:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:r-oman}
      {normal_text: \\n}
      {normal_text:anc-hor}
@@ -249,7 +249,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@code C1 l27:@testallowcodebreaksexample
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in-example}
     {normal_text:\\n}
    *normal_command@end C1 l27:@testallowcodebreaksexample
@@ -264,7 +264,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   *paragraph C3
    {normal_text:In w:\\n}
    *normal_command@w C1 l30
-    *brace_container C21
+    *brace_arg C21
      {normal_text:Out of code --- out-of-code.\\n}
      >SOURCEMARKS
      >macro_expansion<start;5>
@@ -272,55 +272,55 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
        >*brace_arg C1
         >{raw:w}
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:1aaa}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:2aaa-}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:-3bbb}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:4aaa-bbb}
      {normal_text: \\n}
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text: 5aaa-bb}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:6aaa-bb }
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:ccc 7aaa-bbb}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:ccc 8aaa-bbb ddd}
      {normal_text:\\n}
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:9aaa-bbb rrr_vv}
      {normal_text:\\n}
      *normal_command@samp C1 l30:@testallowcodebreakspara
      >SOURCEMARKS
      >macro_expansion<end;5>
-      *brace_container C9
+      *brace_arg C9
        {normal_text:fff-- --- minus}
        *normal_command@minus C1 l30:@testallowcodebreakspara
-        *brace_container
+        *brace_arg
        {normal_text:b aa-tt}
        *normal_command@\' C1 l30:@testallowcodebreakspara
         *following_arg C1
          {normal_text:e}
        {normal_text:ff_gg aa}
        *normal_command@r C1 l30:@testallowcodebreakspara
-        *brace_container C1
+        *brace_arg C1
          {normal_text:r-oman}
        {normal_text: \\n}
        {normal_text:anc-hor}
@@ -337,9 +337,9 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@w C1 l34
-     *brace_container C1
+     *brace_arg C1
       *normal_command@code C1 l34
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in-example}
     {normal_text:\\n}
    *normal_command@end C1 l35
@@ -365,55 +365,55 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      >*brace_arg C1
       >{raw:2}
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:1aaa}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:2aaa-}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:-3bbb}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:4aaa-bbb}
    {normal_text: \\n}
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text: 5aaa-bb}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:6aaa-bb }
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:ccc 7aaa-bbb}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:ccc 8aaa-bbb ddd}
    {normal_text:\\n}
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_container C1
+    *brace_arg C1
      {normal_text:9aaa-bbb rrr_vv}
    {normal_text:\\n}
    *normal_command@samp C1 l39:@testallowcodebreakspara
    >SOURCEMARKS
    >macro_expansion<end;6>
-    *brace_container C9
+    *brace_arg C9
      {normal_text:fff-- --- minus}
      *normal_command@minus C1 l39:@testallowcodebreakspara
-      *brace_container
+      *brace_arg
      {normal_text:b aa-tt}
      *normal_command@\' C1 l39:@testallowcodebreakspara
       *following_arg C1
        {normal_text:e}
      {normal_text:ff_gg aa}
      *normal_command@r C1 l39:@testallowcodebreakspara
-      *brace_container C1
+      *brace_arg C1
        {normal_text:r-oman}
      {normal_text: \\n}
      {normal_text:anc-hor}
@@ -433,7 +433,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@code C1 l40:@testallowcodebreaksexample
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in-example}
     {normal_text:\\n}
    *normal_command@end C1 l40:@testallowcodebreaksexample

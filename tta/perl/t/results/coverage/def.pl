@@ -111,7 +111,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l11
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {spaces: }
      *def_arg C1
@@ -205,7 +205,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        *normal_command@b C1 l16
-        *brace_container C1
+        *brace_arg C1
          {normal_text:id ule}
      {spaces: }
      *def_arg C1
@@ -225,10 +225,10 @@ $result_tree_text{'def'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        *normal_command@b C1 l17
-        *brace_container C3
+        *brace_arg C3
          {normal_text:id }
          *normal_command@samp C1 l17
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i}
          {normal_text: ule}
      {spaces: }

@@ -57,11 +57,11 @@ $result_tree_text{'unknown_accents'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C4
    *normal_command@, C1 l6
-    *brace_container C1
+    *brace_arg C1
      {normal_text:H}
    {normal_text: }
    *normal_command@, C1 l6
-    *brace_container C1
+    *brace_arg C1
      {normal_text:h}
    {normal_text:\\n}
   {empty_line:\\n}

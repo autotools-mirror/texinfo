@@ -13,13 +13,13 @@ $result_tree_text{'non_character_prepended_lower_case_accent'} = '*document_root
   *preamble
   *paragraph C4
    *normal_command@udotaccent C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:r}
    {normal_text:. A\\n}
    *normal_command@sc C1 l2
-    *brace_container C1
+    *brace_arg C1
      *normal_command@udotaccent C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:r}
    {normal_text:. B}
 ';

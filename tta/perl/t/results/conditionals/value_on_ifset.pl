@@ -37,7 +37,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
        >>SOURCEMARKS
        >>value_expansion<start;1><p:1>{x}
         >>*normal_command@value C1
-         >>*brace_container C1
+         >>*brace_arg C1
           >>{normal_text:xval}
        >{normal_text:x}
        >>SOURCEMARKS

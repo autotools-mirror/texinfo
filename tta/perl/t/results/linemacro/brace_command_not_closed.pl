@@ -48,7 +48,7 @@ $result_tree_text{'brace_command_not_closed'} = '*document_root C1
       >{raw:@code{in code\\n\\n}
   *paragraph C1
    *normal_command@code C1 l6:@mycommand
-    *brace_container C2
+    *brace_arg C2
      {normal_text:in code\\n}
      {empty_line:\\n}
   *paragraph C1

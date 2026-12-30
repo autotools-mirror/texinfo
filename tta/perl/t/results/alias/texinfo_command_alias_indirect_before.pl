@@ -49,7 +49,7 @@ $result_tree_text{'texinfo_command_alias_indirect_before'} = '*document_root C1
   *paragraph C2
    *normal_command@strong C1 l9
    |alias_of:{new}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aa}
    {normal_text:\\n}
 ';

@@ -18,7 +18,7 @@ $result_tree_text{'thischapter_in_footnote_in_evenfooting'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:aa }
      *normal_command@strong C1 l2
-      *brace_container C2
+      *brace_arg C2
        {normal_text:GG}
        *normal_command@footnote C1 l2
        |global_command_number:{1}

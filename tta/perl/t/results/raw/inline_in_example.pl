@@ -27,7 +27,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
       {empty_line:\\n}
       {normal_text:`` }
       *normal_command@lbracechar C1 l4
-       *brace_container
+       *brace_arg
       {normal_text: }
     {normal_text: a.\\n}
     *normal_command@inlinefmt C2 l5

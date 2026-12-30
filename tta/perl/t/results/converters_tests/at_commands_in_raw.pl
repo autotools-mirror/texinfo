@@ -91,7 +91,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
      {ignorable_space_after:\\n}
   *paragraph C3
    *normal_command@kbd C1 l15
-    *brace_container C1
+    *brace_arg C1
      {normal_text:in kbd before tex}
    *normal_command@footnote C1 l15
    |global_command_number:{2}
@@ -158,14 +158,14 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   {empty_line:\\n}
   {empty_line:\\n}
   *normal_command@value C1
-   *brace_container C1
+   *brace_arg C1
     {normal_text:flag}
   *paragraph C1
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@kbd C1 l67
-    *brace_container C1
+    *brace_arg C1
      {normal_text:in kbd after tex}
    {normal_text:.\\n}
   {empty_line:\\n}

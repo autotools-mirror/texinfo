@@ -15,7 +15,7 @@ $result_tree_text{'empty_titlefont'} = '*document_root C1
   *preamble
   *normal_command@titlefont C1 l2
   |global_command_number:{1}
-   *brace_container
+   *brace_arg
   {normal_text:\\n}
 ';
 

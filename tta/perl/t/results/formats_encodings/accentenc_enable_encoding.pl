@@ -40,7 +40,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be e`: }
    *normal_command@` C1 l6
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@` C1 l6
@@ -51,7 +51,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be e\': }
    *normal_command@\' C1 l8
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@\' C1 l8
@@ -62,7 +62,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be e^: }
    *normal_command@^ C1 l10
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@^ C1 l10
@@ -73,7 +73,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be u": }
    *normal_command@" C1 l12
-    *brace_container C1
+    *brace_arg C1
      {normal_text:u}
    {normal_text: }
    *normal_command@" C1 l12
@@ -84,7 +84,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be i`: }
    *normal_command@` C1 l14
-    *brace_container C1
+    *brace_arg C1
      {normal_text:i}
    {normal_text: }
    *normal_command@` C1 l14
@@ -95,7 +95,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be i\': }
    *normal_command@\' C1 l16
-    *brace_container C1
+    *brace_arg C1
      {normal_text:i}
    {normal_text: }
    *normal_command@\' C1 l16
@@ -106,7 +106,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be i^: }
    *normal_command@^ C1 l18
-    *brace_container C1
+    *brace_arg C1
      {normal_text:i}
    {normal_text: }
    *normal_command@^ C1 l18
@@ -117,7 +117,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be u": }
    *normal_command@" C1 l20
-    *brace_container C1
+    *brace_arg C1
      {normal_text:u}
    {normal_text: }
    *normal_command@" C1 l20
@@ -128,7 +128,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be c,: }
    *normal_command@, C1 l22
-    *brace_container C1
+    *brace_arg C1
      {normal_text:c}
    {normal_text: }
    *normal_command@, C1 l22
@@ -139,7 +139,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be n~: }
    *normal_command@~ C1 l24
-    *brace_container C1
+    *brace_arg C1
      {normal_text:n}
    {normal_text: }
    *normal_command@~ C1 l24
@@ -150,7 +150,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be e=: }
    *normal_command@= C1 l26
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@= C1 l26
@@ -161,11 +161,11 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C7
    {normal_text:should be e}
    *normal_command@w C1 l28
-    *brace_container C1
+    *brace_arg C1
      {normal_text:\'}
    {normal_text:\': }
    *normal_command@H C1 l28
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@H C2 l28
@@ -177,7 +177,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be e.: }
    *normal_command@dotaccent C1 l30
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@dotaccent C2 l30
@@ -189,7 +189,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be e*: }
    *normal_command@ringaccent C1 l32
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@ringaccent C2 l32
@@ -201,14 +201,14 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C3
    {normal_text:should be ee[: }
    *normal_command@tieaccent C1 l34
-    *brace_container C1
+    *brace_arg C1
      {normal_text:ee}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:should be e(: }
    *normal_command@u C1 l36
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@u C2 l36
@@ -220,7 +220,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be e_: }
    *normal_command@ubaraccent C1 l38
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@ubaraccent C2 l38
@@ -232,7 +232,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be .e: }
    *normal_command@udotaccent C1 l40
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@udotaccent C2 l40
@@ -244,7 +244,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be e<: }
    *normal_command@v C1 l42
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@v C2 l42
@@ -256,7 +256,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be a; : }
    *normal_command@ogonek C1 l44
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text: }
    *normal_command@ogonek C2 l44
@@ -268,7 +268,7 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:should be e; : }
    *normal_command@ogonek C1 l46
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: }
    *normal_command@ogonek C2 l46
@@ -280,75 +280,75 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C5
    {normal_text:upside down: }
    *normal_command@questiondown C1 l48
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@exclamdown C1 l48
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:A-with-circle: }
    *normal_command@aa C1 l50
-    *brace_container
+    *brace_arg
    {normal_text:,}
    *normal_command@AA C1 l50
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C9
    {normal_text:AE, OE ligatures: }
    *normal_command@ae C1 l52
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@AE C1 l52
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@oe C1 l52
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@OE C1 l52
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:dotless i, j: }
    *normal_command@dotless C1 l54
-    *brace_container C1
+    *brace_arg C1
      {normal_text:i}
    {normal_text: }
    *normal_command@dotless C1 l54
-    *brace_container C1
+    *brace_arg C1
      {normal_text:j}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:Polish suppressed-L: }
    *normal_command@l C1 l56
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@L C1 l56
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:O-with-slash: }
    *normal_command@o C1 l58
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@O C1 l58
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:es-zet or sharp S: }
    *normal_command@ss C1 l60
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:pounds sterling: }
    *normal_command@pounds C1 l62
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@c C1
@@ -359,36 +359,36 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C3
    {normal_text:should be dotless i`: }
    *normal_command@` C1 l65
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l65
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:should be dotless i\': }
    *normal_command@\' C1 l67
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l67
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:should be dotless i^: }
    *normal_command@^ C1 l69
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l69
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:should be dotless i": }
    *normal_command@" C1 l71
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l71
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -400,36 +400,36 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
   *paragraph C3
    {normal_text:should be dotless j`: }
    *normal_command@` C1 l74
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l74
-      *brace_container C1
+      *brace_arg C1
        {normal_text:j}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:should be dotless j\': }
    *normal_command@\' C1 l76
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l76
-      *brace_container C1
+      *brace_arg C1
        {normal_text:j}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:should be dotless j^: }
    *normal_command@^ C1 l78
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l78
-      *brace_container C1
+      *brace_arg C1
        {normal_text:j}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:should be dotless j": }
    *normal_command@" C1 l80
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l80
-      *brace_container C1
+      *brace_arg C1
        {normal_text:j}
    {normal_text:\\n}
 ';

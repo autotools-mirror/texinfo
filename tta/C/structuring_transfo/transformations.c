@@ -207,8 +207,7 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
               else
                 {
                   ELEMENT *asis_command = new_command_element (CM_asis);
-                  ELEMENT *brace_container
-                    = new_element (ET_brace_container);
+                  ELEMENT *brace_container = new_element (ET_brace_arg);
                   add_to_element_contents (asis_command, brace_container);
                   line_content = asis_command;
                 }
@@ -1031,7 +1030,7 @@ protect_hashchar_at_line_beginning_internal (const char *type,
                       ELEMENT *leading_spaces
                            = new_text_element (ET_normal_text);
                       ELEMENT *hashchar = new_command_element (CM_hashchar);
-                      ELEMENT *arg = new_element (ET_brace_container);
+                      ELEMENT *arg = new_element (ET_brace_arg);
                       /* count UTF-8 encoded Unicode characters for
                          source marks locations */
                       uint8_t *u8_text = 0;

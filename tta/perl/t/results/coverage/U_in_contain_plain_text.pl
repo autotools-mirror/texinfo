@@ -54,10 +54,10 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
      {normal_text:2021}
    {normal_text: a}
    *normal_command@tie C1 l7
-    *brace_container
+    *brace_arg
    {normal_text:b }
    *normal_command@^ C1 l7
-    *brace_container C1
+    *brace_arg C1
      *normal_command@U C1 l7
       *brace_arg C1
        {normal_text:1E2B}
@@ -78,10 +78,10 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
         {normal_text:2021}
       {normal_text: a}
       *normal_command@tie C1 l9
-       *brace_container
+       *brace_arg
       {normal_text:b }
       *normal_command@^ C1 l9
-       *brace_container C1
+       *brace_arg C1
         *normal_command@U C1 l9
          *brace_arg C1
           {normal_text:1E2B}

@@ -49,7 +49,7 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
       {ignorable_leading_space: }
       *paragraph C2
        *normal_command@code C1 l3
-        *brace_container C1
+        *brace_arg C1
          {normal_text:3}
        {normal_text: }
      *normal_command@tab C2 l3
@@ -57,7 +57,7 @@ $result_tree_text{'empty_headitem'} = '*document_root C1
       {ignorable_leading_space: }
       *paragraph C2
        *normal_command@code C1 l3
-        *brace_container C1
+        *brace_arg C1
          {normal_text:30}
        {normal_text:\\n}
    *normal_command@end C1 l4

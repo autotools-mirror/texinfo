@@ -18,7 +18,7 @@ $result_tree_text{'center'} = '*document_root C1
     {ignorable_leading_space: }
     *normal_command@titlefont C1 l1
     |global_command_number:{1}
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in titlefont}
     {normal_text: }
     *normal_command@anchor C1 l1
@@ -67,7 +67,7 @@ $result_tree_text{'center'} = '*document_root C1
    *line_arg C2
     {ignorable_leading_space: }
     *normal_command@code C1 l11
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in code in center\\n}
   {empty_line:\\n}
   {empty_line:\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'center'} = '*document_root C1
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@code C1 l15
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in code in center }
     *normal_command@center C1 l15
      *line_arg C3
@@ -88,7 +88,7 @@ $result_tree_text{'center'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l19
-    *brace_container
+    *brace_arg
   *normal_command@center C1 l19
    *line_arg C3
     {ignorable_leading_space: }
@@ -157,7 +157,7 @@ $result_tree_text{'center'} = '*document_root C1
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@samp C1 l33
-     *brace_container C1
+     *brace_arg C1
       {normal_text:something }
     *normal_command@center C1 l33
      *line_arg C3
@@ -170,7 +170,7 @@ $result_tree_text{'center'} = '*document_root C1
     {ignorable_leading_space: }
     {normal_text:after first center }
     *normal_command@samp C1 l35
-     *brace_container
+     *brace_arg
     *normal_command@center C1 l35
      *line_arg C3
       {ignorable_leading_space: }

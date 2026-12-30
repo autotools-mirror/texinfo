@@ -30,21 +30,21 @@ $result_tree_text{'base_for_css_info_in_init_test'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C2
    *normal_command@sansserif C1 l4
-    *brace_container C1
+    *brace_arg C1
      {normal_text:SSSSSSSSSSs ssss}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l6
-    *brace_container C1
+    *brace_arg C1
      *normal_command@r C1 l6
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in r in code}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@titlefont C1 l8
   |global_command_number:{1}
-   *brace_container C1
+   *brace_arg C1
     {normal_text:in a new heading}
   {normal_text:\\n}
 ';

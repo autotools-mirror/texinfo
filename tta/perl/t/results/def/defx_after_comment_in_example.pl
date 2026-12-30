@@ -29,7 +29,7 @@ $result_tree_text{'defx_after_comment_in_example'} = '*document_root C1
       *def_name C1
        *def_line_arg C1
         *normal_command@var C1 l2
-         *brace_container C1
+         *brace_arg C1
           {normal_text:i}
       {spaces: }
       *def_arg C1

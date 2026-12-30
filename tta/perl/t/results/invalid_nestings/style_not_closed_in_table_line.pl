@@ -29,7 +29,7 @@ $result_tree_text{'style_not_closed_in_table_line'} = '*document_root C1
       {normal_text:line\\n}
       {normal_text:line }
       *normal_command@code C1 l4
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in code }
    *table_entry C1
     *table_term C1

@@ -21,11 +21,11 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
     {normal_text:.\\n}
     {normal_text:TeX}
     *normal_command@TeX C1 l3
-     *brace_container
+     *brace_arg
     {normal_text:TeX.\\n}
     {normal_text:code}
     *normal_command@code C1 l4
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in code}
     {normal_text:code.\\n}
     {normal_text:acronym}
@@ -65,9 +65,9 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
     {normal_text:after footnote.\\n}
     {normal_text:accent}
     *normal_command@^ C1 l10
-     *brace_container C1
+     *brace_arg C1
       *normal_command@dotless C1 l10
-       *brace_container C1
+       *brace_arg C1
         {normal_text:i}
     {normal_text:accent.\\n}
     {normal_text:and star}

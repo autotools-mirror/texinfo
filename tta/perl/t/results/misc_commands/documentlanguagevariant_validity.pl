@@ -26,7 +26,7 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:1901}
      *normal_command@code C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:something}
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l3
@@ -44,7 +44,7 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:unknown}
      *normal_command@TeX C1 l4
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C2 l5
    |global_command_number:{5}
@@ -70,7 +70,7 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@TeX C1 l7
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l8
    |global_command_number:{8}

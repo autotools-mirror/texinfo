@@ -72,7 +72,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
      *bracketed_arg C3 l9
       {normal_text:k }
       *normal_command@emph C1 l9
-       *brace_container C1
+       *brace_arg C1
         {normal_text:s}
       {normal_text:nab}
       >SOURCEMARKS
@@ -91,7 +91,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
         >*brace_arg C1
          >{raw:@code{l}}
       *normal_command@code C1 l9:@endbrace
-       *brace_container C1
+       *brace_arg C1
         {normal_text:l}
       {normal_text:d}
      {normal_text: }

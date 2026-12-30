@@ -90,7 +90,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
       >>macro_arg_escape_backslash<3><p:280>
   *paragraph C11
    *normal_command@verb C1 l38:@macrothree
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter:%}
      {raw: @macrotwo }
      {ignorable_delimiter:%}
@@ -224,7 +224,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    *normal_command@emph C1 l41:@macroseven
    >SOURCEMARKS
    >macro_expansion<end;5>
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aaa}
    {normal_text:\\n}
   {empty_line:\\n}

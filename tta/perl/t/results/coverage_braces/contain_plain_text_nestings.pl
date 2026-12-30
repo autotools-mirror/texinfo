@@ -50,9 +50,9 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
   *paragraph C8
    {normal_text:Text }
    *normal_command@w C1 l7
-    *brace_container C2
+    *brace_arg C2
      *normal_command@code C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:code in w}
      {normal_text: text}
    {normal_text:.\\n}
@@ -60,14 +60,14 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
    |global_command_number:{1}
     *brace_arg C2
      *normal_command@code C1 l8
-      *brace_container C1
+      *brace_arg C1
        {normal_text:code in hyphenation}
      {normal_text: text}
    {ignorable_leading_space:\\n}
    *normal_command@key C1 l9
-    *brace_container C2
+    *brace_arg C2
      *normal_command@code C1 l9
-      *brace_container C1
+      *brace_arg C1
        {normal_text:code in key}
      {normal_text: text}
    {normal_text:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
      *normal_command@sortas C1 l10
       *brace_arg C2
        *normal_command@code C1 l10
-        *brace_container C1
+        *brace_arg C1
          {normal_text:code in sortas}
        {normal_text: text}
      {ignorable_leading_space:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
   *paragraph C8
    {normal_text:Text }
    *normal_command@w C1 l13
-    *brace_container C2
+    *brace_arg C2
      *normal_command@ref C2 l13
       *brace_arg C1
       |node_content:A{0|0}
@@ -120,7 +120,7 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
      {normal_text: text}
    {ignorable_leading_space:\\n}
    *normal_command@key C1 l15
-    *brace_container C2
+    *brace_arg C2
      *normal_command@ref C2 l15
       *brace_arg C1
       |node_content:A{0|0}

@@ -34,7 +34,7 @@ $result_tree_text{'code_in_def'} = '*document_root C1
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l1
-        *brace_container C2
+        *brace_arg C2
          {normal_text:const std::vector<int>}
          *normal_command@&
      {spaces: }
@@ -47,7 +47,7 @@ $result_tree_text{'code_in_def'} = '*document_root C1
     *paragraph C3
      {normal_text:Documentation of }
      *normal_command@code C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:foo}
      {normal_text:.\\n}
    *normal_command@end C1 l3

@@ -47,7 +47,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
       {normal_text:. \\n}
       {normal_text:In caption }
       *normal_command@strong C1 l9
-       *brace_container C1
+       *brace_arg C1
         {normal_text:note caption}
       {normal_text:.  \\n}
       {normal_text:Now footnote}
@@ -59,7 +59,7 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
          {normal_text:. \\n}
          {normal_text:and strong }
          *normal_command@strong C1 l11
-          *brace_container C1
+          *brace_arg C1
            {normal_text:Note footnote}
          {normal_text:.}
    {ignorable_leading_space:\\n}

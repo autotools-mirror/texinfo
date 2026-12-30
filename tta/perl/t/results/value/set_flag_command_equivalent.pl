@@ -23,7 +23,7 @@ $result_tree_text{'set_flag_command_equivalent'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1>{}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:txicodequoteundirected}
    >value_expansion<end;1>
   {empty_line:\\n}

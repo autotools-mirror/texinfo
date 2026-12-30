@@ -15,45 +15,45 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
     *line_arg C15
      {ignorable_leading_space: }
      *normal_command@sc C1 l1
-      *brace_container C6
+      *brace_arg C6
        {normal_text:sc }
        *normal_command@~ C1 l1
         *following_arg C1
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l1
-        *brace_container
+        *brace_arg
        {normal_text: }
        *normal_command@TeX C1 l1
-        *brace_container
+        *brace_arg
      {normal_text: node }
      *normal_command@" C1 l1
       *following_arg C1
        {normal_text:i}
      {normal_text: }
      *normal_command@" C1 l1
-      *brace_container C1
+      *brace_arg C1
        *normal_command@dotless C1 l1
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {normal_text: }
      *normal_command@` C1 l1
-      *brace_container C1
+      *brace_arg C1
        *normal_command@= C1 l1
         *following_arg C1
          {normal_text:E}
      {normal_text: }
      *normal_command@l C1 l1
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@, C1 l1
-      *brace_container C1
+      *brace_arg C1
        *normal_command@\' C1 l1
         *following_arg C1
          {normal_text:C}
      {normal_text: }
      *normal_command@exclamdown C1 l1
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}

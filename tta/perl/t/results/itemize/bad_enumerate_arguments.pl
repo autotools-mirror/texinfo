@@ -42,7 +42,7 @@ $result_tree_text{'bad_enumerate_arguments'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@code C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l8

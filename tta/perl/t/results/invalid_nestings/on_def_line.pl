@@ -29,7 +29,7 @@ $result_tree_text{'on_def_line'} = '*document_root C1
       *def_line_arg C1
        *normal_command@titlefont C1 l1
        |global_command_number:{1}
-        *brace_container C1
+        *brace_arg C1
          {normal_text:in titlefont}
      {spaces: }
      *def_arg C1
@@ -64,7 +64,7 @@ $result_tree_text{'on_def_line'} = '*document_root C1
       *def_line_arg C1
        *normal_command@titlefont C1 l2
        |global_command_number:{2}
-        *brace_container C1
+        *brace_arg C1
          {normal_text:in titlefontx}
      {spaces: }
      *def_arg C1

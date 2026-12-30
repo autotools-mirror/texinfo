@@ -77,7 +77,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >>SOURCEMARKS
       >>value_expansion<start;1><p:1>{incl-incl.txi}
        >>*normal_command@value C1
-        >>*brace_container C1
+        >>*brace_arg C1
          >>{normal_text:testvar}
       >{normal_text:incl-incl.txi}
       >>SOURCEMARKS
@@ -85,7 +85,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >{ignorable_space_after:\\n}
    {normal_text:This is the }
    *normal_command@emph C1 incl-incl.txi:l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:included}
    {normal_text: file (include-value2.txi) <> ---. \\n}
    >SOURCEMARKS
@@ -101,7 +101,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{incl-incl.txi}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:testvar}
     {normal_text:incl-incl.txi}
     >SOURCEMARKS
@@ -120,7 +120,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >>SOURCEMARKS
       >>value_expansion<start;3><p:1>{incl-incl.tx}
        >>*normal_command@value C1
-        >>*brace_container C1
+        >>*brace_arg C1
          >>{normal_text:test-var}
       >{normal_text:incl-incl.txi}
       >>SOURCEMARKS
@@ -128,7 +128,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >{ignorable_space_after:\\n}
    {normal_text:This is the }
    *normal_command@emph C1 incl-incl.txi:l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:included}
    {normal_text: file (include-value2.txi) <> ---. \\n}
    >SOURCEMARKS
@@ -144,7 +144,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{incl-incl.tx}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:test-var}
     {normal_text:incl-incl.txi}
     >SOURCEMARKS
@@ -164,13 +164,13 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >>SOURCEMARKS
       >>value_expansion<start;5><p:1>{ncl-incl.tx}
        >>*normal_command@value C1
-        >>*brace_container C1
+        >>*brace_arg C1
          >>{normal_text:test_var}
       >>value_expansion<end;5><p:12>
       >{ignorable_space_after:\\n}
    {normal_text:This is the }
    *normal_command@emph C1 incl-incl.txi:l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:included}
    {normal_text: file (include-value2.txi) <> ---. \\n}
    >SOURCEMARKS
@@ -187,7 +187,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;6><p:1>{ncl-incl.tx}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:test_var}
     >value_expansion<end;6><p:12>
     {ignorable_space_after:\\n}

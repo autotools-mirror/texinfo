@@ -54,7 +54,7 @@ $result_tree_text{'verb_with_brace_in_linemacro_call'} = '*document_root C1
       >{raw::} other last}
   *paragraph C2
    *normal_command@verb C1 l5:@mycommand
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw: in }, verb }
      {ignorable_delimiter::}

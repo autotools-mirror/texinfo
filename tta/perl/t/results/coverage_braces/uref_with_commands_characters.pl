@@ -16,7 +16,7 @@ $result_tree_text{'uref_with_commands_characters'} = '*document_root C1
     *brace_arg C9
      {normal_text:http://my-host.com/~}
      *normal_command@strong C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:toto}
      {normal_text:%5Cs\'q"a&e?b}
      *normal_command@}
@@ -29,9 +29,9 @@ $result_tree_text{'uref_with_commands_characters'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:see that }
      *normal_command@strong C1 l1
-      *brace_container C1
+      *brace_arg C1
        *normal_command@LaTeX C1 l1
-        *brace_container
+        *brace_arg
    {normal_text:\\n}
 ';
 

@@ -15,7 +15,7 @@ $result_tree_text{'close_paragraph_command'} = '*document_root C1
    {normal_text:para }
   *normal_command@titlefont C1 l1
   |global_command_number:{1}
-   *brace_container C1
+   *brace_arg C1
     {normal_text:in titlefont}
   *paragraph C1
    {normal_text: after titlefont.\\n}

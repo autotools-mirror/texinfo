@@ -77,22 +77,22 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
   *paragraph C5
    {normal_text:!}
    *normal_command@value C1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:x}
    {normal_text:!, !}
    *normal_command@value C1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:y}
    {normal_text:!, !g!, !a vv!\\n}
    >SOURCEMARKS
    >value_expansion<start;1><p:4>{g}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:z}
    >value_expansion<end;1><p:5>
    >value_expansion<start;2><p:9>{a vv}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:t}
    >value_expansion<end;2><p:13>
 ';

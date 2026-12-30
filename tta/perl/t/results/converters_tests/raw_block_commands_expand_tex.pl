@@ -59,7 +59,7 @@ $result_tree_text{'raw_block_commands_expand_tex'} = '*document_root C1
     *rawpreformatted C3
      {normal_text:$\\underline{a < b }
      *normal_command@code C1 l15
-      *brace_container C2
+      *brace_arg C2
        {normal_text:tex \\hbox}
        *balanced_braces C1 l15
         {normal_text:{ code }}
@@ -78,7 +78,7 @@ $result_tree_text{'raw_block_commands_expand_tex'} = '*document_root C1
     *rawpreformatted C3
      {normal_text:$\\frac{a < b }
      *normal_command@code C1 l19
-      *brace_container C2
+      *brace_arg C2
        {normal_text:tex \\hbox}
        *balanced_braces C1 l19
         {normal_text:{ code }}

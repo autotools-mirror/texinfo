@@ -222,7 +222,7 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
       >*brace_arg
     {normal_text:a }
     *normal_command@var C1 l41:@defcodeindexentry
-     *brace_container C1
+     *brace_arg C1
       {normal_text:index entry}
     {normal_text: t}
     *normal_command@\' C1 l41:@defcodeindexentry
@@ -232,9 +232,9 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
     *normal_command@^ C1 l41:@defcodeindexentry
     >SOURCEMARKS
     >macro_expansion<end;7>
-     *brace_container C1
+     *brace_arg C1
       *normal_command@dotless C1 l41:@defcodeindexentry
-       *brace_container C1
+       *brace_arg C1
         {normal_text:i}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

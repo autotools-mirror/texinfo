@@ -54,7 +54,7 @@ $result_tree_text{'empty_accent_argument'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@~ C1 l9
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    *normal_command@item C2 l10
    |item_number:{1}

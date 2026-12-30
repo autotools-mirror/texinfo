@@ -54,22 +54,22 @@ $result_tree_text{'comment_on_set_line'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1><p:1>{}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:x}
    >value_expansion<end;1><p:1>
    >value_expansion<start;2><p:5>{}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:y}
    >value_expansion<end;2><p:5>
    >value_expansion<start;3><p:9>{g}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:z}
    >value_expansion<end;3><p:10>
    >value_expansion<start;4><p:14>{a vv}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:t}
    >value_expansion<end;4><p:18>
 ';

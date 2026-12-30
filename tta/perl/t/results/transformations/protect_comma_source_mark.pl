@@ -47,26 +47,26 @@ $result_tree_text{'protect_comma_source_mark'} = '*document_root C1
     >*macro_call@vvv C1
      >*brace_arg
    *normal_command@comma C1
-    *brace_container
+    *brace_arg
    *normal_command@comma C1
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_container
+    *brace_arg
    *normal_command@comma C1
    >SOURCEMARKS
    >value_expansion<start;1>{,,}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:punct}
-    *brace_container
+    *brace_arg
    *normal_command@comma C1
-    *brace_container
+    *brace_arg
    *normal_command@comma C1
    >SOURCEMARKS
    >value_expansion<end;1>
-    *brace_container
+    *brace_arg
    *normal_command@comma C1
-    *brace_container
+    *brace_arg
    {normal_text: and after.\\n}
 ';
 

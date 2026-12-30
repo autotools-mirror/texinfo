@@ -38,7 +38,7 @@ $result_tree_text{'css_in_node_redirection_page'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C4
    *normal_command@sansserif C1 l6
-    *brace_container C1
+    *brace_arg C1
      {normal_text:SANS}
    {normal_text:.\\n}
    *normal_command@anchor C1 l7

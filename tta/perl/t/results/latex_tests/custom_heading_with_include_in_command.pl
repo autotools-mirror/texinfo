@@ -23,7 +23,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      *normal_command@thischapter
      {normal_text: }
      *normal_command@emph C1 l2
-      *brace_container C1
+      *brace_arg C1
        *normal_command@thisfile
      {normal_text: }
      *normal_command@|

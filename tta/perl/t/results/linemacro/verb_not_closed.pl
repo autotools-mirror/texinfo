@@ -48,7 +48,7 @@ $result_tree_text{'verb_not_closed'} = '*document_root C1
       >{raw:@verb{: in verb\\n\\n}
   *paragraph C1
    *normal_command@verb C1 l6:@mycommand
-    *brace_container C5
+    *brace_arg C5
      {ignorable_delimiter::}
      {raw: in verb\\n}
      {raw:\\n}

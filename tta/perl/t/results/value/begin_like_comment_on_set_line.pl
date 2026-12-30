@@ -28,13 +28,13 @@ $result_tree_text{'begin_like_comment_on_set_line'} = '*document_root C1
   *paragraph C3
    {normal_text:!}
    *normal_command@value C1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:x}
    {normal_text:! !some thing  is it!\\n}
    >SOURCEMARKS
    >value_expansion<start;1><p:3>{some thing @commentary is it}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:y}
    >value_expansion<end;1><p:20>
 ';

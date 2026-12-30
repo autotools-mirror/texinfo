@@ -14,25 +14,25 @@ $result_tree_text{'accents'} = '*document_root C1
   *paragraph C5
    {normal_text:Valid\\n}
    *normal_command@~ C1 l2
-    *brace_container C1
+    *brace_arg C1
      *normal_command@TeX C1 l2
-      *brace_container
+      *brace_arg
    {normal_text:. }
    *normal_command@~ C1 l2
-    *brace_container C1
+    *brace_arg C1
      *normal_command@@
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:Invalid\\n}
    *normal_command@~ C1 l5
-    *brace_container C1
+    *brace_arg C1
      *normal_command@code C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
    {normal_text:.  }
    *normal_command@^ C1 l5
-    *brace_container C1
+    *brace_arg C1
      *normal_command@anchor C1 l5
      |target_identifier:{truc}
       *brace_arg C1

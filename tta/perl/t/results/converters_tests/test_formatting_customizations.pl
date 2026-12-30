@@ -48,15 +48,15 @@ $result_tree_text{'test_formatting_customizations'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C8
    *normal_command@AA C1 formatting_customizations_input.texi:l7
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@equiv C1 formatting_customizations_input.texi:l7
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@@
    {normal_text: }
    *normal_command@copyright C1 formatting_customizations_input.texi:l7
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
 ';

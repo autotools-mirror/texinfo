@@ -27,7 +27,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
     {ignorable_leading_space: }
     {normal_text:t }
     *normal_command@r C1 l2
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in r}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
   |target_identifier:{gg}
    *brace_arg C1
     *normal_command@sansserif C1 l6
-     *brace_container C1
+     *brace_arg C1
       {normal_text:gg}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
   |target_identifier:{ancher}
    *brace_arg C1
     *normal_command@r C1 l8
-     *brace_container C1
+     *brace_arg C1
       {normal_text:ancher}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
@@ -57,11 +57,11 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
   |target_identifier:{ll-jj}
    *brace_arg C3
     *normal_command@sansserif C1 l10
-     *brace_container C1
+     *brace_arg C1
       {normal_text:ll}
     {normal_text: }
     *normal_command@r C1 l10
-     *brace_container C1
+     *brace_arg C1
       {normal_text:jj}
   {ignorable_leading_space:\\n}
 ';

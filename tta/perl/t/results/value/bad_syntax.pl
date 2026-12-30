@@ -60,7 +60,7 @@ $result_tree_text{'bad_syntax'} = '*document_root C1
    {normal_text:gurgl\\n}
   {empty_line:\\n}
   *normal_command@value C1
-   *brace_container C1
+   *brace_arg C1
     {normal_text:unknown}
   {normal_text:\\n}
 ';

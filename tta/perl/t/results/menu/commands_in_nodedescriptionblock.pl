@@ -116,7 +116,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     {normal_text:. Some text to see\\n}
     {normal_text:where the max column could be. }
     *normal_command@w C1 l18
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in w}
     {normal_text:.\\n}
     *index_entry_command@cindex C1 l19

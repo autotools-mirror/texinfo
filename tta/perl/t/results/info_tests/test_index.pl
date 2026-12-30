@@ -58,7 +58,7 @@ $result_tree_text{'test_index'} = '*document_root C13
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@exclamdown C1 l9
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    *index_entry_command@cindex C1 l10
    |element_node:{Top}
@@ -83,7 +83,7 @@ $result_tree_text{'test_index'} = '*document_root C13
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l12
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {spaces: }
      *def_arg C1

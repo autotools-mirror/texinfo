@@ -637,8 +637,7 @@ in_begin_paragraph (const ELEMENT *current)
         in brace no_paragraph command that are not context commands,
         outside of paragraph.  Including in commands nested in those commands.
         For example, in @anchor and also in @samp in @anchor */
-          && current->type != ET_brace_arg
-          && current->type != ET_brace_container);
+          && current->type != ET_brace_arg);
 }
 
 /* Start a new paragraph and return it */
@@ -1229,7 +1228,7 @@ new_value_element (enum command_id cmd, const char *flag,
                    int flag_len, ELEMENT *spaces_element)
 {
   ELEMENT *value_elt = new_command_element (cmd);
-  ELEMENT *brace_container = new_element (ET_brace_container);
+  ELEMENT *brace_container = new_element (ET_brace_arg);
   /* occasionnally considered as text in conversion, so make it normal text */
   ELEMENT *value_text = new_text_element (ET_normal_text);
 

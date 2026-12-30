@@ -211,13 +211,13 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      |node_content:A{0|0}
      |normalized_target:{node}
       *normal_command@code C1 l21
-       *brace_container C1
+       *brace_arg C1
         {normal_text:node}
      *brace_arg
      *brace_arg C2
       {ignorable_leading_space: }
       *normal_command@samp C1 l21
-       *brace_container C1
+       *brace_arg C1
         {normal_text:title}
     {normal_text:  code node, samptitle arg3}
     {ignorable_space_after:\\n}
@@ -234,7 +234,7 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      *brace_arg C1
      |node_content:A{0|0}
       *normal_command@code C1 l23
-       *brace_container C1
+       *brace_arg C1
         {normal_text:node}
      *brace_arg
      *brace_arg

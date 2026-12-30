@@ -22,7 +22,7 @@ $result_tree_text{'inlineraw_with_empty_line'} = '*document_root C1
      {normal_text:plaintext ``\\n}
      {empty_line:\\n}
      *normal_command@lbracechar C1 l3
-      *brace_container
+      *brace_arg
      {normal_text: }
    {normal_text: a.  Now html\\n}
    *normal_command@inlineraw C2 l4

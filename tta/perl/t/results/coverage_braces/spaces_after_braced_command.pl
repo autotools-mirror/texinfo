@@ -14,21 +14,21 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
   *paragraph C2
    *normal_command@code C2 l1
     {space_after_cmd_before_arg: }
-    *brace_container C1
+    *brace_arg C1
      {normal_text:b}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@samp C2 l3
     {space_after_cmd_before_arg:\\n}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:v}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@AA C2 l6
     {space_after_cmd_before_arg:\\n }
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2

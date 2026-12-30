@@ -16,11 +16,11 @@ $result_tree_text{'protect_spaces_on_line'} = '*document_root C1
   *paragraph C5
    {normal_text:Before samp. }
    *normal_command@samp C1 l2
-    *brace_container C1
+    *brace_arg C1
      {normal_text:a}
    {normal_text:. after samp, w }
    *normal_command@w C1 l2
-    *brace_container C1
+    *brace_arg C1
      {normal_text:in   w. after dot}
    {normal_text:  afterw\\n}
   {empty_line:\\n}
@@ -33,11 +33,11 @@ $result_tree_text{'protect_spaces_on_line'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:before samp. }
      *normal_command@samp C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {normal_text:. after samp, w }
      *normal_command@w C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in   w. after dot}
      {normal_text:  afterw}
      {ignorable_space_after:\\n}

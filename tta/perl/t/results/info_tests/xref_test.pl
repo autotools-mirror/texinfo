@@ -44,7 +44,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
      {normal_text:m}
    {normal_text: after xref.\\n}
    *normal_command@code C1 l5
-    *brace_container C1
+    *brace_arg C1
      *normal_command@xref C4 l5
       *brace_arg C1
       |node_content:A{0|0}

@@ -170,7 +170,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 g_f:l77
-    *brace_container C4
+    *brace_arg C4
      {ignorable_delimiter::}
      {raw:\\n}
      {raw:#line 5 "in verb"\\n}

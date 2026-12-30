@@ -21,17 +21,17 @@ $result_tree_text{'punctuation_in_command_end_line'} = '*document_root C1
    {normal_text:\\n}
    {normal_text:dmn }
    *normal_command@dmn C1 l2
-    *brace_container C1
+    *brace_arg C1
      {normal_text:1.}
    {normal_text:\\n}
    {normal_text:and text. indicateurl }
    *normal_command@indicateurl C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text:.}
    {normal_text:\\n}
    {normal_text:and then kbd }
    *normal_command@kbd C1 l4
-    *brace_container C1
+    *brace_arg C1
      {normal_text:.}
    {normal_text:\\n}
    {normal_text:and math }
@@ -41,24 +41,24 @@ $result_tree_text{'punctuation_in_command_end_line'} = '*document_root C1
    {normal_text:\\n}
    {normal_text:and cite }
    *normal_command@cite C1 l6
-    *brace_container C1
+    *brace_arg C1
      {normal_text:.}
    {normal_text:\\n}
    {normal_text:and emph }
    *normal_command@emph C1 l7
-    *brace_container C1
+    *brace_arg C1
      {normal_text:.}
    {normal_text:\\n}
    {normal_text:text. asis in code }
    *normal_command@code C1 l8
-    *brace_container C1
+    *brace_arg C1
      *normal_command@asis C1 l8
-      *brace_container C1
+      *brace_arg C1
        {normal_text:.}
    {normal_text:\\n}
    {normal_text:text. a dot before a emph open .}
    *normal_command@emph C1 l9
-    *brace_container C2
+    *brace_arg C2
      {normal_text:\\n}
      {normal_text:and in emph.}
    {normal_text:\\n}

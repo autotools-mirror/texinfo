@@ -19,11 +19,11 @@ $result_tree_text{'titles'} = '*document_root C3
      *normal_command@@
      {normal_text:title }
      *normal_command@sc C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:html}
      {normal_text: }
      *normal_command@code C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:test}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -45,11 +45,11 @@ $result_tree_text{'titles'} = '*document_root C3
     *normal_command@@
     {normal_text:title }
     *normal_command@sc C1 l5
-     *brace_container C1
+     *brace_arg C1
       {normal_text:html}
     {normal_text: }
     *normal_command@code C1 l5
-     *brace_container C1
+     *brace_arg C1
       {normal_text:test}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

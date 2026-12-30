@@ -206,7 +206,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
       {normal_text: r }
      {normal_text:  }
      *normal_command@var C1 l37
-      *brace_container C1
+      *brace_arg C1
        {normal_text:cmd}
      {normal_text:gg hh j}
      {ignorable_space_after: \\n}
@@ -298,7 +298,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C2
    *normal_command@indicateurl C1 l60
-    *brace_container C1
+    *brace_arg C1
      {normal_text: http://ggg }
    {normal_text:\\n}
   {empty_line:\\n}

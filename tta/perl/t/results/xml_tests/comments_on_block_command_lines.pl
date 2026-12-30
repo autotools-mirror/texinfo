@@ -83,7 +83,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@bullet C1 l13
-      *brace_container
+      *brace_arg
      {ignorable_space_after: }
      *normal_command@c C1
       *line_following_arg C3
@@ -251,7 +251,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:in }
      *normal_command@code C1 l45
-      *brace_container C1
+      *brace_arg C1
        {normal_text:first}
      {normal_text: arg}
     *line_arg C4

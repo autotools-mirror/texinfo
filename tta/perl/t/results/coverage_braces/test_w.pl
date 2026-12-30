@@ -13,7 +13,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@w C1 l1
-    *brace_container C2
+    *brace_arg C2
      {normal_text:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbb bbbbb bbb b b b b b b b b b bb .\\n}
      {normal_text:ccc dddd}
    {normal_text:.\\n}
@@ -21,19 +21,19 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:a a a a a a a a a a a a a a a a a a a a a a a a a a a a  }
    *normal_command@w C1 l4
-    *brace_container C1
+    *brace_arg C1
      {normal_text:b a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a}
    {normal_text:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@w C1 l7
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@w C1 l9
-    *brace_container C2
+    *brace_arg C2
      {normal_text: a rr   \\n}
      {normal_text:  ggg.}
    {normal_text:\\n}
@@ -41,27 +41,27 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:AA}
    *normal_command@w C1 l12
-    *brace_container
+    *brace_arg
    {normal_text:bbb.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:FF}
    *normal_command@w C1 l14
-    *brace_container C1
+    *brace_arg C1
      {normal_text:d}
    {normal_text:nnn.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:aa}
    *normal_command@w C1 l16
-    *brace_container C1
+    *brace_arg C1
      {normal_text:  f  f}
    {normal_text:ggg.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:aa2}
    *normal_command@w C1 l18
-    *brace_container C1
+    *brace_arg C1
      {normal_text:  f  f }
    {normal_text:ggg2.\\n}
   {empty_line:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aa3 }
    *normal_command@w C1 l21
-    *brace_container C1
+    *brace_arg C1
      {normal_text:  f  f }
    {normal_text:ggg3.\\n}
   {empty_line:\\n}
@@ -77,50 +77,50 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aa4 }
    *normal_command@w C1 l24
-    *brace_container C1
+    *brace_arg C1
      {normal_text:  f  f }
    {normal_text: ggg4.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:aa5 }
    *normal_command@w C1 l26
-    *brace_container
+    *brace_arg
    {normal_text: ggg5.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:aa6 }
    *normal_command@w C1 l28
-    *brace_container
+    *brace_arg
    {normal_text:ggg6.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:aa6}
    *normal_command@w C1 l30
-    *brace_container
+    *brace_arg
    {normal_text: ggg6.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:aaf }
    *normal_command@w C1 l32
-    *brace_container C1
+    *brace_arg C1
      {normal_text: }
    {normal_text: bbb.\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:begin and end quotations: }
    *normal_command@w C1 l34
-    *brace_container C1
+    *brace_arg C1
      *normal_command@t C1 l34
-      *brace_container C7
+      *brace_arg C7
        {normal_text:`}
        *normal_command@w C1 l34
-        *brace_container
+        *brace_arg
        {normal_text:`}
        *normal_command@dots C1 l34
-        *brace_container
+        *brace_arg
        {normal_text:\'}
        *normal_command@w C1 l34
-        *brace_container
+        *brace_arg
        {normal_text:\'}
    {normal_text:.  This\\n}
    {normal_text:convention should be followed in Texinfo files.  TeX converts\\n}

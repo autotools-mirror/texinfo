@@ -121,7 +121,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l15
-        *brace_container C1
+        *brace_arg C1
          {normal_text:None}
      {delimiter:,}
      {spaces: }
@@ -131,7 +131,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l15
-        *brace_container C1
+        *brace_arg C1
          {normal_text:-1}
      {delimiter:,}
      {spaces: }
@@ -141,7 +141,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l15
-        *brace_container C1
+        *brace_arg C1
          {normal_text:None}
      {delimiter:)}
      {ignorable_space_after:\\n}
@@ -175,7 +175,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        *def_name C1
         *def_line_arg C1
          *normal_command@var C1 l19:@param
-          *brace_container C1
+          *brace_arg C1
            {normal_text:a}
        {spaces: }
        *def_arg C1
@@ -183,7 +183,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          *normal_command@code C1 l19:@param
          >SOURCEMARKS
          >linemacro_expansion<end;1>
-          *brace_container C1
+          *brace_arg C1
            {normal_text: : array_like}
        {ignorable_space_after:\\n}
      *def_item C2
@@ -212,7 +212,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        *def_name C1
         *def_line_arg C1
          *normal_command@var C1 l22:@param
-          *brace_container C1
+          *brace_arg C1
            {normal_text:n}
        {spaces: }
        *def_arg C1
@@ -220,7 +220,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          *normal_command@code C1 l22:@param
          >SOURCEMARKS
          >linemacro_expansion<end;2>
-          *brace_container C1
+          *brace_arg C1
            {normal_text: : int, optional}
        {ignorable_space_after:\\n}
      *def_item C2
@@ -228,7 +228,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        {normal_text:Length of the transformed axis of the output.\\n}
        {normal_text:If }
        *normal_command@var C1 l24
-        *brace_container C1
+        *brace_arg C1
          {normal_text:n}
        {normal_text: is smaller than the length of the input, the input is cropped.\\n}
       {empty_line:\\n}
@@ -254,7 +254,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        *def_name C1
         *def_line_arg C1
          *normal_command@var C1 l26:@param
-          *brace_container C1
+          *brace_arg C1
            {normal_text:axis}
        {spaces: }
        *def_arg C1
@@ -262,7 +262,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          *normal_command@code C1 l26:@param
          >SOURCEMARKS
          >linemacro_expansion<end;3>
-          *brace_container C1
+          *brace_arg C1
            {normal_text: : int, optional}
        {ignorable_space_after:\\n}
      *def_item C2
@@ -291,7 +291,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        *def_name C1
         *def_line_arg C1
          *normal_command@var C1 l29:@returns
-          *brace_container C1
+          *brace_arg C1
            {normal_text:out}
        {spaces: }
        *def_arg C1
@@ -299,7 +299,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          *normal_command@code C1 l29:@returns
          >SOURCEMARKS
          >linemacro_expansion<end;4>
-          *brace_container C1
+          *brace_arg C1
            {normal_text: : complex ndarray}
        {ignorable_space_after:\\n}
      *def_item C2
@@ -332,11 +332,11 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       *paragraph C5
        {normal_text:If }
        *normal_command@var C1 l33
-        *brace_container C1
+        *brace_arg C1
          {normal_text:axis}
        {normal_text: is not a valid axis of }
        *normal_command@var C1 l33
-        *brace_container C1
+        *brace_arg C1
          {normal_text:a}
        {normal_text:.\\n}
       {empty_line:\\n}

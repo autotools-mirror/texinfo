@@ -1164,14 +1164,9 @@ table_item_content_tree (CONVERTER *self, const ELEMENT *element)
               add_to_contents_as_array (arg, paragraph);
             }
         }
-      else if (command_data[data_cmd].data == BRACE_arguments)
-        {
-          arg = new_element_added (tree, ET_brace_arg);
-          add_to_contents_as_array (arg, element->e.c->contents.list[0]);
-        }
       else
         {
-          arg = new_element_added (tree, ET_brace_container);
+          arg = new_element_added (tree, ET_brace_arg);
           add_to_contents_as_array (arg, element->e.c->contents.list[0]);
         }
       add_to_contents_as_array (command, arg);

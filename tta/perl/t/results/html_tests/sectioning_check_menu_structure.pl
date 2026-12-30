@@ -55,14 +55,14 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text:* and here ?\\n}
       {normal_text:With command }
       *normal_command@^ C1 sectioning.texi:l9
-       *brace_container C1
+       *brace_arg C1
         *normal_command@dotless C1 sectioning.texi:l9
-         *brace_container C1
+         *brace_arg C1
           {normal_text:i}
       {normal_text: and\\n}
       {normal_text:a }
       *normal_command@cite C1 sectioning.texi:l10
-       *brace_container C1
+       *brace_arg C1
         {normal_text:me}
       {normal_text:.\\n}
    *menu_comment C1

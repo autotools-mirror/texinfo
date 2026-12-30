@@ -30,27 +30,27 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
     {normal_text:* }
     *menu_entry_name C1
      *normal_command@sc C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:value}
     {normal_text::}
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{node}
      *normal_command@sc C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:node}
     {normal_text:.   }
     *menu_entry_description C1
      *preformatted C2
       *normal_command@sc C1 l5
-       *brace_container C1
+       *brace_arg C1
         {normal_text:descrip tion}
       {normal_text:\\n}
    *menu_comment C2
     *preformatted C4
      {empty_line:\\n}
      *normal_command@sc C1 l7
-      *brace_container C1
+      *brace_arg C1
        {normal_text:menu comment}
      {normal_text:\\n}
      {empty_line:\\n}
@@ -61,20 +61,20 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
      *preformatted C10
       {normal_text:* }
       *normal_command@sc C1 l10
-       *brace_container C1
+       *brace_arg C1
         {normal_text:menu-example value}
       {normal_text::(dir)}
       *normal_command@sc C1 l10
-       *brace_container C1
+       *brace_arg C1
         {normal_text:menu-example node}
       {normal_text:.   }
       *normal_command@sc C1 l10
-       *brace_container C1
+       *brace_arg C1
         {normal_text:menu-example descrip tion}
       {normal_text:\\n}
       {empty_line:\\n}
       *normal_command@sc C1 l12
-       *brace_container C1
+       *brace_arg C1
         {normal_text:menu-example comment}
       {normal_text:\\n}
      *normal_command@end C1 l13
@@ -97,7 +97,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@sc C1 l16
-     *brace_container C1
+     *brace_arg C1
       {normal_text:node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
      {normal_text:* }
      *menu_entry_name C1
       *normal_command@sc C1 l20
-       *brace_container C1
+       *brace_arg C1
         {normal_text:example value}
      {normal_text::}
      *menu_entry_node C4
@@ -124,20 +124,20 @@ $result_tree_text{'sc_in_menu'} = '*document_root C3
       {normal_text:dir}
       {normal_text:)}
       *normal_command@sc C1 l20
-       *brace_container C1
+       *brace_arg C1
         {normal_text:example node}
      {normal_text:.   }
      *menu_entry_description C1
       *preformatted C2
        *normal_command@sc C1 l20
-        *brace_container C1
+        *brace_arg C1
          {normal_text:example descrip tion}
        {normal_text:\\n}
     *menu_comment C1
      *preformatted C3
       {empty_line:\\n}
       *normal_command@sc C1 l22
-       *brace_container C1
+       *brace_arg C1
         {normal_text:example comment}
       {normal_text:\\n}
     *normal_command@end C1 l23

@@ -23,7 +23,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
    |normalized_target:{chap}
     {ignorable_leading_space: }
     *normal_command@asis C1 l1
-     *brace_container C1
+     *brace_arg C1
       {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     |node_content:A{0|0}
     |normalized_target:{chap}
      *normal_command@strong C1 l4
-      *brace_container C1
+      *brace_arg C1
        {normal_text:chap}
     {normal_text:::}
     *menu_entry_description C1
@@ -69,7 +69,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@samp C1 l9
-      *brace_container C1
+      *brace_arg C1
        {normal_text:chap}
      {ignorable_space_after:\\n}
    *paragraph C1
@@ -111,7 +111,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     |node_content:A{0|0}
     |normalized_target:{chap}
      *normal_command@samp C1 l17
-      *brace_container C1
+      *brace_arg C1
        {normal_text:chap}
    {normal_text:.\\n}
 ';

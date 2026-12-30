@@ -23,7 +23,7 @@ $result_tree_text{'end_bad_end_argument_and_superfluous_arg'} = '*document_root 
       {ignorable_leading_space: }
       {normal_text:: }
       *normal_command@code C1 l3
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in c}
       {ignorable_space_after:\\n}
 ';

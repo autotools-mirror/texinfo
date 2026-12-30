@@ -38,7 +38,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;1><p:4>{atext}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:text}
     >value_expansion<end;1><p:9>
     {ignorable_space_after:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;2><p:14>{atext}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:text}
     >value_expansion<end;2><p:19>
     {ignorable_space_after:\\n}
@@ -113,14 +113,14 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      >{ignorable_space_after:\\n}
   >value_expansion<start;4>{@afourpaper}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:afourpaper_macro}
    *line_arg C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;3><p:1>{200mm,150mm}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:pagesizes_arg}
     {normal_text:200mm,150mm}
     >SOURCEMARKS
@@ -139,7 +139,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;5><p:27>{atext}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:text}
     >value_expansion<end;5><p:32>
     {ignorable_space_after:\\n}
@@ -150,7 +150,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;6><p:18>{atext}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:text}
     >value_expansion<end;6><p:23>
     {ignorable_space_after:\\n}
@@ -161,7 +161,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;7><p:31>{atext}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:text}
     >value_expansion<end;7><p:36>
     {ignorable_space_after:\\n}
@@ -196,7 +196,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;8><p:1>{0.1}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:need_arg}
     {normal_text:0.1}
     >SOURCEMARKS
@@ -207,7 +207,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;9>{@raisesections}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:raisesections_macro}
    *line_following_arg C2
     {ignorable_leading_space: }
@@ -225,7 +225,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;10>{@lowersections}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:lowersections_macro}
    *line_following_arg C2
     {ignorable_leading_space: }
@@ -265,7 +265,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    *definfoenclose_command@phoo C1 l39
    |infoenclose_begin:{//}
    |infoenclose_end:{\\\\}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:bar}
    {normal_text:\\n}
    >SOURCEMARKS
@@ -292,7 +292,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;11><p:1>{phi}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:definfoenclose_name}
     {normal_text:phi,:,:}
     >SOURCEMARKS
@@ -303,7 +303,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    *definfoenclose_command@phi C1 l45
    |infoenclose_begin:{:}
    |infoenclose_end:{:}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:bar}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -327,14 +327,14 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;12><p:1>{@strong}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:strong_macro}
   *paragraph C2
    *normal_command@strong C2 l50
     {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >value_expansion<end;12>
-    *brace_container C1
+    *brace_arg C1
      {normal_text:very strong}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -345,14 +345,14 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;13><p:1>{strong}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:strong_name}
     {normal_text:strong,(strong:,:)}
     >SOURCEMARKS
     >value_expansion<end;13><p:6>
     >value_expansion<start;14><p:8>{strong}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:strong_name}
     >value_expansion<end;14><p:14>
     {ignorable_space_after:\\n}
@@ -360,7 +360,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;15><p:1>{@strong}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:strong_macro}
   *paragraph C2
    *definfoenclose_command@strong C2 l54
@@ -369,13 +369,13 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >value_expansion<end;15>
-    *brace_container C1
+    *brace_arg C1
      {normal_text: is it really strong? }
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@kbd C1 l56
-    *brace_container C1
+    *brace_arg C1
      {normal_text:something before kbdinputstyle}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -395,7 +395,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;16><p:1>{code}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:kbdinputstyle_arg}
     {normal_text:code}
     >SOURCEMARKS
@@ -405,7 +405,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *paragraph C2
    *normal_command@kbd C1 l61
    |kbd_code:{1}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:truc}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -416,7 +416,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    *preformatted C2
     *normal_command@kbd C1 l64
     |kbd_code:{1}
-     *brace_container C1
+     *brace_arg C1
       {normal_text:example}
     {normal_text:\\n}
    *normal_command@end C1 l65
@@ -475,7 +475,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;17><p:1>{asis}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:asis_arg}
     {normal_text:asis}
     >SOURCEMARKS
@@ -489,7 +489,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;18><p:1>{0}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:zero}
     {normal_text:0}
     >SOURCEMARKS
@@ -503,7 +503,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;19><p:1>{none}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:none_arg}
     {normal_text:none}
     >SOURCEMARKS
@@ -517,7 +517,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;20><p:1>{4}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:four}
     {normal_text:4}
     >SOURCEMARKS
@@ -531,7 +531,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;21><p:1>{none}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:none_arg}
     {normal_text:none}
     >SOURCEMARKS
@@ -545,7 +545,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;22><p:1>{6}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:six}
     {normal_text:6}
     >SOURCEMARKS
@@ -575,7 +575,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;23><p:1>{end}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:end_arg}
     {normal_text:end}
     >SOURCEMARKS
@@ -588,7 +588,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;24><p:1>{separate}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:separate_arg}
     {normal_text:separate}
     >SOURCEMARKS
@@ -612,7 +612,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;25><p:1>{ISO-8859-1}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:latin1}
     {normal_text:ISO-8859-1}
     >SOURCEMARKS
@@ -646,7 +646,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      >SOURCEMARKS
      >value_expansion<start;26><p:2>{en}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:en}
      {normal_text:en}
      >SOURCEMARKS
@@ -658,7 +658,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    >SOURCEMARKS
    >value_expansion<start;27><p:29>{@documentlanguage}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:documentlanguage_command}
    *normal_command@documentlanguage C1 l94
    |global_command_number:{2}
@@ -695,7 +695,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;28><p:1>{on}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:on_arg}
     {normal_text:on}
     >SOURCEMARKS
@@ -709,7 +709,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;29><p:1>{off}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:off_arg}
     {normal_text:off}
     >SOURCEMARKS
@@ -736,7 +736,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;30><p:1>{10}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:ten}
     {normal_text:10}
     >SOURCEMARKS
@@ -777,7 +777,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;31><p:1>{false}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:false_arg}
     {normal_text:false}
     >SOURCEMARKS
@@ -792,7 +792,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;32><p:1>{true}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:true_arg}
     {normal_text:true}
     >SOURCEMARKS
@@ -830,7 +830,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    >SOURCEMARKS
    >value_expansion<start;33><p:5>{@page}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:page_macro}
   *normal_command@page C1
    *line_following_arg C3
@@ -843,7 +843,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;34><p:1>{@noindent}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:noindent_macro}
   *normal_command@noindent l120
   {ignorable_leading_space:     }
@@ -855,7 +855,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    >SOURCEMARKS
    >value_expansion<start;35><p:30>{@noindent}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:noindent_macro}
    *normal_command@noindent l121
    {ignorable_leading_space:\\n}
@@ -866,7 +866,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    >SOURCEMARKS
    >value_expansion<start;36><p:2>{@noindent}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:noindent_macro}
    *normal_command@noindent l123
    {ignorable_leading_space:    }
@@ -890,7 +890,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    >SOURCEMARKS
    >value_expansion<start;37><p:5>{@page}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:page_macro}
   *normal_command@page C1
    *line_following_arg C3
@@ -904,7 +904,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;38>{@contents}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:contents_macro}
    *line_following_arg C2
     {ignorable_leading_space: }
@@ -930,7 +930,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;39>{@exdent}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:exdent_macro}
    *line_following_arg C2
     {ignorable_leading_space: }
@@ -962,7 +962,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >SOURCEMARKS
     >value_expansion<start;40><p:1>{2}
      >*normal_command@value C1
-      >*brace_container C1
+      >*brace_arg C1
        >{normal_text:two}
     {normal_text:2}
     >SOURCEMARKS
@@ -972,7 +972,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;41><p:1>{@contents}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:contents_macro}
   *normal_command@contents C1 l141
   |global_command_number:{2}
@@ -985,7 +985,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;42>{@shortcontents}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:shortcontents_macro}
    *line_following_arg C2
     {ignorable_leading_space: }
@@ -1013,7 +1013,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >SOURCEMARKS
   >value_expansion<start;43><p:1>{@bye}
    >*normal_command@value C1
-    >*brace_container C1
+    >*brace_arg C1
      >{normal_text:bye_macro}
  *normal_command@bye C1
   *line_following_arg C1

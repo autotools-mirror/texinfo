@@ -23,14 +23,14 @@ $result_tree_text{'note_in_strong_end_of_line'} = '*document_root C2
   *paragraph C3
    {normal_text:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb vvvvvvvvvvvvvvvv }
    *normal_command@strong C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text:note a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb vvvvvvvvvvvvvvvv }
    *normal_command@strong C1 l5
-    *brace_container C2
+    *brace_arg C2
      {normal_text:note\\n}
      {normal_text:a}
    {normal_text:\\n}

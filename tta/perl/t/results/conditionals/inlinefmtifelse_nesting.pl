@@ -21,7 +21,7 @@ $result_tree_text{'inlinefmtifelse_nesting'} = '*document_root C1
     *brace_arg C2
      {ignorable_leading_space: }
      *normal_command@emph C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:text}
    {normal_text:\\n}
 ';

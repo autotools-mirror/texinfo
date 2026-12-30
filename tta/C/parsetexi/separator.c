@@ -71,7 +71,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
       if (cmd == CM_verb)
         {
           static char *alloc_line;
-          arg = new_element (ET_brace_container);
+          arg = new_element (ET_brace_arg);
           add_to_element_contents (current, arg);
           current = arg;
 
@@ -158,21 +158,12 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
         }
       else /* not context brace */
         {
-          /* Commands that disregard leading whitespace. */
-          if (parsed_command_data(cmd).data == BRACE_arguments
-              || parsed_command_data(cmd).data == BRACE_inline)
-            {
-              arg = new_element (ET_brace_arg);
+          if (cmd == CM_inlineraw)
+            push_context (ct_inlineraw, cmd);
+          else if (parsed_command_data(cmd).flags & CF_math)
+            push_context (ct_math, cmd);
 
-              if (cmd == CM_inlineraw)
-                push_context (ct_inlineraw, cmd);
-              else if (parsed_command_data(cmd).flags & CF_math)
-                push_context (ct_math, cmd);
-            }
-          else
-            {
-              arg = new_element (ET_brace_container);
-            }
+          arg = new_element (ET_brace_arg);
           add_to_element_contents (current, arg);
           current = arg;
         }

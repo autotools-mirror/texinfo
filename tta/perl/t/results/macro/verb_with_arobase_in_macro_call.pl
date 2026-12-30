@@ -48,7 +48,7 @@ $result_tree_text{'verb_with_arobase_in_macro_call'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:@verb{@ arobase @}}
    *normal_command@verb C1 l6:@showarg
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter:,}
      {raw: commas }
      {ignorable_delimiter:,}
@@ -57,7 +57,7 @@ $result_tree_text{'verb_with_arobase_in_macro_call'} = '*document_root C1
    *normal_command@verb C1 l6:@showarg
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter:@}
      {raw: arobase }
      {ignorable_delimiter:@}

@@ -26,14 +26,14 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
        {normal_text:me}
      {normal_text: }
      *normal_command@sansserif C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in--title}
      {normal_text: }
      *normal_command@error C1 l2
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@equiv C1 l2
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@contents C1 l4
@@ -78,16 +78,16 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   {empty_line:\\n}
   *paragraph C11
    *normal_command@sansserif C1 l12
-    *brace_container C1
+    *brace_arg C1
      {normal_text:in--text}
    {normal_text: }
    *normal_command@-
    {normal_text: p--n. }
    *normal_command@error C1 l12
-    *brace_container
+    *brace_arg
    {normal_text: }
    *normal_command@equiv C1 l12
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@xref C1 l13
     *brace_arg C1
@@ -102,7 +102,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    {normal_text:.\\n}
   *normal_command@titlefont C1 l14
   |global_command_number:{1}
-   *brace_container C1
+   *brace_arg C1
     {normal_text:in titlefont}
   {normal_text:\\n}
   *paragraph C8
@@ -116,18 +116,18 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
      {normal_text:someone}
    {normal_text:\\n}
    *normal_command@sc C1 l16
-    *brace_container C1
+    *brace_arg C1
      {normal_text:in Sc}
    {normal_text:\\n}
    *normal_command@var C1 l17
-    *brace_container C1
+    *brace_arg C1
      {normal_text:in var}
    {normal_text:\\n}
    *normal_command@slanted C1 l18
-    *brace_container C2
+    *brace_arg C2
      {normal_text:``slant--}
      *normal_command@code C1 l18
-      *brace_container C1
+      *brace_arg C1
        {normal_text:this}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -135,16 +135,16 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *normal_command@math C1 l20
     *brace_arg C7
      *normal_command@sansserif C1 l20
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in--math}
      {normal_text: }
      *normal_command@-
      {normal_text: a=b }
      *normal_command@error C1 l20
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@equiv C1 l20
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@indentedblock C3 l22
@@ -157,16 +157,16 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
       {ignorable_leading_space:\\n}
     *preformatted C10
      *normal_command@sansserif C1 l24
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in--example}
      {normal_text: }
      *normal_command@-
      {normal_text: c. }
      *normal_command@error C1 l24
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@equiv C1 l24
-      *brace_container
+      *brace_arg
      {normal_text:\\n}
      *normal_command@email C1 l25
       *brace_arg C3
@@ -215,7 +215,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *balanced_braces C3 l34
     {normal_text:{j}
     *normal_command@sup C1 l34
-     *brace_container C1
+     *brace_arg C1
       {normal_text:2}
     {normal_text:}}
    {normal_text: \\dv[n]}
@@ -237,7 +237,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@file C1 l37
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e1}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l38
@@ -262,12 +262,12 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l44
-    *brace_container
+    *brace_arg
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@equiv C1 l46
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l48
@@ -303,12 +303,12 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l55
-    *brace_container
+    *brace_arg
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@equiv C1 l57
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l59 {Index}

@@ -25,7 +25,7 @@ $result_tree_text{'value_zero'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1>{0}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:zero}
    >value_expansion<end;1><p:1>
 ';

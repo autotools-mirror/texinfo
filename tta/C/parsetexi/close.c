@@ -93,7 +93,7 @@ close_brace_command (ELEMENT *current,
           for (i = 0; i < current->e.c->contents.number; i++)
             {
               ELEMENT *content = current->e.c->contents.list[i];
-              if (content->type == ET_brace_container)
+              if (content->type == ET_brace_arg)
                 {
                   ELEMENT *verb_delimiter_e
                     = new_text_element (ET_ignorable_delimiter);
@@ -146,8 +146,7 @@ close_all_style_commands (ELEMENT *current,
       debug ("C|CLOSING(all_style_commands) @%s",
              parser_element_command_name (current->e.c->parent));
 
-      if (current->type == ET_brace_container
-          || current->type == ET_brace_arg)
+      if (current->type == ET_brace_arg)
         {
           if (parsed_command_data(current->e.c->parent->e.c->cmd).data
                                                   == BRACE_arguments)

@@ -44,7 +44,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
      *normal_command@|
      {normal_text:   }
      *normal_command@code C1 l2
-      *brace_container C1
+      *brace_arg C1
        *normal_command@thischaptername
      {ignorable_space_after:  }
      *normal_command@c C1

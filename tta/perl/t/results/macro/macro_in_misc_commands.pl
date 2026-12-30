@@ -336,7 +336,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *definfoenclose_command@phoo C1 l60
    |infoenclose_begin:{//}
    |infoenclose_end:{\\\\}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:bar}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -372,7 +372,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *definfoenclose_command@phi C1 l67
    |infoenclose_begin:{:}
    |infoenclose_end:{:}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:bar}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -416,7 +416,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >macro_expansion<end;15>
-    *brace_container C1
+    *brace_arg C1
      {normal_text:very strong}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -448,13 +448,13 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >macro_expansion<end;18>
-    *brace_container C1
+    *brace_arg C1
      {normal_text: is it really strong? }
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@kbd C1 l82
-    *brace_container C1
+    *brace_arg C1
      {normal_text:something before kbdinputstyle}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -490,7 +490,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *paragraph C2
    *normal_command@kbd C1 l89
    |kbd_code:{1}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:truc}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -501,7 +501,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *preformatted C2
     *normal_command@kbd C1 l92
     |kbd_code:{1}
-     *brace_container C1
+     *brace_arg C1
       {normal_text:example}
     {normal_text:\\n}
    *normal_command@end C1 l93

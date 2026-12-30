@@ -116,7 +116,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
     *normal_command@var C1 l14:@lm
     >SOURCEMARKS
     >linemacro_expansion<end;1>
-     *brace_container C1
+     *brace_arg C1
       {normal_text:T}
     {normal_text:\\n}
    {empty_line: \\n}

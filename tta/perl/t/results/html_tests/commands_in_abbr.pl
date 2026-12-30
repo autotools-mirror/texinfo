@@ -18,7 +18,7 @@ $result_tree_text{'commands_in_abbr'} = '*document_root C1
     *brace_arg C3
      {ignorable_leading_space: }
      *normal_command@b C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:abbr}
      {normal_text: -- b}
    {normal_text:.\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'commands_in_abbr'} = '*document_root C1
      *brace_arg C3
       {ignorable_leading_space: }
       *normal_command@b C1 l4
-       *brace_container C1
+       *brace_arg C1
         {normal_text:abbr}
       {normal_text: -- b}
     {normal_text:.\\n}

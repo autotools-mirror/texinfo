@@ -35,7 +35,7 @@ $result_tree_text{'recursive_alias'} = '*document_root C1
   *paragraph C2
    *normal_command@strong C1 l7
    |alias_of:{other}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aa}
    {normal_text:.\\n}
   {empty_line:\\n}

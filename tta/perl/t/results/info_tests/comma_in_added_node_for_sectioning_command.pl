@@ -38,7 +38,7 @@ $result_tree_text{'comma_in_added_node_for_sectioning_command'} = '*document_roo
     {ignorable_leading_space: }
     {normal_text:Titles (headers}
     *normal_command@comma C1
-     *brace_container
+     *brace_arg
     {normal_text: footers)}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l3 {Titles (headers, footers)}

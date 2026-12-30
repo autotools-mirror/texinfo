@@ -40,7 +40,7 @@ $result_tree_text{'protect_colon_source_mark'} = '*document_root C1
      >*brace_arg C1
       >{raw:nop}
    *normal_command@asis C1
-    *brace_container C1
+    *brace_arg C1
      {normal_text::}
    {normal_text: nop then more and after.\\n}
    >SOURCEMARKS

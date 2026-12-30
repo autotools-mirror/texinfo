@@ -14,20 +14,20 @@ $result_tree_text{'split_punctuation_detection_in_commands'} = '*document_root C
   *paragraph C8
    {normal_text:Before }
    *normal_command@asis C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:B}
    *normal_command@asis C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:)}
    *normal_command@asis C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:.}
    {normal_text:]]? Afte}
    *normal_command@strong C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:R}
    *normal_command@emph C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:"!}
    {normal_text:\'? Last}
 ';

@@ -35,7 +35,7 @@ $result_tree_text{'protect_first_parenthesis_source_mark'} = '*document_root C1
   |target_identifier:{_0028some-text_0029-aa_002c_002c}
    *brace_arg C2
     *normal_command@asis C1
-     *brace_container C1
+     *brace_arg C1
       {normal_text:(}
       >SOURCEMARKS
       >macro_expansion<start;1>

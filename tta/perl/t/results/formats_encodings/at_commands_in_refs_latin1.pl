@@ -101,19 +101,19 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|8}
     |normalized_target:{_0040-_007b-_007d-_005c-_0023}
      *normal_command@atchar C1 at_commands_in_refs.texi:l7
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@lbracechar C1 at_commands_in_refs.texi:l7
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@rbracechar C1 at_commands_in_refs.texi:l7
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@backslashchar C1 at_commands_in_refs.texi:l7
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@hashchar C1 at_commands_in_refs.texi:l7
-      *brace_container
+      *brace_arg
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -124,19 +124,19 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|8}
     |normalized_target:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
      *normal_command@LaTeX C1 at_commands_in_refs.texi:l8
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@TeX C1 at_commands_in_refs.texi:l8
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@comma C1 at_commands_in_refs.texi:l8
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@dots C1 at_commands_in_refs.texi:l8
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@enddots C1 at_commands_in_refs.texi:l8
-      *brace_container
+      *brace_arg
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -147,13 +147,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|4}
     |normalized_target:{error_002d_002d_003e-_20ac-_00a1}
      *normal_command@error C1 at_commands_in_refs.texi:l9
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@euro C1 at_commands_in_refs.texi:l9
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@exclamdown C1 at_commands_in_refs.texi:l9
-      *brace_container
+      *brace_arg
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -164,13 +164,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|4}
     |normalized_target:{_00aa-_00ba-_00bf}
      *normal_command@ordf C1 at_commands_in_refs.texi:l10
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@ordm C1 at_commands_in_refs.texi:l10
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@questiondown C1 at_commands_in_refs.texi:l10
-      *brace_container
+      *brace_arg
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -182,13 +182,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |normalized_target:{a-b-_00e5}
      {normal_text:a}
      *normal_command@tie C1 at_commands_in_refs.texi:l11
-      *brace_container
+      *brace_arg
      {normal_text:b }
      *normal_command@today C1 at_commands_in_refs.texi:l11
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@aa C1 at_commands_in_refs.texi:l11
-      *brace_container
+      *brace_arg
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -199,43 +199,43 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|24}
     |normalized_target:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
      *normal_command@AA C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@ae C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@oe C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@AE C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@OE C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@o C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@O C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@ss C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@l C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@L C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@DH C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@dh C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@th C1 at_commands_in_refs.texi:l12
-      *brace_container
+      *brace_arg
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -246,25 +246,25 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|20}
     |normalized_target:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
      *normal_command@" C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {normal_text: }
      *normal_command@~ C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@^ C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        *normal_command@dotless C1 at_commands_in_refs.texi:l13
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {normal_text: }
      *normal_command@^ C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {normal_text: }
      *normal_command@` C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {normal_text: }
      *normal_command@\' C1 at_commands_in_refs.texi:l13
@@ -272,23 +272,23 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        {normal_text:e}
      {normal_text: }
      *normal_command@, C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:c}
      {normal_text: }
      *normal_command@= C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@ringaccent C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@H C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@ogonek C1 at_commands_in_refs.texi:l13
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
     {normal_text:::}
     *menu_entry_description C1
@@ -300,31 +300,31 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|12}
     |normalized_target:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
      *normal_command@dotaccent C1 at_commands_in_refs.texi:l14
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@u C1 at_commands_in_refs.texi:l14
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@ubaraccent C1 at_commands_in_refs.texi:l14
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@udotaccent C1 at_commands_in_refs.texi:l14
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@v C1 at_commands_in_refs.texi:l14
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@dotless C1 at_commands_in_refs.texi:l14
-      *brace_container C1
+      *brace_arg C1
        {normal_text:j}
      {normal_text: }
      *normal_command@tieaccent C1 at_commands_in_refs.texi:l14
-      *brace_container C1
+      *brace_arg C1
        {normal_text:ee}
     {normal_text:::}
     *menu_entry_description C1
@@ -336,17 +336,17 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|4}
     |normalized_target:{_0131-_1e14-_1e08}
      *normal_command@dotless C1 at_commands_in_refs.texi:l15
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
      {normal_text: }
      *normal_command@` C1 at_commands_in_refs.texi:l15
-      *brace_container C1
+      *brace_arg C1
        *normal_command@= C1 at_commands_in_refs.texi:l15
         *following_arg C1
          {normal_text:E}
      {normal_text: }
      *normal_command@, C1 at_commands_in_refs.texi:l15
-      *brace_container C1
+      *brace_arg C1
        *normal_command@\' C1 at_commands_in_refs.texi:l15
         *following_arg C1
          {normal_text:C}
@@ -360,22 +360,22 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|10}
     |normalized_target:{_201c-_201d-_2018-_2019-_201e-_201a}
      *normal_command@quotedblleft C1 at_commands_in_refs.texi:l16
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quotedblright C1 at_commands_in_refs.texi:l16
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quoteleft C1 at_commands_in_refs.texi:l16
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quoteright C1 at_commands_in_refs.texi:l16
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quotedblbase C1 at_commands_in_refs.texi:l16
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quotesinglbase C1 at_commands_in_refs.texi:l16
-      *brace_container
+      *brace_arg
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -386,22 +386,22 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|10}
     |normalized_target:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
      *normal_command@guillemetleft C1 at_commands_in_refs.texi:l17
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guillemetright C1 at_commands_in_refs.texi:l17
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guillemotleft C1 at_commands_in_refs.texi:l17
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guillemotright C1 at_commands_in_refs.texi:l17
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guilsinglleft C1 at_commands_in_refs.texi:l17
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guilsinglright C1 at_commands_in_refs.texi:l17
-      *brace_container
+      *brace_arg
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -517,7 +517,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|0}
     |normalized_target:{-_0040-_007b_007d-_002e-}
      *normal_command@verb C1 at_commands_in_refs.texi:l23
-      *brace_container C3
+      *brace_arg C3
        {ignorable_delimiter:.}
        {raw: @ {} . }
        {ignorable_delimiter:.}
@@ -531,47 +531,47 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|16}
     |normalized_target:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
      *normal_command@cite C1 at_commands_in_refs.texi:l24
-      *brace_container C2
+      *brace_arg C2
        {normal_text:cite }
        *normal_command@asis C1 at_commands_in_refs.texi:l24
-        *brace_container C1
+        *brace_arg C1
          {normal_text:asis}
      {normal_text: }
      *normal_command@w C1 at_commands_in_refs.texi:l24
-      *brace_container C4
+      *brace_arg C4
        {normal_text:in }
        *normal_command@@
        {normal_text:w }
        *normal_command@b C1 at_commands_in_refs.texi:l24
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b}
      {normal_text: }
      *normal_command@r C1 at_commands_in_refs.texi:l24
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in r}
      {normal_text: }
      *normal_command@sc C1 at_commands_in_refs.texi:l24
-      *brace_container C1
+      *brace_arg C1
        {normal_text:sc}
      {normal_text: }
      *normal_command@strong C1 at_commands_in_refs.texi:l24
-      *brace_container C1
+      *brace_arg C1
        {normal_text:str}
      {normal_text: }
      *normal_command@t C1 at_commands_in_refs.texi:l24
-      *brace_container C1
+      *brace_arg C1
        {normal_text:t}
      {normal_text: }
      *normal_command@var C1 at_commands_in_refs.texi:l24
-      *brace_container C1
+      *brace_arg C1
        {normal_text:var}
      {normal_text: }
      *normal_command@dfn C1 at_commands_in_refs.texi:l24
-      *brace_container C1
+      *brace_arg C1
        {normal_text:dfn}
      {normal_text: }
      *normal_command@i C1 at_commands_in_refs.texi:l24
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
     {normal_text:::}
     *menu_entry_description C1
@@ -583,34 +583,34 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|12}
     |normalized_target:{env-code-option-samp-command-file-C_002dx-ESC}
      *normal_command@env C1 at_commands_in_refs.texi:l25
-      *brace_container C1
+      *brace_arg C1
        {normal_text:env}
      {normal_text: }
      *normal_command@code C1 at_commands_in_refs.texi:l25
-      *brace_container C1
+      *brace_arg C1
        {normal_text:code}
      {normal_text: }
      *normal_command@option C1 at_commands_in_refs.texi:l25
-      *brace_container C1
+      *brace_arg C1
        {normal_text:option}
      {normal_text: }
      *normal_command@samp C1 at_commands_in_refs.texi:l25
-      *brace_container C1
+      *brace_arg C1
        {normal_text:samp}
      {normal_text: }
      *normal_command@command C1 at_commands_in_refs.texi:l25
-      *brace_container C1
+      *brace_arg C1
        {normal_text:command}
      {normal_text: }
      *normal_command@file C1 at_commands_in_refs.texi:l25
-      *brace_container C1
+      *brace_arg C1
        {normal_text:file}
      {normal_text: }
      *normal_command@kbd C1 at_commands_in_refs.texi:l25
-      *brace_container C2
+      *brace_arg C2
        {normal_text:C-x }
        *normal_command@key C1 at_commands_in_refs.texi:l25
-        *brace_container C1
+        *brace_arg C1
          {normal_text:ESC}
     {normal_text:::}
     *menu_entry_description C1
@@ -623,7 +623,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |normalized_target:{8_002e27in}
      {normal_text:8.27}
      *normal_command@dmn C1 at_commands_in_refs.texi:l26
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in}
     {normal_text:::}
     *menu_entry_description C1
@@ -635,11 +635,11 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|2}
     |normalized_target:{sansserif-slanted}
      *normal_command@sansserif C1 at_commands_in_refs.texi:l27
-      *brace_container C1
+      *brace_arg C1
        {normal_text:sansserif}
      {normal_text: }
      *normal_command@slanted C1 at_commands_in_refs.texi:l27
-      *brace_container C1
+      *brace_arg C1
        {normal_text:slanted}
     {normal_text:::}
     *menu_entry_description C1
@@ -651,7 +651,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|0}
     |normalized_target:{indicateurl}
      *normal_command@indicateurl C1 at_commands_in_refs.texi:l28
-      *brace_container C1
+      *brace_arg C1
        {normal_text:indicateurl}
     {normal_text:::}
     *menu_entry_description C1
@@ -663,11 +663,11 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|2}
     |normalized_target:{gH-3rd}
      *normal_command@sub C1 at_commands_in_refs.texi:l29
-      *brace_container C1
+      *brace_arg C1
        {normal_text:g}
      {normal_text:H 3}
      *normal_command@sup C1 at_commands_in_refs.texi:l29
-      *brace_container C1
+      *brace_arg C1
        {normal_text:rd}
     {normal_text:::}
     *menu_entry_description C1
@@ -789,19 +789,19 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C11
     {ignorable_leading_space: }
     *normal_command@atchar C1 at_commands_in_refs.texi:l39
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@lbracechar C1 at_commands_in_refs.texi:l39
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@rbracechar C1 at_commands_in_refs.texi:l39
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@backslashchar C1 at_commands_in_refs.texi:l39
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@hashchar C1 at_commands_in_refs.texi:l39
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l40 {@atchar{} @lbracechar{} @rbracechar{} @backslashchar{} @hashchar{}}
  |section_heading_number:{3}
@@ -811,19 +811,19 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C11
     {ignorable_leading_space: }
     *normal_command@atchar C1 at_commands_in_refs.texi:l40
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@lbracechar C1 at_commands_in_refs.texi:l40
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@rbracechar C1 at_commands_in_refs.texi:l40
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@backslashchar C1 at_commands_in_refs.texi:l40
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@hashchar C1 at_commands_in_refs.texi:l40
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l42 {@LaTeX{} @TeX{} @comma{} @dots{} @enddots{}}
@@ -833,19 +833,19 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C11
     {ignorable_leading_space: }
     *normal_command@LaTeX C1 at_commands_in_refs.texi:l42
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@TeX C1 at_commands_in_refs.texi:l42
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@comma C1 at_commands_in_refs.texi:l42
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@dots C1 at_commands_in_refs.texi:l42
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@enddots C1 at_commands_in_refs.texi:l42
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l43 {@LaTeX{} @TeX{} @comma{} @dots{} @enddots{}}
  |section_heading_number:{4}
@@ -855,19 +855,19 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C11
     {ignorable_leading_space: }
     *normal_command@LaTeX C1 at_commands_in_refs.texi:l43
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@TeX C1 at_commands_in_refs.texi:l43
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@comma C1 at_commands_in_refs.texi:l43
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@dots C1 at_commands_in_refs.texi:l43
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@enddots C1 at_commands_in_refs.texi:l43
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l45 {@error{} @euro{} @exclamdown{}}
@@ -877,13 +877,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C7
     {ignorable_leading_space: }
     *normal_command@error C1 at_commands_in_refs.texi:l45
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@euro C1 at_commands_in_refs.texi:l45
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@exclamdown C1 at_commands_in_refs.texi:l45
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l46 {@error{} @euro{} @exclamdown{}}
  |section_heading_number:{5}
@@ -893,13 +893,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C7
     {ignorable_leading_space: }
     *normal_command@error C1 at_commands_in_refs.texi:l46
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@euro C1 at_commands_in_refs.texi:l46
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@exclamdown C1 at_commands_in_refs.texi:l46
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l48 {@ordf{} @ordm{} @questiondown{}}
@@ -909,13 +909,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C7
     {ignorable_leading_space: }
     *normal_command@ordf C1 at_commands_in_refs.texi:l48
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@ordm C1 at_commands_in_refs.texi:l48
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@questiondown C1 at_commands_in_refs.texi:l48
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l49 {@ordf{} @ordm{} @questiondown{}}
  |section_heading_number:{6}
@@ -925,13 +925,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C7
     {ignorable_leading_space: }
     *normal_command@ordf C1 at_commands_in_refs.texi:l49
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@ordm C1 at_commands_in_refs.texi:l49
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@questiondown C1 at_commands_in_refs.texi:l49
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l51 {a@tie{}b @today{} @aa{}}
@@ -942,13 +942,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {ignorable_leading_space: }
     {normal_text:a}
     *normal_command@tie C1 at_commands_in_refs.texi:l51
-     *brace_container
+     *brace_arg
     {normal_text:b }
     *normal_command@today C1 at_commands_in_refs.texi:l51
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@aa C1 at_commands_in_refs.texi:l51
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l52 {a@tie{}b @today{} @aa{}}
  |section_heading_number:{7}
@@ -959,13 +959,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {ignorable_leading_space: }
     {normal_text:a}
     *normal_command@tie C1 at_commands_in_refs.texi:l52
-     *brace_container
+     *brace_arg
     {normal_text:b }
     *normal_command@today C1 at_commands_in_refs.texi:l52
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@aa C1 at_commands_in_refs.texi:l52
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l54 {@AA{} @ae{} @oe{} @AE{} @OE{} @o{} @O{} @ss{} @l{} @L{} @DH{} @dh{} @th{}}
@@ -975,43 +975,43 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C27
     {ignorable_leading_space: }
     *normal_command@AA C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@ae C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@oe C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@AE C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@OE C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@o C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@O C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@ss C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@l C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@L C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@DH C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@dh C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@th C1 at_commands_in_refs.texi:l54
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l55 {@AA{} @ae{} @oe{} @AE{} @OE{} @o{} @O{} @ss{} @l{} @L{} @DH{} @dh{} @th{}}
  |section_heading_number:{8}
@@ -1021,43 +1021,43 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C27
     {ignorable_leading_space: }
     *normal_command@AA C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@ae C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@oe C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@AE C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@OE C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@o C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@O C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@ss C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@l C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@L C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@DH C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@dh C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@th C1 at_commands_in_refs.texi:l55
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l57 {@"{a} @~{e} @^{@dotless{i}} @^{a} @`{a} @\'e @,{c} @={e} @ringaccent{e} @H{e} @ogonek{e}}
@@ -1067,25 +1067,25 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C23
     {ignorable_leading_space: }
     *normal_command@" C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       {normal_text:a}
     {normal_text: }
     *normal_command@~ C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@^ C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       *normal_command@dotless C1 at_commands_in_refs.texi:l57
-       *brace_container C1
+       *brace_arg C1
         {normal_text:i}
     {normal_text: }
     *normal_command@^ C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       {normal_text:a}
     {normal_text: }
     *normal_command@` C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       {normal_text:a}
     {normal_text: }
     *normal_command@\' C1 at_commands_in_refs.texi:l57
@@ -1093,23 +1093,23 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       {normal_text:e}
     {normal_text: }
     *normal_command@, C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       {normal_text:c}
     {normal_text: }
     *normal_command@= C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@ringaccent C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@H C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@ogonek C1 at_commands_in_refs.texi:l57
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l58 {@"{a} @~{e} @^{@dotless{i}} @^{a} @`{a} @\'e @,{c} @={e} @ringaccent{e} @H{e} @ogonek{e}}
@@ -1120,25 +1120,25 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C23
     {ignorable_leading_space:  }
     *normal_command@" C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       {normal_text:a}
     {normal_text: }
     *normal_command@~ C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@^ C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       *normal_command@dotless C1 at_commands_in_refs.texi:l58
-       *brace_container C1
+       *brace_arg C1
         {normal_text:i}
     {normal_text: }
     *normal_command@^ C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       {normal_text:a}
     {normal_text: }
     *normal_command@` C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       {normal_text:a}
     {normal_text: }
     *normal_command@\' C1 at_commands_in_refs.texi:l58
@@ -1146,23 +1146,23 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       {normal_text:e}
     {normal_text: }
     *normal_command@, C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       {normal_text:c}
     {normal_text: }
     *normal_command@= C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@ringaccent C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@H C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@ogonek C1 at_commands_in_refs.texi:l58
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1173,31 +1173,31 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C15
     {ignorable_leading_space: }
     *normal_command@dotaccent C1 at_commands_in_refs.texi:l60
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@u C1 at_commands_in_refs.texi:l60
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@ubaraccent C1 at_commands_in_refs.texi:l60
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@udotaccent C1 at_commands_in_refs.texi:l60
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@v C1 at_commands_in_refs.texi:l60
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@dotless C1 at_commands_in_refs.texi:l60
-     *brace_container C1
+     *brace_arg C1
       {normal_text:j}
     {normal_text: }
     *normal_command@tieaccent C1 at_commands_in_refs.texi:l60
-     *brace_container C1
+     *brace_arg C1
       {normal_text:ee}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l61 {@dotaccent{e} @u{e} @ubaraccent{e} @udotaccent{e} @v{e} @dotless{j} @tieaccent{ee}}
@@ -1208,31 +1208,31 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C15
     {ignorable_leading_space: }
     *normal_command@dotaccent C1 at_commands_in_refs.texi:l61
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@u C1 at_commands_in_refs.texi:l61
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@ubaraccent C1 at_commands_in_refs.texi:l61
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@udotaccent C1 at_commands_in_refs.texi:l61
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@v C1 at_commands_in_refs.texi:l61
-     *brace_container C1
+     *brace_arg C1
       {normal_text:e}
     {normal_text: }
     *normal_command@dotless C1 at_commands_in_refs.texi:l61
-     *brace_container C1
+     *brace_arg C1
       {normal_text:j}
     {normal_text: }
     *normal_command@tieaccent C1 at_commands_in_refs.texi:l61
-     *brace_container C1
+     *brace_arg C1
       {normal_text:ee}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1243,17 +1243,17 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C7
     {ignorable_leading_space: }
     *normal_command@dotless C1 at_commands_in_refs.texi:l63
-     *brace_container C1
+     *brace_arg C1
       {normal_text:i}
     {normal_text: }
     *normal_command@` C1 at_commands_in_refs.texi:l63
-     *brace_container C1
+     *brace_arg C1
       *normal_command@= C1 at_commands_in_refs.texi:l63
        *following_arg C1
         {normal_text:E}
     {normal_text: }
     *normal_command@, C1 at_commands_in_refs.texi:l63
-     *brace_container C1
+     *brace_arg C1
       *normal_command@\' C1 at_commands_in_refs.texi:l63
        *following_arg C1
         {normal_text:C}
@@ -1266,17 +1266,17 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C7
     {ignorable_leading_space: }
     *normal_command@dotless C1 at_commands_in_refs.texi:l64
-     *brace_container C1
+     *brace_arg C1
       {normal_text:i}
     {normal_text: }
     *normal_command@` C1 at_commands_in_refs.texi:l64
-     *brace_container C1
+     *brace_arg C1
       *normal_command@= C1 at_commands_in_refs.texi:l64
        *following_arg C1
         {normal_text:E}
     {normal_text: }
     *normal_command@, C1 at_commands_in_refs.texi:l64
-     *brace_container C1
+     *brace_arg C1
       *normal_command@\' C1 at_commands_in_refs.texi:l64
        *following_arg C1
         {normal_text:C}
@@ -1289,22 +1289,22 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C13
     {ignorable_leading_space: }
     *normal_command@quotedblleft C1 at_commands_in_refs.texi:l66
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quotedblright C1 at_commands_in_refs.texi:l66
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quoteleft C1 at_commands_in_refs.texi:l66
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quoteright C1 at_commands_in_refs.texi:l66
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quotedblbase C1 at_commands_in_refs.texi:l66
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quotesinglbase C1 at_commands_in_refs.texi:l66
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l67 {@quotedblleft{} @quotedblright{} @quoteleft{} @quoteright{} @quotedblbase{} @quotesinglbase{}}
  |section_heading_number:{12}
@@ -1314,22 +1314,22 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C13
     {ignorable_leading_space: }
     *normal_command@quotedblleft C1 at_commands_in_refs.texi:l67
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quotedblright C1 at_commands_in_refs.texi:l67
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quoteleft C1 at_commands_in_refs.texi:l67
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quoteright C1 at_commands_in_refs.texi:l67
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quotedblbase C1 at_commands_in_refs.texi:l67
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@quotesinglbase C1 at_commands_in_refs.texi:l67
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l69 {@guillemetleft{} @guillemetright{} @guillemotleft{} @guillemotright{} @guilsinglleft{} @guilsinglright{}}
@@ -1339,22 +1339,22 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C13
     {ignorable_leading_space: }
     *normal_command@guillemetleft C1 at_commands_in_refs.texi:l69
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guillemetright C1 at_commands_in_refs.texi:l69
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guillemotleft C1 at_commands_in_refs.texi:l69
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guillemotright C1 at_commands_in_refs.texi:l69
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guilsinglleft C1 at_commands_in_refs.texi:l69
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guilsinglright C1 at_commands_in_refs.texi:l69
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l70 {@guillemetleft{} @guillemetright{} @guillemotleft{} @guillemotright{} @guilsinglleft{} @guilsinglright{}}
  |section_heading_number:{13}
@@ -1364,22 +1364,22 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C13
     {ignorable_leading_space: }
     *normal_command@guillemetleft C1 at_commands_in_refs.texi:l70
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guillemetright C1 at_commands_in_refs.texi:l70
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guillemotleft C1 at_commands_in_refs.texi:l70
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guillemotright C1 at_commands_in_refs.texi:l70
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guilsinglleft C1 at_commands_in_refs.texi:l70
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@guilsinglright C1 at_commands_in_refs.texi:l70
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l72 {`` \'\' --- -- ` \'}
@@ -1623,7 +1623,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        >{ignorable_leading_space:\\n}
     {ignorable_leading_space: }
     *normal_command@verb C1 at_commands_in_refs.texi:l91
-     *brace_container C3
+     *brace_arg C3
       {ignorable_delimiter:.}
       {raw: @ {} . }
       {ignorable_delimiter:.}
@@ -1644,7 +1644,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       >{ignorable_space_after:\\n}
     {ignorable_leading_space: }
     *normal_command@verb C1 at_commands_in_refs.texi:l93
-     *brace_container C3
+     *brace_arg C3
       {ignorable_delimiter:.}
       {raw: @ {} . }
       {ignorable_delimiter:.}
@@ -1657,47 +1657,47 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C19
     {ignorable_leading_space: }
     *normal_command@cite C1 at_commands_in_refs.texi:l96
-     *brace_container C2
+     *brace_arg C2
       {normal_text:cite }
       *normal_command@asis C1 at_commands_in_refs.texi:l96
-       *brace_container C1
+       *brace_arg C1
         {normal_text:asis}
     {normal_text: }
     *normal_command@w C1 at_commands_in_refs.texi:l96
-     *brace_container C4
+     *brace_arg C4
       {normal_text:in }
       *normal_command@@
       {normal_text:w }
       *normal_command@b C1 at_commands_in_refs.texi:l96
-       *brace_container C1
+       *brace_arg C1
         {normal_text:b}
     {normal_text: }
     *normal_command@r C1 at_commands_in_refs.texi:l96
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in r}
     {normal_text: }
     *normal_command@sc C1 at_commands_in_refs.texi:l96
-     *brace_container C1
+     *brace_arg C1
       {normal_text:sc}
     {normal_text: }
     *normal_command@strong C1 at_commands_in_refs.texi:l96
-     *brace_container C1
+     *brace_arg C1
       {normal_text:str}
     {normal_text: }
     *normal_command@t C1 at_commands_in_refs.texi:l96
-     *brace_container C1
+     *brace_arg C1
       {normal_text:t}
     {normal_text: }
     *normal_command@var C1 at_commands_in_refs.texi:l96
-     *brace_container C1
+     *brace_arg C1
       {normal_text:var}
     {normal_text: }
     *normal_command@dfn C1 at_commands_in_refs.texi:l96
-     *brace_container C1
+     *brace_arg C1
       {normal_text:dfn}
     {normal_text: }
     *normal_command@i C1 at_commands_in_refs.texi:l96
-     *brace_container C1
+     *brace_arg C1
       {normal_text:i}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l97 {@cite{cite @asis{asis}} @w{in @@w @b{b}} @r{in r} @sc{sc} @strong{str} @t{t} @var{var} @dfn{dfn} @i{i}}
@@ -1708,47 +1708,47 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C19
     {ignorable_leading_space: }
     *normal_command@cite C1 at_commands_in_refs.texi:l97
-     *brace_container C2
+     *brace_arg C2
       {normal_text:cite }
       *normal_command@asis C1 at_commands_in_refs.texi:l97
-       *brace_container C1
+       *brace_arg C1
         {normal_text:asis}
     {normal_text: }
     *normal_command@w C1 at_commands_in_refs.texi:l97
-     *brace_container C4
+     *brace_arg C4
       {normal_text:in }
       *normal_command@@
       {normal_text:w }
       *normal_command@b C1 at_commands_in_refs.texi:l97
-       *brace_container C1
+       *brace_arg C1
         {normal_text:b}
     {normal_text: }
     *normal_command@r C1 at_commands_in_refs.texi:l97
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in r}
     {normal_text: }
     *normal_command@sc C1 at_commands_in_refs.texi:l97
-     *brace_container C1
+     *brace_arg C1
       {normal_text:sc}
     {normal_text: }
     *normal_command@strong C1 at_commands_in_refs.texi:l97
-     *brace_container C1
+     *brace_arg C1
       {normal_text:str}
     {normal_text: }
     *normal_command@t C1 at_commands_in_refs.texi:l97
-     *brace_container C1
+     *brace_arg C1
       {normal_text:t}
     {normal_text: }
     *normal_command@var C1 at_commands_in_refs.texi:l97
-     *brace_container C1
+     *brace_arg C1
       {normal_text:var}
     {normal_text: }
     *normal_command@dfn C1 at_commands_in_refs.texi:l97
-     *brace_container C1
+     *brace_arg C1
       {normal_text:dfn}
     {normal_text: }
     *normal_command@i C1 at_commands_in_refs.texi:l97
-     *brace_container C1
+     *brace_arg C1
       {normal_text:i}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1759,34 +1759,34 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C15
     {ignorable_leading_space: }
     *normal_command@env C1 at_commands_in_refs.texi:l99
-     *brace_container C1
+     *brace_arg C1
       {normal_text:env}
     {normal_text: }
     *normal_command@code C1 at_commands_in_refs.texi:l99
-     *brace_container C1
+     *brace_arg C1
       {normal_text:code}
     {normal_text: }
     *normal_command@option C1 at_commands_in_refs.texi:l99
-     *brace_container C1
+     *brace_arg C1
       {normal_text:option}
     {normal_text: }
     *normal_command@samp C1 at_commands_in_refs.texi:l99
-     *brace_container C1
+     *brace_arg C1
       {normal_text:samp}
     {normal_text: }
     *normal_command@command C1 at_commands_in_refs.texi:l99
-     *brace_container C1
+     *brace_arg C1
       {normal_text:command}
     {normal_text: }
     *normal_command@file C1 at_commands_in_refs.texi:l99
-     *brace_container C1
+     *brace_arg C1
       {normal_text:file}
     {normal_text: }
     *normal_command@kbd C1 at_commands_in_refs.texi:l99
-     *brace_container C2
+     *brace_arg C2
       {normal_text:C-x }
       *normal_command@key C1 at_commands_in_refs.texi:l99
-       *brace_container C1
+       *brace_arg C1
         {normal_text:ESC}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l100 {@env{env} @code{code} @option{option} @samp{samp} @command{command} @file{file} @kbd{C-x @key{ESC}}}
@@ -1797,34 +1797,34 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C15
     {ignorable_leading_space: }
     *normal_command@env C1 at_commands_in_refs.texi:l100
-     *brace_container C1
+     *brace_arg C1
       {normal_text:env}
     {normal_text: }
     *normal_command@code C1 at_commands_in_refs.texi:l100
-     *brace_container C1
+     *brace_arg C1
       {normal_text:code}
     {normal_text: }
     *normal_command@option C1 at_commands_in_refs.texi:l100
-     *brace_container C1
+     *brace_arg C1
       {normal_text:option}
     {normal_text: }
     *normal_command@samp C1 at_commands_in_refs.texi:l100
-     *brace_container C1
+     *brace_arg C1
       {normal_text:samp}
     {normal_text: }
     *normal_command@command C1 at_commands_in_refs.texi:l100
-     *brace_container C1
+     *brace_arg C1
       {normal_text:command}
     {normal_text: }
     *normal_command@file C1 at_commands_in_refs.texi:l100
-     *brace_container C1
+     *brace_arg C1
       {normal_text:file}
     {normal_text: }
     *normal_command@kbd C1 at_commands_in_refs.texi:l100
-     *brace_container C2
+     *brace_arg C2
       {normal_text:C-x }
       *normal_command@key C1 at_commands_in_refs.texi:l100
-       *brace_container C1
+       *brace_arg C1
         {normal_text:ESC}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1836,7 +1836,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {ignorable_leading_space: }
     {normal_text:8.27}
     *normal_command@dmn C1 at_commands_in_refs.texi:l102
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l103 {8.27@dmn{in}}
@@ -1848,7 +1848,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     {ignorable_leading_space: }
     {normal_text:8.27}
     *normal_command@dmn C1 at_commands_in_refs.texi:l103
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1859,11 +1859,11 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C5
     {ignorable_leading_space: }
     *normal_command@sansserif C1 at_commands_in_refs.texi:l105
-     *brace_container C1
+     *brace_arg C1
       {normal_text:sansserif}
     {normal_text: }
     *normal_command@slanted C1 at_commands_in_refs.texi:l105
-     *brace_container C1
+     *brace_arg C1
       {normal_text:slanted}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l106 {@sansserif{sansserif} @slanted{slanted}}
@@ -1874,11 +1874,11 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C5
     {ignorable_leading_space: }
     *normal_command@sansserif C1 at_commands_in_refs.texi:l106
-     *brace_container C1
+     *brace_arg C1
       {normal_text:sansserif}
     {normal_text: }
     *normal_command@slanted C1 at_commands_in_refs.texi:l106
-     *brace_container C1
+     *brace_arg C1
       {normal_text:slanted}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1889,7 +1889,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@indicateurl C1 at_commands_in_refs.texi:l108
-     *brace_container C1
+     *brace_arg C1
       {normal_text:indicateurl}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l109 {@indicateurl{indicateurl}}
@@ -1900,7 +1900,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@indicateurl C1 at_commands_in_refs.texi:l109
-     *brace_container C1
+     *brace_arg C1
       {normal_text:indicateurl}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -1911,11 +1911,11 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C5
     {ignorable_leading_space: }
     *normal_command@sub C1 at_commands_in_refs.texi:l111
-     *brace_container C1
+     *brace_arg C1
       {normal_text:g}
     {normal_text:H 3}
     *normal_command@sup C1 at_commands_in_refs.texi:l111
-     *brace_container C1
+     *brace_arg C1
       {normal_text:rd}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l112 {@sub{g}H 3@sup{rd}}
@@ -1926,11 +1926,11 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
    *line_arg C5
     {ignorable_leading_space: }
     *normal_command@sub C1 at_commands_in_refs.texi:l112
-     *brace_container C1
+     *brace_arg C1
       {normal_text:g}
     {normal_text:H 3}
     *normal_command@sup C1 at_commands_in_refs.texi:l112
-     *brace_container C1
+     *brace_arg C1
       {normal_text:rd}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -2026,19 +2026,19 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|8}
     |normalized_target:{_0040-_007b-_007d-_005c-_0023}
      *normal_command@atchar C1 at_commands_in_refs.texi:l121
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@lbracechar C1 at_commands_in_refs.texi:l121
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@rbracechar C1 at_commands_in_refs.texi:l121
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@backslashchar C1 at_commands_in_refs.texi:l121
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@hashchar C1 at_commands_in_refs.texi:l121
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -2047,19 +2047,19 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|8}
     |normalized_target:{LaTeX-TeX-_002c-_2026-_002e_002e_002e}
      *normal_command@LaTeX C1 at_commands_in_refs.texi:l123
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@TeX C1 at_commands_in_refs.texi:l123
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@comma C1 at_commands_in_refs.texi:l123
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@dots C1 at_commands_in_refs.texi:l123
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@enddots C1 at_commands_in_refs.texi:l123
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -2068,13 +2068,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|4}
     |normalized_target:{error_002d_002d_003e-_20ac-_00a1}
      *normal_command@error C1 at_commands_in_refs.texi:l125
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@euro C1 at_commands_in_refs.texi:l125
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@exclamdown C1 at_commands_in_refs.texi:l125
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -2083,13 +2083,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|4}
     |normalized_target:{_00aa-_00ba-_00bf}
      *normal_command@ordf C1 at_commands_in_refs.texi:l127
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@ordm C1 at_commands_in_refs.texi:l127
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@questiondown C1 at_commands_in_refs.texi:l127
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -2099,13 +2099,13 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |normalized_target:{a-b-_00e5}
      {normal_text:a}
      *normal_command@tie C1 at_commands_in_refs.texi:l129
-      *brace_container
+      *brace_arg
      {normal_text:b }
      *normal_command@today C1 at_commands_in_refs.texi:l129
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@aa C1 at_commands_in_refs.texi:l129
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -2114,43 +2114,43 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|24}
     |normalized_target:{_00c5-_00e6-_0153-_00c6-_0152-_00f8-_00d8-_00df-_0142-_0141-_00d0-_00f0-_00fe}
      *normal_command@AA C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@ae C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@oe C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@AE C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@OE C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@o C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@O C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@ss C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@l C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@L C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@DH C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@dh C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@th C1 at_commands_in_refs.texi:l131
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -2159,25 +2159,25 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|20}
     |normalized_target:{_00e4-_1ebd-_00ee-_00e2-_00e0-_00e9-_00e7-_0113-e_030a-e_030b-_0119}
      *normal_command@" C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {normal_text: }
      *normal_command@~ C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@^ C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        *normal_command@dotless C1 at_commands_in_refs.texi:l133
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {normal_text: }
      *normal_command@^ C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {normal_text: }
      *normal_command@` C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {normal_text: }
      *normal_command@\' C1 at_commands_in_refs.texi:l133
@@ -2185,23 +2185,23 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        {normal_text:e}
      {normal_text: }
      *normal_command@, C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        {normal_text:c}
      {normal_text: }
      *normal_command@= C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@ringaccent C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@H C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@ogonek C1 at_commands_in_refs.texi:l133
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -2211,31 +2211,31 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|12}
     |normalized_target:{_0117-_0115-e_0332-_1eb9-_011b-_0237-e_0361e}
      *normal_command@dotaccent C1 at_commands_in_refs.texi:l135
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@u C1 at_commands_in_refs.texi:l135
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@ubaraccent C1 at_commands_in_refs.texi:l135
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@udotaccent C1 at_commands_in_refs.texi:l135
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@v C1 at_commands_in_refs.texi:l135
-      *brace_container C1
+      *brace_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@dotless C1 at_commands_in_refs.texi:l135
-      *brace_container C1
+      *brace_arg C1
        {normal_text:j}
      {normal_text: }
      *normal_command@tieaccent C1 at_commands_in_refs.texi:l135
-      *brace_container C1
+      *brace_arg C1
        {normal_text:ee}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -2245,17 +2245,17 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|4}
     |normalized_target:{_0131-_1e14-_1e08}
      *normal_command@dotless C1 at_commands_in_refs.texi:l137
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
      {normal_text: }
      *normal_command@` C1 at_commands_in_refs.texi:l137
-      *brace_container C1
+      *brace_arg C1
        *normal_command@= C1 at_commands_in_refs.texi:l137
         *following_arg C1
          {normal_text:E}
      {normal_text: }
      *normal_command@, C1 at_commands_in_refs.texi:l137
-      *brace_container C1
+      *brace_arg C1
        *normal_command@\' C1 at_commands_in_refs.texi:l137
         *following_arg C1
          {normal_text:C}
@@ -2267,22 +2267,22 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|10}
     |normalized_target:{_201c-_201d-_2018-_2019-_201e-_201a}
      *normal_command@quotedblleft C1 at_commands_in_refs.texi:l139
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quotedblright C1 at_commands_in_refs.texi:l139
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quoteleft C1 at_commands_in_refs.texi:l139
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quoteright C1 at_commands_in_refs.texi:l139
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quotedblbase C1 at_commands_in_refs.texi:l139
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@quotesinglbase C1 at_commands_in_refs.texi:l139
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -2291,22 +2291,22 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|10}
     |normalized_target:{_00ab-_00bb-_00ab-_00bb-_2039-_203a}
      *normal_command@guillemetleft C1 at_commands_in_refs.texi:l141
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guillemetright C1 at_commands_in_refs.texi:l141
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guillemotleft C1 at_commands_in_refs.texi:l141
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guillemotright C1 at_commands_in_refs.texi:l141
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guilsinglleft C1 at_commands_in_refs.texi:l141
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@guilsinglright C1 at_commands_in_refs.texi:l141
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -2430,7 +2430,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|0}
     |normalized_target:{-_0040-_007b_007d-_002e-}
      *normal_command@verb C1 at_commands_in_refs.texi:l156
-      *brace_container C3
+      *brace_arg C3
        {ignorable_delimiter:.}
        {raw: @ {} . }
        {ignorable_delimiter:.}
@@ -2450,47 +2450,47 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|16}
     |normalized_target:{cite-asis-in-_0040w-b-in-r-sc-str-t-var-dfn-i}
      *normal_command@cite C1 at_commands_in_refs.texi:l159
-      *brace_container C2
+      *brace_arg C2
        {normal_text:cite }
        *normal_command@asis C1 at_commands_in_refs.texi:l159
-        *brace_container C1
+        *brace_arg C1
          {normal_text:asis}
      {normal_text: }
      *normal_command@w C1 at_commands_in_refs.texi:l159
-      *brace_container C4
+      *brace_arg C4
        {normal_text:in }
        *normal_command@@
        {normal_text:w }
        *normal_command@b C1 at_commands_in_refs.texi:l159
-        *brace_container C1
+        *brace_arg C1
          {normal_text:b}
      {normal_text: }
      *normal_command@r C1 at_commands_in_refs.texi:l159
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in r}
      {normal_text: }
      *normal_command@sc C1 at_commands_in_refs.texi:l159
-      *brace_container C1
+      *brace_arg C1
        {normal_text:sc}
      {normal_text: }
      *normal_command@strong C1 at_commands_in_refs.texi:l159
-      *brace_container C1
+      *brace_arg C1
        {normal_text:str}
      {normal_text: }
      *normal_command@t C1 at_commands_in_refs.texi:l159
-      *brace_container C1
+      *brace_arg C1
        {normal_text:t}
      {normal_text: }
      *normal_command@var C1 at_commands_in_refs.texi:l159
-      *brace_container C1
+      *brace_arg C1
        {normal_text:var}
      {normal_text: }
      *normal_command@dfn C1 at_commands_in_refs.texi:l159
-      *brace_container C1
+      *brace_arg C1
        {normal_text:dfn}
      {normal_text: }
      *normal_command@i C1 at_commands_in_refs.texi:l159
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -2500,34 +2500,34 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|12}
     |normalized_target:{env-code-option-samp-command-file-C_002dx-ESC}
      *normal_command@env C1 at_commands_in_refs.texi:l161
-      *brace_container C1
+      *brace_arg C1
        {normal_text:env}
      {normal_text: }
      *normal_command@code C1 at_commands_in_refs.texi:l161
-      *brace_container C1
+      *brace_arg C1
        {normal_text:code}
      {normal_text: }
      *normal_command@option C1 at_commands_in_refs.texi:l161
-      *brace_container C1
+      *brace_arg C1
        {normal_text:option}
      {normal_text: }
      *normal_command@samp C1 at_commands_in_refs.texi:l161
-      *brace_container C1
+      *brace_arg C1
        {normal_text:samp}
      {normal_text: }
      *normal_command@command C1 at_commands_in_refs.texi:l161
-      *brace_container C1
+      *brace_arg C1
        {normal_text:command}
      {normal_text: }
      *normal_command@file C1 at_commands_in_refs.texi:l161
-      *brace_container C1
+      *brace_arg C1
        {normal_text:file}
      {normal_text: }
      *normal_command@kbd C1 at_commands_in_refs.texi:l161
-      *brace_container C2
+      *brace_arg C2
        {normal_text:C-x }
        *normal_command@key C1 at_commands_in_refs.texi:l161
-        *brace_container C1
+        *brace_arg C1
          {normal_text:ESC}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -2538,7 +2538,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |normalized_target:{8_002e27in}
      {normal_text:8.27}
      *normal_command@dmn C1 at_commands_in_refs.texi:l163
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -2548,11 +2548,11 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|2}
     |normalized_target:{sansserif-slanted}
      *normal_command@sansserif C1 at_commands_in_refs.texi:l165
-      *brace_container C1
+      *brace_arg C1
        {normal_text:sansserif}
      {normal_text: }
      *normal_command@slanted C1 at_commands_in_refs.texi:l165
-      *brace_container C1
+      *brace_arg C1
        {normal_text:slanted}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -2562,7 +2562,7 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|0}
     |normalized_target:{indicateurl}
      *normal_command@indicateurl C1 at_commands_in_refs.texi:l167
-      *brace_container C1
+      *brace_arg C1
        {normal_text:indicateurl}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -2572,11 +2572,11 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
     |node_content:A{0|2}
     |normalized_target:{gH-3rd}
      *normal_command@sub C1 at_commands_in_refs.texi:l169
-      *brace_container C1
+      *brace_arg C1
        {normal_text:g}
      {normal_text:H 3}
      *normal_command@sup C1 at_commands_in_refs.texi:l169
-      *brace_container C1
+      *brace_arg C1
        {normal_text:rd}
    {normal_text:\\n}
   {empty_line:\\n}

@@ -22,13 +22,13 @@ $result_tree_text{'anchor_in_command'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C2
    *normal_command@strong C1 l3
-    *brace_container C8
+    *brace_arg C8
      {normal_text:aaa }
      *normal_command@TeX C1 l3
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@emph C1 l3
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in emph}
      {normal_text: after \\n}
      *normal_command@c C1
@@ -38,7 +38,7 @@ $result_tree_text{'anchor_in_command'} = '*document_root C2
        {ignorable_space_after:\\n}
      {normal_text:emph }
      *normal_command@emph C1 l5
-      *brace_container C2
+      *brace_arg C2
        {normal_text:emph2 }
        *normal_command@anchor C1 l5
        |target_identifier:{anchor-in-emph}

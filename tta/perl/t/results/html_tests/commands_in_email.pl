@@ -16,10 +16,10 @@ $result_tree_text{'commands_in_email'} = '*document_root C1
     *brace_arg C4
      {normal_text:endots }
      *normal_command@enddots C1 l1
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@code C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in code}
 ';
 

@@ -13,7 +13,7 @@ $result_tree_text{'accent_command_punctuation'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@dotaccent C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:e}
    {normal_text: after}
 ';

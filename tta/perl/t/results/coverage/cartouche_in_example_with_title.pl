@@ -35,7 +35,7 @@ $result_tree_text{'cartouche_in_example_with_title'} = '*document_root C1
       {ignorable_leading_space: }
       {normal_text:Tit--le }
       *normal_command@emph C1 l6
-       *brace_container C1
+       *brace_arg C1
         {normal_text:of box}
       {ignorable_space_after:\\n}
     *preformatted C1

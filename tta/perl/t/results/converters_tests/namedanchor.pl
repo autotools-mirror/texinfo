@@ -35,7 +35,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *brace_arg C2
     {ignorable_leading_space: }
     *normal_command@emph C1 l4
-     *brace_container C1
+     *brace_arg C1
       {normal_text:n in Top}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}

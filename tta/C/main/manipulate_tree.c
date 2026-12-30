@@ -1111,7 +1111,7 @@ new_asis_command_with_text (const char *text, const ELEMENT *parent,
                             enum element_type type)
 {
   ELEMENT *new_command = new_command_element (CM_asis);
-  ELEMENT *brace_container = new_element (ET_brace_container);
+  ELEMENT *brace_container = new_element (ET_brace_arg);
   ELEMENT *text_elt = new_text_element (type);
   /* cast to drop const; the parent is not actually modified */
   if (parent)
@@ -1188,7 +1188,7 @@ protect_text (ELEMENT *current, const char *to_protect)
                     {
                       ELEMENT *comma = new_command_element (CM_comma);
                       ELEMENT *brace_container
-                         = new_element (ET_brace_container);
+                         = new_element (ET_brace_arg);
                       add_to_element_contents (comma, brace_container);
                       add_to_element_list (container, comma);
                       if (u8_text)

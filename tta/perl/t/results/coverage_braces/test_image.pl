@@ -53,7 +53,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_container C3
+        *brace_arg C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
@@ -73,7 +73,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_container C3
+        *brace_arg C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
@@ -95,7 +95,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_container C3
+        *brace_arg C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
@@ -109,11 +109,11 @@ $result_tree_text{'test_image'} = '*document_root C3
        {ignorable_leading_space: }
        {normal_text:alt }
        *normal_command@b C1 l9:@files-char
-        *brace_container C5
+        *brace_arg C5
          *normal_command@^ C1 l9:@files-char
-          *brace_container C1
+          *brace_arg C1
            *normal_command@dotless C1 l9:@files-char
-            *brace_container C1
+            *brace_arg C1
              {normal_text:i}
          {normal_text:--le}
          *normal_command@/
@@ -124,7 +124,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_container C3
+        *brace_arg C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
@@ -141,7 +141,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_container C3
+        *brace_arg C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
@@ -190,7 +190,7 @@ $result_tree_text{'test_image'} = '*document_root C3
     {normal_text:<"%}
     *normal_command@@
     *normal_command@verb C1 l15:@files-char
-     *brace_container C3
+     *brace_arg C3
       {ignorable_delimiter::}
       {raw:  < & @ % " }
       {ignorable_delimiter::}
@@ -210,7 +210,7 @@ $result_tree_text{'test_image'} = '*document_root C3
     {normal_text:<"%}
     *normal_command@@
     *normal_command@verb C1 l15:@files-char
-     *brace_container C3
+     *brace_arg C3
       {ignorable_delimiter::}
       {raw:  < & @ % " }
       {ignorable_delimiter::}
@@ -232,7 +232,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l15:@files-char
-      *brace_container C3
+      *brace_arg C3
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
@@ -246,11 +246,11 @@ $result_tree_text{'test_image'} = '*document_root C3
      {ignorable_leading_space: }
      {normal_text:alt }
      *normal_command@b C1 l15:@files-char
-      *brace_container C5
+      *brace_arg C5
        *normal_command@^ C1 l15:@files-char
-        *brace_container C1
+        *brace_arg C1
          *normal_command@dotless C1 l15:@files-char
-          *brace_container C1
+          *brace_arg C1
            {normal_text:i}
        {normal_text:--le}
        *normal_command@/
@@ -261,7 +261,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l15:@files-char
-      *brace_container C3
+      *brace_arg C3
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
@@ -278,7 +278,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l15:@files-char
-      *brace_container C3
+      *brace_arg C3
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
@@ -317,7 +317,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
@@ -337,7 +337,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
@@ -358,7 +358,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
@@ -372,11 +372,11 @@ $result_tree_text{'test_image'} = '*document_root C3
       {ignorable_leading_space: }
       {normal_text:alt }
       *normal_command@b C1 l21:@files-char
-       *brace_container C5
+       *brace_arg C5
         *normal_command@^ C1 l21:@files-char
-         *brace_container C1
+         *brace_arg C1
           *normal_command@dotless C1 l21:@files-char
-           *brace_container C1
+           *brace_arg C1
             {normal_text:i}
         {normal_text:--le}
         *normal_command@/
@@ -387,7 +387,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
@@ -404,7 +404,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
@@ -449,7 +449,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l25:@files-char
-      *brace_container C3
+      *brace_arg C3
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
@@ -469,7 +469,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l25:@files-char
-      *brace_container C3
+      *brace_arg C3
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
@@ -491,7 +491,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l25:@files-char
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
@@ -505,11 +505,11 @@ $result_tree_text{'test_image'} = '*document_root C3
       {ignorable_leading_space: }
       {normal_text:alt }
       *normal_command@b C1 l25:@files-char
-       *brace_container C5
+       *brace_arg C5
         *normal_command@^ C1 l25:@files-char
-         *brace_container C1
+         *brace_arg C1
           *normal_command@dotless C1 l25:@files-char
-           *brace_container C1
+           *brace_arg C1
             {normal_text:i}
         {normal_text:--le}
         *normal_command@/
@@ -520,7 +520,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l25:@files-char
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
@@ -537,7 +537,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l25:@files-char
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
@@ -566,7 +566,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l27:@files-char
-        *brace_container C3
+        *brace_arg C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
@@ -586,7 +586,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l27:@files-char
-        *brace_container C3
+        *brace_arg C3
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
@@ -608,7 +608,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {normal_text:<"%}
         *normal_command@@
         *normal_command@verb C1 l27:@files-char
-         *brace_container C3
+         *brace_arg C3
           {ignorable_delimiter::}
           {raw:  < & @ % " }
           {ignorable_delimiter::}
@@ -622,11 +622,11 @@ $result_tree_text{'test_image'} = '*document_root C3
         {ignorable_leading_space: }
         {normal_text:alt }
         *normal_command@b C1 l27:@files-char
-         *brace_container C5
+         *brace_arg C5
           *normal_command@^ C1 l27:@files-char
-           *brace_container C1
+           *brace_arg C1
             *normal_command@dotless C1 l27:@files-char
-             *brace_container C1
+             *brace_arg C1
               {normal_text:i}
           {normal_text:--le}
           *normal_command@/
@@ -637,7 +637,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {normal_text:<"%}
         *normal_command@@
         *normal_command@verb C1 l27:@files-char
-         *brace_container C3
+         *brace_arg C3
           {ignorable_delimiter::}
           {raw:  < & @ % " }
           {ignorable_delimiter::}
@@ -654,7 +654,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {normal_text:<"%}
         *normal_command@@
         *normal_command@verb C1 l27:@files-char
-         *brace_container C3
+         *brace_arg C3
           {ignorable_delimiter::}
           {raw:  < & @ % " }
           {ignorable_delimiter::}

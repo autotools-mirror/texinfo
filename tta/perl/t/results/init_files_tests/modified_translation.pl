@@ -13,7 +13,7 @@ $result_tree_text{'modified_translation'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@error C1 l1
-    *brace_container
+    *brace_arg
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l3
@@ -27,7 +27,7 @@ $result_tree_text{'modified_translation'} = '*document_root C1
   *paragraph C3
    {normal_text:fr }
    *normal_command@error C1 l5
-    *brace_container
+    *brace_arg
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l7
@@ -41,7 +41,7 @@ $result_tree_text{'modified_translation'} = '*document_root C1
   *paragraph C3
    {normal_text:pt }
    *normal_command@error C1 l9
-    *brace_container
+    *brace_arg
    {normal_text:.\\n}
   {empty_line:\\n}
 ';

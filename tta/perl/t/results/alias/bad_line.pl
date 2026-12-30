@@ -24,7 +24,7 @@ $result_tree_text{'bad_line'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:garbage-on-line =cmd }
      *normal_command@code C1 l4
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in code}
      {ignorable_space_after:\\n}
 ';

@@ -43,7 +43,7 @@ $result_tree_text{'macro_replaced_by_definfoenclose'} = '*document_root C1
    *definfoenclose_command@phoo C1 l7
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aa}
    {normal_text:\\n}
 ';

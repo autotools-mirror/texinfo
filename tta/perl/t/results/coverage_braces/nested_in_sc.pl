@@ -13,24 +13,24 @@ $result_tree_text{'nested_in_sc'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@sc C1 l1
-    *brace_container C1
+    *brace_arg C1
      *normal_command@sc C1 l1
-      *brace_container C14
+      *brace_arg C14
        {normal_text:aaa }
        *normal_command@~ C1 l1
         *following_arg C1
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l1
-        *brace_container
+        *brace_arg
        {normal_text: }
        *normal_command@TeX C1 l1
-        *brace_container
+        *brace_arg
        {normal_text: }
        *normal_command@~ C1 l1
-        *brace_container C1
+        *brace_arg C1
          *normal_command@aa C1 l1
-          *brace_container
+          *brace_arg
        {normal_text: }
        *normal_command@footnote C1 l1
        |global_command_number:{1}
@@ -46,7 +46,7 @@ $result_tree_text{'nested_in_sc'} = '*document_root C1
          {normal_text:expl}
        {normal_text:, \\n}
        *normal_command@verb C1 l2
-        *brace_container C3
+        *brace_arg C3
          {ignorable_delimiter::}
          {raw:in verb}
          {ignorable_delimiter::}

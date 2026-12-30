@@ -13,19 +13,19 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
   *preamble
   *paragraph C30
    *normal_command@code C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text: in code }
    {normal_text: }
    *normal_command@slanted C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text: in slanted }
    {normal_text: }
    *normal_command@var C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text: var }
    {normal_text: }
    *normal_command@sub C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text: sub }
    {normal_text:\\n}
    *normal_command@hyphenation C1 l2
@@ -36,7 +36,7 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
      {ignorable_space_after: }
    {ignorable_leading_space:\\n}
    *normal_command@indicateurl C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text: http://example.com }
    {normal_text: }
    *normal_command@U C1 l3
@@ -46,37 +46,37 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
      {ignorable_space_after: }
    {normal_text: }
    *normal_command@w C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text: w }
    {normal_text: }
    *normal_command@verb C1 l3
-    *brace_container C3
+    *brace_arg C3
      {ignorable_delimiter::}
      {raw: verb }
      {ignorable_delimiter::}
    {normal_text:.\\n}
    *normal_command@^ C1 l4
-    *brace_container C1
+    *brace_arg C1
      {normal_text: e }
    {normal_text: }
    *normal_command@ringaccent C1 l4
-    *brace_container C1
+    *brace_arg C1
      {normal_text: a }
    {normal_text: }
    *normal_command@dotless C1 l4
-    *brace_container C1
+    *brace_arg C1
      {normal_text: i }
    {normal_text: }
    *normal_command@tieaccent C1 l4
-    *brace_container C1
+    *brace_arg C1
      {normal_text: bb }
    {normal_text:\\n}
    *normal_command@aa C1 l5
-    *brace_container C1
+    *brace_arg C1
      {normal_text: i }
    {normal_text: }
    *normal_command@enddots C1 l5
-    *brace_container C1
+    *brace_arg C1
      {normal_text: ei }
    {normal_text:\\n}
 ';

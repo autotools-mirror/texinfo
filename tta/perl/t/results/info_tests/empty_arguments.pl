@@ -15,7 +15,7 @@ $result_tree_text{'empty_arguments'} = '*document_root C1
   *preamble
   *paragraph C6
    *normal_command@strong C1 l2
-    *brace_container
+    *brace_arg
    {normal_text:\\n}
    *normal_command@uref C2 l3
     *brace_arg

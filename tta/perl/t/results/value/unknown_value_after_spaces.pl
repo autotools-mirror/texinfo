@@ -13,7 +13,7 @@ $result_tree_text{'unknown_value_after_spaces'} = '*document_root C1
   *preamble C1
    {spaces_before_paragraph:  }
   *normal_command@value C1
-   *brace_container C1
+   *brace_arg C1
     {normal_text:unknown}
   {normal_text:  }
 ';

@@ -12,7 +12,7 @@ $result_tree_text{'unknown_value'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@value C1
-   *brace_container C1
+   *brace_arg C1
     {normal_text:unknown}
 ';
 

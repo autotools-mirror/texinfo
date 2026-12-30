@@ -33,7 +33,7 @@ $result_tree_text{'closing_brace_in_value_in_ignored_inline'} = '*document_root 
      >SOURCEMARKS
      >value_expansion<start;1><p:5>{}}
       >*normal_command@value C1
-       >*brace_container C1
+       >*brace_arg C1
         >{normal_text:closebrace}
    {normal_text:\\n}
    {normal_text:machin\\n}

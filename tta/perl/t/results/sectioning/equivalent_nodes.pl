@@ -23,7 +23,7 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
    |normalized_target:{node}
     {ignorable_leading_space: }
     *normal_command@emph C1 l1
-     *brace_container C1
+     *brace_arg C1
       {normal_text:node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
     |node_content:A{0|0}
     |normalized_target:{node}
      *normal_command@strong C1 l4
-      *brace_container C1
+      *brace_arg C1
        {normal_text:node}
     {normal_text:::}
     *menu_entry_description C1
@@ -57,7 +57,7 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@samp C1 l7
-     *brace_container C1
+     *brace_arg C1
       {normal_text:node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

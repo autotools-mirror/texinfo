@@ -100,7 +100,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     |node_content:A{0|0}
     |normalized_target:{secret_002cnode}
      *normal_command@asis C1 nodequote.texi:l15
-      *brace_container C1
+      *brace_arg C1
        {normal_text:secret,node}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -233,7 +233,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     |normalized_target:{blah_003ablah}
      {normal_text:blah}
      *normal_command@asis C1 nodequote.texi:l34
-      *brace_container C1
+      *brace_arg C1
        {normal_text::}
      {normal_text:blah}
     {normal_text:::}
@@ -250,7 +250,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     |normalized_target:{blumpty_002efump}
      {normal_text:blumpty}
      *normal_command@asis C1 nodequote.texi:l35
-      *brace_container C1
+      *brace_arg C1
        {normal_text:.}
      {normal_text:fump}
     {normal_text:.}
@@ -272,7 +272,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     *menu_entry_name C3
      {normal_text:funny}
      *normal_command@asis C1 nodequote.texi:l37
-      *brace_container C1
+      *brace_arg C1
        {normal_text::}
      {normal_text:label}
     {normal_text::}
@@ -280,7 +280,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     |node_content:A{0|0}
     |normalized_target:{secret_002cnode}
      *normal_command@asis C1 nodequote.texi:l37
-      *brace_container C1
+      *brace_arg C1
        {normal_text:secret,node}
     {normal_text:.}
     *menu_entry_description C1
@@ -361,7 +361,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     {normal_text:(}
     {normal_text:man}
     *normal_command@comma C1 nodequote.texi:l50
-     *brace_container
+     *brace_arg
     {normal_text:u:a.l}
     {normal_text:)}
     {normal_text:direction}
@@ -375,7 +375,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
     {normal_text:)}
     {normal_text:direct}
     *normal_command@comma C1 nodequote.texi:l50
-     *brace_container
+     *brace_arg
     {normal_text:ion}
    *line_arg C6
    |manual_content:A{2|2}
@@ -404,7 +404,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 nodequote.texi:l53
-     *brace_container C1
+     *brace_arg C1
       {normal_text:secret,node}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 nodequote.texi:l54 {@asis{secret,node}}
@@ -415,7 +415,7 @@ $result_tree_text{'quote_node_names'} = '*document_root C12
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 nodequote.texi:l54
-     *brace_container C1
+     *brace_arg C1
       {normal_text:secret,node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

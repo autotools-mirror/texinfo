@@ -113,7 +113,7 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1>{#}
     >*normal_command@value C1
-     >*brace_container C1
+     >*brace_arg C1
       >{normal_text:hash}
    >value_expansion<end;1><p:1>
   {empty_line:\\n}

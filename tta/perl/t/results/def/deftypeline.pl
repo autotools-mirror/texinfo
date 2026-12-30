@@ -40,7 +40,7 @@ $result_tree_text{'deftypeline'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l2
-        *brace_container C1
+        *brace_arg C1
          {normal_text:bar}
      {delimiter:,}
      {spaces: }
@@ -51,14 +51,14 @@ $result_tree_text{'deftypeline'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l2
-        *brace_container C1
+        *brace_arg C1
          {normal_text:baz}
      {delimiter:)}
      {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C2
      *normal_command@dots C1 l3
-      *brace_container
+      *brace_arg
      {normal_text:\\n}
    *normal_command@end C1 l4
    |text_arg:{defblock}

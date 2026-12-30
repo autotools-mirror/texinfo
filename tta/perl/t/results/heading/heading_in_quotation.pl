@@ -25,7 +25,7 @@ $result_tree_text{'heading_in_quotation'} = '*document_root C1
      *normal_command@@
      {normal_text: }
      *normal_command@emph C1 l3
-      *brace_container C1
+      *brace_arg C1
        {normal_text:heading}
      {ignorable_space_after:\\n}
    {empty_line:\\n}

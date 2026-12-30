@@ -13,7 +13,7 @@ $result_tree_text{'heading_separator_in_accent_command'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@, C1 l1
-    *brace_container C1
+    *brace_arg C1
      *normal_command@|
    {normal_text:\\n}
   {empty_line:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'heading_separator_in_accent_command'} = '*document_root C1
     *normal_command@|
     {normal_text: }
     *normal_command@^ C1 l3
-     *brace_container C1
+     *brace_arg C1
       *normal_command@|
     {normal_text: }
     *normal_command@|

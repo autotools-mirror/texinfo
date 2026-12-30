@@ -47,7 +47,7 @@ $result_tree_text{'accent_argument_non_ascii'} = '*document_root C5
     {ignorable_space_after:\\n}
   *paragraph C4
    *normal_command@\' C1 l6
-    *brace_container C1
+    *brace_arg C1
      {normal_text:ê}
    {normal_text:\\n}
    *normal_command@\' C1 l7

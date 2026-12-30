@@ -27,7 +27,7 @@ $result_tree_text{'documentlanguagevariant_documentscript'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l4
-    *brace_container
+    *brace_arg
    {normal_text:.\\n}
 ';
 

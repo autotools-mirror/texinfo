@@ -22,7 +22,7 @@ $result_tree_text{'bad_beginning'} = '*document_root C1
      {normal_text:*something::\\n}
      {normal_text:*}
      *normal_command@code C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in code}
      {normal_text:::\\n}
    *normal_command@end C1 l6

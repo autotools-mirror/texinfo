@@ -77,7 +77,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
    *paragraph C3
     {normal_text:An example of float }
     *normal_command@enddots C1 l13
-     *brace_container
+     *brace_arg
     {normal_text:\\n}
    {empty_line:\\n}
    *normal_command@c C1
@@ -186,31 +186,31 @@ $result_tree_text{'complex_float'} = '*document_root C5
    {empty_line:\\n}
    *paragraph C17
     *normal_command@TeX C1 l49
-     *brace_container
+     *brace_arg
     {normal_text: and }
     *normal_command@emph C1 l49
-     *brace_container C2
+     *brace_arg C2
       *normal_command@b C1 l49
-       *brace_container C3
+       *brace_arg C3
         {normal_text:t}
         *normal_command@\' C1 l49
          *following_arg C1
           {normal_text:e}
         *normal_command@^ C1 l49
-         *brace_container C1
+         *brace_arg C1
           *normal_command@dotless C1 l49
-           *brace_container C1
+           *brace_arg C1
             {normal_text:i}
       *normal_command@url C1 l49
        *brace_arg C1
         {normal_text:an_url}
     {normal_text: }
     *normal_command@sc C1 l49
-     *brace_container C1
+     *brace_arg C1
       {normal_text:and}
     {normal_text: }
     *normal_command@verb C1 l49
-     *brace_container C3
+     *brace_arg C3
       {ignorable_delimiter:!}
       {raw:it is @verb}
       {ignorable_delimiter:!}
@@ -223,7 +223,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
     *normal_command@@
     {normal_text: }
     *normal_command@AE C1 l49
-     *brace_container
+     *brace_arg
     {normal_text:.\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l51
@@ -232,7 +232,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *paragraph C4
       {normal_text:An example of float caption}
       *normal_command@enddots C1 l51
-       *brace_container
+       *brace_arg
       {normal_text:\\n}
       {normal_text:An example.\\n}
      *normal_command@example C3 l53
@@ -374,31 +374,31 @@ $result_tree_text{'complex_float'} = '*document_root C5
      {empty_line:\\n}
      *paragraph C17
       *normal_command@TeX C1 l84
-       *brace_container
+       *brace_arg
       {normal_text: and }
       *normal_command@emph C1 l84
-       *brace_container C2
+       *brace_arg C2
         *normal_command@b C1 l84
-         *brace_container C3
+         *brace_arg C3
           {normal_text:t}
           *normal_command@\' C1 l84
            *following_arg C1
             {normal_text:e}
           *normal_command@^ C1 l84
-           *brace_container C1
+           *brace_arg C1
             *normal_command@dotless C1 l84
-             *brace_container C1
+             *brace_arg C1
               {normal_text:i}
         *normal_command@url C1 l84
          *brace_arg C1
           {normal_text:an_url}
       {normal_text: }
       *normal_command@sc C1 l84
-       *brace_container C1
+       *brace_arg C1
         {normal_text:and}
       {normal_text: }
       *normal_command@verb C1 l84
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter:!}
         {raw:it is @verb}
         {ignorable_delimiter:!}
@@ -411,7 +411,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@@
       {normal_text: }
       *normal_command@AE C1 l84
-       *brace_container
+       *brace_arg
       {normal_text:.\\n}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}
@@ -419,31 +419,31 @@ $result_tree_text{'complex_float'} = '*document_root C5
     *brace_command_context C1
      *paragraph C17
       *normal_command@TeX C1 l87
-       *brace_container
+       *brace_arg
       {normal_text: and }
       *normal_command@emph C1 l87
-       *brace_container C2
+       *brace_arg C2
         *normal_command@b C1 l87
-         *brace_container C3
+         *brace_arg C3
           {normal_text:t}
           *normal_command@\' C1 l87
            *following_arg C1
             {normal_text:e}
           *normal_command@^ C1 l87
-           *brace_container C1
+           *brace_arg C1
             *normal_command@dotless C1 l87
-             *brace_container C1
+             *brace_arg C1
               {normal_text:i}
         *normal_command@url C1 l87
          *brace_arg C1
           {normal_text:an_url}
       {normal_text: }
       *normal_command@sc C1 l87
-       *brace_container C1
+       *brace_arg C1
         {normal_text:and}
       {normal_text: }
       *normal_command@verb C1 l87
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter:!}
         {raw:it is @verb}
         {ignorable_delimiter:!}
@@ -456,7 +456,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@@
       {normal_text: }
       *normal_command@AE C1 l87
-       *brace_container
+       *brace_arg
       {normal_text:.}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}
@@ -508,7 +508,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *paragraph C4
       {normal_text:An example of float caption}
       *normal_command@enddots C1 l98
-       *brace_container
+       *brace_arg
       {normal_text: 2\\n}
       {normal_text:An example 2.\\n}
      *normal_command@example C3 l100
@@ -650,31 +650,31 @@ $result_tree_text{'complex_float'} = '*document_root C5
      {empty_line:\\n}
      *paragraph C17
       *normal_command@TeX C1 l131
-       *brace_container
+       *brace_arg
       {normal_text: and }
       *normal_command@emph C1 l131
-       *brace_container C2
+       *brace_arg C2
         *normal_command@b C1 l131
-         *brace_container C3
+         *brace_arg C3
           {normal_text:t}
           *normal_command@\' C1 l131
            *following_arg C1
             {normal_text:e}
           *normal_command@^ C1 l131
-           *brace_container C1
+           *brace_arg C1
             *normal_command@dotless C1 l131
-             *brace_container C1
+             *brace_arg C1
               {normal_text:i}
         *normal_command@url C1 l131
          *brace_arg C1
           {normal_text:an_url}
       {normal_text: }
       *normal_command@sc C1 l131
-       *brace_container C1
+       *brace_arg C1
         {normal_text:and}
       {normal_text: }
       *normal_command@verb C1 l131
-       *brace_container C3
+       *brace_arg C3
         {ignorable_delimiter:!}
         {raw:it is @verb}
         {ignorable_delimiter:!}
@@ -687,7 +687,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@@
       {normal_text: }
       *normal_command@AE C1 l131
-       *brace_container
+       *brace_arg
       {normal_text:.\\n}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}

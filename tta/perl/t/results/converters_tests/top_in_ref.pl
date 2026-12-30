@@ -31,7 +31,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C56
    *normal_command@code C1 l5
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -47,7 +47,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:cross ref name}
    {normal_text:\\n}
    *normal_command@code C1 l6
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -64,7 +64,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:title}
    {normal_text:\\n}
    *normal_command@code C1 l7
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -81,7 +81,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l8
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -99,7 +99,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l9
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -118,7 +118,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg
    {normal_text:\\n}
    *normal_command@code C1 l10
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -136,7 +136,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l11
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -155,7 +155,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l12
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -174,7 +174,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l13
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -194,7 +194,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l14
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -217,7 +217,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l15
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -235,7 +235,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l16
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -254,7 +254,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l17
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -276,7 +276,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l18
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -297,7 +297,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C56
    *normal_command@code C1 l20
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -313,7 +313,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:cross ref name}
    {normal_text:\\n}
    *normal_command@code C1 l21
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -330,7 +330,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:title}
    {normal_text:\\n}
    *normal_command@code C1 l22
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -347,7 +347,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l23
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -365,7 +365,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l24
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -384,7 +384,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg
    {normal_text:\\n}
    *normal_command@code C1 l25
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -402,7 +402,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l26
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -421,7 +421,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l27
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -440,7 +440,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l28
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -460,7 +460,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l29
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -483,7 +483,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l30
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -501,7 +501,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l31
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -520,7 +520,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l32
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -542,7 +542,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l33
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -563,7 +563,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C16
    *normal_command@code C1 l35
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -582,7 +582,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l36
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -596,7 +596,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:Top}
    {normal_text:\\n}
    *normal_command@code C1 l37
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -613,7 +613,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:cross ref name}
    {normal_text:\\n}
    *normal_command@code C1 l38
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{

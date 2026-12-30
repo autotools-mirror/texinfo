@@ -98,7 +98,7 @@ $result_tree_text{'itemize_in_example'} = '*document_root C1
      *line_arg C4
       {ignorable_leading_space: }
       *normal_command@bullet C1 l20
-       *brace_container
+       *brace_arg
       {normal_text: a--n itemize line}
       {ignorable_space_after:\\n}
     *normal_command@item C1 l21

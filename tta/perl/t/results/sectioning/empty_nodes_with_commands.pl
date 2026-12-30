@@ -40,7 +40,7 @@ $result_tree_text{'empty_nodes_with_commands'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l6
-     *brace_container C1
+     *brace_arg C1
       {normal_text: }
     {ignorable_space_after:\\n}
 ';

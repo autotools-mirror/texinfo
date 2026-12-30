@@ -18,7 +18,7 @@ $result_tree_text{'style_not_closed_in_block_command'} = '*document_root C1
    *paragraph C2
     {normal_text:cartouche }
     *normal_command@code C1 l2
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in code \\n}
    *normal_command@end C1 l3
    |text_arg:{cartouche}

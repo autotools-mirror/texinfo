@@ -1764,12 +1764,8 @@ sub table_item_content_tree($$) {
                             'contents' => [$element_tree],});
         $arg->{'contents'} = [$paragraph];
       }
-    } elsif ($Texinfo::Commands::brace_commands{$builtin_cmdname}
-                                                   eq 'arguments') {
-      $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
-                      'contents' => [$element_tree],});
     } else {
-      $arg = Texinfo::TreeElement::new({'type' => 'brace_container',
+      $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
                          'contents' => [$element_tree],});
     }
     $command->{'contents'} = [$arg];

@@ -16,7 +16,7 @@ $result_tree_text{'no_documentencoding_and_insertions'} = '*document_root C1
   *paragraph C5
    {normal_text:-- --- \'\' `` ` \' }
    *normal_command@code C1 l2
-    *brace_container C1
+    *brace_arg C1
      {normal_text:in code}
    {normal_text:. }
    *normal_command@~ C1 l2
@@ -31,7 +31,7 @@ $result_tree_text{'no_documentencoding_and_insertions'} = '*document_root C1
    *preformatted C5
     {normal_text:-- --- \'\' `` ` \' }
     *normal_command@code C1 l5
-     *brace_container C1
+     *brace_arg C1
       {normal_text:in code}
     {normal_text:. }
     *normal_command@~ C1 l5

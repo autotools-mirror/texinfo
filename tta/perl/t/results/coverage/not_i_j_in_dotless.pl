@@ -18,9 +18,9 @@ $result_tree_text{'not_i_j_in_dotless'} = '*document_root C1
      {normal_text:a}
    {normal_text: bc, }
    *normal_command@^ C1 l1
-    *brace_container C1
+    *brace_arg C1
      *normal_command@dotless C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:q}
    {normal_text:.}
 ';

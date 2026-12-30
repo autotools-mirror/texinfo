@@ -13,9 +13,9 @@ $result_tree_text{'command_in_dotless'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@dotless C1 l1
-    *brace_container C1
+    *brace_arg C1
      *normal_command@code C1 l1
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
 ';
 

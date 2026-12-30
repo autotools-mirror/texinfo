@@ -36,7 +36,7 @@ $result_tree_text{'definfoenclose_command_on_section_line'} = '*document_root C3
     *definfoenclose_command@somed C1 l4
     |infoenclose_begin:{!}
     |infoenclose_end:{:}
-     *brace_container C1
+     *brace_arg C1
       {normal_text:next}
     {ignorable_space_after:\\n}
 ';

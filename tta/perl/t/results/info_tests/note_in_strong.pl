@@ -23,14 +23,14 @@ $result_tree_text{'note_in_strong'} = '*document_root C2
   *paragraph C3
    {normal_text:3 One }
    *normal_command@strong C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text:Note}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:5 }
    *normal_command@strong C1 l5
-    *brace_container C1
+    *brace_arg C1
      {normal_text:Note a}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -39,28 +39,28 @@ $result_tree_text{'note_in_strong'} = '*document_root C2
   *paragraph C3
    {normal_text:9 }
    *normal_command@strong C1 l9
-    *brace_container C1
+    *brace_arg C1
      {normal_text:note}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:11 }
    *normal_command@strong C1 l11
-    *brace_container C1
+    *brace_arg C1
      {normal_text:note b}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:13 }
    *normal_command@strong C1 l13
-    *brace_container C1
+    *brace_arg C1
      {normal_text: note}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:15 }
    *normal_command@strong C1 l15
-    *brace_container C1
+    *brace_arg C1
      {normal_text:note-bbb}
    {normal_text:.\\n}
 ';

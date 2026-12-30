@@ -25,7 +25,7 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
       *normal_command@@
       {normal_text: }
       *normal_command@emph C1 l3
-       *brace_container C1
+       *brace_arg C1
         {normal_text:heading}
       {ignorable_space_after:\\n}
     *index_entry_command@cindex C1 l4
@@ -45,7 +45,7 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
       *normal_command@@
       {normal_text: }
       *normal_command@emph C1 l6
-       *brace_container C1
+       *brace_arg C1
         {normal_text:subheading}
       {ignorable_space_after:\\n}
     *normal_command@end C1 l7

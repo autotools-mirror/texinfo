@@ -23,7 +23,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:us-ascii}
      *normal_command@asis C1 l2
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@documentencoding C1 l4
@@ -33,7 +33,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:latin1}
      *normal_command@asis C1 l4
-      *brace_container C1
+      *brace_arg C1
        {normal_text:a}
      {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l5
@@ -81,7 +81,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:AAA}
      *normal_command@TeX C1 l10
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    *normal_command@documentencoding C1 l11
    |global_command_number:{9}

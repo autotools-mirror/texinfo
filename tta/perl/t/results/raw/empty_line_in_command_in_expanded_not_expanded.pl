@@ -46,7 +46,7 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
      {normal_text:.\\n}
      {empty_line:\\n}
      *normal_command@code C1 l17
-      *brace_container C3
+      *brace_arg C3
        {normal_text:hv\\n}
        {empty_line:\\n}
        {normal_text:hn}

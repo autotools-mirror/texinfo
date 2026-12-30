@@ -40,14 +40,14 @@ $result_tree_text{'error_in_sectioning_command'} = '*document_root C5
    *line_arg C6
     {ignorable_leading_space: }
     *normal_command@code C1 l6
-     *brace_container C4
+     *brace_arg C4
       *normal_command@@
       {normal_text:error}
       *normal_command@{
       *normal_command@}
     {normal_text: (}
     *normal_command@error C1 l6
-     *brace_container
+     *brace_arg
     {normal_text:): Indicating an Error Message}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l7 {@code{@@error@{@}} (@error{}): Indicating an Error Message}
@@ -58,21 +58,21 @@ $result_tree_text{'error_in_sectioning_command'} = '*document_root C5
    *line_arg C6
     {ignorable_leading_space: }
     *normal_command@code C1 l7
-     *brace_container C4
+     *brace_arg C4
       *normal_command@@
       {normal_text:error}
       *normal_command@{
       *normal_command@}
     {normal_text: (}
     *normal_command@error C1 l7
-     *brace_container
+     *brace_arg
     {normal_text:): Indicating an Error Message}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Describe }
    *normal_command@error C1 l9
-    *brace_container
+    *brace_arg
    {normal_text:.\\n}
 ';
 

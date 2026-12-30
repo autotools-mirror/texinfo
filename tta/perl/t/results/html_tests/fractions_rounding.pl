@@ -52,7 +52,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
       {ignorable_leading_space: }
       *paragraph C2
        *normal_command@code C1 l3
-        *brace_container C2
+        *brace_arg C2
          *normal_command@@
          {normal_text:chapter}
        {normal_text:       }
@@ -61,7 +61,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
       {ignorable_leading_space: }
       *paragraph C2
        *normal_command@code C1 l3
-        *brace_container C2
+        *brace_arg C2
          *normal_command@@
          {normal_text:unnumbered}
        {normal_text:          }
@@ -70,7 +70,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
       {ignorable_leading_space: }
       *paragraph C2
        *normal_command@code C1 l3
-        *brace_container C2
+        *brace_arg C2
          *normal_command@@
          {normal_text:appendix}
        {normal_text: }
@@ -79,7 +79,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
       {ignorable_leading_space: }
       *paragraph C2
        *normal_command@code C1 l3
-        *brace_container C2
+        *brace_arg C2
          *normal_command@@
          {normal_text:chapheading}
        {normal_text:\\n}

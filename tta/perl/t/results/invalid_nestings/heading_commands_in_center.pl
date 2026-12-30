@@ -15,7 +15,7 @@ $result_tree_text{'heading_commands_in_center'} = '*document_root C1
    *line_arg C10
     {ignorable_leading_space: }
     *normal_command@code C1 l1
-     *brace_container C2
+     *brace_arg C2
       {normal_text:aaa }
       *normal_command@thischapter
     {normal_text: }

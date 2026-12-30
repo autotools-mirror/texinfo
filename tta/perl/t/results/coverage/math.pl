@@ -30,15 +30,15 @@ $result_tree_text{'math'} = '*document_root C1
    *normal_command@math C1 l5
     *brace_arg C5
      *normal_command@code C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:math code}
      {normal_text: a < b \\sum}
      *normal_command@sub C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:i}
      {normal_text: q}
      *normal_command@sup C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:2}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'math'} = '*document_root C1
      *balanced_braces C3 l8
       {normal_text:{}
       *normal_command@code C1 l8
-       *brace_container C2
+       *brace_arg C2
         {normal_text:math \\hbox}
         *balanced_braces C1 l8
          {normal_text:{ code }}
@@ -77,11 +77,11 @@ $result_tree_text{'math'} = '*document_root C1
   *paragraph C5
    {normal_text:The 3}
    *normal_command@sup C1 l13
-    *brace_container C1
+    *brace_arg C1
      {normal_text:rd}
    {normal_text:is the I}
    *normal_command@sub C1 l13
-    *brace_container C1
+    *brace_arg C1
      {normal_text:r}
    {normal_text:.\\n}
   {empty_line:\\n}

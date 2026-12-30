@@ -17,18 +17,18 @@ $result_tree_text{'katex_with_texinfo'} = '*document_root C1
      {ignorable_leading_space:\\n}
    {normal_text:a}
    *normal_command@sup C1 l2
-    *brace_container C3
+    *brace_arg C3
      {normal_text:b - \\frac}
      *balanced_braces C1 l2
       {normal_text:{\\xi}}
      *balanced_braces C3 l2
       {normal_text:{phi }
       *normal_command@copyright C1 l2
-       *brace_container
+       *brace_arg
       {normal_text:}}
    {normal_text: }
    *normal_command@dotless C1 l2
-    *brace_container C1
+    *brace_arg C1
      {normal_text:i}
    {normal_text:\\n}
    *normal_command@end C1 l3
@@ -44,13 +44,13 @@ $result_tree_text{'katex_with_texinfo'} = '*document_root C1
     *brace_arg C8
      {normal_text:a }
      *normal_command@minus C1 l5
-      *brace_container
+      *brace_arg
      {normal_text: b }
      *normal_command@geq C1 l5
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@AA C1 l5
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@^ C1 l5
       *following_arg C1

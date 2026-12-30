@@ -13,51 +13,51 @@ $result_tree_text{'punctuation_and_code_style_commands'} = '*document_root C1
   *preamble
   *paragraph C18
    *normal_command@command C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:aaa}
    {normal_text:. }
    *normal_command@code C1 l1
-    *brace_container C1
+    *brace_arg C1
      *normal_command@~ C1 l1
       *following_arg C1
        {normal_text:e}
    {normal_text:. }
    *normal_command@samp C1 l1
-    *brace_container C1
+    *brace_arg C1
      *normal_command@aa C1 l1
-      *brace_container
+      *brace_arg
    {normal_text:.\\n}
    *normal_command@command C1 l2
-    *brace_container C1
+    *brace_arg C1
      {normal_text:AAA}
    {normal_text:. }
    *normal_command@code C1 l2
-    *brace_container C1
+    *brace_arg C1
      *normal_command@~ C1 l2
       *following_arg C1
        {normal_text:E}
    {normal_text:. }
    *normal_command@samp C1 l2
-    *brace_container C1
+    *brace_arg C1
      *normal_command@AA C1 l2
-      *brace_container
+      *brace_arg
    {normal_text:.\\n}
    *normal_command@command C1 l3
-    *brace_container C1
+    *brace_arg C1
      {normal_text:double AAA}
    {normal_text:.  }
    *normal_command@code C1 l3
-    *brace_container C2
+    *brace_arg C2
      {normal_text:double }
      *normal_command@~ C1 l3
       *following_arg C1
        {normal_text:E}
    {normal_text:. }
    *normal_command@samp C1 l3
-    *brace_container C2
+    *brace_arg C2
      {normal_text:double }
      *normal_command@AA C1 l3
-      *brace_container
+      *brace_arg
    {normal_text:.  End.\\n}
 ';
 

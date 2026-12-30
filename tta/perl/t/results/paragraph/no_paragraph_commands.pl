@@ -15,7 +15,7 @@ $result_tree_text{'no_paragraph_commands'} = '*document_root C1
    {normal_text:\\n}
   *normal_command@titlefont C1 l2
   |global_command_number:{1}
-   *brace_container C1
+   *brace_arg C1
     {normal_text:title font}
   {normal_text:\\n}
   *normal_command@image C5 l3

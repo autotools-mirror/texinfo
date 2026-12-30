@@ -41,45 +41,45 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
     |normalized_target:{A-sc-_00f1-_00e5-TeX-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
      {normal_text:A }
      *normal_command@sc C1 l6
-      *brace_container C6
+      *brace_arg C6
        {normal_text:sc }
        *normal_command@~ C1 l6
         *following_arg C1
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l6
-        *brace_container
+        *brace_arg
        {normal_text: }
        *normal_command@TeX C1 l6
-        *brace_container
+        *brace_arg
      {normal_text: node }
      *normal_command@" C1 l6
       *following_arg C1
        {normal_text:i}
      {normal_text: }
      *normal_command@" C1 l6
-      *brace_container C1
+      *brace_arg C1
        *normal_command@dotless C1 l6
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {normal_text: }
      *normal_command@` C1 l6
-      *brace_container C1
+      *brace_arg C1
        *normal_command@= C1 l6
         *following_arg C1
          {normal_text:E}
      {normal_text: }
      *normal_command@l C1 l6
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@, C1 l6
-      *brace_container C1
+      *brace_arg C1
        *normal_command@\' C1 l6
         *following_arg C1
          {normal_text:C}
      {normal_text: }
      *normal_command@exclamdown C1 l6
-      *brace_container
+      *brace_arg
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -99,45 +99,45 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:A }
     *normal_command@sc C1 l9
-     *brace_container C6
+     *brace_arg C6
       {normal_text:sc }
       *normal_command@~ C1 l9
        *following_arg C1
         {normal_text:n}
       {normal_text: }
       *normal_command@aa C1 l9
-       *brace_container
+       *brace_arg
       {normal_text: }
       *normal_command@TeX C1 l9
-       *brace_container
+       *brace_arg
     {normal_text: node }
     *normal_command@" C1 l9
      *following_arg C1
       {normal_text:i}
     {normal_text: }
     *normal_command@" C1 l9
-     *brace_container C1
+     *brace_arg C1
       *normal_command@dotless C1 l9
-       *brace_container C1
+       *brace_arg C1
         {normal_text:i}
     {normal_text: }
     *normal_command@` C1 l9
-     *brace_container C1
+     *brace_arg C1
       *normal_command@= C1 l9
        *following_arg C1
         {normal_text:E}
     {normal_text: }
     *normal_command@l C1 l9
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@, C1 l9
-     *brace_container C1
+     *brace_arg C1
       *normal_command@\' C1 l9
        *following_arg C1
         {normal_text:C}
     {normal_text: }
     *normal_command@exclamdown C1 l9
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 l10 {A @sc{sc} node @"i @"{@dotless{i}} @`{@=E} @l{} @,{@\'C} @exclamdown{}}
  |section_heading_number:{1}
@@ -148,7 +148,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
     {ignorable_leading_space:  }
     {normal_text:A }
     *normal_command@sc C1 l10
-     *brace_container C1
+     *brace_arg C1
       {normal_text:sc}
     {normal_text: node }
     *normal_command@" C1 l10
@@ -156,28 +156,28 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       {normal_text:i}
     {normal_text: }
     *normal_command@" C1 l10
-     *brace_container C1
+     *brace_arg C1
       *normal_command@dotless C1 l10
-       *brace_container C1
+       *brace_arg C1
         {normal_text:i}
     {normal_text: }
     *normal_command@` C1 l10
-     *brace_container C1
+     *brace_arg C1
       *normal_command@= C1 l10
        *following_arg C1
         {normal_text:E}
     {normal_text: }
     *normal_command@l C1 l10
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@, C1 l10
-     *brace_container C1
+     *brace_arg C1
       *normal_command@\' C1 l10
        *following_arg C1
         {normal_text:C}
     {normal_text: }
     *normal_command@exclamdown C1 l10
-     *brace_container
+     *brace_arg
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C3
@@ -187,35 +187,35 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
     |node_content:A{0|13}
      {normal_text:a }
      *normal_command@strong C1 l12
-      *brace_container C1
+      *brace_arg C1
        {normal_text:strong}
      {normal_text: ref with }
      *normal_command@sc C1 l12
-      *brace_container C1
+      *brace_arg C1
        {normal_text:sc}
      *normal_command@comma C1 l12
-      *brace_container
+      *brace_arg
      {normal_text: a i trema }
      *normal_command@" C1 l12
       *following_arg C1
        {normal_text:i}
      *normal_command@comma C1 l12
-      *brace_container
+      *brace_arg
      {normal_text: a dotless i trema }
      *normal_command@" C1 l12
-      *brace_container C1
+      *brace_arg C1
        *normal_command@dotless C1 l12
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {normal_text: }
      *normal_command@` C1 l12
-      *brace_container C1
+      *brace_arg C1
        *normal_command@= C1 l12
         *following_arg C1
          {normal_text:E}
      {normal_text: and exclamdown }
      *normal_command@exclamdown C1 l12
-      *brace_container
+      *brace_arg
     *brace_arg
     *brace_arg
     *brace_arg C1
@@ -229,45 +229,45 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
     |normalized_target:{A-sc-_00f1-_00e5-TeX-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
      {normal_text:A }
      *normal_command@sc C1 l14
-      *brace_container C6
+      *brace_arg C6
        {normal_text:sc }
        *normal_command@~ C1 l14
         *following_arg C1
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l14
-        *brace_container
+        *brace_arg
        {normal_text: }
        *normal_command@TeX C1 l14
-        *brace_container
+        *brace_arg
      {normal_text: node }
      *normal_command@" C1 l14
       *following_arg C1
        {normal_text:i}
      {normal_text: }
      *normal_command@" C1 l14
-      *brace_container C1
+      *brace_arg C1
        *normal_command@dotless C1 l14
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {normal_text: }
      *normal_command@` C1 l14
-      *brace_container C1
+      *brace_arg C1
        *normal_command@= C1 l14
         *following_arg C1
          {normal_text:E}
      {normal_text: }
      *normal_command@l C1 l14
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@, C1 l14
-      *brace_container C1
+      *brace_arg C1
        *normal_command@\' C1 l14
         *following_arg C1
          {normal_text:C}
      {normal_text: }
      *normal_command@exclamdown C1 l14
-      *brace_container
+      *brace_arg
    {normal_text:.\\n}
 ';
 

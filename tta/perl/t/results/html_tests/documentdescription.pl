@@ -18,34 +18,34 @@ $result_tree_text{'documentdescription'} = '*document_root C2
     *paragraph C15
      {normal_text:in }
      *normal_command@code C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:documentdescri---ption}
      {normal_text: --- }
      *normal_command@bullet C1 l2
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@enddots C1 l2
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@verb C1 l2
-      *brace_container C3
+      *brace_arg C3
        {ignorable_delimiter::}
        {raw:"verb}
        {ignorable_delimiter::}
      {normal_text: }
      *normal_command@aa C1 l2
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@^ C1 l2
-      *brace_container C1
+      *brace_arg C1
        *normal_command@dotless C1 l2
-        *brace_container C1
+        *brace_arg C1
          {normal_text:i}
      {normal_text: }
      *normal_command@email C1 l2
       *brace_arg C2
        *normal_command@code C1 l2
-        *brace_container C1
+        *brace_arg C1
          {normal_text:some}
        {normal_text:body}
      {normal_text:\\n}

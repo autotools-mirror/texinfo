@@ -46,19 +46,19 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l11
-    *brace_container C1
+    *brace_arg C1
      {normal_text:end in code\\f}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l13
-    *brace_container C1
+    *brace_arg C1
      {normal_text:\\fbegin in code}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l15
-    *brace_container C1
+    *brace_arg C1
      {normal_text:middle\\f in code}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -130,7 +130,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C2
    *normal_command@indicateurl C1 l29
-    *brace_container C1
+    *brace_arg C1
      {normal_text: \\f in indicateurl}
    {normal_text:\\n}
   {empty_line:\\n}

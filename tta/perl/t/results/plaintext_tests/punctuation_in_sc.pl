@@ -14,11 +14,11 @@ $result_tree_text{'punctuation_in_sc'} = '*document_root C1
   *paragraph C5
    {normal_text:one }
    *normal_command@sc C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:two.}
    {normal_text: three }
    *normal_command@sc C1 l1
-    *brace_container C1
+    *brace_arg C1
      {normal_text:FOUR.}
    {normal_text: five}
 ';

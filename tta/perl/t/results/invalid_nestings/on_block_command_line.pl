@@ -24,7 +24,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
      {normal_text: }
      *normal_command@titlefont C1 l1
      |global_command_number:{1}
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in titlefont}
      {ignorable_space_after:\\n}
    *multitable_body C1
@@ -35,7 +35,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
       {ignorable_leading_space: }
       *normal_command@titlefont C1 l2
       |global_command_number:{2}
-       *brace_container C1
+       *brace_arg C1
         {normal_text:in titlefont}
       {normal_text:\\n}
    *normal_command@end C1 l3
@@ -53,7 +53,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
      {ignorable_leading_space: }
      *normal_command@titlefont C1 l5
      |global_command_number:{3}
-      *brace_container C1
+      *brace_arg C1
        {normal_text:in titlefont}
      {normal_text: }
      *normal_command@anchor C1 l5

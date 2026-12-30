@@ -24,7 +24,7 @@ T}}
     {ignorable_leading_space: }
     {normal_text:in section }
     *normal_command@verb C1 l1
-     *brace_container C5
+     *brace_arg C5
       {ignorable_delimiter:T}
       {raw:ruc\\n}
       {raw:\\n}

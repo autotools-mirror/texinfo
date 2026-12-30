@@ -16,14 +16,14 @@ $result_tree_text{'w_argument'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@w C1 l1
-      *brace_container
+      *brace_arg
      {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
     {ignorable_leading_space: }
     *paragraph C2
      *normal_command@option C1 l2
-      *brace_container C1
+      *brace_arg C1
        {normal_text:--build=}
      {normal_text: platform on which the program is compiled,\\n}
    *normal_command@item C2 l3
@@ -31,7 +31,7 @@ $result_tree_text{'w_argument'} = '*document_root C1
     {ignorable_leading_space: }
     *paragraph C2
      *normal_command@option C1 l3
-      *brace_container C1
+      *brace_arg C1
        {normal_text:--target=}
      {normal_text: target platform on which the program is processed.\\n}
    *normal_command@end C1 l4

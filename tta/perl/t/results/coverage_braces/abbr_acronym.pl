@@ -28,10 +28,10 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
     *brace_arg C4
      {normal_text:an accronym }
      *normal_command@comma C1 l3
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@enddots C1 l3
-      *brace_container
+      *brace_arg
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C4
@@ -42,7 +42,7 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
        {normal_text:E}
      {normal_text:--a. }
      *normal_command@comma C1 l5
-      *brace_container
+      *brace_arg
      {normal_text:A.}
     *brace_arg C7
      {ignorable_leading_space: }
@@ -51,10 +51,10 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
        {normal_text:E}
      {normal_text:tude--}
      *normal_command@comma C1 l5
-      *brace_container
+      *brace_arg
      {normal_text: }
      *normal_command@b C1 l5
-      *brace_container C1
+      *brace_arg C1
        {normal_text:Autonome}
      {ignorable_space_after: }
    {normal_text:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
        {normal_text:E}
      {normal_text:--a. }
      *normal_command@comma C1 l6
-      *brace_container
+      *brace_arg
      {normal_text:A.}
    {normal_text:\\n}
 ';

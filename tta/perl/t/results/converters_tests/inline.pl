@@ -62,7 +62,7 @@ $result_tree_text{'inline'} = '*document_root C1
        *balanced_braces C3 l7
         {normal_text:{a < b }
         *normal_command@code C1 l7
-         *brace_container C2
+         *brace_arg C2
           {normal_text:tex \\hbox}
           *balanced_braces C1 l7
            {normal_text:{ code }}
@@ -120,7 +120,7 @@ $result_tree_text{'inline'} = '*document_root C1
      *balanced_braces C3 l15
       {normal_text:{a < b }
       *normal_command@code C1 l15
-       *brace_container C2
+       *brace_arg C2
         {normal_text:tex \\hbox}
         *balanced_braces C1 l15
          {normal_text:{ code }}

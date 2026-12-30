@@ -15,7 +15,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
   *preamble
   *paragraph C4
    *normal_command@code C1 l2
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -31,7 +31,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C112
    *normal_command@code C1 l4
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -44,7 +44,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:cross ref name}
    {normal_text:\\n}
    *normal_command@code C1 l5
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -58,7 +58,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:title}
    {normal_text:\\n}
    *normal_command@code C1 l6
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -73,7 +73,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l7
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -89,7 +89,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l8
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -105,7 +105,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:cross ref name}
    {normal_text:\\n}
    *normal_command@code C1 l9
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -122,7 +122,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:title}
    {normal_text:\\n}
    *normal_command@code C1 l10
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -139,7 +139,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l11
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -157,7 +157,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l12
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -176,7 +176,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *brace_arg
    {normal_text:\\n}
    *normal_command@code C1 l13
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -194,7 +194,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l14
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -213,7 +213,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l15
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -232,7 +232,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l16
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -252,7 +252,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l17
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -275,7 +275,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l18
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -293,7 +293,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l19
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -312,7 +312,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l20
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -334,7 +334,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l21
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -353,7 +353,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l22
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -369,7 +369,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *brace_arg
    {normal_text:\\n}
    *normal_command@code C1 l23
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -385,7 +385,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l24
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -402,7 +402,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l25
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -419,7 +419,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l26
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -437,7 +437,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l27
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -458,7 +458,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l28
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -474,7 +474,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l29
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -491,7 +491,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l30
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -511,7 +511,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:manual}
    {normal_text:\\n}
    *normal_command@code C1 l31
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
@@ -530,7 +530,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C16
    *normal_command@code C1 l33
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -544,7 +544,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {ignorable_space_after: }
    {normal_text:\\n}
    *normal_command@code C1 l34
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -558,7 +558,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l35
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -574,7 +574,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l36
-    *brace_container C4
+    *brace_arg C4
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -586,7 +586,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C16
    *normal_command@code C1 l38
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -605,7 +605,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:file name}
    {normal_text:\\n}
    *normal_command@code C1 l39
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -619,7 +619,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:node}
    {normal_text:\\n}
    *normal_command@code C1 l40
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
@@ -636,7 +636,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:cross ref name}
    {normal_text:\\n}
    *normal_command@code C1 l41
-    *brace_container C5
+    *brace_arg C5
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{

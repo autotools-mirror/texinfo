@@ -14,7 +14,7 @@ $result_tree_text{'after_punctuation_character_in_command'} = '*document_root C1
   *paragraph C3
    {normal_text:Text.}
    *normal_command@asis C1 l1
-    *brace_container C2
+    *brace_arg C2
      {normal_text:)\\n}
      {normal_text:follows}
    {normal_text:.\\n}

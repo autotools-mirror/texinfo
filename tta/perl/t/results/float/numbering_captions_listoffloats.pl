@@ -48,13 +48,13 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      *paragraph C2
       {normal_text:An example of float caption}
       *normal_command@enddots C1 l6
-       *brace_container
+       *brace_arg
    {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l7
     *brace_command_context C1
      *paragraph C2
       *normal_command@TeX C1 l7
-       *brace_container
+       *brace_arg
       {normal_text: and someething}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
@@ -377,7 +377,7 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      *paragraph C2
       {normal_text:An example of float caption, no shortcaption}
       *normal_command@enddots C1 l74
-       *brace_container
+       *brace_arg
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l75
    |text_arg:{float}

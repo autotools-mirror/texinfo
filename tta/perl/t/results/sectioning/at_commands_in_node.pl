@@ -19,7 +19,7 @@ $result_tree_text{'at_commands_in_node'} = '*document_root C2
     {ignorable_leading_space: }
     {normal_text:A }
     *normal_command@sc C1 l1
-     *brace_container C1
+     *brace_arg C1
       {normal_text:sc}
     {normal_text: node }
     *normal_command@" C1 l1
@@ -27,28 +27,28 @@ $result_tree_text{'at_commands_in_node'} = '*document_root C2
       {normal_text:i}
     {normal_text: }
     *normal_command@" C1 l1
-     *brace_container C1
+     *brace_arg C1
       *normal_command@dotless C1 l1
-       *brace_container C1
+       *brace_arg C1
         {normal_text:i}
     {normal_text: }
     *normal_command@` C1 l1
-     *brace_container C1
+     *brace_arg C1
       *normal_command@= C1 l1
        *following_arg C1
         {normal_text:E}
     {normal_text: }
     *normal_command@l C1 l1
-     *brace_container
+     *brace_arg
     {normal_text: }
     *normal_command@, C1 l1
-     *brace_container C1
+     *brace_arg C1
       *normal_command@\' C1 l1
        *following_arg C1
         {normal_text:C}
     {normal_text: }
     *normal_command@exclamdown C1 l1
-     *brace_container
+     *brace_arg
 ';
 
 

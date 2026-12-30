@@ -22,14 +22,14 @@ $result_tree_text{'accents_in_var_enable_encoding'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@var C1 l3
-    *brace_container C6
+    *brace_arg C6
      {normal_text:AA}
      *normal_command@, C1 l3
       *following_arg C1
        {normal_text:c}
      {normal_text: }
      *normal_command@u C1 l3
-      *brace_container C1
+      *brace_arg C1
        {normal_text:r}
      {normal_text: }
      *normal_command@` C1 l3

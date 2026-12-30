@@ -59,7 +59,7 @@ $result_tree_text{'in_table'} = '*document_root C3
        {ignorable_leading_space: }
        *normal_command@titlefont C1 l9
        |global_command_number:{1}
-        *brace_container C1
+        *brace_arg C1
          {normal_text:in titlefont}
        {normal_text: }
        *normal_command@anchor C1 l9
@@ -152,7 +152,7 @@ $result_tree_text{'in_table'} = '*document_root C3
     *table_definition C1
      *paragraph C3
       *normal_command@option C1 l19
-       *brace_container C1
+       *brace_arg C1
         {normal_text:opt}
       {normal_text:\\n}
       {normal_text:More text\\n}
@@ -173,7 +173,7 @@ $result_tree_text{'in_table'} = '*document_root C3
     *table_definition C1
      *paragraph C3
       *normal_command@option C1 l22
-       *brace_container C1
+       *brace_arg C1
         {normal_text:nopt}
       {normal_text:\\n}
       {normal_text:Even more\\n}
