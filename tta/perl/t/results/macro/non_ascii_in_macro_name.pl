@@ -14,7 +14,7 @@ $result_tree_text{'non_ascii_in_macro_name'} = '*document_root C1
    *normal_command@macro C3 l1
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:parenbr}
      *argument C1
       {raw:ève {a}\\n}
@@ -22,9 +22,9 @@ $result_tree_text{'non_ascii_in_macro_name'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:èvee\\n}

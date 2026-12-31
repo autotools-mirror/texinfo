@@ -14,39 +14,39 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    {raw:\\input texinfo   @c -*-texinfo-*-\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%**start of header}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *preamble C12
    *normal_command@setfilename C1 sample_utf8.texi:l3
    |text_arg:{sample_utf8.info}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:sample_utf8.info}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@settitle C1 sample_utf8.texi:l4
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Sample 示例 ĄĘ ù}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentencoding C1 sample_utf8.texi:l5
    |global_command_number:{1}
    |input_encoding_name:{utf-8}
    |text_arg:{UTF-8}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:UTF-8}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%**end of header}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@copying C5 sample_utf8.texi:l8
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:This is a short example of a complete Texinfo file.\\n}
     {empty_line:\\n}
@@ -56,72 +56,72 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
     *normal_command@end C1 sample_utf8.texi:l13
     |text_arg:{copying}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:copying}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@titlepage C6 sample_utf8.texi:l15
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@title C1 sample_utf8.texi:l16
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:标题示例 ĄĘ ae ąę Â ù}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@page C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C2
      {normal_text:Texinfo中文示例\\n}
      *normal_command@vskip C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:0pt plus 1filll}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *normal_command@insertcopying C1 sample_utf8.texi:l20
     |global_command_number:{1}
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 sample_utf8.texi:l21
     |text_arg:{titlepage}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:titlepage}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:Output the table of the contents at the beginning.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@contents C1 sample_utf8.texi:l24
    |global_command_number:{1}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifnottex C1 sample_utf8.texi:l26
      >*arguments_line C1
       >*argument C1
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
  *normal_command@node C1 sample_utf8.texi:l27 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C7 sample_utf8.texi:l28 {Texinfo中文示例}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Texinfo中文示例}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 sample_utf8.texi:l30
   |global_command_number:{2}
@@ -130,16 +130,16 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    >*normal_command@end C1 sample_utf8.texi:l31
    >|text_arg:{ifnottex}
     >*argument C3
-     >{ignorable_leading_space: }
+     >{ignorable_space: }
      >{normal_text:ifnottex}
-     >{ignorable_leading_space:\\n}
+     >{ignorable_space:\\n}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 sample_utf8.texi:l33
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 sample_utf8.texi:l34
     {normal_text:* }
     *menu_entry_node C1
@@ -174,9 +174,9 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    *normal_command@end C1 sample_utf8.texi:l38
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sample_utf8.texi:l41 {第一章（First Chapter）}
@@ -184,26 +184,26 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
  |target_identifier:{_7b2c_4e00_7ae0_ff08First-Chapter_ff09}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:第一章（First Chapter）}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C10 sample_utf8.texi:l42 {第一章（First Chapter）}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:第一章（First Chapter）}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 sample_utf8.texi:l44
   |element_node:{_7b2c_4e00_7ae0_ff08First-Chapter_ff09}
   |index_entry:I{cp,1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter, first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    {normal_text:This is the first chapter. 这是第一章。\\n}
@@ -211,23 +211,23 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
    |element_node:{_7b2c_4e00_7ae0_ff08First-Chapter_ff09}
    |index_entry:I{cp,2}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:另一个，index entry}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *index_entry_command@cindex C1 sample_utf8.texi:l48
    |element_node:{_7b2c_4e00_7ae0_ff08First-Chapter_ff09}
    |index_entry:I{cp,3}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ĄĘ ae ąę}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *index_entry_command@cindex C1 sample_utf8.texi:l49
    |element_node:{_7b2c_4e00_7ae0_ff08First-Chapter_ff09}
    |index_entry:I{cp,4}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:é Â}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Here is a numbered list.\\n}
@@ -235,44 +235,44 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
   *normal_command@enumerate C4 sample_utf8.texi:l53
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C3 sample_utf8.texi:l54
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C2
      {normal_text:第\\n}
      {normal_text:This is the first item.\\n}
     {empty_line:\\n}
    *normal_command@item C2 sample_utf8.texi:l57
    |item_number:{2}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C2
      {normal_text:ĄĘ\\n}
      {normal_text:This is the second item.\\n}
    *normal_command@end C1 sample_utf8.texi:l59
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 sample_utf8.texi:l61 {Second Chapter AE ĄĘ ae ąę}
  |node_number:{3}
  |target_identifier:{Second-Chapter-AE-_0104_0118-ae-_0105_0119}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Second Chapter AE ĄĘ ae ąę}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 sample_utf8.texi:l62 {Chapter 2 AE ĄĘ ae ąę}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter 2 AE ĄĘ ae ąę}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Zażółć gęślą jaźń!\\n}
@@ -283,29 +283,29 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
  |target_identifier:{Index-node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Index node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumbered C4 sample_utf8.texi:l67 {Index}
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Index}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 sample_utf8.texi:l69
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

@@ -16,55 +16,55 @@ $result_tree_text{'item_container'} = '*document_root C1
   *normal_command@itemize C3 l2
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:+}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l3
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:i--tem +\\n}
    *normal_command@end C1 l4
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l6
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@bullet l6
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C3 l7
    |item_number:{1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
     {spaces_before_paragraph: }
     *paragraph C1
      {normal_text:b--ullet\\n}
    *normal_command@end C1 l9
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l11
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l12
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:no itemize argument\\n}
    *normal_command@end C1 l13
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

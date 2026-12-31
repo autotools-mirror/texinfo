@@ -15,18 +15,18 @@ $result_tree_text{'something_before_columnfractions'} = '*document_root C1
   |max_columns:{0}
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:aaa }
      *normal_command@columnfractions C1 l1
      |misc_args:A{0.3|0.7}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:0.3 0.7}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
 ';
 

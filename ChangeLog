@@ -1,5 +1,12 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	rename ignorable_leading_space as ignorable_space
+
+	* tta/swig/perl/parse_refold.pl (_convert): check
+	'added_for_definition' for all the text elements.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	use only one ignorable space element for leading and trailing spaces
 
 	* tta/C/main/element_types.txt, tta/C/parsetexi/indices.c

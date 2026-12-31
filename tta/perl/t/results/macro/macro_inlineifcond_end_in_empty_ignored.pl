@@ -16,16 +16,16 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_ignored'} = '*document_root C
    |macro_name:{setargendignored}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:setargendignored}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:ag,\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *paragraph C3
    {normal_text:Toto }
    *normal_command@inlineifset C2 l4

@@ -14,18 +14,18 @@ $result_tree_text{'command_in_end_expanded_raw_in_command'} = '*document_root C1
    *normal_command@tex C2 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C2
      {normal_text:In TeX\\n}
      *normal_command@end C1 l3
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *normal_command@code C1 l3
         *argument C3
          {ignorable_delimiter:{}
          {normal_text:tex}
          {ignorable_delimiter:}}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
 ';
 
 

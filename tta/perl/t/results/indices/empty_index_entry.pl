@@ -16,9 +16,9 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l3 {chap}
  |node_isindex:{1}
@@ -26,37 +26,37 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C2 l5
    *arguments_line C1 l5
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *bracketed_arg l5
      {spaces: }
      *def_name C1
       *bracketed_arg C1 l5
-       {ignorable_leading_space: }
-     {ignorable_leading_space:\\n}
+       {ignorable_space: }
+     {ignorable_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l8
   |global_command_number:{1}
   |misc_args:A{fn}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fn}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

@@ -14,20 +14,20 @@ $result_tree_text{'comment_on_group_line'} = '*document_root C1
   *normal_command@group C3 l1
    *arguments_line C1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *paragraph C1
     {normal_text:in group.\\n}
    *normal_command@end C1 l3
    |text_arg:{group}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:group}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

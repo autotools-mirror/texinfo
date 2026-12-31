@@ -16,9 +16,9 @@ $result_tree_text{'ref_in_ref'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    *normal_command@ref C1 l2
     *argument C3

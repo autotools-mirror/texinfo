@@ -16,16 +16,16 @@ $result_tree_text{'macro_zero'} = '*document_root C1
    |macro_name:{zero}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:zero}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:0\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:Macro\\n}

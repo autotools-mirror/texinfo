@@ -14,14 +14,14 @@ $result_tree_text{'defx_after_preformatted_with_text'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@deffn C4 l2
     *arguments_line C1 l2
     |def_command:{deffn}
     |index_entry:I{fn,1}
     |original_def_cmdname:{deffn}
      *argument C9
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *def_category C1
        *def_line_arg C1
         {normal_text:fset}
@@ -41,7 +41,7 @@ $result_tree_text{'defx_after_preformatted_with_text'} = '*document_root C1
       *def_arg C1
        *def_line_arg C1
         {normal_text:g}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *inter_def_item C1
      *preformatted C2
       {normal_text:Text in preformatted.\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'defx_after_preformatted_with_text'} = '*document_root C1
     |not_after_command:{1}
     |original_def_cmdname:{deffnx}
      *argument C7
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *def_category C1
        *bracketed_arg C1 l5
         {normal_text:truc}
@@ -64,19 +64,19 @@ $result_tree_text{'defx_after_preformatted_with_text'} = '*document_root C1
       *def_arg C1
        *def_line_arg C1
         {normal_text:machin...}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l6
     |text_arg:{deffn}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:deffn}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

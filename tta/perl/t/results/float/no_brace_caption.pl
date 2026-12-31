@@ -16,35 +16,35 @@ $result_tree_text{'no_brace_caption'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C5 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C4 l7
   |float_number:{1.1}
@@ -53,13 +53,13 @@ $result_tree_text{'no_brace_caption'} = '*document_root C5
   |target_identifier:{b}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:a}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:b}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:HH\\n}
    *normal_command@caption C1 l9
@@ -67,17 +67,17 @@ $result_tree_text{'no_brace_caption'} = '*document_root C5
    *normal_command@end C1 l10
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l12
   |float_type:{a}
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

@@ -17,7 +17,7 @@ $result_tree_text{'section_on_defx_line'} = '*document_root C2
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:h}
@@ -33,13 +33,13 @@ $result_tree_text{'section_on_defx_line'} = '*document_root C2
      *def_arg C1
       *def_line_arg C1
        {normal_text:l}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
    *normal_command@deffnx C1 l2
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:a}
@@ -47,7 +47,7 @@ $result_tree_text{'section_on_defx_line'} = '*document_root C2
      *def_name C1
       *def_line_arg C1
        {normal_text:b}
-     {ignorable_leading_space: }
+     {ignorable_space: }
  *normal_command@section C4 l2 {s}
  |section_heading_number:{1}
  |section_level:{2}
@@ -55,9 +55,9 @@ $result_tree_text{'section_on_defx_line'} = '*document_root C2
  |target_identifier:{s}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:s}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Something\\n}

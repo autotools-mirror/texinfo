@@ -17,31 +17,31 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
    |global_command_number:{1}
    |misc_args:A{off}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:off}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l5 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l8
     {normal_text:* }
     *menu_entry_node C1
@@ -55,27 +55,27 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
    *normal_command@end C1 l9
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C7 l12 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l14
@@ -91,9 +91,9 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
   |global_command_number:{2}
   |misc_args:A{on}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:on}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l18

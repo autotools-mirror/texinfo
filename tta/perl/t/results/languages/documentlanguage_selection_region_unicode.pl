@@ -17,26 +17,26 @@ $result_tree_text{'documentlanguage_selection_region_unicode'} = '*document_root
    |global_command_number:{1}
    |text_arg:{fr_M让}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:fr_M让}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l5 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l7
    *arguments_line C1 l7
@@ -45,7 +45,7 @@ $result_tree_text{'documentlanguage_selection_region_unicode'} = '*document_root
    |index_entry:I{vr,1}
    |original_def_cmdname:{defivar}
     *argument C9
-     (a){ignorable_leading_space: }
+     (a){ignorable_space: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -62,13 +62,13 @@ $result_tree_text{'documentlanguage_selection_region_unicode'} = '*document_root
      *def_arg C1
       *def_line_arg C1
        {normal_text:Selected?}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{defivar}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defivar}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

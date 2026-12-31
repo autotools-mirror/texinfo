@@ -16,9 +16,9 @@ $result_tree_text{'bye_in_macro'} = '*document_root C3
    |macro_name:{byeinmacro}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:byeinmacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:Text\\n}
     {raw:@bye\\n}
     {raw:\\n}
@@ -26,9 +26,9 @@ $result_tree_text{'bye_in_macro'} = '*document_root C3
     *normal_command@end C1 l6
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:Text\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'bye_in_macro'} = '*document_root C3
     >*macro_call@byeinmacro
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
  *after_end C5
   {raw:\\n}
   {raw:after bye}

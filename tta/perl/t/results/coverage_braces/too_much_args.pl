@@ -18,7 +18,7 @@ $result_tree_text{'too_much_args'} = '*document_root C1
      {normal_text:AZE}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:A truc Z b, E eep}
      {ignorable_delimiter:}}
 ';

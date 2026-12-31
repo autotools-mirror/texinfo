@@ -13,25 +13,25 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
   *preamble C2
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:a--foo}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:bar}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{bar}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     >SOURCEMARKS
     >value_expansion<start;1><p:1>{bar}
      >*normal_command@value C1
@@ -45,24 +45,24 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
    *argument C5
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
    *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C3 l4 {Var bar}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Var bar}
     >SOURCEMARKS
     >value_expansion<start;2><p:4>{bar}
@@ -72,7 +72,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
        >{normal_text:a--foo}
        >{ignorable_delimiter:}}
     >value_expansion<end;2><p:7>
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:bar\\n}
    >SOURCEMARKS
@@ -89,7 +89,7 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
  |target_identifier:{bar}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{bar}
      >*normal_command@value C1
@@ -104,47 +104,47 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
    |node_content:A{2|2}
    |normalized_target:{BarFoo}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:BarFoo}
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
    *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 l8 {BarFoo}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:BarFoo}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {BarFoo}
  |node_number:{3}
  |target_identifier:{BarFoo}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:BarFoo}
    *argument C2
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{bar}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     >SOURCEMARKS
     >value_expansion<start;5><p:1>{bar}
      >*normal_command@value C1
@@ -158,20 +158,20 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
    *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C1 l11 {bar}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:bar}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

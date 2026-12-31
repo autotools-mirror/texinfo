@@ -18,20 +18,20 @@ $result_tree_text{'menu'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C3 l3
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C10 l5
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l6
     {normal_text:* }
     *menu_entry_node C3
@@ -46,31 +46,31 @@ $result_tree_text{'menu'} = '*document_root C3
      *normal_command@itemize C3 l7
       *arguments_line C1
        *argument C1
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@item C1 l8
       |item_number:{1}
        *preformatted C2
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:idescr\\n}
       *normal_command@end C1 l9
       |text_arg:{itemize}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:itemize}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      *preformatted C2
       *normal_command@html C3 l10
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *rawpreformatted C1
         {normal_text:in html\\n}
        *normal_command@end C1 l12
        |text_arg:{html}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:html}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       {normal_text:AAA\\n}
    *menu_comment C4
     *preformatted C3
@@ -80,50 +80,50 @@ $result_tree_text{'menu'} = '*document_root C3
     *normal_command@itemize C3 l17
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@item C1 l18
      |item_number:{1}
       *preformatted C2
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:iaa\\n}
      *normal_command@end C1 l19
      |text_arg:{itemize}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:itemize}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *preformatted C5
      {empty_line:\\n}
      *normal_command@html C3 l21
       *arguments_line C1
        *argument C1
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *rawpreformatted C1
        {normal_text:in html title\\n}
       *normal_command@end C1 l23
       |text_arg:{html}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:html}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      {empty_line:\\n}
      {normal_text:BBB\\n}
      {empty_line:\\n}
     *normal_command@itemize C3 l27
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@item C1 l28
      |item_number:{1}
       *preformatted C2
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:ibb\\n}
      *normal_command@end C1 l29
      |text_arg:{itemize}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:itemize}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *menu_entry C4 l30
     {normal_text:* }
     *menu_entry_node C3
@@ -170,7 +170,7 @@ $result_tree_text{'menu'} = '*document_root C3
    |global_command_number:{1}
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *menu_entry C4 l39
      {normal_text:* }
      *menu_entry_node C3
@@ -185,31 +185,31 @@ $result_tree_text{'menu'} = '*document_root C3
       *normal_command@itemize C3 l40
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *normal_command@item C1 l41
        |item_number:{1}
         *preformatted C2
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:idetaildescr\\n}
        *normal_command@end C1 l42
        |text_arg:{itemize}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:itemize}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       *preformatted C2
        *normal_command@html C3 l43
         *arguments_line C1
          *argument C1
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
         *rawpreformatted C1
          {normal_text:detailin detailhtml\\n}
         *normal_command@end C1 l45
         |text_arg:{html}
          *argument C3
-          {ignorable_leading_space: }
+          {ignorable_space: }
           {normal_text:html}
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
        {normal_text:detailAAA\\n}
     *menu_comment C4
      *preformatted C3
@@ -219,50 +219,50 @@ $result_tree_text{'menu'} = '*document_root C3
      *normal_command@itemize C3 l50
       *arguments_line C1
        *argument C1
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@item C1 l51
       |item_number:{1}
        *preformatted C2
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:detailiaa\\n}
       *normal_command@end C1 l52
       |text_arg:{itemize}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:itemize}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      *preformatted C5
       {empty_line:\\n}
       *normal_command@html C3 l54
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *rawpreformatted C1
         {normal_text:detailin html detailtitle\\n}
        *normal_command@end C1 l56
        |text_arg:{html}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:html}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       {empty_line:\\n}
       {normal_text:detailBBB\\n}
       {empty_line:\\n}
      *normal_command@itemize C3 l60
       *arguments_line C1
        *argument C1
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@item C1 l61
       |item_number:{1}
        *preformatted C2
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:detailibb\\n}
       *normal_command@end C1 l62
       |text_arg:{itemize}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:itemize}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
     *menu_entry C4 l63
      {normal_text:* }
      *menu_entry_node C3
@@ -308,15 +308,15 @@ $result_tree_text{'menu'} = '*document_root C3
     *normal_command@end C1 l71
     |text_arg:{detailmenu}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:detailmenu}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l72
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -15,861 +15,861 @@ $result_tree_text{'bib_example'} = '*document_root C9
   *preamble C218
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% Copyright (C) 2004  Aaron S. Hawley}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% Author: Aaron S. Hawley <ashawley@gnu.uvm.edu>}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% Keywords: docs, texinfo, extensions, bib}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% This file is free software; you can redistribute it and/or modify}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% it under the terms of the GNU General Public License as published by}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% the Free Software Foundation; either version 2, or (at your option)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% any later version.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% This file is distributed in the hope that it will be useful,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% but WITHOUT ANY WARRANTY; without even the implied warranty of}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% GNU General Public License for more details.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% You should have received a copy of the GNU General Public License}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% along with texi2html; see the file COPYING.  If not, write to}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% the Free Software Foundation, Inc., 59 Temple Place - Suite 330,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% Boston, MA 02111-1307, USA.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@comment C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%**start of header}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@settitle C1 bib-example.texi:l23
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Texinfo with a Bibliography and References}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >include<start;1><p:1>
     >*normal_command@include C1 bib-example.texi:l25
     >|text_arg:{my-bib-macros.texi}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:my-bib-macros.texi}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:\\input texinfo   @c -*-texinfo-*-}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% my-bib-macros.texi --- Texinfo macros providing a crude}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% bibliography and citation capability.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% Copyright (C) 2004  Aaron S. Hawley}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% Author: Aaron S. Hawley <ashawley@gnu.uvm.edu>}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% Keywords: docs, texinfo, extensions, bib}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% This file is free software; you can redistribute it and/or modify}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% it under the terms of the GNU General Public License as published by}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% the Free Software Foundation; either version 2, or (at your option)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% any later version.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% This file is distributed in the hope that it will be useful,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% but WITHOUT ANY WARRANTY; without even the implied warranty of}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% GNU General Public License for more details.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% You should have received a copy of the GNU General Public License}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% along with texi2html; see the file COPYING.  If not, write to}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% the Free Software Foundation, Inc., 59 Temple Place - Suite 330,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% Boston, MA 02111-1307, USA.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% Commentary:}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%% Introduction}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% Creates references to a ``Bibliography\'\' or ``References\'\'}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% section of a Texinfo document, using Texinfo\'s}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% macro system.  Although not as terse a way to cite systems as is}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% found in document systems like TeX, the format is simpler and}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% the rendering  is easier for non-academic readers.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%% Usage}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% References to cited works can be put in any section of a document.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% The cited works must be put in either a Texinfo table (for}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% instance with ``@table @asis ... @end table\'\') or within a}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% Texinfo list (something like ``@enumerate ... @end enumerate\'\'}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% or ``@itemize @bullet ... @end itemize\'\').  They are created}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% with the command ``@mybibitem{REF-NAME}\'\'.  To cite a reference}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% with a @mybibitem use ``@mybibcite{REF-NAME}\'\'.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% The beginning of a document must include (using the @include}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% command) the file my-bib-macros.texi, which should be made}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% available in the current directory of the parent file.  A single}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% call should be made to choose to use a list or a table.  The}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% command to chose is called @mybibuselist{NODE}, where NODE is}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% the node containing the location where the references are listed.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%% Example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% \\input texinfo   @c -*-texinfo-*-}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @comment %**start of header}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @setfilename my-file-with-bib.info}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @settitle Texinfo with a Bibliography and References}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @include my-bib-macros.texi}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @mybibuselist{References}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @comment %**end of header}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @node Top}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @top Top}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% * Introduction::}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% * @mybibnode{}::}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @end menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @node Introduction}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @chapter Introduction}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% The ability of a documentation format to make cross references to a}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% bibliography, a feature of LaTeX @mybibcite{LaTeX2e}, isn\'t}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% currently supported in Texinfo.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @node @mybibnode{}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @chapter References}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @itemize @asis}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @mybibitem{LaTeX2e} Leslie Lamport, LaTeX User\'s Guide and}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% Reference Manual, 2nd edition, Addison-Wesley, Reading,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% Massachusetts, 1994.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @end itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @bye}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% This example produces (in Info):}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       1 Introduction}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       **************}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       The ability of a documentation format to make cross}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       references to a bibliography, a feature of LaTeX (See item}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       [LaTeX2e] in *Note LaTeX2e: References.), is not currently}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       supported in Texinfo.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       2 References}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       ************}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       [LaTeX2e] Leslie Lamport, LaTeX User\'s Guide and Reference}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       Manual, 2nd edition, Addison-Wesley, Reading,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       Massachusetts, 1994.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% and (in printed output):}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       1 Introduction}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       **************}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       The ability of a documentation format to make cross}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       references to a bibliography, a feature of LaTeX (See item}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       [LaTeX2e] in Chapter 2 [References], page 3.), is not}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       currently supported in Texinfo.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       2 References}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       ************}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       [LaTeX2e] Leslie Lamport, LaTeX User\'s Guide and Reference}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       Manual, 2nd edition, Addison-Wesley, Reading,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%       Massachusetts, 1994.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%%% Notes}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% The pointers to references will be functional in hypertext}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% documentation (info, HTML, XML and others) and properly rendered}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% in print documents, because they are implemented with Texinfo\'s}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% cross referencing capabilities (using @anchor and @ref).  Failures}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% by an author to make proper references with ``my-bib-macros\'\' in}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% their document will give cross referencing errors by Texinfo}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% conversion tools.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% Only one ``Reference\'\' section is allowed per document.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% An improvement of this system would create cross references}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% (with @xref) at each cited work to all the originating cross}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% refererences.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% Code:}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:% Configuration Options}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @mybibsetrefnode : Defines the name of the node to contain}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% references.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 my-bib-macros.texi:l162
    |formal_args:A{node}
    |macro_name:{mybibsetrefnode}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mybibsetrefnode}
      *argument C4
       {ignorable_delimiter:{}
       {raw:node}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@set mybibrefnode \\node\\\\n}
     *normal_command@end C1 my-bib-macros.texi:l164
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @mybibnode{} : Macro to be placed at node containing references}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% and calls to @mybibcite{}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 my-bib-macros.texi:l169
    |formal_args:A{}
    |macro_name:{mybibnode}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mybibnode}
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@value{mybibrefnode}\\n}
     *normal_command@end C1 my-bib-macros.texi:l171
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @mybibusetable : Whether each @mybibitem will be put in a}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% table.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C7 my-bib-macros.texi:l176
    |formal_args:A{node}
    |macro_name:{mybibusetable}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mybibusetable}
      *argument C4
       {ignorable_delimiter:{}
       {raw:node}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@set mybibtable true\\n}
     {raw:@ifset mybiblist\\n}
     {raw:@clear mybiblist\\n}
@@ -878,33 +878,33 @@ $result_tree_text{'bib_example'} = '*document_root C9
     *normal_command@end C1 my-bib-macros.texi:l182
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @mybibuselist : Whether each @mybibitem will be put in a}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% list.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C7 my-bib-macros.texi:l187
    |formal_args:A{node}
    |macro_name:{mybibuselist}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mybibuselist}
      *argument C4
       {ignorable_delimiter:{}
       {raw:node}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@set mybiblist true\\n}
     {raw:@ifset mybibtable\\n}
     {raw:@clear mybibtable\\n}
@@ -913,29 +913,29 @@ $result_tree_text{'bib_example'} = '*document_root C9
     *normal_command@end C1 my-bib-macros.texi:l193
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @mybibcite{REF} : Cites the cross reference REF.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C10 my-bib-macros.texi:l198
    |formal_args:A{ref}
    |macro_name:{mybibcite}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mybibcite}
      *argument C4
       {ignorable_delimiter:{}
       {raw:ref}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@ifclear mybibrefnode\\n}
     {raw:@mybibmakeref{mybibsetrefnode was not used, \\ref\\}\\n}
     {raw:@end ifclear\\n}
@@ -947,52 +947,52 @@ $result_tree_text{'bib_example'} = '*document_root C9
     *normal_command@end C1 my-bib-macros.texi:l207
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 my-bib-macros.texi:l209
    |formal_args:A{node|ref}
    |macro_name:{mybibmakeref}
     *arguments_line C3
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mybibmakeref}
      *argument C2
       {ignorable_delimiter:{}
       {raw:node}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:ref}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:(See item [\\ref\\] in @ref{\\node\\, \\ref\\}.)\\n}
     *normal_command@end C1 my-bib-macros.texi:l211
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% @mybibcite{REF} : Creates a cross referenced citation REF.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C16 my-bib-macros.texi:l215
    |formal_args:A{ref}
    |macro_name:{mybibitem}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mybibitem}
      *argument C4
       {ignorable_delimiter:{}
       {raw:ref}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@ifclear mybiblist\\n}
     {raw:@ifclear mybibtable\\n}
     {raw:@set mybiblist true\\n}
@@ -1010,9 +1010,9 @@ $result_tree_text{'bib_example'} = '*document_root C9
     *normal_command@end C1 my-bib-macros.texi:l230
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
    >SOURCEMARKS
@@ -1024,25 +1024,25 @@ $result_tree_text{'bib_example'} = '*document_root C9
       >{raw:References}
       >{ignorable_delimiter:}}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%% my-bib-macros.texi ends here}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C2
    >SOURCEMARKS
    >ignored_conditional_block<1>
     >*normal_command@ifset C3 bib-example.texi:l26:@mybibuselist
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:mybibtable}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:@clear mybibtable\\n}
      >*normal_command@end C1 bib-example.texi:l26:@mybibuselist
      >|text_arg:{ifset}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    >macro_expansion<start;2>
     >*macro_call@mybibsetrefnode C1
      >*argument C3
@@ -1050,51 +1050,51 @@ $result_tree_text{'bib_example'} = '*document_root C9
       >{raw:References}
       >{ignorable_delimiter:}}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:mybiblist}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:true}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:mybibrefnode}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:References}
      >SOURCEMARKS
      >macro_expansion<end;2><p:10>
      >macro_expansion<end;1><p:10>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@comment C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%**end of header}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 bib-example.texi:l30 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 bib-example.texi:l31 {Top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 bib-example.texi:l33
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 bib-example.texi:l34
     {normal_text:* }
     *menu_entry_node C1
@@ -1135,27 +1135,27 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@end C1 bib-example.texi:l37
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 bib-example.texi:l39 {Introduction}
  |node_number:{2}
  |target_identifier:{Introduction}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Introduction}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 bib-example.texi:l40 {Introduction}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Introduction}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C8
    {normal_text:The ability of a documentation format to make cross references to a\\n}
@@ -1171,29 +1171,29 @@ $result_tree_text{'bib_example'} = '*document_root C9
     >*normal_command@ifclear C3 bib-example.texi:l43:@mybibcite
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:mybibrefnode}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:@mybibmakeref{mybibsetrefnode was not used, LaTeX2e}\\n}
      >*normal_command@end C1 bib-example.texi:l43:@mybibcite
      >|text_arg:{ifclear}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifclear}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    *normal_command@c C1
    >SOURCEMARKS
    >expanded_conditional_command<start;1>
     >*normal_command@ifset C1 bib-example.texi:l43:@mybibcite
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:mybibrefnode}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:%**else if}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {normal_text:(See item [LaTeX2e] in }
    >SOURCEMARKS
    >macro_expansion<start;5>
@@ -1203,7 +1203,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
       >{raw:@mybibnode{}}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:LaTeX2e}
       >{ignorable_delimiter:}}
    *normal_command@ref C2 bib-example.texi:l43:@mybibmakeref
@@ -1229,7 +1229,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
      >macro_expansion<end;6><p:10>
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:LaTeX2e}
      {ignorable_delimiter:}}
    {normal_text:.)\\n}
@@ -1239,9 +1239,9 @@ $result_tree_text{'bib_example'} = '*document_root C9
     >*normal_command@end C1 bib-example.texi:l43:@mybibcite
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    >macro_expansion<end;4><p:3>
    {normal_text:, isn\'t\\n}
    {normal_text:currently supported in Texinfo.\\n}
@@ -1251,7 +1251,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
  |target_identifier:{References}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     >SOURCEMARKS
     >macro_expansion<start;7><p:1>
      >*macro_call@mybibnode C1
@@ -1268,26 +1268,26 @@ $result_tree_text{'bib_example'} = '*document_root C9
     >SOURCEMARKS
     >value_expansion<end;3><p:10>
     >macro_expansion<end;7><p:10>
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 bib-example.texi:l47 {References}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:References}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 bib-example.texi:l49
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@w C1 bib-example.texi:l49
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C1
     {empty_line:\\n}
     >SOURCEMARKS
@@ -1301,28 +1301,28 @@ $result_tree_text{'bib_example'} = '*document_root C9
      >*normal_command@ifclear C5 bib-example.texi:l51:@mybibitem
       >*arguments_line C1
        >*argument C3
-        >{ignorable_leading_space: }
+        >{ignorable_space: }
         >{normal_text:mybiblist}
-        >{ignorable_leading_space:\\n}
+        >{ignorable_space:\\n}
       >{raw:@ifclear mybibtable\\n}
       >{raw:@set mybiblist true\\n}
       >{raw:@end ifclear\\n}
       >*normal_command@end C1 bib-example.texi:l51:@mybibitem
       >|text_arg:{ifclear}
        >*argument C3
-        >{ignorable_leading_space: }
+        >{ignorable_space: }
         >{normal_text:ifclear}
-        >{ignorable_leading_space:\\n}
+        >{ignorable_space:\\n}
     >expanded_conditional_command<start;2><p:1>
      >*normal_command@ifset C1 bib-example.texi:l51:@mybibitem
       >*arguments_line C1
        >*argument C3
-        >{ignorable_leading_space: }
+        >{ignorable_space: }
         >{normal_text:mybiblist}
-        >{ignorable_leading_space:\\n}
+        >{ignorable_space:\\n}
    *normal_command@item C4 bib-example.texi:l51:@mybibitem
    |item_number:{1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
     *normal_command@anchor C1 bib-example.texi:l51:@mybibitem
     |target_identifier:{LaTeX2e}
      *argument C3
@@ -1336,30 +1336,30 @@ $result_tree_text{'bib_example'} = '*document_root C9
       >*normal_command@end C1 bib-example.texi:l51:@mybibitem
       >|text_arg:{ifset}
        >*argument C3
-        >{ignorable_leading_space: }
+        >{ignorable_space: }
         >{normal_text:ifset}
-        >{ignorable_leading_space:\\n}
+        >{ignorable_space:\\n}
      *normal_command@c C1
      >SOURCEMARKS
      >ignored_conditional_block<4>
       >*normal_command@ifset C3 bib-example.texi:l51:@mybibitem
        >*arguments_line C1
         >*argument C3
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{normal_text:mybibtable}
-         >{ignorable_leading_space:\\n}
+         >{ignorable_space:\\n}
        >{raw:@item @anchor{LaTeX2e}[LaTeX2e]\\n}
        >*normal_command@end C1 bib-example.texi:l51:@mybibitem
        >|text_arg:{ifset}
         >*argument C3
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{normal_text:ifset}
-         >{ignorable_leading_space:\\n}
+         >{ignorable_space:\\n}
      >macro_expansion<end;8>
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:%**else if}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {normal_text: Leslie Lamport, LaTeX User\'s Guide and\\n}
      {normal_text:Reference Manual, 2nd edition, Addison-Wesley, Reading,\\n}
      {normal_text:Massachusetts, 1994.\\n}
@@ -1367,13 +1367,13 @@ $result_tree_text{'bib_example'} = '*document_root C9
    *normal_command@end C1 bib-example.texi:l55
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
  *after_end C1
   {raw:\\n}
 ';

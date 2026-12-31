@@ -15,30 +15,30 @@ $result_tree_text{'command_translated'} = '*document_root C5
    |global_command_number:{1}
    |text_arg:{fr}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:fr}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l4 {top @error{}}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top }
     *normal_command@error C1 l4
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l6
@@ -52,22 +52,22 @@ $result_tree_text{'command_translated'} = '*document_root C5
  |target_identifier:{chapter-error_002d_002d_003e}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter }
     *normal_command@error C1 l8
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C1 l9 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

@@ -13,17 +13,17 @@ $result_tree_text{'value_in_invalid_documentencoding'} = '*document_root C1
   *preamble C2
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:badvalue}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:bad}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentencoding C1 l2
    |global_command_number:{1}
    |text_arg:{bad}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      >SOURCEMARKS
      >value_expansion<start;1><p:1>{bad}
       >*normal_command@value C1
@@ -34,7 +34,7 @@ $result_tree_text{'value_in_invalid_documentencoding'} = '*document_root C1
      {normal_text:bad}
      >SOURCEMARKS
      >value_expansion<end;1><p:3>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

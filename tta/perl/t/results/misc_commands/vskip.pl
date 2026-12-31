@@ -13,9 +13,9 @@ $result_tree_text{'vskip'} = '*document_root C1
   *preamble
   *normal_command@vskip C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:0pt plus 1filll}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

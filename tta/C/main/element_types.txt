@@ -49,12 +49,11 @@ normal_text                               text
 delimiter                                 text
 spaces                                    text
 
-# after @-command arguments, also after @-command opening if interrupted by
-# an @-command on an index line.
-# after opening brace, comma or @-command line, @-command without argument
-# with spaces skipped after the @-command, and after a closing brace for
-# commands with ignorable spaces after closing brace
-ignorable_leading_space                   text,leading_space,ignorable_text
+# after @-command arguments, after @-command opening if interrupted by
+# an @-command on an index line, after opening brace, comma or @-command line,
+# @-command without argument with spaces skipped after the @-command and
+# after a closing brace for commands with ignorable spaces after closing brace
+ignorable_space                           text,leading_space,ignorable_text
 space_after_cmd_before_arg                text,ignorable_text
 ignorable_delimiter                       text,ignorable_text
 # special type of text element inserted in untranslated_def_line_arg

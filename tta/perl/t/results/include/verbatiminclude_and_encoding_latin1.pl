@@ -16,17 +16,17 @@ $result_tree_text{'verbatiminclude_and_encoding_latin1'} = '*document_root C1
    |input_encoding_name:{iso-8859-1}
    |text_arg:{iso-8859-1}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:iso-8859-1}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@verbatiminclude C1 l3
   |input_encoding_name:{iso-8859-1}
   |text_arg:{verbatim_encoded_latin1.texi}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:verbatim_encoded_latin1.texi}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

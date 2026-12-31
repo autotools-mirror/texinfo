@@ -15,13 +15,13 @@ $result_tree_text{'multitable_not_closed'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l1
       {normal_text:r}
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:t}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

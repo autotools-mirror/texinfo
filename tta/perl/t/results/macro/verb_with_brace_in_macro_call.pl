@@ -18,29 +18,29 @@ $result_tree_text{'verb_with_brace_in_macro_call'} = '*document_root C1
    |macro_name:{mycommand}
     *arguments_line C4
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mycommand}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:b}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:c}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\a\\|\\b\\|\\c\\\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -51,7 +51,7 @@ $result_tree_text{'verb_with_brace_in_macro_call'} = '*document_root C1
       >{raw:@verb{: in }}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:verb :}
       >{ignorable_delimiter:}}
   *paragraph C1

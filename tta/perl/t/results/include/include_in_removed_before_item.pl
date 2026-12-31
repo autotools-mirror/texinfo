@@ -14,9 +14,9 @@ $result_tree_text{'include_in_removed_before_item'} = '*document_root C1
   *normal_command@table C3 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code l1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C1
     *table_term C3
      *normal_command@c C1
@@ -25,31 +25,31 @@ $result_tree_text{'include_in_removed_before_item'} = '*document_root C1
       >*normal_command@include C1 l3
       >|text_arg:{only_comment.texi}
        >*argument C3
-        >{ignorable_leading_space: }
+        >{ignorable_space: }
         >{normal_text:only_comment.texi}
-        >{ignorable_leading_space:\\n}
+        >{ignorable_space:\\n}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:source mark holder comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@c C1
      >SOURCEMARKS
      >include<end;1>
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:in here}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@item C1 l4
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:FOO}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

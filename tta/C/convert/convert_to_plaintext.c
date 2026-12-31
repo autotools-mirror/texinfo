@@ -4028,11 +4028,11 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
         }
       /* %ignorable_space_types in Plaintext.pm */
       else if (
-               type == ET_ignorable_leading_space
+               type == ET_ignorable_space
                || type == ET_ignorable_delimiter
               )
         {
-          if (type == ET_ignorable_leading_space
+          if (type == ET_ignorable_space
               && strchr (element->e.text->text, '\f'))
             {
               char *result = get_form_feeds (element->e.text->text);
@@ -5915,7 +5915,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                                       break;
                                     }
                                   else if (content->type
-                                           != ET_ignorable_leading_space
+                                           != ET_ignorable_space
                                            && content->type
                                            != ET_ignorable_delimiter)
                                     {

@@ -14,11 +14,11 @@ $result_tree_text{'headitem_in_table'} = '*document_root C1
   *normal_command@table C4 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@strong l1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:headitem in table\\n}
     {empty_line:\\n}
@@ -29,15 +29,15 @@ $result_tree_text{'headitem_in_table'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l6
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

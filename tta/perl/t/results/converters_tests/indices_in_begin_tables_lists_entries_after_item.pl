@@ -19,314 +19,314 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 indices_in_begin_tables_lists.texi:l4 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 indices_in_begin_tables_lists.texi:l6 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C44 indices_in_begin_tables_lists.texi:l7 {chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 indices_in_begin_tables_lists.texi:l9
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@minus indices_in_begin_tables_lists.texi:l9
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C1
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment in itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l12
    |item_number:{1}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l11
     |element_node:{chapter}
     |index_entry:I{cp,1}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:also a cindex in itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:e--mph item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l13
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C5 indices_in_begin_tables_lists.texi:l15
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@bullet indices_in_begin_tables_lists.texi:l15
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l17
    |item_number:{1}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l16
     |element_node:{chapter}
     |index_entry:I{cp,2}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:index entry within itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:i--tem 1\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l18
    |item_number:{2}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l18
     |element_node:{chapter}
     |index_entry:I{cp,3}
      *argument C5
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:index entry right after }
       *normal_command@@
       {normal_text:item}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:i--tem 2\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l20
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 indices_in_begin_tables_lists.texi:l22
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C2
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment in itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:T--ext before items.\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l26
    |item_number:{1}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l25
     |element_node:{chapter}
     |index_entry:I{cp,4}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:also a cindex in itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:bullet item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l27
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l29
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C2
     {empty_line:\\n}
     *normal_command@comment C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment before first item in enumerate}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@item C2 indices_in_begin_tables_lists.texi:l32
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:e--numerate\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l33
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l35
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C3
     {empty_line:\\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l37
     |element_node:{chapter}
     |index_entry:I{cp,5}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:index inter in enumerate between lines}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
    *normal_command@item C2 indices_in_begin_tables_lists.texi:l39
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:enumerate item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l40
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l42
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C1
     {empty_line:\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l45
    |item_number:{1}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l44
     |element_node:{chapter}
     |index_entry:I{cp,6}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:index inter in enumerate after line}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:enumerate item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l46
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l48
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C2
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l49
     |element_node:{chapter}
     |index_entry:I{cp,7}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:index inter in enumerate before line}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
    *normal_command@item C2 indices_in_begin_tables_lists.texi:l51
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:enumerate item\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l52
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l54
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:Title\\n}
    *normal_command@item C3 indices_in_begin_tables_lists.texi:l57
    |item_number:{1}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l56
     |element_node:{chapter}
     |index_entry:I{cp,8}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:cindex}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:enum\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l58
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 indices_in_begin_tables_lists.texi:l60
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item
    *normal_command@item C6 indices_in_begin_tables_lists.texi:l65
    |item_number:{1}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l61
     |element_node:{chapter}
     |index_entry:I{cp,9}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:first idx}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@comment C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l63
     |element_node:{chapter}
     |index_entry:I{cp,10}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:sedond idx}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l64
     |element_node:{chapter}
     |index_entry:I{cp,11}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:another}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:enum\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l66
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 indices_in_begin_tables_lists.texi:l68
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@itemize C12 indices_in_begin_tables_lists.texi:l69
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *before_item C1
      *preformatted C3
       {empty_line:\\n}
@@ -334,261 +334,261 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
       |element_node:{chapter}
       |index_entry:I{cp,12}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:in example itemize before line}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {empty_line:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l73
     |item_number:{1}
      *preformatted C4
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:first item\\n}
       {empty_line:\\n}
       {normal_text:Something\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l78
     |item_number:{2}
      *preformatted C5
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l76
       |element_node:{chapter}
       |index_entry:I{cp,13}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:in example itemize before item 1}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l77
       |element_node:{chapter}
       |index_entry:I{cp,14}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:in example itemize before item 2}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {normal_text:second item\\n}
       {empty_line:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l81
     |item_number:{3}
      *preformatted C3
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l80
       |element_node:{chapter}
       |index_entry:I{cp,15}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:in example itemize alone before item}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {empty_line:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l86
     |item_number:{4}
      *preformatted C6
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l83
       |element_node:{chapter}
       |index_entry:I{cp,16}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:in example itemize before comment}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@comment C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:in comment}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l85
       |element_node:{chapter}
       |index_entry:I{cp,17}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:in example itemize after comment}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {normal_text:item after entry and comment\\n}
       {empty_line:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l90
     |item_number:{5}
      *preformatted C7
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l88
       |element_node:{chapter}
       |index_entry:I{cp,18}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:before comment}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:comment after index entry}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {normal_text:comment and entry\\n}
       {empty_line:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l92
       |element_node:{chapter}
       |index_entry:I{cp,19}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:before text}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {normal_text:Some thing in pre\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l94
     |item_number:{6}
      *preformatted C6
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:more item\\n}
       {empty_line:\\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l96
       |element_node:{chapter}
       |index_entry:I{cp,20}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:before text and comment}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {normal_text:Some content\\n}
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:in c}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l99
     |item_number:{7}
      *preformatted C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:another one item\\n}
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l100
     |item_number:{8}
      *preformatted C1
-      {ignorable_leading_space: }
+      {ignorable_space: }
     *normal_command@item C1 indices_in_begin_tables_lists.texi:l101
     |item_number:{9}
      *preformatted C3
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l100
       |element_node:{chapter}
       |index_entry:I{cp,21}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:direct in item in preformatted}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {normal_text:last item\\n}
     *normal_command@end C1 indices_in_begin_tables_lists.texi:l102
     |text_arg:{itemize}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l103
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 indices_in_begin_tables_lists.texi:l105
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code indices_in_begin_tables_lists.texi:l105
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment in table}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l107
      |element_node:{chapter}
      |index_entry:I{vr,1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:acode--b}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l109
    |text_arg:{vtable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:vtable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 indices_in_begin_tables_lists.texi:l111
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@asis indices_in_begin_tables_lists.texi:l111
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C3
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l112
      |element_node:{chapter}
      |index_entry:I{vr,2}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:aasis--b}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *inter_item C1
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:comment between item and itemx}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      *normal_command@itemx C1 indices_in_begin_tables_lists.texi:l114
      |element_node:{chapter}
      |index_entry:I{vr,3}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:b}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l116
    |text_arg:{vtable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:vtable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@ftable C4 indices_in_begin_tables_lists.texi:l118
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@var indices_in_begin_tables_lists.texi:l118
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C3
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l119
      |element_node:{chapter}
      |index_entry:I{fn,1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:avar--b}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *inter_item C3
       *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l120
       |element_node:{chapter}
       |index_entry:I{cp,22}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:index entry between item and itemx}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:and a comment}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@comment C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:and another comment}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      *normal_command@itemx C1 indices_in_begin_tables_lists.texi:l123
      |element_node:{chapter}
      |index_entry:I{fn,2}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:b}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
@@ -598,233 +598,233 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      |element_node:{chapter}
      |index_entry:I{fn,3}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:c}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *inter_item C3
       {empty_line:\\n}
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:comment between lines}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {empty_line:\\n}
      *normal_command@itemx C1 indices_in_begin_tables_lists.texi:l129
      |element_node:{chapter}
      |index_entry:I{fn,4}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:d}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C2
      {empty_line:\\n}
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment at end}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l132
    |text_arg:{ftable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ftable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 indices_in_begin_tables_lists.texi:l134
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code indices_in_begin_tables_lists.texi:l134
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C3
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l135
      |element_node:{chapter}
      |index_entry:I{cp,23}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:cindex in table}
-       {ignorable_leading_space: \\n}
+       {ignorable_space: \\n}
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment in table}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l137
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:abb}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l139
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l141
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code indices_in_begin_tables_lists.texi:l141
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C2
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l142
     |element_node:{chapter}
     |index_entry:I{cp,24}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:cindex in table}
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
     *paragraph C1
      {normal_text:Texte before first item.\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l144
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:abb}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l145
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 indices_in_begin_tables_lists.texi:l147
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l147
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C3
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l148
      |element_node:{chapter}
      |index_entry:I{cp,25}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:samp cindex in table}
-       {ignorable_leading_space: \\n}
+       {ignorable_space: \\n}
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:samp comment in table}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l150
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:asamp--bb}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine samp\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l152
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l154
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l154
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C2
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l155
     |element_node:{chapter}
     |index_entry:I{cp,26}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:samp cindex in table}
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
     *paragraph C1
      {normal_text:Texte before first item samp.\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l157
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:asamp--bb}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l158
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l160
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l160
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C3
     {empty_line:\\n}
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l162
     |element_node:{chapter}
     |index_entry:I{cp,27}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:cindex between lines}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l164
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:asamp--bb1}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l165
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l167
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l167
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C2
     *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l168
     |element_node:{chapter}
     |index_entry:I{cp,28}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:cindex before line}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l170
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:asamp--bb2}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l171
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C4 indices_in_begin_tables_lists.texi:l173
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l173
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C1
     {empty_line:\\n}
    *table_entry C1
@@ -833,66 +833,66 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
      |element_node:{chapter}
      |index_entry:I{cp,29}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:cindex after line}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l176
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:asamp--bb2}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l177
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 indices_in_begin_tables_lists.texi:l179
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@samp indices_in_begin_tables_lists.texi:l179
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C1
     *table_term C5
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l180
      |element_node:{chapter}
      |index_entry:I{cp,30}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:cindex first}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:commant}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l182
      |element_node:{chapter}
      |index_entry:I{cp,31}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:second}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *index_entry_command@cindex C1 indices_in_begin_tables_lists.texi:l183
      |element_node:{chapter}
      |index_entry:I{cp,32}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:third}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@item C1 indices_in_begin_tables_lists.texi:l184
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:asamp--bb2}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 indices_in_begin_tables_lists.texi:l185
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 indices_in_begin_tables_lists.texi:l187 {printindex}
  |node_isindex:{1}
@@ -900,46 +900,46 @@ $result_tree_text{'indices_in_begin_tables_lists_entries_after_item'} = '*docume
  |target_identifier:{printindex}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:printindex}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C8 indices_in_begin_tables_lists.texi:l188 {printindex}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:printindex}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 indices_in_begin_tables_lists.texi:l190
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 indices_in_begin_tables_lists.texi:l192
   |global_command_number:{2}
   |misc_args:A{vr}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:vr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 indices_in_begin_tables_lists.texi:l194
   |global_command_number:{3}
   |misc_args:A{fn}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fn}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

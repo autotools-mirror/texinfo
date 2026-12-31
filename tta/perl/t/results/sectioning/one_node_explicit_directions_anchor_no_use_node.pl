@@ -16,7 +16,7 @@ $result_tree_text{'one_node_explicit_directions_anchor_no_use_node'} = '*documen
  |target_identifier:{one-node}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:one node}
    *argument C1
     {ignorable_delimiter:,}
@@ -28,7 +28,7 @@ $result_tree_text{'one_node_explicit_directions_anchor_no_use_node'} = '*documen
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   {empty_line:\\n}

@@ -15,119 +15,119 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C11
    |global_command_number:{1}
    |text_arg:{ja}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ja}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l4 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l7 {Chap no new language}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap no new language}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l9
   |global_command_number:{2}
   |text_arg:{fr}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C1 l10 {chapter fr}
  |node_number:{3}
  |target_identifier:{chapter-fr}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter fr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l11 {chapter fr}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter fr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l13
   |global_command_number:{3}
   |text_arg:{pt}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:pt}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C1 l14 {subnode pt}
  |node_number:{4}
  |target_identifier:{subnode-pt}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subnode pt}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C3 l15 {section pt}
  |section_heading_number:{2.1}
  |section_level:{2}
  |section_number:{4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section pt}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l17
   |global_command_number:{4}
   |text_arg:{fr}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C1 l18 {subnode fr}
  |node_number:{5}
  |target_identifier:{subnode-fr}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subnode fr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C2 l19 {section fr}
  |section_heading_number:{2.2}
  |section_level:{2}
  |section_number:{5}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section fr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

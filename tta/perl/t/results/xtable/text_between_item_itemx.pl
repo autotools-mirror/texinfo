@@ -14,30 +14,30 @@ $result_tree_text{'text_between_item_itemx'} = '*document_root C1
   *normal_command@table C3 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@strong l1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C1
     *table_term C3
      *normal_command@item C1 l2
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:in item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *inter_item C1
       *paragraph C1
        {normal_text:text\\n}
      *normal_command@itemx C1 l4
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:in itemx}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

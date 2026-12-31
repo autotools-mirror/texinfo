@@ -15,17 +15,17 @@ $result_tree_text{'empty_comment'} = '*document_root C1
   |max_columns:{0}
    *arguments_line C1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@columnfractions C1 l1
       *argument C2
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *normal_command@c C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
 ';
 

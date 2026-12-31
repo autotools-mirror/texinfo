@@ -14,26 +14,26 @@ $result_tree_text{'comma_node_in_file_name'} = '*document_root C5
    *normal_command@setfilename C1 l1
    |text_arg:{before_comma, Node: after_node.info}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:before_comma, Node: after_node.info}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l4 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l6
@@ -50,18 +50,18 @@ $result_tree_text{'comma_node_in_file_name'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l9 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Arrived in Chapter.\\n}

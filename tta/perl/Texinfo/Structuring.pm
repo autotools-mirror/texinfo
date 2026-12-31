@@ -343,7 +343,7 @@ sub new_block_command($) {
                                   'parent' => $arguments_line});
   $block_line_arg->{'contents'} = [
                    Texinfo::TreeElement::new({'text' => "\n",
-                                   'type' => 'ignorable_leading_space'})
+                                   'type' => 'ignorable_space'})
                                   ];
   $arguments_line->{'contents'} = [$block_line_arg];
   unshift @{$element->{'contents'}}, $arguments_line;
@@ -362,10 +362,10 @@ sub new_block_command($) {
                                  'type' => 'normal_text'});
   push @{$end_args->{'contents'}},
                      Texinfo::TreeElement::new({'text' => ' ',
-                                 'type' => 'ignorable_leading_space'}),
+                                 'type' => 'ignorable_space'}),
                      $command_name_text,
                      Texinfo::TreeElement::new({'text' => "\n",
-                                   'type' => 'ignorable_leading_space'});
+                                   'type' => 'ignorable_space'});
 
   push @{$element->{'contents'}}, $end;
 

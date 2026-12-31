@@ -22,14 +22,14 @@ NodeForward: [U1]
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -43,9 +43,9 @@ NodeForward: [U1]
    *normal_command@end C1 l5
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{N:chap first}
 unit_directions:D[prev->[U0]]
@@ -62,31 +62,31 @@ NodeBack: [U0]
  |target_identifier:{chap-first}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap first}
    *argument C5
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:manual1}
     {normal_text:)}
    *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:manual2}
     {normal_text:)}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:manual3}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

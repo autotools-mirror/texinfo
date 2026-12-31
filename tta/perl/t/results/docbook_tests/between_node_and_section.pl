@@ -18,61 +18,61 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 l3 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {sec1}
  |node_number:{2}
  |target_identifier:{sec1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:sec1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C2 l6 {sec1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:sec1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l8 {sec2}
  |node_number:{3}
  |target_identifier:{sec2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:sec2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@anchor C1 l9
   |target_identifier:{Old-name}
    *argument C3
     {ignorable_delimiter:{}
     {normal_text:Old name}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
  *normal_command@section C1 l10 {sec2}
  |section_heading_number:{1.2}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:sec2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

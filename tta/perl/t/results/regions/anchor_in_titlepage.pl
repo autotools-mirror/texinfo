@@ -14,7 +14,7 @@ $result_tree_text{'anchor_in_titlepage'} = '*document_root C5
    *normal_command@titlepage C5 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
     *normal_command@anchor C1 l3
     |target_identifier:{in-titlepage}
@@ -23,30 +23,30 @@ $result_tree_text{'anchor_in_titlepage'} = '*document_root C5
       {ignorable_delimiter:{}
       {normal_text:in titlepage}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
     *normal_command@end C1 l4
     |text_arg:{titlepage}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:titlepage}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@top C1 l6 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C2 l7 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l9 {Chapter}
  |section_heading_number:{1}
@@ -54,17 +54,17 @@ $result_tree_text{'anchor_in_titlepage'} = '*document_root C5
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C3 l10 {nchap}
  |node_number:{2}
  |target_identifier:{nchap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:nchap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l12

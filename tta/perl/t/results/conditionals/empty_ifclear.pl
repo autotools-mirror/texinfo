@@ -17,16 +17,16 @@ $result_tree_text{'empty_ifclear'} = '*document_root C1
     >*normal_command@ifclear C5 l1
      >*arguments_line C1
       >*argument C1
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:\\n}
      >{raw:Something\\n}
      >{raw:\\n}
      >*normal_command@end C1 l5
      >|text_arg:{ifclear}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifclear}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
 ';
 
 

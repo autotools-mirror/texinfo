@@ -16,40 +16,40 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l5 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C5 l7
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:deffs\\n}
    *normal_command@defun C4 l9
@@ -59,7 +59,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
     |index_entry:I{fn,1}
     |original_def_cmdname:{defun}
      *argument C11
-      (a){ignorable_leading_space: }
+      (a){ignorable_space: }
       *def_category C1
       |added_for_definition:{1}
        *def_line_arg C1
@@ -87,14 +87,14 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
          *argument C2
           {ignorable_delimiter:{}
           {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@defunx C1 l10
     |def_command:{defun}
     |element_node:{chap}
     |index_entry:I{fn,2}
     |original_def_cmdname:{defunx}
      *argument C9
-      (a){ignorable_leading_space: }
+      (a){ignorable_space: }
       *def_category C1
       |added_for_definition:{1}
        *def_line_arg C1
@@ -111,7 +111,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
       *def_arg C1
        *def_line_arg C1
         {normal_text:args}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *def_item C1
      *normal_command@deffn C3 l11
       *arguments_line C1 l11
@@ -120,7 +120,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
       |index_entry:I{fn,3}
       |original_def_cmdname:{deffn}
        *argument C13
-        {ignorable_leading_space: }
+        {ignorable_space: }
         *def_category C1
          *bracketed_arg C1 l11
           {normal_text:type}
@@ -144,7 +144,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
         *def_arg C1
          *def_line_arg C1
           {normal_text:args}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *def_item C1
        *normal_command@defvar C5 l12
         *arguments_line C1 l12
@@ -153,7 +153,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
         |index_entry:I{vr,1}
         |original_def_cmdname:{defvar}
          *argument C7
-          (a){ignorable_leading_space: }
+          (a){ignorable_space: }
           *def_category C1
           |added_for_definition:{1}
            *def_line_arg C1
@@ -166,7 +166,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
           *def_arg C1
            *def_line_arg C1
             {normal_text:variable-name}
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
         *inter_def_item C1
          *preformatted C1
           {empty_line:\\n}
@@ -176,7 +176,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
         |index_entry:I{vr,2}
         |original_def_cmdname:{defvarx}
          *argument C7
-          (a){ignorable_leading_space: }
+          (a){ignorable_space: }
           *def_category C1
           |added_for_definition:{1}
            *def_line_arg C1
@@ -189,7 +189,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
           *def_arg C1
            *def_line_arg C1
             {normal_text:other-variable}
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
         *def_item C3
          *preformatted C3
           {normal_text:THis is the defvar\\n}
@@ -198,16 +198,16 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
          *normal_command@table C4 l18
           *arguments_line C1
            *argument C3
-            {ignorable_leading_space: }
+            {ignorable_space: }
             *normal_command@asis l18
-            {ignorable_leading_space:\\n}
+            {ignorable_space:\\n}
           *table_entry C2
            *table_term C1
             *normal_command@item C1 l19
              *argument C3
-              {ignorable_leading_space: }
+              {ignorable_space: }
               {normal_text:item}
-              {ignorable_leading_space:\\n}
+              {ignorable_space:\\n}
            *table_definition C1
             *preformatted C3
              {normal_text:text\\n}
@@ -217,44 +217,44 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
            *table_term C1
             *normal_command@item C1 l23
              *argument C3
-              {ignorable_leading_space: }
+              {ignorable_space: }
               {normal_text:second item}
-              {ignorable_leading_space:\\n}
+              {ignorable_space:\\n}
           *normal_command@end C1 l24
           |text_arg:{table}
            *argument C3
-            {ignorable_leading_space: }
+            {ignorable_space: }
             {normal_text:table}
-            {ignorable_leading_space:\\n}
+            {ignorable_space:\\n}
          *preformatted C2
           {empty_line:\\n}
           {normal_text:explanation\\n}
         *normal_command@end C1 l27
         |text_arg:{defvar}
          *argument C3
-          {ignorable_leading_space: }
+          {ignorable_space: }
           {normal_text:defvar}
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
       *normal_command@end C1 l28
       |text_arg:{deffn}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:deffn}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
     *normal_command@end C1 l29
     |text_arg:{defun}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:defun}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@end C1 l31
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

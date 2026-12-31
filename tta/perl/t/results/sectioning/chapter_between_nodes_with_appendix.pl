@@ -16,17 +16,17 @@ $result_tree_text{'chapter_between_nodes_with_appendix'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C1 l2 {top section}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C5 l3 {Main}
  |section_heading_number:{1}
  |section_level:{1}
@@ -34,16 +34,16 @@ $result_tree_text{'chapter_between_nodes_with_appendix'} = '*document_root C6
  |target_identifier:{Main}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Main}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l6
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l7
     {normal_text:* }
     *menu_entry_node C1
@@ -57,27 +57,27 @@ $result_tree_text{'chapter_between_nodes_with_appendix'} = '*document_root C6
    *normal_command@end C1 l8
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {Additional}
  |node_number:{2}
  |target_identifier:{Additional}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Additional}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@appendix C1 l11 {Annex}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Annex}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

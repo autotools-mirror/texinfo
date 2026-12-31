@@ -17,22 +17,22 @@ $result_tree_text{'heading_in_footnote'} = '*document_root C1
    |global_command_number:{1}
     *argument C7
      {ignorable_delimiter:{}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      *paragraph C1
       {normal_text:AAA\\n}
      *normal_command@heading C1 l3
      |global_command_number:{1}
      |heading_number:{1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:H1}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *index_entry_command@cindex C1 l4
      |index_entry:I{cp,1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:ind e}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *paragraph C1
       {normal_text:BBB\\n}
      {ignorable_delimiter:}}

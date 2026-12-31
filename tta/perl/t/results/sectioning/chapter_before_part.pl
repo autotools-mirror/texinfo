@@ -22,9 +22,9 @@ Forward: [U1]
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{S:@part part}
 unit_directions:D[prev->[U0]]
@@ -37,9 +37,9 @@ Back: [U0]
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:part}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

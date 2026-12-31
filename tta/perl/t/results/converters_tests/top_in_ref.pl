@@ -16,18 +16,18 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C7 l3 {chap refs node}
  |node_number:{2}
  |target_identifier:{chap-refs-node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap refs node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C56
    *normal_command@code C1 l5
@@ -279,11 +279,11 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -361,11 +361,11 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -647,11 +647,11 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -729,11 +729,11 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -783,11 +783,11 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:Top}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cross ref name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -827,7 +827,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
      {normal_text:Top}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cross ref name}
      {ignorable_delimiter:}}
    {normal_text:\\n}

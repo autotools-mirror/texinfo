@@ -19,7 +19,7 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
     {ignorable_delimiter:{}
     {normal_text:in ref}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *paragraph C3
    {normal_text:Text. }
    *normal_command@errormsg C1 l3
@@ -31,7 +31,7 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:in anchor}
        {ignorable_delimiter:}}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@ref C1 l3
       *argument C3
       |node_content:A{1|1}
@@ -45,26 +45,26 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
   *normal_command@errormsg C1 l5
    *argument C2
     {ignorable_delimiter:{}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@table C3 l6
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@asis l6
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l7
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

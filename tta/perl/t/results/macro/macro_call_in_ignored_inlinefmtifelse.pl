@@ -16,16 +16,16 @@ $result_tree_text{'macro_call_in_ignored_inlinefmtifelse'} = '*document_root C1
    |macro_name:{commafmt}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:commafmt}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:before comma, after\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:Toto }

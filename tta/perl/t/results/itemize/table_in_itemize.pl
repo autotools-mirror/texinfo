@@ -14,30 +14,30 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
   *normal_command@itemize C5 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@bullet l1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:item one\\n}
    *normal_command@item C2 l3
    |item_number:{2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
     *normal_command@table C4 l4
      *arguments_line C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *normal_command@asis l4
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *table_entry C2
       *table_term C1
        *normal_command@item C1 l5
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:table one}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       *table_definition C3
        *paragraph C1
         {normal_text:aaaaa\\n}
@@ -48,9 +48,9 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
       *table_term C1
        *normal_command@item C1 l9
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:table two}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       *table_definition C3
        *paragraph C1
         {normal_text:Five\\n}
@@ -60,18 +60,18 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
      *normal_command@end C1 l13
      |text_arg:{table}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:table}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@item C2 l14
    |item_number:{3}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:item three\\n}
    *normal_command@end C1 l15
    |text_arg:{itemize}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
 ';
 

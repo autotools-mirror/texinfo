@@ -13,35 +13,35 @@ $result_tree_text{'value_in_macro_body'} = '*document_root C1
   *preamble C4
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:bodyarg}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:\\arg\\}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
    {empty_line:\\n}
    *normal_command@macro C3 l3
    |formal_args:A{arg}
    |macro_name:{testvaluebody}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:testvaluebody}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C6
       {ignorable_delimiter:{}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:arg}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:result: @emph{\\@value{bodyarg}\\  }\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:result: }

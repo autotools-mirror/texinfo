@@ -16,17 +16,17 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l2 {The doc}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:The doc}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:This is the documentation.\\n}
@@ -37,24 +37,24 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  |target_identifier:{Introduction}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Introduction}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumbered C6 l6 {Introduction}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Introduction}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:A collection of tools\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l9
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l10
     {normal_text:* }
     *menu_entry_node C1
@@ -68,9 +68,9 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *normal_command@end C1 l11
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {Location}
@@ -78,7 +78,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  |target_identifier:{Location}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Location}
    *argument C1
     {ignorable_delimiter:,}
@@ -86,24 +86,24 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
    *argument C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l15 {Where to get}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Where to get}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Here.\\n}

@@ -16,24 +16,24 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l3 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@set C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:txidefnamenospace}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defun C4 l7
    *arguments_line C1 l7
@@ -43,7 +43,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
    |omit_def_name_space:{1}
    |original_def_cmdname:{defun}
     *argument C12
-     (a){ignorable_leading_space: }
+     (a){ignorable_space: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -63,7 +63,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
       *def_line_arg C1
        {normal_text:arg2}
      {delimiter:)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@defunx C1 l8
    |def_command:{defun}
    |element_node:{chap}
@@ -71,7 +71,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
    |omit_def_name_space:{1}
    |original_def_cmdname:{defunx}
     *argument C9
-     (a){ignorable_leading_space: }
+     (a){ignorable_space: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -86,16 +86,16 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
       *def_line_arg C1
        {normal_text:aarg}
      {delimiter:)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:explain\\n}
    *normal_command@end C1 l10
    |text_arg:{defun}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defun}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

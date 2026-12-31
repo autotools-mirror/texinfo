@@ -16,14 +16,14 @@ $result_tree_text{'node_referenced_in_ref'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -37,9 +37,9 @@ $result_tree_text{'node_referenced_in_ref'} = '*document_root C4
    *normal_command@end C1 l5
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l7
@@ -56,18 +56,18 @@ $result_tree_text{'node_referenced_in_ref'} = '*document_root C4
  |target_identifier:{chap-first-level-node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap first level node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {second level node}
  |node_number:{3}
  |target_identifier:{second-level-node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second level node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

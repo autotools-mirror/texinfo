@@ -16,16 +16,16 @@ $result_tree_text{'double_recursive_self_section_reference'} = '*document_root C
  |target_identifier:{n1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:n1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 l2 {@ref{n2}}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@ref C1 l2
      *argument C3
      |node_content:A{1|1}
@@ -33,23 +33,23 @@ $result_tree_text{'double_recursive_self_section_reference'} = '*document_root C
       {ignorable_delimiter:{}
       {normal_text:n2}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {n2}
  |node_number:{2}
  |target_identifier:{n2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:n2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C1 l5 {@ref{n1}}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@ref C1 l5
      *argument C3
      |node_content:A{1|1}
@@ -57,7 +57,7 @@ $result_tree_text{'double_recursive_self_section_reference'} = '*document_root C
       {ignorable_delimiter:{}
       {normal_text:n1}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

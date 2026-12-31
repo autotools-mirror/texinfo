@@ -281,7 +281,7 @@ my %upper_case_commands = (
 
 my %ignorable_space_types;
 foreach my $type (
-            'ignorable_leading_space',
+            'ignorable_space',
             'ignorable_delimiter',
     ) {
   $ignorable_space_types{$type} = 1;
@@ -2907,7 +2907,7 @@ sub _convert($$) {
       return;
     # ignorable spaces
     } elsif (exists($ignorable_space_types{$type})) {
-      if ($type eq 'ignorable_leading_space'
+      if ($type eq 'ignorable_space'
           and $element->{'text'} =~ /\f/) {
         my $result = _get_form_feeds($element->{'text'});
         #_stream_output_add_next($self, $result);
@@ -3997,7 +3997,7 @@ sub _convert($$) {
                     _convert($self, $subelement);
                   }
                   last;
-                } elsif ($content->{'type'} ne 'ignorable_leading_space'
+                } elsif ($content->{'type'} ne 'ignorable_space'
                          and $content->{'type'} ne 'ignorable_delimiter') {
                   _convert($self, $content);
                   last;

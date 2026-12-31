@@ -23,7 +23,7 @@ NodeUp: (dir)
  |target_identifier:{a-node}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a node}
    *argument C1
     {ignorable_delimiter:,}
@@ -35,15 +35,15 @@ NodeUp: (dir)
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumbered C4 l2 {unnumbered}
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in unnumbered\\n}
@@ -54,9 +54,9 @@ NodeUp: (dir)
  |target_identifier:{top-section}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:Top section\\n}
   {empty_line:\\n}
@@ -72,7 +72,7 @@ NodeUp: (dir)
  |target_identifier:{second}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second}
    *argument C1
     {ignorable_delimiter:,}
@@ -84,16 +84,16 @@ NodeUp: (dir)
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l10 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text of chapter\\n}

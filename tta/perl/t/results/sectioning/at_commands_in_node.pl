@@ -16,7 +16,7 @@ $result_tree_text{'at_commands_in_node'} = '*document_root C2
  |target_identifier:{A-sc-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
   *arguments_line C1
    *argument C15
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:A }
     *normal_command@sc C1 l1
      *argument C3

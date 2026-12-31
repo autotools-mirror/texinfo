@@ -16,9 +16,9 @@ $result_tree_text{'pxref_test'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C9
    {normal_text:Hey (}
@@ -33,7 +33,7 @@ $result_tree_text{'pxref_test'} = '*document_root C2
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:) and continue (}
@@ -44,13 +44,13 @@ $result_tree_text{'pxref_test'} = '*document_root C2
      {normal_text:in pxref}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:name}
     *argument C1
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:) and end.\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'pxref_test'} = '*document_root C2
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:. }
@@ -76,13 +76,13 @@ $result_tree_text{'pxref_test'} = '*document_root C2
      {normal_text:n}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:name}
     *argument C1
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

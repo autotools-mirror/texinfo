@@ -13,12 +13,12 @@ $result_tree_text{'empty_center_with_arg'} = '*document_root C1
   *preamble
   *normal_command@center C1 l1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@w C1 l1
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

@@ -16,43 +16,43 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
    |macro_name:{simple}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:simple}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:ab\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{arg}
    |macro_name:{endbrace}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:endbrace}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:c\\arg\\d}\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@multitable C3 l9
   |max_columns:{5}
    *arguments_line C1
     *argument C11
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l9
       {normal_text:h ab i}
       >SOURCEMARKS
@@ -118,41 +118,41 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
          >{ignorable_delimiter:{}
          >{raw:T}
          >{ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C1
     *row C5
     |row_number:{1}
      *normal_command@item C2 l10
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:l1 }
      *normal_command@tab C2 l10
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:t1 }
      *normal_command@tab C2 l10
      |cell_number:{3}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:t2 }
      *normal_command@tab C2 l10
      |cell_number:{4}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:t3 }
      *normal_command@tab C2 l10
      |cell_number:{5}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:t4\\n}
    *normal_command@end C1 l11
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

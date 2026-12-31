@@ -13,22 +13,22 @@ $result_tree_text{'set_form_feed'} = '*document_root C1
   *preamble C4
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:gg}
     *argument C3
-     {ignorable_leading_space: \\f }
+     {ignorable_space: \\f }
      {raw:a\\a\\f\\\\}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:hh}
-     {ignorable_leading_space:\\f\\n}
+     {ignorable_space:\\f\\n}
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:ll}
-     {ignorable_leading_space: \\f\\n}
+     {ignorable_space: \\f\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l5

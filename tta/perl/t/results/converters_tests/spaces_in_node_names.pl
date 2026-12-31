@@ -16,14 +16,14 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C3
@@ -67,27 +67,27 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
    *normal_command@end C1 l7
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l9 {chap@ @ }
  |node_number:{2}
  |target_identifier:{chap-}
   *arguments_line C1
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
     *normal_command@ 
     *normal_command@ 
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l11 {b@verb{:  :}}
  |node_number:{3}
  |target_identifier:{b-}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:b}
     *normal_command@verb C1 l11
      *argument C5
@@ -96,21 +96,21 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
       {raw:  }
       {ignorable_delimiter::}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C7 l13 {c@w{  }}
  |node_number:{4}
  |target_identifier:{c-}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:c}
     *normal_command@w C1 l13
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:  }
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l15

@@ -17,51 +17,51 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
    |input_encoding_name:{shift_jis}
    |text_arg:{shift_jis}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:shift_jis}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *preamble C5
    *normal_command@setfilename C1 japanese_shift_jis.texi:l3
    |text_arg:{japanese_shift_jis.info}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:japanese_shift_jis.info}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@settitle C1 japanese_shift_jis.texi:l4
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:GNU LilyPond -- Manuel d\'initiation japanese}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@documentlanguage C1 japanese_shift_jis.texi:l6
    |global_command_number:{1}
    |text_arg:{ja}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ja}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 japanese_shift_jis.texi:l8 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C9 japanese_shift_jis.texi:l9 {GNU LilyPond --- 学習マニュアル}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:GNU LilyPond --- 学習マニュアル}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@copying C7 japanese_shift_jis.texi:l11
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C3
     {normal_text:Copyright }
     *normal_command@copyright C1 japanese_shift_jis.texi:l12
@@ -91,9 +91,9 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
    *normal_command@end C1 japanese_shift_jis.texi:l20
    |text_arg:{copying}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:copying}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *paragraph C1
@@ -102,7 +102,7 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
   *normal_command@menu C4 japanese_shift_jis.texi:l25
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 japanese_shift_jis.texi:l26
     {normal_text:* }
     *menu_entry_node C1
@@ -126,27 +126,27 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
    *normal_command@end C1 japanese_shift_jis.texi:l28
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 japanese_shift_jis.texi:l30 {Preface}
  |node_number:{2}
  |target_identifier:{Preface}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Preface}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C5 japanese_shift_jis.texi:l31 {Preface}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Preface}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:それは 1995 年のある日の EJE (Eindhoven Youth Orchestra) のリハーサル中のできごとでした − ある変わり者のバイオリン奏者であるジャンは同じく変わり者のフレンチホルン奏者のハン-ウェンに彼がかかわっている新しい大きなプロジェクトのことを話しました。それは音楽を出版するための自動化されたシステムです (正確には、それは MPP − MusiXTeX のプリプロセッサです)。それを聞いてハン-ウェンはすぐに楽譜からいくつかの部分をプリントアウトしたいと思い、彼はそのためのソフトウェアを探し始め、すぐにその虜になってしまいました。それが MPP の終わりを決定付けました。多くの哲学的考察を含み白熱した email の交換の後、ハン-ウェンは 1996 年に LilyPond の製作を開始しました。この時、ジャンはハン-ウェンの新しいプロジェクトに引きずり込まれました。\\n}
@@ -157,25 +157,25 @@ $result_tree_text{'japanese_shift_jis'} = '*document_root C8
  |target_identifier:{Introduction}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Introduction}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 japanese_shift_jis.texi:l37 {Introduction}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Introduction}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:この章では読者に LilyPond とこのドキュメントについての紹介を行います。\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

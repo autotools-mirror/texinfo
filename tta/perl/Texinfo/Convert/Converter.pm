@@ -1531,7 +1531,7 @@ sub comment_end_line_end_space($$) {
     my $end_idx = scalar(@{$element->{'contents'}}) - 1;
     while ($end_idx >= 0) {
       my $content = $element->{'contents'}->[$end_idx];
-      if ($content->{'type'} eq 'ignorable_leading_space') {
+      if ($content->{'type'} eq 'ignorable_space') {
         my $text = $content->{'text'};
         if (chomp($text)) {
           $end_line = "\n";

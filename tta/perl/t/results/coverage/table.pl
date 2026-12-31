@@ -16,21 +16,21 @@ $result_tree_text{'table'} = '*document_root C1
   *normal_command@table C3 l2
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@asis l2
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l3
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:table item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@itemx C1 l4
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:table itemx}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C2
      {empty_line:\\n}
      *paragraph C1
@@ -38,92 +38,92 @@ $result_tree_text{'table'} = '*document_root C1
    *normal_command@end C1 l7
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@vtable C4 l9
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@samp l9
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:samp}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *before_item C3
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:after vtable}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *index_entry_command@cindex C1 l11
     |index_entry:I{cp,1}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:index entry}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
    *table_entry C2
     *table_term C4
      *normal_command@item C1 l13
      |index_entry:I{vr,1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:vtable item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *inter_item C1
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:after item}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      *index_entry_command@kindex C1 l15
      |index_entry:I{ky,1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:key}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@itemx C1 l16
      |index_entry:I{vr,2}
       *argument C4
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:itemx vtable}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *normal_command@comment C1
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {raw:comment in itemx line}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
     *table_definition C1
      {empty_line:\\n}
    *normal_command@end C1 l18
    |text_arg:{vtable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:vtable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l20
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@strong l20
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l21
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:unknown command after indicating command}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l22
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

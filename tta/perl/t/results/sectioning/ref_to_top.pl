@@ -18,17 +18,17 @@ $result_tree_text{'ref_to_top'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:ToP}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C3 l3 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l5

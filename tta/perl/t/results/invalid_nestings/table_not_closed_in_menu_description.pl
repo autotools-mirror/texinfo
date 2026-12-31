@@ -14,7 +14,7 @@ $result_tree_text{'table_not_closed_in_menu_description'} = '*document_root C1
   *normal_command@menu C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l2
     {normal_text:* }
     *menu_entry_node C3
@@ -29,25 +29,25 @@ $result_tree_text{'table_not_closed_in_menu_description'} = '*document_root C1
      *normal_command@table C2 l2
       *arguments_line C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         *normal_command@asis l2
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *table_entry C2
        *table_term C1
         *normal_command@item C1 l3
          *argument C3
-          {ignorable_leading_space: }
+          {ignorable_space: }
           {normal_text:item}
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
        *table_definition C1
         *preformatted C1
          {normal_text:table line\\n}
    *normal_command@end C1 l5
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -15,26 +15,26 @@ $result_tree_text{'css_in_node_redirection_page'} = '*document_root C3
    |global_command_number:{1}
    |text_arg:{en}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:en}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C3 l4 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@sansserif C1 l6
@@ -49,7 +49,7 @@ $result_tree_text{'css_in_node_redirection_page'} = '*document_root C3
      {ignorable_delimiter:{}
      {normal_text:spot}
      {ignorable_delimiter:}}
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

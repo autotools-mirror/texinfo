@@ -308,8 +308,8 @@ set_non_ignored_space_in_index_before_command (ELEMENT *content)
       if (e->type == ET_internal_spaces_before_brace_in_index)
         {
           pending_spaces_element = e;
-     /* set to "space_after" in case there are only spaces after */
-          e->type = ET_ignorable_leading_space;
+          /* set in case there are only spaces after */
+          e->type = ET_ignorable_space;
         }
       else if (pending_spaces_element)
         {
@@ -318,9 +318,10 @@ set_non_ignored_space_in_index_before_command (ELEMENT *content)
                       || e->e.c->cmd == CM_subentry
                       || e->e.c->cmd == CM_seeentry
                       || e->e.c->cmd == CM_seealso))
-                  || e->type == ET_ignorable_leading_space)
+                  || e->type == ET_ignorable_space)
               && (! check_space_element (e)))
             {
+              /* finally not ignorable spaces */
               pending_spaces_element->type = ET_normal_text;
               pending_spaces_element = 0;
             }

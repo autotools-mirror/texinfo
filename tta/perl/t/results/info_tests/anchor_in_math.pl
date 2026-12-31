@@ -16,9 +16,9 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Some }
@@ -38,7 +38,7 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
   *normal_command@displaymath C11 l5
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {normal_text:f(x) = }
    *normal_command@anchor C1 l6
    |target_identifier:{equal-point}
@@ -46,7 +46,7 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
      {ignorable_delimiter:{}
      {normal_text:equal point}
      {ignorable_delimiter:}}
-   {ignorable_leading_space: }
+   {ignorable_space: }
    {normal_text:\\frac}
    *balanced_braces C1 l6
     {normal_text:{a}}
@@ -59,13 +59,13 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
      {ignorable_delimiter:{}
      {normal_text:displm point}
      {ignorable_delimiter:}}
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{displaymath}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:displaymath}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

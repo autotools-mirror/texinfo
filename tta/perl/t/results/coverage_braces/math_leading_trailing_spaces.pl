@@ -15,9 +15,9 @@ $result_tree_text{'math_leading_trailing_spaces'} = '*document_root C1
    *normal_command@math C1 l1
     *argument C5
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:a = b}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
 ';
 

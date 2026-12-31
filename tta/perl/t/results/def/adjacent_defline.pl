@@ -14,12 +14,12 @@ $result_tree_text{'adjacent_defline'} = '*document_root C1
   *normal_command@defblock C5 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@defline C1 l2
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Funoid}
@@ -33,12 +33,12 @@ $result_tree_text{'adjacent_defline'} = '*document_root C1
       *def_line_arg C1
        {normal_text:bar}
      {delimiter:)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@defline C1 l3
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *argument C12
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Funnyoid}
@@ -57,16 +57,16 @@ $result_tree_text{'adjacent_defline'} = '*document_root C1
       *def_line_arg C1
        {normal_text:baz2}
      {delimiter:)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:description\\n}
    *normal_command@end C1 l5
    |text_arg:{defblock}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defblock}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -14,15 +14,15 @@ $result_tree_text{'paragraph_count_and_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:in example\\n}
    *normal_command@end C1 l3
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:After.\\n}

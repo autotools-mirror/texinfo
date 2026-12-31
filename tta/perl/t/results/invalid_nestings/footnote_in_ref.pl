@@ -16,9 +16,9 @@ $result_tree_text{'footnote_in_ref'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@xref C2 l3
@@ -27,7 +27,7 @@ $result_tree_text{'footnote_in_ref'} = '*document_root C2
      {normal_text:first}
     *argument C5
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Text}
      *normal_command@footnote C1 l3
      |global_command_number:{1}

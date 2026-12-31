@@ -16,42 +16,42 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
    |macro_name:{mymac}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mymac}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@set flag \\a\\ @comment in \\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{b}
    |macro_name:{callmymac}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:callmymac}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@mymac{\\b\\} here\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -68,20 +68,20 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
       >{ignorable_delimiter:}}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:flag}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:vv}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@comment C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:in  here after}
        >SOURCEMARKS
        >macro_expansion<end;2><p:3>
        >macro_expansion<end;1><p:8>
-       {ignorable_leading_space: \\n}
+       {ignorable_space: \\n}
 ';
 
 

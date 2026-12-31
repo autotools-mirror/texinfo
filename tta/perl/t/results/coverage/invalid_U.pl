@@ -52,9 +52,9 @@ $result_tree_text{'invalid_U'} = '*document_root C1
    *normal_command@U C1 l2
     *argument C5
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:0023}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@U C1 l2
@@ -66,9 +66,9 @@ $result_tree_text{'invalid_U'} = '*document_root C1
    *normal_command@U C1 l2
     *argument C5
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:wxyz}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text:\\n}
 ';

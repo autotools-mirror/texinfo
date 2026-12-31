@@ -14,64 +14,64 @@ $result_tree_text{'text_on_display_command_line'} = '*document_root C1
   *normal_command@display C2 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:text on line}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{display}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:display}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l4
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:text on line followed by text}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:normal text\\n}
    *normal_command@end C1 l6
    |text_arg:{display}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:display}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l8
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:in display\\n}
    *normal_command@end C1 l10
    |text_arg:{display text after end}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:display text after end}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l12
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@display C2 l13
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l14
     |text_arg:{display text after end display nested in display}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:display text after end display nested in display}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l15
    |text_arg:{display}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:display}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

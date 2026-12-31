@@ -16,9 +16,9 @@ $result_tree_text{'menu_in_deffn'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l3
    *arguments_line C1 l3
@@ -27,7 +27,7 @@ $result_tree_text{'menu_in_deffn'} = '*document_root C2
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C7
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:a}
@@ -39,12 +39,12 @@ $result_tree_text{'menu_in_deffn'} = '*document_root C2
      *def_arg C1
       *def_line_arg C1
        {normal_text:c}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
    *def_item C1
     *normal_command@menu C3 l4
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *menu_entry C4 l5
       {normal_text:* }
       *menu_entry_node C3
@@ -59,15 +59,15 @@ $result_tree_text{'menu_in_deffn'} = '*document_root C2
      *normal_command@end C1 l6
      |text_arg:{menu}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:menu}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

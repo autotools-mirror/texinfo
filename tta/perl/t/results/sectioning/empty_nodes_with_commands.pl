@@ -16,35 +16,35 @@ $result_tree_text{'empty_nodes_with_commands'} = '*document_root C5
  *normal_command@node C2 l2
   *arguments_line C1
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {@
 }
   *arguments_line C1
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@\\n
  *normal_command@node C1 l5 {@:}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@:
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C1 l6 {@asis{ }}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@asis C1 l6
      *argument C3
       {ignorable_delimiter:{}
       {normal_text: }
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

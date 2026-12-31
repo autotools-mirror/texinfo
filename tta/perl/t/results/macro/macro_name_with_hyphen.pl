@@ -16,25 +16,25 @@ $result_tree_text{'macro_name_with_hyphen'} = '*document_root C1
    |macro_name:{macro-one}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macro-one}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:arg-one}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:arg2}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:This \\arg-one\\ and that \\arg2\\.\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:This blah and that }
@@ -46,7 +46,7 @@ $result_tree_text{'macro_name_with_hyphen'} = '*document_root C1
       >{raw:blah}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:@code{bli-bli}}
       >{ignorable_delimiter:}}
    *normal_command@code C1 l5:@macro-one

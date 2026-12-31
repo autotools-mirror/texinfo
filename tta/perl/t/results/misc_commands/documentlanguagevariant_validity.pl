@@ -14,85 +14,85 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
    *normal_command@documentlanguagevariant C2 l1
    |global_command_number:{1}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:a%v}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:1606nict}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C1 l2
    |global_command_number:{2}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:1901}
      *normal_command@code C1 l2
       *argument C3
        {ignorable_delimiter:{}
        {normal_text:something}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C1 l3
    |global_command_number:{3}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:1959acad}
      *normal_command@^ C1 l3
       *argument C1
        {normal_text:e}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C1 l4
    |global_command_number:{4}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:unknown}
      *normal_command@TeX C1 l4
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C2 l5
    |global_command_number:{5}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:1694acad}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:a b}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C2 l6
    |global_command_number:{6}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:abl1943 s}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:!l}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C1 l7
    |global_command_number:{7}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@TeX C1 l7
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C1 l8
    |global_command_number:{8}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:aùbc}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C1 l9
    |global_command_number:{9}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:M让}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

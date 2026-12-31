@@ -14,9 +14,9 @@ $result_tree_text{'top_is_an_anchor'} = '*document_root C1
    *normal_command@setfilename C1 l1
    |text_arg:{top_is_an_anchor.info}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:top_is_an_anchor.info}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{Top}
@@ -24,7 +24,7 @@ $result_tree_text{'top_is_an_anchor'} = '*document_root C1
     {ignorable_delimiter:{}
     {normal_text:Top}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
 ';
 
 

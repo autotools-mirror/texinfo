@@ -15,15 +15,15 @@ $result_tree_text{'documentscript_documentlanguagevariant'} = '*document_root C1
    |global_command_number:{1}
    |text_arg:{Latn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Latn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C1 l2
    |global_command_number:{1}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:1901}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l4

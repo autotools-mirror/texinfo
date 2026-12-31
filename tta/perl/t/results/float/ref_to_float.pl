@@ -18,21 +18,21 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
   |target_identifier:{Label1}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Text}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Label1}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:Float\\n}
    *normal_command@end C1 l3
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l5
   |float_number:{1}
@@ -41,20 +41,20 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
   |target_identifier:{Label2}
    *arguments_line C2
     *argument C1
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Label2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:In foat 2.\\n}
    *normal_command@end C1 l7
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l9

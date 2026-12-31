@@ -32,17 +32,17 @@ $result_tree_text{'empty_ref'} = '*document_root C1
    *normal_command@inforef C1 l2
     *argument C3
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text: }
    *normal_command@inforef C2 l3
     *argument C2
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:arg}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

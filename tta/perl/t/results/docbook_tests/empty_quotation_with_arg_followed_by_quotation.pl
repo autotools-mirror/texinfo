@@ -14,28 +14,28 @@ $result_tree_text{'empty_quotation_with_arg_followed_by_quotation'} = '*document
   *normal_command@quotation C2 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:something}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:In quotation\\n}
    *normal_command@end C1 l6
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

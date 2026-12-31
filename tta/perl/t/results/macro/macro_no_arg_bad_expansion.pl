@@ -16,16 +16,16 @@ $result_tree_text{'macro_no_arg_bad_expansion'} = '*document_root C1
    |macro_name:{testone}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:testone}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:res1\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:res1 abc\\n}

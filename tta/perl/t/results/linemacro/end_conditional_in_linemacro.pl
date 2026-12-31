@@ -16,37 +16,37 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
    |macro_name:{lm}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:lm}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\a\\\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifclear C1 l5
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:aa}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
   *paragraph C2
    {normal_text:text\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
      >*argument C4
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:text\\n  @end ifclear}
       >{ignorable_delimiter:}}
@@ -56,27 +56,27 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
     >*normal_command@end C1 l7:@lm
     >|text_arg:{ifclear}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifclear}
       >>SOURCEMARKS
       >>linemacro_expansion<end;1><p:7>
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<1><p:1>
    >*normal_command@ifset C3 l9
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:b}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:@lm {text\\n}
     >*normal_command@end C1 l11
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

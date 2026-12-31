@@ -16,24 +16,24 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l4 {lone node @anchor{iln} a}
  |node_number:{2}
  |target_identifier:{lone-node-a}
   *arguments_line C1
    *argument C6
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:lone node }
     *normal_command@anchor C1 l4
     |target_identifier:{iln}
@@ -41,16 +41,16 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
       {ignorable_delimiter:{}
       {normal_text:iln}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chapter node @anchor{cnl} b}
  |node_number:{3}
  |target_identifier:{chapter-node-b}
   *arguments_line C1
    *argument C6
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter node }
     *normal_command@anchor C1 l6
     |target_identifier:{cnl}
@@ -58,18 +58,18 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
       {ignorable_delimiter:{}
       {normal_text:cnl}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:b}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C6 l7 {chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l9

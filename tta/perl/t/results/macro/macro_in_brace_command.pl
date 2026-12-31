@@ -16,42 +16,42 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
    |macro_name:{foo}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:foo}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:foo-expansion\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{}
    |macro_name:{abar}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:abar}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:bar-expansion\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@bullet l9
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C3
      *normal_command@email C1 l10
       *argument C5
@@ -81,9 +81,9 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
    *normal_command@end C1 l12
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

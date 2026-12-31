@@ -16,7 +16,7 @@ $result_tree_text{'minimal_empty_with_bye'} = '*document_root C2
   *preamble
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

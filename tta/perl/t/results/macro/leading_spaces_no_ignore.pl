@@ -16,17 +16,17 @@ $result_tree_text{'leading_spaces_no_ignore'} = '*document_root C1
    |macro_name:{mymacro}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mymacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:  Some  here\\n}
     {raw:  text\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {spaces_before_paragraph:  }
    >SOURCEMARKS

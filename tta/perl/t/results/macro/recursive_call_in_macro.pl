@@ -16,20 +16,20 @@ $result_tree_text{'recursive_call_in_macro'} = '*document_root C1
    |macro_name:{anorecurse}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:anorecurse}
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@anorecurse{arg}\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

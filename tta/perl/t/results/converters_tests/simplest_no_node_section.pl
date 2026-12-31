@@ -17,9 +17,9 @@ $result_tree_text{'simplest_no_node_section'} = '*document_root C2
    *normal_command@setfilename C1 simplest_no_node_section.texi:l3
    |text_arg:{simplest_no_node_section.info}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:simplest_no_node_section.info}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:This is a very simple texi manual }
@@ -28,7 +28,7 @@ $result_tree_text{'simplest_no_node_section'} = '*document_root C2
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

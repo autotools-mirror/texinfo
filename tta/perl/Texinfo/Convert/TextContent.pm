@@ -56,7 +56,7 @@ my %ignored_types;
 foreach my $type (
             'spaces_before_paragraph',
             'space_after_cmd_before_arg',
-            'ignorable_leading_space',
+            'ignorable_space',
             'ignorable_delimiter',
     ) {
   $ignored_types{$type} = 1;
@@ -220,7 +220,7 @@ sub _convert($$) {
         my $format_arg = $element->{'contents'}->[$start];
         if (exists($format_arg->{'contents'})) {
           foreach my $content (@{$format_arg->{'contents'}}) {
-            if ($content->{'type'} ne 'ignorable_leading_space'
+            if ($content->{'type'} ne 'ignorable_space'
                 and exists($content->{'text'})) {
               $format = $content->{'text'};
               last;

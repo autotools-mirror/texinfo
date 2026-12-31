@@ -15,7 +15,7 @@ $result_tree_text{'empty_line_in_anchor'} = '*document_root C1
    *argument C4
     {ignorable_delimiter:{}
     {normal_text:an}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
     {empty_line:\\n}
   *paragraph C1
    {normal_text:anchor\\n}

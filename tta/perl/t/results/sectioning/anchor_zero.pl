@@ -16,9 +16,9 @@ $result_tree_text{'anchor_zero'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{0}

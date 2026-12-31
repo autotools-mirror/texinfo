@@ -16,11 +16,11 @@ $result_tree_text{'node_empty_direction'} = '*document_root C2
  |target_identifier:{name}
   *arguments_line C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:name}
    *argument C2
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
 ';
 
 

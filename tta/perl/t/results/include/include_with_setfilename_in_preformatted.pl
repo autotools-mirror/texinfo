@@ -14,23 +14,23 @@ $result_tree_text{'include_with_setfilename_in_preformatted'} = '*document_root 
   *normal_command@example C4 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted
    >SOURCEMARKS
    >include<start;1>
     >*normal_command@include C1 l2
     >|text_arg:{included_file_with_setfilename.texi}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:included_file_with_setfilename.texi}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    >setfilename<1>
     >*normal_command@setfilename C1 included_file_with_setfilename.texi:l1
     >|text_arg:{included_file.info}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:included_file.info}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    *preformatted C3
     {empty_line:\\n}
     {normal_text:In included file.\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'include_with_setfilename_in_preformatted'} = '*document_root 
    *normal_command@end C1 l4
    |text_arg:{example}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
 ';
 

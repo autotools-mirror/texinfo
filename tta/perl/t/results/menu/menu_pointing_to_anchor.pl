@@ -16,17 +16,17 @@ $result_tree_text{'menu_pointing_to_anchor'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C8 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text\\n}
@@ -37,12 +37,12 @@ $result_tree_text{'menu_pointing_to_anchor'} = '*document_root C3
     {ignorable_delimiter:{}
     {normal_text:An anchor}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l8
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l9
     {normal_text:* }
     *menu_entry_node C1
@@ -56,9 +56,9 @@ $result_tree_text{'menu_pointing_to_anchor'} = '*document_root C3
    *normal_command@end C1 l10
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

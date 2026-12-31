@@ -15,41 +15,41 @@ $result_tree_text{'ifclear_in_ifset_set'} = '*document_root C1
   *preamble C4
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:a}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l4
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:a}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    >expanded_conditional_command<start;2><p:1>
     >*normal_command@ifclear C1 l5
      >*arguments_line C1
       >*argument C4
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ok}
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >*normal_command@c C1
         >*argument C3
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:- ok, ignored}
-         >{ignorable_leading_space:\\n}
+         >{ignorable_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{junky   - ok, ignored}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:junky   - ok, ignored}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:WRONG - missing @end ifset.}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -14,31 +14,31 @@ $result_tree_text{'quotation_author_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@quotation C3 l2
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
     *preformatted C2
      *normal_command@author C1 l3
      |global_command_number:{1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:Some One}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {normal_text:A quot---ation\\n}
     *normal_command@end C1 l5
     |text_arg:{quotation}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:quotation}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -16,9 +16,9 @@ $result_tree_text{'no_top_node'} = '*document_root C2
  |target_identifier:{node-Top-not-Top-node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:node Top not Top node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

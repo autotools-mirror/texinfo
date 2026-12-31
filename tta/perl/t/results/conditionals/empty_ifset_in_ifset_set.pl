@@ -15,37 +15,37 @@ $result_tree_text{'empty_ifset_in_ifset_set'} = '*document_root C1
   *preamble C2
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:notset}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l4
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:notset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
   *normal_command@verbatim C3 l5
   >SOURCEMARKS
   >expanded_conditional_command<end;1>
    >*normal_command@end C1 l8
    >|text_arg:{ifset}
     >*argument C3
-     >{ignorable_leading_space: }
+     >{ignorable_space: }
      >{normal_text:ifset}
-     >{ignorable_leading_space:\\n}
+     >{ignorable_space:\\n}
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:@ifset\\n}
    *normal_command@end C1 l7
    |text_arg:{verbatim}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

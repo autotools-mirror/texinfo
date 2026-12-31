@@ -13,12 +13,12 @@ $result_tree_text{'command_in_heading_footing'} = '*document_root C1
   *preamble C2
    *normal_command@everyheading C1 l1
     *argument C6
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:something }
      *normal_command@thispage
      {normal_text: }
      *normal_command@thischapternum
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C5
    {normal_text:In text }

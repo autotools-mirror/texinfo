@@ -14,7 +14,7 @@ $result_tree_text{'ref_in_copying_insert_in_chapter'} = '*document_root C7
    *normal_command@copying C3 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C2
      *normal_command@ref C1 l2
       *argument C3
@@ -27,54 +27,54 @@ $result_tree_text{'ref_in_copying_insert_in_chapter'} = '*document_root C7
     *normal_command@end C1 l3
     |text_arg:{copying}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:copying}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l6 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {Intro}
  |node_number:{2}
  |target_identifier:{Intro}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Intro}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C6 l9 {Introduction}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Introduction}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l11
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l13
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l14
     {normal_text:* }
     *menu_entry_node C1
@@ -88,27 +88,27 @@ $result_tree_text{'ref_in_copying_insert_in_chapter'} = '*document_root C7
    *normal_command@end C1 l15
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {GFDL}
  |node_number:{3}
  |target_identifier:{GFDL}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:GFDL}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C2 l18 {GFDL}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:GFDL}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

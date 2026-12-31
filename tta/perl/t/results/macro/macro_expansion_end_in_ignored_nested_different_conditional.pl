@@ -16,18 +16,18 @@ $result_tree_text{'macro_expansion_end_in_ignored_nested_different_conditional'}
    |macro_name:{beginnestedcond}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:beginnestedcond}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@ifset a\\n}
     {raw:@ifclear b\\n}
     {raw:GG\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -39,9 +39,9 @@ $result_tree_text{'macro_expansion_end_in_ignored_nested_different_conditional'}
     >*normal_command@ifset C5 l7:@beginnestedcond
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:a}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:@ifclear b\\n}
      >{raw:GG}
      >>SOURCEMARKS
@@ -50,9 +50,9 @@ $result_tree_text{'macro_expansion_end_in_ignored_nested_different_conditional'}
      >*normal_command@end C1 l8
      >|text_arg:{ifset}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
 ';
 
 

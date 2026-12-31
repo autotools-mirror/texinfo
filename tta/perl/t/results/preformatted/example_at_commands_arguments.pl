@@ -14,7 +14,7 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C3
     *argument C14
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:some  thing }
      *normal_command@^ C1 l1
       *argument C1
@@ -52,7 +52,7 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
     *argument C3
      {ignorable_delimiter:,}
      {normal_text:0}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C3
     {normal_text:example with }
     *normal_command@@
@@ -60,9 +60,9 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

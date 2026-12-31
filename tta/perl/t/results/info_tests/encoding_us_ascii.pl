@@ -18,18 +18,18 @@ $result_tree_text{'encoding_us_ascii'} = '*document_root C2
    |input_encoding_name:{us-ascii}
    |text_arg:{US-ASCII}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:US-ASCII}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C2 l4 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

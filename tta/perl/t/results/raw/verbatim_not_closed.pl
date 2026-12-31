@@ -14,7 +14,7 @@ $result_tree_text{'verbatim_not_closed'} = '*document_root C1
   *normal_command@verbatim C6 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:\\n}
    {raw:some verbatim @\\n}
    {raw:\\n}

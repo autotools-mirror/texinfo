@@ -14,7 +14,7 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C41
     {normal_text:at}
     *normal_command@@
@@ -39,7 +39,7 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
       {normal_text:ABC}
      *argument C4
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:aaa bb cc}
       {ignorable_delimiter:}}
     {normal_text:acronym.\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
       {normal_text:somebody}
      *argument C4
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:mali}
       {ignorable_delimiter:}}
     {normal_text:email.\\n}
@@ -95,15 +95,15 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
     {normal_text:star.\\n}
     {normal_text:noindent}
     *normal_command@noindent l12
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after noindent\\n}
     {normal_text:sp}
     *normal_command@sp C1 l13
     |misc_args:A{4}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:4}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {normal_text:anchor}
     *normal_command@anchor C1 l14
     |target_identifier:{anchor}
@@ -116,15 +116,15 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
     *index_entry_command@cindex C1 l15
     |index_entry:I{cp,1}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:index}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l16
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

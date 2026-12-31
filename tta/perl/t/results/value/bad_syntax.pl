@@ -15,46 +15,46 @@ $result_tree_text{'bad_syntax'} = '*document_root C1
   *preamble C11
    *normal_command@set C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C1
     *argument C1
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:?}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw::-/ hey!}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:a@b}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw::-" bad}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:} no}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@clear C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:aaa ggg}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@clear C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:and{other}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:gurgl\\n}

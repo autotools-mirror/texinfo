@@ -16,14 +16,14 @@ $result_tree_text{'space_at_menu_end'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C3
@@ -41,9 +41,9 @@ $result_tree_text{'space_at_menu_end'} = '*document_root C2
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:A para.\\n}

@@ -18,20 +18,20 @@ $result_tree_text{'cpp_directives_in_macro'} = '*document_root C1
    |macro_name:{simplemacro}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:simplemacro}
      *argument C4
       {ignorable_delimiter:{}
       {raw:out}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\out\\\\n}
     *normal_command@end C1 cpp_directives_in_macro.texi:l4
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:#line 100 "in_arg_file"\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'cpp_directives_in_macro'} = '*document_root C1
     >*macro_call@simplemacro C1
      >*argument C4
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
       >{raw:#line 100 "in_arg_file"\\n\\n@unknownin\\n}
       >{ignorable_delimiter:}}
   {empty_line:\\n}

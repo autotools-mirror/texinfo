@@ -18,21 +18,21 @@ $result_tree_text{'macro_in_menu_comment_like_entry'} = '*document_root C1
    |macro_name:{emptystring}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:emptystring}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@menu C3 l6
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_comment C1
     *preformatted C4
      {normal_text:* a5}
@@ -71,15 +71,15 @@ $result_tree_text{'macro_in_menu_comment_like_entry'} = '*document_root C1
      {normal_text:: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:c}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

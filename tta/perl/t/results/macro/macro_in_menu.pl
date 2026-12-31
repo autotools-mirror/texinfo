@@ -18,101 +18,101 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
    |macro_name:{astar}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:astar}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:*\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l6
    |formal_args:A{}
    |macro_name:{starspaces}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:starspaces}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:* \\n}
     *normal_command@end C1 l8
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l10
    |formal_args:A{}
    |macro_name:{spaces}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:spaces}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:  \\n}
     *normal_command@end C1 l12
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l14
    |formal_args:A{}
    |macro_name:{aspace}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:aspace}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw: \\n}
     *normal_command@end C1 l16
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l18
    |formal_args:A{}
    |macro_name:{twocolon}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:twocolon}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:::\\n}
     *normal_command@end C1 l20
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l22
    |formal_args:A{}
    |macro_name:{acolon}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:acolon}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw::\\n}
     *normal_command@end C1 l24
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@menu C8 l26
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l27
     {normal_text:* }
     >SOURCEMARKS
@@ -243,9 +243,9 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
    *normal_command@end C1 l34
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

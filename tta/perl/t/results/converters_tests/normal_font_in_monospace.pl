@@ -14,7 +14,7 @@ $result_tree_text{'normal_font_in_monospace'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C3
     {normal_text:in example }
     *normal_command@r C1 l2
@@ -31,9 +31,9 @@ $result_tree_text{'normal_font_in_monospace'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@command C1 l5

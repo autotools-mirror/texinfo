@@ -14,30 +14,30 @@ $result_tree_text{'raw'} = '*document_root C1
    *normal_command@tex C3 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C1
      {normal_text:in <tex>\\n}
     *normal_command@end C1 l3
     |text_arg:{tex}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:tex}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:Para\\n}
    *normal_command@xml C3 l6
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C1
      {normal_text:<in />\\n}
     *normal_command@end C1 l8
     |text_arg:{xml}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:xml}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

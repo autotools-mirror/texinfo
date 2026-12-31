@@ -16,30 +16,30 @@ $result_tree_text{'double_macro_definition'} = '*document_root C1
    |macro_name:{foo}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:foo}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C2 l4
    |formal_args:A{}
    |macro_name:{foo}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:foo}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

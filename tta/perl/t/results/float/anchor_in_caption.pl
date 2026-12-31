@@ -16,25 +16,25 @@ $result_tree_text{'anchor_in_caption'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C5 l2 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l4
   |float_type:{fl}
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fl}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C5 l6
   |float_number:{1}
@@ -43,13 +43,13 @@ $result_tree_text{'anchor_in_caption'} = '*document_root C3
   |target_identifier:{label}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:fl}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:label}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:In float.\\n}
    *normal_command@caption C1 l8
@@ -64,13 +64,13 @@ $result_tree_text{'anchor_in_caption'} = '*document_root C3
         {normal_text:in anchor}
         {ignorable_delimiter:}}
      {ignorable_delimiter:}}
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -89,7 +89,7 @@ foreach my $ignored_brace_command ('anchor', 'namedanchor', 'footnote',
 my %ignored_text_types;
 foreach my $type (
             'spaces_before_paragraph',
-            'ignorable_leading_space',
+            'ignorable_space',
             'ignorable_delimiter',
     ) {
   $ignored_text_types{$type} = 1;

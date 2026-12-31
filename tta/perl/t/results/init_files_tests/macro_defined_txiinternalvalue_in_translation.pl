@@ -14,16 +14,16 @@ $result_tree_text{'macro_defined_txiinternalvalue_in_translation'} = '*document_
   *normal_command@sp C1 l1
   |misc_args:A{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l3
   |misc_args:A{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

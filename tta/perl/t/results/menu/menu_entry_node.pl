@@ -14,7 +14,7 @@ $result_tree_text{'menu_entry_node'} = '*document_root C1
   *normal_command@menu C6 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l2
     {normal_text:* }
     *menu_entry_node C4
@@ -76,9 +76,9 @@ $result_tree_text{'menu_entry_node'} = '*document_root C1
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

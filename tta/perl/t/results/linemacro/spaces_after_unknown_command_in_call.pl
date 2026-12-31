@@ -16,55 +16,55 @@ $result_tree_text{'spaces_after_unknown_command_in_call'} = '*document_root C1
    |macro_name:{mylinecommand}
     *arguments_line C4
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mylinecommand}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:first}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:second}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:rest}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@defblock\\n}
     {raw:@defline category \\first\\ A \\second\\ B \\rest\\\\n}
     {raw:@end defblock\\n}
     *normal_command@end C1 l5
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mylinecommand C3
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:@abc}
      >*argument C4
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:d}
       >{ignorable_delimiter:}}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:@ringaccent b rest}
   *normal_command@defblock C3 l7:@mylinecommand
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@defline C1 l7:@mylinecommand
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *argument C13
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:category}
@@ -91,15 +91,15 @@ $result_tree_text{'spaces_after_unknown_command_in_call'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:rest}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l7:@mylinecommand
    |text_arg:{defblock}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defblock}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:8>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

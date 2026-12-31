@@ -17,9 +17,9 @@ $result_tree_text{'macro_definition_in_include'} = '*document_root C1
     >*normal_command@include C1 l1
     >|text_arg:{macro_included.texi}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:macro_included.texi}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    *normal_command@macro C3 macro_included.texi:l1
    |formal_args:A{}
    |macro_name:{themacro}
@@ -27,16 +27,16 @@ $result_tree_text{'macro_definition_in_include'} = '*document_root C1
    >include<end;1>
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:themacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:in themacro\\n}
     *normal_command@end C1 macro_included.texi:l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:Call macro\\n}

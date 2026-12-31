@@ -16,19 +16,19 @@ $result_tree_text{'nested_macros'} = '*document_root C1
    |macro_name:{truc}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:truc}
-      {ignorable_leading_space:   }
+      {ignorable_space:   }
      *argument C3
       {ignorable_delimiter:{}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:arg}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space:  }
+      {ignorable_space:  }
       {raw:ex}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:in macro \\arg\\\\n}
     {raw:@macro othermacro \\n}
     {raw:other macro\\n}
@@ -38,9 +38,9 @@ $result_tree_text{'nested_macros'} = '*document_root C1
     *normal_command@end C1 l8
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

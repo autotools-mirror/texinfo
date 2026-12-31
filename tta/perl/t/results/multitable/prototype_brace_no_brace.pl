@@ -15,17 +15,17 @@ $result_tree_text{'prototype_brace_no_brace'} = '*document_root C1
   |max_columns:{1}
    *arguments_line C1
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l1
       {normal_text:aa}
      {normal_text: bb}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

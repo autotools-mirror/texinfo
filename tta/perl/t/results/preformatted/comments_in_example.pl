@@ -16,68 +16,68 @@ $result_tree_text{'comments_in_example'} = '*document_root C1
   *normal_command@example C3 l2
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
    *preformatted C4
     {normal_text:line }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {normal_text:second line }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Example with comments 1 line\\n}
   *normal_command@example C3 l8
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C2
     {normal_text:line }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Example with newline after comment\\n}
   *normal_command@example C3 l13
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C4
     {normal_text:line }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
     {normal_text:second line\\n}
    *normal_command@end C1 l17
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

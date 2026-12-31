@@ -13,7 +13,7 @@ $result_tree_text{'space_in_setfilename'} = '*document_root C2
   *preamble C2
    *normal_command@setfilename C1 l1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@ 
      *normal_command@verb C1 l1
       *argument C5
@@ -23,16 +23,16 @@ $result_tree_text{'space_in_setfilename'} = '*document_root C2
        {ignorable_delimiter::}
        {ignorable_delimiter:}}
      *normal_command@ 
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

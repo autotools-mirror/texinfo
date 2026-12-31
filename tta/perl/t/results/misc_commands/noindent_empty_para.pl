@@ -12,7 +12,7 @@ $result_tree_text{'noindent_empty_para'} = '*document_root C1
  *before_node_section C2
   *preamble C3
    *normal_command@noindent l1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:aaa\\n}

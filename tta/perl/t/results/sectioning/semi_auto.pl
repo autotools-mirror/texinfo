@@ -16,22 +16,22 @@ $result_tree_text{'semi_auto'} = '*document_root C9
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l2 {Top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -55,32 +55,32 @@ $result_tree_text{'semi_auto'} = '*document_root C9
    *normal_command@end C1 l7
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Chap1}
  |node_number:{2}
  |target_identifier:{Chap1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 l10 {Chapter 1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter 1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l12
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l13
     {normal_text:* }
     *menu_entry_node C1
@@ -94,34 +94,34 @@ $result_tree_text{'semi_auto'} = '*document_root C9
    *normal_command@end C1 l14
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {Sec in chapter}
  |node_number:{3}
  |target_identifier:{Sec-in-chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Sec in chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C2 l17 {Sec in chapter}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Sec in chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l19 {Section non auto}
  |node_number:{4}
  |target_identifier:{Section-non-auto}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Section non auto}
    *argument C1
     {ignorable_delimiter:,}
@@ -129,24 +129,24 @@ $result_tree_text{'semi_auto'} = '*document_root C9
    |node_content:A{2|2}
    |normalized_target:{Chap1}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap1}
    *argument C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C1 l20 {Section}
  |section_heading_number:{1.2}
  |section_level:{2}
  |section_number:{4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

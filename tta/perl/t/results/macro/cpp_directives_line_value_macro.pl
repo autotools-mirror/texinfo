@@ -18,20 +18,20 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    |macro_name:{vvv}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:vvv}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:#line 30 "toto"\\n}
     *normal_command@end C1 cpp_directives_line_value_macro.texi:l4
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:#line 30 "toto"\\n}
@@ -48,20 +48,20 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
   |macro_name:{machash}
    *arguments_line C2
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:machash}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C3
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:#\\n}
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l10
    |text_arg:{macro}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:macro}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:# 130\\n}
@@ -78,21 +78,21 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
   |macro_name:{numberfileflag}
    *arguments_line C2
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:numberfileflag}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C4
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:\\arg\\ "titi" 3\\arg\\\\n}
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l16
    |text_arg:{macro}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:macro}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:# 900 "titi" 3900\\n}
@@ -107,12 +107,12 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@set C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:hash}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:#}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:#line 71 "example.c"\\n}

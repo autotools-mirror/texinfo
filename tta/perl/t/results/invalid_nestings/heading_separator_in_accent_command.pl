@@ -21,7 +21,7 @@ $result_tree_text{'heading_separator_in_accent_command'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@oddfooting C1 l3
    *argument C9
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a }
     *normal_command@|
     {normal_text: }
@@ -33,7 +33,7 @@ $result_tree_text{'heading_separator_in_accent_command'} = '*document_root C1
     {normal_text: }
     *normal_command@|
     {normal_text: b}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

@@ -16,16 +16,16 @@ $result_tree_text{'anchor_in_menu_on_sectioning_command_line'} = '*document_root
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l2 {chapter @anchor{ggg} after}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
    *argument C6
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter }
     *normal_command@anchor C1 l2
     |target_identifier:{ggg}
@@ -33,14 +33,14 @@ $result_tree_text{'anchor_in_menu_on_sectioning_command_line'} = '*document_root
       {ignorable_delimiter:{}
       {normal_text:ggg}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -54,9 +54,9 @@ $result_tree_text{'anchor_in_menu_on_sectioning_command_line'} = '*document_root
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -16,13 +16,13 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@asis C1 l3
      *argument C2
       {ignorable_delimiter:{}
@@ -33,14 +33,14 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
       {ignorable_delimiter:{}
       {normal_text:toto}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:a\\n}
   {empty_line:\\n}
   *normal_command@center C1 l7
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@asis C1 l7
      *argument C2
       {ignorable_delimiter:{}
@@ -55,7 +55,7 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

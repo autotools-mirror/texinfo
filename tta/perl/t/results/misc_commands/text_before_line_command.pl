@@ -15,9 +15,9 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
    {normal_text:before title }
    *normal_command@title C1 l1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:the title}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:i}
@@ -26,9 +26,9 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
  |target_identifier:{LD-Version-Scripts}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:LD Version Scripts}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:--- }
  *normal_command@chapter C6 l4 {LD Version Scripts}
@@ -37,36 +37,36 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:LD Version Scripts}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:ddd }
   *normal_command@contents C1 l6
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l8
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C3
     {normal_text:aaa }
     *normal_command@author C1 l9
     |global_command_number:{1}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:quotation author}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {normal_text:quotation\\n}
    *normal_command@end C1 l11
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

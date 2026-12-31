@@ -460,12 +460,11 @@ sub _convert($$$;$) {
       ($result, $last_position, $current_smark)
         = _handle_source_marks($element, $type, $inputs, $current_smark);
       if (!defined($current_smark)) {
-        if ($type eq 'spaces' or $type eq 'ignorable_leading_space') {
-          my ($inserted, $status)
-                  = Texinfo::element_attribute_integer($element,
-                                               'added_for_definition');
-          next if ($inserted);
-        }
+        my ($added, $status)
+                = Texinfo::element_attribute_integer($element,
+                                             'added_for_definition');
+        next if ($added);
+
         my $text = _decode(Texinfo::element_text($element));
         $$result .= _text($text, $last_position, $type);
       }

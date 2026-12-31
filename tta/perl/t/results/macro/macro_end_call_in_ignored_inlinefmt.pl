@@ -16,16 +16,16 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmt'} = '*document_root C1
    |macro_name:{startfmt}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:startfmt}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:Para @inlinefmt{tex, inT\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:Para }

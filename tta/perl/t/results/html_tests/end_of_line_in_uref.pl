@@ -20,7 +20,7 @@ $result_tree_text{'end_of_line_in_uref'} = '*document_root C1
      {normal_text:Spelling}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:terminology and markup}
      {ignorable_delimiter:}}
    {normal_text: section.}

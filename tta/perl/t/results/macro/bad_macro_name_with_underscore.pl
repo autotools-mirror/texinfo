@@ -16,25 +16,25 @@ $result_tree_text{'bad_macro_name_with_underscore'} = '*document_root C1
    |macro_name:{the_macro}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:the_macro}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:arg1}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:arg2}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:In macro\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

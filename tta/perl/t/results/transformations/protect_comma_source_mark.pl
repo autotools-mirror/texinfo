@@ -16,29 +16,29 @@ $result_tree_text{'protect_comma_source_mark'} = '*document_root C1
    |macro_name:{vvv}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:vvv}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:some text ,,\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:punct}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:,,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C8
    {normal_text:There is some text }

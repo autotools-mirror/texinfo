@@ -17,7 +17,7 @@ $result_tree_text{'ampchar'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{defop}
     *argument C11
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *bracketed_arg C1 l1
        {normal_text:Constructor}
@@ -40,13 +40,13 @@ $result_tree_text{'ampchar'} = '*document_root C1
          *normal_command@&
          {ignorable_delimiter:}}
      {delimiter:)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{defop}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defop}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *paragraph C11
    {normal_text:& }
    *normal_command@&

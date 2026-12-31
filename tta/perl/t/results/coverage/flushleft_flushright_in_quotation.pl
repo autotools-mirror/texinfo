@@ -16,40 +16,40 @@ $result_tree_text{'flushleft_flushright_in_quotation'} = '*document_root C1
   *normal_command@quotation C5 l2
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@flushleft C4 l3
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {spaces_before_paragraph:   }
     *paragraph C1
      {normal_text:f l\\n}
     *normal_command@end C1 l5
     |text_arg:{flushleft}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:flushleft}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@flushright C4 l7
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {spaces_before_paragraph:  }
     *paragraph C1
      {normal_text:f r\\n}
     *normal_command@end C1 l9
     |text_arg:{flushright}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:flushright}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

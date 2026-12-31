@@ -18,16 +18,16 @@ $result_tree_text{'recursive_call_in_rmacro'} = '*document_root C1
    |macro_name:{rec}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:rec}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@rec{}\\n}
     *normal_command@end C1 l4
     |text_arg:{rmacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:rmacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

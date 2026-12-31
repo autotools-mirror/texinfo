@@ -16,36 +16,36 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l4
   |formal_args:A{}
   |macro_name:{othermacro}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:othermacro}
     *argument C3
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:Other macro\\n}
    *normal_command@end C1 l6
    |text_arg:{macro}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:macro}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chap}
  |node_isindex:{1}
@@ -53,23 +53,23 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C36 l9 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@html C3 l11
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *rawpreformatted C5
     {normal_text:<b>in b}
     *normal_command@footnote C1 l12
@@ -86,13 +86,13 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
       {ignorable_delimiter:{}
       {normal_text:anchor in html}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
    *normal_command@end C1 l14
    |text_arg:{html}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:html}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *paragraph C3
    *normal_command@kbd C1 l15
     *argument C3
@@ -111,7 +111,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   *normal_command@tex C3 l17
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *elided_rawpreformatted C43
     {raw:@kbdinputstyle code\\n}
     {raw:in tex@footnote{footnote in tex}\\n}
@@ -159,9 +159,9 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    *normal_command@end C1 l61
    |text_arg:{tex}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:tex}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
@@ -204,9 +204,9 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{fn,1}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:fentry2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   {spaces_before_paragraph: }
   *paragraph C1
@@ -216,24 +216,24 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@printindex C1 l77
   |global_command_number:{2}
   |misc_args:A{fn}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fn}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l79
   |float_type:{Figs}
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Figs}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@acronym C1 l81

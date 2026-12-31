@@ -18,9 +18,9 @@ $result_tree_text{'sections'} = '*document_root C2
  |target_identifier:{a-chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

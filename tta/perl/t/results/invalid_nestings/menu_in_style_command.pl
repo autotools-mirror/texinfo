@@ -16,9 +16,9 @@ $result_tree_text{'menu_in_style_command'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l3
@@ -28,7 +28,7 @@ $result_tree_text{'menu_in_style_command'} = '*document_root C2
   *normal_command@menu C3 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C3
@@ -43,9 +43,9 @@ $result_tree_text{'menu_in_style_command'} = '*document_root C2
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

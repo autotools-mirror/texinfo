@@ -16,91 +16,91 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
    |macro_name:{param}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:param}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:param}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:type}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@defline Parameter @var{\\param\\} @code{ : \\type\\}\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@linemacro C3 l4
    |formal_args:A{param|type}
    |macro_name:{returns}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:returns}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:param}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:type}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@defline {Return Value} @var{\\param\\} @code{ : \\type\\}\\n}
     *normal_command@end C1 l6
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@linemacro C3 l7
    |formal_args:A{exception}
    |macro_name:{raises}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:raises}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:exception}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@defline {Exception} \\exception\\\\n}
     *normal_command@end C1 l9
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:txidefnamenospace}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@clear C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:txicodevaristt}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@defblock C4 l14
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@defline C1 l15
    |def_command:{defline}
    |omit_def_name_space:{1}
    |original_def_cmdname:{defline}
     *argument C21
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Function}
@@ -150,7 +150,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          {normal_text:None}
          {ignorable_delimiter:}}
      {delimiter:)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C4
     *paragraph C1
      {normal_text:Compute the one-dimensional discrete Fourier Transform.\\n}
@@ -162,18 +162,18 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >linemacro_expansion<start;1>
        >*linemacro_call@param C2
         >*argument C2
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:a}
         >*argument C2
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:array_like}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@defline C1 l19:@param
      |def_command:{defline}
      |omit_def_name_space:{1}
      |original_def_cmdname:{defline}
       *argument C7
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *def_category C1
         *def_line_arg C1
          {normal_text:Parameter}
@@ -195,7 +195,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
            {ignorable_delimiter:{}
            {normal_text: : array_like}
            {ignorable_delimiter:}}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *def_item C2
       *paragraph C1
        {normal_text:Input array, can be complex.\\n}
@@ -204,17 +204,17 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >linemacro_expansion<start;2><p:1>
        >*linemacro_call@param C2
         >*argument C2
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:n}
         >*argument C2
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:int, optional}
      *normal_command@defline C1 l22:@param
      |def_command:{defline}
      |omit_def_name_space:{1}
      |original_def_cmdname:{defline}
       *argument C7
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *def_category C1
         *def_line_arg C1
          {normal_text:Parameter}
@@ -236,7 +236,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
            {ignorable_delimiter:{}
            {normal_text: : int, optional}
            {ignorable_delimiter:}}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *def_item C2
       *paragraph C4
        {normal_text:Length of the transformed axis of the output.\\n}
@@ -252,17 +252,17 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >linemacro_expansion<start;3><p:1>
        >*linemacro_call@param C2
         >*argument C2
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:axis}
         >*argument C2
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:int, optional}
      *normal_command@defline C1 l26:@param
      |def_command:{defline}
      |omit_def_name_space:{1}
      |original_def_cmdname:{defline}
       *argument C7
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *def_category C1
         *def_line_arg C1
          {normal_text:Parameter}
@@ -284,7 +284,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
            {ignorable_delimiter:{}
            {normal_text: : int, optional}
            {ignorable_delimiter:}}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *def_item C2
       *paragraph C1
        {normal_text:Axis over which to compute the FFT.\\n}
@@ -293,17 +293,17 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >linemacro_expansion<start;4><p:1>
        >*linemacro_call@returns C2
         >*argument C2
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:out}
         >*argument C2
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:complex ndarray}
      *normal_command@defline C1 l29:@returns
      |def_command:{defline}
      |omit_def_name_space:{1}
      |original_def_cmdname:{defline}
       *argument C7
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *def_category C1
         *bracketed_arg C1 l29:@returns
          {normal_text:Return Value}
@@ -325,7 +325,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
            {ignorable_delimiter:{}
            {normal_text: : complex ndarray}
            {ignorable_delimiter:}}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *def_item C2
       *paragraph C1
        {normal_text:The truncated or zero-padded input.\\n}
@@ -334,14 +334,14 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >linemacro_expansion<start;5><p:1>
        >*linemacro_call@raises C1
         >*argument C2
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:IndexError}
      *normal_command@defline C1 l32:@raises
      |def_command:{defline}
      |omit_def_name_space:{1}
      |original_def_cmdname:{defline}
       *argument C5
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *def_category C1
         *bracketed_arg C1 l32:@raises
          {normal_text:Exception}
@@ -351,7 +351,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
          {normal_text:IndexError}
          >SOURCEMARKS
          >linemacro_expansion<end;5><p:10>
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *def_item C2
       *paragraph C5
        {normal_text:If }
@@ -371,16 +371,16 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *normal_command@end C1 l35
      |text_arg:{defblock}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:defblock}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     {empty_line:\\n}
    *normal_command@end C1 l37
    |text_arg:{defblock}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defblock}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

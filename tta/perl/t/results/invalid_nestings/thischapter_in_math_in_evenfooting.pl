@@ -15,14 +15,14 @@ $result_tree_text{'thischapter_in_math_in_evenfooting'} = '*document_root C1
   *preamble C1
    *normal_command@evenfooting C1 l2
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@math C1 l2
       *argument C4
        {ignorable_delimiter:{}
        {normal_text:aa }
        *normal_command@thischapter
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

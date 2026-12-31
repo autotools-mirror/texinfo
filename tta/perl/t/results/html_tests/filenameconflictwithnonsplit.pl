@@ -16,17 +16,17 @@ $result_tree_text{'filenameconflictwithnonsplit'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C5 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l4
   |target_identifier:{filenameconflictwithnonsplit}
@@ -34,7 +34,7 @@ $result_tree_text{'filenameconflictwithnonsplit'} = '*document_root C3
     {ignorable_delimiter:{}
     {normal_text:filenameconflictwithnonsplit}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

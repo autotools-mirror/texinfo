@@ -16,26 +16,26 @@ $result_tree_text{'verb_with_arobase_in_macro_call'} = '*document_root C1
    |macro_name:{showarg}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:showarg}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:first: \\a\\\\n}
     {raw:second: \\b\\\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C6
    {normal_text:first: }
@@ -47,7 +47,7 @@ $result_tree_text{'verb_with_arobase_in_macro_call'} = '*document_root C1
       >{raw:@verb{, commas ,}}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:@verb{@ arobase @}}
       >{ignorable_delimiter:}}
    *normal_command@verb C1 l6:@showarg

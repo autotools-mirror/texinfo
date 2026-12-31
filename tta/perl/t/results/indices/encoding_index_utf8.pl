@@ -18,26 +18,26 @@ $result_tree_text{'encoding_index_utf8'} = '*document_root C5
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:utf-8}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 encoding_index_utf8.texi:l4 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 encoding_index_utf8.texi:l5 {encoding index utf8}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:encoding index utf8}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C59 encoding_index_utf8.texi:l7 {chap}
  |node_isindex:{1}
@@ -45,22 +45,22 @@ $result_tree_text{'encoding_index_utf8'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l9
   |element_node:{chap}
   |index_entry:I{cp,1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:é é}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l10
   |element_node:{chap}
   |index_entry:I{cp,2}
    *argument C7
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@" C1 encoding_index_utf8.texi:l10
      *argument C3
       {ignorable_delimiter:{}
@@ -82,12 +82,12 @@ $result_tree_text{'encoding_index_utf8'} = '*document_root C5
       {ignorable_delimiter:{}
       {normal_text:i}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l11
   |element_node:{chap}
   |index_entry:I{cp,3}
    *argument C8
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@^ C1 encoding_index_utf8.texi:l11
      *argument C1
       {normal_text:i}
@@ -104,228 +104,228 @@ $result_tree_text{'encoding_index_utf8'} = '*document_root C5
     *normal_command@^ C1 encoding_index_utf8.texi:l11
      *argument C1
       {normal_text:i}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l12
   |element_node:{chap}
   |index_entry:I{cp,4}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l13
   |element_node:{chap}
   |index_entry:I{cp,5}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:b}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l14
   |element_node:{chap}
   |index_entry:I{cp,6}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:c}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l15
   |element_node:{chap}
   |index_entry:I{cp,7}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:d}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l16
   |element_node:{chap}
   |index_entry:I{cp,8}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:e}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l17
   |element_node:{chap}
   |index_entry:I{cp,9}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:f}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l18
   |element_node:{chap}
   |index_entry:I{cp,10}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:g}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l19
   |element_node:{chap}
   |index_entry:I{cp,11}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:h}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l20
   |element_node:{chap}
   |index_entry:I{cp,12}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:i}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l21
   |element_node:{chap}
   |index_entry:I{cp,13}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:j}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l22
   |element_node:{chap}
   |index_entry:I{cp,14}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:k}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l23
   |element_node:{chap}
   |index_entry:I{cp,15}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:l}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l24
   |element_node:{chap}
   |index_entry:I{cp,16}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:m}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l25
   |element_node:{chap}
   |index_entry:I{cp,17}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:n}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l26
   |element_node:{chap}
   |index_entry:I{cp,18}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:o}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l27
   |element_node:{chap}
   |index_entry:I{cp,19}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:p}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l28
   |element_node:{chap}
   |index_entry:I{cp,20}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:q}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l29
   |element_node:{chap}
   |index_entry:I{cp,21}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:r}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l30
   |element_node:{chap}
   |index_entry:I{cp,22}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:s}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l31
   |element_node:{chap}
   |index_entry:I{cp,23}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:t}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l32
   |element_node:{chap}
   |index_entry:I{cp,24}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:u}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l33
   |element_node:{chap}
   |index_entry:I{cp,25}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:v}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l34
   |element_node:{chap}
   |index_entry:I{cp,26}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:w}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l35
   |element_node:{chap}
   |index_entry:I{cp,27}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:x}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l36
   |element_node:{chap}
   |index_entry:I{cp,28}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:y}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l37
   |element_node:{chap}
   |index_entry:I{cp,29}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:z}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l38
   |element_node:{chap}
   |index_entry:I{cp,30}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:A}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l39
   |element_node:{chap}
   |index_entry:I{cp,31}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:B}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l40
   |element_node:{chap}
   |index_entry:I{cp,32}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@l C1 encoding_index_utf8.texi:l40
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l41
   |element_node:{chap}
   |index_entry:I{cp,33}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@L C1 encoding_index_utf8.texi:l41
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l42
   |element_node:{chap}
   |index_entry:I{cp,34}
    *argument C6
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@dotless C1 encoding_index_utf8.texi:l42
      *argument C3
       {ignorable_delimiter:{}
@@ -338,12 +338,12 @@ $result_tree_text{'encoding_index_utf8'} = '*document_root C5
       {normal_text:i}
       {ignorable_delimiter:}}
     {normal_text: (dotless)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l43
   |element_node:{chap}
   |index_entry:I{cp,35}
    *argument C6
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@^ C1 encoding_index_utf8.texi:l43
      *argument C3
       {ignorable_delimiter:{}
@@ -364,188 +364,188 @@ $result_tree_text{'encoding_index_utf8'} = '*document_root C5
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
     {normal_text: (dotless)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l44
   |element_node:{chap}
   |index_entry:I{cp,36}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@ss C1 encoding_index_utf8.texi:l44
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l45
   |element_node:{chap}
   |index_entry:I{cp,37}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@euro C1 encoding_index_utf8.texi:l45
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l46
   |element_node:{chap}
   |index_entry:I{cp,38}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@AE C1 encoding_index_utf8.texi:l46
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l47
   |element_node:{chap}
   |index_entry:I{cp,39}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@exclamdown C1 encoding_index_utf8.texi:l47
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l48
   |element_node:{chap}
   |index_entry:I{cp,40}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@TH C1 encoding_index_utf8.texi:l48
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l49
   |element_node:{chap}
   |index_entry:I{cp,41}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@DH C1 encoding_index_utf8.texi:l49
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l50
   |element_node:{chap}
   |index_entry:I{cp,42}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@textdegree C1 encoding_index_utf8.texi:l50
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l51
   |element_node:{chap}
   |index_entry:I{cp,43}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:0}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l52
   |element_node:{chap}
   |index_entry:I{cp,44}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:9}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l53
   |element_node:{chap}
   |index_entry:I{cp,45}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@quotedblleft C1 encoding_index_utf8.texi:l53
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l54
   |element_node:{chap}
   |index_entry:I{cp,46}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@geq C1 encoding_index_utf8.texi:l54
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l55
   |element_node:{chap}
   |index_entry:I{cp,47}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@comma C1 encoding_index_utf8.texi:l55
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l56
   |element_node:{chap}
   |index_entry:I{cp,48}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:``}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l57
   |element_node:{chap}
   |index_entry:I{cp,49}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:`}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l58
   |element_node:{chap}
   |index_entry:I{cp,50}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:\'}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l59
   |element_node:{chap}
   |index_entry:I{cp,51}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:\'\'}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l60
   |element_node:{chap}
   |index_entry:I{cp,52}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:"}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l61
   |element_node:{chap}
   |index_entry:I{cp,53}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@@
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l62
   |element_node:{chap}
   |index_entry:I{cp,54}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:--}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l63
   |element_node:{chap}
   |index_entry:I{cp,55}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:---}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 encoding_index_utf8.texi:l65
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

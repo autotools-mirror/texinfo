@@ -15,211 +15,211 @@ $result_tree_text{'multitable'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l1
       {normal_text:truc}
      {normal_text:    }
      *bracketed_arg C1 l1
       {normal_text:bidule}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C2
     *row C2
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:truc }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:bidule\\n}
     *row C2
     |row_number:{2}
      *normal_command@item C2 l3
      |cell_number:{1}
-      {ignorable_leading_space:   }
+      {ignorable_space:   }
       *paragraph C1
        {normal_text:truc2     }
      *normal_command@tab C2 l3
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:bidule2\\n}
    *normal_command@end C1 l4
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C4 l6
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l6
       {normal_text:t}
      {normal_text:    }
      *bracketed_arg C1 l6
       {normal_text:b}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C13
     *row C2
     |row_number:{1}
      *normal_command@item C2 l7
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:AAAAAAAAAAAA }
      *normal_command@tab C2 l7
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:BBBBBBBBBBBBBBB\\n}
     *row C2
     |row_number:{2}
      *normal_command@item C2 l8
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:A }
      *normal_command@tab C2 l8
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:B\\n}
     *row C2
     |row_number:{3}
      *normal_command@item C2 l9
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:AA }
      *normal_command@tab C2 l9
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:BB\\n}
     *row C2
     |row_number:{4}
      *normal_command@item C2 l10
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:AAA }
      *normal_command@tab C2 l10
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:BBB\\n}
     *row C2
     |row_number:{5}
      *normal_command@item C2 l11
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:AAAA }
      *normal_command@tab C2 l11
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:BBBB\\n}
     *row C2
     |row_number:{6}
      *normal_command@item C2 l12
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:1 1 }
      *normal_command@tab C2 l12
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:1 2B\\n}
     *row C2
     |row_number:{7}
      *normal_command@item C2 l13
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:1 3BB }
      *normal_command@tab C2 l13
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:1 4BBB\\n}
     *row C2
     |row_number:{8}
      *normal_command@item C2 l14
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:2A 1 }
      *normal_command@tab C2 l14
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:AA AA\\n}
     *row C2
     |row_number:{9}
      *normal_command@item C2 l15
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:2A 3BB }
      *normal_command@tab C2 l15
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:2A 4BBB\\n}
     *row C2
     |row_number:{10}
      *normal_command@item C2 l16
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:3AA 1 }
      *normal_command@tab C2 l16
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:3AA 2B\\n}
     *row C2
     |row_number:{11}
      *normal_command@item C2 l17
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:3AA 3BB }
      *normal_command@tab C2 l17
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:3AA 4BBB\\n}
     *row C2
     |row_number:{12}
      *normal_command@item C2 l18
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:4AAA 1 }
      *normal_command@tab C2 l18
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:4AAA 2B\\n}
     *row C2
     |row_number:{13}
      *normal_command@item C2 l19
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:4AAA 3BB }
      *normal_command@tab C2 l19
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:4AAA 4BBB\\n}
    *multitable_head C1
@@ -227,90 +227,90 @@ $result_tree_text{'multitable'} = '*document_root C1
     |row_number:{14}
      *normal_command@headitem C2 l20
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:he }
      *normal_command@tab C2 l20
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:th\\n}
    *normal_command@end C1 l21
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l23
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l23
       {normal_text:AA}
      {normal_text: }
      *bracketed_arg C1 l23
       {normal_text:BB}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C3
     *row C2
     |row_number:{1}
      *normal_command@item C2 l24
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:a b }
      *normal_command@tab C2 l24
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:AA BB\\n}
     *row C2
     |row_number:{2}
      *normal_command@item C2 l25
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:aa b }
      *normal_command@tab C2 l25
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:AA B\\n}
     *row C2
     |row_number:{3}
      *normal_command@item C2 l26
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:aaa b }
      *normal_command@tab C2 l26
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:A BB\\n}
    *normal_command@end C1 l27
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l29
   |max_columns:{1}
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l29
       {normal_text:A}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C2
     *row C1
     |row_number:{1}
      *normal_command@item C2 l30
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C2
        {normal_text:A\\n}
        {normal_text:B\\n}
@@ -318,39 +318,39 @@ $result_tree_text{'multitable'} = '*document_root C1
     |row_number:{2}
      *normal_command@item C2 l32
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:a b\\n}
    *normal_command@end C1 l33
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l35
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l35
       {normal_text:A}
      {normal_text: }
      *bracketed_arg C1 l35
       {normal_text:B}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C2
     *row C2
     |row_number:{1}
      *normal_command@item C2 l36
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C2
        {normal_text:U\\n}
        {normal_text:V\\n}
      *normal_command@tab C2 l38
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C2
        {normal_text:u\\n}
        {normal_text:v\\n}
@@ -358,20 +358,20 @@ $result_tree_text{'multitable'} = '*document_root C1
     |row_number:{2}
      *normal_command@item C2 l40
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:a b\\n}
      *normal_command@tab C2 l41
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:A B\\n}
    *normal_command@end C1 l42
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

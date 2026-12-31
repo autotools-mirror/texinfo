@@ -16,40 +16,40 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chapt}
  |node_number:{2}
  |target_identifier:{chapt}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapt}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defblock C4 l7
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_defline C6
     *paragraph C3
      {normal_text:Some text}
@@ -65,20 +65,20 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
     *normal_command@example C3 l10
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *preformatted C1
       {normal_text:an example\\n}
      *normal_command@end C1 l12
      |text_arg:{example}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:example}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     {empty_line:\\n}
     *normal_command@menu C3 l14
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *menu_entry C4 l15
       {normal_text:* }
       *menu_entry_node C3
@@ -93,15 +93,15 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
      *normal_command@end C1 l16
      |text_arg:{menu}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:menu}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     {empty_line:\\n}
    *normal_command@defline C1 l18
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:a}
@@ -117,13 +117,13 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        {normal_text:d}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l19
    |text_arg:{defblock}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defblock}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

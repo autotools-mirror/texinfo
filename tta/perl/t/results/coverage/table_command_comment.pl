@@ -14,24 +14,24 @@ $result_tree_text{'table_command_comment'} = '*document_root C1
   *normal_command@table C3 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code l1
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:in comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l2
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l3
    |text_arg:{table}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
 ';
 

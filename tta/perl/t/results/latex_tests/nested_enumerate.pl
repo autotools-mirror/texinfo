@@ -14,95 +14,95 @@ $result_tree_text{'nested_enumerate'} = '*document_root C1
   *normal_command@enumerate C5 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C1
     {spaces_before_paragraph:   }
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C2
      {normal_text:First level item\\n}
      {normal_text:   }
    *normal_command@item C3 l3
    |item_number:{2}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:First level item\\n}
     *normal_command@enumerate C5 l4
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *before_item C1
       {spaces_before_paragraph:     }
      *normal_command@item C2 l5
      |item_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C2
        {normal_text:Second level item\\n}
        {normal_text:     }
      *normal_command@item C3 l6
      |item_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:Second level item\\n}
       *normal_command@enumerate C5 l7
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *before_item C1
         {spaces_before_paragraph:       }
        *normal_command@item C2 l8
        |item_number:{1}
-        {ignorable_leading_space: }
+        {ignorable_space: }
         *paragraph C2
          {normal_text:Third level item\\n}
          {normal_text:       }
        *normal_command@item C3 l9
        |item_number:{2}
-        {ignorable_leading_space: }
+        {ignorable_space: }
         *paragraph C1
          {normal_text:Third level item\\n}
         *normal_command@enumerate C5 l10
          *arguments_line C1
           *argument C1
-           {ignorable_leading_space:\\n}
+           {ignorable_space:\\n}
          *before_item C1
           {spaces_before_paragraph:         }
          *normal_command@item C2 l11
          |item_number:{1}
-          {ignorable_leading_space: }
+          {ignorable_space: }
           *paragraph C2
            {normal_text:Fourth level item\\n}
            {normal_text:         }
          *normal_command@item C2 l12
          |item_number:{2}
-          {ignorable_leading_space: }
+          {ignorable_space: }
           *paragraph C1
            {normal_text:Fourth level item\\n}
          *normal_command@end C1 l13
          |text_arg:{enumerate}
           *argument C3
-           {ignorable_leading_space: }
+           {ignorable_space: }
            {normal_text:enumerate}
-           {ignorable_leading_space:\\n}
+           {ignorable_space:\\n}
        *normal_command@end C1 l14
        |text_arg:{enumerate}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:enumerate}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
      *normal_command@end C1 l15
      |text_arg:{enumerate}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:enumerate}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l16
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

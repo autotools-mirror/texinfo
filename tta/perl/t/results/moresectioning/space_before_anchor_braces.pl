@@ -18,7 +18,7 @@ $result_tree_text{'space_before_anchor_braces'} = '*document_root C1
     {ignorable_delimiter:{}
     {normal_text:point}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l3

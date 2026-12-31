@@ -14,22 +14,22 @@ $result_tree_text{'titlepage_and_setchapternewpage_on'} = '*document_root C1
    *normal_command@setchapternewpage C1 l1
    |misc_args:A{on}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:on}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@titlepage C3 l3
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:in titlepage\\n}
     *normal_command@end C1 l5
     |text_arg:{titlepage}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:titlepage}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
 ';
 

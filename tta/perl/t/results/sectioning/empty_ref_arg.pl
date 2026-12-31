@@ -16,9 +16,9 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@ref C2 l3
@@ -29,7 +29,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
      {normal_text:first}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@ 
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -41,10 +41,10 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
      {normal_text:first}
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@ 
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -56,11 +56,11 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
      {normal_text:first}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@ 
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@:
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -72,31 +72,31 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
      {normal_text:first}
     *argument C7
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:aaa}
-       {ignorable_leading_space:\\n}
-     {ignorable_leading_space: }
+       {ignorable_space:\\n}
+     {ignorable_space: }
      *normal_command@ 
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:ggg}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *argument C5
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:fff}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@c C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}
 ';

@@ -17,18 +17,18 @@ $result_tree_text{'unknown_encoding'} = '*document_root C2
    |global_command_number:{1}
    |text_arg:{ggg}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ggg}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C2 l4 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

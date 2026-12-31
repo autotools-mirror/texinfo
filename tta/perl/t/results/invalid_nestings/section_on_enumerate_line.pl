@@ -14,9 +14,9 @@ $result_tree_text{'section_on_enumerate_line'} = '*document_root C3
   *normal_command@enumerate C1 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:something}
-     {ignorable_leading_space: }
+     {ignorable_space: }
  *normal_command@section C3 l1 {first}
  |section_heading_number:{1}
  |section_level:{2}
@@ -24,16 +24,16 @@ $result_tree_text{'section_on_enumerate_line'} = '*document_root C3
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C1 l3
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:4}
-     {ignorable_leading_space: }
+     {ignorable_space: }
  *normal_command@section C1 l3 {second}
  |section_heading_number:{2}
  |section_level:{2}
@@ -41,9 +41,9 @@ $result_tree_text{'section_on_enumerate_line'} = '*document_root C3
  |target_identifier:{second}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

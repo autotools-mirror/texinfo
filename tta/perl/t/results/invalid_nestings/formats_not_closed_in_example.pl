@@ -14,22 +14,22 @@ $result_tree_text{'formats_not_closed_in_example'} = '*document_root C1
   *normal_command@example C4 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@table C2 l3
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@asis l3
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *table_entry C2
      *table_term C1
       *normal_command@item C1 l4
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:item}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      *table_definition C2
       *preformatted C3
        {normal_text:table line\\n}
@@ -38,27 +38,27 @@ $result_tree_text{'formats_not_closed_in_example'} = '*document_root C1
       *normal_command@enumerate C4 l8
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *before_item C1
         *preformatted C1
          {empty_line:\\n}
        *normal_command@item C1 l10
        |item_number:{1}
         *preformatted C2
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:first item\\n}
        *normal_command@item C1 l11
        |item_number:{2}
         *preformatted C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:an item\\n}
          {empty_line:\\n}
    *normal_command@end C1 l13
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

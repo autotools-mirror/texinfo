@@ -34,7 +34,7 @@ $result_tree_text{'commands_in_alt'} = '*document_root C1
   *normal_command@example C3 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C2
     *normal_command@image C4 l4
     |input_encoding_name:{utf-8}
@@ -58,9 +58,9 @@ $result_tree_text{'commands_in_alt'} = '*document_root C1
    *normal_command@end C1 l5
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

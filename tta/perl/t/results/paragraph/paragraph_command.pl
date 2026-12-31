@@ -50,9 +50,9 @@ $result_tree_text{'paragraph_command'} = '*document_root C1
   *normal_command@definfoenclose C1 l11
   |misc_args:A{foo|\\|//}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:foo,\\,//}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C2
    *definfoenclose_command@foo C1 l12
    |infoenclose_begin:{\\}

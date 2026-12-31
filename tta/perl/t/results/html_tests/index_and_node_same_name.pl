@@ -17,33 +17,33 @@ $result_tree_text{'index_and_node_same_name'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C5 l2 {index node}
  |node_isindex:{1}
  |node_number:{1}
  |target_identifier:{index-node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:index node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l4
   |element_node:{index-node}
   |index_entry:I{cp,1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@printindex C1 l5
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

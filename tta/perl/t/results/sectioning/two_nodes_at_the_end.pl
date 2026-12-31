@@ -23,22 +23,22 @@ NodeForward: [U1]
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -72,9 +72,9 @@ NodeForward: [U1]
    *normal_command@end C1 l8
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 U1 unit{C4}{S:@chapter 1 chapter c1}{n:chapter 1}
 unit_directions:D[prev->[U0]]
@@ -93,45 +93,45 @@ NodeBack: [U0]
  |target_identifier:{chapter-1}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter 1}
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{node-after-chapter-1}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:node after chapter 1}
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
    *argument C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 l11 {chapter c1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter c1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l13 {node after chapter 1}
  |node_number:{3}
  |target_identifier:{node-after-chapter-1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:node after chapter 1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in node after chapter 1\\n}
@@ -141,9 +141,9 @@ NodeBack: [U0]
  |target_identifier:{last-node-in-chapter-1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:last node in chapter 1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

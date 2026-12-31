@@ -17,16 +17,16 @@ $result_tree_text{'text_on_conditional_line'} = '*document_root C1
     >*normal_command@ifnothtml C3 l1
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:text following ifnothtml,}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:a\\n}
      >*normal_command@end C1 l3
      >|text_arg:{ifnothtml}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifnothtml}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
 ';
 
 

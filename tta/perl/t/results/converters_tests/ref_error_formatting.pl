@@ -367,11 +367,11 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -449,11 +449,11 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -626,11 +626,11 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -702,11 +702,11 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -753,7 +753,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *argument C4
      {ignorable_delimiter:,}
      {normal_text:cross ref name}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l34
@@ -794,7 +794,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:cross ref name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -831,11 +831,11 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:node}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cross ref name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -875,7 +875,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
      {normal_text:node}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cross ref name}
      {ignorable_delimiter:}}
    {normal_text:\\n}

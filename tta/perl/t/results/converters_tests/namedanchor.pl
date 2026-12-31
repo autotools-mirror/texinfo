@@ -16,17 +16,17 @@ $result_tree_text{'namedanchor'} = '*document_root C11
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C5 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@namedanchor C2 l4
   |target_identifier:{in-Top}
@@ -35,30 +35,30 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {normal_text:in Top}
    *argument C4
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@emph C1 l4
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:n in Top}
       {ignorable_delimiter:}}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C17 l7 {chapter @namedanchor{Not here!, There} after}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C6
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter }
     *normal_command@namedanchor C2 l7
     |target_identifier:{Not-here_0021}
@@ -67,12 +67,12 @@ $result_tree_text{'namedanchor'} = '*document_root C11
       {normal_text:Not here!}
      *argument C4
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:There}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@namedanchor C1 l9
   |target_identifier:{in-chap-no-name}
@@ -80,7 +80,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {ignorable_delimiter:{}
     {normal_text:in chap no name}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *normal_command@namedanchor C2 l10
   |target_identifier:{in-chap-empty-name}
    *argument C2
@@ -88,9 +88,9 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {normal_text:in chap empty name}
    *argument C3
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@namedanchor C2 l12
   |target_identifier:{chap-space-before-brace-no-name}
@@ -99,14 +99,14 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {ignorable_delimiter:{}
     {normal_text:chap space before brace no name}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Empty namedanchor\\n}
    *normal_command@namedanchor C1 l15
     *argument C3
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -117,10 +117,10 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {normal_text:normal}
    *argument C4
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:here we are}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *normal_command@namedanchor C3 l18
   |target_identifier:{space-before-brace}
    {space_after_cmd_before_arg:  }
@@ -129,36 +129,36 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {normal_text:space before brace}
    *argument C4
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:point}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {secc1}
  |node_number:{3}
  |target_identifier:{secc1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:secc1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C22 l21 {secc1}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:secc1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@xrefautomaticsectiontitle C1 l23
   |global_command_number:{1}
   |misc_args:A{off}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:off}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C6
    *normal_command@xref C1 l25
@@ -177,7 +177,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:in chap no name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:t}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -189,11 +189,11 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:in chap no name}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:t}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:o}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -215,7 +215,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:chap space before brace no name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:t}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -227,11 +227,11 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:chap space before brace no name}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:t}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:o}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -253,7 +253,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:normal}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:nt}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -265,11 +265,11 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:normal}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:nt}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:no}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -291,7 +291,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:space before brace}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:nt}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -303,11 +303,11 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:space before brace}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:nt}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:no}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -316,9 +316,9 @@ $result_tree_text{'namedanchor'} = '*document_root C11
   |global_command_number:{2}
   |misc_args:A{on}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:on}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C6
    *normal_command@xref C1 l43
@@ -337,7 +337,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:in chap empty name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:xat on t}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -349,11 +349,11 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:in chap empty name}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:xat on t}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:xat on o}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -375,7 +375,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:normal}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:xat on nt}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -387,11 +387,11 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:normal}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:xat on nt}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:xat on no}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -413,7 +413,7 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:space before brace}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:xat on nt}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -425,11 +425,11 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      {normal_text:space before brace}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:xat on nt}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:xat on no}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -457,23 +457,23 @@ $result_tree_text{'namedanchor'} = '*document_root C11
  |target_identifier:{chap1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 l59 {chap1}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C10 l61
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l62
     {normal_text:* }
     *menu_entry_node C1
@@ -557,27 +557,27 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *normal_command@end C1 l70
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l72 {secc2}
  |node_number:{5}
  |target_identifier:{secc2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:secc2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C1 l73 {Secc2}
  |section_heading_number:{2.1}
  |section_level:{2}
  |section_number:{5}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Secc2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

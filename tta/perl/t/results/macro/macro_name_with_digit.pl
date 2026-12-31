@@ -16,37 +16,37 @@ $result_tree_text{'macro_name_with_digit'} = '*document_root C1
    |macro_name:{macro1}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macro1}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:macro1\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{arg}
    |macro_name:{macro11}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macro11}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:expand \\arg\\\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:expand some thing macro1\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'macro_name_with_digit'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call_line@macro11 C1
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:some thing @macro1{}}
    >macro_expansion<start;2><p:18>
     >*macro_call@macro1 C1

@@ -14,7 +14,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
    *normal_command@copying C4 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
     *normal_command@float C7 l3
     |float_number:{1}
@@ -23,13 +23,13 @@ $result_tree_text{'float_copying'} = '*document_root C5
     |target_identifier:{public-domain}
      *arguments_line C2
       *argument C2
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:Copyright notice}
       *argument C4
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:public domain}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {empty_line:\\n}
      *paragraph C2
       {normal_text:Public domain is not really a licence, as it means than\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
         |global_command_number:{1}
          *argument C10
           {ignorable_delimiter:{}
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
           *paragraph C3
            {normal_text:The caption copying footnote\\n}
            *normal_command@anchor C1 l10
@@ -54,22 +54,22 @@ $result_tree_text{'float_copying'} = '*document_root C5
              {ignorable_delimiter:{}
              {normal_text:caption copying footnote anchor}
              {ignorable_delimiter:}}
-           {ignorable_leading_space:\\n}
+           {ignorable_space:\\n}
           {empty_line:\\n}
           *index_entry_command@cindex C1 l12
           |element_region:{copying}
           |index_entry:I{cp,1}
            *argument C3
-            {ignorable_leading_space: }
+            {ignorable_space: }
             {normal_text:indexed caption copying footnote}
-            {ignorable_leading_space:\\n}
+            {ignorable_space:\\n}
           *index_entry_command@findex C1 l13
           |element_region:{copying}
           |index_entry:I{fn,1}
            *argument C3
-            {ignorable_leading_space: }
+            {ignorable_space: }
             {normal_text:public domain function}
-            {ignorable_leading_space:\\n}
+            {ignorable_space:\\n}
           {empty_line:\\n}
           *paragraph C3
            {normal_text:see }
@@ -92,62 +92,62 @@ $result_tree_text{'float_copying'} = '*document_root C5
          {ignorable_delimiter:{}
          {normal_text:public domain anchor}
          {ignorable_delimiter:}}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
        *index_entry_command@cindex C1 l20
        |element_region:{copying}
        |index_entry:I{cp,2}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:indexed caption}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *index_entry_command@findex C1 l21
        |element_region:{copying}
        |index_entry:I{fn,2}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:indexed caption function}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      *normal_command@end C1 l23
      |text_arg:{float}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:float}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *normal_command@end C1 l24
     |text_arg:{copying}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:copying}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l26 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C6 l27 {Top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l29
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l31
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l32
     {normal_text:* }
     *menu_entry_node C1
@@ -161,9 +161,9 @@ $result_tree_text{'float_copying'} = '*document_root C5
    *normal_command@end C1 l33
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l35 {Copying and floats}
  |node_isindex:{1}
@@ -171,50 +171,50 @@ $result_tree_text{'float_copying'} = '*document_root C5
  |target_identifier:{Copying-and-floats}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Copying and floats}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@appendix C9 l36 {Copying and floats}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Copying and floats}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l38
   |global_command_number:{2}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@insertcopying C1 l39
   |global_command_number:{3}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l41
   |float_type:{Copyright notice}
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Copyright notice}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l43
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@printindex C1 l44
   |global_command_number:{2}
   |misc_args:A{fn}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fn}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

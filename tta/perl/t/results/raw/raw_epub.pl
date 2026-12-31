@@ -17,9 +17,9 @@ $result_tree_text{'raw_epub'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{epub}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:epub}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

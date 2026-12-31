@@ -14,140 +14,140 @@ $result_tree_text{'enumerate_arguments'} = '*document_root C1
   *normal_command@enumerate C4 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:a}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l3
    |item_number:{2}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l4
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l6
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:A}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l7
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l8
    |item_number:{2}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l9
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l11
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:c}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l12
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l13
    |item_number:{2}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l14
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l16
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:C}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l17
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l18
    |item_number:{2}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l19
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l21
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:1}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l22
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l23
    |item_number:{2}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l24
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l26
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:3}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l27
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@item C2 l28
    |item_number:{2}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:value\\n}
    *normal_command@end C1 l29
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

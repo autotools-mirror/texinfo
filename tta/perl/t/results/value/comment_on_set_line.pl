@@ -13,41 +13,41 @@ $result_tree_text{'comment_on_set_line'} = '*document_root C1
   *preamble C5
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:x}
      *normal_command@c C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@set C1
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:y}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:z}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:g}
      *normal_command@c C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:t}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:a vv}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@comment C1
       *argument C2
        {raw:@ggg}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:!!, !!, !g!, !a vv!\\n}

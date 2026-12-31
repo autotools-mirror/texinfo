@@ -16,9 +16,9 @@ $result_tree_text{'accents_in_var_enable_encoding'} = '*document_root C1
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:utf-8}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@var C1 l3

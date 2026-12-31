@@ -13,7 +13,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
   *preamble C7
    *normal_command@dircategory C1 l1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:``category---}
      *normal_command@var C1 l1
       *argument C3
@@ -21,11 +21,11 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
        {normal_text:th  ere}
        {ignorable_delimiter:}}
      {normal_text:?\'\'}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@direntry C3 l2
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *menu_entry C6 l3
      {normal_text:* }
      *menu_entry_name C1
@@ -49,19 +49,19 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
     *normal_command@end C1 l4
     |text_arg:{direntry}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:direntry}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@dircategory C1 l6
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cat2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@direntry C4 l7
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *menu_entry C4 l8
      {normal_text:* }
      *menu_entry_node C1
@@ -80,9 +80,9 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
     *normal_command@end C1 l12
     |text_arg:{direntry}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:direntry}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l15 {Top}
@@ -90,17 +90,17 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C3 l16 {Test dircategory and direntry}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Test dircategory and direntry}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text\\n}

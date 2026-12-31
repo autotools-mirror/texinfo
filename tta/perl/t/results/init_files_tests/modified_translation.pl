@@ -22,9 +22,9 @@ $result_tree_text{'modified_translation'} = '*document_root C1
   |global_command_number:{1}
   |text_arg:{fr}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:fr }
@@ -38,9 +38,9 @@ $result_tree_text{'modified_translation'} = '*document_root C1
   |global_command_number:{2}
   |text_arg:{pt}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:pt}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:pt }

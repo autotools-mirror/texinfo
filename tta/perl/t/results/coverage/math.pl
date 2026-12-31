@@ -57,7 +57,7 @@ $result_tree_text{'math'} = '*document_root C1
    *normal_command@math C1 l8
     *argument C10
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:\\underline}
      *balanced_braces C3 l8
       {normal_text:{}

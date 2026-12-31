@@ -15,41 +15,41 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
   |max_columns:{4}
    *arguments_line C1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{.19|.30|.29|.22}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:.19 .30 .29 .22}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *multitable_body C2
     *row C4
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:In contents            }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:In contents                  }
      *normal_command@tab C2 l2
      |cell_number:{3}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:In contents           }
      *normal_command@tab C2 l2
      |cell_number:{4}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:Not in contents\\n}
     *row C4
     |row_number:{2}
      *normal_command@item C2 l3
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C2
        *normal_command@code C1 l3
         *argument C4
@@ -60,7 +60,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
        {normal_text:       }
      *normal_command@tab C2 l3
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C2
        *normal_command@code C1 l3
         *argument C4
@@ -71,7 +71,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
        {normal_text:          }
      *normal_command@tab C2 l3
      |cell_number:{3}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C2
        *normal_command@code C1 l3
         *argument C4
@@ -82,7 +82,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
        {normal_text: }
      *normal_command@tab C2 l3
      |cell_number:{4}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C2
        *normal_command@code C1 l3
         *argument C4
@@ -94,9 +94,9 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
    *normal_command@end C1 l4
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

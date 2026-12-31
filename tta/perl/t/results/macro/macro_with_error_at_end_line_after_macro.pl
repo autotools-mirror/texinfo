@@ -16,20 +16,20 @@ $result_tree_text{'macro_with_error_at_end_line_after_macro'} = '*document_root 
    |macro_name:{witherror}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:witherror}
      *argument C4
       {ignorable_delimiter:{}
       {raw:string}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@center\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -40,7 +40,7 @@ $result_tree_text{'macro_with_error_at_end_line_after_macro'} = '*document_root 
       >{ignorable_delimiter:}}
   *normal_command@center C1 l5:@witherror
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
     >SOURCEMARKS
     >macro_expansion<end;1>
 ';

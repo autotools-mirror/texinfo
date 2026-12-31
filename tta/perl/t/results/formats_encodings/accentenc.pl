@@ -16,26 +16,26 @@ $result_tree_text{'accentenc'} = '*document_root C3
    |input_encoding_name:{iso-8859-1}
    |text_arg:{ISO-8859-1}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ISO-8859-1}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {first}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C77 l4 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:should be e`: }
@@ -429,9 +429,9 @@ $result_tree_text{'accentenc'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:arg is command -- @dotless{i} is special-cased for HTML}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C3
    {normal_text:should be dotless i`: }
    *normal_command@` C1 l65
@@ -486,9 +486,9 @@ $result_tree_text{'accentenc'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:arg is command -- @dotless{j}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C3
    {normal_text:should be dotless j`: }
    *normal_command@` C1 l74

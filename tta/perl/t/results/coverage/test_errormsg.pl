@@ -31,9 +31,9 @@ $result_tree_text{'test_errormsg'} = '*document_root C1
    *normal_command@errormsg C1 l3
     *argument C5
      {ignorable_delimiter:{}
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {normal_text:with surrounding spaces}
-     {ignorable_leading_space:   }
+     {ignorable_space:   }
      {ignorable_delimiter:}}
    {normal_text:\\n}
 ';

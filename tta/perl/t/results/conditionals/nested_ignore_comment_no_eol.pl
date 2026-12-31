@@ -14,7 +14,7 @@ $result_tree_text{'nested_ignore_comment_no_eol'} = '*document_root C1
    *normal_command@ignore C2 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@ignore @c comment}
 ';
 

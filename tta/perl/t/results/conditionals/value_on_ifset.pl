@@ -13,27 +13,27 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
   *preamble C3
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:xval}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:x}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:x}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:1}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l4
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >>SOURCEMARKS
        >>value_expansion<start;1><p:1>{x}
         >>*normal_command@value C1
@@ -44,7 +44,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
        >{normal_text:x}
        >>SOURCEMARKS
        >>value_expansion<end;1><p:1>
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
   *paragraph C1
    {normal_text:XVAL SET\\n}
    >SOURCEMARKS
@@ -52,27 +52,27 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
     >*normal_command@end C1 l6
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<1><p:1>
    >*normal_command@ifset C5 l8
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:b}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:@ifset @value{xval}\\n}
     >{raw:INTERNALXV\\n}
     >{raw:@end ifset\\n}
     >*normal_command@end C1 l12
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
 ';
 
 

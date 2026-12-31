@@ -16,50 +16,50 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C5 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l4
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@shortcontents C1 l5
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {chap@^e}
  |node_number:{2}
  |target_identifier:{chap_00ea}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
     *normal_command@^ C1 l7
      *argument C1
       {normal_text:e}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C6 l8 {Chap@^e}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
     *normal_command@^ C1 l8
      *argument C1
       {normal_text:e}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Text}
@@ -81,9 +81,9 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
   |element_node:{chap_00ea}
   |index_entry:I{cp,1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:entry}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {sec}
  |node_isindex:{1}
@@ -91,26 +91,26 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
  |target_identifier:{sec}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:sec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C5 l15 {Section}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l17
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C3 l19
    *arguments_line C1 l19
@@ -119,7 +119,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypefn}
     *argument C15
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:category}
@@ -143,16 +143,16 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
        {normal_text:aa}
      {spaces: }
      {delimiter:)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:A def.\\n}
    *normal_command@end C1 l21
    |text_arg:{deftypefn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypefn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

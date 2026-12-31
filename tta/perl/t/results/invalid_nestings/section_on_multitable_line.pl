@@ -15,7 +15,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
   |max_columns:{0}
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space: }
+     {ignorable_space: }
  *normal_command@section C3 l1 {first}
  |section_heading_number:{1}
  |section_level:{2}
@@ -23,21 +23,21 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C1 l3
   |max_columns:{0}
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code C1 l3
       *argument C3
        {ignorable_delimiter:{}
        {normal_text:this}
        {ignorable_delimiter:}}
-     {ignorable_leading_space: }
+     {ignorable_space: }
  *normal_command@section C3 l3 {second}
  |section_heading_number:{2}
  |section_level:{2}
@@ -45,21 +45,21 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
  |target_identifier:{second}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C1 l5
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l5
       {normal_text:aaa}
      {normal_text: }
      *bracketed_arg C1 l5
       {normal_text:bbb}
-     {ignorable_leading_space: }
+     {ignorable_space: }
  *normal_command@section C1 l5 {third}
  |section_heading_number:{3}
  |section_level:{2}
@@ -67,9 +67,9 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
  |target_identifier:{third}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:third}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

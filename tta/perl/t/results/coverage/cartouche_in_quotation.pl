@@ -14,29 +14,29 @@ $result_tree_text{'cartouche_in_quotation'} = '*document_root C1
   *normal_command@quotation C5 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:In quotation\\n}
    *normal_command@cartouche C3 l3
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C1
      {normal_text:In cartouche in quotation\\n}
     *normal_command@end C1 l5
     |text_arg:{cartouche}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:cartouche}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *paragraph C1
     {normal_text:end quotation\\n}
    *normal_command@end C1 l7
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -16,15 +16,15 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l2
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in top.\\n}
@@ -34,18 +34,18 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  |target_identifier:{One_003a}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:One:}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 l7 {One:}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:One:}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:AA.\\n}
@@ -56,23 +56,23 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
  |target_identifier:{_0028Two_0029}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@asis C1
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:(}
       {ignorable_delimiter:}}
     {normal_text:Two)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l11 {(Two)}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(Two)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:AA.\\n}

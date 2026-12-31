@@ -15,31 +15,31 @@ $result_tree_text{'paragraph_in_cells'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l1
       {normal_text:AAA}
      {normal_text:  }
      *bracketed_arg C1 l1
       {normal_text:BBB}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C2
     *row C2
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:truc }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:bidule\\n}
     *row C2
     |row_number:{2}
      *normal_command@item C5 l3
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:begin item\\n}
       {empty_line:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'paragraph_in_cells'} = '*document_root C1
       {empty_line:\\n}
      *normal_command@tab C4 l7
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:begin tab\\n}
       {empty_line:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'paragraph_in_cells'} = '*document_root C1
    *normal_command@end C1 l10
    |text_arg:{multitable}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
 ';
 

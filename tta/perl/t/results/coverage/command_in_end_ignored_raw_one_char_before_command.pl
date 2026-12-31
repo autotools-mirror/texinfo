@@ -14,7 +14,7 @@ $result_tree_text{'command_in_end_ignored_raw_one_char_before_command'} = '*docu
    *normal_command@html C2 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *elided_rawpreformatted C2
      {raw:In html\\n}
      {raw:@end h@asis{}tml\\n}

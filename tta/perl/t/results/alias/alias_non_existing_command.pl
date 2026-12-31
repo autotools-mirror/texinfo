@@ -14,9 +14,9 @@ $result_tree_text{'alias_non_existing_command'} = '*document_root C1
    *normal_command@alias C1 l1
    |misc_args:A{myalias|userdefined}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:myalias = userdefined}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:hh.\\n}

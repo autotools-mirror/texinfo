@@ -13,12 +13,12 @@ $result_tree_text{'ignored_value_definition'} = '*document_root C1
   *preamble C2
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:aa}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:outside}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmt C2 l3

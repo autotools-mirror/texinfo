@@ -16,46 +16,46 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
    *normal_command@html C3 l2
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C1
      {normal_text:<blink>html</blink> ``}\\n}
     *normal_command@end C1 l4
     |text_arg:{html}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:html}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@xml C3 l6
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C1
      {normal_text:<para>xml</para> ``}\\n}
     *normal_command@end C1 l8
     |text_arg:{xml}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:xml}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@docbook C3 l10
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C1
      {normal_text:<emphasis>docbook</emphasis> ``}\\n}
     *normal_command@end C1 l12
     |text_arg:{docbook}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:docbook}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@tex C3 l14
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C3
      {normal_text:$\\underline{a < b }
      *normal_command@code C1 l15
@@ -69,14 +69,14 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
     *normal_command@end C1 l16
     |text_arg:{tex}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:tex}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@latex C3 l18
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C3
      {normal_text:$\\frac{a < b }
      *normal_command@code C1 l19
@@ -90,9 +90,9 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
     *normal_command@end C1 l20
     |text_arg:{latex}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:latex}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

@@ -16,14 +16,14 @@ $result_tree_text{'top_node_no_menu_direction'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -47,16 +47,16 @@ $result_tree_text{'top_node_no_menu_direction'} = '*document_root C3
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chap node}
  |node_number:{2}
  |target_identifier:{chap-node}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap node}
    *argument C1
     {ignorable_delimiter:,}
@@ -70,7 +70,7 @@ $result_tree_text{'top_node_no_menu_direction'} = '*document_root C3
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:TOP}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

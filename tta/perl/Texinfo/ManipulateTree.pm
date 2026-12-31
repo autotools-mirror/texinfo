@@ -855,7 +855,7 @@ sub protect_first_parenthesis($) {
     my $content = $element->{'contents'}->[$i];
     return if (!exists($content->{'text'}));
     if ($content->{'text'} eq ''
-        or $content->{'type'} eq 'ignorable_leading_space'
+        or $content->{'type'} eq 'ignorable_space'
         or $content->{'type'} eq 'ignorable_delimiter') {
       next;
     }

@@ -16,23 +16,23 @@ $result_tree_text{'test_image'} = '*document_root C3
    |macro_name:{files-char}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:files-char}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@image{f@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :} ,,,,.ext@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :}}\\n}
     {raw:\\n}
     {raw:In text @image{f@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :} ,1in, 1cm, alt @b{@^{@dotless{i}}--le@/.@.}  a@*<"%@@@verb{:  < & @ % " :}  ,.ext@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :}}.\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@copying C5 l7
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C3
      {normal_text:Text in copying.\\n}
      >SOURCEMARKS
@@ -62,7 +62,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {raw:  < & @ % " }
          {ignorable_delimiter::}
          {ignorable_delimiter:}}
-       {ignorable_leading_space: }
+       {ignorable_space: }
       *argument C1
        {ignorable_delimiter:,}
       *argument C1
@@ -114,17 +114,17 @@ $result_tree_text{'test_image'} = '*document_root C3
          {raw:  < & @ % " }
          {ignorable_delimiter::}
          {ignorable_delimiter:}}
-       {ignorable_leading_space: }
+       {ignorable_space: }
       *argument C2
        {ignorable_delimiter:,}
        {normal_text:1in}
       *argument C3
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:1cm}
       *argument C10
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:alt }
        *normal_command@b C1 l9:@files-char
         *argument C7
@@ -154,7 +154,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {raw:  < & @ % " }
          {ignorable_delimiter::}
          {ignorable_delimiter:}}
-       {ignorable_leading_space:  }
+       {ignorable_space:  }
       *argument C13
        {ignorable_delimiter:,}
        {normal_text:.ext}
@@ -181,26 +181,26 @@ $result_tree_text{'test_image'} = '*document_root C3
     *normal_command@end C1 l10
     |text_arg:{copying}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:copying}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l12 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C16 l13 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
@@ -229,7 +229,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {raw:  < & @ % " }
       {ignorable_delimiter::}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C1
     {ignorable_delimiter:,}
    *argument C1
@@ -281,17 +281,17 @@ $result_tree_text{'test_image'} = '*document_root C3
        {raw:  < & @ % " }
        {ignorable_delimiter::}
        {ignorable_delimiter:}}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C2
      {ignorable_delimiter:,}
      {normal_text:1in}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:1cm}
     *argument C10
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:alt }
      *normal_command@b C1 l15:@files-char
       *argument C7
@@ -321,7 +321,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {raw:  < & @ % " }
        {ignorable_delimiter::}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
     *argument C13
      {ignorable_delimiter:,}
      {normal_text:.ext}
@@ -351,12 +351,12 @@ $result_tree_text{'test_image'} = '*document_root C3
   *normal_command@insertcopying C1 l18
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C7
     {normal_text:}
     >SOURCEMARKS
@@ -386,7 +386,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C1
       {ignorable_delimiter:,}
      *argument C1
@@ -437,17 +437,17 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
       {normal_text:1in}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:1cm}
      *argument C10
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:alt }
       *normal_command@b C1 l21:@files-char
        *argument C7
@@ -477,7 +477,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_leading_space:  }
+      {ignorable_space:  }
      *argument C13
       {ignorable_delimiter:,}
       {normal_text:.ext}
@@ -504,9 +504,9 @@ $result_tree_text{'test_image'} = '*document_root C3
    *normal_command@end C1 l22
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C9 l24
   |float_number:{1}
@@ -515,7 +515,7 @@ $result_tree_text{'test_image'} = '*document_root C3
   |target_identifier:{Image-with-commands}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Image}
     *argument C4
     >SOURCEMARKS
@@ -525,9 +525,9 @@ $result_tree_text{'test_image'} = '*document_root C3
        >{ignorable_delimiter:{}
        >{ignorable_delimiter:}}
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Image with commands}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@image C5 l25:@files-char
    |input_encoding_name:{utf-8}
     *argument C13
@@ -549,7 +549,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {raw:  < & @ % " }
        {ignorable_delimiter::}
        {ignorable_delimiter:}}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C1
@@ -601,17 +601,17 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
       {normal_text:1in}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:1cm}
      *argument C10
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:alt }
       *normal_command@b C1 l25:@files-char
        *argument C7
@@ -641,7 +641,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_leading_space:  }
+      {ignorable_space:  }
      *argument C13
       {ignorable_delimiter:,}
       {normal_text:.ext}
@@ -696,7 +696,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {raw:  < & @ % " }
          {ignorable_delimiter::}
          {ignorable_delimiter:}}
-       {ignorable_leading_space: }
+       {ignorable_space: }
       *argument C1
        {ignorable_delimiter:,}
       *argument C1
@@ -748,17 +748,17 @@ $result_tree_text{'test_image'} = '*document_root C3
           {raw:  < & @ % " }
           {ignorable_delimiter::}
           {ignorable_delimiter:}}
-        {ignorable_leading_space: }
+        {ignorable_space: }
        *argument C2
         {ignorable_delimiter:,}
         {normal_text:1in}
        *argument C3
         {ignorable_delimiter:,}
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:1cm}
        *argument C10
         {ignorable_delimiter:,}
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:alt }
         *normal_command@b C1 l27:@files-char
          *argument C7
@@ -788,7 +788,7 @@ $result_tree_text{'test_image'} = '*document_root C3
           {raw:  < & @ % " }
           {ignorable_delimiter::}
           {ignorable_delimiter:}}
-        {ignorable_leading_space:  }
+        {ignorable_space:  }
        *argument C13
         {ignorable_delimiter:,}
         {normal_text:.ext}
@@ -813,21 +813,21 @@ $result_tree_text{'test_image'} = '*document_root C3
       >SOURCEMARKS
       >macro_expansion<end;5><p:1>
      {ignorable_delimiter:}}
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
    *normal_command@end C1 l28
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l30
   |float_type:{Image}
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Image}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

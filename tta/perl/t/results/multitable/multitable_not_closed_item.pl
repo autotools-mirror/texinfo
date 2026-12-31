@@ -15,19 +15,19 @@ $result_tree_text{'multitable_not_closed_item'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l1
       {normal_text:r}
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:t}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C1
     *row C1
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:rt \\n}
 ';

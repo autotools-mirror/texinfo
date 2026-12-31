@@ -16,16 +16,16 @@ $result_tree_text{'macro_for_end'} = '*document_root C1
    |macro_name:{myend}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:myend}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@end\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@cartouche C2 l5
    *arguments_line C1
@@ -36,15 +36,15 @@ $result_tree_text{'macro_for_end'} = '*document_root C1
       >*argument C2
        >{ignorable_delimiter:{}
        >{ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l6:@myend
    |text_arg:{cartouche}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      >SOURCEMARKS
      >macro_expansion<end;1>
      {normal_text:cartouche}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

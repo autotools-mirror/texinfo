@@ -18,43 +18,43 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    |global_command_number:{1}
    |text_arg:{sr}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:sr}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:test having an alias and not an ISO 4 letter script tag}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentscript C1 no_detailmenu_lang_at_begin_end.texi:l5
    |global_command_number:{1}
    |text_arg:{latin}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:latin}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 no_detailmenu_lang_at_begin_end.texi:l7 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 no_detailmenu_lang_at_begin_end.texi:l8 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 no_detailmenu_lang_at_begin_end.texi:l10
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 no_detailmenu_lang_at_begin_end.texi:l11
     {normal_text:* }
     *menu_entry_node C1
@@ -71,7 +71,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    *normal_command@detailmenu C4
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *menu_comment C1
      *preformatted C6
       {normal_text: --- Детаљан списак чворова ---}
@@ -93,38 +93,38 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
     *normal_command@end C1
     |text_arg:{detailmenu}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:detailmenu}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 no_detailmenu_lang_at_begin_end.texi:l12
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_detailmenu_lang_at_begin_end.texi:l14 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 no_detailmenu_lang_at_begin_end.texi:l15 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 no_detailmenu_lang_at_begin_end.texi:l17
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 no_detailmenu_lang_at_begin_end.texi:l18
     {normal_text:* }
     *menu_entry_node C1
@@ -138,35 +138,35 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    *normal_command@end C1 no_detailmenu_lang_at_begin_end.texi:l19
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_detailmenu_lang_at_begin_end.texi:l21 {sec}
  |node_number:{3}
  |target_identifier:{sec}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:sec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C4 no_detailmenu_lang_at_begin_end.texi:l22 {Sec}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Sec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 no_detailmenu_lang_at_begin_end.texi:l24
   |global_command_number:{2}
   |text_arg:{fr}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

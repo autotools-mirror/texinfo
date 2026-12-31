@@ -14,7 +14,7 @@ $result_tree_text{'documentdescription'} = '*document_root C2
    *normal_command@documentdescription C3 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C15
      {normal_text:in }
      *normal_command@code C1 l2
@@ -70,9 +70,9 @@ $result_tree_text{'documentdescription'} = '*document_root C2
     *normal_command@end C1 l3
     |text_arg:{documentdescription}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:documentdescription}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@top C1 l5 {top}
  |section_level:{0}
@@ -80,9 +80,9 @@ $result_tree_text{'documentdescription'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

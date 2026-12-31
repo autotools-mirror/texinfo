@@ -18,9 +18,9 @@ $result_tree_text{'ref_tests'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C6
    *normal_command@ref C4 l4
@@ -34,7 +34,7 @@ $result_tree_text{'ref_tests'} = '*document_root C2
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -49,7 +49,7 @@ $result_tree_text{'ref_tests'} = '*document_root C2
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text: after ref.\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'ref_tests'} = '*document_root C2
        {ignorable_delimiter:,}
       *argument C4
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:m}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
@@ -82,13 +82,13 @@ $result_tree_text{'ref_tests'} = '*document_root C2
      {normal_text:in ref followed by comma}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:name}
     *argument C1
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:,\\n}
@@ -99,13 +99,13 @@ $result_tree_text{'ref_tests'} = '*document_root C2
      {normal_text:in ref not followed by comma}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:name}
     *argument C1
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text: after ref.\\n}
@@ -119,13 +119,13 @@ $result_tree_text{'ref_tests'} = '*document_root C2
        {normal_text:in ref followed by end command}
       *argument C3
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:name}
       *argument C1
        {ignorable_delimiter:,}
       *argument C4
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:m}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
@@ -137,13 +137,13 @@ $result_tree_text{'ref_tests'} = '*document_root C2
      {normal_text:in ref ending with a dot.}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:name}
     *argument C1
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text: after ref.\\n}

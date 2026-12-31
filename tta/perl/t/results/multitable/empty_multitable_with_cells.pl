@@ -15,26 +15,26 @@ $result_tree_text{'empty_multitable_with_cells'} = '*document_root C1
   |max_columns:{0}
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C8
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:item in empty multitable }
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:tab in empty m }
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:second tab in empty m\\n}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:item in empty m\\n}
    *normal_command@end C1 l4
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

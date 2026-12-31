@@ -16,16 +16,16 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
    |macro_name:{clearargendignored}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:clearargendignored}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:ag,\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *paragraph C3
    {normal_text:Toto }
    *normal_command@inlineifclear C2 l4
@@ -63,7 +63,7 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
      {ignorable_delimiter:,}
      >SOURCEMARKS
      >macro_expansion<end;2><p:1>
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text:. After.\\n}
 ';

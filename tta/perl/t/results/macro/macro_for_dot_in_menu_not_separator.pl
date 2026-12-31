@@ -16,21 +16,21 @@ $result_tree_text{'macro_for_dot_in_menu_not_separator'} = '*document_root C1
    |macro_name:{macrodot}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macrodot}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:.\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C6 l6
     {normal_text:* }
     *menu_entry_name C1
@@ -61,9 +61,9 @@ $result_tree_text{'macro_for_dot_in_menu_not_separator'} = '*document_root C1
    *normal_command@end C1 l7
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

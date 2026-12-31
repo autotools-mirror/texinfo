@@ -14,7 +14,7 @@ $result_tree_text{'unknown_printindex'} = '*document_root C1
   *normal_command@printindex C1 l1
   |global_command_number:{1}
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:bidule}
 ';
 

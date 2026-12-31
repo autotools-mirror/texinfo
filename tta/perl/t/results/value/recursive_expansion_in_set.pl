@@ -13,12 +13,12 @@ $result_tree_text{'recursive_expansion_in_set'} = '*document_root C1
   *preamble C2
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:V}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:@value{V}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >value_expansion<start;1>{@value{V}}

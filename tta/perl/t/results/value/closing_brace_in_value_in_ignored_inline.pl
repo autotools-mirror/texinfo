@@ -13,12 +13,12 @@ $result_tree_text{'closing_brace_in_value_in_ignored_inline'} = '*document_root 
   *preamble C2
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:closebrace}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    *normal_command@inlinefmt C2 l3
@@ -30,7 +30,7 @@ $result_tree_text{'closing_brace_in_value_in_ignored_inline'} = '*document_root 
      {normal_text:html}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      {normal_text:truc }
      >SOURCEMARKS
      >value_expansion<start;1><p:5>{}}

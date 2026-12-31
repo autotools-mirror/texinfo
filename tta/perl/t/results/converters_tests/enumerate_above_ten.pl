@@ -14,20 +14,20 @@ $result_tree_text{'enumerate_above_ten'} = '*document_root C1
   *normal_command@enumerate C3 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:14}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:a\\n}
    *normal_command@end C1 l3
    |text_arg:{enumerate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:enumerate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

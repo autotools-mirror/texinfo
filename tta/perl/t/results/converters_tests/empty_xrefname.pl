@@ -16,40 +16,40 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chap}
  |node_number:{2}
  |target_identifier:{Chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 l5 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l8
     {normal_text:* }
     *menu_entry_node C1
@@ -63,57 +63,57 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
    *normal_command@end C1 l9
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l11 {entiti}
  |node_number:{3}
  |target_identifier:{entiti}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:entiti}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@xrefname C1 l12
   |global_command_number:{1}
   |heading_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@heading C1 l14
   |global_command_number:{1}
   |heading_number:{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after empty}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chip}
  |node_number:{4}
  |target_identifier:{chip}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chip}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C9 l17 {Chip}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chip}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@xrefautomaticsectiontitle C1 l19
   |global_command_number:{1}
   |misc_args:A{off}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:off}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l21
@@ -129,9 +129,9 @@ $result_tree_text{'empty_xrefname'} = '*document_root C8
   |global_command_number:{2}
   |misc_args:A{on}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:on}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:xrefautomaticsectiontitle on }

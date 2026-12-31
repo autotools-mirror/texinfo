@@ -16,9 +16,9 @@ $result_tree_text{'utf8_default'} = '*document_root C1
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:utf-8}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:AA }

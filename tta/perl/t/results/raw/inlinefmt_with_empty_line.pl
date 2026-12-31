@@ -20,7 +20,7 @@ $result_tree_text{'inlinefmt_with_empty_line'} = '*document_root C1
      {normal_text:plaintext}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:plaintext `` \\n}
      {empty_line:\\n}
   *paragraph C3
@@ -36,7 +36,7 @@ $result_tree_text{'inlinefmt_with_empty_line'} = '*document_root C1
      {normal_text:html}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:in \\n}
      {empty_line:\\n}
   *paragraph C3

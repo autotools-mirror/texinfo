@@ -15,9 +15,9 @@ $result_tree_text{'comment_between_text'} = '*document_root C1
    {normal_text:text\\n}
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:comment}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {normal_text:end para}
 ';
 

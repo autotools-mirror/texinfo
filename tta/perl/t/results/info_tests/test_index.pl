@@ -16,17 +16,17 @@ $result_tree_text{'test_index'} = '*document_root C13
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C12 l2 {Element top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Element top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l4
@@ -44,33 +44,33 @@ $result_tree_text{'test_index'} = '*document_root C13
    |element_node:{Top}
    |index_entry:I{cp,1}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:in Top}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *index_entry_command@cindex C1 l8
    |element_node:{Top}
    |index_entry:I{cp,2}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@@
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *index_entry_command@cindex C1 l9
    |element_node:{Top}
    |index_entry:I{cp,3}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@exclamdown C1 l9
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *index_entry_command@cindex C1 l10
    |element_node:{Top}
    |index_entry:I{cp,4}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:"}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C4 l12
    *arguments_line C1 l12
@@ -79,7 +79,7 @@ $result_tree_text{'test_index'} = '*document_root C13
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:fset}
@@ -99,14 +99,14 @@ $result_tree_text{'test_index'} = '*document_root C13
      *def_arg C1
       *def_line_arg C1
        {normal_text:g}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@deffnx C1 l13
    |def_command:{deffn}
    |element_node:{Top}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:truc}
@@ -122,31 +122,31 @@ $result_tree_text{'test_index'} = '*document_root C13
      *def_arg C1
       *def_line_arg C1
        {normal_text:chose}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     {empty_line:\\n}
    *normal_command@end C1 l15
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@ftable C4 l17
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@emph l17
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l18
      |element_node:{Top}
      |index_entry:I{fn,3}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:a fun}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C2
      *paragraph C1
       {normal_text:Var text\\n}
@@ -157,29 +157,29 @@ $result_tree_text{'test_index'} = '*document_root C13
      |element_node:{Top}
      |index_entry:I{fn,4}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:second fun}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@itemx C1 l22
      |element_node:{Top}
      |index_entry:I{fn,5}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:itemx fun}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C1
      {empty_line:\\n}
    *normal_command@end C1 l24
    |text_arg:{ftable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ftable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l26
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l27
     {normal_text:* }
     *menu_entry_node C1
@@ -203,42 +203,42 @@ $result_tree_text{'test_index'} = '*document_root C13
    *normal_command@end C1 l29
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l31 {name}
  |node_number:{2}
  |target_identifier:{name}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:name}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C171 l32 {A chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:A chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l34
   |element_node:{name}
   |index_entry:I{cp,5}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:index entry looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@findex C1 l35
   |element_node:{name}
   |index_entry:I{fn,6}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:function index entry}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:A paragraph \\n}
@@ -246,9 +246,9 @@ $result_tree_text{'test_index'} = '*document_root C13
    |element_node:{name}
    |index_entry:I{fn,7}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:other function}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {normal_text:end paragraph\\n}
   {empty_line:\\n}
   *paragraph C1
@@ -270,9 +270,9 @@ $result_tree_text{'test_index'} = '*document_root C13
   |element_node:{name}
   |index_entry:I{fn,8}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after lines.}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:b\\n}
@@ -503,9 +503,9 @@ $result_tree_text{'test_index'} = '*document_root C13
   |element_node:{name}
   |index_entry:I{fn,9}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after more than 100 lines}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l205 {name1 looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
  |node_isindex:{1}
@@ -513,26 +513,26 @@ $result_tree_text{'test_index'} = '*document_root C13
  |target_identifier:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:name1 looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@appendix C13 l206 {Index}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Index}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l208
   |element_node:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
   |index_entry:I{cp,6}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:index entry in appendix before para}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:Para.\\n}
   {empty_line:\\n}
@@ -542,17 +542,17 @@ $result_tree_text{'test_index'} = '*document_root C13
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@findex C1 l214
   |element_node:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
   |index_entry:I{fn,10}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:index entry between indices}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Functions index\\n}
@@ -560,9 +560,9 @@ $result_tree_text{'test_index'} = '*document_root C13
   |global_command_number:{2}
   |misc_args:A{fn}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fn}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@appendixsec C2 l219 {appendixsec}
  |section_heading_number:{A.1}
@@ -571,9 +571,9 @@ $result_tree_text{'test_index'} = '*document_root C13
  |target_identifier:{appendixsec}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:appendixsec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@appendixsubsec C2 l221 {appendixsubsec}
  |section_heading_number:{A.1.1}
@@ -582,9 +582,9 @@ $result_tree_text{'test_index'} = '*document_root C13
  |target_identifier:{appendixsubsec}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:appendixsubsec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@appendixsubsubsec C4 l223 {appendixsubsubsec}
  |section_heading_number:{A.1.1.1}
@@ -593,17 +593,17 @@ $result_tree_text{'test_index'} = '*document_root C13
  |target_identifier:{appendixsubsubsec}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:appendixsubsubsec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@chapheading C1 l225
   |global_command_number:{1}
   |heading_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapheading}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@centerchap C2 l227 {centerchap}
  |section_level:{1}
@@ -611,9 +611,9 @@ $result_tree_text{'test_index'} = '*document_root C13
  |target_identifier:{centerchap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:centerchap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C7 l229 {chapter end}
  |section_heading_number:{B}
@@ -622,17 +622,17 @@ $result_tree_text{'test_index'} = '*document_root C13
  |target_identifier:{chapter-end}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter end}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l231
   |element_node:{name1-looooooooooooooooooooooooooooooooooooooooooooooooooooooooong}
   |index_entry:I{cp,7}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:index in chapter end}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l233
   |target_identifier:{a-counting-anchor}
@@ -640,11 +640,11 @@ $result_tree_text{'test_index'} = '*document_root C13
     {ignorable_delimiter:{}
     {normal_text:a counting anchor}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

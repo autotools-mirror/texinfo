@@ -16,35 +16,35 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C9 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:a}
@@ -65,22 +65,22 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
      {ignorable_delimiter:{}
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:an example in the footnote}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {empty_line:\\n}
      *normal_command@example C3 l11
       *arguments_line C1
        *argument C1
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *preformatted C1
        {normal_text:in    example\\n}
       *normal_command@end C1 l13
       |text_arg:{example}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:example}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
    |global_command_number:{3}
     *argument C5
      {ignorable_delimiter:{}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      *normal_command@*
      {normal_text:\\n}
      {ignorable_delimiter:}}
@@ -102,27 +102,27 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
    |global_command_number:{4}
     *argument C4
      {ignorable_delimiter:{}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      *normal_command@quotation C4 l21
       *arguments_line C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:qtitle}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@author C1 l22
       |global_command_number:{1}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:Me}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *paragraph C1
        {normal_text:In quotation\\n}
       *normal_command@end C1 l24
       |text_arg:{quotation}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:quotation}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}
 ';

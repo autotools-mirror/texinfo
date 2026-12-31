@@ -22,9 +22,9 @@ FastForward: [U1]
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{S:@unnumbered unnumbered}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -42,9 +42,9 @@ Up: [U0]
  |target_identifier:{unnumbered}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U2 unit{C1}{S:@chapter 1 First chapter}
 unit_directions:D[next->[U3]|prev->[U1]]
@@ -64,9 +64,9 @@ Up: [U0]
  |target_identifier:{First-chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:First chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U3 unit{C1}{S:@section 1.1 second}
 unit_directions:D[next->[U4]|prev->[U2]]
@@ -84,9 +84,9 @@ Up: [U2]
  |target_identifier:{second}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U4 unit{C1}{S:@chapter 2 Chapter}
 unit_directions:D[next->[U5]|prev->[U3]]
@@ -106,9 +106,9 @@ Up: [U0]
  |target_identifier:{Chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U5 unit{C1}{S:@section 2.1 Section of chapter}
 unit_directions:D[next->[U6]|prev->[U4]]
@@ -126,9 +126,9 @@ Up: [U4]
  |target_identifier:{Section-of-chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Section of chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U6 unit{C1}{S:@subsection 2.1.1 subsection 1}
 unit_directions:D[next->[U7]|prev->[U5]]
@@ -147,9 +147,9 @@ Up: [U5]
  |target_identifier:{subsection-1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subsection 1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U7 unit{C1}{S:@subsection 2.1.2 subsection 2}
 unit_directions:D[next->[U8]|prev->[U6]]
@@ -168,9 +168,9 @@ Up: [U5]
  |target_identifier:{subsection-2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subsection 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U8 unit{C1}{S:@chapter 3 Chapter 2}
 unit_directions:D[prev->[U7]]
@@ -187,9 +187,9 @@ Up: [U0]
  |target_identifier:{Chapter-2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

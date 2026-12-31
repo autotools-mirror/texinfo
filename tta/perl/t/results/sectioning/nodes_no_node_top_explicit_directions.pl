@@ -22,7 +22,7 @@ NodeForward: [U1]
  |target_identifier:{first}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
    *argument C1
     {ignorable_delimiter:,}
@@ -34,14 +34,14 @@ NodeForward: [U1]
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:first node\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -55,9 +55,9 @@ NodeForward: [U1]
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{N:second node}
 unit_directions:D[prev->[U0]]
@@ -72,7 +72,7 @@ NodeBack: [U0]
  |target_identifier:{second-node}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second node}
    *argument C1
     {ignorable_delimiter:,}
@@ -86,7 +86,7 @@ NodeBack: [U0]
    |normalized_target:{first}
     {ignorable_delimiter:,}
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:second node\\n}
 ';

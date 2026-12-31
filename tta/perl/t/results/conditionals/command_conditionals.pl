@@ -17,9 +17,9 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
     >*normal_command@ifset C1 l1
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:txicommandconditionals}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
   *paragraph C1
    {normal_text:Good, the txicommandconditionals variable was set.\\n}
    >SOURCEMARKS
@@ -27,32 +27,32 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
     >*normal_command@end C1 l3
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<1><p:1>
    >*normal_command@ifcommanddefined C3 l5
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:nodexyz}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:Bad, @@nodexyz is defined.\\n}
     >*normal_command@end C1 l7
     >|text_arg:{ifcommanddefined}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifcommanddefined}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifcommandnotdefined C1 l8
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:nodexyz}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   *paragraph C3
    {normal_text:Good, }
    *normal_command@@
@@ -62,18 +62,18 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
     >*normal_command@end C1 l10
     >|text_arg:{ifcommandnotdefined}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifcommandnotdefined}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >expanded_conditional_command<start;3><p:1>
    >*normal_command@ifcommanddefined C1 l12
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:node}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   *paragraph C3
    {normal_text:Good, }
    *normal_command@@
@@ -83,46 +83,46 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
     >*normal_command@end C1 l14
     >|text_arg:{ifcommanddefined}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifcommanddefined}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    >ignored_conditional_block<2><p:17>
     >*normal_command@ifcommandnotdefined C3 l15
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:node}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:Bad, @@node is not defined.\\n}
      >*normal_command@end C1 l17
      >|text_arg:{ifcommandnotdefined}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifcommandnotdefined}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<3><p:1>
    >*normal_command@ifcommanddefined C3 l19
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:mathcode}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:Unfortunately, @@mathcode is defined.\\n}
     >*normal_command@end C1 l21
     >|text_arg:{ifcommanddefined}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifcommanddefined}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   >expanded_conditional_command<start;4><p:1>
    >*normal_command@ifcommandnotdefined C1 l22
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:mathcode}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   *paragraph C3
    {normal_text:Happily, }
    *normal_command@@
@@ -132,9 +132,9 @@ $result_tree_text{'command_conditionals'} = '*document_root C1
     >*normal_command@end C1 l24
     >|text_arg:{ifcommandnotdefined}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifcommandnotdefined}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
 ';
 
 

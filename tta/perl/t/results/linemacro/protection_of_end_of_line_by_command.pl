@@ -16,27 +16,27 @@ $result_tree_text{'protection_of_end_of_line_by_command'} = '*document_root C1
    |macro_name:{lm}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:lm}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:one}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\one\\bullet{}\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@lm C1
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:@\\n}
   *paragraph C2
    *normal_command@\\n

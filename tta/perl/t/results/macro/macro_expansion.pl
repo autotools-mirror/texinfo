@@ -18,19 +18,19 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    |macro_name:{macroone}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macroone}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:arg1}
      *argument C6
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:arg2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:result of a macro with \\arg1\\ and \\n}
     {raw:@verbatim\\n}
     {raw:\\arg2\\\\n}
@@ -38,9 +38,9 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:2 simple args. result of a macro with first arg and \\n}
@@ -53,22 +53,22 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
       >{raw:first arg}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:second arg}
       >{ignorable_delimiter:}}
   *normal_command@verbatim C3 l9:@macroone
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:second arg\\n}
    *normal_command@end C1 l9:@macroone
    |text_arg:{verbatim.}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;1><p:8>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:comma in command. result of a macro with aaa }
@@ -88,16 +88,16 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
   *normal_command@verbatim C3 l11:@macroone
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:\\n}
    *normal_command@end C1 l11:@macroone
    |text_arg:{verbatim.}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;2><p:8>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:call on the line. result of a macro with  and \\n}
@@ -107,16 +107,16 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
   *normal_command@verbatim C3 l13:@macroone
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:\\n}
    *normal_command@end C1 l13:@macroone
    |text_arg:{verbatim my arg.}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim my arg.}
      >SOURCEMARKS
      >macro_expansion<end;3><p:8>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:recursive call. result of a macro with first arg and \\n}
@@ -128,22 +128,22 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
       >{raw:first arg}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:@macroone{nested second arg}}
       >{ignorable_delimiter:}}
   *normal_command@verbatim C3 l15:@macroone
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:@macroone{nested second arg}\\n}
    *normal_command@end C1 l15:@macroone
    |text_arg:{verbatim.}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;4><p:8>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:protect stuff. result of a macro with first , arg and \\n}
@@ -157,7 +157,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
       >>macro_arg_escape_backslash<1><p:6>
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:{} \\ }
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<2>
@@ -167,16 +167,16 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
   *normal_command@verbatim C3 l17:@macroone
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:{} \\ \\n}
    *normal_command@end C1 l17:@macroone
    |text_arg:{verbatim.}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;5><p:8>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:multi-line arg. result of a macro with arg 1\\n}
@@ -188,7 +188,7 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
       >{raw:arg 1\\n\\nnow}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:arg3\\n\\n}
       >{ignorable_delimiter:}}
   {empty_line:\\n}
@@ -197,14 +197,14 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
   *normal_command@verbatim C5 l23:@macroone
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:arg3\\n}
    {raw:\\n}
    {raw:\\n}
    *normal_command@end C1 l23:@macroone
    |text_arg:{verbatim.}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim.}
      >SOURCEMARKS
      >macro_expansion<end;6><p:8>

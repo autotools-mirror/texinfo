@@ -22,7 +22,7 @@ $result_tree_text{'empty_images'} = '*document_root C1
   |input_encoding_name:{utf-8}
    *argument C2
     {ignorable_delimiter:{}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C2
     {ignorable_delimiter:,}
     {normal_text:aa}
@@ -32,7 +32,7 @@ $result_tree_text{'empty_images'} = '*document_root C1
    *argument C3
     {ignorable_delimiter:,}
     {normal_text:cc}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C3
     {ignorable_delimiter:,}
     {normal_text:dd}

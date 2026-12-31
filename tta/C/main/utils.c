@@ -1234,7 +1234,7 @@ empty_spaces_argument (const ELEMENT *element)
       const ELEMENT *content = element->e.c->contents.list[i];
       if (type_data[content->type].flags & TF_text)
         {
-          if (content->type != ET_ignorable_leading_space
+          if (content->type != ET_ignorable_space
               && content->type != ET_ignorable_delimiter)
             return 0;
         }
@@ -1263,7 +1263,7 @@ simple_arg_text (const ELEMENT *element, int *surplus_arg)
           const ELEMENT *content = element->e.c->contents.list[i];
           if (type_data[content->type].flags & TF_text)
             {
-              if (content->type == ET_ignorable_leading_space
+              if (content->type == ET_ignorable_space
                   || content->type == ET_ignorable_delimiter)
                 continue;
               else if (result == 0)
@@ -2626,7 +2626,7 @@ non_leading_trailing_indices (const ELEMENT *tree, ARG_INDICES *out_indices)
   while (start_idx < tree->e.c->contents.number)
     {
       const ELEMENT *content = tree->e.c->contents.list[start_idx];
-      if (content->type == ET_ignorable_leading_space
+      if (content->type == ET_ignorable_space
           || content->type == ET_ignorable_delimiter)
         start_idx++;
       else if (!(type_data[content->type].flags & TF_text)
@@ -2648,7 +2648,7 @@ non_leading_trailing_indices (const ELEMENT *tree, ARG_INDICES *out_indices)
     {
       const ELEMENT *content = tree->e.c->contents.list[end_idx];
       if (
-          content->type == ET_ignorable_leading_space
+          content->type == ET_ignorable_space
           || content->type == ET_ignorable_delimiter)
         end_idx--;
       else if (!(type_data[content->type].flags & TF_text)

@@ -16,18 +16,18 @@ $result_tree_text{'form_feeds'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C40 l3 {chapnode}
  |node_number:{2}
  |target_identifier:{chap-node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap\\fnode}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\f \\f\\n}
   {empty_line:\\n}
@@ -74,24 +74,24 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     {ignorable_delimiter:{}
     {normal_text:aa}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\f}
+  {ignorable_space:\\f}
   *paragraph C6
    {normal_text:something }
    *normal_command@email C2 l17
     *argument C3
      {ignorable_delimiter:{}
-     {ignorable_leading_space:\\f}
+     {ignorable_space:\\f}
      {normal_text:aaa}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: \\f }
+     {ignorable_space: \\f }
      {normal_text:fff}
      {ignorable_delimiter:}}
    *normal_command@footnote C1 l17
    |global_command_number:{1}
     *argument C6
      {ignorable_delimiter:{}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      {spaces_before_paragraph:\\f }
      *paragraph C1
       {normal_text:f1 }
@@ -102,7 +102,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    |global_command_number:{2}
     *argument C6
      {ignorable_delimiter:{}
-     {ignorable_leading_space: \\f }
+     {ignorable_space: \\f }
      *paragraph C1
       {normal_text:gg}
      {empty_line:\\f}
@@ -124,26 +124,26 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   *normal_command@example C3 l22
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space: \\f\\n}
+     {ignorable_space: \\f\\n}
    *preformatted C1
     {normal_text:in example\\n}
    *normal_command@end C1 l24
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l26
    *argument C3
-    {ignorable_leading_space: \\f }
+    {ignorable_space: \\f }
     {normal_text:around center}
-    {ignorable_leading_space: \\f\\n}
+    {ignorable_space: \\f\\n}
   *normal_command@center C1 l27
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:in \\fcenter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@indicateurl C1 l29
@@ -160,96 +160,96 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C11
-     {ignorable_leading_space: \\f }
+     {ignorable_space: \\f }
      *def_category C1
       *bracketed_arg C3 l31
-       {ignorable_leading_space: \\f}
+       {ignorable_space: \\f}
        {normal_text:truc}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l31
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:machin}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l31
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:bidule}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l31
-       {ignorable_leading_space: \\f }
+       {ignorable_space: \\f }
        {normal_text:chose}
-       {ignorable_leading_space: \\f}
+       {ignorable_space: \\f}
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l31
-       {ignorable_leading_space:  }
+       {ignorable_space:  }
        {normal_text:arg}
-       {ignorable_leading_space:\\f }
-     {ignorable_leading_space: \\f\\n}
+       {ignorable_space:\\f }
+     {ignorable_space: \\f\\n}
    *normal_command@deffnx C1 l32
    |def_command:{deffn}
    |element_node:{chap-node}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
     *argument C11
-     {ignorable_leading_space: \\f }
+     {ignorable_space: \\f }
      *def_category C1
       *bracketed_arg C3 l32
-       {ignorable_leading_space: \\f}
+       {ignorable_space: \\f}
        {normal_text:xtruc}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l32
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:xmachin}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l32
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:xbidule}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l32
-       {ignorable_leading_space: \\f }
+       {ignorable_space: \\f }
        {normal_text:xchose}
-       {ignorable_leading_space: \\f}
+       {ignorable_space: \\f}
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l32
-       {ignorable_leading_space:  }
+       {ignorable_space:  }
        {normal_text:xarg}
-       {ignorable_leading_space:\\f }
-     {ignorable_leading_space: \\f\\n}
+       {ignorable_space:\\f }
+     {ignorable_space: \\f\\n}
    *def_item C1
     *paragraph C1
      {normal_text:T\\n}
    *normal_command@end C1 l34
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C9 l36
   |float_type:{}
   |global_command_number:{1}
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:a float\\n}
    *normal_command@caption C1 l38
     *argument C8
      {ignorable_delimiter:{}
-     {ignorable_leading_space:\\f }
+     {ignorable_space:\\f }
      *paragraph C1
       {normal_text:within }
      {empty_line:\\f}
@@ -258,13 +258,13 @@ $result_tree_text{'form_feeds'} = '*document_root C3
       {normal_text:cation }
      {empty_line:\\f}
      {ignorable_delimiter:}}
-   {ignorable_leading_space: \\f }
+   {ignorable_space: \\f }
    *paragraph C1
     {normal_text:Toto\\n}
    *normal_command@shortcaption C1 l39
     *argument C8
      {ignorable_delimiter:{}
-     {ignorable_leading_space:\\f }
+     {ignorable_space:\\f }
      *paragraph C1
       {normal_text:shc within }
      {empty_line:\\f}
@@ -273,15 +273,15 @@ $result_tree_text{'form_feeds'} = '*document_root C3
       {normal_text:shortcaption }
      {empty_line:\\f}
      {ignorable_delimiter:}}
-   {ignorable_leading_space: \\f }
+   {ignorable_space: \\f }
    *paragraph C1
     {normal_text:After shc\\n}
    *normal_command@end C1 l40
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space: \\f\\n}
+     {ignorable_space: \\f\\n}
   {empty_line:\\n}
   *normal_command@float C3 l42
   |float_number:{1}
@@ -290,30 +290,30 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   |target_identifier:{fl}
    *arguments_line C2
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:type}
-     {ignorable_leading_space: \\f}
+     {ignorable_space: \\f}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:fl}
-     {ignorable_leading_space: \\f\\n}
+     {ignorable_space: \\f\\n}
    *paragraph C1
     {normal_text:in float\\n}
    *normal_command@end C1 l44
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l46
   |float_type:{type}
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:type}
-    {ignorable_leading_space: \\f\\n}
+    {ignorable_space: \\f\\n}
   {empty_line:\\n}
 ';
 

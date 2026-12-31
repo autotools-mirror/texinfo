@@ -16,45 +16,45 @@ $result_tree_text{'recursive_linemacro_in_call'} = '*document_root C1
    |macro_name:{anorecurse}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:anorecurse}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:arg}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:other}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\arg\\ d \\other\\\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@anorecurse C2
      >*argument C4
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:@anorecurse a b}
       >{ignorable_delimiter:}}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:c}
    >linemacro_expansion<2>
     >*linemacro_call@anorecurse C2
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:a}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:b d c}
       >>SOURCEMARKS
       >>linemacro_expansion<end;1><p:5>

@@ -16,17 +16,17 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C5 l2 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l4
   |float_number:{1}
@@ -35,40 +35,40 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
   |target_identifier:{label-}
    *arguments_line C2
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Text }
      *normal_command@ 
     *argument C5
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:label }
      *normal_command@ 
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:float}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *paragraph C1
     {normal_text:Float\\n}
    *normal_command@end C1 l6
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l8
   |float_type:{Text  }
   |global_command_number:{1}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Text }
     *normal_command@ 
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:listoffloats}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

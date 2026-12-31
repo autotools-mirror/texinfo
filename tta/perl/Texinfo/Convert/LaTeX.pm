@@ -626,7 +626,7 @@ my $non_floating_float_environment = 'Texinfononfloatingfloat';
 
 my %ignorable_space_types;
 foreach my $type (
-            'ignorable_leading_space',
+            'ignorable_space',
             'ignorable_delimiter',
     ) {
   $ignorable_space_types{$type} = 1;
@@ -3193,7 +3193,7 @@ sub _convert($$) {
 
   # in ignorable spaces, keep only form feeds.
   if (exists($self->{'ignorable_space_types'}->{$type})) {
-    if ($type eq 'ignorable_leading_space') {
+    if ($type eq 'ignorable_space') {
       if ($element->{'text'} =~ /\f/) {
         $result = '\par{}';
       }

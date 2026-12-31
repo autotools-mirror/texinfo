@@ -16,22 +16,22 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C5
@@ -59,9 +59,9 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *normal_command@end C1 l7
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {chap @* f     nl Something? @* After punct}
  |node_isindex:{1}
@@ -69,22 +69,22 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
  |target_identifier:{chap-f-nl-Something_003f-After-punct}
   *arguments_line C1
    *argument C7
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap }
     *normal_command@*
     {normal_text: f     nl Something? }
     *normal_command@*
     {normal_text: After punct}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C11 l10 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l12
   |target_identifier:{ankh-p}
@@ -94,7 +94,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     *normal_command@*
     {normal_text: p}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:text }
@@ -107,37 +107,37 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
   |element_node:{chap-f-nl-Something_003f-After-punct}
   |index_entry:I{cp,1}
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a }
     *normal_command@*
     {normal_text: b}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l18
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {new n}
  |node_number:{3}
  |target_identifier:{new-n}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:new n}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C9 l21 {Ochap}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Ochap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l23
@@ -176,7 +176,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      {normal_text: p}
     *argument C6
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:addll}
      *normal_command@*
      {normal_text:gg}
@@ -186,7 +186,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
   *normal_command@menu C5 l29
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l30
     {normal_text:* }
     *menu_entry_node C3
@@ -234,9 +234,9 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *normal_command@end C1 l33
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -16,22 +16,22 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
   *index_entry_command@cindex C1 l2
   |index_entry:I{cp,1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:entry}
-    {ignorable_leading_space: }
+    {ignorable_space: }
  *normal_command@node C3 l2 {a}
  |node_number:{1}
  |target_identifier:{a}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a}
    *argument C6
    |manual_content:A{3|3}
    |node_content:A{5|5}
    |normalized_target:{b}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:m}
     {normal_text:)}
@@ -41,7 +41,7 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
    |node_content:A{5|5}
    |normalized_target:{c}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:m}
     {normal_text:)}
@@ -51,12 +51,12 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
    |node_content:A{5|5}
    |normalized_target:{d}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:h}
     {normal_text:)}
     {normal_text:d}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content\\n}

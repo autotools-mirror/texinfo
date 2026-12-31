@@ -14,64 +14,64 @@ $result_tree_text{'exdent_and_commands'} = '*document_root C1
   *normal_command@quotation C7 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:quotation1\\n}
    *normal_command@exdent C1 l3
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:in exdented protected eol }
      *normal_command@\\n
    *paragraph C1
     {normal_text:following\\n}
    *normal_command@exdent C1 l5
     *argument C7
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:in exdented a }
      *normal_command@@
      {normal_text:* }
      *normal_command@*
      {normal_text: and following}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:after exdented\\n}
    *normal_command@end C1 l7
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C7 l9
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:example\\n}
    *normal_command@exdent C1 l11
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:in exdented protected eol }
      *normal_command@\\n
    *preformatted C1
     {normal_text:following\\n}
    *normal_command@exdent C1 l13
     *argument C7
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:in exdented a }
      *normal_command@@
      {normal_text:* }
      *normal_command@*
      {normal_text: and following}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:after exdented\\n}
    *normal_command@end C1 l15
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

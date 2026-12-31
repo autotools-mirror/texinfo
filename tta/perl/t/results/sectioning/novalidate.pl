@@ -15,27 +15,27 @@ $result_tree_text{'novalidate'} = '*document_root C2
   *preamble C2
    *normal_command@novalidate C1 l2
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C5 l4 {first}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
    *argument C4
    |node_content:A{2|2}
    |normalized_target:{unknown-node}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unknown node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l6
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l7
     {normal_text:* }
     *menu_entry_node C1
@@ -49,9 +49,9 @@ $result_tree_text{'novalidate'} = '*document_root C2
    *normal_command@end C1 l8
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l10

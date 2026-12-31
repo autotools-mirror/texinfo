@@ -16,29 +16,29 @@ $result_tree_text{'space_macro_after_end'} = '*document_root C1
    |macro_name:{spaces}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:spaces}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:  \\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@html C3 l5
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C1
      {normal_text:in html\\n}
     *normal_command@end C1 l7
     |text_arg:{html}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:html}
-      {ignorable_leading_space:   }
+      {ignorable_space:   }
       >SOURCEMARKS
       >macro_expansion<start;1><p:1>
        >*macro_call@spaces C1

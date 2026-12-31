@@ -18,9 +18,9 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C4 l4
    *arguments_line C1 l4
@@ -29,7 +29,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C11
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@ref C1 l4
@@ -79,14 +79,14 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
          {ignorable_delimiter:{}
          {normal_text:myanchor}
          {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@deffnx C1 l5
    |def_command:{deffn}
    |element_node:{first}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
     *argument C11
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        *normal_command@ref C1 l5
@@ -136,16 +136,16 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
          {ignorable_delimiter:{}
          {normal_text:myanchor}
          {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:T\\n}
    *normal_command@end C1 l7
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l9
   |target_identifier:{myanchor}
@@ -153,7 +153,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
     {ignorable_delimiter:{}
     {normal_text:myanchor}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
 ';
 
 

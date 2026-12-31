@@ -14,7 +14,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
   *normal_command@displaymath C7 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {normal_text:\\int_D (}
    *balanced_braces C1 l2
     {normal_text:{\\nabla\\cdot}}
@@ -25,16 +25,16 @@ $result_tree_text{'displaymath'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{displaymath}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:displaymath}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:before\\n}
   *normal_command@displaymath C7 l6
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {normal_text:\\int_D (}
    *balanced_braces C1 l7
     {normal_text:{\\nabla\\cdot}}
@@ -45,9 +45,9 @@ $result_tree_text{'displaymath'} = '*document_root C1
    *normal_command@end C1 l8
    |text_arg:{displaymath}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:displaymath}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *paragraph C1
    {normal_text:after\\n}
 ';

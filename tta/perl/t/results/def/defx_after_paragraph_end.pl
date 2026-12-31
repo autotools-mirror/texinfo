@@ -17,7 +17,7 @@ $result_tree_text{'defx_after_paragraph_end'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:fset}
@@ -37,7 +37,7 @@ $result_tree_text{'defx_after_paragraph_end'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:g}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *inter_def_item C2
     *paragraph C1
      {normal_text:Text in paragraph.\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'defx_after_paragraph_end'} = '*document_root C1
    |not_after_command:{1}
    |original_def_cmdname:{deffnx}
     *argument C7
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *bracketed_arg C1 l4
        {normal_text:truc}
@@ -60,11 +60,11 @@ $result_tree_text{'defx_after_paragraph_end'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:machin...}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{deffn}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
 ';
 

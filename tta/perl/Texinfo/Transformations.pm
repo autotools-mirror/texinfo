@@ -146,7 +146,7 @@ sub _protect_hashchar_at_line_beginning($$$) {
                   # for example @quotation # line 100 "toto"
                   # but it is not clear if it is correct
                    or $parent->{'contents'}->[0]->{'type'}
-                             eq 'ignorable_leading_space'
+                             eq 'ignorable_space'
                    or $parent->{'contents'}->[0]->{'type'}
                              eq 'ignorable_delimiter'))
           or (exists($parent->{'contents'}->[$i-1]->{'text'})

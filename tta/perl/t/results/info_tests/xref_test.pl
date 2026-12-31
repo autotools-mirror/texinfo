@@ -18,9 +18,9 @@ $result_tree_text{'xref_test'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C10
    *normal_command@xref C4 l4
@@ -34,7 +34,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:. }
@@ -49,7 +49,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text: after xref.\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
        {ignorable_delimiter:,}
       *argument C4
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:m}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
@@ -79,13 +79,13 @@ $result_tree_text{'xref_test'} = '*document_root C2
      {normal_text:in ref ending with a dot.}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:name}
     *argument C1
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text: ! after xref and dot inside.\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'xref_test'} = '*document_root C2
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:# g.\\n}

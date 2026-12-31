@@ -14,7 +14,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
   *normal_command@menu C7 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C5 l2
     {normal_text:* }
     *menu_entry_name C1
@@ -32,9 +32,9 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
      *preformatted C1
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:c}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
    *menu_entry C6 l3
     {normal_text:* }
     *menu_entry_name C1
@@ -53,9 +53,9 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
      *preformatted C1
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:c}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
    *menu_entry C6 l4
     {normal_text:* }
     *menu_entry_name C1
@@ -74,9 +74,9 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
      *preformatted C1
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:c}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
    *menu_entry C6 l5
     {normal_text:* }
     *menu_entry_name C1
@@ -95,9 +95,9 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
      *preformatted C1
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:c}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
    *menu_entry C6 l6
     {normal_text:* }
     *menu_entry_name C1
@@ -117,15 +117,15 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
       {normal_text:d}
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:c}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

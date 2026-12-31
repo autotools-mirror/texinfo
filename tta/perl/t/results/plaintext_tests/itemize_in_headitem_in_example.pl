@@ -14,95 +14,95 @@ $result_tree_text{'itemize_in_headitem_in_example'} = '*document_root C1
   *normal_command@example C10 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@itemize C3 l2
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *before_item C1
      *preformatted C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:a \\n}
     *normal_command@end C1 l4
     |text_arg:{itemize}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@itemize C3 l6
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@item C2 l7
     |item_number:{1}
      *preformatted C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:bbb\\n}
      *preformatted C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:ccc\\n}
     *normal_command@end C1 l9
     |text_arg:{itemize}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@itemize C4 l11
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *before_item C1
      *preformatted C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:ddd\\n}
     *normal_command@item C1 l13
     |item_number:{1}
      *preformatted C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:eee\\n}
     *normal_command@end C1 l14
     |text_arg:{itemize}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@itemize C4 l16
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@item C2 l17
     |item_number:{1}
      *preformatted C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:fff\\n}
      *preformatted C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:ggg\\n}
     *normal_command@item C1 l19
     |item_number:{2}
      *preformatted C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:hhh\\n}
     *normal_command@end C1 l20
     |text_arg:{itemize}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:itemize}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@end C1 l22
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

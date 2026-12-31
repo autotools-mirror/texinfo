@@ -14,33 +14,33 @@ $result_tree_text{'setfilename'} = '*document_root C1
    *normal_command@setfilename C1 l1
    |text_arg:{file_comment}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file_comment}
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@setfilename C1 l2
    |text_arg:{file_and_spaces}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file_and_spaces}
-     {ignorable_leading_space:   \\n}
+     {ignorable_space:   \\n}
    *normal_command@setfilename C1 l3
    |text_arg:{file_space_comment}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file_space_comment}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@setfilename C1 l4
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@ 
      *normal_command@verb C1 l4
       *argument C5
@@ -50,7 +50,7 @@ $result_tree_text{'setfilename'} = '*document_root C1
        {ignorable_delimiter::}
        {ignorable_delimiter:}}
      *normal_command@ 
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
 ';
 

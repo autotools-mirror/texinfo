@@ -16,29 +16,29 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    |macro_name:{mycommand}
     *arguments_line C4
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mycommand}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:b}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:c}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\a\\, \\b\\ \\c\\\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@*
    {normal_text: }
@@ -46,13 +46,13 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mycommand C3
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:@anchor{aa}}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:definite}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:and @code{more}}
   *normal_command@anchor C1 l5:@mycommand
   |target_identifier:{aa}
@@ -77,15 +77,15 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    >linemacro_expansion<start;2><p:10>
     >*linemacro_call@mycommand C3
      >*argument C4
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:a\\n  protected}
       >{ignorable_delimiter:}}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:in}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:@var{the\\n call}}
    {normal_text:  protected, in }
    *normal_command@var C1 l9:@mycommand

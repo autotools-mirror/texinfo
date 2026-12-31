@@ -14,44 +14,44 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
    *normal_command@fonttextsize C1 l1
    |misc_args:A{10}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:10}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l4 {section top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 l7 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l9 {section}
  |section_heading_number:{1.1}
@@ -60,9 +60,9 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |target_identifier:{section}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@subsection C4 l11 {Subsection 10pts}
  |section_heading_number:{1.1.1}
@@ -71,18 +71,18 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |target_identifier:{Subsection-10pts}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Subsection 10pts}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:In 10pts\\n}
   {empty_line:\\n}
   *normal_command@fonttextsize C1 l14
   |misc_args:A{11}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:11}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C5 l15 {Subsection 11pts}
  |section_heading_number:{1.1.2}
  |section_level:{3}
@@ -90,18 +90,18 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |target_identifier:{Subsection-11pts}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Subsection 11pts}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In 11pts\\n}
   {empty_line:\\n}
   *normal_command@fonttextsize C1 l19
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:8}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C5 l20 {Subsection 8pts}
  |section_heading_number:{1.1.3}
  |section_level:{3}
@@ -109,18 +109,18 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |target_identifier:{Subsection-8pts}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Subsection 8pts}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In 8pts\\n}
   {empty_line:\\n}
   *normal_command@fonttextsize C1 l24
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:15}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C3 l25 {Subsection 15pts}
  |section_heading_number:{1.1.4}
  |section_level:{3}
@@ -128,9 +128,9 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |target_identifier:{Subsection-15pts}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Subsection 15pts}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In 15pts\\n}

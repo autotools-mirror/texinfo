@@ -16,55 +16,55 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
    |macro_name:{inside}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:inside}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:inside {\\a\\ operator \\b\\}\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@linemacro C4 l5
    |formal_args:A{one|two|three}
    |macro_name:{outside}
     *arguments_line C4
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:outside}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:one}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:two}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:three}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@defline \\one\\ {\\two\\} \\three\\\\n}
     {raw:@cindex \\two\\\\n}
     *normal_command@end C1 l8
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@defblock C4 l10
    *arguments_line C1
@@ -73,24 +73,24 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
     >linemacro_expansion<start;1>
      >*linemacro_call@outside C3
       >*argument C4
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{ignorable_delimiter:{}
        >{raw:type}
        >{ignorable_delimiter:}}
       >*argument C4
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{ignorable_delimiter:{}
        >{raw:@inside {X} {Y}}
        >{ignorable_delimiter:}}
       >*argument C2
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{raw:( remaining, type typed )}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@defline C1 l11:@outside
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *argument C16
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:type}
@@ -102,12 +102,12 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
        >linemacro_expansion<start;2>
         >*linemacro_call@inside C2
          >*argument C4
-          >{ignorable_leading_space: }
+          >{ignorable_space: }
           >{ignorable_delimiter:{}
           >{raw:X}
           >{ignorable_delimiter:}}
          >*argument C2
-          >{ignorable_leading_space: }
+          >{ignorable_space: }
           >{raw:{Y}} ( remaining, type typed )}
      {spaces: }
      {delimiter:(}
@@ -128,22 +128,22 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
      {delimiter:)}
      >SOURCEMARKS
      >linemacro_expansion<end;2><p:1>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *index_entry_command@cindex C1 l11:@outside
     |index_entry:I{cp,1}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       >SOURCEMARKS
       >linemacro_expansion<start;3><p:1>
        >*linemacro_call@inside C2
         >*argument C4
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{ignorable_delimiter:{}
          >{raw:X}
          >{ignorable_delimiter:}}
         >*argument C4
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{ignorable_delimiter:{}
          >{raw:Y}
          >>SOURCEMARKS
@@ -152,13 +152,13 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
       {normal_text:inside X operator Y}
       >SOURCEMARKS
       >linemacro_expansion<end;3><p:19>
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{defblock}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defblock}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -14,23 +14,23 @@ $result_tree_text{'no_argument_for_table'} = '*document_root C1
   *normal_command@table C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:In item.\\n}
    *normal_command@end C1 l4
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

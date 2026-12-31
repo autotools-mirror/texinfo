@@ -13,21 +13,21 @@ $result_tree_text{'unknown_node_in_menu_novalidate'} = '*document_root C2
   *preamble C2
    *normal_command@novalidate C1 l1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C3 l3 {first}
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l6
     {normal_text:* }
     *menu_entry_node C1
@@ -41,9 +41,9 @@ $result_tree_text{'unknown_node_in_menu_novalidate'} = '*document_root C2
    *normal_command@end C1 l7
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -18,61 +18,61 @@ $result_tree_text{'macro_in_macro_arg'} = '*document_root C1
    |macro_name:{macroone}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macroone}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:a, @macrotwo\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l6
    |formal_args:A{arg}
    |macro_name:{macrotwo}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macrotwo}
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:hello \\arg\\ after arg\\n}
     *normal_command@end C1 l8
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C4 l10
    |formal_args:A{text|arg}
    |macro_name:{macrothree}
     *arguments_line C3
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macrothree}
      *argument C2
       {ignorable_delimiter:{}
       {raw:text}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\text\\\\n}
     {raw:&&&& \\arg\\\\n}
     *normal_command@end C1 l13
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:a, hello text for macro2 after arg\\n}

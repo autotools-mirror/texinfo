@@ -13,42 +13,42 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   *preamble C2
    *normal_command@settitle C1 l1
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Settitle }
      *normal_command@ 
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:settittle}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:  }
+    {ignorable_space:  }
     *normal_command@comment C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:@node Top}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
  *normal_command@top C2 l4 {top element@ }
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top element}
     *normal_command@ 
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@comment C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:@top}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
  |node_isindex:{1}
@@ -56,95 +56,95 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
  |target_identifier:{chap}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@comment C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:@node chap}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
  *normal_command@chapter C16 l7 {Chapter@ }
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
     *normal_command@ 
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@comment C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:@chapter}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@frenchspacing C1 l9
   |global_command_number:{1}
   |misc_args:A{on}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:on}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment frenchspacing}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@microtype C1 l11
   |global_command_number:{1}
   |misc_args:A{off}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:off}
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:comment microtype}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l13
   |element_node:{chap}
   |index_entry:I{cp,1}
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:index entry }
     *normal_command@ 
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:index entry}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@heading C1 l15
   |global_command_number:{1}
   |heading_number:{1}
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Heading }
     *normal_command@ 
-    {ignorable_leading_space:    }
+    {ignorable_space:    }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:heading}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l17
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:printindex}
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
   {empty_line:\\n}
   *normal_command@float C3 l19
   |float_number:{1.1}
@@ -153,48 +153,48 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   |target_identifier:{label}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Text}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:label}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:float\\n}
    *normal_command@end C1 l21
    |text_arg:{float}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:end}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l23
   |float_type:{Text  }
   |global_command_number:{1}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Text }
     *normal_command@ 
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:listoffloats}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C2
-   {ignorable_leading_space: }
+   {ignorable_space: }
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:bye}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

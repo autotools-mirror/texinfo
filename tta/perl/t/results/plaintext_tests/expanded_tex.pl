@@ -16,7 +16,7 @@ $result_tree_text{'expanded_tex'} = '*document_root C1
    *normal_command@tex C3 l2
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C3
      {normal_text:TTT\\n}
      {normal_text:GGG\\n}
@@ -24,9 +24,9 @@ $result_tree_text{'expanded_tex'} = '*document_root C1
     *normal_command@end C1 l6
     |text_arg:{tex}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:tex}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {normal_text:bbbbbbbbb1 bbbbbbbbbbb2 bbbbbbbbbb3 bbbbbbbbbbbbbb4.\\n}
 ';
 

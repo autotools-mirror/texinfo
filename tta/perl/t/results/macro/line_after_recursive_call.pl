@@ -16,18 +16,18 @@ $result_tree_text{'line_after_recursive_call'} = '*document_root C1
    |macro_name:{mac}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mac}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:ggg\\n}
     {raw:@mac xxx\\n}
     {raw:fff\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *paragraph C3
    {normal_text:ggg\\n}
    >SOURCEMARKS

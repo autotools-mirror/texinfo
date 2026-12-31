@@ -20,7 +20,7 @@ $result_tree_text{'inlinefmt'} = '*document_root C1
      {normal_text:plaintext}
     *argument C6
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:plaintext `` }
      *normal_command@lbracechar C1 l1
       *argument C2
@@ -36,7 +36,7 @@ $result_tree_text{'inlinefmt'} = '*document_root C1
      {normal_text:html}
     *argument C6
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:in <i>}
      *normal_command@acronym C1 l2
       *argument C3

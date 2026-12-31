@@ -14,13 +14,13 @@ $result_tree_text{'heading_in_quotation'} = '*document_root C1
   *normal_command@quotation C5 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@heading C1 l3
    |global_command_number:{1}
    |heading_number:{1}
     *argument C6
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:in quotation }
      *normal_command@@
      {normal_text: }
@@ -29,14 +29,14 @@ $result_tree_text{'heading_in_quotation'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:heading}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l5
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

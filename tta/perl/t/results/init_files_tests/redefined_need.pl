@@ -14,9 +14,9 @@ $result_tree_text{'redefined_need'} = '*document_root C1
   *normal_command@need C1 l1
   |misc_args:A{0.1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:0.1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

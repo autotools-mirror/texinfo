@@ -16,18 +16,18 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C7 l2 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C56
    *normal_command@code C1 l4
@@ -279,11 +279,11 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -361,11 +361,11 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -647,11 +647,11 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -729,11 +729,11 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
      {normal_text:title}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -783,11 +783,11 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
      {normal_text:chapter}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cross ref name}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -827,7 +827,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
      {normal_text:chapter}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cross ref name}
      {ignorable_delimiter:}}
    {normal_text:\\n}

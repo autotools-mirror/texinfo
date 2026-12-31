@@ -16,18 +16,18 @@ $result_tree_text{'empty_macro_in_text_no_arg'} = '*document_root C1
    |macro_name:{texnl}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:texnl}
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {spaces_before_paragraph: }
   *paragraph C1
@@ -42,15 +42,15 @@ $result_tree_text{'empty_macro_in_text_no_arg'} = '*document_root C1
   |macro_name:{texnltwo}
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:texnltwo}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{macro}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:macro}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:This 2 see.  A.\\n}

@@ -23,13 +23,13 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
   |target_identifier:{B}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:A}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:B}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:in float\\n}
    *normal_command@caption C1 l4
@@ -38,13 +38,13 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
      *paragraph C1
       {normal_text:Caption}
      {ignorable_delimiter:}}
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

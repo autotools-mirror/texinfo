@@ -17,24 +17,24 @@ $result_tree_text{'double_contents_after_title_show_title'} = '*document_root C8
    *normal_command@contents C1 double_contents.texi:l3
    |global_command_number:{1}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 double_contents.texi:l5 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C6 double_contents.texi:l6 {Double contents}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Double contents}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Double contents.\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'double_contents_after_title_show_title'} = '*document_root C8
   *normal_command@menu C3 double_contents.texi:l10
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
    *menu_entry C4 double_contents.texi:l11
     {normal_text:* }
     *menu_entry_node C1
@@ -56,39 +56,39 @@ $result_tree_text{'double_contents_after_title_show_title'} = '*document_root C8
    *normal_command@end C1 double_contents.texi:l12
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 double_contents.texi:l14 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C7 double_contents.texi:l15 {Chapter 1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter 1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 double_contents.texi:l17
   |global_command_number:{2}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:The chapter\\n}
   {empty_line:\\n}
   *normal_command@menu C3 double_contents.texi:l20
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 double_contents.texi:l21
     {normal_text:* }
     *menu_entry_node C1
@@ -102,35 +102,35 @@ $result_tree_text{'double_contents_after_title_show_title'} = '*document_root C8
    *normal_command@end C1 double_contents.texi:l22
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 double_contents.texi:l24 {section}
  |node_number:{3}
  |target_identifier:{section}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C3 double_contents.texi:l25 {section with contents}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section with contents}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@contents C1 double_contents.texi:l26
   |global_command_number:{3}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

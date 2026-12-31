@@ -25,9 +25,9 @@ $result_tree_text{'paragraphindent_none_first'} = '*document_root C1
   |global_command_number:{1}
   |misc_args:A{none}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:none}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   {spaces_before_paragraph:      }
   *paragraph C1

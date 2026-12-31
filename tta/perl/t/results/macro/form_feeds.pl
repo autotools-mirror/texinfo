@@ -16,44 +16,44 @@ $result_tree_text{'form_feeds'} = '*document_root C1
    |macro_name:{mymacro}
     *arguments_line C3
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mymacro}
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:f \\a\\ n \\b\\\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{c}
    |macro_name:{oneargmacro}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:oneargmacro}
      *argument C4
       {ignorable_delimiter:{}
       {raw:c}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:g \\c\\ v\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:f arg1}
@@ -63,11 +63,11 @@ $result_tree_text{'form_feeds'} = '*document_root C1
      >{space_after_cmd_before_arg:  \\f}
      >*argument C3
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space: \\f }
+      >{ignorable_space: \\f }
       >{raw:arg1\\f}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space:\\f }
+      >{ignorable_space:\\f }
       >{raw:arg2}
       >{ignorable_delimiter:}}
   {empty_line:\\f}
@@ -83,7 +83,7 @@ $result_tree_text{'form_feeds'} = '*document_root C1
    >macro_expansion<start;2>
     >*macro_call_line@oneargmacro C1
      >*argument C2
-      >{ignorable_leading_space: \\f \\f }
+      >{ignorable_space: \\f \\f }
       >{normal_text:a@{rgline}
    *normal_command@{
    {normal_text:rgline v\\n}

@@ -16,19 +16,19 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
  |target_identifier:{aa}
   *arguments_line C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:aa}
    *argument C7
    |manual_content:A{3|3}
    |node_content:A{5|5}
    |normalized_target:{bb}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:toto}
     {normal_text:)}
     {normal_text:bb}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@xref C4 l3

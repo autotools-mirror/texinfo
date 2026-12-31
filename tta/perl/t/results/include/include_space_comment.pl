@@ -17,12 +17,12 @@ $result_tree_text{'include_space_comment'} = '*document_root C1
     >*normal_command@include C1 l1
     >|text_arg:{inc_file.texi}
      >*argument C4
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:inc_file.texi}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >*normal_command@c C1
        >*argument C2
-        >{ignorable_leading_space: }
+        >{ignorable_space: }
         >{raw:comment}
   *paragraph C1
    {normal_text:In included file.\\n}

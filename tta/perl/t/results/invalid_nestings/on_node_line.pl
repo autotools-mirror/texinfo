@@ -16,7 +16,7 @@ $result_tree_text{'on_node_line'} = '*document_root C2
  |target_identifier:{a}
   *arguments_line C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@ref C4 l1
      *argument C2
      |node_content:A{1|1}
@@ -24,15 +24,15 @@ $result_tree_text{'on_node_line'} = '*document_root C2
       {normal_text:a}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:b}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:c}
      *argument C4
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:filename}
       {ignorable_delimiter:}}
    *argument C10
@@ -40,7 +40,7 @@ $result_tree_text{'on_node_line'} = '*document_root C2
    |node_content:A{6|9}
    |normalized_target:{-}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     *normal_command@pxref C4 l1
      *argument C2
@@ -53,7 +53,7 @@ $result_tree_text{'on_node_line'} = '*document_root C2
       {ignorable_delimiter:,}
      *argument C4
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:somemanual}
       {ignorable_delimiter:}}
     {normal_text:)}
@@ -74,9 +74,9 @@ $result_tree_text{'on_node_line'} = '*document_root C2
     {normal_text: }
     *normal_command@exdent C1 l1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:exdent}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

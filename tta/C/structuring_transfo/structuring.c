@@ -64,11 +64,11 @@ new_block_command (ELEMENT *element)
 {
   ELEMENT *block_line_arg = new_element (ET_argument);
   ELEMENT *arguments_line = new_element (ET_arguments_line);
-  ELEMENT *arg_spaces_before = new_text_element (ET_ignorable_leading_space);
+  ELEMENT *arg_spaces_before = new_text_element (ET_ignorable_space);
   ELEMENT *end = new_command_element (CM_end);
   ELEMENT *end_args = new_element (ET_argument);
-  ELEMENT *end_spaces_before = new_text_element (ET_ignorable_leading_space);
-  ELEMENT *end_spaces_after = new_text_element (ET_ignorable_leading_space);
+  ELEMENT *end_spaces_before = new_text_element (ET_ignorable_space);
+  ELEMENT *end_spaces_after = new_text_element (ET_ignorable_space);
   ELEMENT *command_name_text = new_text_element (ET_normal_text);
   const char *command_name = builtin_command_name (element->e.c->cmd);
 
@@ -599,7 +599,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
       add_to_contents_as_array (node_tree, empty_text);
       empty_node = 1;
     }
-  else if (node_tree->e.c->contents.list[0]->type == ET_ignorable_leading_space)
+  else if (node_tree->e.c->contents.list[0]->type == ET_ignorable_space)
     tree_spaces_before = remove_from_contents (node_tree, 0);
 
   last_content = last_contents_child (node_tree);
@@ -613,7 +613,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
 
   text_init (&spaces_after_argument);
   text_append (&spaces_after_argument, "");
-  if (last_content && last_content->type == ET_ignorable_leading_space)
+  if (last_content && last_content->type == ET_ignorable_space)
     {
       tree_spaces_after = pop_element_from_contents (node_tree);
     }
@@ -656,7 +656,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
         spaces_after = tree_spaces_after;
       else
         {
-          spaces_after = new_text_element (ET_ignorable_leading_space);
+          spaces_after = new_text_element (ET_ignorable_space);
           text_append (spaces_after->e.text, spaces_after_argument.text);
         }
 
@@ -664,7 +664,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
         spaces_before = tree_spaces_before;
       else
         {
-          spaces_before = new_text_element (ET_ignorable_leading_space);
+          spaces_before = new_text_element (ET_ignorable_space);
           text_append (spaces_before->e.text, " ");
         }
 
@@ -1195,7 +1195,7 @@ insert_nodes_for_sectioning_commands (DOCUMENT *document,
                                 }
                               /* readd end of line */
                               ELEMENT *spaces_after_arg
-                                = new_text_element (ET_ignorable_leading_space);
+                                = new_text_element (ET_ignorable_space);
                               text_append_n (spaces_after_arg->e.text, "\n", 1);
                               add_to_contents_as_array (node_name_arg,
                                                         spaces_after_arg);

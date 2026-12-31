@@ -16,16 +16,16 @@ $result_tree_text{'protect_comma_macro_line'} = '*document_root C1
    |macro_name:{macrotwo}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macrotwo}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C6
       {ignorable_delimiter:{}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:arg}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:we get \\arg\\ and another \\arg\\\\n}
     {raw:and another one on another line \\arg\\\\n}
     {raw:\\n}
@@ -33,9 +33,9 @@ $result_tree_text{'protect_comma_macro_line'} = '*document_root C1
     *normal_command@end C1 l6
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:we get arg,  comma \\, and another arg,  comma \\,\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'protect_comma_macro_line'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call_line@macrotwo C1
      >*argument C2
-      >{ignorable_leading_space:  }
+      >{ignorable_space:  }
       >{normal_text:arg,  comma \\,}
    {normal_text:and another one on another line arg,  comma \\,\\n}
   {empty_line:\\n}

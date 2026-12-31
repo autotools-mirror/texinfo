@@ -86,7 +86,7 @@ correct_level (const ELEMENT *section, ELEMENT *parent, int modifier)
         {
           ELEMENT *element = new_command_element (cmd);
           ELEMENT *line_args = new_element (ET_argument);
-          ELEMENT *spaces_before = new_element (ET_ignorable_leading_space);
+          ELEMENT *spaces_before = new_element (ET_ignorable_space);
 
           add_to_element_contents (parent, element);
           text_append (spaces_before->e.text, "\n");
@@ -178,11 +178,11 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
               ELEMENT *line_content;
               ELEMENT *new_section;
               ELEMENT *ignorable_leading_space
-                 = new_text_element (ET_ignorable_leading_space);
+                 = new_text_element (ET_ignorable_space);
               ELEMENT *line_arg = new_element (ET_argument);
               ELEMENT *arguments_line = new_element (ET_arguments_line);
               ELEMENT *ignorable_space_after
-                = new_text_element (ET_ignorable_leading_space);
+                = new_text_element (ET_ignorable_space);
               ELEMENT *empty_line = new_text_element (ET_empty_line);
 
               current_section_level++;
@@ -475,7 +475,7 @@ move_selected_element_index_entries_after_items (ELEMENT *current,
 
               if (item_container->e.c->contents.number
                   && item_container->e.c->contents.list[0]->type
-                          == ET_ignorable_leading_space)
+                          == ET_ignorable_space)
                 {
                   TEXT *t = item_container->e.c->contents.list[0]->e.text;
                   /*
@@ -992,7 +992,7 @@ protect_hashchar_at_line_beginning_internal (const char *type,
                       && (parent->e.c->contents.list[0]->type
                                                       == ET_arguments_line
                           || parent->e.c->contents.list[0]->type
-                                                == ET_ignorable_leading_space
+                                                == ET_ignorable_space
                           || parent->e.c->contents.list[0]->type
                                                 == ET_ignorable_delimiter)))
                 do_protect = 1;

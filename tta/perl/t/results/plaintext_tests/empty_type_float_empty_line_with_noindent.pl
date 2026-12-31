@@ -16,17 +16,17 @@ $result_tree_text{'empty_type_float_empty_line_with_noindent'} = '*document_root
   |global_command_number:{1}
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:toto\\n}
    *normal_command@end C1 l3
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *normal_command@noindent l4
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *paragraph C1
   |paragraph_noindent:{1}
    {normal_text:Titi\\n}

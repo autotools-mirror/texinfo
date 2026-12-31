@@ -29,7 +29,7 @@ $result_tree_text{'no_documentencoding_and_insertions'} = '*document_root C1
   *normal_command@example C3 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C5
     {normal_text:-- --- \'\' `` ` \' }
     *normal_command@code C1 l5
@@ -45,9 +45,9 @@ $result_tree_text{'no_documentencoding_and_insertions'} = '*document_root C1
    *normal_command@end C1 l6
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

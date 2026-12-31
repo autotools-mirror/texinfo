@@ -14,15 +14,15 @@ $result_tree_text{'sp_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C18
     {normal_text:Para\\n}
     *normal_command@sp C1 l3
     |misc_args:A{1}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:1}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {normal_text:other para\\n}
     {normal_text:Now lone }
     *normal_command@@
@@ -31,40 +31,40 @@ $result_tree_text{'sp_in_example'} = '*document_root C1
     *normal_command@sp C1 l7
     |misc_args:A{1}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:1}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
     *normal_command@sp C1 l9
     |misc_args:A{2}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:2}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {normal_text:Para after sp\\n}
     {empty_line:\\n}
     {normal_text:A\\n}
     *normal_command@sp C1 l13
     |misc_args:A{2}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:2}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {normal_text:B\\n}
     {empty_line:\\n}
     {normal_text:sp after para\\n}
     *normal_command@sp C1 l17
     |misc_args:A{1}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:1}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l18
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -16,17 +16,17 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C14 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C2 l4
@@ -37,7 +37,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
      {normal_text:aaa}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:n}
      {ignorable_delimiter:}}
    {normal_text:. b.\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
      {normal_text:aaB}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:n}
      {ignorable_delimiter:}}
    {normal_text:. b.\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
      {normal_text:c.dd}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:n}
      {ignorable_delimiter:}}
    {normal_text:. v.\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
      {normal_text:c.dD}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:n}
      {ignorable_delimiter:}}
    {normal_text:. v.\\n}
@@ -86,28 +86,28 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
     {ignorable_delimiter:{}
     {normal_text:aaa}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *normal_command@anchor C1 l11
   |target_identifier:{aaB}
    *argument C3
     {ignorable_delimiter:{}
     {normal_text:aaB}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *normal_command@anchor C1 l12
   |target_identifier:{c_002edd}
    *argument C3
     {ignorable_delimiter:{}
     {normal_text:c.dd}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *normal_command@anchor C1 l13
   |target_identifier:{c_002edD}
    *argument C3
     {ignorable_delimiter:{}
     {normal_text:c.dD}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
 ';
 
 

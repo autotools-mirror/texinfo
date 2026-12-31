@@ -16,24 +16,24 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
  |target_identifier:{first}
   *arguments_line C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
    *argument C4
    |node_content:A{2|2}
    |normalized_target:{node}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@emph C1 l1
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:node}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -51,22 +51,22 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
    *normal_command@end C1 l5
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l7 {@samp{node}}
  |node_number:{2}
  |target_identifier:{node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@samp C1 l7
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:node}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l9

@@ -17,62 +17,62 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
     >*normal_command@ifinfo C3 l1
      >*arguments_line C1
       >*argument C1
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:in ifinfo\\n}
      >*normal_command@end C1 l3
      >|text_arg:{ifinfo}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifinfo}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    >ignored_conditional_block<2>
     >*normal_command@iftex C3 l4
      >*arguments_line C1
       >*argument C1
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:in iftex\\n}
      >*normal_command@end C1 l6
      >|text_arg:{iftex}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:iftex}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:b}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >ignored_conditional_block<3><p:1>
     >*normal_command@ifclear C3 l10
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:b}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:in ifclear\\n}
      >*normal_command@end C1 l12
      >|text_arg:{ifclear}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifclear}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    >ignored_conditional_block<4><p:1>
     >*normal_command@ifset C3 l13
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:a}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:in ifset\\n}
      >*normal_command@end C1 l15
      >|text_arg:{ifset}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
 ';
 
 

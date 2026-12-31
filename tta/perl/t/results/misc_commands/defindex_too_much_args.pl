@@ -13,7 +13,7 @@ $result_tree_text{'defindex_too_much_args'} = '*document_root C1
   *preamble C1
    *normal_command@defindex C1 l1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:chose    machin}
 ';
 

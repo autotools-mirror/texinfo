@@ -16,21 +16,21 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
    |macro_name:{lm}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:lm}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:c \\a\\ d\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:c }
@@ -38,7 +38,7 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:@code{something @comment in} out}
    *normal_command@code C1 l5:@lm
     *argument C4
@@ -46,11 +46,11 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
      {normal_text:something }
      *normal_command@comment C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:in} out d}
        >SOURCEMARKS
        >linemacro_expansion<end;1><p:9>
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}

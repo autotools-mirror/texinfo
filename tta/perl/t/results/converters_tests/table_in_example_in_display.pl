@@ -19,49 +19,49 @@ $result_tree_text{'table_in_example_in_display'} = '*document_root C1
   *normal_command@display C4 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:Disp\\n}
    *normal_command@example C4 l6
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:Ex\\n}
     *normal_command@table C3 l8
      *arguments_line C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *normal_command@asis l8
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *table_entry C2
       *table_term C1
        *normal_command@item C1 l9
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:item}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       *table_definition C1
        *preformatted C1
         {normal_text:Line\\n}
      *normal_command@end C1 l11
      |text_arg:{table}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:table}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *normal_command@end C1 l12
     |text_arg:{example}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l13
    |text_arg:{display}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:display}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

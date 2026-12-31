@@ -15,7 +15,7 @@ $result_tree_text{'heading_commands_in_documentlanguage'} = '*document_root C1
    |global_command_number:{1}
    |text_arg:{    b}
     *argument C10
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code C1 l1
       *argument C4
        {ignorable_delimiter:{}
@@ -29,7 +29,7 @@ $result_tree_text{'heading_commands_in_documentlanguage'} = '*document_root C1
      {normal_text: }
      *normal_command@|
      {normal_text: b}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

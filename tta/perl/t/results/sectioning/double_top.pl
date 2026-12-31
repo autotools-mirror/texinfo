@@ -16,21 +16,21 @@ $result_tree_text{'double_top'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:ToP}
    *argument C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l3 {top}
  |node_number:{2}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
    *argument C1
     {ignorable_delimiter:,}
@@ -44,7 +44,7 @@ $result_tree_text{'double_top'} = '*document_root C3
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l5
    *argument C3

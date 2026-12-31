@@ -14,7 +14,7 @@ $result_tree_text{'menu_entry_no_entry'} = '*document_root C1
   *normal_command@menu C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_comment C1
     *preformatted C13
      {normal_text:* a1:\\n}
@@ -22,15 +22,15 @@ $result_tree_text{'menu_entry_no_entry'} = '*document_root C1
      {normal_text:* a1c:}
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:c}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {normal_text:* a2c:  }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:c}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {normal_text:* a4}
      *normal_command@b C1 l6
       *argument C3
@@ -47,15 +47,15 @@ $result_tree_text{'menu_entry_no_entry'} = '*document_root C1
      {normal_text:: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:c}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

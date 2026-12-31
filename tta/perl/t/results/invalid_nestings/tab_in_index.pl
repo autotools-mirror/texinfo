@@ -15,40 +15,40 @@ $result_tree_text{'tab_in_index'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l1
       {normal_text:one nonlettered character}
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:normal text}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C1
     *row C2
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:one nonlettered character }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C2
        {normal_text:aaa\\n}
        *index_entry_command@vindex C1 l3
        |index_entry:I{vr,1}
         *argument C5
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:in index entry }
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:in tab}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
    *normal_command@end C1 l4
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

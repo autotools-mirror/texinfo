@@ -16,9 +16,9 @@ $result_tree_text{'sc_with_utf8_enable_encoding'} = '*document_root C1
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:utf-8}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *paragraph C2
    *normal_command@sc C1 l2
     *argument C3

@@ -14,7 +14,7 @@ $result_tree_text{'no_argument_and_contents'} = '*document_root C3
    *normal_command@contents C1 l1
    |global_command_number:{1}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@top C2 l3 {for example}
  |section_level:{0}
@@ -22,9 +22,9 @@ $result_tree_text{'no_argument_and_contents'} = '*document_root C3
  |target_identifier:{for-example}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:for example}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l5 {@asis{}}
  |section_heading_number:{1}
@@ -32,12 +32,12 @@ $result_tree_text{'no_argument_and_contents'} = '*document_root C3
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@asis C1 l5
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

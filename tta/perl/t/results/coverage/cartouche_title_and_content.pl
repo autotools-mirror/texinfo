@@ -14,23 +14,23 @@ $result_tree_text{'cartouche_title_and_content'} = '*document_root C1
   *normal_command@cartouche C3 l1
    *arguments_line C1
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Box title on }
      *normal_command@emph C1 l1
       *argument C3
        {ignorable_delimiter:{}
        {normal_text:documentation}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C2
     {normal_text:Text on documentation explaining something important out of the main\\n}
     {normal_text:flow of the text.\\n}
    *normal_command@end C1 l4
    |text_arg:{cartouche}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cartouche}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

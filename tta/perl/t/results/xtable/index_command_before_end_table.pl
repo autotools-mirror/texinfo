@@ -16,21 +16,21 @@ $result_tree_text{'index_command_before_end_table'} = '*document_root C1
   *normal_command@table C3 l2
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code l2
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l3
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:in item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@itemx C1 l4
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:in itemx}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C3
      *paragraph C1
       {normal_text:aaaaa\\n}
@@ -38,15 +38,15 @@ $result_tree_text{'index_command_before_end_table'} = '*document_root C1
      *index_entry_command@vindex C1 l7
      |index_entry:I{vr,1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:var}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

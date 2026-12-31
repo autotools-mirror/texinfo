@@ -14,7 +14,7 @@ $result_tree_text{'bad_beginning'} = '*document_root C1
   *normal_command@menu C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_comment C1
     *preformatted C6
      {normal_text:*   \\n}
@@ -30,7 +30,7 @@ $result_tree_text{'bad_beginning'} = '*document_root C1
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
 ';
 

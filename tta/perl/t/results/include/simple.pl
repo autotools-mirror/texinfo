@@ -17,9 +17,9 @@ $result_tree_text{'simple'} = '*document_root C1
     >*normal_command@include C1 l1
     >|text_arg:{inc_file.texi}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:inc_file.texi}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   *paragraph C1
    {normal_text:In included file.\\n}
    >SOURCEMARKS

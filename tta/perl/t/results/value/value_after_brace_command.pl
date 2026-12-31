@@ -13,20 +13,20 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
   *preamble C3
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:bracedletter}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:{a}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:unknowncmd}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:@unknown}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C12
    *normal_command@ringaccent C2 l4

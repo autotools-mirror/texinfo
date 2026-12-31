@@ -16,16 +16,16 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
    |macro_name:{inlinefirstarg}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:inlinefirstarg}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:ex, before, after\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:Toto }
@@ -45,7 +45,7 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
      {raw: before}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:after}
      >SOURCEMARKS
      >macro_expansion<end;1><p:5>

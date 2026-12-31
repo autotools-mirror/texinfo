@@ -16,46 +16,46 @@ $result_tree_text{'spurious_arg_on_line'} = '*document_root C1
    *normal_command@tex C3 l2
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:argt}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C1
      {normal_text:in tex\\n}
     *normal_command@end C1 l4
     |text_arg:{tex}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:tex}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@verbatim C3 l6
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:argverbatim}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:in verbatim\\n}
    *normal_command@end C1 l8
    |text_arg:{verbatim}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@html C3 l10
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:argh}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *elided_rawpreformatted C1
     {raw:in html\\n}
    *normal_command@end C1 l12
    |text_arg:{html}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:html}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

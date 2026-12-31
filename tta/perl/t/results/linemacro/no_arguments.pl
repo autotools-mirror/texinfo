@@ -16,16 +16,16 @@ $result_tree_text{'no_arguments'} = '*document_root C1
    |macro_name:{noarg}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:noarg}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:Body.\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:Body.\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'no_arguments'} = '*document_root C1
    >linemacro_expansion<start;2>
     >*linemacro_call@noarg C1
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:A B}
    >linemacro_expansion<end;2><p:5>
   {empty_line:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'no_arguments'} = '*document_root C1
    >linemacro_expansion<start;3>
     >*linemacro_call@noarg C1
      >*argument C4
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:in brace}
       >{ignorable_delimiter:}}

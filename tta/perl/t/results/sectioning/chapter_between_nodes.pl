@@ -16,24 +16,24 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C5 l2 {top section}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l6
     {normal_text:* }
     *menu_entry_node C1
@@ -47,9 +47,9 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
    *normal_command@end C1 l7
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C4 l9 {Chapter}
  |section_heading_number:{1}
@@ -58,9 +58,9 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
  |target_identifier:{Chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In chapter\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
  |target_identifier:{section-node}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section node}
    *argument C1
     {ignorable_delimiter:,}
@@ -81,16 +81,16 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C5 l14 {section}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:section.\\n}
@@ -98,7 +98,7 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
   *normal_command@contents C1 l18
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

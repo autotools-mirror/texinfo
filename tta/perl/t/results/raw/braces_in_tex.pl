@@ -16,7 +16,7 @@ $result_tree_text{'braces_in_tex'} = '*document_root C1
    *normal_command@tex C3 l2
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *rawpreformatted C5
      {normal_text:$$ \\n}
      {normal_text:\\chi^2 = \\sum_{i=1}^N\\n}
@@ -26,20 +26,20 @@ $result_tree_text{'braces_in_tex'} = '*document_root C1
     *normal_command@end C1 l8
     |text_arg:{tex}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:tex}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
   *normal_command@example C3 l11
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     *normal_command@tex C3 l12
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *rawpreformatted C5
       {normal_text:$$ \\n}
       {normal_text:\\chi^2 = \\sum_{i=1}^N\\n}
@@ -49,15 +49,15 @@ $result_tree_text{'braces_in_tex'} = '*document_root C1
      *normal_command@end C1 l18
      |text_arg:{tex}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:tex}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l19
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

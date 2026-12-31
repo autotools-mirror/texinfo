@@ -14,7 +14,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C9
     {normal_text:A }
     *normal_command@inlineraw C2 l2
@@ -24,7 +24,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
       {normal_text:plaintext}
      *argument C8
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:plaintext \\n}
       {empty_line:\\n}
       {normal_text:`` }
@@ -42,7 +42,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
       {normal_text:plaintext}
      *argument C4
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:`` }
       {ignorable_delimiter:}}
     {normal_text:.\\n}
@@ -55,8 +55,8 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
       {normal_text:html}
      *argument C7
       {ignorable_delimiter:,}
-      {ignorable_leading_space: \\n}
-      {ignorable_leading_space:\\n}
+      {ignorable_space: \\n}
+      {ignorable_space:\\n}
       {normal_text:in <i>}
       *normal_command@acronym C1 l10
        *argument C3
@@ -69,9 +69,9 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
    *normal_command@end C1 l11
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

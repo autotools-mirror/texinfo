@@ -18,9 +18,9 @@ $result_tree_text{'empty_caption'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C5 l4
   |float_number:{1}
@@ -29,33 +29,33 @@ $result_tree_text{'empty_caption'} = '*document_root C2
   |target_identifier:{b}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:a}
     *argument C3
      {ignorable_delimiter:,}
      {normal_text:b}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:aa\\n}
    *normal_command@caption C1 l6
     *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l9
   |float_type:{a}
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

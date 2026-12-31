@@ -16,37 +16,37 @@ $result_tree_text{'macro_in_ifset_end_in_arg'} = '*document_root C1
    |macro_name:{macroone}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macroone}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@end ifset\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifset C3 l5
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:a}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:@macroone{\\n}
      >*normal_command@end C1 l7
      >|text_arg:{ifset}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:in ifset\\n}

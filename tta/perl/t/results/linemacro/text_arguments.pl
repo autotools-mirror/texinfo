@@ -16,28 +16,28 @@ $result_tree_text{'text_arguments'} = '*document_root C1
    |macro_name:{nospace}
     *arguments_line C4
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:nospace}
      *argument C2
       {ignorable_delimiter:{}
       {raw:one}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:two}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:three}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\three\\@bullet{}\\two\\@minus{}\\one\\\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C5
    {normal_text:Z}
@@ -45,13 +45,13 @@ $result_tree_text{'text_arguments'} = '*document_root C1
    >linemacro_expansion<start;1>
     >*linemacro_call@nospace C3
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:X}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:Y}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:Z}
    *normal_command@bullet C1 l5:@nospace
     *argument C2

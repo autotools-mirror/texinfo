@@ -15,7 +15,7 @@ $result_tree_text{'shorttitlepage'} = '*document_root C3
   *preamble C2
    *normal_command@shorttitlepage C1 l2
     *argument C7
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@@
      {normal_text:title }
      *normal_command@sc C1 l2
@@ -29,22 +29,22 @@ $result_tree_text{'shorttitlepage'} = '*document_root C3
        {ignorable_delimiter:{}
        {normal_text:test}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C5 l5 {Top of @@title @sc{html} @code{test}}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C8
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top of }
     *normal_command@@
     {normal_text:title }
@@ -59,7 +59,7 @@ $result_tree_text{'shorttitlepage'} = '*document_root C3
       {ignorable_delimiter:{}
       {normal_text:test}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Top.\\n}

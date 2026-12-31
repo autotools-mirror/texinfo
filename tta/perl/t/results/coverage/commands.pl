@@ -65,7 +65,7 @@ $result_tree_text{'commands'} = '*document_root C1
      {normal_text:a}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:b}
      {ignorable_delimiter:}}
    {normal_text: }
@@ -86,26 +86,26 @@ $result_tree_text{'commands'} = '*document_root C1
   *index_entry_command@cindex C1 l8
   |index_entry:I{cp,1}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:index entry ``in text\'\' }
     *normal_command@LaTeX C1 l8
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@majorheading C1 l10
   |global_command_number:{1}
   |heading_number:{1}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:majorheading }
     *normal_command@b C1 l10
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:in b}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

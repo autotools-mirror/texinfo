@@ -1321,7 +1321,7 @@ protect_first_parenthesis (ELEMENT *element)
       if (!(type_data[content->type].flags & TF_text))
         return;
 
-      if (content->type == ET_ignorable_leading_space
+      if (content->type == ET_ignorable_space
           || content->type == ET_ignorable_delimiter
           || content->e.text->end == 0)
         continue;

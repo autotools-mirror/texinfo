@@ -13,39 +13,39 @@ $result_tree_text{'value_in_macro_formal_arg'} = '*document_root C1
   *preamble C4
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:argument}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:arg}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
    {empty_line:\\n}
    *normal_command@macro C3 l3
    |macro_name:{testvalue}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:testvalue}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:arg}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C6
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:the@value{argument}
       {ignorable_delimiter:}}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {ignorable_delimiter:}\\n}
     {raw:result: @emph{\\arg\\} the \\the\\ thearg \\thearg\\ with value \\the@value{argument}\\\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:macro_arg1\\n}

@@ -15,29 +15,29 @@ $result_tree_text{'end_ifset_in_format'} = '*document_root C1
   *preamble C3
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:notset}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l4
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:notset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    *normal_command@ignore C3 l5
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@end ifset\\n}
     *normal_command@end C1 l7
     |text_arg:{ignore}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:ignore}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *paragraph C1
    {normal_text:text\\n}
    >SOURCEMARKS
@@ -45,46 +45,46 @@ $result_tree_text{'end_ifset_in_format'} = '*document_root C1
     >*normal_command@end C1 l9
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifset C1 l11
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:notset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   *normal_command@verbatim C3 l12
   >SOURCEMARKS
   >expanded_conditional_command<end;2>
    >*normal_command@end C1 l15
    >|text_arg:{ifset}
     >*argument C3
-     >{ignorable_leading_space: }
+     >{ignorable_space: }
      >{normal_text:ifset}
-     >{ignorable_leading_space:\\n}
+     >{ignorable_space:\\n}
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:@end ifset\\n}
    *normal_command@end C1 l14
    |text_arg:{verbatim}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >expanded_conditional_command<start;3><p:1>
    >*normal_command@ifset C1 l17
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:notset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   *paragraph C2
    *normal_command@verb C1 l18
     *argument C6
@@ -100,9 +100,9 @@ $result_tree_text{'end_ifset_in_format'} = '*document_root C1
     >*normal_command@end C1 l21
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
 ';
 
 

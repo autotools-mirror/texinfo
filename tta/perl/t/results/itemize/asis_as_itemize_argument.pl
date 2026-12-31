@@ -14,20 +14,20 @@ $result_tree_text{'asis_as_itemize_argument'} = '*document_root C1
   *normal_command@itemize C3 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@asis l1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:as is\\n}
    *normal_command@end C1 l3
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

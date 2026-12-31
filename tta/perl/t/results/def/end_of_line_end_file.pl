@@ -17,7 +17,7 @@ $result_tree_text{'end_of_line_end_file'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C7
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:category}
@@ -29,7 +29,7 @@ $result_tree_text{'end_of_line_end_file'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arguments}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      >SOURCEMARKS
      >defline_continuation<1><p:1>
 ';

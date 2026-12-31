@@ -16,9 +16,9 @@ $result_tree_text{'quotation_in_ref'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@xref C2 l3
@@ -27,19 +27,19 @@ $result_tree_text{'quotation_in_ref'} = '*document_root C2
      {normal_text:first}
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *normal_command@quotation C3 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:quotation in ref\\n}
    *normal_command@end C1 l6
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *paragraph C1
    {normal_text:.\\n}
 ';

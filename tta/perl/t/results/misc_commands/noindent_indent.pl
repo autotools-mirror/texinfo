@@ -14,26 +14,26 @@ $result_tree_text{'noindent_indent'} = '*document_root C1
    {empty_line:\\n}
   *preamble C2
    *normal_command@indent l2
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:First para\\n}
   {empty_line:\\n}
   *normal_command@noindent l5
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *paragraph C2
   |paragraph_noindent:{1}
    {normal_text:qsddsqkdsqkkmljsqjsqodmmdsqdsmqj dqs sdq sqd sdq dsq sdq sqd sqd sdq sdq \\n}
    {normal_text:qsd dsq sdq dsq dssdq sdq sdq sdq dsq sdq dsq dsq sdq dsq sdqsd q\\n}
   {empty_line:\\n}
   *normal_command@noindent l9
-  {ignorable_leading_space: }
+  {ignorable_space: }
   *paragraph C1
   |paragraph_noindent:{1}
    {normal_text:noindent in para.\\n}
   {empty_line:\\n}
   *normal_command@indent l11
-  {ignorable_leading_space: }
+  {ignorable_space: }
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:unneeded indent\\n}

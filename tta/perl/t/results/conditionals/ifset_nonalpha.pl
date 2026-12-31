@@ -17,15 +17,15 @@ $result_tree_text{'ifset_nonalpha'} = '*document_root C1
     >*normal_command@ifset C2 l1
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:A/B}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >*normal_command@end C1 l2
      >|text_arg:{ifset}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
 ';
 
 

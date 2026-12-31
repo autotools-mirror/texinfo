@@ -16,18 +16,18 @@ $result_tree_text{'noindent_after_smallexample'} = '*document_root C1
   *normal_command@smallexample C3 l2
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C2
     {normal_text:$ wget \'http://savannah.gnu.org/cgi-bin/viewcvs/config/config/config.guess?rev=HEAD&content-type=text/plain\'\\n}
     {normal_text:$ wget \'http://savannah.gnu.org/cgi-bin/viewcvs/config/config/config.sub?rev=HEAD&content-type=text/plain\'\\n}
    *normal_command@end C1 l5
    |text_arg:{smallexample}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:smallexample}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *normal_command@noindent l6
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *paragraph C1
   |paragraph_noindent:{1}
    {normal_text:Less recent versions are also present.\\n}

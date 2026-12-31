@@ -16,9 +16,9 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:utf-8}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C5
    {normal_text:-- --- \'\' `` ` \' }
@@ -36,7 +36,7 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
   *normal_command@example C3 l5
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C5
     {normal_text:-- --- \'\' `` ` \' }
     *normal_command@code C1 l6
@@ -52,9 +52,9 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
    *normal_command@end C1 l7
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

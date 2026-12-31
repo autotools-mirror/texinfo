@@ -14,24 +14,24 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
   *normal_command@table C5 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code l1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
       *argument C2
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *normal_command@set C2
         *argument C2
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {raw:ca}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {raw:b}
          *normal_command@c C1
           *argument C1
-           {ignorable_leading_space:\\n}
+           {ignorable_space:\\n}
     *table_definition C1
      *paragraph C2
       {normal_text:item text\\n}
@@ -40,15 +40,15 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l5
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:cjj }
        *normal_command@set C1
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {raw:cj}
          *normal_command@c C1
           *argument C1
-           {ignorable_leading_space:\\n}
+           {ignorable_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:line\\n}
@@ -56,41 +56,41 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l7
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:cvvv }
        *normal_command@set C1
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {raw:cg}
          *normal_command@c C1
           *argument C1
-           {ignorable_leading_space:\\n}
+           {ignorable_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C5 l10
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@code l10
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l11
       *argument C2
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *normal_command@set C2
         *argument C2
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {raw:a}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {raw:b}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
     *table_definition C1
      *paragraph C2
       {normal_text:item text\\n}
@@ -99,13 +99,13 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l14
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:jj }
        *normal_command@set C1
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {raw:j}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:line\\n}
@@ -113,19 +113,19 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l16
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:vvv }
        *normal_command@set C1
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {raw:g}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

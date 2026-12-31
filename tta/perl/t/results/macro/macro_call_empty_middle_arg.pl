@@ -16,31 +16,31 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    |macro_name:{threea}
     *arguments_line C4
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:threea}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:aa}
      *argument C3
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:bb}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:cc}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:first \\aa\\,\\n}
     {raw:second \\bb\\,\\n}
     {raw:third \\cc\\,\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:first j,\\n}
@@ -52,11 +52,11 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
       >{raw:j}
      >*argument C3
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:k}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:l}
       >{ignorable_delimiter:}}
    {normal_text:second k,\\n}
@@ -74,10 +74,10 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
       >{raw:m}
      >*argument C2
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:n}
       >{ignorable_delimiter:}}
    {normal_text:second ,\\n}

@@ -15,14 +15,14 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
    |global_command_number:{1}
    |text_arg:{hr}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:hr}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@copying C3 l3
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@defivar C3 l4
      *arguments_line C1 l4
      |def_command:{defivar}
@@ -31,7 +31,7 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
      |index_entry:I{vr,1}
      |original_def_cmdname:{defivar}
       *argument C9
-       (a){ignorable_leading_space: }
+       (a){ignorable_space: }
        *def_category C1
        |added_for_definition:{1}
         *untranslated_def_line_arg C1
@@ -50,7 +50,7 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
        *def_arg C1
         *def_line_arg C1
          {normal_text:b}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *def_item C1
       *paragraph C2
        *normal_command@error C1 l5
@@ -61,58 +61,58 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
      *normal_command@end C1 l6
      |text_arg:{defivar}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:defivar}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:copying}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@documentlanguage C1 l9
    |global_command_number:{2}
    |text_arg:{fr_BE}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:fr_BE}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l11 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l12 {top section}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C7 l15 {chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C3 l17
    *arguments_line C1 l17
@@ -122,7 +122,7 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
    |index_entry:I{vr,2}
    |original_def_cmdname:{defivar}
     *argument C9
-     (a){ignorable_leading_space: }
+     (a){ignorable_space: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1
@@ -141,7 +141,7 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        {normal_text:CCC}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C2
      *normal_command@error C1 l18
@@ -152,17 +152,17 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
    *normal_command@end C1 l19
    |text_arg:{defivar}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defivar}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l21
   |global_command_number:{3}
   |text_arg:{de}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:de}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l23
    *arguments_line C1 l23
@@ -172,7 +172,7 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
    |index_entry:I{vr,3}
    |original_def_cmdname:{defivar}
     *argument C9
-     (a){ignorable_leading_space: }
+     (a){ignorable_space: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1
@@ -191,13 +191,13 @@ $result_tree_text{'multiple_in_preamble'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        {normal_text:GGG}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l24
    |text_arg:{defivar}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defivar}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

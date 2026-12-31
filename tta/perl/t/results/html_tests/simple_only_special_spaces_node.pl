@@ -16,40 +16,40 @@ $result_tree_text{'simple_only_special_spaces_node'} = '*document_root C9
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 simple_only_special_spaces_node.texi:l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 simple_only_special_spaces_node.texi:l4 {  }
  |node_number:{2}
  |target_identifier:{_2002_2003}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:  }
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 simple_only_special_spaces_node.texi:l5 {EN QUAD| |}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:EN QUAD| |}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 simple_only_special_spaces_node.texi:l7
   *arguments_line C1
    *argument C1
-    {ignorable_leading_space: \\r\\n}
+    {ignorable_space: \\r\\n}
  *normal_command@chapter C2 simple_only_special_spaces_node.texi:l8 {CARRIAGE RETURN|'."\r".'|}
  |section_heading_number:{2}
  |section_level:{1}
@@ -57,27 +57,27 @@ $result_tree_text{'simple_only_special_spaces_node'} = '*document_root C9
  |target_identifier:{CARRIAGE-RETURN_007c-_007c}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:CARRIAGE RETURN|\\r|}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 simple_only_special_spaces_node.texi:l10 {  }
  |node_number:{3}
  |target_identifier:{_2004_2005}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:  }
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 simple_only_special_spaces_node.texi:l11 {THREE-PER-EM SPACE}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:THREE-PER-EM SPACE}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

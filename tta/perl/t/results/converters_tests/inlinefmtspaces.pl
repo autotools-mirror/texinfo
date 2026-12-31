@@ -18,12 +18,12 @@ $result_tree_text{'inlinefmtspaces'} = '*document_root C1
     {space_after_cmd_before_arg: }
     *argument C4
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:plaintext}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C6
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:plaintext `` }
      *normal_command@lbracechar C1 l1
       *argument C2
@@ -36,12 +36,12 @@ $result_tree_text{'inlinefmtspaces'} = '*document_root C1
    |inline_index:{1}
     *argument C4
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:html}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C6
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:in <i>}
      *normal_command@acronym C1 l2
       *argument C3

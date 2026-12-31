@@ -13,20 +13,20 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
   *preamble C2
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:x}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l3
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:x}
        >*normal_command@c C1
         >*argument C1
-         >{ignorable_leading_space:\\n}
+         >{ignorable_space:\\n}
   *paragraph C6
    {normal_text:Y1\\n}
    >SOURCEMARKS
@@ -34,108 +34,108 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
     >*normal_command@end C1 l5
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    >expanded_conditional_command<start;2><p:3>
     >*normal_command@ifset C1 l6
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:x}
        >*normal_command@c C1
         >*argument C3
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:comm}
-         >{ignorable_leading_space:\\n}
+         >{ignorable_space:\\n}
    {normal_text:Y2\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;2><p:3>
     >*normal_command@end C1 l8
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    >expanded_conditional_command<start;3><p:3>
     >*normal_command@ifset C1 l9
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:x}
        >*normal_command@c C1
         >*argument C2
          >{raw:@ggg}
-         >{ignorable_leading_space:\\n}
+         >{ignorable_space:\\n}
    {normal_text:Y3\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;3><p:3>
     >*normal_command@end C1 l11
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    >expanded_conditional_command<start;4><p:3>
     >*normal_command@ifset C1 l12
      >*arguments_line C1
       >*argument C4
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:x}
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >*normal_command@c C1
         >*argument C1
-         >{ignorable_leading_space:\\n}
+         >{ignorable_space:\\n}
    {normal_text:Y4\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;4><p:3>
     >*normal_command@end C1 l14
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    >expanded_conditional_command<start;5><p:3>
     >*normal_command@ifset C1 l15
      >*arguments_line C1
       >*argument C4
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:x}
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >*normal_command@c C1
         >*argument C3
-         >{ignorable_leading_space: }
+         >{ignorable_space: }
          >{raw:comm}
-         >{ignorable_leading_space:\\n}
+         >{ignorable_space:\\n}
    {normal_text:Y5\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;5><p:3>
     >*normal_command@end C1 l17
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    >expanded_conditional_command<start;6><p:3>
     >*normal_command@ifset C1 l18
      >*arguments_line C1
       >*argument C4
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:x}
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >*normal_command@c C1
         >*argument C2
          >{raw:@ggg}
-         >{ignorable_leading_space:\\n}
+         >{ignorable_space:\\n}
    {normal_text:Y6\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;6><p:3>
     >*normal_command@end C1 l20
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
 ';
 
 

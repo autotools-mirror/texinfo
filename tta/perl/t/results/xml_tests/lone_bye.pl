@@ -13,7 +13,7 @@ $result_tree_text{'lone_bye'} = '*document_root C2
   *preamble
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

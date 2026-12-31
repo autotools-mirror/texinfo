@@ -16,101 +16,101 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    |macro_name:{openbrace}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:openbrace}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:(\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{}
    |macro_name:{openbracetext}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:openbracetext}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:(begin\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l9
    |formal_args:A{}
    |macro_name:{manualnameend}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:manualnameend}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:last\\n}
     *normal_command@end C1 l11
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l13
    |formal_args:A{}
    |macro_name:{manualnameendbrace}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:manualnameendbrace}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:last)\\n}
     *normal_command@end C1 l15
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l17
    |formal_args:A{}
    |macro_name:{manualnameendbracespace}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:manualnameendbracespace}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:last)   \\n}
     *normal_command@end C1 l19
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l21
    |formal_args:A{}
    |macro_name:{manualnameendbracespacetext}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:manualnameendbracespacetext}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:last)  mynode\\n}
     *normal_command@end C1 l23
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@menu C10 l25
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l26
     {normal_text:* }
     *menu_entry_node C3
@@ -300,9 +300,9 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    *normal_command@end C1 l34
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

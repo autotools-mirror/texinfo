@@ -138,7 +138,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
 
           push_context (ct_base, cmd);
 
-          space_e = new_text_element (ET_ignorable_leading_space);
+          space_e = new_text_element (ET_ignorable_space);
 
           add_to_contents_as_array (current, space_e);
 
@@ -550,7 +550,7 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
           || closed_cmd == CM_seealso)
         {
           ELEMENT *e;
-          e = new_text_element (ET_ignorable_leading_space);
+          e = new_text_element (ET_ignorable_space);
           add_to_contents_as_array (current, e);
         }
 

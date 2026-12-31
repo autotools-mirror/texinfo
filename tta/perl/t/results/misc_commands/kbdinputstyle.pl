@@ -16,9 +16,9 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    |macro_name:{codekbdmacro}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:codekbdmacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@code{in code out of example @code{in nested code}}.\\n}
     {raw:@kbd{kbd out of example}.\\n}
     {raw:@code{kbd @kbd{in code}}.\\n}
@@ -34,9 +34,9 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
     *normal_command@end C1 l14
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -46,9 +46,9 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
   |global_command_number:{1}
   |misc_args:A{code}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:code}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;1><p:1>
@@ -110,7 +110,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
   *normal_command@example C3 l20:@codekbdmacro
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C8
     *normal_command@code C1 l20:@codekbdmacro
      *argument C4
@@ -163,11 +163,11 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    *normal_command@end C1 l20:@codekbdmacro
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;1><p:7>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -177,9 +177,9 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
   |global_command_number:{2}
   |misc_args:A{example}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:example}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
@@ -241,7 +241,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
   *normal_command@example C3 l26:@codekbdmacro
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C8
     *normal_command@code C1 l26:@codekbdmacro
      *argument C4
@@ -291,11 +291,11 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    *normal_command@end C1 l26:@codekbdmacro
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;2><p:7>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -305,9 +305,9 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
   |global_command_number:{3}
   |misc_args:A{distinct}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:distinct}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;3><p:1>
@@ -366,7 +366,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
   *normal_command@example C3 l32:@codekbdmacro
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C8
     *normal_command@code C1 l32:@codekbdmacro
      *argument C4
@@ -416,11 +416,11 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    *normal_command@end C1 l32:@codekbdmacro
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;3><p:7>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

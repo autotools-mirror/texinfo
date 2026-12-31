@@ -16,38 +16,38 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
    |macro_name:{mymacro}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mymacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:in mymacro\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C5 l5
    |formal_args:A{arg}
    |macro_name:{mymacrowithargs}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mymacrowithargs}
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:in with args\\n}
     {raw:now the arg \\arg\\\\n}
     {raw:after\\n}
     *normal_command@end C1 l9
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
   *paragraph C11

@@ -15,24 +15,24 @@ $result_tree_text{'space_in_image'} = '*document_root C1
   |input_encoding_name:{utf-8}
    *argument C4
     {ignorable_delimiter:{}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C2
     {ignorable_delimiter:,}
     {normal_text:bb}
    *argument C3
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cc}
    *argument C3
     {ignorable_delimiter:,}
     {normal_text:dd}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C4
     {ignorable_delimiter:,}
     {normal_text:.e}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {ignorable_delimiter:}}
   *paragraph C3
    {normal_text:. }
@@ -40,9 +40,9 @@ $result_tree_text{'space_in_image'} = '*document_root C1
    |input_encoding_name:{utf-8}
     *argument C5
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:f}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text:.}
 ';

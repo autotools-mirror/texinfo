@@ -17,9 +17,9 @@ $result_tree_text{'verbatiminclude'} = '*document_root C1
   |input_encoding_name:{utf-8}
   |text_arg:{incl-incl.txi}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:incl-incl.txi}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

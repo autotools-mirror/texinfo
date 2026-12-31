@@ -19,31 +19,31 @@ $result_tree_text{'bad_documentlanguage'} = '*document_root C1
    |global_command_number:{1}
    |text_arg:{en}
     *argument C3
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {normal_text:en}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l4
   |global_command_number:{2}
   |text_arg:{en }
    *argument C3
-    {ignorable_leading_space:  }
+    {ignorable_space:  }
     {normal_text:en }
     *normal_command@documentlanguage C1 l4
     |global_command_number:{3}
     |text_arg:{en}
      *argument C3
-      {ignorable_leading_space:  }
+      {ignorable_space:  }
       {normal_text:en}
-      {ignorable_leading_space:  \\n}
+      {ignorable_space:  \\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l6
   |global_command_number:{4}
   |text_arg:{en  after documentlanguage}
    *argument C3
-    {ignorable_leading_space:  }
+    {ignorable_space:  }
     {normal_text:en  after documentlanguage}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

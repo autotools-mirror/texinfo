@@ -15,43 +15,43 @@ $result_tree_text{'exampleindent_zero'} = '*document_root C1
    |global_command_number:{1}
    |misc_args:A{asis}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:asis}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@example C3 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:EXAMPLE INDENT asis\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@exampleindent C1 l7
   |global_command_number:{2}
   |misc_args:A{0}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:0}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:EXAMPLE INDENT 0\\n}
    *normal_command@end C1 l11
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

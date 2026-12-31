@@ -18,68 +18,68 @@ $result_tree_text{'test_two_include'} = '*document_root C1
     >*normal_command@include C1 l2
     >|text_arg:{version.texi}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:version.texi}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:UPDATED}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:28 March 2002}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:UPDATED-MONTH}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:March 2002}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:EDITION}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:4.2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:VERSION}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:4.2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@set C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:VERSION_DATE}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:October 2002}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@set C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:SHORT_VERSION}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:2-0}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@set C2
   >SOURCEMARKS
   >include<end;1>
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:RPM_VERSION}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:2.0.4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:include inc_file\\n}
@@ -88,9 +88,9 @@ $result_tree_text{'test_two_include'} = '*document_root C1
     >*normal_command@include C1 l5
     >|text_arg:{inc_file.texi}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:inc_file.texi}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    {normal_text:In included file.\\n}
    >SOURCEMARKS
    >include<end;2><p:18>

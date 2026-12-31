@@ -16,35 +16,35 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C5 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C5 l7
   |float_number:{1.1}
@@ -53,7 +53,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
   |target_identifier:{L-_003c-_0022-_0060_0060-_0060-_0027-_0027-_005caaa-_002e-_002d_002d_002d-in-var}
    *arguments_line C2
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:A < " `` ` \' \' \\aaa }
      *normal_command@.
      {normal_text: --- }
@@ -64,7 +64,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
        {ignorable_delimiter:}}
     *argument C7
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:L < " `` ` \' \' \\aaa }
      *normal_command@.
      {normal_text: --- }
@@ -73,7 +73,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
        {ignorable_delimiter:{}
        {normal_text:in var}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:F\\n}
    *normal_command@caption C1 l9
@@ -89,19 +89,19 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
         {normal_text:in var}
         {ignorable_delimiter:}}
      {ignorable_delimiter:}}
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l12
   |float_type:{A < " `` ` \' \' \\aaa . --- in var}
   |global_command_number:{1}
    *argument C6
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:A < " `` ` \' \' \\aaa }
     *normal_command@.
     {normal_text: --- }
@@ -110,7 +110,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
       {ignorable_delimiter:{}
       {normal_text:in var}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

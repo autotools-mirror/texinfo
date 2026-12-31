@@ -14,7 +14,7 @@ $result_tree_text{'nested_ignore_with_comments'} = '*document_root C1
    *normal_command@ignore C30 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@ignore\\n}
     {raw:No space no comment\\n}
     {raw:@end ignore\\n}
@@ -46,9 +46,9 @@ $result_tree_text{'nested_ignore_with_comments'} = '*document_root C1
     *normal_command@end C1 l30
     |text_arg:{ignore}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:ignore}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

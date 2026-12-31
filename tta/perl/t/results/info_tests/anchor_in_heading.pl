@@ -16,23 +16,23 @@ $result_tree_text{'anchor_in_heading'} = '*document_root C3
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C3 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@heading C1 l4
   |global_command_number:{1}
   |heading_number:{1}
    *argument C6
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Heading }
     *normal_command@anchor C1 l4
     |target_identifier:{point}
@@ -40,9 +40,9 @@ $result_tree_text{'anchor_in_heading'} = '*document_root C3
       {ignorable_delimiter:{}
       {normal_text:point}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after anchor}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

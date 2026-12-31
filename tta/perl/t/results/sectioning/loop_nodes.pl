@@ -16,22 +16,22 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -45,16 +45,16 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l8 {chap node up}
  |node_number:{2}
  |target_identifier:{chap-node-up}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap node up}
    *argument C1
     {ignorable_delimiter:,}
@@ -65,12 +65,12 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
    |normalized_target:{node-down}
     {ignorable_delimiter:,}
     {normal_text:node down}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l10
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l11
     {normal_text:* }
     *menu_entry_node C1
@@ -84,16 +84,16 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
    *normal_command@end C1 l12
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l14 {node middle}
  |node_number:{3}
  |target_identifier:{node-middle}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:node middle}
    *argument C1
     {ignorable_delimiter:,}
@@ -104,12 +104,12 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
    |normalized_target:{chap-node-up}
     {ignorable_delimiter:,}
     {normal_text:chap node up}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l16
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l17
     {normal_text:* }
     *menu_entry_node C1
@@ -123,18 +123,18 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
    *normal_command@end C1 l18
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {node down}
  |node_number:{4}
  |target_identifier:{node-down}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:node down}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

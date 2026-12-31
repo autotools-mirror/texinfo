@@ -14,7 +14,7 @@ $result_tree_text{'menu_no_closed_in_entry'} = '*document_root C1
   *normal_command@menu C2 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C3
     {normal_text:* }
     *menu_entry_name C1

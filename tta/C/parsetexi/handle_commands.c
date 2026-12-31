@@ -291,7 +291,7 @@ parse_rawline_command (const char *line, enum command_id cmd,
           /* new element for the spaces before the value */
           ELEMENT *space_e = new_element_at_begin_reloc (
              argument->e.c->contents.list[0], spaces_nr,
-             ET_ignorable_leading_space);
+             ET_ignorable_space);
           insert_into_contents_as_array (argument, space_e, 0);
 
           store_parser_value_parsed_document (name_e->e.text->text,
@@ -549,10 +549,10 @@ handle_other_command (ELEMENT *current, const char **line_inout,
             }
         }
 
-      /* Add an "ET_ignorable_leading_space" element containing the
+      /* Add an "ET_ignorable_space" element containing the
          whitespace at the beginning of the rest of the line after skipspaces
          commands, if COMMAND is 0. */
-      ignorable_spaces = new_text_element (ET_ignorable_leading_space);
+      ignorable_spaces = new_text_element (ET_ignorable_space);
       add_to_contents_as_array (current, ignorable_spaces);
 
       len = strspn (line, whitespace_chars_except_newline);
@@ -766,7 +766,7 @@ handle_line_command (ELEMENT *current, const char **line_inout,
                         (text_element->e.text->text, whitespace_chars)])
             {
   /* nothing else than spaces.  Reuse the text element as space element. */
-              text_element->type = ET_ignorable_leading_space;
+              text_element->type = ET_ignorable_space;
             }
           else
             {
@@ -790,8 +790,8 @@ handle_line_command (ELEMENT *current, const char **line_inout,
                       (text_element->e.text->text, whitespace_chars)])
                 {
          /* nothing else than spaces after removing the comment.  Reuse the
-            text element as space element kept in info */
-                      text_element->type = ET_ignorable_leading_space;
+            text element */
+                  text_element->type = ET_ignorable_space;
                 }
               else
                 {

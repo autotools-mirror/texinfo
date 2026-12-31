@@ -16,21 +16,21 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    |macro_name:{lm}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:lm}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:b \\a\\ a\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:b \\n}
@@ -38,7 +38,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
      >*argument C4
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@ifset}
       >{ignorable_delimiter:}}
@@ -46,18 +46,18 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
     >*normal_command@ifset C3 l6:@lm
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:a}
        >>SOURCEMARKS
        >>linemacro_expansion<end;1><p:1>
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:in ifset\\n}
      >*normal_command@end C1 l8
      >|text_arg:{ifset}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:b \\n}
@@ -65,7 +65,7 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
    >linemacro_expansion<start;2>
     >*linemacro_call@lm C1
      >*argument C4
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:\\n@ifclear}
       >{ignorable_delimiter:}}
@@ -73,20 +73,20 @@ $result_tree_text{'begin_conditional_in_linemacro'} = '*document_root C1
     >*normal_command@ifclear C1 l11:@lm
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:a}
        >>SOURCEMARKS
        >>linemacro_expansion<end;2><p:1>
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    {normal_text:in ifclear\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;1><p:11>
     >*normal_command@end C1 l13
     >|text_arg:{ifclear}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifclear}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
 ';
 
 

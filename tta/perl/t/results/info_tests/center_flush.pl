@@ -13,14 +13,14 @@ $result_tree_text{'center_flush'} = '*document_root C1
   *preamble
   *normal_command@center C1 l1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:centered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@flushleft C10 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C2
     {normal_text:left and\\n}
     {normal_text:left2\\n}
@@ -41,19 +41,19 @@ $result_tree_text{'center_flush'} = '*document_root C1
       {ignorable_delimiter:{}
       {normal_text:anchor in flushleft}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
     {normal_text:after anchor\\n}
    *normal_command@end C1 l16
    |text_arg:{flushleft}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:flushleft}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@flushright C10 l18
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C2
     {normal_text:right and\\n}
     {normal_text:right2\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
       {ignorable_delimiter:{}
       {normal_text:anchor in flushright}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
     {normal_text:after anchor\\n}
     {normal_text:Second anchor in text }
     *normal_command@anchor C1 l31
@@ -83,14 +83,14 @@ $result_tree_text{'center_flush'} = '*document_root C1
       {ignorable_delimiter:{}
       {normal_text:second anchor in flushright}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after anchor.\\n}
    *normal_command@end C1 l32
    |text_arg:{flushright}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:flushright}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -15,37 +15,37 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l1
       {normal_text:a}
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:b}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:t\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C4 l5
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l5
       {normal_text:c}
      {normal_text: }
      *bracketed_arg C1 l5
       {normal_text:d}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:t2\\n}
    *multitable_body C1
@@ -53,15 +53,15 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
     |row_number:{1}
      *normal_command@item C2 l7
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:it\\n}
    *normal_command@end C1 l8
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

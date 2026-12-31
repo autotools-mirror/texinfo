@@ -16,17 +16,17 @@ $result_tree_text{'anchor_in_chapter_no_node'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l4 {Chapter @anchor{point} after anchor}
  |section_heading_number:{1}
@@ -35,7 +35,7 @@ $result_tree_text{'anchor_in_chapter_no_node'} = '*document_root C4
  |target_identifier:{Chapter-after-anchor}
   *arguments_line C1
    *argument C6
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter }
     *normal_command@anchor C1 l4
     |target_identifier:{point}
@@ -43,9 +43,9 @@ $result_tree_text{'anchor_in_chapter_no_node'} = '*document_root C4
       {ignorable_delimiter:{}
       {normal_text:point}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after anchor}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

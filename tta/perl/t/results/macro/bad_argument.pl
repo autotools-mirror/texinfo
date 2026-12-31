@@ -19,47 +19,47 @@ $result_tree_text{'bad_argument'} = '*document_root C1
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@rmacro C3 l5
    |macro_name:{abar}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:abar}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C1
       {ignorable_delimiter:aaa\\n}
     {raw:in\\n}
     *normal_command@end C1 l7
     |text_arg:{rmacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:rmacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l9
    |macro_name:{aftername}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:aftername}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C5
       {ignorable_delimiter:{}
       {raw:ggg}
       {ignorable_delimiter:}}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {ignorable_delimiter:more  \\n}
     {raw:in macro\\n}
     *normal_command@end C1 l11
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l13
     *arguments_line C1
@@ -69,9 +69,9 @@ $result_tree_text{'bad_argument'} = '*document_root C1
     *normal_command@end C1 l15
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

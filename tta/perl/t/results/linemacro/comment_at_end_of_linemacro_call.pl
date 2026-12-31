@@ -16,53 +16,53 @@ $result_tree_text{'comment_at_end_of_linemacro_call'} = '*document_root C1
    |macro_name:{lm}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:lm}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:c \\a\\ d\\n}
     {raw:\\b\\\\n}
     *normal_command@end C1 l4
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    *normal_command@math C1 l6
     *argument C7
      {ignorable_delimiter:{}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      {normal_text:c something protected d\\n}
      >SOURCEMARKS
      >linemacro_expansion<start;1>
       >*linemacro_call@lm C2
        >*argument C4
-        >{ignorable_leading_space: }
+        >{ignorable_space: }
         >{ignorable_delimiter:{}
         >{raw:something protected}
         >{ignorable_delimiter:}}
        >*argument C2
-        >{ignorable_leading_space: }
+        >{ignorable_space: }
         >{raw:something }
      {normal_text:something}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:1>
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment }}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:after\\n}

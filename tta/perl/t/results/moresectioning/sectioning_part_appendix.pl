@@ -23,9 +23,9 @@ Next: [U5]
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{S:@chapter 1 chapter}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -43,9 +43,9 @@ Up: [U0]
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U2 unit{C1}{S:@section 1.1 section}
 unit_directions:D[next->[U3]|prev->[U1]]
@@ -63,9 +63,9 @@ Up: [U1]
  |target_identifier:{section}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U3 unit{C1}{S:@subsection 1.1.1 subsection}
 unit_directions:D[next->[U4]|prev->[U2]]
@@ -83,9 +83,9 @@ Up: [U2]
  |target_identifier:{subsection}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subsection}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U4 unit{C1}{S:@subsubsection 1.1.1.1 subsubsection}
 unit_directions:D[next->[U5]|prev->[U3]]
@@ -103,9 +103,9 @@ Up: [U3]
  |target_identifier:{subsubsection}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subsubsection}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U5 unit{C2}{S:@chapter 2 chapter in part}
 unit_directions:D[next->[U6]|prev->[U4]]
@@ -122,9 +122,9 @@ Next: [U6]
  |section_number:{6}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:part}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l13 {chapter in part}
  |section_heading_number:{2}
@@ -133,9 +133,9 @@ Next: [U6]
  |target_identifier:{chapter-in-part}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter in part}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U6 unit{C1}{S:@chapter 3 second chapter in part}
 unit_directions:D[next->[U7]|prev->[U5]]
@@ -155,9 +155,9 @@ Up: [U5]
  |target_identifier:{second-chapter-in-part}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second chapter in part}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U7 unit{C1}{S:@unnumbered unnumbered}
 unit_directions:D[next->[U8]|prev->[U6]]
@@ -175,9 +175,9 @@ Up: [U5]
  |target_identifier:{unnumbered}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U8 unit{C1}{S:@appendix A appendix}
 unit_directions:D[next->[U9]|prev->[U7]]
@@ -194,9 +194,9 @@ Prev: [U5]
  |target_identifier:{appendix}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:appendix}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 U9 unit{C1}{S:@appendixsec A.1 appendixsec}
 unit_directions:D[prev->[U8]]
@@ -212,9 +212,9 @@ Up: [U8]
  |target_identifier:{appendixsec}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:appendixsec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

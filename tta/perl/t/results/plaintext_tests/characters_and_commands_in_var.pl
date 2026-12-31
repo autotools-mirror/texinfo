@@ -44,9 +44,9 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
      {normal_text:somethingf  }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:]}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {normal_text:vvar}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

@@ -16,18 +16,18 @@ $result_tree_text{'macro_imbricated_with_beginning_command_name'} = '*document_r
    |macro_name:{foo}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:foo}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\n}
     {raw:@macrototo\\n}
     {raw:in macrototo\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
 ';
 

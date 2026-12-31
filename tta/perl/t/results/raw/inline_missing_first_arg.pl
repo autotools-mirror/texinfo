@@ -15,7 +15,7 @@ $result_tree_text{'inline_missing_first_arg'} = '*document_root C1
    *normal_command@inlinefmt C2 l1
     *argument C2
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *elided_brace_command_arg C3
      {ignorable_delimiter:,}
      {raw: aaa}

@@ -165,7 +165,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
       return macro;
     }
 
-  space_or_delimiter = new_text_element (ET_ignorable_leading_space);
+  space_or_delimiter = new_text_element (ET_ignorable_space);
   text_append_n (space_or_delimiter->e.text, line, leading_spaces_len);
 
   raw_text = new_text_element (ET_raw);
@@ -200,7 +200,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
 
   if (leading_spaces_len)
     {
-      space_or_delimiter = new_text_element (ET_ignorable_leading_space);
+      space_or_delimiter = new_text_element (ET_ignorable_space);
       text_append_n (space_or_delimiter->e.text, args_ptr, leading_spaces_len);
       add_to_contents_as_array (macro_argument, space_or_delimiter);
 
@@ -247,7 +247,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
 
       if (leading_spaces_len)
         {
-          space_or_delimiter = new_text_element (ET_ignorable_leading_space);
+          space_or_delimiter = new_text_element (ET_ignorable_space);
           text_append_n (space_or_delimiter->e.text, args_ptr,
                          leading_spaces_len);
           add_to_contents_as_array (line_arg, space_or_delimiter);
@@ -308,7 +308,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
 
       if (q2 < q)
         {
-          space_or_delimiter = new_text_element (ET_ignorable_leading_space);
+          space_or_delimiter = new_text_element (ET_ignorable_space);
           text_append_n (space_or_delimiter->e.text, q2, q - q2);
           add_to_contents_as_array (line_arg, space_or_delimiter);
         }
@@ -330,7 +330,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
       size_t after_arg_space_len = strspn (args_ptr, whitespace_chars);
       if (after_arg_space_len)
         {
-          space_or_delimiter = new_text_element (ET_ignorable_leading_space);
+          space_or_delimiter = new_text_element (ET_ignorable_space);
           text_append_n (space_or_delimiter->e.text, args_ptr,
                          after_arg_space_len);
           add_to_contents_as_array (line_arg, space_or_delimiter);
@@ -432,7 +432,7 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
   whitespaces_len = strspn (pline, whitespace_chars);
   if (whitespaces_len > 0)
     {
-      ELEMENT *spaces_element = new_text_element (ET_ignorable_leading_space);
+      ELEMENT *spaces_element = new_text_element (ET_ignorable_space);
       text_append_n (spaces_element->e.text, pline, whitespaces_len);
       pline += whitespaces_len;
       add_to_contents_as_array (argument, spaces_element);
@@ -535,7 +535,7 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
                   if (pline - p)
                     {
                       ELEMENT *spaces_element
-                        = new_text_element (ET_ignorable_leading_space);
+                        = new_text_element (ET_ignorable_space);
                       text_append_n (spaces_element->e.text, p, pline - p);
                       add_to_contents_as_array (argument, spaces_element);
                     }
@@ -597,7 +597,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
   spaces_nr = strspn (pline, whitespace_chars_except_newline);
   if (spaces_nr)
     {
-      ELEMENT *spaces_element = new_text_element (ET_ignorable_leading_space);
+      ELEMENT *spaces_element = new_text_element (ET_ignorable_space);
       text_append_n (spaces_element->e.text, line, spaces_nr);
       add_to_contents_as_array (argument, spaces_element);
 
@@ -720,8 +720,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
             }
           else
             {
-              ELEMENT *spaces_element
-                = new_text_element (ET_ignorable_leading_space);
+              ELEMENT *spaces_element = new_text_element (ET_ignorable_space);
 
               argument = new_element (ET_argument);
               argument_content = new_text_element (ET_raw);
@@ -757,7 +756,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
       size_t j;
       for (j = 0; j < argument->e.c->contents.number; j++)
         {
-          if (argument->e.c->contents.list[j]->type != ET_ignorable_leading_space)
+          if (argument->e.c->contents.list[j]->type != ET_ignorable_space)
             {
               argument_content = argument->e.c->contents.list[j];
               break;

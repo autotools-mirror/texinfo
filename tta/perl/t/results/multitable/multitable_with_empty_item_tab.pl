@@ -15,24 +15,24 @@ $result_tree_text{'multitable_with_empty_item_tab'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{0.3|0.7}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:0.3 0.7}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *multitable_body C3
     *row C2
     |row_number:{1}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:1-1 }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:1-2 }
     *row C2
@@ -45,20 +45,20 @@ $result_tree_text{'multitable_with_empty_item_tab'} = '*document_root C1
     |row_number:{3}
      *normal_command@item C2 l2
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:3-1 }
      *normal_command@tab C2 l2
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:3-2\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

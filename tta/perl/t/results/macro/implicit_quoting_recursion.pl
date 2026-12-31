@@ -16,7 +16,7 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
    |macro_name:{cat}
     *arguments_line C3
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:cat}
      *argument C2
       {ignorable_delimiter:{}
@@ -25,14 +25,14 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
       {ignorable_delimiter:,}
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:\\a\\\\b\\\\n}
     *normal_command@end C1 l3
     |text_arg:{rmacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:rmacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:natopocotuototam\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
       >{raw:@cat{@cat{@cat{@cat{na, to}, po}, co}, tu}}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:oto}
       >{ignorable_delimiter:}}
    >macro_expansion<start;3>
@@ -63,7 +63,7 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
       >{raw:@cat{@cat{@cat{na, to}, po}, co}}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:tu}
       >{ignorable_delimiter:}}
    >macro_expansion<start;4>
@@ -73,7 +73,7 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
       >{raw:@cat{@cat{na, to}, po}}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:co}
       >{ignorable_delimiter:}}
    >macro_expansion<start;5>
@@ -83,7 +83,7 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
       >{raw:@cat{na, to}}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:po}
       >{ignorable_delimiter:}}
    >macro_expansion<start;6>
@@ -93,7 +93,7 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
       >{raw:na}
      >*argument C4
       >{ignorable_delimiter:,}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:to}
       >{ignorable_delimiter:}}
    >macro_expansion<end;6><p:4>

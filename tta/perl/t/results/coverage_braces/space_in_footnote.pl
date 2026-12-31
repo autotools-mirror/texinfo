@@ -17,7 +17,7 @@ $result_tree_text{'space_in_footnote'} = '*document_root C1
    |global_command_number:{1}
     *argument C4
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *paragraph C1
       {normal_text:in footnote.}
      {ignorable_delimiter:}}

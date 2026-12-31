@@ -14,20 +14,20 @@ $result_tree_text{'end_bad_end_argument_and_superfluous_arg'} = '*document_root 
   *normal_command@quotation C2 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C2
     {normal_text:In quotation\\n}
     *normal_command@end C1 l3
     |text_arg:{: }
      *argument C4
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:: }
       *normal_command@code C1 l3
        *argument C3
         {ignorable_delimiter:{}
         {normal_text:in c}
         {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

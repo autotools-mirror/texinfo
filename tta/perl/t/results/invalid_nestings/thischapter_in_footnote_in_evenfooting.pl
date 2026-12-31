@@ -15,7 +15,7 @@ $result_tree_text{'thischapter_in_footnote_in_evenfooting'} = '*document_root C1
   *preamble C1
    *normal_command@evenfooting C1 l2
     *argument C8
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:aa }
      *normal_command@strong C1 l2
       *argument C4
@@ -41,7 +41,7 @@ $result_tree_text{'thischapter_in_footnote_in_evenfooting'} = '*document_root C1
         {normal_text:cc }
         *normal_command@thissection
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

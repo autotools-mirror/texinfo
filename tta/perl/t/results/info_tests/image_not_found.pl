@@ -16,9 +16,9 @@ $result_tree_text{'image_not_found'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@image C1 l2
   |input_encoding_name:{utf-8}
    *argument C3

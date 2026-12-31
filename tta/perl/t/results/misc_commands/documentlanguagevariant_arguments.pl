@@ -14,64 +14,64 @@ $result_tree_text{'documentlanguagevariant_arguments'} = '*document_root C1
    *normal_command@documentlanguagevariant C1 l1
    |global_command_number:{1}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:arg}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C2 l2
    |global_command_number:{2}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:one}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:two}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C2 l3
    |global_command_number:{3}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:before comma}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C1 l4
    |global_command_number:{4}
     *argument C1
-     {ignorable_leading_space:    \\n}
+     {ignorable_space:    \\n}
    *normal_command@documentlanguagevariant C5 l5
    |global_command_number:{5}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:first}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:second}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:third}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C2
      {ignorable_delimiter:,}
      {normal_text:fourth}
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space:   \\n}
+     {ignorable_space:   \\n}
    *normal_command@documentlanguagevariant C1 l6
    |global_command_number:{6}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguagevariant C2 l7
    |global_command_number:{7}
     *argument C1
-     {ignorable_leading_space:   }
+     {ignorable_space:   }
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space:  \\n}
+     {ignorable_space:  \\n}
 ';
 
 

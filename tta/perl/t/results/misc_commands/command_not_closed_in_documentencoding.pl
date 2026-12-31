@@ -14,7 +14,7 @@ $result_tree_text{'command_not_closed_in_documentencoding'} = '*document_root C1
    *normal_command@documentencoding C1 l1
    |global_command_number:{1}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@strong C1 l1
       *argument C1
        {ignorable_delimiter:{}

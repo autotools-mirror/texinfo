@@ -16,24 +16,24 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
    |macro_name:{macrotwo}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:macrotwo}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C6
       {ignorable_delimiter:{}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:arg}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:With a doubles arg \\arg\\ and re \\arg\\\\n}
     {raw:\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *paragraph C7
    {normal_text:Call macro2\\n}
    {normal_text:With a doubles arg a simple }
@@ -43,7 +43,7 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
      >{space_after_cmd_before_arg: }
      >*argument C4
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:a simple @code{\\narg}\\n}
       >{ignorable_delimiter:}}
    *normal_command@code C1 l8:@macrotwo
@@ -74,7 +74,7 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
      >{space_after_cmd_before_arg: }
      >*argument C4
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:arg with comma , here }
       >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:72>

@@ -14,9 +14,9 @@ $result_tree_text{'example_class'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:perl}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C21
     {normal_text:foreach my $unclosed_file (keys(%unclosed_files)) }
     *normal_command@{
@@ -42,9 +42,9 @@ $result_tree_text{'example_class'} = '*document_root C1
    *normal_command@end C1 l10
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

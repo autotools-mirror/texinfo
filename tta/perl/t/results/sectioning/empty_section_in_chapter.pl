@@ -18,9 +18,9 @@ $result_tree_text{'empty_section_in_chapter'} = '*document_root C3
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@section C1 l3
  |section_heading_number:{1.1}
@@ -28,7 +28,7 @@ $result_tree_text{'empty_section_in_chapter'} = '*document_root C3
  |section_number:{2}
   *arguments_line C1
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

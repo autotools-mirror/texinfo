@@ -16,48 +16,48 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
    |macro_name:{lm}
     *arguments_line C3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:lm}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:first |\\a\\|\\n}
     {raw:second |\\b\\|\\n}
     *normal_command@end C1 l4
     |text_arg:{linemacro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:linemacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C4 l6
    |formal_args:A{a}
    |macro_name:{mymacro}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mymacro}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:macro \\a\\ text\\n}
     {raw:after arg\\n}
     *normal_command@end C1 l9
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C4
    {normal_text:macro first |a|\\n}
@@ -67,27 +67,27 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
      >{space_after_cmd_before_arg: }
      >*argument C4
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
       >{raw:@lm {a} @c in comment}
       >{ignorable_delimiter:}}
    >linemacro_expansion<start;1><p:6>
     >*linemacro_call@lm C2
      >*argument C4
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:a}
       >{ignorable_delimiter:}}
      >*argument C2
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:}
    {normal_text:second ||}
    >SOURCEMARKS
    >linemacro_expansion<end;1><p:9>
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:in comment text}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {normal_text:after arg\\n}
    >SOURCEMARKS
    >macro_expansion<end;1><p:9>

@@ -14,9 +14,9 @@ $result_tree_text{'empty_item_itemx'} = '*document_root C1
   *normal_command@vtable C6 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@asis l1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C3
     {empty_line:\\n}
     *paragraph C1
@@ -27,37 +27,37 @@ $result_tree_text{'empty_item_itemx'} = '*document_root C1
      *normal_command@item C1 l5
      |index_entry:I{vr,1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:first item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@itemx C1 l6
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@itemx C1 l7
      |index_entry:I{vr,2}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:after an empty itemx, before an empty item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l8
       *argument C1
-       {ignorable_leading_space: \\n}
+       {ignorable_space: \\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l9
      |index_entry:I{vr,3}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:in item before end table}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{vtable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:vtable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

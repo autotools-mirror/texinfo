@@ -16,15 +16,15 @@ $result_tree_text{'top_no_argument_and_node'} = '*document_root C3
  |target_identifier:{start}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:start}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C1 l2
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

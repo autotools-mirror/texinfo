@@ -18,7 +18,7 @@ $result_tree_text{'end_line_in_anchor'} = '*document_root C1
     {normal_text:an\\n}
     {normal_text:anchor}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
 ';
 
 

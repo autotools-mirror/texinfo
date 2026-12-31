@@ -21,7 +21,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:html}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:<blink>html</blink> ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -32,7 +32,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:plaintext}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:plaintext ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -52,7 +52,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:docbook}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:<emphasis>docbook</emphasis> ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -72,7 +72,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:latex}
     *argument C5
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@math C1 l7
       *argument C5
        {ignorable_delimiter:{}
@@ -103,7 +103,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:html}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:raw <blink>html</blink> ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -114,7 +114,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:plaintext}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:raw plaintext ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -134,7 +134,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:docbook}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:raw <emphasis>docbook</emphasis> ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -154,7 +154,7 @@ $result_tree_text{'inline'} = '*document_root C1
      {normal_text:latex}
     *argument C7
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:raw $\\frac}
      *balanced_braces C3 l15
       {normal_text:{a < b }

@@ -16,47 +16,47 @@ $result_tree_text{'paragraph_and_macro'} = '*document_root C1
    |macro_name:{aempty}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:aempty}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l4
    |formal_args:A{}
    |macro_name:{aspace}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:aspace}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:   \\n}
     *normal_command@end C1 l6
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l8
    |formal_args:A{}
    |macro_name:{word}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:word}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:a word\\n}
     *normal_command@end C1 l10
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

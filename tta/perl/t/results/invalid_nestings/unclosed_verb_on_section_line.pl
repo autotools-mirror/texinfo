@@ -21,7 +21,7 @@ T}
  |target_identifier:{in-section-ruc-Now-text_002e-}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:in section }
     *normal_command@verb C1 l1
      *argument C6

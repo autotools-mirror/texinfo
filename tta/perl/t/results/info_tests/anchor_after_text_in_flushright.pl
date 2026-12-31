@@ -16,14 +16,14 @@ $result_tree_text{'anchor_after_text_in_flushright'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@flushright C4 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C3
     {normal_text:something\\n}
     *normal_command@anchor C1 l5
@@ -32,14 +32,14 @@ $result_tree_text{'anchor_after_text_in_flushright'} = '*document_root C2
       {ignorable_delimiter:{}
       {normal_text:point}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l7
    |text_arg:{flushright}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:flushright}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

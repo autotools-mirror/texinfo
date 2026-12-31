@@ -16,19 +16,19 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
    |macro_name:{mymacro}
     *arguments_line C2
      *argument C2
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:mymacro}
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:text\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:text text text text\\n}
@@ -43,21 +43,21 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
     >*macro_call@mymacro C1
      >*argument C3
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:9>
    >macro_expansion<start;3><p:10>
     >*macro_call@mymacro C1
      >*argument C3
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space:  }
+      >{ignorable_space:  }
       >{ignorable_delimiter:}}
    >macro_expansion<end;3><p:14>
    >macro_expansion<start;4><p:15>
     >*macro_call@mymacro C1
      >*argument C4
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space:  }
+      >{ignorable_space:  }
       >{raw:x}
       >{ignorable_delimiter:}}
    >macro_expansion<end;4><p:19>
@@ -67,20 +67,20 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
   |macro_name:{mytwo}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:mytwo}
     *argument C4
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:X\\arg\\X\\n}
    *normal_command@end C1 l9
    |text_arg:{macro}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:macro}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:XX XX XX XxX}
@@ -95,21 +95,21 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
     >*macro_call@mytwo C1
      >*argument C3
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{ignorable_delimiter:}}
    >macro_expansion<end;6><p:5>
    >macro_expansion<start;7><p:6>
     >*macro_call@mytwo C1
      >*argument C3
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space:  }
+      >{ignorable_space:  }
       >{ignorable_delimiter:}}
    >macro_expansion<end;7><p:8>
    >macro_expansion<start;8><p:9>
     >*macro_call@mytwo C1
      >*argument C4
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space:  }
+      >{ignorable_space:  }
       >{raw:x}
       >{ignorable_delimiter:}}
    >macro_expansion<end;8><p:12>

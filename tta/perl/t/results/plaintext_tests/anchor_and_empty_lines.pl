@@ -20,7 +20,7 @@ $result_tree_text{'anchor_and_empty_lines'} = '*document_root C1
     {ignorable_delimiter:{}
     {normal_text:in anchor}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:text 2.\\n}

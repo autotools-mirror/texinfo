@@ -16,27 +16,27 @@ $result_tree_text{'macro_in_value'} = '*document_root C1
    |macro_name:{ab}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:ab}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:a\\n}
     {raw:\\n}
     {raw:b\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:flagab}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:@ab}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:flagab: a\\n}

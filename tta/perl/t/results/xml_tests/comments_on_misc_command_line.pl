@@ -14,85 +14,85 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
    *normal_command@setfilename C1 l1
    |text_arg:{comments_on_misc_command_line.info}
     *argument C4
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {normal_text:comments_on_misc_command_line.info}
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:setfilename (text)}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@definfoenclose C1 l2
    |misc_args:A{phoo|;|:}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:phoo,;,:}
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:definfoenclose (number)}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@firstparagraphindent C1 l3
    |global_command_number:{1}
    |misc_args:A{none}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:none}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:c (number)}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@raisesections C1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:raisesections (skipline)}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
   *normal_command@insertcopying C1 l5
   |global_command_number:{1}
    *argument C2
-    {ignorable_leading_space:  }
+    {ignorable_space:  }
     *normal_command@comment C1
      *argument C3
-      {ignorable_leading_space:  }
+      {ignorable_space:  }
       {raw:(noarg)}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *normal_command@pagesizes C1 l6
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:200mm}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:pagesizes  (line)}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *normal_command@everyheading C1 l7
    *argument C7
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@thispage
     {normal_text: }
     *normal_command@|
     {normal_text: aaa}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@c C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:everyheading (lineraw)}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@indent l9
-  {ignorable_leading_space: }
+  {ignorable_space: }
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:indent (skipspace)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:Para.\\n}

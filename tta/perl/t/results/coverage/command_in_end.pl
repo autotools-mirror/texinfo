@@ -14,65 +14,65 @@ $result_tree_text{'command_in_end'} = '*document_root C1
   *normal_command@quotation C4 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C2
     {normal_text:In quotation\\n}
     *normal_command@end C1 l3
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@code C1 l3
        *argument C3
         {ignorable_delimiter:{}
         {normal_text:quotation}
         {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@quotation C4 l5
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *paragraph C2
      {normal_text:In quotation\\n}
      *normal_command@end C1 l7
      |text_arg:{q}
       *argument C4
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:q}
        *normal_command@code C1 l7
         *argument C3
          {ignorable_delimiter:{}
          {normal_text:uotation}
          {ignorable_delimiter:}}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     {empty_line:\\n}
     *normal_command@quotation C4 l9
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *paragraph C2
       {normal_text:In quotation\\n}
       *normal_command@end C1 l11
       |text_arg:{qu}
        *argument C4
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:qu}
         *normal_command@code C1 l11
          *argument C3
           {ignorable_delimiter:{}
           {normal_text:otation}
           {ignorable_delimiter:}}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      {empty_line:\\n}
      *normal_command@quotation C10 l13
       *arguments_line C1
        *argument C1
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *paragraph C2
        {normal_text:In quotation\\n}
        *normal_command@end C1 l15
        |text_arg:{quotn}
         *argument C5
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:quot}
          *normal_command@asis C1 l15
           *argument C3
@@ -80,66 +80,66 @@ $result_tree_text{'command_in_end'} = '*document_root C1
            {normal_text:atio}
            {ignorable_delimiter:}}
          {normal_text:n}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       {empty_line:\\n}
       *normal_command@quotation C3 l17
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *paragraph C1
         {normal_text:In quotation\\n}
        *normal_command@end C1 l19
        |text_arg:{quotation}
         *argument C5
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:q}
          *normal_command@asis C1 l19
           *argument C2
            {ignorable_delimiter:{}
            {ignorable_delimiter:}}
          {normal_text:uotation}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       {empty_line:\\n}
       *normal_command@quotation C3 l21
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *paragraph C1
         {normal_text:In quotation\\n}
        *normal_command@end C1 l23
        |text_arg:{quotation}
         *argument C5
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:qu}
          *normal_command@asis C1 l23
           *argument C2
            {ignorable_delimiter:{}
            {ignorable_delimiter:}}
          {normal_text:otation}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       {empty_line:\\n}
       *normal_command@quotation C3 l25
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *paragraph C1
         {normal_text:In quotation\\n}
        *normal_command@end C1 l27
        |text_arg:{quotation}
         *argument C5
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:quot}
          *normal_command@asis C1 l27
           *argument C2
            {ignorable_delimiter:{}
            {ignorable_delimiter:}}
          {normal_text:ation}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       {empty_line:\\n}
       *normal_command@verbatim C3 l29
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        {raw:In verbatim\\n}
        {raw:@end verb@code{a}tim\\n}
 ';

@@ -14,15 +14,15 @@ $result_tree_text{'node_in_copying'} = '*document_root C2
    *normal_command@copying C1 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
  *normal_command@node C2 l2 {node}
  |node_number:{1}
  |target_identifier:{node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

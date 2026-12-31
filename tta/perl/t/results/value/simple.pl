@@ -13,17 +13,17 @@ $result_tree_text{'simple'} = '*document_root C1
   *preamble C2
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:a-_5b}
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:the value @b{b}}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:the value }

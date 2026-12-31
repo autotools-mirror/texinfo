@@ -14,30 +14,30 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
    *normal_command@documentinfo C4 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@title C1 l2
     >SOURCEMARKS
     >ignored_conditional_block<1>
      >*normal_command@ifepub C3 l3
       >*arguments_line C1
        >*argument C1
-        >{ignorable_leading_space:\\n}
+        >{ignorable_space:\\n}
       >{raw:@subtitle A book\\n}
       >*normal_command@end C1 l5
       >|text_arg:{ifepub}
        >*argument C3
-        >{ignorable_leading_space: }
+        >{ignorable_space: }
         >{normal_text:ifepub}
-        >{ignorable_leading_space:\\n}
+        >{ignorable_space:\\n}
     >expanded_conditional_command<start;1>
      >*normal_command@ifnotepub C1 l6
       >*arguments_line C1
        >*argument C1
-        >{ignorable_leading_space:\\n}
+        >{ignorable_space:\\n}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:title}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@subtitle C1 l7
     |global_command_number:{1}
     >SOURCEMARKS
@@ -45,74 +45,74 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
      >*normal_command@end C1 l8
      >|text_arg:{ifnotepub}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifnotepub}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:Online}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l9
     |text_arg:{documentinfo}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:documentinfo}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@maketitle C1 l11
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l14 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C7 l17 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<2><p:1>
    >*normal_command@ifepub C5 l19
     >*arguments_line C1
      >*argument C1
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:@html\\n}
     >{raw:<section role="doc-part" aria-labelledby="p1">\\n}
     >{raw:@end html\\n}
     >*normal_command@end C1 l23
     >|text_arg:{ifepub}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifepub}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Some content\\n}
@@ -122,16 +122,16 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
    >*normal_command@ifepub C5 l27
     >*arguments_line C1
      >*argument C1
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:@html\\n}
     >{raw:</section>\\n}
     >{raw:@end html\\n}
     >*normal_command@end C1 l31
     >|text_arg:{ifepub}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifepub}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C6
    {normal_text:Text }

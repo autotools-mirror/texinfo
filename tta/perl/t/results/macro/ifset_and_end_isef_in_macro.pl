@@ -16,40 +16,40 @@ $result_tree_text{'ifset_and_end_isef_in_macro'} = '*document_root C1
    |macro_name:{beginifset}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:beginifset}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@ifset a\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{}
    |macro_name:{endifset}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:endifset}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:@end ifset\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -58,11 +58,11 @@ $result_tree_text{'ifset_and_end_isef_in_macro'} = '*document_root C1
     >*normal_command@ifset C3 l9:@beginifset
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:a}
        >>SOURCEMARKS
        >>macro_expansion<end;1><p:1>
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:in ifset\\n}
      >{raw:@endifset\\n}
 ';

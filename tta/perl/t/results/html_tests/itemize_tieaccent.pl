@@ -14,16 +14,16 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
   *normal_command@itemize C3 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@tieaccent C1 l1
       *argument C3
        {ignorable_delimiter:{}
        {normal_text:ab}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l2
@@ -35,14 +35,14 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@tieaccent C1 l5
       *argument C4
        {ignorable_delimiter:{}
@@ -54,10 +54,10 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
         *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l6
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l6
@@ -75,14 +75,14 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
    *normal_command@end C1 l7
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@tieaccent C1 l9
       *argument C4
        {ignorable_delimiter:{}
@@ -92,10 +92,10 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
          {ignorable_delimiter:}}
        {normal_text:d}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l10
@@ -111,14 +111,14 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
    *normal_command@end C1 l11
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l13
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@tieaccent C1 l13
       *argument C4
        {ignorable_delimiter:{}
@@ -127,10 +127,10 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
         *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l14
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l14
@@ -145,23 +145,23 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
    *normal_command@end C1 l15
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l17
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@tieaccent C1 l17
       *argument C3
        {ignorable_delimiter:{}
        {normal_text:g}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l18
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l18
@@ -173,14 +173,14 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
    *normal_command@end C1 l19
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l21
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@tieaccent C1 l21
       *argument C3
        {ignorable_delimiter:{}
@@ -188,10 +188,10 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
         *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l22
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C3
      {normal_text:item }
      *normal_command@tieaccent C1 l22
@@ -205,9 +205,9 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
    *normal_command@end C1 l23
    |text_arg:{itemize}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:itemize}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -13,9 +13,9 @@ $result_tree_text{'center'} = '*document_root C1
   *preamble
   *normal_command@center C1 l1
    *argument C8
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@indent l1
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@titlefont C1 l1
     |global_command_number:{1}
      *argument C3
@@ -36,42 +36,42 @@ $result_tree_text{'center'} = '*document_root C1
       *paragraph C1
        {normal_text:footnote}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:center }
     *index_entry_command@cindex C1 l3
     |index_entry:I{cp,1}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:cindex}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l5
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@quotation C1 l5
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
   *paragraph C1
    {normal_text:in quotation\\n}
   {empty_line:\\n}
   *normal_command@center C1 l9
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:center }
     *normal_command@center C1 l9
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:second center}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l11
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@code C1 l11
      *argument C2
       {ignorable_delimiter:{}
@@ -81,16 +81,16 @@ $result_tree_text{'center'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@center C1 l15
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@code C1 l15
      *argument C2
       {ignorable_delimiter:{}
       {normal_text:in code in center }
     *normal_command@center C1 l15
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:center in code in center}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
@@ -100,93 +100,93 @@ $result_tree_text{'center'} = '*document_root C1
      {ignorable_delimiter:{}
   *normal_command@center C1 l19
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:in center in code}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l21
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@asis l21
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *before_item C1
     *normal_command@center C1 l22
      *argument C5
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:centered line with item }
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:first item on center line}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l23
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l25
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@emph l25
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l26
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:item}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C1
      *normal_command@center C1 l27
       *argument C5
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:centered line with item }
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:second item on center line}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l28
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Empty double center:\\n}
   *normal_command@center C1 l31
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@center C1 l31
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l33
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@samp C1 l33
      *argument C2
       {ignorable_delimiter:{}
       {normal_text:something }
     *normal_command@center C1 l33
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:end of samp}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l35
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after first center }
     *normal_command@samp C1 l35
      *argument C1
       {ignorable_delimiter:{}
     *normal_command@center C1 l35
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:after second center}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:End of samp\\n}
@@ -195,62 +195,62 @@ $result_tree_text{'center'} = '*document_root C1
   |max_columns:{2}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l39
       {normal_text:AAA}
      {normal_text:  }
      *bracketed_arg C1 l39
       {normal_text:BBB}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C1
     *row C2
     |row_number:{1}
      *normal_command@item C2 l40
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:truc }
      *normal_command@tab C4 l40
      |cell_number:{2}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *paragraph C1
        {normal_text:bidule\\n}
       *normal_command@center C1 l41
        *argument C6
-        {ignorable_leading_space: }
-        {ignorable_leading_space: }
+        {ignorable_space: }
+        {ignorable_space: }
         {normal_text:ctruc }
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:cbidule}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@center C1 l42
        *argument C4
-        {ignorable_leading_space: }
-        {ignorable_leading_space: }
+        {ignorable_space: }
+        {ignorable_space: }
         {normal_text:cstruc}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
    *normal_command@end C1 l43
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l45
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:before the table }
     *normal_command@table C1 l45
      *arguments_line C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *normal_command@asis l45
-       {ignorable_leading_space:\\n}
-  {ignorable_leading_space: }
+       {ignorable_space:\\n}
+  {ignorable_space: }
   *paragraph C2
    {normal_text:item in center\\n}
    {normal_text:Line in center\\n}
-  {ignorable_leading_space: }
+  {ignorable_space: }
   *paragraph C1
    {normal_text:second item\\n}
   {empty_line:\\n}

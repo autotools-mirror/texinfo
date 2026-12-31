@@ -14,12 +14,12 @@ $result_tree_text{'defline_no_params'} = '*document_root C1
   *normal_command@defblock C4 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@defline C1 l2
    |def_command:{defline}
    |original_def_cmdname:{defline}
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:Builtin}
@@ -27,16 +27,16 @@ $result_tree_text{'defline_no_params'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        {normal_text:truc}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Description of truc\\n}
    *normal_command@end C1 l4
    |text_arg:{defblock}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defblock}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

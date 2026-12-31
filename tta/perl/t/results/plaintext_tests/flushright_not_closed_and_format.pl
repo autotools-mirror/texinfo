@@ -14,22 +14,22 @@ $result_tree_text{'flushright_not_closed_and_format'} = '*document_root C1
   *normal_command@flushright C4 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:flushright\\n}
    {empty_line:\\n}
    *normal_command@quotation C3 l4
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
     *paragraph C1
      {normal_text:A quot---ation\\n}
     *normal_command@end C1 l6
     |text_arg:{quotation}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:quotation}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

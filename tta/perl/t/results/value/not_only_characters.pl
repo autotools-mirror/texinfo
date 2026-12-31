@@ -13,12 +13,12 @@ $result_tree_text{'not_only_characters'} = '*document_root C1
   *preamble C2
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:-e_\'::;}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:hh}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:Say hh.\\n}

@@ -17,22 +17,22 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C3 l1 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@nodedescription C1 l2
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:D1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chap}
  |added_element:{1}
@@ -40,18 +40,18 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |target_identifier:{Chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 l4 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {Sec}
  |added_element:{1}
@@ -59,28 +59,28 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |target_identifier:{Sec}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Sec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C4 l6 {Sec}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Sec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@nodedescription C1 l7
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:D2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@nodedescription C1 l8
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:D3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {Subsec}
  |added_element:{1}
@@ -88,18 +88,18 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |target_identifier:{Subsec}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Subsec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C2 l10 {Subsec}
  |section_heading_number:{1.1.1}
  |section_level:{3}
  |section_number:{4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Subsec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

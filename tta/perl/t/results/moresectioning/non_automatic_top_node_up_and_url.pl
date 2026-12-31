@@ -22,26 +22,26 @@ NodeForward: [U1]
  |target_identifier:{Top}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{chap}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
    *argument C4
    |node_content:A{2|3}
    |normalized_target:{GNU-manuals}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@acronym C2 l1
      *argument C2
       {ignorable_delimiter:{}
       {normal_text:GNU}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@acronym C1 l1
        *argument C3
         {ignorable_delimiter:{}
@@ -54,14 +54,14 @@ NodeForward: [U1]
    |node_content:A{2|3}
    |normalized_target:{GNU-manuals}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@acronym C2 l1
      *argument C2
       {ignorable_delimiter:{}
       {normal_text:GNU}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@acronym C1 l1
        *argument C3
         {ignorable_delimiter:{}
@@ -70,20 +70,20 @@ NodeForward: [U1]
       {normal_text:\'s Not Unix}
       {ignorable_delimiter:}}
     {normal_text: manuals}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l2 {internal top node up}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:internal top node up}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C1
@@ -97,9 +97,9 @@ NodeForward: [U1]
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{N:chap}
 unit_directions:D[prev->[U0]]
@@ -114,29 +114,29 @@ NodeBack: [U0]
  |target_identifier:{chap}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
    *argument C2
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
    *argument C5
    |node_content:A{2|3}
    |normalized_target:{GNU-manuals}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@acronym C2 l8
      *argument C2
       {ignorable_delimiter:{}
       {normal_text:GNU}
      *argument C5
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@acronym C1 l8
        *argument C3
         {ignorable_delimiter:{}
@@ -145,7 +145,7 @@ NodeBack: [U0]
       {normal_text:\'s Not Unix}
       {ignorable_delimiter:}}
     {normal_text: manuals}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

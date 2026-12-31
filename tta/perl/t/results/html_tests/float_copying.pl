@@ -17,14 +17,14 @@ $result_tree_text{'float_copying'} = '*document_root C6
    *normal_command@setfilename C1 float_copying.texi:l3
    |text_arg:{float_copying.info}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float_copying.info}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@copying C4 float_copying.texi:l5
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
     {empty_line:\\n}
     *normal_command@float C7 float_copying.texi:l7
     |float_number:{1}
@@ -33,13 +33,13 @@ $result_tree_text{'float_copying'} = '*document_root C6
     |target_identifier:{public-domain}
      *arguments_line C2
       *argument C2
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:Copyright notice}
       *argument C4
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:public domain}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      {empty_line:\\n}
      *paragraph C2
       {normal_text:Public domain is not really a licence, as it means than \\n}
@@ -54,7 +54,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
         |global_command_number:{1}
          *argument C10
           {ignorable_delimiter:{}
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
           *paragraph C3
            {normal_text:The caption copying footnote\\n}
            *normal_command@anchor C1 float_copying.texi:l14
@@ -64,22 +64,22 @@ $result_tree_text{'float_copying'} = '*document_root C6
              {ignorable_delimiter:{}
              {normal_text:caption copying footnote anchor}
              {ignorable_delimiter:}}
-           {ignorable_leading_space:\\n}
+           {ignorable_space:\\n}
           {empty_line:\\n}
           *index_entry_command@cindex C1 float_copying.texi:l16
           |element_region:{copying}
           |index_entry:I{cp,1}
            *argument C3
-            {ignorable_leading_space: }
+            {ignorable_space: }
             {normal_text:indexed caption copying footnote}
-            {ignorable_leading_space:\\n}
+            {ignorable_space:\\n}
           *index_entry_command@findex C1 float_copying.texi:l17
           |element_region:{copying}
           |index_entry:I{fn,1}
            *argument C3
-            {ignorable_leading_space: }
+            {ignorable_space: }
             {normal_text:public domain function}
-            {ignorable_leading_space:\\n}
+            {ignorable_space:\\n}
           {empty_line:\\n}
           *paragraph C3
            {normal_text:see }
@@ -102,60 +102,60 @@ $result_tree_text{'float_copying'} = '*document_root C6
          {ignorable_delimiter:{}
          {normal_text:public domain anchor}
          {ignorable_delimiter:}}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
        *index_entry_command@cindex C1 float_copying.texi:l24
        |element_region:{copying}
        |index_entry:I{cp,2}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:indexed caption}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *index_entry_command@findex C1 float_copying.texi:l25
        |element_region:{copying}
        |index_entry:I{fn,2}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:indexed caption function}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      *normal_command@end C1 float_copying.texi:l27
      |text_arg:{float}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:float}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *normal_command@end C1 float_copying.texi:l28
     |text_arg:{copying}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:copying}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 float_copying.texi:l30 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C12 float_copying.texi:l31 {Top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 float_copying.texi:l33
   |element_node:{Top}
   |index_entry:I{cp,3}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:See the caption }
@@ -182,12 +182,12 @@ $result_tree_text{'float_copying'} = '*document_root C6
   *normal_command@insertcopying C1 float_copying.texi:l39
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 float_copying.texi:l41
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 float_copying.texi:l42
     {normal_text:* }
     *menu_entry_node C1
@@ -201,9 +201,9 @@ $result_tree_text{'float_copying'} = '*document_root C6
    *normal_command@end C1 float_copying.texi:l43
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 float_copying.texi:l45 {Copying and floats}
  |node_isindex:{1}
@@ -211,18 +211,18 @@ $result_tree_text{'float_copying'} = '*document_root C6
  |target_identifier:{Copying-and-floats}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Copying and floats}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@appendix C20 float_copying.texi:l46 {Copying and floats}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Copying and floats}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:In the appendix, we print the references and the copying once more\\n}
@@ -254,59 +254,59 @@ $result_tree_text{'float_copying'} = '*document_root C6
   |element_node:{Copying-and-floats}
   |index_entry:I{cp,4}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:listofloats}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 float_copying.texi:l57
   |global_command_number:{2}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@insertcopying C1 float_copying.texi:l58
   |global_command_number:{3}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 float_copying.texi:l60
   |global_command_number:{1}
   |heading_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:listoffloats}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@listoffloats C1 float_copying.texi:l61
   |float_type:{Copyright notice}
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Copyright notice}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 float_copying.texi:l63
   |global_command_number:{2}
   |heading_number:{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:printindex}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@printindex C1 float_copying.texi:l64
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@printindex C1 float_copying.texi:l65
   |global_command_number:{2}
   |misc_args:A{fn}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fn}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

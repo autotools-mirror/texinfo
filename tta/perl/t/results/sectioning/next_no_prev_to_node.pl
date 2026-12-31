@@ -16,14 +16,14 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -47,22 +47,22 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l8 {chap first node}
  |node_number:{2}
  |target_identifier:{chap-first-node}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap first node}
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{no-return}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:no return}
    *argument C1
     {ignorable_delimiter:,}
@@ -70,16 +70,16 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {no return}
  |node_number:{3}
  |target_identifier:{no-return}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:no return}
    *argument C1
     {ignorable_delimiter:,}
@@ -89,9 +89,9 @@ $result_tree_text{'next_no_prev_to_node'} = '*document_root C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
 ';
 
 

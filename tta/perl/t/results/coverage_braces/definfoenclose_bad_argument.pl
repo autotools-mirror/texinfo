@@ -13,7 +13,7 @@ $result_tree_text{'definfoenclose_bad_argument'} = '*document_root C1
   *preamble C1
    *normal_command@definfoenclose C1 l1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:#phoo,;,:}
 ';
 

@@ -16,43 +16,43 @@ $result_tree_text{'cond_no-ifhtml_no-ifinfo_no-iftex'} = '*document_root C5
   *preamble C5
    *normal_command@c C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:test conditions}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@html C3 cond.texi:l5
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *elided_rawpreformatted C1
      {raw:This is html text.\\n}
     *normal_command@end C1 cond.texi:l7
     |text_arg:{html}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:html}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifhtml C3 cond.texi:l9
      >*arguments_line C1
       >*argument C1
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:This is ifhtml text.\\n}
      >*normal_command@end C1 cond.texi:l11
      >|text_arg:{ifhtml}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifhtml}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifnothtml C1 cond.texi:l13
      >*arguments_line C1
       >*argument C1
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
   *paragraph C1
    {normal_text:This is ifnothtml text.\\n}
    >SOURCEMARKS
@@ -60,35 +60,35 @@ $result_tree_text{'cond_no-ifhtml_no-ifinfo_no-iftex'} = '*document_root C5
     >*normal_command@end C1 cond.texi:l15
     >|text_arg:{ifnothtml}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifnothtml}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 cond.texi:l17 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 cond.texi:l18 {conditionals}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:conditionals}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C12 cond.texi:l20 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
@@ -96,21 +96,21 @@ $result_tree_text{'cond_no-ifhtml_no-ifinfo_no-iftex'} = '*document_root C5
    >*normal_command@ifinfo C3 cond.texi:l23
     >*arguments_line C1
      >*argument C1
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:This is ifinfo text.\\n}
     >*normal_command@end C1 cond.texi:l25
     >|text_arg:{ifinfo}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifinfo}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifnotinfo C1 cond.texi:l27
     >*arguments_line C1
      >*argument C1
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   *paragraph C1
    {normal_text:This is ifnotinfo text.\\n}
    >SOURCEMARKS
@@ -118,44 +118,44 @@ $result_tree_text{'cond_no-ifhtml_no-ifinfo_no-iftex'} = '*document_root C5
     >*normal_command@end C1 cond.texi:l29
     >|text_arg:{ifnotinfo}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifnotinfo}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *normal_command@tex C3 cond.texi:l32
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *elided_rawpreformatted C1
     {raw:This is tex text.\\n}
    *normal_command@end C1 cond.texi:l34
    |text_arg:{tex}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:tex}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<3><p:1>
    >*normal_command@iftex C3 cond.texi:l36
     >*arguments_line C1
      >*argument C1
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:This is iftex text.\\n}
     >*normal_command@end C1 cond.texi:l38
     >|text_arg:{iftex}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:iftex}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >expanded_conditional_command<start;3><p:1>
    >*normal_command@ifnottex C1 cond.texi:l40
     >*arguments_line C1
      >*argument C1
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   *paragraph C1
    {normal_text:This is ifnottex text.\\n}
    >SOURCEMARKS
@@ -163,13 +163,13 @@ $result_tree_text{'cond_no-ifhtml_no-ifinfo_no-iftex'} = '*document_root C5
     >*normal_command@end C1 cond.texi:l42
     >|text_arg:{ifnottex}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifnottex}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

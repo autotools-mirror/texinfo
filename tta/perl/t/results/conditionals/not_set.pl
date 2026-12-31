@@ -17,18 +17,18 @@ $result_tree_text{'not_set'} = '*document_root C1
     >*normal_command@ifset C5 l1
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:a}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:\\n}
      >{raw:Flag a is set.\\n}
      >{raw:\\n}
      >*normal_command@end C1 l5
      >|text_arg:{ifset}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
 ';
 
 

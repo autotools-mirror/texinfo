@@ -13,7 +13,7 @@ const TYPE_DATA type_data[] = {
 {"normal_text", TF_text, CM_NONE},
 {"delimiter", TF_text, CM_NONE},
 {"spaces", TF_text, CM_NONE},
-{"ignorable_leading_space", TF_text | TF_leading_space | TF_ignorable_text, CM_NONE},
+{"ignorable_space", TF_text | TF_leading_space | TF_ignorable_text, CM_NONE},
 {"space_after_cmd_before_arg", TF_text | TF_ignorable_text, CM_NONE},
 {"ignorable_delimiter", TF_text | TF_ignorable_text, CM_NONE},
 {"untranslated", TF_text, CM_NONE},

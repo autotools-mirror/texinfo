@@ -15,7 +15,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   *preamble C4
    *normal_command@settitle C1 l2
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@email C2 l2
       *argument C4
        {ignorable_delimiter:{}
@@ -24,7 +24,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
        {normal_text:example.com}
       *argument C4
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:me}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -43,47 +43,47 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@contents C1 l4
    |global_command_number:{1}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l6 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l7 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C28 l10 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C11
    *normal_command@sansserif C1 l12
@@ -135,7 +135,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
      {normal_text:b.c}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:someone}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -190,11 +190,11 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   *normal_command@indentedblock C3 l22
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@example C3 l23
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C10
      *normal_command@sansserif C1 l24
       *argument C3
@@ -225,20 +225,20 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
     *normal_command@end C1 l26
     |text_arg:{example}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l27
    |text_arg:{indentedblock}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:indentedblock}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l29
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C2
     *normal_command@email C1 l30
      *argument C5
@@ -251,14 +251,14 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *normal_command@end C1 l31
    |text_arg:{display}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:display}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@displaymath C9 l33
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {normal_text:\\frac}
    *balanced_braces C1 l34
     {normal_text:{h}}
@@ -279,40 +279,40 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *normal_command@end C1 l35
    |text_arg:{displaymath}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:displaymath}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l37
   |element_node:{chapter}
   |index_entry:I{cp,1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@file C1 l37
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:e1}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 l38
   |element_node:{chapter}
   |index_entry:I{cp,2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:i2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@vindex C1 l40
    *argument C1
-    {ignorable_leading_space:    \\n}
+    {ignorable_space:    \\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l42
   |global_command_number:{1}
   |text_arg:{fr}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fr}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l44
@@ -331,33 +331,33 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   *normal_command@contents C1 l48
   |global_command_number:{2}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l50 {my node}
  |node_number:{3}
  |target_identifier:{my-node}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:my node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C8 l51 {New node}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:New node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l53
   |global_command_number:{2}
   |text_arg:{pl}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:pl}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l55
@@ -379,44 +379,44 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
  |target_identifier:{Index}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Index}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@appendix C4 l60 {Index}
  |section_heading_number:{A}
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Index}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l62
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l64 {Second appendix}
  |node_number:{5}
  |target_identifier:{Second-appendix}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Second appendix}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@appendix C2 l65 {Second appendix}
  |section_heading_number:{B}
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Second appendix}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

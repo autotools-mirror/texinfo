@@ -17,174 +17,174 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
    |global_command_number:{1}
    |text_arg:{%bm_AA}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:%bm_AA}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l3
    |global_command_number:{2}
    |text_arg:{cu*_FR}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cu*_FR}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l4
    |global_command_number:{3}
    |text_arg:{_JP}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:_JP}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l5
    |global_command_number:{4}
    |text_arg:{*_ZM}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:*_ZM}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l6
    |global_command_number:{5}
    |text_arg:{tia_JJ}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:tia_JJ}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l7
    |global_command_number:{6}
    |text_arg:{fr_}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:fr_}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l8
    |global_command_number:{7}
    |text_arg:{be_}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:be_}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l9
    |global_command_number:{8}
    |text_arg:{de_*}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:de_*}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l10
    |global_command_number:{9}
    |text_arg:{it_G%}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:it_G%}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l11
    |global_command_number:{10}
    |text_arg:{it_FR^}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:it_FR^}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l12
    |global_command_number:{11}
    |text_arg:{en_US !}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:en_US !}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l13
    |global_command_number:{12}
    |text_arg:{ab gh}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ab gh}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l14
    |global_command_number:{13}
    |text_arg:{es}
     *argument C3
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {normal_text:es}
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:in comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l15
    |global_command_number:{14}
    |text_arg:{az}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:az}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l16
    |global_command_number:{15}
    |text_arg:{bhé}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:bhé}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l17
    |global_command_number:{16}
    |text_arg:{AB_FR}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:AB_FR}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l18
    |global_command_number:{17}
    |text_arg:{aç_DC}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:aç_DC}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l19
    |global_command_number:{18}
    |text_arg:{fr_ÂC}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:fr_ÂC}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l20
    |global_command_number:{19}
    |text_arg:{c修_CH}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:c修_CH}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l21
    |global_command_number:{20}
    |text_arg:{fr_M让}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:fr_M让}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l22
    |global_command_number:{21}
    |text_arg:{ab_us}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ab_us}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@documentlanguage C1 l23
    |global_command_number:{22}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l25 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l26 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l28
    *arguments_line C1 l28
@@ -194,7 +194,7 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
    |index_entry:I{vr,1}
    |original_def_cmdname:{defivar}
     *argument C9
-     (a){ignorable_leading_space: }
+     (a){ignorable_space: }
      *def_category C1
      |added_for_definition:{1}
       *untranslated_def_line_arg C1
@@ -213,13 +213,13 @@ $result_tree_text{'invalid_documentlanguage'} = '*document_root C3
      *def_arg C1
       *def_line_arg C1
        {normal_text:Selected?}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l29
    |text_arg:{defivar}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defivar}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

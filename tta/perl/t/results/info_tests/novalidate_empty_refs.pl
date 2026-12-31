@@ -15,16 +15,16 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
   *preamble C2
    *normal_command@novalidate C1 l2
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C4 l4 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C1 l6
@@ -51,24 +51,24 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
 }
   *arguments_line C1
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@\\n
  *normal_command@node C1 l10 {@:}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@:
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C1 l11 {@asis{ }}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@asis C1 l11
      *argument C3
       {ignorable_delimiter:{}
       {normal_text: }
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

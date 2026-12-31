@@ -17,17 +17,17 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l1 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {Chap}
  |added_element:{1}
@@ -35,18 +35,18 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
  |target_identifier:{Chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 l3 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {Section}
  |added_element:{1}
@@ -54,18 +54,18 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
  |target_identifier:{Section}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C2 l5 {Section}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 {@asis{} [+1+]}
  |added_element:{1}
@@ -73,24 +73,24 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
  |target_identifier:{-_005b_002b1_002b_005d}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@asis C1
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: [+1+]}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsubsec C2 {@asis{}}
  |section_level:{3}
  |section_number:{4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@asis C1
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {There}
  |added_element:{1}
@@ -98,17 +98,17 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
  |target_identifier:{There}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:There}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsubsection C1 l7 {There}
  |section_level:{4}
  |section_number:{5}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:There}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

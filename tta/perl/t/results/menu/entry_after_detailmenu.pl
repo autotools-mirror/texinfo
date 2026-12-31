@@ -16,19 +16,19 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C8 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@detailmenu C3 l4
    |global_command_number:{1}
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *menu_entry C4 l5
      {normal_text:* }
      *menu_entry_node C1
@@ -42,9 +42,9 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
     *normal_command@end C1 l6
     |text_arg:{detailmenu}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:detailmenu}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *menu_comment C1
     *preformatted C3
      {empty_line:\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
    |global_command_number:{2}
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *menu_entry C4 l13
      {normal_text:* }
      *menu_entry_node C1
@@ -81,9 +81,9 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
     *normal_command@end C1 l14
     |text_arg:{detailmenu}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:detailmenu}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *menu_entry C4 l15
     {normal_text:* }
     *menu_entry_node C1
@@ -97,26 +97,26 @@ $result_tree_text{'entry_after_detailmenu'} = '*document_root C4
    *normal_command@end C1 l16
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l18 {chap first}
  |node_number:{2}
  |target_identifier:{chap-first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@node C1 l19 {second}
  |node_number:{3}
  |target_identifier:{second}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

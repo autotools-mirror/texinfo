@@ -14,7 +14,7 @@ $result_tree_text{'false_format_not_closed'} = '*document_root C1
    *normal_command@html C2 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *elided_rawpreformatted C1
      {raw:blah blah\\n}
 ';

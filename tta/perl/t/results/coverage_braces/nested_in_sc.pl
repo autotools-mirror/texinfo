@@ -56,7 +56,7 @@ $result_tree_text{'nested_in_sc'} = '*document_root C1
          {normal_text:ABr}
         *argument C4
          {ignorable_delimiter:,}
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:expl}
          {ignorable_delimiter:}}
        {normal_text:, \\n}

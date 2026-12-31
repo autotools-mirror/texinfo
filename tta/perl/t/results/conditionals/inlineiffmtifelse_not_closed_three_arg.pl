@@ -22,7 +22,7 @@ $result_tree_text{'inlineiffmtifelse_not_closed_three_arg'} = '*document_root C1
      {raw: hhhhh}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ggggg\\n}
 ';
 

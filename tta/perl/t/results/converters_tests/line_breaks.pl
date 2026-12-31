@@ -14,7 +14,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
    *normal_command@documentdescription C3 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
     *paragraph C3
      {normal_text:a document }
      *normal_command@*
@@ -22,96 +22,96 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     *normal_command@end C1 l3
     |text_arg:{documentdescription}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:documentdescription}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@settitle C1 l5
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:the manual }
      *normal_command@*
      {normal_text: new version}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *normal_command@title C1 l6
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:AWK As A Major Systems Programming }
     *normal_command@*
     {normal_text: Language---Revisited}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l9 {a @* top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a }
     *normal_command@*
     {normal_text: top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {a @* new node}
  |node_number:{2}
  |target_identifier:{a-new-node}
   *arguments_line C1
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a }
     *normal_command@*
     {normal_text: new node}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C11 l12 {a @* chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a }
     *normal_command@*
     {normal_text: chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l14
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:in center }
     *normal_command@*
     {normal_text: line break}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l16
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@strong l16
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l17
       *argument C5
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:with break }
        *normal_command@*
        {normal_text: after}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@itemx C1 l18
       *argument C5
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:withx breakx }
        *normal_command@*
        {normal_text: afterx}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *table_definition C1
      *paragraph C3
       {normal_text:Text, }
@@ -125,7 +125,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
         {normal_text: new node}
        *argument C6
         {ignorable_delimiter:,}
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:a }
         *normal_command@*
         {normal_text: something}
@@ -134,31 +134,31 @@ $result_tree_text{'line_breaks'} = '*document_root C5
    *normal_command@end C1 l20
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:table}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l22
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Q}
      *normal_command@*
      {normal_text: uotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:T\\n}
    *normal_command@end C1 l24
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l26
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C3
     {normal_text:in }
     *normal_command@*
@@ -166,14 +166,14 @@ $result_tree_text{'line_breaks'} = '*document_root C5
    *normal_command@end C1 l28
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@flushright C5 l30
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C3
     {normal_text:in }
     *normal_command@*
@@ -193,9 +193,9 @@ $result_tree_text{'line_breaks'} = '*document_root C5
    *normal_command@end C1 l34
    |text_arg:{flushright}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:flushright}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -18,9 +18,9 @@ $result_tree_text{'accent_no_closed_comment'} = '*document_root C1
      {normal_text:e }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
 ';
 
 

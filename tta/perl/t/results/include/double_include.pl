@@ -16,17 +16,17 @@ $result_tree_text{'double_include'} = '*document_root C1
    >*normal_command@include C1 l2
    >|text_arg:{inc_file.texi}
     >*argument C3
-     >{ignorable_leading_space: }
+     >{ignorable_space: }
      >{normal_text:inc_file.texi}
-     >{ignorable_leading_space: }
+     >{ignorable_space: }
      >>SOURCEMARKS
      >>include<start;1><p:1>
       >>*normal_command@include C1 l2
       >>|text_arg:{inc_file.texi}
        >>*argument C3
-        >>{ignorable_leading_space: }
+        >>{ignorable_space: }
         >>{normal_text:inc_file.texi}
-        >>{ignorable_leading_space:\\n}
+        >>{ignorable_space:\\n}
    {empty_line:\\n}
   *preamble
   *paragraph C2

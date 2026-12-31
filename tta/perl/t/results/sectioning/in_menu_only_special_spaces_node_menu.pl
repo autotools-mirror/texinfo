@@ -18,22 +18,22 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu'} = '*document_root C16
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C5 in_menu_only_special_spaces_node.texi:l3 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C8 in_menu_only_special_spaces_node.texi:l5
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 in_menu_only_special_spaces_node.texi:l6
     {normal_text:* }
     *menu_entry_node C1
@@ -90,15 +90,15 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu'} = '*document_root C16
       {normal_text:\\n}
       *normal_command@c C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {raw:*   ::}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
    *normal_command@end C1 in_menu_only_special_spaces_node.texi:l13
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l16 {   }
@@ -106,23 +106,23 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu'} = '*document_root C16
  |target_identifier:{_2002_2003_2002}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:   }
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 in_menu_only_special_spaces_node.texi:l17 {EN QUAD| | EM QUAD| | EN SPACE| |}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:EN QUAD| | EM QUAD| | EN SPACE| |}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l19
   *arguments_line C1
    *argument C1
-    {ignorable_leading_space: \\t\\f\\n}
+    {ignorable_space: \\t\\f\\n}
  *normal_command@chapter C2 in_menu_only_special_spaces_node.texi:l20 {CHARACTER TABULATION|	| FORM FEED|| LINE TABULATION||}
  |section_heading_number:{2}
  |section_level:{1}
@@ -130,14 +130,14 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu'} = '*document_root C16
  |target_identifier:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c-LINE-TABULATION_007c-_007c}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:CHARACTER TABULATION|\\t| FORM FEED|\\f| LINE TABULATION||}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l22
   *arguments_line C1
    *argument C1
-    {ignorable_leading_space: \\r\\n}
+    {ignorable_space: \\r\\n}
  *normal_command@chapter C2 in_menu_only_special_spaces_node.texi:l23 {CARRIAGE RETURN|'."\r".'|}
  |section_heading_number:{3}
  |section_level:{1}
@@ -145,108 +145,108 @@ $result_tree_text{'in_menu_only_special_spaces_node_menu'} = '*document_root C16
  |target_identifier:{CARRIAGE-RETURN_007c-_007c}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:CARRIAGE RETURN|\\r|}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l25 {  }
  |node_number:{3}
  |target_identifier:{_0085_00a0_1680}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:  }
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 in_menu_only_special_spaces_node.texi:l26 {NO-BREAK SPACE| |}
  |section_heading_number:{4}
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:NO-BREAK SPACE| |}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:different transliteration in Perl and C}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:NEXT LINE (NEL)|| OGHAM SPACE MARK| |}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l30 {᠎ }
  |node_number:{4}
  |target_identifier:{_180e_2003}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:᠎ }
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 in_menu_only_special_spaces_node.texi:l31 {EM SPACE| |}
  |section_heading_number:{5}
  |section_level:{1}
  |section_number:{6}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:EM SPACE| |}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:different transliteration in Perl and C}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:MONGOLIAN VOWEL SEPARATOR|᠎|}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_spaces_node.texi:l35 {         　}
  |node_number:{5}
  |target_identifier:{_2004_2005_2006_2007_2008_2009_200a_202f_205f_3000}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:         　}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C7 in_menu_only_special_spaces_node.texi:l36 {THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|}
  |section_heading_number:{6}
  |section_level:{1}
  |section_number:{7}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:FIGURE SPACE| | MEDIUM MATHEMATICAL SPACE| |}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:Perl and C code give different width.}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:@node   }
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:@chapter LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

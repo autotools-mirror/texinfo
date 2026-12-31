@@ -35,10 +35,10 @@ $result_tree_text{'ref_empty_node'} = '*document_root C1
      {ignorable_delimiter:,}
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Manual}
      {ignorable_delimiter:}}
    {normal_text: }
@@ -55,22 +55,22 @@ $result_tree_text{'ref_empty_node'} = '*document_root C1
    *normal_command@xref C5 l3
     *argument C2
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Bidule}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Truc}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:file}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Printed}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

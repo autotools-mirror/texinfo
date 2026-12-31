@@ -16,33 +16,33 @@ $result_tree_text{'double_recursive_self_section_node_reference_no_use_node'} = 
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {node1}
  |node_number:{2}
  |target_identifier:{node1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:node1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 l5 {@ref{to node1}}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@ref C1 l5
      *argument C3
      |node_content:A{1|1}
@@ -50,14 +50,14 @@ $result_tree_text{'double_recursive_self_section_node_reference_no_use_node'} = 
       {ignorable_delimiter:{}
       {normal_text:to node1}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {to @ref{node1}}
  |node_number:{3}
  |target_identifier:{to-node1}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:to }
     *normal_command@ref C1 l7
      *argument C3
@@ -66,7 +66,7 @@ $result_tree_text{'double_recursive_self_section_node_reference_no_use_node'} = 
       {ignorable_delimiter:{}
       {normal_text:node1}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

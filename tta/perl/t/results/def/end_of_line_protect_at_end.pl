@@ -19,7 +19,7 @@ $result_tree_text{'end_of_line_protect_at_end'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C7
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:category2}
@@ -31,7 +31,7 @@ $result_tree_text{'end_of_line_protect_at_end'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arguments2}
-     {ignorable_leading_space: }
+     {ignorable_space: }
 ';
 
 

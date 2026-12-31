@@ -16,9 +16,9 @@ $result_tree_text{'uref_accented_letter_ascii'} = '*document_root C1
    |input_encoding_name:{us-ascii}
    |text_arg:{US-ASCII}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:US-ASCII}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@uref C1 l3

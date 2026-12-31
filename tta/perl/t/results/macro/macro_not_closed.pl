@@ -16,9 +16,9 @@ $result_tree_text{'macro_not_closed'} = '*document_root C1
    |macro_name:{name}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:name}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:in macro\\n}
 ';
 

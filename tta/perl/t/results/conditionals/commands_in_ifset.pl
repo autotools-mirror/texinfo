@@ -16,9 +16,9 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
    >*normal_command@ifset C6 l2
     >*arguments_line C1
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:notset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:@definfoenclose\\n}
     >{raw:@documentencoding ISO-8859-1\\n}
     >{raw:@end ifsettruc\\n}
@@ -26,9 +26,9 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
     >*normal_command@end C1 l7
     >|text_arg:{ifset}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifset}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    {empty_line:\\n}
   *preamble C1
    {empty_line:\\n}
@@ -37,9 +37,9 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
     >*normal_command@ifset C7 l9
      >*arguments_line C1
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:notset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
      >{raw:@example\\n}
      >{raw:@copying\\n}
      >{raw:@itemize\\n}
@@ -48,9 +48,9 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
      >*normal_command@end C1 l15
      >|text_arg:{ifset}
       >*argument C3
-       >{ignorable_leading_space: }
+       >{ignorable_space: }
        >{normal_text:ifset}
-       >{ignorable_leading_space:\\n}
+       >{ignorable_space:\\n}
 ';
 
 

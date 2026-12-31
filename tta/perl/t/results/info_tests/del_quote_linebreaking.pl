@@ -27,7 +27,7 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
      {ignorable_delimiter:,}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
     *argument C3
      {ignorable_delimiter:,}
@@ -48,7 +48,7 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
      {ignorable_delimiter:,}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
     *argument C3
      {ignorable_delimiter:,}
@@ -69,7 +69,7 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
      {ignorable_delimiter:,}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
     *argument C3
      {ignorable_delimiter:,}
@@ -93,7 +93,7 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
      {ignorable_delimiter:,}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
     *argument C3
      {ignorable_delimiter:,}
@@ -114,7 +114,7 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
      {ignorable_delimiter:,}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
     *argument C3
      {ignorable_delimiter:,}
@@ -135,7 +135,7 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
      {ignorable_delimiter:,}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:manual}
     *argument C3
      {ignorable_delimiter:,}

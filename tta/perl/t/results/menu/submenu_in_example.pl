@@ -16,14 +16,14 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C4 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C3
     {empty_line:\\n}
     {normal_text:in example\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
    *normal_command@menu C9 l7
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *menu_comment C1
      *preformatted C2
       {normal_text:in submenu\\n}
@@ -39,55 +39,55 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
     *normal_command@menu C2 l10
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *normal_command@end C1 l11
      |text_arg:{menu}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:menu}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *menu_comment C1
      *preformatted C1
       {empty_line:\\n}
     *normal_command@menu C3 l13
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *menu_comment C1
       *preformatted C1
        {normal_text:in submenu\\n}
      *normal_command@end C1 l15
      |text_arg:{menu}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:menu}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *menu_comment C1
      *preformatted C1
       {empty_line:\\n}
     *normal_command@menu C3 l17
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *menu_comment C1
       *normal_command@quotation C3 l18
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *preformatted C1
         {normal_text:A quot---ation in submenu\\n}
        *normal_command@end C1 l20
        |text_arg:{quotation}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:quotation}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
      *normal_command@end C1 l21
      |text_arg:{menu}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:menu}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *menu_comment C5
      *preformatted C1
       {empty_line:\\n}
@@ -95,40 +95,40 @@ $result_tree_text{'submenu_in_example'} = '*document_root C2
      |global_command_number:{1}
      |heading_number:{1}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:subheading in menu}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *preformatted C1
       {empty_line:\\n}
      *normal_command@enumerate C3 l25
       *arguments_line C1
        *argument C1
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *normal_command@item C1 l26
       |item_number:{1}
        *preformatted C2
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:e--numerate\\n}
       *normal_command@end C1 l27
       |text_arg:{enumerate}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:enumerate}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      *preformatted C1
       {empty_line:\\n}
     *normal_command@end C1 l29
     |text_arg:{menu}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:menu}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l30
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

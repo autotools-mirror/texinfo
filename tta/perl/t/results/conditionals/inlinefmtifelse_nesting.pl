@@ -22,7 +22,7 @@ $result_tree_text{'inlinefmtifelse_nesting'} = '*document_root C1
      {raw: @footnote{See.}}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@emph C1 l1
       *argument C3
        {ignorable_delimiter:{}

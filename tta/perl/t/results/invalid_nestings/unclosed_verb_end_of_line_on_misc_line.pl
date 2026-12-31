@@ -14,7 +14,7 @@ $result_tree_text{'unclosed_verb_end_of_line_on_misc_line'} = '*document_root C1
    *normal_command@setfilename C1 l1
    |text_arg:{name }
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:name }
      *normal_command@verb C1 l1
       *argument C2

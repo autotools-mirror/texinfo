@@ -13,12 +13,12 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
   *preamble C1
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:a_letter}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:a}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *paragraph C3
    *normal_command@ringaccent C2 l2
    >SOURCEMARKS

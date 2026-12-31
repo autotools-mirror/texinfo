@@ -45,10 +45,10 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
      {normal_text:a}
     *argument C6
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:b}
-     {ignorable_leading_space: \\n}
-     {ignorable_leading_space: }
+     {ignorable_space: \\n}
+     {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}

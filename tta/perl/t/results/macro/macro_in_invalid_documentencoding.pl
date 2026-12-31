@@ -16,21 +16,21 @@ $result_tree_text{'macro_in_invalid_documentencoding'} = '*document_root C1
    |macro_name:{badmacro}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:badmacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:badm\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@documentencoding C1 l4
    |global_command_number:{1}
    |text_arg:{badm}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@badmacro C1
@@ -40,7 +40,7 @@ $result_tree_text{'macro_in_invalid_documentencoding'} = '*document_root C1
      {normal_text:badm}
      >SOURCEMARKS
      >macro_expansion<end;1><p:4>
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

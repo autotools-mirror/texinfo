@@ -14,7 +14,7 @@ $result_tree_text{'mathjax_with_texinfo'} = '*document_root C1
   *normal_command@displaymath C7 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {normal_text:a}
    *normal_command@sup C1 l2
     *argument C5
@@ -40,9 +40,9 @@ $result_tree_text{'mathjax_with_texinfo'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{displaymath}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:displaymath}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Some }

@@ -19,9 +19,9 @@ $result_tree_text{'on_section_line'} = '*document_root C2
  |target_identifier:{Text-in-titlefont-}
   *arguments_line C1
    *argument C10
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@noindent l1
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Text }
     *normal_command@titlefont C1 l1
     |global_command_number:{1}
@@ -46,9 +46,9 @@ $result_tree_text{'on_section_line'} = '*document_root C2
     {normal_text: }
     *normal_command@exdent C1 l1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:exdent}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

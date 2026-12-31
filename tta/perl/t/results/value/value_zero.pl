@@ -13,12 +13,12 @@ $result_tree_text{'value_zero'} = '*document_root C1
   *preamble C1
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:zero}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:0}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *paragraph C2
    {normal_text:Value\\n}
    {normal_text:0}

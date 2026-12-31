@@ -19,9 +19,9 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:Other text\\n}
   {empty_line:\\n}
@@ -32,22 +32,22 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:comment}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:Para\\n}
    *normal_command@comment C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:c}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
  *normal_command@section C4 l10 {sec}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -55,9 +55,9 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |target_identifier:{sec}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:sec}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C2
    *normal_command@uref C1 l11
     *argument C3
@@ -69,9 +69,9 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
   *normal_command@sp C1 l13
   |misc_args:A{3}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C5 l14 {after sp}
  |section_heading_number:{1.2}
  |section_level:{2}
@@ -79,11 +79,11 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |target_identifier:{after-sp}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:after sp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@indent l15
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:Para indented.\\n}

@@ -16,18 +16,18 @@ $result_tree_text{'link'} = '*document_root C4
  |target_identifier:{One}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:One}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 l2 {ONEX}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:ONEX}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:target node\\n}
@@ -37,9 +37,9 @@ $result_tree_text{'link'} = '*document_root C4
  |target_identifier:{Two}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Two}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:xrefautomaticsectiontitle off\\n}
@@ -47,9 +47,9 @@ $result_tree_text{'link'} = '*document_root C4
    |global_command_number:{1}
    |misc_args:A{off}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:off}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C1 l11
@@ -70,7 +70,7 @@ $result_tree_text{'link'} = '*document_root C4
      {normal_text:One}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:label}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -81,9 +81,9 @@ $result_tree_text{'link'} = '*document_root C4
    |global_command_number:{2}
    |misc_args:A{on}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:on}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C1 l18
@@ -104,7 +104,7 @@ $result_tree_text{'link'} = '*document_root C4
      {normal_text:One}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:label}
      {ignorable_delimiter:}}
    {normal_text:\\n}

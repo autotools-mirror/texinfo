@@ -27,9 +27,9 @@ $result_tree_text{'close_paragraph_command'} = '*document_root C1
   *normal_command@sp C1 l4
   |misc_args:A{4}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:inew p after sp}
 ';

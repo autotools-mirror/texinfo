@@ -16,170 +16,170 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chapter one}
  |node_number:{2}
  |target_identifier:{chapter-one}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter one}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C15 l5 {one}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:one}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l7
   |element_node:{chapter-one}
   |index_entry:I{cp,1}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:aa}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l7
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:bb}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *index_entry_command@cindex C1 l8
   |element_node:{chapter-one}
   |index_entry:I{cp,2}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:ab}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l8
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:cc}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *index_entry_command@cindex C1 l9
   |element_node:{chapter-one}
   |index_entry:I{cp,3}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:aa}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l9
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:dd}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *index_entry_command@cindex C1 l10
   |element_node:{chapter-one}
   |index_entry:I{cp,4}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:bb}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l10
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:cc}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l12
   |element_node:{chapter-one}
   |index_entry:I{cp,5}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l12
      *argument C4
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:jjj}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@subentry C1 l12
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:lll}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
   *index_entry_command@cindex C1 l13
   |element_node:{chapter-one}
   |index_entry:I{cp,6}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l13
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:jjj}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *index_entry_command@cindex C1 l14
   |element_node:{chapter-one}
   |index_entry:I{cp,7}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh jjj}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 l15
   |element_node:{chapter-one}
   |index_entry:I{cp,8}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l15
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:k}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *index_entry_command@cindex C1 l16
   |element_node:{chapter-one}
   |index_entry:I{cp,9}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l16
      *argument C1
-      {ignorable_leading_space: \\n}
+      {ignorable_space: \\n}
   *index_entry_command@cindex C1 l17
   |element_node:{chapter-one}
   |index_entry:I{cp,10}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
   *index_entry_command@cindex C1 l18
   |element_node:{chapter-one}
   |index_entry:I{cp,11}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l18
      *argument C4
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:jjj}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@subentry C1 l18
        *argument C4
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:lll}
-        {ignorable_leading_space: }
+        {ignorable_space: }
         *normal_command@subentry C1 l18
          *argument C3
-          {ignorable_leading_space: }
+          {ignorable_space: }
           {normal_text:ppp}
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {chapter second}
  |node_isindex:{1}
@@ -187,81 +187,81 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
  |target_identifier:{chapter-second}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter second}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C11 l21 {second}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *index_entry_command@cindex C1 l22
   |element_node:{chapter-second}
   |index_entry:I{cp,12}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l22
      *argument C4
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:jjj}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@subentry C1 l22
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:lll}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
   *index_entry_command@cindex C1 l23
   |element_node:{chapter-second}
   |index_entry:I{cp,13}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
   *index_entry_command@cindex C1 l24
   |element_node:{chapter-second}
   |index_entry:I{cp,14}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@samp C1 l24
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:hhh}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l24
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:jjj}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *index_entry_command@cindex C1 l25
   |element_node:{chapter-second}
   |index_entry:I{cp,15}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@kbd C1 l25
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:hhh}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l25
      *argument C4
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@sc C1 l25
        *argument C3
         {ignorable_delimiter:{}
         {normal_text:jjj}
         {ignorable_delimiter:}}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@subentry C1 l25
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         *normal_command@email C2 l25
          *argument C2
           {ignorable_delimiter:{}
@@ -270,83 +270,83 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
           {ignorable_delimiter:,}
           {normal_text:mymail}
           {ignorable_delimiter:}}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
   *index_entry_command@cindex C1 l26
   |element_node:{chapter-second}
   |index_entry:I{cp,16}
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l26
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:aa}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
   *index_entry_command@cindex C1 l27
   |element_node:{chapter-second}
   |index_entry:I{cp,17}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l27
      *argument C4
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:jjj}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@subentry C1 l27
       |sortas:{A}
        *argument C5
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:lll}
-        {ignorable_leading_space: }
+        {ignorable_space: }
         *normal_command@sortas C1 l27
          *argument C3
           {ignorable_delimiter:{}
           {normal_text:A}
           {ignorable_delimiter:}}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
   *index_entry_command@cindex C1 l28
   |element_node:{chapter-second}
   |index_entry:I{cp,18}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l28
      *argument C4
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:k}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@subentry C1 l28
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:nnn}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
   *index_entry_command@cindex C1 l29
   |element_node:{chapter-second}
   |index_entry:I{cp,19}
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:hhh}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@subentry C1 l29
      *argument C4
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:l}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@subentry C1 l29
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:third}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l31
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

@@ -16,9 +16,9 @@ $result_tree_text{'test_sp'} = '*document_root C1
   *normal_command@sp C1 l2
   |misc_args:A{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C4
    {normal_text:other para\\n}
    {normal_text:Now lone }
@@ -28,16 +28,16 @@ $result_tree_text{'test_sp'} = '*document_root C1
   *normal_command@sp C1 l6
   |misc_args:A{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l8
   |misc_args:A{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:Para after sp\\n}
   {empty_line:\\n}
@@ -46,9 +46,9 @@ $result_tree_text{'test_sp'} = '*document_root C1
   *normal_command@sp C1 l12
   |misc_args:A{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:B\\n}
   {empty_line:\\n}
@@ -57,9 +57,9 @@ $result_tree_text{'test_sp'} = '*document_root C1
   *normal_command@sp C1 l16
   |misc_args:A{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

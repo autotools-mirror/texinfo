@@ -16,14 +16,14 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C8 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C3
@@ -38,25 +38,25 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
      *normal_command@table C3 l5
       *arguments_line C1
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         *normal_command@asis l5
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *table_entry C2
        *table_term C1
         *normal_command@item C1 l6
          *argument C3
-          {ignorable_leading_space: }
+          {ignorable_space: }
           {normal_text:item}
-          {ignorable_leading_space:\\n}
+          {ignorable_space:\\n}
        *table_definition C1
         *preformatted C1
          {normal_text:* table line::\\n}
       *normal_command@end C1 l8
       |text_arg:{table}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:table}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
    *menu_comment C1
     *preformatted C1
      {empty_line:\\n}
@@ -74,15 +74,15 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
      *normal_command@verbatim C4 l11
       *arguments_line C1
        *argument C1
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       {raw:some @ verb{x atim\\n}
       {raw:* texinfo:: in @ verbatim\\n}
       *normal_command@end C1 l14
       |text_arg:{verbatim}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:verbatim}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
    *menu_entry C4 l15
     {normal_text:* }
     *menu_entry_node C3
@@ -97,16 +97,16 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
       *normal_command@html C3 l16
        *arguments_line C1
         *argument C1
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
        *rawpreformatted C2
         {empty_line:\\n}
         {normal_text:<i></i>\\n}
        *normal_command@end C1 l19
        |text_arg:{html}
         *argument C3
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:html}
-         {ignorable_leading_space:\\n}
+         {ignorable_space:\\n}
       {normal_text:Log$\\n}
    *menu_entry C4 l21
     {normal_text:* }
@@ -131,24 +131,24 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
     *normal_command@example C3 l24
      *arguments_line C1
       *argument C1
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
      *preformatted C2
       {normal_text:* subsubsection::\\n}
       {normal_text:Menu comment\\n}
      *normal_command@end C1 l27
      |text_arg:{example}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:example}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *preformatted C1
      {empty_line:\\n}
    *normal_command@end C1 l29
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

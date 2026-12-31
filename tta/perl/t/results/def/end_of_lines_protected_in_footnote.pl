@@ -16,14 +16,14 @@ $result_tree_text{'end_of_lines_protected_in_footnote'} = '*document_root C1
    |global_command_number:{1}
     *argument C4
      {ignorable_delimiter:{}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
      *normal_command@deffn C3 l2
       *arguments_line C1 l2
       |def_command:{deffn}
       |index_entry:I{fn,1}
       |original_def_cmdname:{deffn}
        *argument C23
-        {ignorable_leading_space: }
+        {ignorable_space: }
         *def_category C1
          *def_line_arg C1
           {normal_text:category}
@@ -73,16 +73,16 @@ $result_tree_text{'end_of_lines_protected_in_footnote'} = '*document_root C1
         *def_arg C1
          *bracketed_arg C1 l5
           {normal_text:one last arg}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
       *def_item C1
        *paragraph C1
         {normal_text:deffn\\n}
       *normal_command@end C1 l7
       |text_arg:{deffn}
        *argument C3
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:deffn}
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}
 ';

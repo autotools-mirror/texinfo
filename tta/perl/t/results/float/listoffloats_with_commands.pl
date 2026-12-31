@@ -15,7 +15,7 @@ $result_tree_text{'listoffloats_with_commands'} = '*document_root C1
   |float_type:{théorème}
   |global_command_number:{1}
    *argument C7
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:th}
     *normal_command@\' C1 l1
      *argument C1
@@ -25,7 +25,7 @@ $result_tree_text{'listoffloats_with_commands'} = '*document_root C1
      *argument C1
       {normal_text:e}
     {normal_text:me}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

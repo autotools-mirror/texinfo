@@ -16,51 +16,51 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C2 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l7 {Qt}
  |node_number:{3}
  |target_identifier:{Qt}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Qt}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@subheading C1 l8
   |global_command_number:{1}
   |heading_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:heading Qt}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Some text\\n}
@@ -70,9 +70,9 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |target_identifier:{Other}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Other}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l14
   |target_identifier:{toto}
@@ -80,88 +80,88 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
     {ignorable_delimiter:{}
     {normal_text:toto}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l16
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Describe Other}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:comment}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l20
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@frenchspacing C1 l22
   |global_command_number:{1}
   |misc_args:A{on}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:on}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@tex C3 l24
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *elided_rawpreformatted C1
     {raw:tex format raw\\n}
    *normal_command@end C1 l26
    |text_arg:{tex}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:tex}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@ignore C3 l28
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {raw:in ignore\\n}
    *normal_command@end C1 l30
    |text_arg:{ignore}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ignore}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<1><p:1>
    >*normal_command@iftex C3 l32
     >*arguments_line C1
      >*argument C1
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
     >{raw:in iftex\\n}
     >*normal_command@end C1 l34
     >|text_arg:{iftex}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:iftex}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@subsubheading C1 l36
   |global_command_number:{1}
   |heading_number:{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Finally!}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l38 {Not associated}
  |node_number:{5}
  |target_identifier:{Not-associated}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Not associated}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Some para\\n}
@@ -170,107 +170,107 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   |global_command_number:{1}
   |heading_number:{3}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:should not be associated}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l44 {2 not}
  |node_number:{6}
  |target_identifier:{2-not}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:2 not}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l46
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:in quotation\\n}
    *normal_command@end C1 l48
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@heading C1 l50
   |global_command_number:{2}
   |heading_number:{4}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:should not be associated}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l52 {3 not}
  |node_number:{7}
  |target_identifier:{3-not}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:3 not}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@html C3 l54
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *rawpreformatted C1
     {normal_text:in html\\n}
    *normal_command@end C1 l56
    |text_arg:{html}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:html}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@heading C1 l58
   |global_command_number:{3}
   |heading_number:{5}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:should not be associated}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l60 {4 not}
  |node_number:{8}
  |target_identifier:{4-not}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:4 not}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l62
   |misc_args:A{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@heading C1 l64
   |global_command_number:{4}
   |heading_number:{6}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:should not be associated}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C6 l66 {5 not}
  |node_number:{9}
  |target_identifier:{5-not}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:5 not}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l68
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l69
     {normal_text:* }
     *menu_entry_node C1
@@ -284,26 +284,26 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
    *normal_command@end C1 l70
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@heading C1 l72
   |global_command_number:{5}
   |heading_number:{7}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:should not be associated}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l74 {subnode}
  |node_number:{10}
  |target_identifier:{subnode}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subnode}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

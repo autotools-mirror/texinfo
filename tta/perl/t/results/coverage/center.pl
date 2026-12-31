@@ -15,14 +15,14 @@ $result_tree_text{'center'} = '*document_root C1
   *preamble
   *normal_command@center C1 l2
    *argument C4
-    {ignorable_leading_space:  }
+    {ignorable_space:  }
     {normal_text:in center }
     *normal_command@code C1 l2
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:in code}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

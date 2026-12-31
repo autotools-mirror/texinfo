@@ -16,7 +16,7 @@ $result_tree_text{'node_simple'} = '*document_root C2
  |target_identifier:{first}
   *arguments_line C1
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
 ';
 

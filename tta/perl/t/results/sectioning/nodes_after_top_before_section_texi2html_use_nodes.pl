@@ -16,15 +16,15 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_use_nodes'} = '*docu
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C1
@@ -48,22 +48,22 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_use_nodes'} = '*docu
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l8 {chap node}
  |node_number:{2}
  |target_identifier:{chap-node}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap node}
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{third-node}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:third node}
    *argument C2
    |node_content:A{1|1}
@@ -75,7 +75,7 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_use_nodes'} = '*docu
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:second node\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_use_nodes'} = '*docu
  |target_identifier:{third-node}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:third node}
    *argument C1
     {ignorable_delimiter:,}
@@ -99,16 +99,16 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_use_nodes'} = '*docu
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C1 l13 {subsection}
  |section_heading_number:{1}
  |section_level:{3}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subsection}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

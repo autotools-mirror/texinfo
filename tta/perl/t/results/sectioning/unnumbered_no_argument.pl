@@ -16,7 +16,7 @@ $result_tree_text{'unnumbered_no_argument'} = '*document_root C2
  |section_number:{1}
   *arguments_line C1
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

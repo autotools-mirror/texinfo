@@ -13,9 +13,9 @@ $result_tree_text{'empty_set'} = '*document_root C1
   *preamble C2
    *normal_command@set C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:myspace}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:1  1\\n}

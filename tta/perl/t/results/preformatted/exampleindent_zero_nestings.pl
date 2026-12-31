@@ -15,112 +15,112 @@ $result_tree_text{'exampleindent_zero_nestings'} = '*document_root C1
    |global_command_number:{1}
    |misc_args:A{asis}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:asis}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   *normal_command@example C3 l2
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@quotation C3 l3
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:EXAMPLE INDENT in quotation\\n}
     *normal_command@end C1 l5
     |text_arg:{quotation}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:quotation}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l8
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@example C3 l9
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:quotation EXAMPLE INDENT\\n}
     *normal_command@end C1 l11
     |text_arg:{example}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l14
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@display C3 l15
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:EXAMPLE INDENT in display\\n}
     *normal_command@end C1 l17
     |text_arg:{display}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:display}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l18
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@format C3 l21
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:EXAMPLE INDENT in format\\n}
     *normal_command@end C1 l23
     |text_arg:{format}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:format}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l24
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l26
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@deffn C3 l27
     *arguments_line C1 l27
     |def_command:{deffn}
     |index_entry:I{fn,1}
     |original_def_cmdname:{deffn}
      *argument C5
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *def_category C1
        *def_line_arg C1
         {normal_text:name}
@@ -128,201 +128,201 @@ $result_tree_text{'exampleindent_zero_nestings'} = '*document_root C1
       *def_name C1
        *def_line_arg C1
         {normal_text:arg}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *def_item C2
      *preformatted C1
       {normal_text:In deffn\\n}
      *normal_command@exdent C1 l29
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:EXDENT}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *normal_command@end C1 l30
     |text_arg:{deffn}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:deffn}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l31
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C5 l33
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:in first\\n}
    *normal_command@exdent C1 l35
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:exdented first}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@example C4 l36
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:in second\\n}
     *normal_command@exdent C1 l38
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:exdented second}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l39
     |text_arg:{example}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l40
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l42
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@example C4 l43
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@exdent C1 l44
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:exdent in quotation example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:AA\\n}
     *normal_command@end C1 l46
     |text_arg:{example}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l47
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@exampleindent C1 l49
   |global_command_number:{2}
   |misc_args:A{0}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:0}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@example C3 l50
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@quotation C3 l51
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:EXAMPLE INDENT in quotation\\n}
     *normal_command@end C1 l53
     |text_arg:{quotation}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:quotation}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l54
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l56
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@example C3 l57
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:quotation EXAMPLE INDENT\\n}
     *normal_command@end C1 l59
     |text_arg:{example}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l60
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l62
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@display C3 l63
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:EXAMPLE INDENT in display\\n}
     *normal_command@end C1 l65
     |text_arg:{display}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:display}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l66
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l68
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@format C3 l69
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:EXAMPLE INDENT in format\\n}
     *normal_command@end C1 l71
     |text_arg:{format}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:format}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l72
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l74
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@deffn C3 l75
     *arguments_line C1 l75
     |def_command:{deffn}
     |index_entry:I{fn,2}
     |original_def_cmdname:{deffn}
      *argument C5
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *def_category C1
        *def_line_arg C1
         {normal_text:name}
@@ -330,90 +330,90 @@ $result_tree_text{'exampleindent_zero_nestings'} = '*document_root C1
       *def_name C1
        *def_line_arg C1
         {normal_text:arg}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *def_item C2
      *preformatted C1
       {normal_text:In deffn\\n}
      *normal_command@exdent C1 l77
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:EXDENT}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
     *normal_command@end C1 l78
     |text_arg:{deffn}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:deffn}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l79
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C5 l81
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:in first\\n}
    *normal_command@exdent C1 l83
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:exdented first}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@example C4 l84
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:in second\\n}
     *normal_command@exdent C1 l86
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:exdented second}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l87
     |text_arg:{example}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l88
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l90
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@example C4 l91
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@exdent C1 l92
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:exdent in quotation example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C1
      {normal_text:AA\\n}
     *normal_command@end C1 l94
     |text_arg:{example}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l95
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 

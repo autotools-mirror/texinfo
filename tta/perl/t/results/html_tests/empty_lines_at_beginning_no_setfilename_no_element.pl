@@ -17,16 +17,16 @@ $result_tree_text{'empty_lines_at_beginning_no_setfilename_no_element'} = '*docu
   *preamble
   *normal_command@center C1 empty_lines_at_beginning_no_setfilename_no_element.texi:l4
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:centered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Some text.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

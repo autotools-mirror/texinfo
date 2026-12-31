@@ -25,7 +25,7 @@ $result_tree_text{'nested_args'} = '*document_root C1
        {ignorable_delimiter:}}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:descr }
      *normal_command@b C1 l1
       *argument C3
@@ -34,7 +34,7 @@ $result_tree_text{'nested_args'} = '*document_root C1
        {ignorable_delimiter:}}
     *argument C5
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:S}
      *normal_command@~ C1 l1
       *argument C3
@@ -44,7 +44,7 @@ $result_tree_text{'nested_args'} = '*document_root C1
      {normal_text:ction}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
      *normal_command@cite C1 l2
       *argument C3
        {ignorable_delimiter:{}

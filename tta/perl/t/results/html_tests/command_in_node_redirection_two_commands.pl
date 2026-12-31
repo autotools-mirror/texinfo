@@ -16,22 +16,22 @@ $result_tree_text{'command_in_node_redirection_two_commands'} = '*document_root 
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C4 l2 {t @r{in r}}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:t }
     *normal_command@r C1 l2
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:in r}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l4
   |target_identifier:{ll-jj}
@@ -49,7 +49,7 @@ $result_tree_text{'command_in_node_redirection_two_commands'} = '*document_root 
       {normal_text:jj}
       {ignorable_delimiter:}}
     {ignorable_delimiter:}}
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
 ';
 
 

@@ -13,18 +13,18 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
   *preamble
   *normal_command@center C1 l1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@image C1 l1
     |input_encoding_name:{utf-8}
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:CCCC }
     *normal_command@image C1 l3
     |input_encoding_name:{utf-8}
@@ -32,11 +32,11 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
   {empty_line:\\n}
   *normal_command@center C1 l5
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fffffffffffffffffffffffffffffffffffffff }
     *normal_command@image C1 l5
     |input_encoding_name:{utf-8}
@@ -44,11 +44,11 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l7
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:dddd }
     *normal_command@image C1 l7
     |input_encoding_name:{utf-8}
@@ -57,12 +57,12 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {normal_text:figure}
       {ignorable_delimiter:}}
     {normal_text: iiiii}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@flushright C7 l9
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C3
     {normal_text:AAA\\n}
     *normal_command@image C1 l11
@@ -102,13 +102,13 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
    *normal_command@end C1 l17
    |text_arg:{flushright}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:flushright}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l19
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@image C5 l19
     |input_encoding_name:{utf-8}
      *argument C2
@@ -116,22 +116,22 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {normal_text:figure}
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l21
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:CCCC }
     *normal_command@image C5 l21
     |input_encoding_name:{utf-8}
@@ -140,22 +140,22 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {normal_text:figure}
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
   {empty_line:  \\n}
   *normal_command@center C1 l23
    *argument C4
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fffffffffffffffffffffffffffffffffffffff }
     *normal_command@image C5 l23
     |input_encoding_name:{utf-8}
@@ -164,22 +164,22 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {normal_text:figure}
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l25
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:dddd }
     *normal_command@image C5 l25
     |input_encoding_name:{utf-8}
@@ -188,24 +188,24 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {normal_text:figure}
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
     {normal_text: iiiii}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@flushright C7 l27
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C3
     {normal_text:AAA\\n}
     *normal_command@image C5 l29
@@ -215,13 +215,13 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {normal_text:figure}
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
@@ -237,13 +237,13 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {normal_text:figure}
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
@@ -256,13 +256,13 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {normal_text:figure}
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
@@ -278,13 +278,13 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
       {normal_text:figure}
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C2
       {ignorable_delimiter:,}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
@@ -293,9 +293,9 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
    *normal_command@end C1 l35
    |text_arg:{flushright}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:flushright}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

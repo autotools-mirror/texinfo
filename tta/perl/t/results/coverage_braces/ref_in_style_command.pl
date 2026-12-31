@@ -25,7 +25,7 @@ $result_tree_text{'ref_in_style_command'} = '*document_root C1
        {ignorable_delimiter:,}
       *argument C4
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:manula}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}

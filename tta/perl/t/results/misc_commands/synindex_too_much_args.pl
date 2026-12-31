@@ -13,9 +13,9 @@ $result_tree_text{'synindex_too_much_args'} = '*document_root C1
   *preamble C1
    *normal_command@syncodeindex C1 l1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cp fn    truc}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -14,37 +14,37 @@ $result_tree_text{'multitable_in_example'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@multitable C3 l2
    |max_columns:{2}
     *arguments_line C1
      *argument C5
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *bracketed_arg C1 l2
        {normal_text:AAA}
       {normal_text:  }
       *bracketed_arg C1 l2
        {normal_text:BBB}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *multitable_body C2
      *row C2
      |row_number:{1}
       *normal_command@item C1 l3
       |cell_number:{1}
        *preformatted C2
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:truc }
       *normal_command@tab C1 l3
       |cell_number:{2}
        *preformatted C2
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:bidule example\\n}
      *row C2
      |row_number:{2}
       *normal_command@item C1 l4
       |cell_number:{1}
        *preformatted C5
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:begin item example\\n}
         {empty_line:\\n}
         {normal_text:new paragraph in item. example\\n}
@@ -52,20 +52,20 @@ $result_tree_text{'multitable_in_example'} = '*document_root C1
       *normal_command@tab C1 l8
       |cell_number:{2}
        *preformatted C4
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:begin tab example\\n}
         {empty_line:\\n}
         {normal_text:new paragraph in tab. example\\n}
     *normal_command@end C1 l11
     |text_arg:{multitable}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:multitable}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{example}
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
 ';
 

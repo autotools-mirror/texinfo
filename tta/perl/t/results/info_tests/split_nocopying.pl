@@ -19,19 +19,19 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C6 split_nocopying.texi:l4 {Test file used to test split Info without @@copying}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C5
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Test file used to test split Info without }
     *normal_command@@
     {normal_text:copying}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:This is the top node.\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
   *normal_command@menu C3 split_nocopying.texi:l8
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 split_nocopying.texi:l9
     {normal_text:* }
     *menu_entry_node C1
@@ -53,34 +53,34 @@ $result_tree_text{'split_nocopying'} = '*document_root C6
    *normal_command@end C1 split_nocopying.texi:l10
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 split_nocopying.texi:l12 {Ch1}
  |node_number:{2}
  |target_identifier:{Ch1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Ch1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 split_nocopying.texi:l13 {Ch1}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Ch1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:First chapter.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

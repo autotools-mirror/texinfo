@@ -19,40 +19,40 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 short_topic_guide.texi:l4 {A short example of guide topic}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:A short example of guide topic}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 short_topic_guide.texi:l6 {guide1}
  |node_number:{2}
  |target_identifier:{guide1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:guide1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 short_topic_guide.texi:l7 {guide 1 for an easy use}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:guide 1 for an easy use}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l9
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 short_topic_guide.texi:l10
     {normal_text:* }
     *menu_entry_node C1
@@ -76,36 +76,36 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *normal_command@end C1 short_topic_guide.texi:l12
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C5 short_topic_guide.texi:l14 {topic1}
  |node_number:{3}
  |target_identifier:{topic1}
   *arguments_line C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:topic1}
    *argument C4
    |node_content:A{2|2}
    |normalized_target:{topic3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:topic3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@heading C1 short_topic_guide.texi:l15
   |global_command_number:{1}
   |heading_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Topic 1 title}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l17
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_comment C1
     *preformatted C2
      {normal_text:More information\\n}
@@ -123,39 +123,39 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *normal_command@end C1 short_topic_guide.texi:l21
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C5 short_topic_guide.texi:l23 {topic3}
  |node_number:{4}
  |target_identifier:{topic3}
   *arguments_line C3
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:topic3}
    *argument C2
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C4
    |node_content:A{2|2}
    |normalized_target:{topic1}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:topic1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@heading C1 short_topic_guide.texi:l24
   |global_command_number:{2}
   |heading_number:{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Topic 3 title}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 short_topic_guide.texi:l26
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_comment C1
     *preformatted C2
      {normal_text:More information\\n}
@@ -183,25 +183,25 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *normal_command@end C1 short_topic_guide.texi:l31
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C7 short_topic_guide.texi:l33 {topic4}
  |node_number:{5}
  |target_identifier:{topic4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:topic4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@xrefname C1 short_topic_guide.texi:l34
   |global_command_number:{1}
   |heading_number:{3}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Topic 4 only gets a ref name, no title}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:This is topic 4\\n}
@@ -209,7 +209,7 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
   *normal_command@menu C4 short_topic_guide.texi:l38
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_comment C1
     *preformatted C2
      {normal_text:More information\\n}
@@ -227,32 +227,32 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *normal_command@end C1 short_topic_guide.texi:l42
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 short_topic_guide.texi:l44 {guide2}
  |node_number:{6}
  |target_identifier:{guide2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:guide2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 short_topic_guide.texi:l45 {guide 2 for an in depth use}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:guide 2 for an in depth use}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 short_topic_guide.texi:l47
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 short_topic_guide.texi:l48
     {normal_text:* }
     *menu_entry_node C1
@@ -276,13 +276,13 @@ $result_tree_text{'short_topic_guide'} = '*document_root C11
    *normal_command@end C1 short_topic_guide.texi:l50
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

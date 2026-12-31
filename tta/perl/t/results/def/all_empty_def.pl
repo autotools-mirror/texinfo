@@ -16,117 +16,117 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defvr C2 l4
    *arguments_line C1 l4
    |def_command:{defvr}
    |original_def_cmdname:{defvr}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{defvr}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defvr}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l7
    *arguments_line C1 l7
    |def_command:{deftypefn}
    |original_def_cmdname:{deftypefn}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{deftypefn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypefn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l10
    *arguments_line C1 l10
    |def_command:{deftypeop}
    |original_def_cmdname:{deftypeop}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l11
    |text_arg:{deftypeop}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypeop}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypevr C2 l13
    *arguments_line C1 l13
    |def_command:{deftypevr}
    |original_def_cmdname:{deftypevr}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l14
    |text_arg:{deftypevr}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypevr}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 l16
    *arguments_line C1 l16
    |def_command:{defcv}
    |original_def_cmdname:{defcv}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{defcv}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defcv}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C2 l19
    *arguments_line C1 l19
    |def_command:{deftypecv}
    |original_def_cmdname:{deftypecv}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l20
    |text_arg:{deftypecv}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypecv}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 l22
    *arguments_line C1 l22
    |def_command:{defop}
    |original_def_cmdname:{defop}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l23
    |text_arg:{defop}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defop}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftp C2 l25
    *arguments_line C1 l25
    |def_command:{deftp}
    |original_def_cmdname:{deftp}
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l26
    |text_arg:{deftp}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftp}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

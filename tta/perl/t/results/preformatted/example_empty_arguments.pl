@@ -14,7 +14,7 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C7
     *argument C1
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C1
@@ -27,48 +27,48 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
      {ignorable_delimiter:,}
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:example with empty args\\n}
    *normal_command@end C1 l3
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l5
    *arguments_line C7
     *argument C1
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
     *argument C1
      {ignorable_delimiter:,}
     *argument C1
      {ignorable_delimiter:,}
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
    *preformatted C1
     {normal_text:example with empty args with spaces\\n}
    *normal_command@end C1 l7
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C7
     *argument C1
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C1
@@ -82,15 +82,15 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
      {ignorable_delimiter:,}
     *argument C2
      {ignorable_delimiter:,}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *preformatted C1
     {normal_text:example with empty and non empty args mix\\n}
    *normal_command@end C1 l11
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

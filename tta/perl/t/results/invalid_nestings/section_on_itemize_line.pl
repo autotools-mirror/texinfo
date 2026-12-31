@@ -14,12 +14,12 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
   *normal_command@itemize C1 l1
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@minus C1 l1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_leading_space: }
+     {ignorable_space: }
  *normal_command@section C3 l1 {first}
  |section_heading_number:{1}
  |section_level:{2}
@@ -27,20 +27,20 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
  |target_identifier:{first}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C1 l3
    *arguments_line C1
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@minus C1 l3
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: aa}
-     {ignorable_leading_space: }
+     {ignorable_space: }
  *normal_command@section C3 l3 {second}
  |section_heading_number:{2}
  |section_level:{2}
@@ -48,14 +48,14 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
  |target_identifier:{second}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:second}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C1 l5
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space: }
+     {ignorable_space: }
  *normal_command@section C3 l5 {third}
  |section_heading_number:{3}
  |section_level:{2}
@@ -63,14 +63,14 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
  |target_identifier:{third}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:third}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C1 l7
    *arguments_line C1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@ringaccent C1 l7
       {space_after_cmd_before_arg: }
  *normal_command@section C1 l7 {fourth}
@@ -80,9 +80,9 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
  |target_identifier:{fourth}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:fourth}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

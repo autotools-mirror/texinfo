@@ -16,17 +16,17 @@ $result_tree_text{'empty_main_def_arguments'} = '*document_root C1
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:NNN}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

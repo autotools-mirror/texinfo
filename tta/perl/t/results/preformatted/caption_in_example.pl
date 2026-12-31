@@ -16,14 +16,14 @@ $result_tree_text{'caption_in_example'} = '*document_root C1
   |global_command_number:{1}
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@example C6 l3
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *preformatted C2
      {normal_text:in example \\n}
      {empty_line:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'caption_in_example'} = '*document_root C1
       *paragraph C1
        {normal_text:caption}
       {ignorable_delimiter:}}
-    {ignorable_leading_space:}
+    {ignorable_space:}
     *preformatted C3
      {normal_text:\\n}
      {empty_line:\\n}
@@ -41,15 +41,15 @@ $result_tree_text{'caption_in_example'} = '*document_root C1
     *normal_command@end C1 l9
     |text_arg:{example}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:example}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

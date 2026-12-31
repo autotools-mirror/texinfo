@@ -14,10 +14,10 @@ $result_tree_text{'not_closed_item'} = '*document_root C1
   *normal_command@itemize C2 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *paragraph C1
      {normal_text:in item\\n}
 ';

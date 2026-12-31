@@ -14,27 +14,27 @@ $result_tree_text{'definfoenclose_texinfo_commands'} = '*document_root C1
    *normal_command@definfoenclose C1 l1
    |misc_args:A{verb|;;|!!}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verb,;;,!!}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@definfoenclose C1 l2
    |misc_args:A{TeX|aa|bb}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:TeX,aa,bb}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@definfoenclose C1 l3
    |misc_args:A{strong|(|)}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:strong,(,)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@definfoenclose C1 l4
    |misc_args:A{quotation|q|e}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation,q,e}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l6
@@ -64,17 +64,17 @@ $result_tree_text{'definfoenclose_texinfo_commands'} = '*document_root C1
   *normal_command@quotation C3 l10
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:important}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C1
     {normal_text:in quotation\\n}
    *normal_command@end C1 l12
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

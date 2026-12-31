@@ -18,21 +18,21 @@ $result_tree_text{'recursive_acronym_definition'} = '*document_root C1
      {normal_text:GNU}
     *argument C5
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@acronym C2 l1
       *argument C2
        {ignorable_delimiter:{}
        {normal_text:GNU}
       *argument C5
        {ignorable_delimiter:,}
-       {ignorable_leading_space: }
+       {ignorable_space: }
        *normal_command@acronym C2 l1
         *argument C2
          {ignorable_delimiter:{}
          {normal_text:GNU}
         *argument C4
          {ignorable_delimiter:,}
-         {ignorable_leading_space: }
+         {ignorable_space: }
          {normal_text:is something}
          {ignorable_delimiter:}}
        {normal_text:\'s Not Unix}

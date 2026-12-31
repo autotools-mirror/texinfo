@@ -14,7 +14,7 @@ $result_tree_text{'section_in_copying'} = '*document_root C2
    *normal_command@copying C4 l1
     *arguments_line C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:in copying\\n}
@@ -26,9 +26,9 @@ $result_tree_text{'section_in_copying'} = '*document_root C2
  |target_identifier:{section}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

@@ -14,52 +14,52 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    *normal_command@setfilename C1 l1
    |text_arg:{test_deftypefnnewline.info}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:test_deftypefnnewline.info}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@deftypefnnewline C1 l3
    |global_command_number:{1}
    |misc_args:A{on}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:on}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C2 l6 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C31 l9 {chap}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chap}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefun C3 l11
    *arguments_line C1 l11
@@ -68,7 +68,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypefun}
     *argument C9
-     (a){ignorable_leading_space: }
+     (a){ignorable_space: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -85,16 +85,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_typearg C1
       *def_line_arg C1
        {normal_text:arguments...}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:aaa\\n}
    *normal_command@end C1 l13
    |text_arg:{deftypefun}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypefun}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C3 l15
    *arguments_line C1 l15
@@ -103,7 +103,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,2}
    |original_def_cmdname:{deftypefn}
     *argument C7
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory}
@@ -115,16 +115,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        {normal_text:d--eftypefn_name}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypefn no arg\\n}
    *normal_command@end C1 l17
    |text_arg:{deftypefn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypefn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l19
    *arguments_line C1 l19
@@ -133,7 +133,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,3}
    |original_def_cmdname:{deftypeop}
     *argument C11
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory}
@@ -153,16 +153,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_typearg C1
       *def_line_arg C1
        {normal_text:a--rguments...}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypeop\\n}
    *normal_command@end C1 l21
    |text_arg:{deftypeop}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypeop}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l23
    *arguments_line C1 l23
@@ -171,7 +171,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,4}
    |original_def_cmdname:{deftypeop}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory}
@@ -187,16 +187,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        {normal_text:d--eftypeop_name}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypeop no arg\\n}
    *normal_command@end C1 l25
    |text_arg:{deftypeop}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypeop}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l27
    *arguments_line C1 l27
@@ -205,7 +205,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{vr,1}
    |original_def_cmdname:{deftypecv}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory}
@@ -221,16 +221,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        {normal_text:d--eftypecv_name}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypecv\\n}
    *normal_command@end C1 l29
    |text_arg:{deftypecv}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypecv}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l31
    *arguments_line C1 l31
@@ -239,7 +239,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{vr,2}
    |original_def_cmdname:{deftypecv}
     *argument C11
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory}
@@ -259,16 +259,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        {normal_text:a--rguments...}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypecv with arguments\\n}
    *normal_command@end C1 l33
    |text_arg:{deftypecv}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypecv}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l35
    *arguments_line C1 l35
@@ -277,7 +277,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,5}
    |original_def_cmdname:{deffn}
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:fun}
@@ -285,24 +285,24 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:fff\\n}
    *normal_command@end C1 l37
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefnnewline C1 l39
   |global_command_number:{2}
   |misc_args:A{off}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:off}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefun C3 l41
    *arguments_line C1 l41
@@ -311,7 +311,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,6}
    |original_def_cmdname:{deftypefun}
     *argument C9
-     (a){ignorable_leading_space: }
+     (a){ignorable_space: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -328,16 +328,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_typearg C1
       *def_line_arg C1
        {normal_text:arguments2...}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:aaa2\\n}
    *normal_command@end C1 l43
    |text_arg:{deftypefun}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypefun}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C3 l45
    *arguments_line C1 l45
@@ -346,7 +346,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,7}
    |original_def_cmdname:{deftypefn}
     *argument C7
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory2}
@@ -358,16 +358,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        {normal_text:d--eftypefn_name2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypefn no arg2\\n}
    *normal_command@end C1 l47
    |text_arg:{deftypefn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypefn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l49
    *arguments_line C1 l49
@@ -376,7 +376,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,8}
    |original_def_cmdname:{deftypeop}
     *argument C11
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory2}
@@ -396,16 +396,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_typearg C1
       *def_line_arg C1
        {normal_text:a--rguments2...}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypeop2\\n}
    *normal_command@end C1 l51
    |text_arg:{deftypeop}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypeop}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l53
    *arguments_line C1 l53
@@ -414,7 +414,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,9}
    |original_def_cmdname:{deftypeop}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory2}
@@ -430,16 +430,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        {normal_text:d--eftypeop_name2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypeop no arg2\\n}
    *normal_command@end C1 l55
    |text_arg:{deftypeop}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypeop}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l57
    *arguments_line C1 l57
@@ -448,7 +448,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{vr,3}
    |original_def_cmdname:{deftypecv}
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory2}
@@ -464,16 +464,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        {normal_text:d--eftypecv_name2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypecv2\\n}
    *normal_command@end C1 l59
    |text_arg:{deftypecv}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypecv}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C3 l61
    *arguments_line C1 l61
@@ -482,7 +482,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{vr,4}
    |original_def_cmdname:{deftypecv}
     *argument C11
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:c--ategory2}
@@ -502,16 +502,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        {normal_text:a--rguments2...}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--eftypecv with arguments2\\n}
    *normal_command@end C1 l63
    |text_arg:{deftypecv}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deftypecv}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l65
    *arguments_line C1 l65
@@ -520,7 +520,7 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
    |index_entry:I{fn,10}
    |original_def_cmdname:{deffn}
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:fun2}
@@ -528,16 +528,16 @@ $result_tree_text{'test_deftypefnnewline'} = '*document_root C5
      *def_name C1
       *def_line_arg C1
        {normal_text:arg2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:fff2\\n}
    *normal_command@end C1 l67
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

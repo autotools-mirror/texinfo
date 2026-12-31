@@ -14,44 +14,44 @@ $result_tree_text{'comment_on_cartouche_line'} = '*document_root C1
   *normal_command@cartouche C3 l1
    *arguments_line C1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *paragraph C1
     {normal_text:in cartouche.\\n}
    *normal_command@end C1 l3
    |text_arg:{cartouche}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cartouche}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@cartouche C3 l5
    *arguments_line C1
     *argument C4
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@emph C1 l5
       *argument C3
        {ignorable_delimiter:{}
        {normal_text:Title of box}
        {ignorable_delimiter:}}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@c C1
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {raw:comment}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *paragraph C1
     {normal_text:Out of main text\\n}
    *normal_command@end C1 l7
    |text_arg:{cartouche}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:cartouche}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

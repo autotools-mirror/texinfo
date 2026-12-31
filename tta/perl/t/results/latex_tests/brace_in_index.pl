@@ -26,44 +26,44 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
   *normal_command@displaymath C4 l5
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@{
    {normal_text:\\n}
    *normal_command@end C1 l7
    |text_arg:{displaymath}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:displaymath}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l9
   |index_entry:I{cp,1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@{
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l11
   |index_entry:I{cp,2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@math C1 l11
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@{
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l13
   |index_entry:I{cp,3}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@samp C1 l13
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@{
       {ignorable_delimiter:}}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@defun C3 l15
    *arguments_line C1 l15
@@ -71,7 +71,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{defun}
     *argument C9
-     (a){ignorable_leading_space: }
+     (a){ignorable_space: }
      *def_category C1
      |added_for_definition:{1}
       *def_line_arg C1
@@ -88,16 +88,16 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
       *def_line_arg C1
        {normal_text:BBB}
      {delimiter:)}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:CCC\\n}
    *normal_command@end C1 l17
    |text_arg:{defun}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:defun}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

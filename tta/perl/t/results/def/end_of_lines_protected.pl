@@ -17,7 +17,7 @@ $result_tree_text{'end_of_lines_protected'} = '*document_root C1
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C21
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:category}
@@ -63,16 +63,16 @@ $result_tree_text{'end_of_lines_protected'} = '*document_root C1
      *def_arg C1
       *bracketed_arg C1 l4
        {normal_text:one last arg}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:deffn\\n}
    *normal_command@end C1 l6
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

@@ -15,7 +15,7 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
   |max_columns:{1}
    *arguments_line C1
     *argument C5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *bracketed_arg C1 l1
       *normal_command@anchor C1 l1
       |target_identifier:{in-anchor}
@@ -30,13 +30,13 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:in titlefont}
        {ignorable_delimiter:}}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *multitable_body C1
     *row C1
     |row_number:{1}
      *normal_command@item C3 l2
      |cell_number:{1}
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *normal_command@titlefont C1 l2
       |global_command_number:{2}
        *argument C3
@@ -47,16 +47,16 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C2 l5
    *arguments_line C1
     *argument C9
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@indent l5
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@titlefont C1 l5
      |global_command_number:{3}
       *argument C3
@@ -80,15 +80,15 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
      {normal_text: }
      *normal_command@exdent C1 l5
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:exdent}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

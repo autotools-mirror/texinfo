@@ -14,12 +14,12 @@ $result_tree_text{'wrong_synindex'} = '*document_root C1
    *normal_command@defindex C1 l1
    |misc_args:A{aaa}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:aaa}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@synindex C1 l2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:aaa aaa}
 ';
 

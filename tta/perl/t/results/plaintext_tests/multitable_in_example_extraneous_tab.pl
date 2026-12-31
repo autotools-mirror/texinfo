@@ -14,47 +14,47 @@ $result_tree_text{'multitable_in_example_extraneous_tab'} = '*document_root C1
   *normal_command@example C3 l1
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@multitable C3 l2
    |max_columns:{1}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       *bracketed_arg C1 l2
        {normal_text:a}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *multitable_body C2
      *row C1
      |row_number:{1}
       *normal_command@item C2 l3
       |cell_number:{1}
        *preformatted C2
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:ita }
        *preformatted C2
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:tmp\\n}
      *row C1
      |row_number:{2}
       *normal_command@item C2 l4
       |cell_number:{1}
        *preformatted C2
-        {ignorable_leading_space: }
+        {ignorable_space: }
         {normal_text:secit }
        *preformatted C1
-        {ignorable_leading_space:\\n}
+        {ignorable_space:\\n}
     *normal_command@end C1 l5
     |text_arg:{multitable}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:multitable}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:example}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

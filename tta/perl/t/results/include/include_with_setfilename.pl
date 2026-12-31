@@ -17,16 +17,16 @@ $result_tree_text{'include_with_setfilename'} = '*document_root C1
     >*normal_command@include C1 l1
     >|text_arg:{included_file_with_setfilename.texi}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:included_file_with_setfilename.texi}
-      >{ignorable_leading_space: \\n}
+      >{ignorable_space: \\n}
    >setfilename<1>
     >*normal_command@setfilename C1 included_file_with_setfilename.texi:l1
     >|text_arg:{included_file.info}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:included_file.info}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:In included file.\\n}
@@ -36,9 +36,9 @@ $result_tree_text{'include_with_setfilename'} = '*document_root C1
    *normal_command@setfilename C1 l2
    |text_arg:{include_with_setfilename.info}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:include_with_setfilename.info}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

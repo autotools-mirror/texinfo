@@ -18,22 +18,22 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C8 section_in_unnumbered_text.texi:l3 {Test section in unnumbered}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Test section in unnumbered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 section_in_unnumbered_text.texi:l5
   |global_command_number:{1}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Menu:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
   *normal_command@menu C7 section_in_unnumbered_text.texi:l9
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l10
     {normal_text:* }
     *menu_entry_node C1
@@ -95,32 +95,32 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l15
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l17 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 section_in_unnumbered_text.texi:l18 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l20
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l21
     {normal_text:* }
     *menu_entry_node C1
@@ -134,49 +134,49 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l22
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l24 {section in chapter}
  |node_number:{3}
  |target_identifier:{section-in-chapter}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section in chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C2 section_in_unnumbered_text.texi:l25 {section in chapter}
  |section_heading_number:{1.1}
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section in chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l27 {unnumbered}
  |node_number:{4}
  |target_identifier:{unnumbered}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumbered C4 section_in_unnumbered_text.texi:l28 {unnumbered}
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l30
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l31
     {normal_text:* }
     *menu_entry_node C1
@@ -190,49 +190,49 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l32
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l34 {section in unnumbered}
  |node_number:{5}
  |target_identifier:{section-in-unnumbered}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section in unnumbered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C2 section_in_unnumbered_text.texi:l35 {section in unnumbered}
  |section_level:{2}
  |section_number:{5}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section in unnumbered}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l37 {chapter 2}
  |node_number:{6}
  |target_identifier:{chapter-2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 section_in_unnumbered_text.texi:l38 {chapter 2}
  |section_heading_number:{2}
  |section_level:{1}
  |section_number:{6}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 section_in_unnumbered_text.texi:l40
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l41
     {normal_text:* }
     *menu_entry_node C1
@@ -256,31 +256,31 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l43
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l45 {unnumberedsec 2}
  |node_number:{7}
  |target_identifier:{unnumberedsec-2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumberedsec 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsec C4 section_in_unnumbered_text.texi:l46 {unnumbered section 2}
  |section_level:{2}
  |section_number:{7}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered section 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C6 section_in_unnumbered_text.texi:l48
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l49
     {normal_text:* }
     *menu_entry_node C1
@@ -324,99 +324,99 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l53
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l55 {unnumbered sub 2}
  |node_number:{8}
  |target_identifier:{unnumbered-sub-2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered sub 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsubsec C2 section_in_unnumbered_text.texi:l56 {unnumbered subsection 2}
  |section_level:{3}
  |section_number:{8}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered subsection 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l58 {numbered sub 2}
  |node_number:{9}
  |target_identifier:{numbered-sub-2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered sub 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C2 section_in_unnumbered_text.texi:l59 {numbered subsection 2}
  |section_level:{3}
  |section_number:{9}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered subsection 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l61 {unnumbered sub2 2}
  |node_number:{10}
  |target_identifier:{unnumbered-sub2-2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered sub2 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsubsec C2 section_in_unnumbered_text.texi:l62 {unnumbered subsection2 2}
  |section_level:{3}
  |section_number:{10}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered subsection2 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l64 {numbered sub2 2}
  |node_number:{11}
  |target_identifier:{numbered-sub2-2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered sub2 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C2 section_in_unnumbered_text.texi:l65 {numbered subsection2 2}
  |section_level:{3}
  |section_number:{11}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered subsection2 2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l67 {unnumberedsec 2-1}
  |node_number:{12}
  |target_identifier:{unnumberedsec-2_002d1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumberedsec 2-1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsec C4 section_in_unnumbered_text.texi:l68 {unnumberedsec 2-1}
  |section_level:{2}
  |section_number:{12}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumberedsec 2-1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l70
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l71
     {normal_text:* }
     *menu_entry_node C1
@@ -430,26 +430,26 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l72
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l74 {numbered sub 2-1}
  |node_number:{13}
  |target_identifier:{numbered-sub-2_002d1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered sub 2-1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C3 section_in_unnumbered_text.texi:l75 {numbered subsection 2-1}
  |section_level:{3}
  |section_number:{13}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered subsection 2-1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l78 {chapter 3}
@@ -457,23 +457,23 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
  |target_identifier:{chapter-3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 section_in_unnumbered_text.texi:l79 {chapter 3}
  |section_heading_number:{3}
  |section_level:{1}
  |section_number:{14}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C7 section_in_unnumbered_text.texi:l81
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l82
     {normal_text:* }
     *menu_entry_node C1
@@ -527,31 +527,31 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l87
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l89 {unnumberedsec 3}
  |node_number:{15}
  |target_identifier:{unnumberedsec-3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumberedsec 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsec C4 section_in_unnumbered_text.texi:l90 {unnumbered section 3}
  |section_level:{2}
  |section_number:{15}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered section 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C6 section_in_unnumbered_text.texi:l92
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l93
     {normal_text:* }
     *menu_entry_node C1
@@ -595,117 +595,117 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l97
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l99 {unnumbered sub 3}
  |node_number:{16}
  |target_identifier:{unnumbered-sub-3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered sub 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsubsec C2 section_in_unnumbered_text.texi:l100 {unnumbered subsection 3}
  |section_level:{3}
  |section_number:{16}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered subsection 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l102 {numbered sub 3}
  |node_number:{17}
  |target_identifier:{numbered-sub-3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered sub 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C2 section_in_unnumbered_text.texi:l103 {numbered subsection 3}
  |section_level:{3}
  |section_number:{17}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered subsection 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l105 {unnumbered sub2 3}
  |node_number:{18}
  |target_identifier:{unnumbered-sub2-3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered sub2 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsubsec C2 section_in_unnumbered_text.texi:l106 {unnumbered subsection2 3}
  |section_level:{3}
  |section_number:{18}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered subsection2 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l108 {numbered sub2 3}
  |node_number:{19}
  |target_identifier:{numbered-sub2-3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered sub2 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C2 section_in_unnumbered_text.texi:l109 {numbered subsection2 3}
  |section_level:{3}
  |section_number:{19}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered subsection2 3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l111 {section 3-1}
  |node_number:{20}
  |target_identifier:{section-3_002d1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section 3-1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C2 section_in_unnumbered_text.texi:l112 {section 3-1}
  |section_heading_number:{3.1}
  |section_level:{2}
  |section_number:{20}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section 3-1}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l114 {unnumberedsec 3-2}
  |node_number:{21}
  |target_identifier:{unnumberedsec-3_002d2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumberedsec 3-2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsec C4 section_in_unnumbered_text.texi:l115 {unnumberedsec 3-2}
  |section_level:{2}
  |section_number:{21}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumberedsec 3-2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l117
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l118
     {normal_text:* }
     *menu_entry_node C1
@@ -719,49 +719,49 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l119
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l121 {numbered sub 3-2}
  |node_number:{22}
  |target_identifier:{numbered-sub-3_002d2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered sub 3-2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C2 section_in_unnumbered_text.texi:l122 {numbered subsection 3-2}
  |section_level:{3}
  |section_number:{22}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered subsection 3-2}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l124 {section 3-3}
  |node_number:{23}
  |target_identifier:{section-3_002d3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section 3-3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@section C4 section_in_unnumbered_text.texi:l125 {section 3-3}
  |section_heading_number:{3.2}
  |section_level:{2}
  |section_number:{23}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:section 3-3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l127
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l128
     {normal_text:* }
     *menu_entry_node C1
@@ -775,49 +775,49 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l129
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l131 {subsection 3-3}
  |node_number:{24}
  |target_identifier:{subsection-3_002d3}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subsection 3-3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C2 section_in_unnumbered_text.texi:l132 {subsection 3-3}
  |section_heading_number:{3.2.1}
  |section_level:{3}
  |section_number:{24}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:subsection 3-3}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l134 {unnumberedsec 3-4}
  |node_number:{25}
  |target_identifier:{unnumberedsec-3_002d4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumberedsec 3-4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsec C4 section_in_unnumbered_text.texi:l135 {unnumberedsec 3-4}
  |section_level:{2}
  |section_number:{25}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumberedsec 3-4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l137
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l138
     {normal_text:* }
     *menu_entry_node C1
@@ -831,48 +831,48 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l139
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l141 {numbered sub 3-4}
  |node_number:{26}
  |target_identifier:{numbered-sub-3_002d4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered sub 3-4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C2 section_in_unnumbered_text.texi:l142 {numbered subsection 3-4}
  |section_level:{3}
  |section_number:{26}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered subsection 3-4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l144 {unnumbered 4}
  |node_number:{27}
  |target_identifier:{unnumbered-4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumbered C4 section_in_unnumbered_text.texi:l145 {unnumbered  4}
  |section_level:{1}
  |section_number:{27}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered  4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_in_unnumbered_text.texi:l147
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l148
     {normal_text:* }
     *menu_entry_node C1
@@ -886,31 +886,31 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l149
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l151 {unnumberedsec 4}
  |node_number:{28}
  |target_identifier:{unnumberedsec-4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumberedsec 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsec C4 section_in_unnumbered_text.texi:l152 {unnumbered section 4}
  |section_level:{2}
  |section_number:{28}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered section 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C6 section_in_unnumbered_text.texi:l154
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 section_in_unnumbered_text.texi:l155
     {normal_text:* }
     *menu_entry_node C1
@@ -954,77 +954,77 @@ $result_tree_text{'section_in_unnumbered_plaintext'} = '*document_root C65
    *normal_command@end C1 section_in_unnumbered_text.texi:l159
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l161 {unnumbered sub 4}
  |node_number:{29}
  |target_identifier:{unnumbered-sub-4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered sub 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsubsec C2 section_in_unnumbered_text.texi:l162 {unnumbered subsection 4}
  |section_level:{3}
  |section_number:{29}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered subsection 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l164 {numbered sub 4}
  |node_number:{30}
  |target_identifier:{numbered-sub-4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered sub 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C2 section_in_unnumbered_text.texi:l165 {numbered subsection 4}
  |section_level:{3}
  |section_number:{30}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered subsection 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l167 {unnumbered sub2 4}
  |node_number:{31}
  |target_identifier:{unnumbered-sub2-4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered sub2 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@unnumberedsubsec C2 section_in_unnumbered_text.texi:l168 {unnumbered subsection2 4}
  |section_level:{3}
  |section_number:{31}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:unnumbered subsection2 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 section_in_unnumbered_text.texi:l170 {numbered sub2 4}
  |node_number:{32}
  |target_identifier:{numbered-sub2-4}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered sub2 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@subsection C1 section_in_unnumbered_text.texi:l171 {numbered subsection2 4}
  |section_level:{3}
  |section_number:{32}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:numbered subsection2 4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

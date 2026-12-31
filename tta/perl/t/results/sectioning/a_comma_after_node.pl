@@ -16,21 +16,21 @@ $result_tree_text{'a_comma_after_node'} = '*document_root C2
  |target_identifier:{Commands}
   *arguments_line C3
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Commands}
    *argument C3
    |node_content:A{2|2}
    |normalized_target:{Requirements}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Requirements}
    *argument C4
    |node_content:A{2|2}
    |normalized_target:{Nodes-and-Menus}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Nodes and Menus}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:A comma in text, end.\\n}

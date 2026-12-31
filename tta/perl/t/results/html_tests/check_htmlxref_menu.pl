@@ -18,12 +18,12 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C4
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
    *argument C5
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:../there/no_existing_no_manual_direction}
     {normal_text:)}
@@ -31,24 +31,24 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
    |node_content:A{2|2}
    |normalized_target:{first}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
    *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C6 l3 {top}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C4 l5
@@ -58,15 +58,15 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
      {normal_text:a}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:b}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:c}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:no_existing_no_manual.info}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -77,15 +77,15 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
      {normal_text:a}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:b}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:c}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:no_existing_no_manual.info}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
   *normal_command@menu C5 l8
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 l9
     {normal_text:* }
     *menu_entry_node C1
@@ -128,37 +128,37 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
    *normal_command@end C1 l12
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l14 {first}
  |node_number:{2}
  |target_identifier:{first}
   *arguments_line C2
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:first}
    *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:no_existing_no_manual.info}
     {normal_text:)}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chapter}
  |node_number:{3}
  |target_identifier:{chapter}
   *arguments_line C3
    *argument C2
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:chapter}
    *argument C5
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:chap_not_existing}
     {normal_text:)}
@@ -167,21 +167,21 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
    |node_content:A{5|5}
    |normalized_target:{node-in-dir}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
     {normal_text:node in dir}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C3 l17 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Chapter}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C4 l19
@@ -195,7 +195,7 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
      {ignorable_delimiter:,}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:some_name_inf.inf}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

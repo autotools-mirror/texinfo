@@ -20,9 +20,9 @@ $result_tree_text{'contents'} = '*document_root C1
   *normal_command@contents C1 l2
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:line following first content}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C3
    {normal_text:second }
    *normal_command@@
@@ -30,40 +30,40 @@ $result_tree_text{'contents'} = '*document_root C1
   *normal_command@contents C1 l3
   |global_command_number:{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:line following second content}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:Third content on the following line on his own\\n}
   *normal_command@contents C1 l5
   |global_command_number:{3}
    *argument C1
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C2
    {normal_text:Line following contents\\n}
    {normal_text:shortcontents }
   *normal_command@shortcontents C1 l7
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:eol}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:shortcontents }
   *normal_command@shortcontents C1 l8
   |global_command_number:{2}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:eol}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C1
    {normal_text:summarycontents }
   *normal_command@summarycontents C1 l9
   |global_command_number:{3}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:line following summarycontents}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

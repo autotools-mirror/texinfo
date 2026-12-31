@@ -14,17 +14,17 @@ $result_tree_text{'nested_footnotes_separate'} = '*document_root C2
    *normal_command@footnotestyle C1 l1
    |misc_args:A{separate}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:separate}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
  *normal_command@node C3 l2 {Top}
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:F}

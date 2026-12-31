@@ -16,7 +16,7 @@ $result_tree_text{'plaintext_ifinfo'} = '*document_root C1
    >*normal_command@ifinfo C1 l2
     >*arguments_line C1
      >*argument C1
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
    {empty_line:\\n}
   *preamble
   *paragraph C1
@@ -26,9 +26,9 @@ $result_tree_text{'plaintext_ifinfo'} = '*document_root C1
     >*normal_command@end C1 l4
     >|text_arg:{ifinfo}
      >*argument C3
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{normal_text:ifinfo}
-      >{ignorable_leading_space:\\n}
+      >{ignorable_space:\\n}
 ';
 
 

@@ -14,9 +14,9 @@ $result_tree_text{'on_index_entry_line'} = '*document_root C1
   *index_entry_command@cindex C1 l1
   |index_entry:I{cp,1}
    *argument C9
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@indent l1
-    {ignorable_leading_space: }
+    {ignorable_space: }
     *normal_command@titlefont C1 l1
     |global_command_number:{1}
      *argument C3
@@ -40,9 +40,9 @@ $result_tree_text{'on_index_entry_line'} = '*document_root C1
     {normal_text: }
     *normal_command@exdent C1 l1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:exdent}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
 ';
 
 

@@ -16,34 +16,34 @@ $result_tree_text{'comment_in_quotation'} = '*document_root C1
   *normal_command@quotation C3 l2
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C2
     {normal_text:Quotation }
     *normal_command@c C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l4
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l6
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *paragraph C2
     {normal_text:Quotation no space}
     *normal_command@c C1
      *argument C1
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
 ';
 
 

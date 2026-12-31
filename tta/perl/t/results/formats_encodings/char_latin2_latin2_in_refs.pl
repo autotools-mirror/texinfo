@@ -19,9 +19,9 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
    |input_encoding_name:{iso-8859-2}
    |text_arg:{ISO-8859-2}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ISO-8859-2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 char_latin2_latin2_in_refs.texi:l5 {Top}
  |node_isindex:{1}
@@ -29,17 +29,17 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@top C9 char_latin2_latin2_in_refs.texi:l6 {char latin2 latin2 in refs}
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:char latin2 latin2 in refs}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 char_latin2_latin2_in_refs.texi:l8
@@ -55,19 +55,19 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:cp}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:Aogonek(0xa1=0241) aogonek(0xb1=0261) Eogonek(0xea=0352) eogonek}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *normal_command@menu C3 char_latin2_latin2_in_refs.texi:l13
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *menu_entry C4 char_latin2_latin2_in_refs.texi:l14
     {normal_text:* }
     *menu_entry_node C1
@@ -81,39 +81,39 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
    *normal_command@end C1 char_latin2_latin2_in_refs.texi:l15
    |text_arg:{menu}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:menu}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_latin2_latin2_in_refs.texi:l17 {Ą ą Ę ę}
  |node_number:{2}
  |target_identifier:{_0104-_0105-_0118-_0119}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Ą ą Ę ę}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
  *normal_command@chapter C4 char_latin2_latin2_in_refs.texi:l18 {Ą ą Ę ę}
  |section_heading_number:{1}
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Ą ą Ę ę}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 char_latin2_latin2_in_refs.texi:l20
   |element_node:{_0104-_0105-_0118-_0119}
   |index_entry:I{cp,1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Ą ą Ę ę}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
 ';
 
 

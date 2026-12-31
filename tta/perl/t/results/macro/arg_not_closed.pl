@@ -16,21 +16,21 @@ $result_tree_text{'arg_not_closed'} = '*document_root C1
    |macro_name:{foo}
     *arguments_line C2
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:foo}
-      {ignorable_leading_space: }
+      {ignorable_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     {raw:foo\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:call foo\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'arg_not_closed'} = '*document_root C1
     >*macro_call@foo C1
      >*argument C3
       >{ignorable_delimiter:{}
-      >{ignorable_leading_space: }
+      >{ignorable_space: }
       >{raw:something\\n}
    >macro_expansion<end;1><p:8>
 ';

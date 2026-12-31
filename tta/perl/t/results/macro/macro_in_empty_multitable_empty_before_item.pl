@@ -16,27 +16,27 @@ $result_tree_text{'macro_in_empty_multitable_empty_before_item'} = '*document_ro
    |macro_name:{emptymacro}
     *arguments_line C1
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {raw:emptymacro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *argument C3
-      {ignorable_leading_space: }
+      {ignorable_space: }
       {normal_text:macro}
-      {ignorable_leading_space:\\n}
+      {ignorable_space:\\n}
    {empty_line:\\n}
   *normal_command@multitable C3 l4
   |max_columns:{3}
    *arguments_line C1
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *normal_command@columnfractions C1 l4
      |misc_args:A{0.4|.6|5.}
       *argument C3
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:0.4 .6 5.}
-       {ignorable_leading_space:\\n}
+       {ignorable_space:\\n}
    *before_item
    >SOURCEMARKS
    >macro_expansion<start;1>
@@ -48,9 +48,9 @@ $result_tree_text{'macro_in_empty_multitable_empty_before_item'} = '*document_ro
    *normal_command@end C1 l5
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

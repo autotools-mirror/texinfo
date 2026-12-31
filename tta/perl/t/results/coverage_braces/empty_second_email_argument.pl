@@ -15,13 +15,13 @@ $result_tree_text{'empty_second_email_argument'} = '*document_root C1
    *normal_command@email C2 l1
     *argument C5
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:a}
      *normal_command@@
      {normal_text:b.c}
     *argument C3
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
 ';
 

@@ -16,9 +16,9 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
  |target_identifier:{Top}
   *arguments_line C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Top}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C4 l3
   |float_number:{1}
@@ -27,26 +27,26 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
   |target_identifier:{text1}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Text}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:text1}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@caption C1 l4
     *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:AAAAAAAAAAAAAAAA BBBBB CCCCCCCCCCC}
      {ignorable_delimiter:}}
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C4 l7
   |float_number:{2}
@@ -55,34 +55,34 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
   |target_identifier:{text2}
    *arguments_line C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:Text}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:text2}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    *normal_command@caption C1 l8
     *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:AAAAAAAAAAAAAAAA BBBBBB CCCCCCCCCCC}
      {ignorable_delimiter:}}
-   {ignorable_leading_space:\\n}
+   {ignorable_space:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l11
   |float_type:{Text}
   |global_command_number:{1}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:Text}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
 ';
 
 

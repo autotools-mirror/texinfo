@@ -35,7 +35,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
      {normal_text:ABC}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:aaa bb cc}
      {ignorable_delimiter:}}
    {normal_text:acronym.\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
      {normal_text:somebody}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:mali}
      {ignorable_delimiter:}}
    {normal_text:email.\\n}
@@ -91,15 +91,15 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    {normal_text:star.\\n}
    {normal_text:noindent}
    *normal_command@noindent l11
-   {ignorable_leading_space: }
+   {ignorable_space: }
    {normal_text:after noindent\\n}
    {normal_text:sp}
   *normal_command@sp C1 l12
   |misc_args:A{4}
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:4}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   *paragraph C5
    {normal_text:anchor}
    *normal_command@anchor C1 l13
@@ -113,9 +113,9 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    *index_entry_command@cindex C1 l14
    |index_entry:I{cp,1}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:index}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
 ';
 
 

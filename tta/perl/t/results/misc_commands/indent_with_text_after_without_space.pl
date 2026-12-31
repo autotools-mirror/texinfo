@@ -13,12 +13,12 @@ $result_tree_text{'indent_with_text_after_without_space'} = '*document_root C1
   *preamble C3
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:myvalue}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {raw:a}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
    *normal_command@indent l3
   *paragraph C1

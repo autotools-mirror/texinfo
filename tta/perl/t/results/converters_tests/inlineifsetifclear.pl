@@ -19,7 +19,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
      {normal_text:aaa}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:iclear first }
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -37,9 +37,9 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@set C1
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {raw:aaa}
-    {ignorable_leading_space:\\n}
+    {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifclear C2 l7
@@ -60,7 +60,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
      {normal_text:aaa}
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:ifset second }
      {ignorable_delimiter:}}
    {normal_text:.\\n}

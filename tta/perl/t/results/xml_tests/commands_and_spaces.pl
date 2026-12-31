@@ -13,35 +13,35 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   *before_beginning C2
    *normal_command@set C2
     *argument C2
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {raw:foo}
     *argument C3
-     {ignorable_leading_space:   }
+     {ignorable_space:   }
      {raw:some @value}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
   *preamble C4
    *normal_command@setfilename C1 l3
    |text_arg:{commands_and_spaces.info}
     *argument C3
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {normal_text:commands_and_spaces.info}
-     {ignorable_leading_space:  \\n}
+     {ignorable_space:  \\n}
    {empty_line:\\n}
    *normal_command@unmacro C1
     *argument C3
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {raw:ggg}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
    {empty_line:\\n}
  *normal_command@node C46 l7 {a}
  |node_number:{1}
  |target_identifier:{a}
   *arguments_line C4
    *argument C3
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C4
    |manual_content:A{2|2}
     {ignorable_delimiter:,}
@@ -54,36 +54,36 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
     {normal_text:(}
     {normal_text:c}
     {normal_text:)}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:(}
     {normal_text:d}
     {normal_text:)}
-    {ignorable_leading_space:   \\n}
+    {ignorable_space:   \\n}
   {empty_line:\\n}
   *normal_command@center C1 l9
    *argument C3
-    {ignorable_leading_space:  }
+    {ignorable_space:  }
     {normal_text:centered}
-    {ignorable_leading_space:  \\n}
+    {ignorable_space:  \\n}
   {empty_line:\\n}
   *normal_command@indent l11
-  {ignorable_leading_space:  }
+  {ignorable_space:  }
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:after indent.\\n}
   {empty_line:\\n}
   *normal_command@indent l13
-  {ignorable_leading_space:\\n}
+  {ignorable_space:\\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:line after indent\\n}
   {empty_line:\\n}
   *normal_command@indent l16
-  {ignorable_leading_space:  \\n}
+  {ignorable_space:  \\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:endof line with spaces line after indent\\n}
@@ -92,24 +92,24 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   |input_encoding_name:{utf-8}
    *argument C4
     {ignorable_delimiter:{}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C2
     {ignorable_delimiter:,}
     {normal_text:b}
    *argument C3
     {ignorable_delimiter:,}
     {normal_text:c}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C3
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:d}
    *argument C4
     {ignorable_delimiter:,}
     {normal_text:e}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {ignorable_delimiter:}}
   {normal_text:\\n}
   {empty_line:\\n}
@@ -117,42 +117,42 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   |input_encoding_name:{utf-8}
    *argument C4
     {ignorable_delimiter:{}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:a}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C3
     {ignorable_delimiter:,}
     {normal_text:b}
-    {ignorable_leading_space: \\n}
+    {ignorable_space: \\n}
    *argument C3
     {ignorable_delimiter:,}
     {normal_text:c}
-    {ignorable_leading_space: }
+    {ignorable_space: }
    *argument C3
     {ignorable_delimiter:,}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {normal_text:d}
    *argument C4
     {ignorable_delimiter:,}
     {normal_text:e}
-    {ignorable_leading_space: }
+    {ignorable_space: }
     {ignorable_delimiter:}}
   {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l24
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {normal_text:Note}
-     {ignorable_leading_space:  \\n}
+     {ignorable_space:  \\n}
    *paragraph C1
     {normal_text:Q\\n}
    *normal_command@end C1 l26
    |text_arg:{quotation}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:quotation}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@float C8 l28
   |float_number:{1}
@@ -161,20 +161,20 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   |target_identifier:{b}
    *arguments_line C2
     *argument C3
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {normal_text:ff}
-     {ignorable_leading_space: }
+     {ignorable_space: }
     *argument C4
      {ignorable_delimiter:,}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:b}
-     {ignorable_leading_space:   \\n}
+     {ignorable_space:   \\n}
    *paragraph C1
     {normal_text:f\\n}
    *normal_command@caption C1 l30
     *argument C4
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *paragraph C1
       {normal_text:In caption }
      {ignorable_delimiter:}}
@@ -186,39 +186,39 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
      *paragraph C1
       {normal_text:Short}
      {ignorable_delimiter:}}
-   {ignorable_leading_space:  }
+   {ignorable_space:  }
    *paragraph C1
     {normal_text:g.\\n}
    *normal_command@end C1 l32
    |text_arg:{float}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:float}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C2 l34
   |max_columns:{2}
    *arguments_line C1
     *argument C2
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      *normal_command@columnfractions C1 l34
      |misc_args:A{0.4|0.6}
       *argument C3
-       {ignorable_leading_space:  }
+       {ignorable_space:  }
        {normal_text:0.4  0.6}
-       {ignorable_leading_space:  \\n}
+       {ignorable_space:  \\n}
    *normal_command@end C1 l35
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C2 l37
   |max_columns:{2}
    *arguments_line C1
     *argument C8
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      *bracketed_arg C1 l37
       {normal_text:aa b}
      {normal_text:  }
@@ -231,71 +231,71 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
        {normal_text:cmd}
        {ignorable_delimiter:}}
      {normal_text:gg hh j}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
    *normal_command@end C1 l38
    |text_arg:{multitable}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:multitable}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
   *normal_command@verbatim C3 l40
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:  \\n}
+     {ignorable_space:  \\n}
    {raw:in verbatim @g \\n}
    *normal_command@end C1 l42
    |text_arg:{verbatim}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:verbatim}
-     {ignorable_leading_space: \\n}
+     {ignorable_space: \\n}
   {empty_line:\\n}
   *normal_command@tex C3 l44
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:  \\n}
+     {ignorable_space:  \\n}
    *rawpreformatted C1
     {normal_text:in tex\\n}
    *normal_command@end C1 l46
    |text_arg:{tex}
     *argument C3
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {normal_text:tex}
-     {ignorable_leading_space:  \\n}
+     {ignorable_space:  \\n}
   {empty_line:\\n}
   *normal_command@example C3 l48
    *arguments_line C1
     *argument C1
-     {ignorable_leading_space:  \\n}
+     {ignorable_space:  \\n}
    *preformatted C1
     {normal_text:in example\\n}
    *normal_command@end C1 l50
    |text_arg:{example}
     *argument C3
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      {normal_text:example}
-     {ignorable_leading_space:  \\n}
+     {ignorable_space:  \\n}
   {empty_line:\\n}
   *normal_command@table C3 l52
    *arguments_line C1
     *argument C3
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      *normal_command@strong l52
-     {ignorable_leading_space:  \\n}
+     {ignorable_space:  \\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l53
       *argument C3
-       {ignorable_leading_space:  }
+       {ignorable_space:  }
        {normal_text:in item}
-       {ignorable_leading_space: \\n}
+       {ignorable_space: \\n}
    *normal_command@end C1 l54
    |text_arg:{table}
     *argument C3
-     {ignorable_leading_space:   }
+     {ignorable_space:   }
      {normal_text:table}
-     {ignorable_leading_space:   \\n}
+     {ignorable_space:   \\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:T}
@@ -303,7 +303,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    |global_command_number:{1}
     *argument C4
      {ignorable_delimiter:{}
-     {ignorable_leading_space:  }
+     {ignorable_space:  }
      *paragraph C1
       {normal_text:a}
      {ignorable_delimiter:}}
@@ -314,11 +314,11 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    *normal_command@math C1 l58
     *argument C6
      {ignorable_delimiter:{}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:\\underline}
      *balanced_braces C1 l58
       {normal_text:{ a, b}}
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -337,46 +337,46 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
     *argument C11
-     {ignorable_leading_space: }
+     {ignorable_space: }
      *def_category C1
       *bracketed_arg C3 l62
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:truc}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l62
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:machin}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l62
-       {ignorable_leading_space: }
+       {ignorable_space: }
        {normal_text:bidule}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l62
-       {ignorable_leading_space:  }
+       {ignorable_space:  }
        {normal_text:chose}
-       {ignorable_leading_space: }
+       {ignorable_space: }
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l62
-       {ignorable_leading_space:  }
+       {ignorable_space:  }
        {normal_text:arg}
-       {ignorable_leading_space: }
-     {ignorable_leading_space:\\n}
+       {ignorable_space: }
+     {ignorable_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:T\\n}
    *normal_command@end C1 l64
    |text_arg:{deffn}
     *argument C3
-     {ignorable_leading_space: }
+     {ignorable_space: }
      {normal_text:deffn}
-     {ignorable_leading_space:\\n}
+     {ignorable_space:\\n}
   {empty_line:\\n}
 ';
 
