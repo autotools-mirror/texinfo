@@ -48,11 +48,14 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >macro_expansion<start;1><p:15>
     >*macro_call@macroone C3
      >{space_after_cmd_before_arg: }
-     >*argument C1
-      >{raw:first arg}
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{raw:first arg}
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:second arg}
+      >{ignorable_delimiter:}}
   *normal_command@verbatim C3 l9:@macroone
    *arguments_line C1
     *argument C1
@@ -72,8 +75,10 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2><p:18>
     >*macro_call@macroone C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:aaa @samp{a macro , } bbb}
+      >{ignorable_delimiter:}}
    *normal_command@samp C1 l11:@macroone
     *argument C3
      {ignorable_delimiter:{}
@@ -118,11 +123,14 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;4><p:16>
     >*macro_call@macroone C2
-     >*argument C1
-      >{raw:first arg}
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{raw:first arg}
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:@macroone{nested second arg}}
+      >{ignorable_delimiter:}}
   *normal_command@verbatim C3 l15:@macroone
    *arguments_line C1
     *argument C1
@@ -142,17 +150,20 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;5><p:15>
     >*macro_call@macroone C2
-     >*argument C1
+     >*argument C2
+      >{ignorable_delimiter:{}
       >{raw:first , arg}
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<1><p:6>
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:{} \\ }
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<2>
       >>macro_arg_escape_backslash<3><p:1>
       >>macro_arg_escape_backslash<4><p:3>
+      >{ignorable_delimiter:}}
   *normal_command@verbatim C3 l17:@macroone
    *arguments_line C1
     *argument C1
@@ -172,11 +183,14 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;6><p:16>
     >*macro_call@macroone C2
-     >*argument C1
-      >{raw:arg 1\\n\\nnow}
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{raw:arg 1\\n\\nnow}
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:arg3\\n\\n}
+      >{ignorable_delimiter:}}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:now and \\n}

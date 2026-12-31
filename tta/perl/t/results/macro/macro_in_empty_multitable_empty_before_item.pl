@@ -41,7 +41,9 @@ $result_tree_text{'macro_in_empty_multitable_empty_before_item'} = '*document_ro
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@emptymacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1>
    *normal_command@end C1 l5
    |text_arg:{multitable}

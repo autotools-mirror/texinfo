@@ -45,9 +45,11 @@ $result_tree_text{'arobase_brace_in_macro_call'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@simplemac C1
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: }
       >{raw:@{ , @} }
+      >{ignorable_delimiter:}}
    *normal_command@{
    {normal_text: , }
    *normal_command@}
@@ -61,9 +63,11 @@ $result_tree_text{'arobase_brace_in_macro_call'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@simplemac C1
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: }
       >{raw:@}
+      >{ignorable_delimiter:}}
    *normal_command@|
    {normal_text:\\n}
    {normal_text:second: | , }

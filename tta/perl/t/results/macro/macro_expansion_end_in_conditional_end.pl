@@ -41,7 +41,9 @@ $result_tree_text{'macro_expansion_end_in_conditional_end'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@beginendcond C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l9:@beginendcond
      >*arguments_line C1

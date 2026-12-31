@@ -45,7 +45,9 @@ $result_tree_text{'protect_comma_source_mark'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:9>
     >*macro_call@vvv C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    *normal_command@comma C1
     *argument C2
      {ignorable_delimiter:{}

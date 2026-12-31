@@ -36,7 +36,9 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;1><p:2>
       >*macro_call@clearargendignored C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
     *argument C2
      {ignorable_delimiter:,}
      >SOURCEMARKS
@@ -54,7 +56,9 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;2><p:2>
       >*macro_call@clearargendignored C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
     *argument C3
      {ignorable_delimiter:,}
      >SOURCEMARKS

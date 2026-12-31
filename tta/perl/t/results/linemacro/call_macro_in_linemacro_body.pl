@@ -80,11 +80,14 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
       >{ignorable_delimiter:}}
    >macro_expansion<start;1><p:1>
     >*macro_call@mymacro C2
-     >*argument C1
-      >{raw:@code{}\\n@var{something}\\nnow second arg: gg }
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{raw:@code{}\\n@var{something}\\nnow second arg: gg }
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:yy \\n  zz}
+      >{ignorable_delimiter:}}
   *normal_command@table C4 l14:@mymacro
    *arguments_line C1
     *argument C3

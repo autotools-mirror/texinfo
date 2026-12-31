@@ -36,7 +36,9 @@ $result_tree_text{'empty_macro_no_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@foo C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;2>
 ';
 

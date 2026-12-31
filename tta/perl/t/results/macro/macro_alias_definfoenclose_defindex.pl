@@ -72,8 +72,10 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@phooindex C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:maa}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1><p:7>
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l12
@@ -296,8 +298,10 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;4>
     >*macro_call@phooindex C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:mmm}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;4><p:7>
   {empty_line:\\n}
   *normal_command@printindex C1 l54

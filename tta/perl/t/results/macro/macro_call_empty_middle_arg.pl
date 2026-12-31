@@ -47,14 +47,18 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@threea C3
-     >*argument C1
-      >{raw:j}
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{raw:j}
+     >*argument C3
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:k}
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:l}
+      >{ignorable_delimiter:}}
    {normal_text:second k,\\n}
    {normal_text:third l,\\n}
    >SOURCEMARKS
@@ -65,13 +69,17 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@threea C3
-     >*argument C1
-      >{raw:m}
-     >*argument C1
-      >{ignorable_leading_space: }
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{raw:m}
+     >*argument C2
+      >{ignorable_delimiter:,}
+      >{ignorable_leading_space: }
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:n}
+      >{ignorable_delimiter:}}
    {normal_text:second ,\\n}
    {normal_text:third n,\\n}
    >SOURCEMARKS
@@ -82,11 +90,15 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;3>
     >*macro_call@threea C3
-     >*argument C1
+     >*argument C2
+      >{ignorable_delimiter:{}
       >{raw:o}
-     >*argument
      >*argument C1
+      >{ignorable_delimiter:,}
+     >*argument C3
+      >{ignorable_delimiter:,}
       >{raw:p}
+      >{ignorable_delimiter:}}
    {normal_text:second ,\\n}
    {normal_text:third p,\\n}
    >SOURCEMARKS

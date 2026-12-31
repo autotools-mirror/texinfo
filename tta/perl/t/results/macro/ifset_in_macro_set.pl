@@ -37,9 +37,11 @@ $result_tree_text{'ifset_in_macro_set'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@note C1
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space:\\n}
       >{raw:arg\\n}
+      >{ignorable_delimiter:}}
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l9:@note
      >*arguments_line C1

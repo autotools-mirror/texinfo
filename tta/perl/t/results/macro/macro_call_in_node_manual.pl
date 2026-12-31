@@ -119,7 +119,9 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;1>
       >*macro_call@openbrace C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      >macro_expansion<end;1><p:1>
      {normal_text:a_man}
      {normal_text:)}
@@ -135,7 +137,9 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;2>
       >*macro_call@openbracetext C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:begin}
      >SOURCEMARKS
      >macro_expansion<end;2><p:5>
@@ -154,7 +158,9 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;3>
       >*macro_call@openbracetext C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:begin}
      >SOURCEMARKS
      >macro_expansion<end;3><p:5>
@@ -172,13 +178,17 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;4>
       >*macro_call@openbracetext C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:beginlast}
      >SOURCEMARKS
      >macro_expansion<end;4><p:5>
      >macro_expansion<start;5><p:5>
       >*macro_call@manualnameend C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      >macro_expansion<end;5><p:9>
      {normal_text:)}
     {normal_text:::}
@@ -196,7 +206,9 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;6><p:3>
       >*macro_call@manualnameendbrace C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:)}
      >SOURCEMARKS
      >macro_expansion<end;6><p:1>
@@ -214,7 +226,9 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;7>
       >*macro_call@openbracetext C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:begin}
      >SOURCEMARKS
      >macro_expansion<end;7><p:5>
@@ -222,7 +236,9 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;8>
       >*macro_call@manualnameendbrace C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
       *argument C3
        {ignorable_delimiter:{}
        {normal_text:in code}
@@ -246,7 +262,9 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;9><p:3>
       >*macro_call@manualnameendbracespace C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:)}
      {normal_text:    }
      >SOURCEMARKS
@@ -267,7 +285,9 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;10><p:3>
       >*macro_call@manualnameendbracespacetext C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:)}
      {normal_text:  }
      {normal_text:mynodeand after}

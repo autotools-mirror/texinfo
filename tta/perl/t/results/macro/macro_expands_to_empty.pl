@@ -36,15 +36,19 @@ $result_tree_text{'macro_expands_to_empty'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@foo C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1>
   *paragraph C1
    {normal_text:aa\\n}
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@foo C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:aa}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:2>
 ';
 

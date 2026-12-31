@@ -43,11 +43,15 @@ $result_tree_text{'macro_for_dot_in_menu_not_separator'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;1><p:4>
       >*macro_call@macrodot C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      >macro_expansion<end;1><p:5>
      >macro_expansion<start;2><p:10>
       >*macro_call@macrodot C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
     {normal_text:. }
     >SOURCEMARKS
     >macro_expansion<end;2><p:1>

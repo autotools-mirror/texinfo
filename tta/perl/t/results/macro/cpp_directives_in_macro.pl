@@ -38,9 +38,11 @@ $result_tree_text{'cpp_directives_in_macro'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@simplemacro C1
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space:\\n}
       >{raw:#line 100 "in_arg_file"\\n\\n@unknownin\\n}
+      >{ignorable_delimiter:}}
   {empty_line:\\n}
   {empty_line:\\n}
   >SOURCEMARKS

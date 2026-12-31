@@ -38,7 +38,9 @@ $result_tree_text{'test_image'} = '*document_root C3
      >SOURCEMARKS
      >macro_expansion<start;1><p:17>
       >*macro_call@files-char C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      *normal_command@image C5 l9:@files-char
      |input_encoding_name:{utf-8}
       *argument C13
@@ -203,7 +205,9 @@ $result_tree_text{'test_image'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
    >*macro_call@files-char C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   *normal_command@image C5 l15:@files-char
   |input_encoding_name:{utf-8}
    *argument C13
@@ -358,7 +362,9 @@ $result_tree_text{'test_image'} = '*document_root C3
     >SOURCEMARKS
     >macro_expansion<start;3>
      >*macro_call@files-char C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
     *normal_command@image C5 l21:@files-char
     |input_encoding_name:{utf-8}
      *argument C13
@@ -515,7 +521,9 @@ $result_tree_text{'test_image'} = '*document_root C3
     >SOURCEMARKS
     >macro_expansion<start;4>
      >*macro_call@files-char C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Image with commands}
@@ -664,7 +672,9 @@ $result_tree_text{'test_image'} = '*document_root C3
      >SOURCEMARKS
      >macro_expansion<start;5><p:1>
       >*macro_call@files-char C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      *normal_command@image C5 l27:@files-char
      |input_encoding_name:{utf-8}
       *argument C13

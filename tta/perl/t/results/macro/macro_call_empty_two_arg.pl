@@ -42,7 +42,9 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@twoa C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    {normal_text:second ,\\n}
    >SOURCEMARKS
    >macro_expansion<end;1><p:8>
@@ -52,8 +54,10 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@twoa C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: }
+      >{ignorable_delimiter:}}
    {normal_text:second ,\\n}
    >SOURCEMARKS
    >macro_expansion<end;2><p:8>
@@ -63,9 +67,12 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;3>
     >*macro_call@twoa C2
-     >*argument
      >*argument C1
+      >{ignorable_delimiter:{}
+     >*argument C3
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
+      >{ignorable_delimiter:}}
    {normal_text:second ,\\n}
    >SOURCEMARKS
    >macro_expansion<end;3><p:8>
@@ -75,9 +82,12 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;4>
     >*macro_call@twoa C2
-     >*argument C1
+     >*argument C2
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: }
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:,}
+      >{ignorable_delimiter:}}
    {normal_text:second ,\\n}
    >SOURCEMARKS
    >macro_expansion<end;4><p:8>
@@ -87,10 +97,13 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;5>
     >*macro_call@twoa C2
-     >*argument C1
+     >*argument C2
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: }
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
+      >{ignorable_delimiter:}}
    {normal_text:second ,\\n}
    >SOURCEMARKS
    >macro_expansion<end;5><p:8>
@@ -100,10 +113,13 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;6>
     >*macro_call@twoa C2
-     >*argument C1
+     >*argument C2
+      >{ignorable_delimiter:{}
       >{raw:g}
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
+      >{ignorable_delimiter:}}
    {normal_text:second ,\\n}
    >SOURCEMARKS
    >macro_expansion<end;6><p:8>
@@ -113,9 +129,12 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;7>
     >*macro_call@twoa C2
-     >*argument C1
+     >*argument C2
+      >{ignorable_delimiter:{}
       >{raw:h}
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:,}
+      >{ignorable_delimiter:}}
    {normal_text:second ,\\n}
    >SOURCEMARKS
    >macro_expansion<end;7><p:8>
@@ -125,10 +144,13 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;8>
     >*macro_call@twoa C2
-     >*argument
-     >*argument C2
+     >*argument C1
+      >{ignorable_delimiter:{}
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:i}
+      >{ignorable_delimiter:}}
    {normal_text:second i,\\n}
    >SOURCEMARKS
    >macro_expansion<end;8><p:9>
@@ -138,11 +160,14 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;9>
     >*macro_call@twoa C2
-     >*argument C1
-      >{ignorable_leading_space: }
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_leading_space: }
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:j}
+      >{ignorable_delimiter:}}
    {normal_text:second j,\\n}
    >SOURCEMARKS
    >macro_expansion<end;9><p:9>
@@ -152,9 +177,12 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;10>
     >*macro_call@twoa C2
-     >*argument
      >*argument C1
+      >{ignorable_delimiter:{}
+     >*argument C3
+      >{ignorable_delimiter:,}
       >{raw:k}
+      >{ignorable_delimiter:}}
    {normal_text:second k,\\n}
    >SOURCEMARKS
    >macro_expansion<end;10><p:9>
@@ -164,10 +192,13 @@ $result_tree_text{'macro_call_empty_two_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;11>
     >*macro_call@twoa C2
-     >*argument C1
+     >*argument C2
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: }
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:,}
       >{raw:l}
+      >{ignorable_delimiter:}}
    {normal_text:second l,\\n}
    >SOURCEMARKS
    >macro_expansion<end;11><p:9>

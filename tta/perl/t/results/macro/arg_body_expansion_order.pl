@@ -57,8 +57,10 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@redefineothermacro C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:@othermacro{}}
+      >{ignorable_delimiter:}}
    *normal_command@unmacro C1
     *argument C3
      {ignorable_leading_space: }
@@ -84,7 +86,9 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@othermacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:9>
    >macro_expansion<end;1><p:9>
 ';

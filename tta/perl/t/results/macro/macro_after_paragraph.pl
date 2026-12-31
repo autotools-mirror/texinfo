@@ -34,7 +34,9 @@ $result_tree_text{'macro_after_paragraph'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;1>
    >*macro_call@mymacro C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   *paragraph C1
    {normal_text:after end of line\\n}
    >SOURCEMARKS

@@ -58,7 +58,9 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;1><p:2>
        >*macro_call@simple C1
-        >*argument
+        >*argument C2
+         >{ignorable_delimiter:{}
+         >{ignorable_delimiter:}}
       >macro_expansion<end;1><p:4>
      {normal_text: }
      *bracketed_arg C1 l9
@@ -66,7 +68,9 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;2><p:2>
        >*macro_call@simple C1
-        >*argument
+        >*argument C2
+         >{ignorable_delimiter:{}
+         >{ignorable_delimiter:}}
       >macro_expansion<end;2><p:4>
      {normal_text: }
      *bracketed_arg C3 l9
@@ -80,7 +84,9 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;3><p:1>
        >*macro_call@simple C1
-        >*argument
+        >*argument C2
+         >{ignorable_delimiter:{}
+         >{ignorable_delimiter:}}
       >macro_expansion<end;3><p:3>
      {normal_text: }
      *bracketed_arg C3 l9
@@ -90,8 +96,10 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;4><p:2>
        >*macro_call@endbrace C1
-        >*argument C1
+        >*argument C3
+         >{ignorable_delimiter:{}
          >{raw:@code{l}}
+         >{ignorable_delimiter:}}
       *normal_command@code C1 l9:@endbrace
        *argument C3
         {ignorable_delimiter:{}
@@ -106,8 +114,10 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;5><p:2>
        >*macro_call@endbrace C1
-        >*argument C1
+        >*argument C3
+         >{ignorable_delimiter:{}
          >{raw:T}
+         >{ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *multitable_body C1
     *row C5

@@ -53,11 +53,15 @@ $result_tree_text{'expansion_order'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@bidule C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:ab}
+      >{ignorable_delimiter:}}
    >macro_expansion<start;2>
     >*macro_call@machin C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:6>
    >macro_expansion<end;1><p:6>
   {empty_line:\\n}

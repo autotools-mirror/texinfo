@@ -34,7 +34,9 @@ $result_tree_text{'macro_before_specific_line_command_args'} = '*document_root C
      >SOURCEMARKS
      >macro_expansion<start;1>
       >*macro_call@cpfn C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:cp fn}
      >SOURCEMARKS
      >macro_expansion<end;1><p:5>

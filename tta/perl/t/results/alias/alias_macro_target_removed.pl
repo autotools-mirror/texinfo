@@ -45,8 +45,10 @@ $result_tree_text{'alias_macro_target_removed'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@mystrong C1
     >|alias_of:{new}
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:aa}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1><p:6>
   {empty_line:\\n}
   *normal_command@unmacro C1

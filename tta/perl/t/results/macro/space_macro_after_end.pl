@@ -42,7 +42,9 @@ $result_tree_text{'space_macro_after_end'} = '*document_root C1
       >SOURCEMARKS
       >macro_expansion<start;1><p:1>
        >*macro_call@spaces C1
-        >*argument
+        >*argument C2
+         >{ignorable_delimiter:{}
+         >{ignorable_delimiter:}}
       >macro_expansion<end;1><p:3>
 ';
 

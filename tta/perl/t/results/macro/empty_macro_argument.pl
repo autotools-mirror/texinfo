@@ -35,23 +35,31 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@mymacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1><p:4>
    >macro_expansion<start;2><p:5>
     >*macro_call@mymacro C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: }
+      >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:9>
    >macro_expansion<start;3><p:10>
     >*macro_call@mymacro C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space:  }
+      >{ignorable_delimiter:}}
    >macro_expansion<end;3><p:14>
    >macro_expansion<start;4><p:15>
     >*macro_call@mymacro C1
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space:  }
       >{raw:x}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;4><p:19>
   {empty_line:\\n}
   *normal_command@macro C3 l7
@@ -79,23 +87,31 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;5>
     >*macro_call@mytwo C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;5><p:2>
    >macro_expansion<start;6><p:3>
     >*macro_call@mytwo C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: }
+      >{ignorable_delimiter:}}
    >macro_expansion<end;6><p:5>
    >macro_expansion<start;7><p:6>
     >*macro_call@mytwo C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space:  }
+      >{ignorable_delimiter:}}
    >macro_expansion<end;7><p:8>
    >macro_expansion<start;8><p:9>
     >*macro_call@mytwo C1
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space:  }
       >{raw:x}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;8><p:12>
 ';
 

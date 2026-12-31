@@ -35,7 +35,9 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@mymac C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    *normal_command@set C2
     *argument C2
      {ignorable_leading_space:  }
@@ -70,7 +72,9 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
    >SOURCEMARKS
    >macro_expansion<start;2><p:1>
     >*macro_call@mycontents C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    *normal_command@contents C1 l11:@mycontents
    |global_command_number:{1}
     *argument C2

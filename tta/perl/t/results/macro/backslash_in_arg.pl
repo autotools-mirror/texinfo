@@ -62,10 +62,12 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;2>
    >*macro_call@funindex C1
-    >*argument C1
+    >*argument C3
+     >{ignorable_delimiter:{}
      >{raw:\\r}
      >>SOURCEMARKS
      >>macro_arg_escape_backslash<1>
+     >{ignorable_delimiter:}}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:\\\\q}
@@ -93,8 +95,10 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;4>
    >*macro_call@funindex C1
-    >*argument C1
+    >*argument C3
+     >{ignorable_delimiter:{}
      >{raw:\\r}
+     >{ignorable_delimiter:}}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:\\q}

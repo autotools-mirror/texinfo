@@ -30,7 +30,9 @@ $result_tree_text{'macro_for_ignored_line_command'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@pagemacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
   *normal_command@page C1
    *argument C3
     {ignorable_leading_space: }

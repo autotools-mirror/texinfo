@@ -38,7 +38,9 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@vvv C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    *normal_command@hashchar C1
     *argument C2
      {ignorable_delimiter:{}
@@ -72,7 +74,9 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@machash C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    *normal_command@hashchar C1
    >SOURCEMARKS
    >macro_expansion<end;2>
@@ -111,8 +115,10 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    >SOURCEMARKS
    >macro_expansion<start;3><p:1>
     >*macro_call@numberfileflag C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:900}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;3><p:16>
   {empty_line:\\n}
   *normal_command@set C2

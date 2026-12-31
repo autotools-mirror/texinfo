@@ -97,7 +97,9 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@macr C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1><p:12>
   {empty_line:\\n}
   *paragraph C2
@@ -138,7 +140,9 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@macrtwo C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    {normal_text:# line 666 "x"\\n}
    >SOURCEMARKS
    >macro_expansion<end;2><p:14>

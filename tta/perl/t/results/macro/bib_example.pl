@@ -1019,8 +1019,10 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >include<end;1>
    >macro_expansion<start;1>
     >*macro_call@mybibuselist C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:References}
+      >{ignorable_delimiter:}}
     *argument C3
      {ignorable_leading_space: }
      {raw:%% my-bib-macros.texi ends here}
@@ -1043,8 +1045,10 @@ $result_tree_text{'bib_example'} = '*document_root C9
        >{ignorable_space_after:\\n}
    >macro_expansion<start;2>
     >*macro_call@mybibsetrefnode C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:References}
+      >{ignorable_delimiter:}}
     *argument C2
      {ignorable_leading_space: }
      {raw:mybiblist}
@@ -1110,7 +1114,9 @@ $result_tree_text{'bib_example'} = '*document_root C9
      >SOURCEMARKS
      >macro_expansion<start;3>
       >*macro_call@mybibnode C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      >value_expansion<start;1>{References}
       >*normal_command@value C1
        >*argument C3
@@ -1157,8 +1163,10 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >SOURCEMARKS
    >macro_expansion<start;4><p:33>
     >*macro_call@mybibcite C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:LaTeX2e}
+      >{ignorable_delimiter:}}
    >ignored_conditional_block<2><p:33>
     >*normal_command@ifclear C3 bib-example.texi:l43:@mybibcite
      >*arguments_line C1
@@ -1190,11 +1198,14 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >SOURCEMARKS
    >macro_expansion<start;5>
     >*macro_call@mybibmakeref C2
-     >*argument C1
-      >{raw:@mybibnode{}}
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{raw:@mybibnode{}}
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:LaTeX2e}
+      >{ignorable_delimiter:}}
    *normal_command@ref C2 bib-example.texi:l43:@mybibmakeref
     *argument C2
     |node_content:A{1|1}
@@ -1203,7 +1214,9 @@ $result_tree_text{'bib_example'} = '*document_root C9
      >SOURCEMARKS
      >macro_expansion<start;6><p:1>
       >*macro_call@mybibnode C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      >value_expansion<start;2><p:1>{References}
       >*normal_command@value C1
        >*argument C3
@@ -1242,7 +1255,9 @@ $result_tree_text{'bib_example'} = '*document_root C9
     >SOURCEMARKS
     >macro_expansion<start;7><p:1>
      >*macro_call@mybibnode C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
     >value_expansion<start;3><p:1>{References}
      >*normal_command@value C1
       >*argument C3
@@ -1278,8 +1293,10 @@ $result_tree_text{'bib_example'} = '*document_root C9
     >SOURCEMARKS
     >macro_expansion<start;8><p:1>
      >*macro_call@mybibitem C1
-      >*argument C1
+      >*argument C3
+       >{ignorable_delimiter:{}
        >{raw:LaTeX2e}
+       >{ignorable_delimiter:}}
     >ignored_conditional_block<3><p:1>
      >*normal_command@ifclear C5 bib-example.texi:l51:@mybibitem
       >*arguments_line C1

@@ -37,8 +37,10 @@ $result_tree_text{'protect_colon_source_mark'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:9>
     >*macro_call@klm C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:nop}
+      >{ignorable_delimiter:}}
    *normal_command@asis C1
     *argument C3
      {ignorable_delimiter:{}

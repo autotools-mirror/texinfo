@@ -48,7 +48,9 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@conditionals C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >expanded_conditional_command<start;1>
     >*normal_command@ifset C1 l15:@conditionals
      >*arguments_line C1
@@ -110,7 +112,9 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;2>
    >*macro_call@conditionals C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   >expanded_conditional_command<start;3>
    >*normal_command@ifset C1 l19:@conditionals
     >*arguments_line C1
@@ -172,7 +176,9 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;3>
    >*macro_call@conditionals C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   >ignored_conditional_block<3>
    >*normal_command@ifset C8 l23:@conditionals
     >*arguments_line C1
@@ -208,7 +214,9 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;4>
    >*macro_call@conditionals C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   >ignored_conditional_block<4>
    >*normal_command@ifset C8 l27:@conditionals
     >*arguments_line C1

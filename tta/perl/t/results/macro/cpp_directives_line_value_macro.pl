@@ -38,7 +38,9 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@vvv C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1><p:15>
   {empty_line:\\n}
   *normal_command@macro C3 cpp_directives_line_value_macro.texi:l8
@@ -66,7 +68,9 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@machash C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:1>
   {empty_line:\\n}
   *normal_command@macro C3 cpp_directives_line_value_macro.texi:l14
@@ -95,8 +99,10 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;3><p:2>
     >*macro_call@numberfileflag C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:900}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;3><p:17>
   {empty_line:\\n}
   *normal_command@set C2

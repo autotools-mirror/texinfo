@@ -56,12 +56,16 @@ $result_tree_text{'double_macro_expansion_in_set_arg_comment'} = '*document_root
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@callmymac C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:flag}
+      >{ignorable_delimiter:}}
    >macro_expansion<start;2><p:1>
     >*macro_call@mymac C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:flag}
+      >{ignorable_delimiter:}}
    *normal_command@set C2
     *argument C2
      {ignorable_leading_space: }

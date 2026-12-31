@@ -39,17 +39,23 @@ $result_tree_text{'macro_in_menu_comment_like_entry'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@emptystring C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      >macro_expansion<end;1><p:1>
      >macro_expansion<start;2><p:3>
       >*macro_call@emptystring C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      >macro_expansion<end;2><p:3>
      *normal_command@b C1 l7
      >SOURCEMARKS
      >macro_expansion<start;4>
       >*macro_call@emptystring C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      >macro_expansion<end;4>
       *argument C3
        {ignorable_delimiter:{}
@@ -57,7 +63,9 @@ $result_tree_text{'macro_in_menu_comment_like_entry'} = '*document_root C1
        >SOURCEMARKS
        >macro_expansion<start;3><p:1>
         >*macro_call@emptystring C1
-         >*argument
+         >*argument C2
+          >{ignorable_delimiter:{}
+          >{ignorable_delimiter:}}
        >macro_expansion<end;3><p:1>
        {ignorable_delimiter:}}
      {normal_text:: }

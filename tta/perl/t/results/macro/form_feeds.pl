@@ -61,12 +61,15 @@ $result_tree_text{'form_feeds'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@mymacro C3
      >{space_after_cmd_before_arg:  \\f}
-     >*argument C2
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: \\f }
       >{raw:arg1\\f}
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space:\\f }
       >{raw:arg2}
+      >{ignorable_delimiter:}}
   {empty_line:\\f}
   {spaces_before_paragraph: }
   *paragraph C1

@@ -82,12 +82,14 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@macrothree C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:@verb{% @macrotwo %}\\n@c @macrofour\\n@pagesizes 4 @macrofour{}\\n@headings doubleafter @macrofour{}\\n@verbatim\\n@macrotwo\\n@end verbatim\\n@ignore\\n@macrofour\\n@end ignore\\n@macro macroseven {truc}\\n@emph{\\truc\\}\\n@end macro\\nmacroseven defined\\n@ifinfo\\n@macrofour\\n@end ifinfo\\n@iftex\\n@macrotwo{aa,bb}\\n@end iftex\\n@macrofour{}\\n}
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<1><p:192>
       >>macro_arg_escape_backslash<2><p:197>
       >>macro_arg_escape_backslash<3><p:280>
+      >{ignorable_delimiter:}}
   *paragraph C11
    *normal_command@verb C1 l38:@macrothree
     *argument C5
@@ -109,7 +111,9 @@ $result_tree_text{'complex_argument'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;2><p:2>
       >*macro_call@macrofour C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    {normal_text:2\\n}
    {normal_text:3\\n}
@@ -124,7 +128,9 @@ $result_tree_text{'complex_argument'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;3><p:12>
       >*macro_call@macrofour C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    {normal_text:2\\n}
    {normal_text:3\\n}
@@ -204,7 +210,9 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;4>
     >*macro_call@macrofour C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    {normal_text:2\\n}
    {normal_text:3\\n}
    {normal_text:4\\n}
@@ -221,8 +229,10 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;5><p:16>
     >*macro_call@macroseven C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:aaa}
+      >{ignorable_delimiter:}}
    *normal_command@emph C1 l41:@macroseven
    >SOURCEMARKS
    >macro_expansion<end;5>

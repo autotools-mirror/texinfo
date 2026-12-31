@@ -57,11 +57,15 @@ $result_tree_text{'macro_in_macro_arg_simpler'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@macrothree C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:@macrooneone{}text for macro2}
+      >{ignorable_delimiter:}}
    >macro_expansion<start;2>
     >*macro_call@macrooneone C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:9>
    {normal_text:&&&& \\n}
    >SOURCEMARKS

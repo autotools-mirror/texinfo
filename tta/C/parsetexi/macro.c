@@ -423,6 +423,10 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
 
   args_total = formal_args_list->number;
 
+  ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
+  text_append_n (open_brace->e.text, "{", 1);
+  add_to_contents_as_array (argument, open_brace);
+
   /* *pline is '{', advance past the open brace, start at braces_level = 1 */
   pline++;
   whitespaces_len = strspn (pline, whitespace_chars);
@@ -495,8 +499,13 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
           if (braces_level > 0)
             text_append_n (arg, sep, 1);
           else
-            /* end of arguments */
-            remove_empty_content (argument);
+            {
+              ELEMENT *close_brace = new_text_element (ET_ignorable_delimiter);
+              text_append_n (close_brace->e.text, "}", 1);
+              add_to_contents_as_array (argument, close_brace);
+              /* end of arguments */
+              remove_empty_content (argument);
+            }
           pline = sep + 1;
           break;
         case ',':
@@ -515,6 +524,11 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
                   argument = new_element (ET_argument);
                   argument_content = new_text_element (ET_raw);
                   add_to_element_contents (current, argument);
+
+                  ELEMENT *comma_e = new_text_element (ET_ignorable_delimiter);
+                  text_append_n (comma_e->e.text, ",", 1);
+                  add_to_contents_as_array (argument, comma_e);
+
                   args_nr++;
                   arg = argument_content->e.text;
                   pline += strspn (pline, whitespace_chars);

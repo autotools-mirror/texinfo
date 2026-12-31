@@ -45,8 +45,10 @@ $result_tree_text{'alias_of_macro_before_macro'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@mymacro C1
     >|alias_of:{new}
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:tt}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1><p:10>
 ';
 

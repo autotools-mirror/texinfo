@@ -39,7 +39,9 @@ $result_tree_text{'simple_imbricated_macro_rmacro'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@truc C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    *normal_command@rmacro C3 l8:@truc
    |formal_args:A{}
    |macro_name:{bidule}
@@ -67,7 +69,9 @@ $result_tree_text{'simple_imbricated_macro_rmacro'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*rmacro_call@bidule C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:7>
 ';
 

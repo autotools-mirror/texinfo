@@ -38,7 +38,9 @@ $result_tree_text{'protect_first_parenthesis_source_mark'} = '*document_root C1
     >SOURCEMARKS
     >macro_expansion<start;1><p:1>
      >*macro_call@vvv C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
     *normal_command@asis C1
      *argument C3
       {ignorable_delimiter:{}

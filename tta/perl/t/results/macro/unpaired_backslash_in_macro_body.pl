@@ -38,7 +38,9 @@ $result_tree_text{'unpaired_backslash_in_macro_body'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@mymacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    {normal_text:not paired\\n}
    >SOURCEMARKS
    >macro_expansion<end;1><p:10>

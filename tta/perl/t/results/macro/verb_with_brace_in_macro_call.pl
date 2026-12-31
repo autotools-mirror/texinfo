@@ -46,11 +46,14 @@ $result_tree_text{'verb_with_brace_in_macro_call'} = '*document_root C1
    >macro_expansion<start;1><p:1>
     >*macro_call@mycommand C3
      >{space_after_cmd_before_arg: }
-     >*argument C1
-      >{raw:@verb{: in }}
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{raw:@verb{: in }}
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:verb :}
+      >{ignorable_delimiter:}}
   *paragraph C1
    *normal_command@verb C1 l6:@mycommand
     *argument C6

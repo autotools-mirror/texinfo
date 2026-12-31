@@ -52,7 +52,9 @@ $result_tree_text{'macro_in_def_delimiters'} = '*document_root C1
        >SOURCEMARKS
        >macro_expansion<start;1><p:3>
         >*macro_call@string C1
-         >*argument
+         >*argument C2
+          >{ignorable_delimiter:{}
+          >{ignorable_delimiter:}}
      {delimiter:(}
      *def_arg C1
       *def_line_arg C1
@@ -73,7 +75,9 @@ $result_tree_text{'macro_in_def_delimiters'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;2><p:1>
       >*macro_call@string C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      *def_arg C1
       *def_line_arg C1
        {normal_text:aa}
@@ -95,7 +99,9 @@ $result_tree_text{'macro_in_def_delimiters'} = '*document_root C1
        >SOURCEMARKS
        >macro_expansion<start;3><p:2>
         >*macro_call@string C1
-         >*argument
+         >*argument C2
+          >{ignorable_delimiter:{}
+          >{ignorable_delimiter:}}
      {delimiter:(}
      *def_arg C1
       *def_line_arg C1
@@ -111,7 +117,9 @@ $result_tree_text{'macro_in_def_delimiters'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;4><p:1>
       >*macro_call@string C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      *def_arg C1
       *def_line_arg C1
        {normal_text:aa}

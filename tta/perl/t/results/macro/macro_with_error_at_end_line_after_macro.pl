@@ -34,8 +34,10 @@ $result_tree_text{'macro_with_error_at_end_line_after_macro'} = '*document_root 
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@witherror C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:aaa}
+      >{ignorable_delimiter:}}
   *normal_command@center C1 l5:@witherror
    *argument C1
     {ignorable_leading_space:\\n}

@@ -41,7 +41,9 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse_else'} = '*document
      >SOURCEMARKS
      >macro_expansion<start;1><p:9>
       >*macro_call@endcallinignoredinlineelse C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
     *elided_brace_command_arg C2
      {raw: ignored after}
      >SOURCEMARKS

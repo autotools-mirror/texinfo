@@ -32,7 +32,9 @@ $result_tree_text{'leading_spaces_no_ignore'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@mymacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
   *paragraph C2
    {normal_text:Some  here\\n}
    {normal_text:  text\\n}

@@ -35,8 +35,10 @@ $result_tree_text{'macro_expansion_in_set_comment'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@mymac C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:v}
+      >{ignorable_delimiter:}}
    *normal_command@set C2
     *argument C2
      {ignorable_leading_space: }

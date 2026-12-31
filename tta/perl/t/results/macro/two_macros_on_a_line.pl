@@ -65,11 +65,15 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@mymacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1><p:10>
    >macro_expansion<start;2><p:11>
     >*macro_call@mymacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;2><p:21>
   {empty_line:\\n}
   *paragraph C8
@@ -87,7 +91,9 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
    >macro_expansion<end;3><p:10>
    >macro_expansion<start;4><p:11>
     >*macro_call@mymacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;4><p:21>
   {empty_line:\\n}
   *paragraph C8
@@ -102,7 +108,9 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;5>
     >*macro_call@mymacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;5><p:10>
    >macro_expansion<start;6><p:11>
     >*macro_call@mymacro
@@ -115,8 +123,10 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
    >macro_expansion<start;7>
     >*macro_call@mymacrowithargs C2
      >{space_after_cmd_before_arg: }
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:an\\narg\\n\\nin macro}
+      >{ignorable_delimiter:}}
    {normal_text:now the arg an\\n}
    {normal_text:arg\\n}
   {empty_line:\\n}
@@ -127,7 +137,9 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
    >macro_expansion<end;7><p:5>
    >macro_expansion<start;8><p:6>
     >*macro_call@mymacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;8><p:16>
 ';
 

@@ -62,19 +62,25 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
    >SOURCEMARKS
    >macro_expansion<start;3>
     >*macro_call@syncodeindexcommand C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
     *argument C3
      {ignorable_leading_space: }
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@cp C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:cp fn}
      >SOURCEMARKS
      >macro_expansion<end;1><p:2>
      >macro_expansion<start;2><p:3>
       >*macro_call@fn C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      >macro_expansion<end;2><p:5>
      {ignorable_space_after:\\n}
    *normal_command@syncodeindex C1 l12:@syncodeindexcommand
@@ -111,7 +117,9 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
      >SOURCEMARKS
      >macro_expansion<start;4><p:1>
       >*macro_call@truc C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:truc}
      >SOURCEMARKS
      >macro_expansion<end;4><p:4>
@@ -157,7 +165,9 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >macro_expansion<start;5><p:1>
      >*macro_call@codeidx C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
     {normal_text:codeidx}
     >SOURCEMARKS
     >macro_expansion<end;5><p:7>
@@ -200,7 +210,9 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;6><p:1>
    >*macro_call@trucindexcommand C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   *index_entry_command@trucindex C1 l39:@trucindexcommand
   |element_node:{chap}
   |index_entry:I{truc,1}
@@ -219,7 +231,9 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >macro_expansion<start;7><p:1>
      >*macro_call@defcodeindexentry C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
     {normal_text:a }
     *normal_command@var C1 l41:@defcodeindexentry
      *argument C3
@@ -252,7 +266,9 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >macro_expansion<start;8><p:1>
      >*macro_call@truc C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
     {normal_text:truc kindex}
     >SOURCEMARKS
     >macro_expansion<end;8><p:4>
@@ -266,7 +282,9 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >macro_expansion<start;9><p:7>
      >*macro_call@codeidx C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
     >macro_expansion<end;9><p:14>
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -280,7 +298,9 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >macro_expansion<start;10><p:1>
      >*macro_call@truc C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
     {normal_text:truc}
     >SOURCEMARKS
     >macro_expansion<end;10><p:4>
@@ -296,7 +316,9 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >macro_expansion<start;11><p:1>
      >*macro_call@cp C1
-      >*argument
+      >*argument C2
+       >{ignorable_delimiter:{}
+       >{ignorable_delimiter:}}
     {normal_text:cp}
     >SOURCEMARKS
     >macro_expansion<end;11><p:2>

@@ -55,14 +55,18 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@begin-file C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:macro_in_passtexi_commands.info}
      >SOURCEMARKS
      >macro_expansion<end;1><p:13>
      >macro_expansion<start;2><p:13>
       >*macro_call@end-file-name C1
-       >*argument C1
+       >*argument C3
+        >{ignorable_delimiter:{}
         >{raw:info}
+        >{ignorable_delimiter:}}
      >macro_expansion<end;2><p:31>
      {ignorable_space_after:\\n}
    {empty_line:\\n}
@@ -111,7 +115,9 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
      >macro_expansion<end;3>
      >macro_expansion<start;4><p:1>
       >*macro_call@latin1 C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:ISO-8859-1}
      >SOURCEMARKS
      >macro_expansion<end;4><p:10>
@@ -207,7 +213,9 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    >SOURCEMARKS
    >macro_expansion<start;6>
     >*macro_call@themacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;6><p:11>
   {empty_line:\\n}
   *paragraph C6
@@ -220,8 +228,10 @@ $result_tree_text{'macro_in_early_commands'} = '*document_root C4
    >SOURCEMARKS
    >macro_expansion<start;7>
     >*macro_call@end-file-name C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:info}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;7><p:18>
 ';
 

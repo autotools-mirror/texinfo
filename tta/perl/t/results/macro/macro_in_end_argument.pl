@@ -38,7 +38,9 @@ $result_tree_text{'macro_in_end_argument'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@acartouche C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {normal_text:cartouche}
      >SOURCEMARKS
      >macro_expansion<end;1><p:9>

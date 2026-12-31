@@ -32,7 +32,9 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse'} = '*document_root
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@inlinefirstfmt C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    *normal_command@inlinefmtifelse C3 l5:@inlinefirstfmt
    |inline_index:{2}
     *argument C2

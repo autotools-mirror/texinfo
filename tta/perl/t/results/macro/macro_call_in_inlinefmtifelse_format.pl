@@ -37,7 +37,9 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@inlinefirstarg C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
     *elided_brace_command_arg C1
      {raw: before}
     *argument C4

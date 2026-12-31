@@ -254,7 +254,9 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;1><p:20>
     >*macro_call@othermacro C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1><p:31>
   {empty_line:\\n}
   *paragraph C1

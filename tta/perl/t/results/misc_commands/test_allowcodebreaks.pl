@@ -82,8 +82,10 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@testallowcodebreakspara C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:0}
+      >{ignorable_delimiter:}}
    *normal_command@code C1 l21:@testallowcodebreakspara
     *argument C3
      {ignorable_delimiter:{}
@@ -172,7 +174,9 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;2>
    >*macro_call@testallowcodebreaksexample C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   *normal_command@example C3 l22:@testallowcodebreaksexample
    *arguments_line C1
     *argument C1
@@ -206,8 +210,10 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    >SOURCEMARKS
    >macro_expansion<start;3>
     >*macro_call@testallowcodebreakspara C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:1}
+      >{ignorable_delimiter:}}
    *normal_command@code C1 l26:@testallowcodebreakspara
     *argument C3
      {ignorable_delimiter:{}
@@ -296,7 +302,9 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;4>
    >*macro_call@testallowcodebreaksexample C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   *normal_command@example C3 l27:@testallowcodebreaksexample
    *arguments_line C1
     *argument C1
@@ -325,8 +333,10 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      >SOURCEMARKS
      >macro_expansion<start;5><p:1>
       >*macro_call@testallowcodebreakspara C1
-       >*argument C1
+       >*argument C3
+        >{ignorable_delimiter:{}
         >{raw:w}
+        >{ignorable_delimiter:}}
      {normal_text:Out of code --- out-of-code.\\n}
      *normal_command@code C1 l30:@testallowcodebreakspara
       *argument C3
@@ -450,8 +460,10 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    >SOURCEMARKS
    >macro_expansion<start;6>
     >*macro_call@testallowcodebreakspara C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:2}
+      >{ignorable_delimiter:}}
    *normal_command@code C1 l39:@testallowcodebreakspara
     *argument C3
      {ignorable_delimiter:{}
@@ -540,7 +552,9 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;7>
    >*macro_call@testallowcodebreaksexample C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   *normal_command@example C3 l40:@testallowcodebreaksexample
    *arguments_line C1
     *argument C1

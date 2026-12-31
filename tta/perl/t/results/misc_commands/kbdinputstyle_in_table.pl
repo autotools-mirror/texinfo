@@ -58,7 +58,9 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;1><p:1>
    >*macro_call@codekbdmacro C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   *normal_command@table C3 l25:@codekbdmacro
   |command_as_argument_kbd_code:{1}
    *arguments_line C1
@@ -181,7 +183,9 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
    >*macro_call@codekbdmacro C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   *normal_command@table C3 l31:@codekbdmacro
   |command_as_argument_kbd_code:{1}
    *arguments_line C1
@@ -300,7 +304,9 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;3><p:1>
    >*macro_call@codekbdmacro C1
-    >*argument
+    >*argument C2
+     >{ignorable_delimiter:{}
+     >{ignorable_delimiter:}}
   *normal_command@table C3 l37:@codekbdmacro
    *arguments_line C1
     *argument C3

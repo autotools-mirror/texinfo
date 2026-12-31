@@ -35,11 +35,15 @@ $result_tree_text{'recursive_call_in_macro'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@anorecurse C1
-     >*argument
+     >*argument C2
+      >{ignorable_delimiter:{}
+      >{ignorable_delimiter:}}
    >macro_expansion<2>
     >*macro_call@anorecurse C1
-     >*argument C1
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{raw:arg}
+      >{ignorable_delimiter:}}
    >macro_expansion<end;1>
 ';
 

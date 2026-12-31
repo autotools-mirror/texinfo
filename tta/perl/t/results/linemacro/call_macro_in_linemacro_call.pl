@@ -85,11 +85,14 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:2>
     >*macro_call@mymacro C2
-     >*argument C1
-      >{raw:@emph }
      >*argument C2
+      >{ignorable_delimiter:{}
+      >{raw:@emph }
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space:\\n}
       >{raw:   ggg}
+      >{ignorable_delimiter:}}
    *normal_command@table C3 l14:@mymacro
     *arguments_line C1
      *argument C3

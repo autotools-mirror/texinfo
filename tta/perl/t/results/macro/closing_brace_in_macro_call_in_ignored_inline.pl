@@ -42,7 +42,9 @@ $result_tree_text{'closing_brace_in_macro_call_in_ignored_inline'} = '*document_
      >SOURCEMARKS
      >macro_expansion<start;1><p:5>
       >*macro_call@closebrace C1
-       >*argument
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:machin\\n}

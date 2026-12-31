@@ -45,12 +45,15 @@ $result_tree_text{'protect_in_body'} = '*document_root C1
    >macro_expansion<start;1><p:4>
     >*macro_call@macroone C3
      >{space_after_cmd_before_arg: }
-     >*argument C2
+     >*argument C3
+      >{ignorable_delimiter:{}
       >{ignorable_leading_space: }
       >{raw:@samp{f\\irst arg}}
-     >*argument C2
+     >*argument C4
+      >{ignorable_delimiter:,}
       >{ignorable_leading_space: }
       >{raw:second arg }
+      >{ignorable_delimiter:}}
    *normal_command@emph C1 l5:@macroone
     *argument C3
      {ignorable_delimiter:{}

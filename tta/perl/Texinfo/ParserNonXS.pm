@@ -2916,6 +2916,9 @@ sub _expand_macro_arguments($$$$$) {
   my $source_info_orig = $source_info;
 
   $line =~ s/^{(\s*)//;
+  push @{$argument->{'contents'}},
+    Texinfo::TreeElement::new({'text' => '{',
+                            'type' => 'ignorable_delimiter'});
   if ($1 ne '') {
     push @{$argument->{'contents'}},
       Texinfo::TreeElement::new({'text' => $1,
@@ -2959,6 +2962,9 @@ sub _expand_macro_arguments($$$$$) {
                                            'contents' => [],
                                            'parent' => $current});
             push @{$current->{'contents'}}, $argument;
+            push @{$argument->{'contents'}},
+              Texinfo::TreeElement::new({'text' => $separator,
+                                'type' => 'ignorable_delimiter'});
             $args_nr++;
             $argument_content
               = Texinfo::TreeElement::new({'text' => '',
@@ -2984,6 +2990,10 @@ sub _expand_macro_arguments($$$$$) {
       } elsif ($separator eq '}') {
         $braces_level--;
         if ($braces_level == 0) {
+          push @{$argument->{'contents'}},
+              Texinfo::TreeElement::new({'text' => $separator,
+                                'type' => 'ignorable_delimiter'});
+
           _remove_empty_content($self, $argument);
           last;
         }
