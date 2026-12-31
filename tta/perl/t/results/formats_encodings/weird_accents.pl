@@ -107,7 +107,7 @@ $result_tree_text{'weird_accents'} = '*document_root C5
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@` C1 l15
-        *following_arg C1
+        *argument C1
          {normal_text:r}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}

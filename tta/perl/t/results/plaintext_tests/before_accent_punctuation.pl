@@ -14,7 +14,7 @@ $result_tree_text{'before_accent_punctuation'} = '*document_root C1
   *paragraph C2
    {normal_text:a. }
    *normal_command@^ C1 l1
-    *following_arg C1
+    *argument C1
      {normal_text:a}
 ';
 

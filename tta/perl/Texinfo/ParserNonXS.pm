@@ -7792,7 +7792,7 @@ sub _process_remaining_on_line($$$$) {
       print STDERR "ACCENT \@$current->{'cmdname'} following_arg: $arg_char\n"
         if ($self->{'conf'}->{'DEBUG'});
       my $following_arg
-        = Texinfo::TreeElement::new({'type' => 'following_arg',
+        = Texinfo::TreeElement::new({'type' => 'argument',
                                      'parent' => $current});
       push @{$current->{'contents'}}, $following_arg;
       my $accent_arg

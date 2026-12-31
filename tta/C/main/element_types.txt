@@ -86,7 +86,6 @@ generic_container                    container
 # @-commands arguments containers
 arguments_line                       container
 argument                             container
-following_arg                        container
 
 menu_entry                                 container
 menu_entry_name                            container

@@ -19,7 +19,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
        {ignorable_delimiter:{}
        {normal_text:sc }
        *normal_command@~ C1 l1
-        *following_arg C1
+        *argument C1
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l1
@@ -34,7 +34,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
        {ignorable_delimiter:}}
      {normal_text: node }
      *normal_command@" C1 l1
-      *following_arg C1
+      *argument C1
        {normal_text:i}
      {normal_text: }
      *normal_command@" C1 l1
@@ -51,7 +51,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@= C1 l1
-        *following_arg C1
+        *argument C1
          {normal_text:E}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -64,7 +64,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@\' C1 l1
-        *following_arg C1
+        *argument C1
          {normal_text:C}
        {ignorable_delimiter:}}
      {normal_text: }

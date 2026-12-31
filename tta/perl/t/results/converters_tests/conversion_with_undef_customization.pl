@@ -45,7 +45,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
     {ignorable_leading_space: }
     {normal_text:chap}
     *normal_command@^ C1 l7
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {ignorable_space_after:\\n}
  *normal_command@chapter C6 l8 {Chap@^e}
@@ -57,7 +57,7 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
     {ignorable_leading_space: }
     {normal_text:Chap}
     *normal_command@^ C1 l8
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

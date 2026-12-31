@@ -45,7 +45,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
        {ignorable_delimiter:{}
        {normal_text:sc }
        *normal_command@~ C1 l6
-        *following_arg C1
+        *argument C1
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l6
@@ -60,7 +60,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
        {ignorable_delimiter:}}
      {normal_text: node }
      *normal_command@" C1 l6
-      *following_arg C1
+      *argument C1
        {normal_text:i}
      {normal_text: }
      *normal_command@" C1 l6
@@ -77,7 +77,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@= C1 l6
-        *following_arg C1
+        *argument C1
          {normal_text:E}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -90,7 +90,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@\' C1 l6
-        *following_arg C1
+        *argument C1
          {normal_text:C}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -121,7 +121,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       {ignorable_delimiter:{}
       {normal_text:sc }
       *normal_command@~ C1 l9
-       *following_arg C1
+       *argument C1
         {normal_text:n}
       {normal_text: }
       *normal_command@aa C1 l9
@@ -136,7 +136,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       {ignorable_delimiter:}}
     {normal_text: node }
     *normal_command@" C1 l9
-     *following_arg C1
+     *argument C1
       {normal_text:i}
     {normal_text: }
     *normal_command@" C1 l9
@@ -153,7 +153,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@= C1 l9
-       *following_arg C1
+       *argument C1
         {normal_text:E}
       {ignorable_delimiter:}}
     {normal_text: }
@@ -166,7 +166,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@\' C1 l9
-       *following_arg C1
+       *argument C1
         {normal_text:C}
       {ignorable_delimiter:}}
     {normal_text: }
@@ -190,7 +190,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       {ignorable_delimiter:}}
     {normal_text: node }
     *normal_command@" C1 l10
-     *following_arg C1
+     *argument C1
       {normal_text:i}
     {normal_text: }
     *normal_command@" C1 l10
@@ -207,7 +207,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@= C1 l10
-       *following_arg C1
+       *argument C1
         {normal_text:E}
       {ignorable_delimiter:}}
     {normal_text: }
@@ -220,7 +220,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@\' C1 l10
-       *following_arg C1
+       *argument C1
         {normal_text:C}
       {ignorable_delimiter:}}
     {normal_text: }
@@ -254,7 +254,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
        {ignorable_delimiter:}}
      {normal_text: a i trema }
      *normal_command@" C1 l12
-      *following_arg C1
+      *argument C1
        {normal_text:i}
      *normal_command@comma C1 l12
       *argument C2
@@ -275,7 +275,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@= C1 l12
-        *following_arg C1
+        *argument C1
          {normal_text:E}
        {ignorable_delimiter:}}
      {normal_text: and exclamdown }
@@ -305,7 +305,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
        {ignorable_delimiter:{}
        {normal_text:sc }
        *normal_command@~ C1 l14
-        *following_arg C1
+        *argument C1
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l14
@@ -320,7 +320,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
        {ignorable_delimiter:}}
      {normal_text: node }
      *normal_command@" C1 l14
-      *following_arg C1
+      *argument C1
        {normal_text:i}
      {normal_text: }
      *normal_command@" C1 l14
@@ -337,7 +337,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@= C1 l14
-        *following_arg C1
+        *argument C1
          {normal_text:E}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -350,7 +350,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@\' C1 l14
-        *following_arg C1
+        *argument C1
          {normal_text:C}
        {ignorable_delimiter:}}
      {normal_text: }

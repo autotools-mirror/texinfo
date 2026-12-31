@@ -2266,7 +2266,7 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
           ELEMENT *e, *e2;
           int char_len;
 
-          e = new_element (ET_following_arg);
+          e = new_element (ET_argument);
           add_to_element_contents (current, e);
 
           /* Count any UTF-8 continuation bytes. */

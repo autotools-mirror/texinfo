@@ -538,14 +538,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
     *argument C5
      {ignorable_leading_space: }
      *normal_command@^ C1 l90
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text: }
      *normal_command@sc C1 l90
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l90
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -555,14 +555,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
     *paragraph C5
      {normal_text:item e }
      *normal_command@^ C1 l91
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text: }
      *normal_command@sc C1 l91
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l91
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -578,14 +578,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
     *argument C5
      {ignorable_leading_space: }
      *normal_command@^ C1 l94
-      *following_arg C1
+      *argument C1
        {normal_text:E}
      {normal_text: }
      *normal_command@sc C1 l94
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l94
-        *following_arg C1
+        *argument C1
          {normal_text:E}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -595,14 +595,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
     *paragraph C5
      {normal_text:item E }
      *normal_command@^ C1 l95
-      *following_arg C1
+      *argument C1
        {normal_text:E}
      {normal_text: }
      *normal_command@sc C1 l95
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l95
-        *following_arg C1
+        *argument C1
          {normal_text:E}
        {ignorable_delimiter:}}
      {normal_text:\\n}

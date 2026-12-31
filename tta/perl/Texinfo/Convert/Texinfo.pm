@@ -242,12 +242,10 @@ sub _convert_to_texinfo($) {
         my $braces = 0;
         foreach my $arg (@{$element->{'contents'}}) {
           if ($arg->{'type'} ne 'space_after_cmd_before_arg') {
-            if ($arg->{'type'} ne 'following_arg') {
+            if ($arg->{'type'} ne 'argument') {
               if ($arg_nr) {
-                if ($arg->{'type'} ne 'argument') {
-                  $result .= ',';
-                }
-              } elsif ($arg->{'type'} ne 'argument') {
+                $result .= ',';
+              } else {
                 $result .= '{';
                 $braces = 1;
               }

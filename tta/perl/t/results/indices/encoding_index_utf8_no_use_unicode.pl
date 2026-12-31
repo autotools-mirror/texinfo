@@ -89,20 +89,20 @@ $result_tree_text{'encoding_index_utf8_no_use_unicode'} = '*document_root C5
    *argument C8
     {ignorable_leading_space: }
     *normal_command@^ C1 encoding_index_utf8.texi:l11
-     *following_arg C1
+     *argument C1
       {normal_text:i}
     {normal_text: }
     *normal_command@^ C1 encoding_index_utf8.texi:l11
-     *following_arg C1
+     *argument C1
       {normal_text:i}
     *normal_command@^ C1 encoding_index_utf8.texi:l11
-     *following_arg C1
+     *argument C1
       {normal_text:i}
     *normal_command@^ C1 encoding_index_utf8.texi:l11
-     *following_arg C1
+     *argument C1
       {normal_text:i}
     *normal_command@^ C1 encoding_index_utf8.texi:l11
-     *following_arg C1
+     *argument C1
       {normal_text:i}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 encoding_index_utf8.texi:l12

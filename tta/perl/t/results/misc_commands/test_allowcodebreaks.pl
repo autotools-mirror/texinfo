@@ -150,7 +150,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
        {ignorable_delimiter:}}
      {normal_text:b aa-tt}
      *normal_command@\' C1 l21:@testallowcodebreakspara
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text:ff_gg aa}
      *normal_command@r C1 l21:@testallowcodebreakspara
@@ -274,7 +274,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
        {ignorable_delimiter:}}
      {normal_text:b aa-tt}
      *normal_command@\' C1 l26:@testallowcodebreakspara
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text:ff_gg aa}
      *normal_command@r C1 l26:@testallowcodebreakspara
@@ -394,7 +394,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
          {ignorable_delimiter:}}
        {normal_text:b aa-tt}
        *normal_command@\' C1 l30:@testallowcodebreakspara
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {normal_text:ff_gg aa}
        *normal_command@r C1 l30:@testallowcodebreakspara
@@ -518,7 +518,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
        {ignorable_delimiter:}}
      {normal_text:b aa-tt}
      *normal_command@\' C1 l39:@testallowcodebreakspara
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text:ff_gg aa}
      *normal_command@r C1 l39:@testallowcodebreakspara

@@ -14,7 +14,7 @@ $result_tree_text{'no_use_iso'} = '*document_root C1
   *paragraph C3
    {normal_text:AA }
    *normal_command@^ C1 l1
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text: --- -- \'` \'\' ``}
 ';

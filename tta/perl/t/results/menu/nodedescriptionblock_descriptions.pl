@@ -138,7 +138,7 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
     {normal_text: }
     *normal_command@ringaccent C2 l16
      {space_after_cmd_before_arg: }
-     *following_arg C1
+     *argument C1
       {normal_text:a}
     {normal_text:nexpected}
     {ignorable_space_after:\\n}

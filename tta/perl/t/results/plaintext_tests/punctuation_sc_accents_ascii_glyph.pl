@@ -54,7 +54,7 @@ $result_tree_text{'punctuation_sc_accents_ascii_glyph'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C14
    *normal_command@\' C1 punctuation_small_case_accents_utf8.texi:l11
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:, --- }
    *normal_command@dfn C1 punctuation_small_case_accents_utf8.texi:l11
@@ -108,7 +108,7 @@ $result_tree_text{'punctuation_sc_accents_ascii_glyph'} = '*document_root C5
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@\' C1 punctuation_small_case_accents_utf8.texi:l13
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text: }
    *normal_command@dotaccent C1 punctuation_small_case_accents_utf8.texi:l13
@@ -183,11 +183,11 @@ $result_tree_text{'punctuation_sc_accents_ascii_glyph'} = '*document_root C5
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@^ C1 punctuation_small_case_accents_utf8.texi:l20
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text: }
    *normal_command@^ C1 punctuation_small_case_accents_utf8.texi:l20
-    *following_arg C1
+    *argument C1
      {normal_text:E}
    {normal_text: }
    *normal_command@~ C1 punctuation_small_case_accents_utf8.texi:l20
@@ -255,11 +255,11 @@ $result_tree_text{'punctuation_sc_accents_ascii_glyph'} = '*document_root C5
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@^ C1 punctuation_small_case_accents_utf8.texi:l22
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text: é }
      *normal_command@^ C1 punctuation_small_case_accents_utf8.texi:l22
-      *following_arg C1
+      *argument C1
        {normal_text:E}
      {normal_text: }
      *normal_command@~ C1 punctuation_small_case_accents_utf8.texi:l22

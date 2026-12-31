@@ -63,7 +63,7 @@ $result_tree_text{'punctuation_sc_accents_disable_encoding_latin1'} = '*document
   {empty_line:\\n}
   *paragraph C14
    *normal_command@\' C1 punctuation_small_case_accents_latin1.texi:l13
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:, --- }
    *normal_command@dfn C1 punctuation_small_case_accents_latin1.texi:l13
@@ -117,7 +117,7 @@ $result_tree_text{'punctuation_sc_accents_disable_encoding_latin1'} = '*document
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@\' C1 punctuation_small_case_accents_latin1.texi:l15
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text: }
    *normal_command@dotaccent C1 punctuation_small_case_accents_latin1.texi:l15
@@ -192,11 +192,11 @@ $result_tree_text{'punctuation_sc_accents_disable_encoding_latin1'} = '*document
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@^ C1 punctuation_small_case_accents_latin1.texi:l22
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text: }
    *normal_command@^ C1 punctuation_small_case_accents_latin1.texi:l22
-    *following_arg C1
+    *argument C1
      {normal_text:E}
    {normal_text: }
    *normal_command@~ C1 punctuation_small_case_accents_latin1.texi:l22
@@ -264,11 +264,11 @@ $result_tree_text{'punctuation_sc_accents_disable_encoding_latin1'} = '*document
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@^ C1 punctuation_small_case_accents_latin1.texi:l24
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text: }
      *normal_command@^ C1 punctuation_small_case_accents_latin1.texi:l24
-      *following_arg C1
+      *argument C1
        {normal_text:E}
      {normal_text: é }
      *normal_command@~ C1 punctuation_small_case_accents_latin1.texi:l24

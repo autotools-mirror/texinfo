@@ -18,11 +18,11 @@ $result_tree_text{'listoffloats_with_commands'} = '*document_root C1
     {ignorable_leading_space: }
     {normal_text:th}
     *normal_command@\' C1 l1
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text:or}
     *normal_command@` C1 l1
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text:me}
     {ignorable_space_after:\\n}

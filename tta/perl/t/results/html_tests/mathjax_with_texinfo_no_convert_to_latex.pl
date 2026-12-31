@@ -66,7 +66,7 @@ $result_tree_text{'mathjax_with_texinfo_no_convert_to_latex'} = '*document_root 
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@^ C1 l5
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

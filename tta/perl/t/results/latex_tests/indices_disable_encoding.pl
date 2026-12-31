@@ -62,7 +62,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *argument C5
     {ignorable_leading_space: }
     *normal_command@" C1 l10
-     *following_arg C1
+     *argument C1
       {normal_text:a}
     {normal_text: }
     *normal_command@" C1 l10
@@ -110,7 +110,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     *normal_command@^ C1 l15
-     *following_arg C1
+     *argument C1
       {normal_text:i}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
     *normal_command@@
     {normal_text: }
     *normal_command@" C1 l17
-     *following_arg C1
+     *argument C1
       {normal_text:a}
     {normal_text: }
     *normal_command@" C1 l17
@@ -164,7 +164,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
       *normal_command@@
       {normal_text: }
       *normal_command@" C1 l17
-       *following_arg C1
+       *argument C1
         {normal_text:a}
       {normal_text: }
       *normal_command@" C1 l17
@@ -187,7 +187,7 @@ $result_tree_text{'indices_disable_encoding'} = '*document_root C5
         *normal_command@@
         {normal_text: }
         *normal_command@" C1 l17
-         *following_arg C1
+         *argument C1
           {normal_text:a}
         {normal_text: }
         *normal_command@" C1 l17

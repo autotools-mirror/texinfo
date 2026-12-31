@@ -37,7 +37,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@` C1 l4
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@\' C1 l6
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@^ C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@" C1 l10
-    *following_arg C1
+    *argument C1
      {normal_text:u}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@` C1 l12
-    *following_arg C1
+    *argument C1
      {normal_text:i}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@\' C1 l14
-    *following_arg C1
+    *argument C1
      {normal_text:i}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -115,7 +115,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@^ C1 l16
-    *following_arg C1
+    *argument C1
      {normal_text:i}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -128,7 +128,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@" C1 l18
-    *following_arg C1
+    *argument C1
      {normal_text:u}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -141,7 +141,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@, C1 l20
-    *following_arg C1
+    *argument C1
      {normal_text:c}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -154,7 +154,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@~ C1 l22
-    *following_arg C1
+    *argument C1
      {normal_text:n}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -167,7 +167,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@= C1 l24
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -187,7 +187,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    {normal_text: }
    *normal_command@H C2 l26
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -201,7 +201,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    {normal_text: }
    *normal_command@dotaccent C2 l28
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -215,7 +215,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    {normal_text: }
    *normal_command@ringaccent C2 l30
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -238,7 +238,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    {normal_text: }
    *normal_command@u C2 l34
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -252,7 +252,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    {normal_text: }
    *normal_command@ubaraccent C2 l36
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -266,7 +266,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    {normal_text: }
    *normal_command@udotaccent C2 l38
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -280,7 +280,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    {normal_text: }
    *normal_command@v C2 l40
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -294,7 +294,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    {normal_text: }
    *normal_command@ogonek C2 l42
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -308,7 +308,7 @@ $result_tree_text{'accent_enable_encoding'} = '*document_root C3
    {normal_text: }
    *normal_command@ogonek C2 l44
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}

@@ -24,7 +24,7 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
     *argument C3
      {ignorable_delimiter:{}
      *normal_command@~ C1 l2
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text:. }
@@ -47,7 +47,7 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
     *argument C3
      {ignorable_delimiter:{}
      *normal_command@~ C1 l3
-      *following_arg C1
+      *argument C1
        {normal_text:E}
      {ignorable_delimiter:}}
    {normal_text:. }
@@ -71,7 +71,7 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
      {ignorable_delimiter:{}
      {normal_text:double }
      *normal_command@~ C1 l4
-      *following_arg C1
+      *argument C1
        {normal_text:E}
      {ignorable_delimiter:}}
    {normal_text:. }
@@ -97,7 +97,7 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
     *argument C3
      {ignorable_delimiter:{}
      *normal_command@~ C1 l6
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text:. }
@@ -120,7 +120,7 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
     *argument C3
      {ignorable_delimiter:{}
      *normal_command@~ C1 l7
-      *following_arg C1
+      *argument C1
        {normal_text:E}
      {ignorable_delimiter:}}
    {normal_text:. }
@@ -144,7 +144,7 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
      {ignorable_delimiter:{}
      {normal_text:double }
      *normal_command@~ C1 l8
-      *following_arg C1
+      *argument C1
        {normal_text:E}
      {ignorable_delimiter:}}
    {normal_text:. }

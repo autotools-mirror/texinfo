@@ -113,21 +113,15 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
 
                   if (arg->type != ET_space_after_cmd_before_arg)
                     {
-                      if (arg->type != ET_following_arg)
+                      if (arg->type != ET_argument)
                         {
                           if (arg_nr == 0)
                             {
-                              if (arg->type != ET_argument)
-                                {
-                                  ADD("{");
-                                  braces = 1;
-                                }
+                              ADD("{");
+                              braces = 1;
                             }
                           else
-                            {
-                              if (arg->type != ET_argument)
-                                ADD(",");
-                            }
+                            ADD(",");
                         }
                       arg_nr++;
                     }

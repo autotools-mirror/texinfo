@@ -20,7 +20,7 @@ $result_tree_text{'nested_in_sc'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:aaa }
        *normal_command@~ C1 l1
-        *following_arg C1
+        *argument C1
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l1

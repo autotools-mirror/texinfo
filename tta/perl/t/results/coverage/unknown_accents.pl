@@ -13,45 +13,45 @@ $result_tree_text{'unknown_accents'} = '*document_root C1
   *preamble
   *paragraph C8
    *normal_command@" C1 l1
-    *following_arg C1
+    *argument C1
      {normal_text:X}
    {normal_text: }
    *normal_command@" C1 l1
-    *following_arg C1
+    *argument C1
      {normal_text:x}
    {normal_text: }
    *normal_command@" C1 l1
-    *following_arg C1
+    *argument C1
      {normal_text:Q}
    {normal_text: }
    *normal_command@" C1 l1
-    *following_arg C1
+    *argument C1
      {normal_text:Y}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C12
    *normal_command@\' C1 l3
-    *following_arg C1
+    *argument C1
      {normal_text:z}
    {normal_text: }
    *normal_command@\' C1 l3
-    *following_arg C1
+    *argument C1
      {normal_text:q}
    {normal_text: }
    *normal_command@\' C1 l3
-    *following_arg C1
+    *argument C1
      {normal_text:r}
    {normal_text:\\n}
    *normal_command@\' C1 l4
-    *following_arg C1
+    *argument C1
      {normal_text:Z}
    {normal_text: }
    *normal_command@\' C1 l4
-    *following_arg C1
+    *argument C1
      {normal_text:Q}
    {normal_text: }
    *normal_command@\' C1 l4
-    *following_arg C1
+    *argument C1
      {normal_text:R}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -71,59 +71,59 @@ $result_tree_text{'unknown_accents'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C16
    *normal_command@^ C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:z}
    {normal_text: }
    *normal_command@^ C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:r}
    {normal_text: }
    *normal_command@^ C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:t}
    {normal_text: }
    *normal_command@^ C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:k}
    {normal_text:\\n}
    *normal_command@^ C1 l9
-    *following_arg C1
+    *argument C1
      {normal_text:Z}
    {normal_text: }
    *normal_command@^ C1 l9
-    *following_arg C1
+    *argument C1
      {normal_text:R}
    {normal_text: }
    *normal_command@^ C1 l9
-    *following_arg C1
+    *argument C1
      {normal_text:T}
    {normal_text: }
    *normal_command@^ C1 l9
-    *following_arg C1
+    *argument C1
      {normal_text:K}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C6
    *normal_command@` C1 l11
-    *following_arg C1
+    *argument C1
      {normal_text:z}
    {normal_text: }
    *normal_command@` C1 l11
-    *following_arg C1
+    *argument C1
      {normal_text:m}
    {normal_text: }
    *normal_command@` C1 l11
-    *following_arg C1
+    *argument C1
      {normal_text:p}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@~ C1 l13
-    *following_arg C1
+    *argument C1
      {normal_text:Z}
    {normal_text: }
    *normal_command@~ C1 l13
-    *following_arg C1
+    *argument C1
      {normal_text:s}
    {normal_text:\\n}
 ';

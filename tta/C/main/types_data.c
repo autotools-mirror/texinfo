@@ -32,7 +32,6 @@ const TYPE_DATA type_data[] = {
 {"generic_container", TF_container, CM_NONE},
 {"arguments_line", TF_container, CM_NONE},
 {"argument", TF_container, CM_NONE},
-{"following_arg", TF_container, CM_NONE},
 {"menu_entry", TF_container, CM_NONE},
 {"menu_entry_name", TF_container, CM_NONE},
 {"menu_entry_node", TF_container, CM_NONE},

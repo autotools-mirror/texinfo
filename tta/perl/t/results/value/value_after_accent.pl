@@ -31,7 +31,7 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
        >{ignorable_delimiter:{}
        >{normal_text:a_letter}
        >{ignorable_delimiter:}}
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:\\n}
    *normal_command@~ C2 l3
@@ -45,7 +45,7 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
        >{ignorable_delimiter:{}
        >{normal_text:a_letter}
        >{ignorable_delimiter:}}
-    *following_arg C1
+    *argument C1
      {normal_text:a}
 ';
 

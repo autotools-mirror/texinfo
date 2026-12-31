@@ -138,7 +138,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     *normal_command@, C1 l10
-     *following_arg C1
+     *argument C1
       {normal_text:c}
     {normal_text:edilla}
    *argument C5

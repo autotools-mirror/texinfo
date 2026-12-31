@@ -14,7 +14,7 @@ $result_tree_text{'not_i_j_in_dotless'} = '*document_root C1
   *paragraph C4
    *normal_command@dotless C2 l1
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text: bc, }
    *normal_command@^ C1 l1

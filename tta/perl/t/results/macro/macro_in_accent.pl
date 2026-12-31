@@ -52,7 +52,7 @@ $result_tree_text{'macro_in_accent'} = '*document_root C1
     >macro_expansion<start;1><p:1>
      >*macro_call@aletter C1
       >*argument
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:.\\n}
    *normal_command@ringaccent C2 l10
@@ -63,7 +63,7 @@ $result_tree_text{'macro_in_accent'} = '*document_root C1
     >macro_expansion<start;2>
      >*macro_call@aletter C1
       >*argument
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:.\\n}
    *normal_command@~ C2 l11
@@ -74,7 +74,7 @@ $result_tree_text{'macro_in_accent'} = '*document_root C1
     >macro_expansion<start;3>
      >*macro_call@aletter C1
       >*argument
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:.\\n}
    *normal_command@~ C1 l12
@@ -103,7 +103,7 @@ $result_tree_text{'macro_in_accent'} = '*document_root C1
     >macro_expansion<start;6><p:2>
      >*macro_call@aletter C1
       >*argument
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:.\\n}
 ';

@@ -17,7 +17,7 @@ $result_tree_text{'uref_accented_letter'} = '*document_root C1
      {ignorable_delimiter:{}
      {normal_text:http://example.com/acc_}
      *normal_command@" C1 l1
-      *following_arg C1
+      *argument C1
        {normal_text:a}
      *normal_command@ogonek C1 l1
       *argument C3

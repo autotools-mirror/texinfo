@@ -330,7 +330,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@\' C1 at_commands_in_refs.texi:l13
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text: }
      *normal_command@, C1 at_commands_in_refs.texi:l13
@@ -431,7 +431,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@= C1 at_commands_in_refs.texi:l15
-        *following_arg C1
+        *argument C1
          {normal_text:E}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -439,7 +439,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@\' C1 at_commands_in_refs.texi:l15
-        *following_arg C1
+        *argument C1
          {normal_text:C}
        {ignorable_delimiter:}}
     {normal_text:::}
@@ -1433,7 +1433,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@\' C1 at_commands_in_refs.texi:l57
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text: }
     *normal_command@, C1 at_commands_in_refs.texi:l57
@@ -1508,7 +1508,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@\' C1 at_commands_in_refs.texi:l58
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text: }
     *normal_command@, C1 at_commands_in_refs.texi:l58
@@ -1656,7 +1656,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@= C1 at_commands_in_refs.texi:l63
-       *following_arg C1
+       *argument C1
         {normal_text:E}
       {ignorable_delimiter:}}
     {normal_text: }
@@ -1664,7 +1664,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@\' C1 at_commands_in_refs.texi:l63
-       *following_arg C1
+       *argument C1
         {normal_text:C}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
@@ -1685,7 +1685,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@= C1 at_commands_in_refs.texi:l64
-       *following_arg C1
+       *argument C1
         {normal_text:E}
       {ignorable_delimiter:}}
     {normal_text: }
@@ -1693,7 +1693,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C3
       {ignorable_delimiter:{}
       *normal_command@\' C1 at_commands_in_refs.texi:l64
-       *following_arg C1
+       *argument C1
         {normal_text:C}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
@@ -2914,7 +2914,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@\' C1 at_commands_in_refs.texi:l133
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text: }
      *normal_command@, C1 at_commands_in_refs.texi:l133
@@ -3015,7 +3015,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@= C1 at_commands_in_refs.texi:l137
-        *following_arg C1
+        *argument C1
          {normal_text:E}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -3023,7 +3023,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@\' C1 at_commands_in_refs.texi:l137
-        *following_arg C1
+        *argument C1
          {normal_text:C}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}

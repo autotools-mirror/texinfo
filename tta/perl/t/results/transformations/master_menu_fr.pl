@@ -64,11 +64,11 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
      *preformatted C12
       {normal_text: --- Liste d}
       *normal_command@\' C1
-       *following_arg C1
+       *argument C1
         {normal_text:e}
       {normal_text:taill}
       *normal_command@\' C1
-       *following_arg C1
+       *argument C1
         {normal_text:e}
       {normal_text:e des n}
       *normal_command@oe C1

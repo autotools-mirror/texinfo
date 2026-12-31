@@ -75,7 +75,7 @@ $result_tree_text{'letter_command_in_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     *normal_command@^ C1 l11
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

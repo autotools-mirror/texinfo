@@ -51,7 +51,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        *normal_command@^ C1 l5
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        *normal_command@^ C1 l6
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -124,7 +124,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:x}
        *normal_command@^ C1 l13
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -138,7 +138,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:x}
        *normal_command@^ C1 l14
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -185,7 +185,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l21
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -198,7 +198,7 @@ $result_tree_text{'itemize_tieaccent'} = '*document_root C1
       *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l22
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {ignorable_delimiter:}}
      {normal_text:\\n}

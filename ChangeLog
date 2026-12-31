@@ -1,5 +1,14 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	use argument for following_arg
+
+	* tta/C/main/convert_to_texinfo.c (convert_to_texinfo_internal),
+	tta/C/main/element_types.txt, tta/C/parsetexi/parser.c
+	(process_remaining_on_line), tta/perl/Texinfo/Convert/Texinfo.pm
+	(_convert_to_texinfo): use argument instead of following_arg.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	use argument for line_following_arg
 
 	* tta/C/main/element_types.txt, tta/C/parsetexi/handle_commands.c

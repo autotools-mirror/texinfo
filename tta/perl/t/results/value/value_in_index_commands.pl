@@ -200,7 +200,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
       {ignorable_delimiter:}}
     {normal_text: t}
     *normal_command@\' C1 l27
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text: }
     *normal_command@^ C1 l27

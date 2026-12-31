@@ -14,7 +14,7 @@ $result_tree_text{'lettered_accent_and_spaces'} = '*document_root C1
   *paragraph C2
    *normal_command@ringaccent C2 l1
     {space_after_cmd_before_arg:    }
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -30,35 +30,35 @@ $result_tree_text{'lettered_accent_and_spaces'} = '*document_root C1
   *paragraph C2
    *normal_command@ringaccent C2 l6
     {space_after_cmd_before_arg:\\n}
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ringaccent C2 l9
     {space_after_cmd_before_arg:\\n  }
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@^ C2 l12
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@^ C2 l14
     {space_after_cmd_before_arg:\\n}
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@^ C2 l17
     {space_after_cmd_before_arg:\\n }
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}

@@ -437,11 +437,11 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      {ignorable_leading_space: }
      {normal_text:th}
      *normal_command@\' C1 l77
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text:or}
      *normal_command@` C1 l77
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text:me}
     *argument C4
@@ -452,11 +452,11 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
    *paragraph C5
     {normal_text:A th}
     *normal_command@\' C1 l78
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text:or}
     *normal_command@` C1 l78
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text:me\\n}
    {empty_line:\\n}
@@ -466,11 +466,11 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
      *paragraph C5
       {normal_text:C A th}
       *normal_command@\' C1 l80
-       *following_arg C1
+       *argument C1
         {normal_text:e}
       {normal_text:or}
       *normal_command@` C1 l80
-       *following_arg C1
+       *argument C1
         {normal_text:e}
       {normal_text:me}
      {ignorable_delimiter:}}
@@ -1141,11 +1141,11 @@ $result_tree_text{'numbering_captions_listoffloats'} = '*document_root C21
     {ignorable_leading_space: }
     {normal_text:th}
     *normal_command@\' C1 l196
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text:or}
     *normal_command@` C1 l196
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text:me}
     {ignorable_space_after:\\n}

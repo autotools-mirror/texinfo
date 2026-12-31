@@ -23,7 +23,7 @@ $result_tree_text{'utf8_enable_encoding'} = '*document_root C1
   *paragraph C3
    {normal_text:AA }
    *normal_command@^ C1 l3
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text: --- -- \'` \'\' ``}
 ';

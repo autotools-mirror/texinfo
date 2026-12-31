@@ -39,7 +39,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{_00e1}
      *normal_command@\' C1 node_footnote.texi:l8
-      *following_arg C1
+      *argument C1
        {normal_text:a}
     {normal_text:::}
     *menu_entry_description C1
@@ -51,7 +51,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{_00e2}
      *normal_command@^ C1 node_footnote.texi:l9
-      *following_arg C1
+      *argument C1
        {normal_text:a}
     {normal_text:::}
     *menu_entry_description C1
@@ -73,7 +73,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{_00e0}
      *normal_command@` C1 node_footnote.texi:l11
-      *following_arg C1
+      *argument C1
        {normal_text:a}
     {normal_text:::}
     *menu_entry_description C1
@@ -93,14 +93,14 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     *normal_command@\' C1 node_footnote.texi:l14
-     *following_arg C1
+     *argument C1
       {normal_text:a}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C6
    {normal_text:node }
    *normal_command@\' C1 node_footnote.texi:l16
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:,\\n}
    {normal_text:Footnote 1}
@@ -111,7 +111,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
      *paragraph C2
       {normal_text:foot 1 }
       *normal_command@\' C1 node_footnote.texi:l17
-       *following_arg C1
+       *argument C1
         {normal_text:a}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -123,14 +123,14 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     *normal_command@^ C1 node_footnote.texi:l19
-     *following_arg C1
+     *argument C1
       {normal_text:a}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C6
    {normal_text:node }
    *normal_command@^ C1 node_footnote.texi:l21
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:,\\n}
    {normal_text:Footnote 2}
@@ -141,7 +141,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
      *paragraph C2
       {normal_text:foot 2 }
       *normal_command@^ C1 node_footnote.texi:l22
-       *following_arg C1
+       *argument C1
         {normal_text:a}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -174,7 +174,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
     |node_content:A{0|0}
     |normalized_target:{_00e0}
      *normal_command@` C1 node_footnote.texi:l28
-      *following_arg C1
+      *argument C1
        {normal_text:a}
     {normal_text:::}
     *menu_entry_description C1
@@ -194,14 +194,14 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     *normal_command@` C1 node_footnote.texi:l31
-     *following_arg C1
+     *argument C1
       {normal_text:a}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C6
    {normal_text:node }
    *normal_command@` C1 node_footnote.texi:l33
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:,\\n}
    {normal_text:Footnote 3}
@@ -212,7 +212,7 @@ $result_tree_text{'node_footnote_separated'} = '*document_root C8
      *paragraph C2
       {normal_text:foot 3 }
       *normal_command@` C1 node_footnote.texi:l34
-       *following_arg C1
+       *argument C1
         {normal_text:a}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

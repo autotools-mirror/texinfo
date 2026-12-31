@@ -206,7 +206,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
         {ignorable_delimiter:{}
         {normal_text:t}
         *normal_command@\' C1 l49
-         *following_arg C1
+         *argument C1
           {normal_text:e}
         *normal_command@^ C1 l49
          *argument C3
@@ -422,7 +422,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
           {ignorable_delimiter:{}
           {normal_text:t}
           *normal_command@\' C1 l84
-           *following_arg C1
+           *argument C1
             {normal_text:e}
           *normal_command@^ C1 l84
            *argument C3
@@ -487,7 +487,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
           {ignorable_delimiter:{}
           {normal_text:t}
           *normal_command@\' C1 l87
-           *following_arg C1
+           *argument C1
             {normal_text:e}
           *normal_command@^ C1 l87
            *argument C3
@@ -748,7 +748,7 @@ $result_tree_text{'complex_float'} = '*document_root C5
           {ignorable_delimiter:{}
           {normal_text:t}
           *normal_command@\' C1 l131
-           *following_arg C1
+           *argument C1
             {normal_text:e}
           *normal_command@^ C1 l131
            *argument C3

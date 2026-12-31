@@ -29,7 +29,7 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@~ C1 l3
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
       {ignorable_delimiter:}}
     {normal_text:. }
     *normal_command@~ C1 l6
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {normal_text:.\\n}
    *normal_command@end C1 l7

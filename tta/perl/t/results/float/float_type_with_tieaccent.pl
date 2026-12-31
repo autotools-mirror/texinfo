@@ -36,7 +36,7 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
       *argument C4
        {ignorable_delimiter:{}
        *normal_command@^ C1 l1
-        *following_arg C1
+        *argument C1
          {normal_text:e}
        {normal_text:一 and text}
        {ignorable_delimiter:}}
@@ -76,7 +76,7 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
      *argument C4
       {ignorable_delimiter:{}
       *normal_command@^ C1 l5
-       *following_arg C1
+       *argument C1
         {normal_text:e}
       {normal_text:一 and text}
       {ignorable_delimiter:}}

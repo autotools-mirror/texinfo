@@ -26,7 +26,7 @@ $result_tree_text{'accents_in_var_enable_encoding'} = '*document_root C1
      {ignorable_delimiter:{}
      {normal_text:AA}
      *normal_command@, C1 l3
-      *following_arg C1
+      *argument C1
        {normal_text:c}
      {normal_text: }
      *normal_command@u C1 l3
@@ -36,7 +36,7 @@ $result_tree_text{'accents_in_var_enable_encoding'} = '*document_root C1
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@` C1 l3
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

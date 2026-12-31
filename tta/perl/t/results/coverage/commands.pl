@@ -21,7 +21,7 @@ $result_tree_text{'commands'} = '*document_root C1
    {normal_text: }
    *normal_command@\\n
    *normal_command@" C1 l2
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text: }
    *normal_command@^ C1 l2
@@ -42,7 +42,7 @@ $result_tree_text{'commands'} = '*document_root C1
    {normal_text: }
    *normal_command@ringaccent C2 l2
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}

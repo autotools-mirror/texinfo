@@ -660,9 +660,17 @@ sub _convert($$;$) {
           $arg = '';
         } else {
           $arg = $self->_convert($element->{'contents'}->[0]);
-          if ($element->{'contents'}->[0]->{'type'} ne 'argument') {
-            push @$attributes, ['bracketed', 'off'];
+          my $bracketed;
+          if (exists($element->{'contents'}->[0]->{'contents'})) {
+            foreach my $content (@{$element->{'contents'}->[0]->{'contents'}}) {
+              if ($content->{'type'} eq 'ignorable_delimiter'
+                  and $content->{'text'} =~ /\{/) {
+                $bracketed = 1;
+                last;
+              }
+            }
           }
+          push @$attributes, ['bracketed', 'off'] unless($bracketed);
         }
         return $self->_accent($arg, $element, undef, undef, undef,
                               $attributes);
@@ -809,7 +817,7 @@ sub _convert($$;$) {
                   $element->{'extra'}->{'text_arg'}];
           }
         }
-        my $converted_tree = Texinfo::Common::non_trailing_tree(                                                          $element->{'contents'}->[0]);
+        my $converted_tree = Texinfo::Common::non_trailing_tree($element->{'contents'}->[0]);
         my $arg;
         if (defined($converted_tree)) {
           $arg = $self->convert_tree($converted_tree);

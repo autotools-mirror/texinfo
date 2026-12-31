@@ -15,12 +15,12 @@ $result_tree_text{'accents_errors'} = '*document_root C1
    {normal_text:accent at end of line }
    *normal_command@ringaccent C2 l1
     {space_after_cmd_before_arg:\\n}
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:ccent at end of line and spaces }
    *normal_command@ringaccent C2 l2
     {space_after_cmd_before_arg:  \\n}
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:ccent followed by }
    *normal_command@@
@@ -33,13 +33,13 @@ $result_tree_text{'accents_errors'} = '*document_root C1
    {normal_text:accent character with spaces }
    *normal_command@~ C2 l5
     {space_after_cmd_before_arg: }
-    *following_arg C1
+    *argument C1
      {normal_text:f}
    {normal_text:ollowing.\\n}
    {normal_text:accent character at end of line }
    *normal_command@~ C2 l6
     {space_after_cmd_before_arg:\\n}
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text:ccent character followed by }
    *normal_command@@

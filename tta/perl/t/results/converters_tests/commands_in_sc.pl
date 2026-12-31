@@ -52,7 +52,7 @@ $result_tree_text{'commands_in_sc'} = '*document_root C5
      {ignorable_delimiter:{}
      {normal_text:a }
      *normal_command@~ C1 l7
-      *following_arg C1
+      *argument C1
        {normal_text:n}
      {normal_text: }
      *normal_command@aa C1 l7

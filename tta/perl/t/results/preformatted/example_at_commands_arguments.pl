@@ -17,7 +17,7 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:some  thing }
      *normal_command@^ C1 l1
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {normal_text: }
      *normal_command@TeX C1 l1

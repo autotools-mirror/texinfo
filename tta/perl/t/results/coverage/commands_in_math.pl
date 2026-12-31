@@ -59,7 +59,7 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@" C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:u}
    {normal_text: }
    *normal_command@" C1 l8
@@ -69,23 +69,23 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@~ C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:n}
    {normal_text: }
    *normal_command@^ C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:a}
    {normal_text: }
    *normal_command@\' C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:e}
    {normal_text: }
    *normal_command@= C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:o}
    {normal_text: }
    *normal_command@` C1 l8
-    *following_arg C1
+    *argument C1
      {normal_text:i}
    {normal_text: }
    *normal_command@\' C1 l8
@@ -110,7 +110,7 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *argument C3
      {ignorable_delimiter:{}
      *normal_command@= C1 l8
-      *following_arg C1
+      *argument C1
        {normal_text:E}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -123,7 +123,7 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *argument C3
      {ignorable_delimiter:{}
      *normal_command@\' C1 l9
-      *following_arg C1
+      *argument C1
        {normal_text:C}
      {ignorable_delimiter:}}
    {normal_text: }
@@ -131,12 +131,12 @@ $result_tree_text{'commands_in_math'} = '*document_root C1
     *argument C3
      {ignorable_delimiter:{}
      *normal_command@\' C1 l9
-      *following_arg C1
+      *argument C1
        {normal_text:C}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@, C1 l9
-    *following_arg C1
+    *argument C1
      {normal_text:c}
    {normal_text: }
    *normal_command@H C1 l9

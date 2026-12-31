@@ -73,7 +73,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ringaccent C2 l4
      {space_after_cmd_before_arg: }
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l5 {@atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e}
@@ -122,7 +122,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ringaccent C2 l5
      {space_after_cmd_before_arg: }
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -173,7 +173,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ringaccent C2
      {space_after_cmd_before_arg: }
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l7 {s @atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e}
@@ -223,7 +223,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ringaccent C2 l7
      {space_after_cmd_before_arg: }
-     *following_arg C1
+     *argument C1
       {normal_text:e}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -479,7 +479,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {normal_text: }
       *normal_command@ringaccent C2 l14
        {space_after_cmd_before_arg: }
-       *following_arg C1
+       *argument C1
         {normal_text:e}
       {ignorable_delimiter:}}
     {normal_text: }
@@ -583,7 +583,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {normal_text: }
       *normal_command@ringaccent C2 l15
        {space_after_cmd_before_arg: }
-       *following_arg C1
+       *argument C1
         {normal_text:e}
       {ignorable_delimiter:}}
     {normal_text: }
@@ -684,7 +684,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {normal_text: }
      *normal_command@ringaccent C2
       {space_after_cmd_before_arg: }
-      *following_arg C1
+      *argument C1
        {normal_text:e}
     {normal_text: }
     *generic_container C11
@@ -788,7 +788,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {normal_text: }
       *normal_command@ringaccent C2 l17
        {space_after_cmd_before_arg: }
-       *following_arg C1
+       *argument C1
         {normal_text:e}
       {ignorable_delimiter:}}
     {normal_text: }

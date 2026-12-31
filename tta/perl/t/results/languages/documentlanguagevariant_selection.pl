@@ -68,7 +68,7 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
      {ignorable_leading_space: }
      {normal_text:1959acad}
      *normal_command@^ C1 l8
-      *following_arg C1
+      *argument C1
        {normal_text:e}
      {ignorable_space_after: }
     *argument C2

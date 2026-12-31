@@ -53,7 +53,7 @@ $result_tree_text{'accent_argument_non_ascii'} = '*document_root C5
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@\' C1 l7
-    *following_arg C1
+    *argument C1
      {normal_text:ê}
    {normal_text:\\n}
 ';
