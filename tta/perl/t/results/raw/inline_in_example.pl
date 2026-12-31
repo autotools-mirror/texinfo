@@ -22,7 +22,8 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:plaintext}
-     *brace_arg C7
+     *brace_arg C8
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:plaintext \\n}
       {empty_line:\\n}
@@ -39,7 +40,8 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:plaintext}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:`` }
       {ignorable_delimiter:}}
@@ -51,7 +53,8 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:html}
-     *brace_arg C6
+     *brace_arg C7
+      {ignorable_delimiter:,}
       {ignorable_leading_space: \\n}
       {ignorable_leading_space:\\n}
       {normal_text:in <i>}

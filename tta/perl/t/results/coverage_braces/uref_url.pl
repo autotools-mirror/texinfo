@@ -16,7 +16,8 @@ $result_tree_text{'uref_url'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:--a}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:--b}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -29,7 +30,8 @@ $result_tree_text{'uref_url'} = '*document_root C1
    *normal_command@uref C2 l3
     *brace_arg C1
      {ignorable_delimiter:{}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:--d}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -37,18 +39,22 @@ $result_tree_text{'uref_url'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:--e}
-    *brace_arg C1
-     {normal_text:--f}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:--f}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:--g}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@uref C3 l5
     *brace_arg C1
      {ignorable_delimiter:{}
-    *brace_arg C1
-     {normal_text:--h}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:--h}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:--i}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -56,16 +62,20 @@ $result_tree_text{'uref_url'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:--j}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:--k}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@uref C3 l7
     *brace_arg C1
      {ignorable_delimiter:{}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:--l}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -73,7 +83,8 @@ $result_tree_text{'uref_url'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:--m}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:--n}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -81,9 +92,11 @@ $result_tree_text{'uref_url'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:--o}
-    *brace_arg C1
-     {normal_text:--p}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:--p}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:--q}
      {ignorable_delimiter:}}
    {normal_text:\\n}

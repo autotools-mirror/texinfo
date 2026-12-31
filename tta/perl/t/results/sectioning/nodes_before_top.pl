@@ -18,15 +18,18 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C1
+   *line_arg C2
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
-   *line_arg C4
-   |manual_content:A{1|1}
+   *line_arg C5
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -60,11 +63,14 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:node in menu before top}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{first}
+    {ignorable_delimiter:,}
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -75,10 +81,12 @@ $result_tree_text{'nodes_before_top'} = '*document_root C7
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{first}
+    {ignorable_delimiter:,}
     {normal_text:first}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l10 {top section}
@@ -175,7 +183,6 @@ $result_nodes_list{'nodes_before_top'} = '1|first
  node_directions:
   next->Top
   up->(dir)
-
 2|node in menu before top
  node_directions:
   up->first

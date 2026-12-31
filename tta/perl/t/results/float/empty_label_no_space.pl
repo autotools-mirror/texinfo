@@ -18,7 +18,8 @@ $result_tree_text{'empty_label_no_space'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Type}
-    *line_arg C1
+    *line_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{float}

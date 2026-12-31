@@ -82,7 +82,8 @@ $result_tree_text{'form_feeds'} = '*document_root C3
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\f}
      {normal_text:aaa}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: \\f }
      {normal_text:fff}
      {ignorable_delimiter:}}
@@ -292,7 +293,8 @@ $result_tree_text{'form_feeds'} = '*document_root C3
      {ignorable_leading_space: }
      {normal_text:type}
      {ignorable_space_after: \\f}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:fl}
      {ignorable_space_after: \\f\\n}

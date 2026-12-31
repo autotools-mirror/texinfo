@@ -202,10 +202,13 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
      *brace_arg C2
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
-     *brace_arg
      *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C2
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       *normal_command@samp C1 l11
        *brace_arg C3
@@ -329,8 +332,10 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
      {ignorable_delimiter:{}
      {normal_text:a}
      {ignorable_space_after: }
-    *brace_arg
-    *brace_arg C4
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:node }
      *normal_command@code C1 l23
@@ -371,10 +376,13 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
       *brace_arg C2
        {ignorable_delimiter:{}
        {ignorable_leading_space: }
-      *brace_arg
       *brace_arg C1
+       {ignorable_delimiter:,}
+      *brace_arg C2
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        *normal_command@samp C1 l25
         *brace_arg C3

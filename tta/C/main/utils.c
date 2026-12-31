@@ -3309,6 +3309,8 @@ is_content_empty (const ELEMENT *tree, int do_not_ignore_index_entries)
         {
           if (content->e.text->end == 0)
             return 1;
+          else if (content->type == ET_ignorable_delimiter)
+            continue;
           else
             {
               const char *text = content->e.text->text;

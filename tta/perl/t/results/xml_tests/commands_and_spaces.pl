@@ -42,19 +42,22 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
     {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after: }
-   *line_arg C3
-   |manual_content:A{1|1}
+   *line_arg C4
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:b}
     {normal_text:)}
-   *line_arg C4
-   |manual_content:A{1|1}
+   *line_arg C5
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:c}
     {normal_text:)}
     {ignorable_space_after: }
-   *line_arg C5
-   |manual_content:A{2|2}
+   *line_arg C6
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:d}
@@ -92,15 +95,19 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
     {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after: }
-   *brace_arg C1
-    {normal_text:b}
    *brace_arg C2
+    {ignorable_delimiter:,}
+    {normal_text:b}
+   *brace_arg C3
+    {ignorable_delimiter:,}
     {normal_text:c}
     {ignorable_space_after: }
-   *brace_arg C2
+   *brace_arg C3
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:d}
-   *brace_arg C3
+   *brace_arg C4
+    {ignorable_delimiter:,}
     {normal_text:e}
     {ignorable_space_after: }
     {ignorable_delimiter:}}
@@ -113,16 +120,20 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
     {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after: }
-   *brace_arg C2
+   *brace_arg C3
+    {ignorable_delimiter:,}
     {normal_text:b}
     {ignorable_space_after: \\n}
-   *brace_arg C2
+   *brace_arg C3
+    {ignorable_delimiter:,}
     {normal_text:c}
     {ignorable_space_after: }
-   *brace_arg C2
+   *brace_arg C3
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:d}
-   *brace_arg C3
+   *brace_arg C4
+    {ignorable_delimiter:,}
     {normal_text:e}
     {ignorable_space_after: }
     {ignorable_delimiter:}}
@@ -153,7 +164,8 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
      {ignorable_leading_space:  }
      {normal_text:ff}
      {ignorable_space_after: }
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}
      {ignorable_space_after:   \\n}
@@ -495,9 +507,8 @@ $result_floats{'commands_and_spaces'} = 'ff: 1
 $result_nodes_list{'commands_and_spaces'} = '1|a
  node_directions:
   next->(b)
-  prev->(c) 
-  up-> (d)   
-
+  prev->(c)
+  up->(d)
 ';
 
 $result_sections_list{'commands_and_spaces'} = '';

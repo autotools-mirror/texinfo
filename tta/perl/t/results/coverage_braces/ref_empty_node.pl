@@ -17,20 +17,27 @@ $result_tree_text{'ref_empty_node'} = '*document_root C1
    *normal_command@ref C4 l2
     *brace_arg C1
      {ignorable_delimiter:{}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l2
     *brace_arg C1
      {ignorable_delimiter:{}
-    *brace_arg
-    *brace_arg
     *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Manual}
      {ignorable_delimiter:}}
@@ -38,8 +45,10 @@ $result_tree_text{'ref_empty_node'} = '*document_root C1
    *normal_command@inforef C3 l2
     *brace_arg C1
      {ignorable_delimiter:{}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:imanual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -47,16 +56,20 @@ $result_tree_text{'ref_empty_node'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Bidule}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Truc}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:file}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Printed}
      {ignorable_delimiter:}}

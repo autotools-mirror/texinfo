@@ -29,7 +29,8 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:text1}
      {ignorable_space_after:\\n}
@@ -56,7 +57,8 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:text2}
      {ignorable_space_after:\\n}

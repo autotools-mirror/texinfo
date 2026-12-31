@@ -314,7 +314,8 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:F}
-    *line_arg C2
+    *line_arg C3
+     {ignorable_delimiter:,}
      {normal_text:g}
      {ignorable_space_after:\\n}
    {empty_line:\\n}

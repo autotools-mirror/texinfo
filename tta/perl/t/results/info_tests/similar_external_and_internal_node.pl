@@ -18,10 +18,11 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:aa}
-   *line_arg C6
-   |manual_content:A{2|2}
-   |node_content:A{4|4}
+   *line_arg C7
+   |manual_content:A{3|3}
+   |node_content:A{5|5}
    |normalized_target:{bb}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:toto}
@@ -39,9 +40,12 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
        {ignorable_delimiter:{}
        {normal_text:aa}
        {ignorable_delimiter:}}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:ext}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -54,10 +58,14 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
        {ignorable_delimiter:{}
        {normal_text:aa}
        {ignorable_delimiter:}}
-    *brace_arg
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Book}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -114,8 +122,7 @@ $result_errors{'similar_external_and_internal_node'} = '* W l5|@xref to `@emph{a
 
 $result_nodes_list{'similar_external_and_internal_node'} = '1|aa
  node_directions:
-  next-> (toto)bb
-
+  next->(toto)bb
 ';
 
 $result_sections_list{'similar_external_and_internal_node'} = '';

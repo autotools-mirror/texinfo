@@ -51,11 +51,14 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
      *brace_arg C2
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
-     *brace_arg C1
-      {ignorable_leading_space: }
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
      *brace_arg C2
+      {ignorable_delimiter:,}
+      {ignorable_leading_space: }
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {ignorable_delimiter:}}
     {normal_text: g}

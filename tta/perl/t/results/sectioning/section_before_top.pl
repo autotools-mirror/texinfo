@@ -18,11 +18,14 @@ $result_tree_text{'section_before_top'} = '*document_root C5
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:section node}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l2 {section}

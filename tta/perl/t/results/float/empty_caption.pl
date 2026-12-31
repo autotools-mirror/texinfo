@@ -20,7 +20,8 @@ $result_tree_text{'empty_caption'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:a}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}
      {ignorable_space_after:\\n}
@@ -46,7 +47,8 @@ $result_tree_text{'empty_caption'} = '*document_root C1
    *arguments_line C2
     *line_arg C1
      {ignorable_leading_space: }
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:c}
      {ignorable_space_after:\\n}

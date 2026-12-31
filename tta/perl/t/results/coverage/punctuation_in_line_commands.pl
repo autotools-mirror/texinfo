@@ -80,7 +80,8 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:float type! After punc}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:float label! After punc}
      {ignorable_space_after:\\n}
@@ -109,7 +110,8 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:float type! After punc}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label with caption}
      {ignorable_space_after:\\n}

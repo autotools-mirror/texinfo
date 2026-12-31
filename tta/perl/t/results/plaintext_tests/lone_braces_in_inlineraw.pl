@@ -17,7 +17,8 @@ $result_tree_text{'lone_braces_in_inlineraw'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:plaintext}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *balanced_braces C1 l1
       {normal_text:{truc}}

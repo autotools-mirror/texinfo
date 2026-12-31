@@ -20,19 +20,22 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C4
-   |manual_content:A{2|2}
+   *line_arg C5
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:../there/no_existing_no_manual_direction}
     {normal_text:)}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{first}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C5
-   |manual_content:A{2|2}
+   *line_arg C6
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
@@ -53,13 +56,16 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:a}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:c}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:no_existing_no_manual.info}
      {ignorable_delimiter:}}
@@ -69,13 +75,16 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:a}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:c}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:no_existing_no_manual.info}
      {ignorable_delimiter:}}
@@ -130,8 +139,9 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C5
-   |manual_content:A{2|2}
+   *line_arg C6
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:no_existing_no_manual.info}
@@ -145,16 +155,18 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:chapter}
-   *line_arg C4
-   |manual_content:A{2|2}
+   *line_arg C5
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:chap_not_existing}
     {normal_text:)}
-   *line_arg C6
-   |manual_content:A{2|2}
-   |node_content:A{4|4}
+   *line_arg C7
+   |manual_content:A{3|3}
+   |node_content:A{5|5}
    |normalized_target:{node-in-dir}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
@@ -177,9 +189,12 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:aa}
-    *brace_arg
-    *brace_arg
-    *brace_arg C3
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:some_name_inf.inf}
      {ignorable_delimiter:}}
@@ -245,21 +260,18 @@ $result_nodes_list{'check_htmlxref'} = '1|Top
   (other_no_existing_no_manual)
   chapter
  node_directions:
-  next-> (../there/no_existing_no_manual_direction)
+  next->(../there/no_existing_no_manual_direction)
   prev->first
-  up-> (dir)
-
+  up->(dir)
 2|first
  node_directions:
-  next-> (no_existing_no_manual.info)
-
+  next->(no_existing_no_manual.info)
 3|chapter
  associated_section: 1 Chapter
  associated_title_command: 1 Chapter
  node_directions:
-  next-> (chap_not_existing)
-  prev-> (dir)node in dir
-
+  next->(chap_not_existing)
+  prev->(dir)node in dir
 ';
 
 $result_sections_list{'check_htmlxref'} = '1|top

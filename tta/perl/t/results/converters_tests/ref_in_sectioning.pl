@@ -52,12 +52,16 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:Top}
-     *brace_arg
-     *brace_arg
-     *brace_arg C2
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:file}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:Manual}
       {ignorable_delimiter:}}
@@ -115,13 +119,17 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:node}
-     *brace_arg
      *brace_arg C1
-      {normal_text:title}
+      {ignorable_delimiter:,}
      *brace_arg C2
+      {ignorable_delimiter:,}
+      {normal_text:title}
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:file name}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:Manual}
       {ignorable_delimiter:}}
@@ -183,12 +191,16 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:Top}
-     *brace_arg
-     *brace_arg
-     *brace_arg C2
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:file}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:Manual}
       {ignorable_delimiter:}}
@@ -209,7 +221,8 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      |normalized_target:{node}
       {ignorable_delimiter:{}
       {normal_text:node}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:cross ref name}
       {ignorable_delimiter:}}
@@ -234,8 +247,10 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
         {ignorable_delimiter:{}
         {normal_text:node}
         {ignorable_delimiter:}}
-     *brace_arg
-     *brace_arg C3
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       *normal_command@samp C1 l21
        *brace_arg C3
@@ -263,9 +278,12 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
         {ignorable_delimiter:{}
         {normal_text:node}
         {ignorable_delimiter:}}
-     *brace_arg
-     *brace_arg
-     *brace_arg C3
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:file name}
       {ignorable_delimiter:}}
@@ -285,10 +303,14 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:node}
-     *brace_arg
-     *brace_arg
-     *brace_arg
-     *brace_arg C4
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C5
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:Manual}
       {ignorable_space_after: }
@@ -309,10 +331,14 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:Top}
-     *brace_arg
-     *brace_arg
-     *brace_arg
-     *brace_arg C4
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C5
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:Manual}
       {ignorable_space_after: }
@@ -331,10 +357,14 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *normal_command@ref C5 l29
      *brace_arg C1
       {ignorable_delimiter:{}
-     *brace_arg
-     *brace_arg
-     *brace_arg
-     *brace_arg C4
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C5
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:Manual}
       {ignorable_space_after: }
@@ -353,9 +383,12 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *normal_command@ref C4 l31
      *brace_arg C1
       {ignorable_delimiter:{}
-     *brace_arg
-     *brace_arg
-     *brace_arg C3
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:file name}
       {ignorable_delimiter:}}
@@ -375,10 +408,12 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:a}
-     *brace_arg C2
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:b}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:c}
       {ignorable_delimiter:}}
@@ -401,9 +436,12 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
       {ignorable_leading_space: }
       {normal_text:Top}
       {ignorable_space_after: }
-     *brace_arg
-     *brace_arg
-     *brace_arg C4
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C5
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:file name}
       {ignorable_space_after: }
@@ -423,9 +461,12 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *normal_command@pxref C4 l37
      *brace_arg C1
       {ignorable_delimiter:{}
-     *brace_arg
-     *brace_arg
-     *brace_arg C4
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C5
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:file name}
       {ignorable_space_after: }
@@ -446,9 +487,12 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:Top}
-     *brace_arg
-     *brace_arg
-     *brace_arg C2
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:filename}
       {ignorable_delimiter:}}
     {normal_text:, xref Top filename only, no spaces}
@@ -465,9 +509,12 @@ $result_tree_text{'ref_in_sectioning'} = '*document_root C20
     *normal_command@xref C4 l41
      *brace_arg C1
       {ignorable_delimiter:{}
-     *brace_arg
-     *brace_arg
-     *brace_arg C2
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:filename}
       {ignorable_delimiter:}}
     {normal_text:. xref filename only, no spaces}

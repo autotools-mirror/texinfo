@@ -103,8 +103,10 @@ $result_tree_text{'in_table'} = '*document_root C3
         *brace_arg C2
          {ignorable_delimiter:{}
          {normal_text:Top}
-        *brace_arg
         *brace_arg C1
+         {ignorable_delimiter:,}
+        *brace_arg C2
+         {ignorable_delimiter:,}
          {normal_text: title\\n}
     *table_definition C1
      *paragraph C1

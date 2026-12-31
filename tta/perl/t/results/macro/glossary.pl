@@ -164,7 +164,8 @@ $result_tree_text{'glossary'} = '*document_root C5
     |normalized_target:{id1}
      {ignorable_delimiter:{}
      {normal_text:id1}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:name1}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -272,7 +273,8 @@ $result_tree_text{'glossary'} = '*document_root C5
     |normalized_target:{id2}
      {ignorable_delimiter:{}
      {normal_text:id2}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:name2}
      {ignorable_delimiter:}}
    {normal_text:\\n}

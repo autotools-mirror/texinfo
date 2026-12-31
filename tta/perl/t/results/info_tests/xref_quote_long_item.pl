@@ -48,11 +48,14 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
           {ignorable_delimiter:{}
           {ignorable_delimiter:}}
         {normal_text: $verbatiminclude)}
-       *brace_arg
-       *brace_arg C2
+       *brace_arg C1
+        {ignorable_delimiter:,}
+       *brace_arg C3
+        {ignorable_delimiter:,}
         {ignorable_leading_space:\\n}
         {normal_text:Texinfo::Convert::Utils::expand_verbatiminclude}
-       *brace_arg C3
+       *brace_arg C4
+        {ignorable_delimiter:,}
         {ignorable_leading_space: }
         {normal_text:tp_api}
         {ignorable_delimiter:}}

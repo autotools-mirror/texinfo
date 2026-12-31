@@ -27,20 +27,23 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C4
-   |manual_content:A{2|2}
-    {ignorable_leading_space: }
-    {normal_text:(}
-    {normal_text:dir}
-    {normal_text:)}
-   *line_arg C4
-   |manual_content:A{2|2}
+   *line_arg C5
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
    *line_arg C5
-   |manual_content:A{2|2}
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
+    {ignorable_leading_space: }
+    {normal_text:(}
+    {normal_text:dir}
+    {normal_text:)}
+   *line_arg C6
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
@@ -100,15 +103,18 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     {normal_text:Node 1}
     >SOURCEMARKS
     >value_expansion<end;2><p:6>
-   *line_arg
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -167,16 +173,19 @@ $result_tree_text{'value_in_node'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Section 1.1}
-   *line_arg C1
-    {ignorable_leading_space: }
    *line_arg C2
-   |node_content:A{1|1}
+    {ignorable_delimiter:,}
+    {ignorable_leading_space: }
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Node-1}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Node 1}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Node-1}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Node 1}
     {ignorable_space_after:\\n}
@@ -250,10 +259,9 @@ $result_nodes_list{'value_in_node'} = '1|Top
  menus:
   Node 1
  node_directions:
-  next-> (dir)
-  prev-> (dir)
-  up-> (dir)
-
+  next->(dir)
+  prev->(dir)
+  up->(dir)
 2|Node 1
  associated_section: 1 Chapter 1
  associated_title_command: 1 Chapter 1

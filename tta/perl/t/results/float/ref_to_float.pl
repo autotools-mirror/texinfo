@@ -20,7 +20,8 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Label1}
      {ignorable_space_after:\\n}
@@ -41,7 +42,8 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
    *arguments_line C2
     *line_arg C1
      {ignorable_leading_space: }
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Label2}
      {ignorable_space_after:\\n}

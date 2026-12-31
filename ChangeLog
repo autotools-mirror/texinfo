@@ -1,5 +1,24 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	put comma in tree
+
+	* tta/C/main/structure_list.c (print_menu_node),
+	tta/perl/Texinfo/StructuringNonXS.pm (_print_menu_node): call
+	convert_contents_to_texinfo to avoid getting ignorable spaces and
+	delimiters.
+
+	* tta/C/main/utils.c (is_content_empty), tta/perl/Texinfo/Common.pm
+	(is_content_empty): ignore ignorable_delimiter.
+
+	* tta/C/main/convert_to_texinfo.c (convert_args)
+	(convert_to_texinfo_internal), tta/C/parsetexi/separator.c
+	(handle_comma), tta/perl/Texinfo/Convert/Texinfo.pm (_convert_args)
+	(_convert_to_texinfo), tta/perl/Texinfo/ParserNonXS.pm
+	(_handle_comma): add comma in tree in ignorable_delimiter, update
+	conversion to Texinfo.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	put brace commands braces in tree
 
 	* tta/perl/Texinfo/Convert/InfoNonXS.pm (format_ref): avoid

@@ -25,10 +25,13 @@ NodeUp: (dir)
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:a node}
-   *line_arg
-   *line_arg
-   *line_arg C4
-   |manual_content:A{1|1}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C5
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -82,10 +85,13 @@ NodeUp: (dir)
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:second}
-   *line_arg
-   *line_arg
-   *line_arg C4
-   |manual_content:A{1|1}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C5
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -151,13 +157,11 @@ $result_nodes_list{'unnumbered_top_without_node_sections'} = '1|a node
  associated_title_command: unnumbered
  node_directions:
   up->(dir)
-
 2|second
  associated_section: 1 Chapter
  associated_title_command: 1 Chapter
  node_directions:
   up->(dir)
-
 ';
 
 $result_sections_list{'unnumbered_top_without_node_sections'} = '1|unnumbered

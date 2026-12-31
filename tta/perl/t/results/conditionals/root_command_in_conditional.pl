@@ -25,18 +25,20 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Getting Started}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Tutorial}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Tutorial}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Top}
    >SOURCEMARKS
    >expanded_conditional_command<end;1>
@@ -46,6 +48,7 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}

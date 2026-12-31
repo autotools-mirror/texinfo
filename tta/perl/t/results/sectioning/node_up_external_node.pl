@@ -64,21 +64,24 @@ NodeBack: [U0]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:chap first}
-   *line_arg C4
-   |manual_content:A{2|2}
+   *line_arg C5
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:manual1}
     {normal_text:)}
-   *line_arg C5
-   |manual_content:A{2|2}
+   *line_arg C6
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:manual2}
     {normal_text:)}
     {ignorable_space_after: }
-   *line_arg C5
-   |manual_content:A{2|2}
+   *line_arg C6
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:manual3}
@@ -111,10 +114,9 @@ $result_nodes_list{'node_up_external_node'} = '1|Top
   next->chap first
 2|chap first
  node_directions:
-  next-> (manual1)
-  prev-> (manual2) 
-  up-> (manual3)
-
+  next->(manual1)
+  prev->(manual2)
+  up->(manual3)
 ';
 
 $result_sections_list{'node_up_external_node'} = '';

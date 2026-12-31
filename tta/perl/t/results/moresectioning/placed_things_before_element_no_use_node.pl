@@ -78,7 +78,8 @@ $result_tree_text{'placed_things_before_element_no_use_node'} = '*document_root 
    *arguments_line C2
     *line_arg C1
      {ignorable_leading_space: }
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:float anchor}
      {ignorable_space_after:\\n}

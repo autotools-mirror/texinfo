@@ -21,8 +21,10 @@ $result_tree_text{'ref_in_style_command'} = '*document_root C1
       |normalized_target:{other-node}
        {ignorable_delimiter:{}
        {normal_text:other node}
-      *brace_arg
-      *brace_arg C3
+      *brace_arg C1
+       {ignorable_delimiter:,}
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:manula}
        {ignorable_delimiter:}}

@@ -20,19 +20,22 @@ $result_tree_text{'empty_node'} = '*document_root C3
   *arguments_line C4
    *line_arg C1
     {ignorable_leading_space: }
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{next}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:next}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{prev}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:prev}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{up}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:up}
     {ignorable_space_after:\\n}

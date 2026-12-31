@@ -19,7 +19,8 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
      {normal_text:html}
     *elided_brace_command_arg C1
      {raw:}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:else html no if}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -30,7 +31,8 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
      {normal_text:html}
     *elided_brace_command_arg C1
      {raw:if html}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:else html}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -52,7 +54,8 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
      {normal_text:plaintext}
     *elided_brace_command_arg C1
      {raw:if plaintext}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:else plaintext}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -65,7 +68,8 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
      {normal_text:xml}
     *elided_brace_command_arg C1
      {raw:if xml empty second arg}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:,}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -79,7 +83,8 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
      {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if docbook spaces }
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:else docbook spaces }
      {ignorable_delimiter:}}
@@ -95,7 +100,8 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
      {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if tex spaces }
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:else tex spaces }
      {ignorable_delimiter:}}
@@ -109,7 +115,8 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
      {normal_text:docbook}
     *elided_brace_command_arg C1
      {raw:if docbook}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:else docbook}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -122,7 +129,8 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
      {normal_text:tex}
     *elided_brace_command_arg C1
      {raw:if tex}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:else tex}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -135,7 +143,8 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
      {normal_text:latex}
     *elided_brace_command_arg C1
      {raw:if latex}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:else latex}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

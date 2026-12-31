@@ -21,7 +21,8 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
    *arguments_line C2
     *line_arg C1
      {ignorable_leading_space: }
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label1}
      {ignorable_space_after:\\n}
@@ -42,7 +43,8 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
    *arguments_line C2
     *line_arg C1
      {ignorable_leading_space: }
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label2}
      {ignorable_space_after:\\n}

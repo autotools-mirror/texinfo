@@ -27,9 +27,12 @@ $result_tree_text{'pxref_test'} = '*document_root C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:in pxref}
-    *brace_arg
-    *brace_arg
-    *brace_arg C3
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
@@ -39,11 +42,14 @@ $result_tree_text{'pxref_test'} = '*document_root C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:in pxref}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:name}
-    *brace_arg
-    *brace_arg C3
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
@@ -53,9 +59,12 @@ $result_tree_text{'pxref_test'} = '*document_root C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:n}
-    *brace_arg
-    *brace_arg
-    *brace_arg C3
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
@@ -65,11 +74,14 @@ $result_tree_text{'pxref_test'} = '*document_root C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:n}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:name}
-    *brace_arg
-    *brace_arg C3
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}

@@ -239,7 +239,8 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
      >SOURCEMARKS
      >line_directive<8><p:2>{#line 50 "email1"\\n}
      {normal_text:etext1}
-    *brace_arg C4
+    *brace_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
      >SOURCEMARKS
      >line_directive<9><p:1>{#line 60 "email2"\\n}
@@ -255,7 +256,8 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
      {ignorable_leading_space:\\n}
      {ignorable_leading_space: }
      {normal_text:no line directive mail space}
-    *brace_arg C5
+    *brace_arg C6
+     {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
      {ignorable_leading_space: }
      {normal_text:no line directive text space}
@@ -272,7 +274,8 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
      >line_directive<10><p:2>{#line 50 "email11"\\n}
      {ignorable_leading_space: }
      {normal_text:mail space}
-    *brace_arg C5
+    *brace_arg C6
+     {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
      >SOURCEMARKS
      >line_directive<11><p:1>{#line 60 "email12"\\n}

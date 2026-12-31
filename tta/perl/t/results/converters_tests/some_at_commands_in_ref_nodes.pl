@@ -283,9 +283,12 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       *brace_arg C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

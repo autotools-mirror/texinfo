@@ -33,7 +33,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:in Top}
-   *brace_arg C3
+   *brace_arg C4
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     *normal_command@emph C1 l4
      *brace_arg C3
@@ -64,7 +65,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:Not here!}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:There}
       {ignorable_delimiter:}}
@@ -84,7 +86,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:in chap empty name}
-   *brace_arg C2
+   *brace_arg C3
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
@@ -112,7 +115,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:normal}
-   *brace_arg C3
+   *brace_arg C4
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:here we are}
     {ignorable_delimiter:}}
@@ -123,7 +127,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:space before brace}
-   *brace_arg C3
+   *brace_arg C4
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:point}
     {ignorable_delimiter:}}
@@ -170,7 +175,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{in-chap-no-name}
      {ignorable_delimiter:{}
      {normal_text:in chap no name}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:t}
      {ignorable_delimiter:}}
@@ -181,10 +187,12 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{in-chap-no-name}
      {ignorable_delimiter:{}
      {normal_text:in chap no name}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:t}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:o}
      {ignorable_delimiter:}}
@@ -205,7 +213,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{chap-space-before-brace-no-name}
      {ignorable_delimiter:{}
      {normal_text:chap space before brace no name}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:t}
      {ignorable_delimiter:}}
@@ -216,10 +225,12 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{chap-space-before-brace-no-name}
      {ignorable_delimiter:{}
      {normal_text:chap space before brace no name}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:t}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:o}
      {ignorable_delimiter:}}
@@ -240,7 +251,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{normal}
      {ignorable_delimiter:{}
      {normal_text:normal}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:nt}
      {ignorable_delimiter:}}
@@ -251,10 +263,12 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{normal}
      {ignorable_delimiter:{}
      {normal_text:normal}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:nt}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:no}
      {ignorable_delimiter:}}
@@ -275,7 +289,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{space-before-brace}
      {ignorable_delimiter:{}
      {normal_text:space before brace}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:nt}
      {ignorable_delimiter:}}
@@ -286,10 +301,12 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{space-before-brace}
      {ignorable_delimiter:{}
      {normal_text:space before brace}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:nt}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:no}
      {ignorable_delimiter:}}
@@ -318,7 +335,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{in-chap-empty-name}
      {ignorable_delimiter:{}
      {normal_text:in chap empty name}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xat on t}
      {ignorable_delimiter:}}
@@ -329,10 +347,12 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{in-chap-empty-name}
      {ignorable_delimiter:{}
      {normal_text:in chap empty name}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xat on t}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xat on o}
      {ignorable_delimiter:}}
@@ -353,7 +373,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{normal}
      {ignorable_delimiter:{}
      {normal_text:normal}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xat on nt}
      {ignorable_delimiter:}}
@@ -364,10 +385,12 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{normal}
      {ignorable_delimiter:{}
      {normal_text:normal}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xat on nt}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xat on no}
      {ignorable_delimiter:}}
@@ -388,7 +411,8 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{space-before-brace}
      {ignorable_delimiter:{}
      {normal_text:space before brace}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xat on nt}
      {ignorable_delimiter:}}
@@ -399,10 +423,12 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     |normalized_target:{space-before-brace}
      {ignorable_delimiter:{}
      {normal_text:space before brace}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xat on nt}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xat on no}
      {ignorable_delimiter:}}

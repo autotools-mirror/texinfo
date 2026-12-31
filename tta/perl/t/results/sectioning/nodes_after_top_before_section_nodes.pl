@@ -76,18 +76,21 @@ NodeBack: [U0]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:chap node}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{third-node}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:third node}
-   *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{Top}
-    {normal_text:Top}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
+    {normal_text:Top}
+   *line_arg C3
+   |node_content:A{1|1}
+   |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -109,14 +112,17 @@ NodeBack: [U1]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:third node}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{chap-node}
-    {normal_text:chap node}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
+   |normalized_target:{chap-node}
+    {ignorable_delimiter:,}
+    {normal_text:chap node}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@subsection C1 l13 {subsection}

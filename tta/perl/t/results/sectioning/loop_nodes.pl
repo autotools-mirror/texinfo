@@ -56,11 +56,14 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:chap node up}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{node-down}
+    {ignorable_delimiter:,}
     {normal_text:node down}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -92,11 +95,14 @@ $result_tree_text{'loop_nodes'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:node middle}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{chap-node-up}
+    {ignorable_delimiter:,}
     {normal_text:chap node up}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

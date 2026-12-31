@@ -76,19 +76,22 @@ $result_tree_text{'two_nodes_between_chapters_nodes'} = '*document_root C8
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:chapter 1}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{node-between-chapters}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:node between chapters}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}

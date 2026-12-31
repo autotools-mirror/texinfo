@@ -148,7 +148,8 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
      *line_arg C2
       {ignorable_leading_space: }
       {normal_text:tfloat}
-     *line_arg C3
+     *line_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:f1}
       {ignorable_space_after:\\n}

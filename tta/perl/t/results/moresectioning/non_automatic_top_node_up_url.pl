@@ -26,19 +26,22 @@ NodeForward: [U1]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{chap}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:chap}
-   *line_arg C4
-   |manual_content:A{2|2}
+   *line_arg C5
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-   *line_arg C5
-   |manual_content:A{2|2}
+   *line_arg C6
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
@@ -90,15 +93,18 @@ NodeBack: [U0]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:chap}
-   *line_arg C1
-    {ignorable_leading_space: }
    *line_arg C2
-   |node_content:A{1|1}
+    {ignorable_delimiter:,}
+    {ignorable_leading_space: }
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C5
-   |manual_content:A{2|2}
+   *line_arg C6
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
@@ -134,14 +140,12 @@ $result_nodes_list{'non_automatic_top_node_up_url'} = '1|Top
   chap
  node_directions:
   next->chap
-  prev-> (dir)
-  up-> (dir)
-
+  prev->(dir)
+  up->(dir)
 2|chap
  node_directions:
   prev->Top
-  up-> (dir)
-
+  up->(dir)
 ';
 
 $result_sections_list{'non_automatic_top_node_up_url'} = '1|internal top node up

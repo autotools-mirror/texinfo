@@ -25,7 +25,8 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:A}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:B}
      {ignorable_space_after:\\n}

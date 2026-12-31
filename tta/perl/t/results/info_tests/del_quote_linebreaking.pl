@@ -21,12 +21,16 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:noxde}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -38,12 +42,16 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:noxde}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -55,12 +63,16 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:noxde}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -75,12 +87,16 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no:de}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -92,12 +108,16 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no:de}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -109,12 +129,16 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no:de}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}

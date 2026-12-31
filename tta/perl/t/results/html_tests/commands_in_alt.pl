@@ -16,9 +16,12 @@ $result_tree_text{'commands_in_alt'} = '*document_root C1
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:f--ile}
-   *brace_arg
-   *brace_arg
-   *brace_arg C3
+   *brace_arg C1
+    {ignorable_delimiter:,}
+   *brace_arg C1
+    {ignorable_delimiter:,}
+   *brace_arg C4
+    {ignorable_delimiter:,}
     {normal_text:alt -- }
     *normal_command@b C1 l1
      *brace_arg C3
@@ -38,9 +41,12 @@ $result_tree_text{'commands_in_alt'} = '*document_root C1
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:f--ile}
-     *brace_arg
-     *brace_arg
-     *brace_arg C3
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {normal_text:alt -- }
       *normal_command@b C1 l4
        *brace_arg C3

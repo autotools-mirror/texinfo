@@ -26,10 +26,12 @@ $result_tree_text{'inforef_too_much_args'} = '*document_root C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:cross ref name}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:file name, spurious arg}
      {ignorable_delimiter:}}

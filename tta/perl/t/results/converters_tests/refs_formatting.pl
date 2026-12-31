@@ -46,7 +46,8 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |normalized_target:{chapter}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:cross ref name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -66,8 +67,10 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |normalized_target:{chapter}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:title}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -86,9 +89,12 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -107,10 +113,14 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -130,11 +140,14 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |normalized_target:{chapter}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:,}
      {normal_text:cross ref name}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:,}
      {normal_text:title}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:,}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l9
@@ -152,10 +165,13 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -174,11 +190,15 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg
-    *brace_arg
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -197,11 +217,14 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg C1
-     {normal_text:title}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -220,12 +243,16 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg C1
-     {normal_text:title}
-    *brace_arg
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -244,14 +271,18 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg C1
-     {normal_text:title}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:file name}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
@@ -271,10 +302,13 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg
     *brace_arg C1
-     {normal_text:title}
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -293,11 +327,15 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg
     *brace_arg C1
-     {normal_text:title}
-    *brace_arg
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -316,13 +354,17 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg
     *brace_arg C1
-     {normal_text:title}
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:file name}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
@@ -342,11 +384,15 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg
-    *brace_arg
     *brace_arg C1
-     {normal_text:file name}
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:file name}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -368,7 +414,8 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |normalized_target:{_0028pman_0029anode}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:cross ref name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -388,8 +435,10 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |normalized_target:{_0028pman_0029anode}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:title}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -408,9 +457,12 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -429,10 +481,14 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -452,11 +508,14 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |normalized_target:{_0028pman_0029anode}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:,}
      {normal_text:cross ref name}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:,}
      {normal_text:title}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:,}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l24
@@ -474,10 +533,13 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -496,11 +558,15 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg
-    *brace_arg
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -519,11 +585,14 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg C1
-     {normal_text:title}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -542,12 +611,16 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg C1
-     {normal_text:title}
-    *brace_arg
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -566,14 +639,18 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg C1
-     {normal_text:cross ref name}
-    *brace_arg C1
-     {normal_text:title}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cross ref name}
+    *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:file name}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
@@ -593,10 +670,13 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg
     *brace_arg C1
-     {normal_text:title}
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -615,11 +695,15 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg
     *brace_arg C1
-     {normal_text:title}
-    *brace_arg
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -638,13 +722,17 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg
     *brace_arg C1
-     {normal_text:title}
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:title}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:file name}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
@@ -664,11 +752,15 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(pman)anode}
-    *brace_arg
-    *brace_arg
     *brace_arg C1
-     {normal_text:file name}
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:file name}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -689,10 +781,12 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:cross ref name}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:file name}
      {ignorable_delimiter:}}
@@ -731,7 +825,8 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |normalized_target:{chapter}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:cross ref name}
      {ignorable_delimiter:}}
@@ -751,8 +846,10 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:chapter}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:file name}
      {ignorable_delimiter:}}
    {normal_text:\\n}

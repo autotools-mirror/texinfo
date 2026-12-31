@@ -18,10 +18,13 @@ $result_tree_text{'one_node_explicit_directions_anchor_no_use_node'} = '*documen
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:one node}
-   *line_arg
-   *line_arg
-   *line_arg C4
-   |manual_content:A{1|1}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C5
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -73,7 +76,6 @@ $result_errors{'one_node_explicit_directions_anchor_no_use_node'} = '';
 $result_nodes_list{'one_node_explicit_directions_anchor_no_use_node'} = '1|one node
  node_directions:
   up->(dir)
-
 ';
 
 $result_sections_list{'one_node_explicit_directions_anchor_no_use_node'} = '';

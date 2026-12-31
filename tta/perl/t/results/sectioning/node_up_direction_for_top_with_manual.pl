@@ -18,12 +18,15 @@ $result_tree_text{'node_up_direction_for_top_with_manual'} = '*document_root C2
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg
-   *line_arg
-   *line_arg C5
-   |manual_content:A{1|1}
-   |node_content:A{3|3}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C6
+   |manual_content:A{2|2}
+   |node_content:A{4|4}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -43,7 +46,6 @@ $result_errors{'node_up_direction_for_top_with_manual'} = '';
 $result_nodes_list{'node_up_direction_for_top_with_manual'} = '1|Top
  node_directions:
   up->(dir)top
-
 ';
 
 $result_sections_list{'node_up_direction_for_top_with_manual'} = '';

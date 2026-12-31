@@ -19,7 +19,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:<blink>html</blink> ``}
      {ignorable_delimiter:}}
@@ -29,7 +30,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:plaintext}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:plaintext ``}
      {ignorable_delimiter:}}
@@ -47,7 +49,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:docbook}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:<emphasis>docbook</emphasis> ``}
      {ignorable_delimiter:}}
@@ -65,7 +68,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:latex}
-    *brace_arg C4
+    *brace_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@math C1 l7
       *brace_arg C5
@@ -95,7 +99,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:raw <blink>html</blink> ``}
      {ignorable_delimiter:}}
@@ -105,7 +110,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:plaintext}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:raw plaintext ``}
      {ignorable_delimiter:}}
@@ -123,7 +129,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:docbook}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:raw <emphasis>docbook</emphasis> ``}
      {ignorable_delimiter:}}
@@ -141,7 +148,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:latex}
-    *brace_arg C6
+    *brace_arg C7
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:raw $\\frac}
      *balanced_braces C3 l15

@@ -35,7 +35,8 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
     |normalized_target:{aaa}
      {ignorable_delimiter:{}
      {normal_text:aaa}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:n}
      {ignorable_delimiter:}}
@@ -46,7 +47,8 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
     |normalized_target:{aaB}
      {ignorable_delimiter:{}
      {normal_text:aaB}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:n}
      {ignorable_delimiter:}}
@@ -59,7 +61,8 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
     |normalized_target:{c_002edd}
      {ignorable_delimiter:{}
      {normal_text:c.dd}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:n}
      {ignorable_delimiter:}}
@@ -70,7 +73,8 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
     |normalized_target:{c_002edD}
      {ignorable_delimiter:{}
      {normal_text:c.dD}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:n}
      {ignorable_delimiter:}}

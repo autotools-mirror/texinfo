@@ -38,9 +38,9 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
       >*macro_call@clearargendignored C1
        >*brace_arg
     *brace_arg C2
-     {ignorable_leading_space:}
+     {ignorable_delimiter:,}
      >SOURCEMARKS
-     >macro_expansion<end;1>
+     >macro_expansion<end;1><p:1>
      {ignorable_delimiter:}}
    {normal_text:. After.\\n}
   {empty_line:\\n}
@@ -55,10 +55,11 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
      >macro_expansion<start;2><p:2>
       >*macro_call@clearargendignored C1
        >*brace_arg
-    *brace_arg C2
-     {ignorable_leading_space: }
+    *brace_arg C3
+     {ignorable_delimiter:,}
      >SOURCEMARKS
-     >macro_expansion<end;2>
+     >macro_expansion<end;2><p:1>
+     {ignorable_leading_space: }
      {ignorable_delimiter:}}
    {normal_text:. After.\\n}
 ';

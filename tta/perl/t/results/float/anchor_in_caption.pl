@@ -45,7 +45,8 @@ $result_tree_text{'anchor_in_caption'} = '*document_root C3
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:fl}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
      {ignorable_space_after:\\n}

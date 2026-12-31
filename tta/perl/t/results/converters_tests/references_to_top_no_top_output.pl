@@ -109,7 +109,8 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:list}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:My Flist}
      {ignorable_space_after:\\n}
@@ -247,7 +248,8 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:list}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Main Flist}
      {ignorable_space_after:\\n}

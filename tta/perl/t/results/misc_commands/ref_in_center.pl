@@ -65,9 +65,11 @@ $result_tree_text{'ref_in_center'} = '*document_root C5
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:Top}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:,}
       {normal_text:title\\n}
   *paragraph C1
    {normal_text:very long\\n}

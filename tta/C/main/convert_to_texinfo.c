@@ -55,7 +55,8 @@ convert_args (const ELEMENT *element, TEXT *result)
     {
       const ELEMENT *arg = element->e.c->contents.list[i];
 
-      if (arg_nr && arg->type != ET_line_following_arg)
+      if (arg_nr && arg->type != ET_line_following_arg
+          && arg->type != ET_line_arg)
         ADD(",");
       arg_nr++;
       convert_to_texinfo_internal (arg, result);
@@ -124,7 +125,10 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
                                 }
                             }
                           else
-                            ADD(",");
+                            {
+                              if (arg->type != ET_brace_arg)
+                                ADD(",");
+                            }
                         }
                       arg_nr++;
                     }

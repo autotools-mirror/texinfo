@@ -33,10 +33,13 @@ NodeUp: (dir)
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:second}
-   *line_arg
-   *line_arg
-   *line_arg C4
-   |manual_content:A{1|1}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C5
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -83,7 +86,6 @@ $result_nodes_list{'top_without_node_nodes'} = '1|second
  associated_title_command: 1 Chapter
  node_directions:
   up->(dir)
-
 ';
 
 $result_sections_list{'top_without_node_nodes'} = '1|top section

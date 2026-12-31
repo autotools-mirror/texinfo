@@ -18,12 +18,15 @@ $result_tree_text{'node_too_much_args'} = '*document_root C2
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C1
+   *line_arg C2
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
-   *line_arg C1
+   *line_arg C2
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
-   *line_arg C4
-   |manual_content:A{2|2}
+   *line_arg C5
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space:  }
     {normal_text:(}
     {normal_text:dir}
@@ -43,7 +46,7 @@ $result_errors{'node_too_much_args'} = '* W l1|superfluous arguments for node
 
 $result_nodes_list{'node_too_much_args'} = '1|first
  node_directions:
-  up->  (dir)
+  up->(dir)
 ';
 
 $result_sections_list{'node_too_much_args'} = '';

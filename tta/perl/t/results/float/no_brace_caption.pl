@@ -55,7 +55,8 @@ $result_tree_text{'no_brace_caption'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:a}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}
      {ignorable_space_after:\\n}

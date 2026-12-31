@@ -176,7 +176,8 @@ sub _convert_args($) {
   my $result = '';
   my $arg_nr = 0;
   foreach my $arg (@{$element->{'contents'}}) {
-    if ($arg_nr and $arg->{'type'} ne 'line_following_arg') {
+    if ($arg_nr and $arg->{'type'} ne 'line_following_arg'
+        and $arg->{'type'} ne 'line_arg') {
       $result .= ',';
     }
     $arg_nr++;
@@ -244,7 +245,9 @@ sub _convert_to_texinfo($) {
           if ($arg->{'type'} ne 'space_after_cmd_before_arg') {
             if ($arg->{'type'} ne 'following_arg') {
               if ($arg_nr) {
-                $result .= ',';
+                if ($arg->{'type'} ne 'brace_arg') {
+                  $result .= ',';
+                }
               } elsif ($arg->{'type'} ne 'brace_arg') {
                 $result .= '{';
                 $braces = 1;

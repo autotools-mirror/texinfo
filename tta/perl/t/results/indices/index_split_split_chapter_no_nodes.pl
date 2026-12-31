@@ -480,14 +480,17 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:node in section 3}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{section-3}
-    {normal_text:section 3}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
+   |normalized_target:{section-3}
+    {ignorable_delimiter:,}
+    {normal_text:section 3}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{first}
+    {ignorable_delimiter:,}
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -509,11 +512,14 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:node 2 in section 3}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{first}
+    {ignorable_delimiter:,}
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -566,11 +572,14 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:node 3 in section 3}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{first}
+    {ignorable_delimiter:,}
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

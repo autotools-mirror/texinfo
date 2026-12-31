@@ -40,7 +40,8 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
          {normal_text:e}
        {normal_text:一 and text}
        {ignorable_delimiter:}}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
      {ignorable_space_after:\\n}

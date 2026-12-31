@@ -18,7 +18,8 @@ $result_tree_text{'empty_label_with_space_comment'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Type}
-    *line_arg C2
+    *line_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@c C1
       *line_following_arg C3

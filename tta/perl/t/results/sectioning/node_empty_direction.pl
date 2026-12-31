@@ -18,7 +18,8 @@ $result_tree_text{'node_empty_direction'} = '*document_root C2
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:name}
-   *line_arg C1
+   *line_arg C2
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
 ';
 

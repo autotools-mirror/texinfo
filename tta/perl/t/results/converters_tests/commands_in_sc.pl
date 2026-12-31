@@ -93,10 +93,13 @@ $result_tree_text{'commands_in_sc'} = '*document_root C5
       |node_content:A{1|1}
        {ignorable_delimiter:{}
        {normal_text:ext}
-      *brace_arg
       *brace_arg C1
-       {normal_text:name}
+       {ignorable_delimiter:,}
       *brace_arg C2
+       {ignorable_delimiter:,}
+       {normal_text:name}
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:argf}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -107,7 +110,8 @@ $result_tree_text{'commands_in_sc'} = '*document_root C5
        {normal_text:latex}
       *elided_brace_command_arg C1
        {raw:}
-      *brace_arg C2
+      *brace_arg C3
+       {ignorable_delimiter:,}
        *normal_command@verb C1 l8
         *brace_arg C5
          {ignorable_delimiter:{}
@@ -161,7 +165,8 @@ $result_tree_text{'commands_in_sc'} = '*document_root C5
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:a}
-      *brace_arg C2
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:b}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -169,15 +174,18 @@ $result_tree_text{'commands_in_sc'} = '*document_root C5
       *brace_arg C2
        {ignorable_delimiter:{}
        {ignorable_leading_space: }
-      *brace_arg C2
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:lb}
        {ignorable_delimiter:}}
      {normal_text:\\n}
      *normal_command@url C3 l10
       *brace_arg C1
        {ignorable_delimiter:{}
-      *brace_arg
-      *brace_arg C2
+      *brace_arg C1
+       {ignorable_delimiter:,}
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:c}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -187,7 +195,8 @@ $result_tree_text{'commands_in_sc'} = '*document_root C5
        {normal_text:a}
        *normal_command@@
        {normal_text:c}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:e}
        {ignorable_delimiter:}}
@@ -196,7 +205,8 @@ $result_tree_text{'commands_in_sc'} = '*document_root C5
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:ab}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:d}
        {ignorable_delimiter:}}

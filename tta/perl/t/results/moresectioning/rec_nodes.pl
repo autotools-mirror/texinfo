@@ -60,14 +60,17 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:chap node}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{Top}
-    {normal_text:Top}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
+    {normal_text:Top}
+   *line_arg C3
+   |node_content:A{1|1}
+   |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -109,11 +112,14 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:other node}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{chap-node}
+    {ignorable_delimiter:,}
     {normal_text:chap node}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -145,11 +151,14 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:node up node following second}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{node-following-second}
+    {ignorable_delimiter:,}
     {normal_text:node following second}
     {ignorable_space_after:\\n}
   *normal_command@menu C3 l23
@@ -183,11 +192,14 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:node following second}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{node-up-node-following-second}
+    {ignorable_delimiter:,}
     {normal_text:node up node following second}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

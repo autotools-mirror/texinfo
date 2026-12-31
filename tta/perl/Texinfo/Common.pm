@@ -1960,7 +1960,9 @@ sub is_content_empty($;$) {
 
   foreach my $content (@{$tree->{'contents'}}) {
     if (exists($content->{'text'})) {
-      if ($content->{'text'} =~ /\S/) {
+      if ($content->{'type'} eq 'ignorable_delimiter') {
+        next;
+      } elsif ($content->{'text'} =~ /\S/) {
         return 0;
       } else {
         next;

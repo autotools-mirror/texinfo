@@ -17,7 +17,8 @@ $result_tree_text{'inlineraw_not_closed'} = '*document_root C2
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:aa\\n}
  *normal_command@section C1 l2 {sec}

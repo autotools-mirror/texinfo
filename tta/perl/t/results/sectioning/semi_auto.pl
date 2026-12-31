@@ -123,15 +123,18 @@ $result_tree_text{'semi_auto'} = '*document_root C9
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Section non auto}
-   *line_arg
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Chap1}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Chap1}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}

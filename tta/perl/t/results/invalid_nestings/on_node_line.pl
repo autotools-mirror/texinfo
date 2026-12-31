@@ -22,20 +22,24 @@ $result_tree_text{'on_node_line'} = '*document_root C2
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:a}
-     *brace_arg C2
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:b}
-     *brace_arg C2
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:c}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:filename}
       {ignorable_delimiter:}}
-   *line_arg C9
-   |manual_content:A{2|2}
-   |node_content:A{5|8}
+   *line_arg C10
+   |manual_content:A{3|3}
+   |node_content:A{6|9}
    |normalized_target:{-}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     *normal_command@pxref C4 l1
@@ -43,9 +47,12 @@ $result_tree_text{'on_node_line'} = '*document_root C2
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:Top}
-     *brace_arg
-     *brace_arg
-     *brace_arg C3
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:somemanual}
       {ignorable_delimiter:}}
@@ -101,7 +108,7 @@ $result_errors{'on_node_line'} = '* W l1|@ref should not appear on @node line
 
 $result_nodes_list{'on_node_line'} = '1|@ref{a, b, c, filename}
  node_directions:
-  next-> (@pxref{Top,,, somemanual}) @anchor{in anchor}@footnote{footnote} @exdent exdent
+  next->(@pxref{Top,,, somemanual}) @anchor{in anchor}@footnote{footnote} @exdent exdent
 
 ';
 

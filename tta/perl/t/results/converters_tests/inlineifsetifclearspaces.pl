@@ -20,7 +20,8 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:aaa}
      {ignorable_space_after: }
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:iclear first }
      {ignorable_delimiter:}}
@@ -67,7 +68,8 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:aaa}
      {ignorable_space_after: }
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:ifset second }
      {ignorable_delimiter:}}

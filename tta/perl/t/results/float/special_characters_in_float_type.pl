@@ -62,7 +62,8 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
        {ignorable_delimiter:{}
        {normal_text:in var}
        {ignorable_delimiter:}}
-    *line_arg C6
+    *line_arg C7
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:L < " `` ` \' \' \\aaa }
      *normal_command@.

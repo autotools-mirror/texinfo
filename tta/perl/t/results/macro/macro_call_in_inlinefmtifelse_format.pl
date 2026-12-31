@@ -40,7 +40,8 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
        >*brace_arg
     *elided_brace_command_arg C1
      {raw: before}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:after}
      >SOURCEMARKS

@@ -34,7 +34,8 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:a}
-   *brace_arg C3
+   *brace_arg C4
+    {ignorable_delimiter:,}
     {ignorable_leading_space:\\n}
     {normal_text:b}
     {ignorable_delimiter:}}
@@ -45,7 +46,8 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:a}
-   *brace_arg C3
+   *brace_arg C4
+    {ignorable_delimiter:,}
     {ignorable_leading_space: \\n}
     {normal_text:b}
     {ignorable_delimiter:}}
@@ -56,7 +58,8 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:a}
-   *brace_arg C4
+   *brace_arg C5
+    {ignorable_delimiter:,}
     {ignorable_leading_space:\\n}
     {ignorable_leading_space: }
     {normal_text:b}
@@ -68,7 +71,8 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:a}
-   *brace_arg C4
+   *brace_arg C5
+    {ignorable_delimiter:,}
     {ignorable_leading_space: \\n}
     {ignorable_leading_space: }
     {normal_text:b}

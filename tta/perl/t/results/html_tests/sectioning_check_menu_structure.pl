@@ -21,12 +21,14 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C1
-   |node_content:A{0|0}
+   *line_arg C2
+   |node_content:A{1|1}
    |normalized_target:{First-node}
+    {ignorable_delimiter:,}
     {normal_text:First node}
-   *line_arg C4
-   |manual_content:A{1|1}
+   *line_arg C5
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -145,14 +147,17 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:First node}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{Top}
-    {normal_text:Top}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
+    {normal_text:Top}
+   *line_arg C3
+   |node_content:A{1|1}
+   |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 sectioning.texi:l30 {first node chapter}
@@ -428,11 +433,14 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:between node}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -446,14 +454,17 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Second node}
-   *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{Third-node-unnumbered}
-    {normal_text:Third node unnumbered}
-   *line_arg
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
+   |normalized_target:{Third-node-unnumbered}
+    {ignorable_delimiter:,}
+    {normal_text:Third node unnumbered}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -501,14 +512,17 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Last node no description}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{Third-node-unnumbered}
-    {normal_text:Third node unnumbered}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
+   |normalized_target:{Third-node-unnumbered}
+    {ignorable_delimiter:,}
+    {normal_text:Third node unnumbered}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -728,7 +742,6 @@ $result_nodes_list{'sectioning_check_menu_structure'} = '1|Top
  node_directions:
   next->First node
   prev->(dir)
-
 2|First node
  associated_section: 1 first node chapter
  associated_title_command: 1 first node chapter

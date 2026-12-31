@@ -33,7 +33,8 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{normal-node}
      {ignorable_delimiter:{}
      {normal_text:normal node}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption and a word}
      {ignorable_delimiter:}}
@@ -44,7 +45,8 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{normal-node}
      {ignorable_delimiter:{}
      {normal_text:normal node}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption}
      {ignorable_delimiter:}}
@@ -57,7 +59,8 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blah_003ablah}
      {ignorable_delimiter:{}
      {normal_text:blah:blah}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption and a word}
      {ignorable_delimiter:}}
@@ -68,7 +71,8 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blah_003ablah}
      {ignorable_delimiter:{}
      {normal_text:blah:blah}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption}
      {ignorable_delimiter:}}
@@ -81,7 +85,8 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blumpty_002efump}
      {ignorable_delimiter:{}
      {normal_text:blumpty.fump}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption and a word}
      {ignorable_delimiter:}}
@@ -92,7 +97,8 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blumpty_002efump}
      {ignorable_delimiter:{}
      {normal_text:blumpty.fump}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption}
      {ignorable_delimiter:}}
@@ -139,11 +145,15 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:x:y::z}
-    *brace_arg
-    *brace_arg
     *brace_arg C1
-     {normal_text:man_ual}
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:man_ual}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Book Title}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -154,11 +164,15 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:x.y.z}
-    *brace_arg
-    *brace_arg
     *brace_arg C1
-     {normal_text:man_ual}
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:man_ual}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Book Title}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -169,14 +183,18 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:pp:qq::rr}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man_ual}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Book Title}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -187,14 +205,18 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:pp:qq.rr}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man_ual}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:Book Title}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -205,14 +227,18 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:ext}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man:u.al}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Book Title}
      {ignorable_delimiter:}}
@@ -224,14 +250,18 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:e:x.t}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man:u.al}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Book Title}
      {ignorable_delimiter:}}
@@ -243,14 +273,18 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:ext}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:la:bel}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man:u.al}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Book Title}
      {ignorable_delimiter:}}
@@ -395,10 +429,11 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:normal node}
-   *line_arg C7
-   |manual_content:A{2|4}
-   |node_content:A{6|6}
+   *line_arg C8
+   |manual_content:A{3|5}
+   |node_content:A{7|7}
    |normalized_target:{direction}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:man}
@@ -409,10 +444,11 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     {normal_text:u:a.l}
     {normal_text:)}
     {normal_text:direction}
-   *line_arg C7
-   |manual_content:A{2|2}
-   |node_content:A{4|6}
+   *line_arg C8
+   |manual_content:A{3|3}
+   |node_content:A{5|7}
    |normalized_target:{direct_002cion}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:man_ual}
@@ -423,10 +459,11 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text:ion}
-   *line_arg C6
-   |manual_content:A{2|2}
-   |node_content:A{4|4}
+   *line_arg C7
+   |manual_content:A{3|3}
+   |node_content:A{5|5}
    |normalized_target:{direct_003a_003ai_002eon}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:man_ual}
@@ -648,10 +685,9 @@ $result_nodes_list{'quote_node_names_info'} = '1|Top
  associated_section: 3 normal node
  associated_title_command: 3 normal node
  node_directions:
-  next-> (man@comma{}u:a.l)direction
-  prev-> (man_ual)direct@comma{}ion
-  up-> (man_ual)direct::i.on
-
+  next->(man@comma{}u:a.l)direction
+  prev->(man_ual)direct@comma{}ion
+  up->(man_ual)direct::i.on
 5|@asis{secret,node}
  associated_section: 4 @asis{secret,node}
  associated_title_command: 4 @asis{secret,node}

@@ -18,9 +18,10 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{chap}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     *normal_command@asis C1 l1
      *brace_arg C3
@@ -70,7 +71,8 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Figure}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@samp C1 l9
       *brace_arg C3

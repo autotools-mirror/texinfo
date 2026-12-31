@@ -121,7 +121,8 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
     |normalized_target:{Top}
      {ignorable_delimiter:{}
      {normal_text:Top}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:t}
      {ignorable_delimiter:}}
@@ -130,7 +131,8 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:C}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Ckl}
      {ignorable_delimiter:}}

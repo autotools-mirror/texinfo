@@ -19,7 +19,8 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:html}
-      *brace_arg C2
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:<strong class="ttitle">}
        {ignorable_delimiter:}}
      {normal_text:Title}
@@ -28,7 +29,8 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:html}
-      *brace_arg C2
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:</strong>}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -59,7 +61,8 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:html}
-     *brace_arg C2
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:<code class="tnode">}
       {ignorable_delimiter:}}
     {normal_text:One}
@@ -68,7 +71,8 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:html}
-     *brace_arg C2
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:</code>}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
@@ -84,7 +88,8 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:html}
-     *brace_arg C2
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:<span class="test">}
       {ignorable_delimiter:}}
     {normal_text:One}
@@ -93,7 +98,8 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:html}
-     *brace_arg C2
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:</span>}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}

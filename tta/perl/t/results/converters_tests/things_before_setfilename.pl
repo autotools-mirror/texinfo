@@ -80,7 +80,8 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
     *arguments_line C2
      *line_arg C1
       {ignorable_leading_space: }
-     *line_arg C3
+     *line_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:float anchor}
       {ignorable_space_after:\\n}
@@ -113,7 +114,8 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
      *line_arg C2
       {ignorable_leading_space: }
       {normal_text:Text}
-     *line_arg C3
+     *line_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:ta}
       {ignorable_space_after:\\n}

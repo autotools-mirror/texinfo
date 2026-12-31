@@ -55,7 +55,8 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:epub}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:here if EPUB}
      {ignorable_delimiter:}}
@@ -66,7 +67,8 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:epub}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:<section>raw EPUB</section>}
      {ignorable_delimiter:}}

@@ -18,20 +18,23 @@ $result_tree_text{'top_node_up_explicit_no_nodes'} = '*document_root C5
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C4
-   |manual_content:A{2|2}
+   *line_arg C5
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-   *line_arg C4
-   |manual_content:A{2|2}
+   *line_arg C5
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:weird}
     {normal_text:)}
-   *line_arg C5
-   |manual_content:A{2|2}
+   *line_arg C6
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:dir}
@@ -130,10 +133,9 @@ $result_nodes_list{'top_node_up_explicit_no_nodes'} = '1|Top
  menus:
   Chap
  node_directions:
-  next-> (dir)
-  prev-> (weird)
-  up-> (dir)
-
+  next->(dir)
+  prev->(weird)
+  up->(dir)
 2|Chap
  associated_section: 1 A chapter
  associated_title_command: 1 A chapter

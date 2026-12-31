@@ -172,7 +172,8 @@ $result_tree_text{'comments_end_lines'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:f}
-    *line_arg C2
+    *line_arg C3
+     {ignorable_delimiter:,}
      {normal_text:g}
      {ignorable_space_after:\\n}
    *paragraph C1

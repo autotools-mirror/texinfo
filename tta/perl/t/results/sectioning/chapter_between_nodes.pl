@@ -72,11 +72,14 @@ $result_tree_text{'chapter_between_nodes'} = '*document_root C6
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:section node}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@section C5 l14 {section}

@@ -19,7 +19,8 @@ $result_tree_text{'punctuation_in_command'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:a. b}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:a. b}
      {ignorable_delimiter:}}
    {normal_text: dmn }

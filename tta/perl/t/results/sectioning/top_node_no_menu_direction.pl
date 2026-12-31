@@ -58,14 +58,17 @@ $result_tree_text{'top_node_no_menu_direction'} = '*document_root C3
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:chap node}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{Top}
-    {normal_text:top}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
+    {normal_text:top}
+   *line_arg C3
+   |node_content:A{1|1}
+   |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:TOP}
     {ignorable_space_after:\\n}
 ';

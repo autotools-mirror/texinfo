@@ -70,7 +70,8 @@ $result_tree_text{'complex_float'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:text with a lot of features}
      {ignorable_space_after:\\n}
@@ -176,7 +177,8 @@ $result_tree_text{'complex_float'} = '*document_root C5
      |normalized_target:{Top}
       {ignorable_delimiter:{}
       {normal_text:Top}
-     *brace_arg C2
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:xref Text with features}
       {ignorable_delimiter:}}
     {normal_text:.\\n}
@@ -391,7 +393,8 @@ $result_tree_text{'complex_float'} = '*document_root C5
        |normalized_target:{Top}
         {ignorable_delimiter:{}
         {normal_text:Top}
-       *brace_arg C2
+       *brace_arg C3
+        {ignorable_delimiter:,}
         {normal_text:xref Text with features caption}
         {ignorable_delimiter:}}
       {normal_text:.\\n}
@@ -566,7 +569,8 @@ $result_tree_text{'complex_float'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:float with a lot of features and no shortcaption}
      {ignorable_space_after:\\n}
@@ -715,7 +719,8 @@ $result_tree_text{'complex_float'} = '*document_root C5
        |normalized_target:{Top}
         {ignorable_delimiter:{}
         {normal_text:Top}
-       *brace_arg C2
+       *brace_arg C3
+        {ignorable_delimiter:,}
         {normal_text:xref Text with features caption}
         {ignorable_delimiter:}}
       {normal_text:.\\n}

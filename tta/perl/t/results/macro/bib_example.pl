@@ -1214,7 +1214,8 @@ $result_tree_text{'bib_example'} = '*document_root C9
      >SOURCEMARKS
      >value_expansion<end;2><p:10>
      >macro_expansion<end;6><p:10>
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:LaTeX2e}
      {ignorable_delimiter:}}

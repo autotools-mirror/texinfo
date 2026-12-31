@@ -119,7 +119,8 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
       |normalized_target:{Top}
        {ignorable_delimiter:{}
        {normal_text:Top}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:cross in w}
        {ignorable_delimiter:}}
@@ -136,7 +137,8 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
       |normalized_target:{Top}
        {ignorable_delimiter:{}
        {normal_text:Top}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:cross in hyphenation}
        {ignorable_delimiter:}}
@@ -152,7 +154,8 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
       |normalized_target:{Top}
        {ignorable_delimiter:{}
        {normal_text:Top}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:cross in key}
        {ignorable_delimiter:}}
@@ -176,7 +179,8 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
         |normalized_target:{Top}
          {ignorable_delimiter:{}
          {normal_text:Top}
-        *brace_arg C3
+        *brace_arg C4
+         {ignorable_delimiter:,}
          {ignorable_leading_space: }
          {normal_text:cross in sortas}
          {ignorable_delimiter:}}

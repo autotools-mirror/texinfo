@@ -51,13 +51,17 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
          *brace_arg C2
           {ignorable_delimiter:{}
           {normal_text:figure}
-         *brace_arg C1
-          {ignorable_leading_space: }
-         *brace_arg C1
-          {ignorable_leading_space: }
-         *brace_arg C1
+         *brace_arg C2
+          {ignorable_delimiter:,}
           {ignorable_leading_space: }
          *brace_arg C2
+          {ignorable_delimiter:,}
+          {ignorable_leading_space: }
+         *brace_arg C2
+          {ignorable_delimiter:,}
+          {ignorable_leading_space: }
+         *brace_arg C3
+          {ignorable_delimiter:,}
           {normal_text:txt}
           {ignorable_delimiter:}}
         {normal_text:\\n}
@@ -67,13 +71,17 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
          *brace_arg C2
           {ignorable_delimiter:{}
           {normal_text:figure}
-         *brace_arg C1
-          {ignorable_leading_space: }
-         *brace_arg C1
-          {ignorable_leading_space: }
-         *brace_arg C1
+         *brace_arg C2
+          {ignorable_delimiter:,}
           {ignorable_leading_space: }
          *brace_arg C2
+          {ignorable_delimiter:,}
+          {ignorable_leading_space: }
+         *brace_arg C2
+          {ignorable_delimiter:,}
+          {ignorable_leading_space: }
+         *brace_arg C3
+          {ignorable_delimiter:,}
           {normal_text:txt}
           {ignorable_delimiter:}}
         {normal_text:\\n}
@@ -83,13 +91,17 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *brace_arg C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C1
-         {ignorable_leading_space: }
-        *brace_arg C1
-         {ignorable_leading_space: }
-        *brace_arg C1
+        *brace_arg C2
+         {ignorable_delimiter:,}
          {ignorable_leading_space: }
         *brace_arg C2
+         {ignorable_delimiter:,}
+         {ignorable_leading_space: }
+        *brace_arg C2
+         {ignorable_delimiter:,}
+         {ignorable_leading_space: }
+        *brace_arg C3
+         {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}
        {normal_text:\\n}
@@ -122,13 +134,17 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *brace_arg C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C1
-         {ignorable_leading_space: }
-        *brace_arg C1
-         {ignorable_leading_space: }
-        *brace_arg C1
+        *brace_arg C2
+         {ignorable_delimiter:,}
          {ignorable_leading_space: }
         *brace_arg C2
+         {ignorable_delimiter:,}
+         {ignorable_leading_space: }
+        *brace_arg C2
+         {ignorable_delimiter:,}
+         {ignorable_leading_space: }
+        *brace_arg C3
+         {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}
        {normal_text:\\n}
@@ -138,13 +154,17 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *brace_arg C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C1
-         {ignorable_leading_space: }
-        *brace_arg C1
-         {ignorable_leading_space: }
-        *brace_arg C1
+        *brace_arg C2
+         {ignorable_delimiter:,}
          {ignorable_leading_space: }
         *brace_arg C2
+         {ignorable_delimiter:,}
+         {ignorable_leading_space: }
+        *brace_arg C2
+         {ignorable_delimiter:,}
+         {ignorable_leading_space: }
+        *brace_arg C3
+         {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}
        {normal_text:\\n}
@@ -154,13 +174,17 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
        *brace_arg C2
         {ignorable_delimiter:{}
         {normal_text:figure}
-       *brace_arg C1
-        {ignorable_leading_space: }
-       *brace_arg C1
-        {ignorable_leading_space: }
-       *brace_arg C1
+       *brace_arg C2
+        {ignorable_delimiter:,}
         {ignorable_leading_space: }
        *brace_arg C2
+        {ignorable_delimiter:,}
+        {ignorable_leading_space: }
+       *brace_arg C2
+        {ignorable_delimiter:,}
+        {ignorable_leading_space: }
+       *brace_arg C3
+        {ignorable_delimiter:,}
         {normal_text:txt}
         {ignorable_delimiter:}}
       {normal_text:\\n}

@@ -20,7 +20,8 @@ $result_tree_text{'section_on_float_line'} = '*document_root C2
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:t}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:l}
      {ignorable_space_after: }

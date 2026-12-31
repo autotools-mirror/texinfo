@@ -34,7 +34,8 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse_else'} = '*document
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:before shown}
      >SOURCEMARKS

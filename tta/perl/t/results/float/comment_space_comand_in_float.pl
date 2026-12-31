@@ -38,7 +38,8 @@ $result_tree_text{'comment_space_comand_in_float'} = '*document_root C3
      {ignorable_leading_space: }
      {normal_text:Text }
      *normal_command@ 
-    *line_arg C4
+    *line_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label }
      *normal_command@ 

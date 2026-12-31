@@ -18,14 +18,16 @@ $result_tree_text{'a_comma_after_node'} = '*document_root C2
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Commands}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Requirements}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Requirements}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Nodes-and-Menus}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Nodes and Menus}
     {ignorable_space_after:\\n}

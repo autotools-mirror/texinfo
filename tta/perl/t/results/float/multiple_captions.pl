@@ -55,7 +55,8 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:a}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}
      {ignorable_space_after:\\n}
@@ -89,7 +90,8 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:c}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:d}
      {ignorable_space_after:\\n}

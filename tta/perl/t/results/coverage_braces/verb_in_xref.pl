@@ -26,7 +26,8 @@ $result_tree_text{'verb_in_xref'} = '*document_root C1
     |normalized_target:{point}
      {ignorable_delimiter:{}
      {normal_text:point}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@verb C1 l3
       *brace_arg C8

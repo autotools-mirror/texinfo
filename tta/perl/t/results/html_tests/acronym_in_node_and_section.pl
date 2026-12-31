@@ -69,7 +69,8 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:GHJ}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Good Hypo Jolly}
      {ignorable_delimiter:}}

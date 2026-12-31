@@ -134,7 +134,8 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
        {ignorable_delimiter:{}
        {normal_text:nodename. a}
        {ignorable_delimiter:}}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@asis C1 l16
       *brace_arg C3
@@ -154,7 +155,8 @@ $result_tree_text{'invalid_node_name_warning'} = '*document_root C5
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:comma}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:machin}
      {ignorable_delimiter:}}

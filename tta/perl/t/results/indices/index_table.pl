@@ -1188,9 +1188,12 @@ $result_tree_text{'index_table'} = '*document_root C12
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:node}
-   *line_arg
-   *line_arg
    *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C2
+    {ignorable_delimiter:,}
     {ignorable_leading_space:\\n}
  *normal_command@section C5 index_table.texi:l182 {node}
  |section_heading_number:{3.1}

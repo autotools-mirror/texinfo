@@ -24,7 +24,8 @@ $result_tree_text{'float_with_at_commands'} = '*document_root C1
       *following_arg C1
        {normal_text:e}
      {normal_text:e}
-    *line_arg C7
+    *line_arg C8
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:premi}
      *normal_command@` C1 l1

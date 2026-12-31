@@ -40,7 +40,8 @@ $result_tree_text{'punctuation_abbr_acronym'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:AAA}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:expL}
      {ignorable_delimiter:}}
@@ -49,7 +50,8 @@ $result_tree_text{'punctuation_abbr_acronym'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:BBB}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:explA}
      {ignorable_delimiter:}}
@@ -58,7 +60,8 @@ $result_tree_text{'punctuation_abbr_acronym'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:aaa}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:expl}
      {ignorable_delimiter:}}
@@ -67,7 +70,8 @@ $result_tree_text{'punctuation_abbr_acronym'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:bbb}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:expla}
      {ignorable_delimiter:}}

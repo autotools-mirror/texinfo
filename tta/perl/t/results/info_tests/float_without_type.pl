@@ -29,7 +29,8 @@ $result_tree_text{'float_without_type'} = '*document_root C2
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:a}
-    *line_arg C1
+    *line_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:aa\\n}

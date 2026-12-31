@@ -28,7 +28,8 @@ $result_tree_text{'uref_with_commands_characters'} = '*document_root C1
      {normal_text:ba}
      *normal_command@@
      {normal_text:s\\s p+h#aaa}
-    *brace_arg C4
+    *brace_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:see that }
      *normal_command@strong C1 l1

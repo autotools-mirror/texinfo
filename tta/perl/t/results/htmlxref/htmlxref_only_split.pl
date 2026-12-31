@@ -76,9 +76,12 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
      {ignorable_leading_space: }
      {normal_text:a  node}
      {ignorable_space_after: }
-    *brace_arg
-    *brace_arg
-    *brace_arg C3
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
@@ -112,9 +115,12 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text::}
-    *brace_arg
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:manual}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -148,9 +154,12 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
      {ignorable_leading_space: }
      {normal_text:top}
      {ignorable_space_after: }
-    *brace_arg
-    *brace_arg
-    *brace_arg C3
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
      {ignorable_delimiter:}}
@@ -192,9 +201,12 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:node}
-    *brace_arg
-    *brace_arg
-    *brace_arg C3
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:../manual/doc}
      {ignorable_delimiter:}}
@@ -395,19 +407,22 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:other nodes}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:!_"#$%&\'()*+-.}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -513,19 +528,22 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:!_"#$%&\'()*+-.}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:/;<=>?[\\]^_`|~}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{other-nodes}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:other nodes}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{other-nodes}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:other nodes}
     {ignorable_space_after:\\n}
@@ -549,17 +567,20 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:/;<=>?[\\]^_`|~}
-   *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{local-node}
-    {normal_text:local   node}
-   *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
-    {normal_text:!_"#$%&\'()*+-.}
-   *line_arg C3
+   *line_arg C2
    |node_content:A{1|1}
+   |normalized_target:{local-node}
+    {ignorable_delimiter:,}
+    {normal_text:local   node}
+   *line_arg C2
+   |node_content:A{1|1}
+   |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+    {ignorable_delimiter:,}
+    {normal_text:!_"#$%&\'()*+-.}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{other-nodes}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:other nodes}
     {ignorable_space_after:\\n}
@@ -583,14 +604,17 @@ $result_tree_text{'htmlxref_only_split'} = '*document_root C9
    *line_arg C2
     {ignorable_leading_space:  }
     {normal_text:local   node}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
-    {normal_text:/;<=>?[\\]^_`|~}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
+   |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+    {ignorable_delimiter:,}
+    {normal_text:/;<=>?[\\]^_`|~}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{other-nodes}
+    {ignorable_delimiter:,}
     {normal_text:other nodes}
     {ignorable_space_after:\\n}
   *normal_command@example C3 test_refs.texi:l97

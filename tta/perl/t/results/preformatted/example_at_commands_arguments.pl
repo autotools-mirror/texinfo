@@ -46,9 +46,11 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
       *brace_arg C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-    *line_arg C1
-     *normal_command@@
     *line_arg C2
+     {ignorable_delimiter:,}
+     *normal_command@@
+    *line_arg C3
+     {ignorable_delimiter:,}
      {normal_text:0}
      {ignorable_space_after:\\n}
    *preformatted C3

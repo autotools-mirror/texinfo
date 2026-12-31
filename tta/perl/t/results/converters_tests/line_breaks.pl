@@ -123,7 +123,8 @@ $result_tree_text{'line_breaks'} = '*document_root C5
         {normal_text:a }
         *normal_command@*
         {normal_text: new node}
-       *brace_arg C5
+       *brace_arg C6
+        {ignorable_delimiter:,}
         {ignorable_leading_space: }
         {normal_text:a }
         *normal_command@*

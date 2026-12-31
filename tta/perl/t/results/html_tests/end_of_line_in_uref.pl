@@ -18,7 +18,8 @@ $result_tree_text{'end_of_line_in_uref'} = '*document_root C1
      {ignorable_delimiter:{}
      {normal_text:https://gcc.gnu.org/codingconventions.html#Spelling\\n}
      {normal_text:Spelling}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:terminology and markup}
      {ignorable_delimiter:}}

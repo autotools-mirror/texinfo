@@ -73,20 +73,23 @@ $result_tree_text{'parenthesis_in_node_name_explicit_refs'} = '*document_root C7
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:One:}
-   *line_arg C4
-   |manual_content:A{2|2}
+   *line_arg C5
+   |manual_content:A{3|3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:Two}
     {normal_text:)}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -208,7 +211,7 @@ $result_nodes_list{'parenthesis_in_node_name_explicit_refs'} = '1|Top
  associated_section: 1 One:
  associated_title_command: 1 One:
  node_directions:
-  next-> (Two)
+  next->(Two)
   prev->Top
   up->Top
 3|@asis{(}Two)

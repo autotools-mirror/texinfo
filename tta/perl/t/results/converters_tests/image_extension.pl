@@ -16,10 +16,14 @@ $result_tree_text{'image_extension'} = '*document_root C1
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:f---ile}
-   *brace_arg
-   *brace_arg
-   *brace_arg
-   *brace_arg C2
+   *brace_arg C1
+    {ignorable_delimiter:,}
+   *brace_arg C1
+    {ignorable_delimiter:,}
+   *brace_arg C1
+    {ignorable_delimiter:,}
+   *brace_arg C3
+    {ignorable_delimiter:,}
     {normal_text:.gr--a}
     {ignorable_delimiter:}}
   {normal_text:\\n}

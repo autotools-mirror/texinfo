@@ -17,7 +17,8 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:aaa}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:iclear first }
      {ignorable_delimiter:}}
@@ -55,7 +56,8 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:aaa}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:ifset second }
      {ignorable_delimiter:}}

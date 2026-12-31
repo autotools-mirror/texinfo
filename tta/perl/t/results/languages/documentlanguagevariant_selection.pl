@@ -71,9 +71,11 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
       *following_arg C1
        {normal_text:e}
      {ignorable_space_after: }
-    *line_arg C1
+    *line_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:1694acad}
      {ignorable_space_after:\\n}
@@ -195,10 +197,12 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:abl1943 s}
-   *line_arg C2
+   *line_arg C3
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:1901}
-   *line_arg C1
+   *line_arg C2
+    {ignorable_delimiter:,}
     {ignorable_leading_space: \\n}
   *normal_command@documentlanguage C1 l25
   |global_command_number:{2}
@@ -248,10 +252,12 @@ $result_tree_text{'documentlanguagevariant_selection'} = '*document_root C5
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:akhmimic c}
-   *line_arg C2
+   *line_arg C3
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:aluku}
-   *line_arg C1
+   *line_arg C2
+    {ignorable_delimiter:,}
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l32

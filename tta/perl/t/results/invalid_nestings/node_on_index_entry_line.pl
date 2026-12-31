@@ -26,28 +26,31 @@ $result_tree_text{'node_on_index_entry_line'} = '*document_root C2
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:a}
-   *line_arg C5
-   |manual_content:A{2|2}
-   |node_content:A{4|4}
+   *line_arg C6
+   |manual_content:A{3|3}
+   |node_content:A{5|5}
    |normalized_target:{b}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:m}
     {normal_text:)}
     {normal_text:b}
-   *line_arg C5
-   |manual_content:A{2|2}
-   |node_content:A{4|4}
+   *line_arg C6
+   |manual_content:A{3|3}
+   |node_content:A{5|5}
    |normalized_target:{c}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:m}
     {normal_text:)}
     {normal_text:c}
-   *line_arg C6
-   |manual_content:A{2|2}
-   |node_content:A{4|4}
+   *line_arg C7
+   |manual_content:A{3|3}
+   |node_content:A{5|5}
    |normalized_target:{d}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:h}
@@ -84,10 +87,9 @@ $result_errors{'node_on_index_entry_line'} = '* W l2|@node should only appear at
 
 $result_nodes_list{'node_on_index_entry_line'} = '1|a
  node_directions:
-  next-> (m)b
-  prev-> (m)c
-  up-> (h)d
-
+  next->(m)b
+  prev->(m)c
+  up->(h)d
 ';
 
 $result_sections_list{'node_on_index_entry_line'} = '';

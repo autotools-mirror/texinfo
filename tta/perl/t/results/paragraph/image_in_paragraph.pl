@@ -18,13 +18,17 @@ $result_tree_text{'image_in_paragraph'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:aa}
-    *brace_arg C1
-     {normal_text:bb}
-    *brace_arg C1
-     {normal_text:cc}
-    *brace_arg C1
-     {normal_text:dd}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:bb}
+    *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:cc}
+    *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:dd}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:.ee}
      {ignorable_delimiter:}}
    {normal_text:. After image.\\n}

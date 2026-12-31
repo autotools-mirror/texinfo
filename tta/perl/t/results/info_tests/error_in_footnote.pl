@@ -31,7 +31,8 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
      {ignorable_space_after:\\n}

@@ -581,7 +581,7 @@ print_menu_node (const ELEMENT *element)
       return (convert_contents_to_texinfo (line_arg));
     }
 
-  return (convert_to_texinfo (element));
+  return (convert_contents_to_texinfo (element));
 }
 
 static void

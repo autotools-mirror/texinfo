@@ -68,7 +68,8 @@ $result_tree_text{'link'} = '*document_root C4
     |normalized_target:{One}
      {ignorable_delimiter:{}
      {normal_text:One}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
      {ignorable_delimiter:}}
@@ -101,7 +102,8 @@ $result_tree_text{'link'} = '*document_root C4
     |normalized_target:{One}
      {ignorable_delimiter:{}
      {normal_text:One}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
      {ignorable_delimiter:}}
@@ -116,8 +118,10 @@ $result_tree_text{'link'} = '*document_root C4
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:Introduction}
-    *brace_arg
-    *brace_arg C2
+    *brace_arg C1
+     {ignorable_delimiter:,}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:bash}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -128,9 +132,11 @@ $result_tree_text{'link'} = '*document_root C4
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:Introduction}
-    *brace_arg C1
-     {normal_text:Bash}
     *brace_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:Bash}
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:bash}
      {ignorable_delimiter:}}
    {normal_text:\\n}

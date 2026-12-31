@@ -15,12 +15,18 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
    *arguments_line C7
     *line_arg C1
      {ignorable_leading_space: }
-    *line_arg
-    *line_arg
-    *line_arg
-    *line_arg
-    *line_arg
     *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:example with empty args\\n}
@@ -35,14 +41,20 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
    *arguments_line C7
     *line_arg C1
      {ignorable_leading_space: }
-    *line_arg C1
+    *line_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
-    *line_arg
     *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space:  }
-    *line_arg
-    *line_arg
     *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space: \\n}
    *preformatted C1
     {normal_text:example with empty args with spaces\\n}
@@ -57,13 +69,19 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
    *arguments_line C7
     *line_arg C1
      {ignorable_leading_space: }
-    *line_arg
-    *line_arg
     *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C2
+     {ignorable_delimiter:,}
      {normal_text:nonempty}
-    *line_arg
-    *line_arg
     *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C1
+     {ignorable_delimiter:,}
+    *line_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:example with empty and non empty args mix\\n}

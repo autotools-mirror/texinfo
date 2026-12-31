@@ -116,19 +116,22 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:n c3}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{n-c3-s1-s2}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:n c3 s1 s2}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{n-c2}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:n c2}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -243,14 +246,17 @@ $result_tree_text{'more_sections_than_nodes'} = '*document_root C19
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:n c3 s1 s2}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{n-c3}
-    {normal_text:n c3}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
+   |normalized_target:{n-c3}
+    {ignorable_delimiter:,}
+    {normal_text:n c3}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@subsection C2 l38 {c3 s1 s2}

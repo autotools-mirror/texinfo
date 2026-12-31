@@ -172,7 +172,8 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
      |normalized_target:{foo}
       {ignorable_delimiter:{}
       {normal_text:foo}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:b}
       {ignorable_delimiter:}}

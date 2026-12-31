@@ -174,7 +174,8 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
      {normal_text:ankh }
      *normal_command@*
      {normal_text: p}
-    *brace_arg C5
+    *brace_arg C6
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:addll}
      *normal_command@*

@@ -555,7 +555,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:AAA}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:fff}
        {ignorable_delimiter:}}
@@ -584,7 +585,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:CCC}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:rrr}
        {ignorable_delimiter:}}
@@ -615,7 +617,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        {normal_text:someone}
        *normal_command@@
        {normal_text:somewher}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:the someone}
        {ignorable_delimiter:}}
@@ -648,13 +651,17 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:f--ile}
-      *brace_arg C1
-       {normal_text:aze}
-      *brace_arg C1
-       {normal_text:az}
-      *brace_arg C1
-       {normal_text:alt}
       *brace_arg C2
+       {ignorable_delimiter:,}
+       {normal_text:aze}
+      *brace_arg C2
+       {ignorable_delimiter:,}
+       {normal_text:az}
+      *brace_arg C2
+       {ignorable_delimiter:,}
+       {normal_text:alt}
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:e--xt}
        {ignorable_delimiter:}}
     {normal_text:::}
@@ -890,7 +897,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:url}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:text}
        {ignorable_delimiter:}}
@@ -899,8 +907,10 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:/man.cgi/1/ls}
-      *brace_arg
-      *brace_arg C2
+      *brace_arg C1
+       {ignorable_delimiter:,}
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:ls}
        {ignorable_delimiter:}}
     {normal_text:::}
@@ -1878,7 +1888,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:AAA}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:fff}
       {ignorable_delimiter:}}
@@ -1906,7 +1917,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:AAA}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:fff}
       {ignorable_delimiter:}}
@@ -1940,7 +1952,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:CCC}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:rrr}
       {ignorable_delimiter:}}
@@ -1976,7 +1989,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:CCC}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:rrr}
       {ignorable_delimiter:}}
@@ -2006,7 +2020,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       {normal_text:someone}
       *normal_command@@
       {normal_text:somewher}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:the someone}
       {ignorable_delimiter:}}
@@ -2032,7 +2047,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       {normal_text:someone}
       *normal_command@@
       {normal_text:somewher}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:the someone}
       {ignorable_delimiter:}}
@@ -2070,13 +2086,17 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:f--ile}
-     *brace_arg C1
-      {normal_text:aze}
-     *brace_arg C1
-      {normal_text:az}
-     *brace_arg C1
-      {normal_text:alt}
      *brace_arg C2
+      {ignorable_delimiter:,}
+      {normal_text:aze}
+     *brace_arg C2
+      {ignorable_delimiter:,}
+      {normal_text:az}
+     *brace_arg C2
+      {ignorable_delimiter:,}
+      {normal_text:alt}
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:e--xt}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
@@ -2107,13 +2127,17 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:f--ile}
-     *brace_arg C1
-      {normal_text:aze}
-     *brace_arg C1
-      {normal_text:az}
-     *brace_arg C1
-      {normal_text:alt}
      *brace_arg C2
+      {ignorable_delimiter:,}
+      {normal_text:aze}
+     *brace_arg C2
+      {ignorable_delimiter:,}
+      {normal_text:az}
+     *brace_arg C2
+      {ignorable_delimiter:,}
+      {normal_text:alt}
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:e--xt}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
@@ -2562,7 +2586,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:url}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:text}
       {ignorable_delimiter:}}
@@ -2571,8 +2596,10 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:/man.cgi/1/ls}
-     *brace_arg
-     *brace_arg C2
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:ls}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
@@ -2593,7 +2620,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:url}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:text}
       {ignorable_delimiter:}}
@@ -2602,8 +2630,10 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
      *brace_arg C2
       {ignorable_delimiter:{}
       {normal_text:/man.cgi/1/ls}
-     *brace_arg
-     *brace_arg C2
+     *brace_arg C1
+      {ignorable_delimiter:,}
+     *brace_arg C3
+      {ignorable_delimiter:,}
       {normal_text:ls}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
@@ -3109,7 +3139,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:AAA}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:fff}
        {ignorable_delimiter:}}
@@ -3144,7 +3175,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:CCC}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:rrr}
        {ignorable_delimiter:}}
@@ -3183,7 +3215,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
        {normal_text:someone}
        *normal_command@@
        {normal_text:somewher}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:the someone}
        {ignorable_delimiter:}}
@@ -3222,13 +3255,17 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:f--ile}
-      *brace_arg C1
-       {normal_text:aze}
-      *brace_arg C1
-       {normal_text:az}
-      *brace_arg C1
-       {normal_text:alt}
       *brace_arg C2
+       {ignorable_delimiter:,}
+       {normal_text:aze}
+      *brace_arg C2
+       {ignorable_delimiter:,}
+       {normal_text:az}
+      *brace_arg C2
+       {ignorable_delimiter:,}
+       {normal_text:alt}
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:e--xt}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
@@ -3472,7 +3509,8 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:url}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:text}
        {ignorable_delimiter:}}
@@ -3481,8 +3519,10 @@ $result_tree_text{'at_commands_in_refs_latin1'} = '*document_root C55
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:/man.cgi/1/ls}
-      *brace_arg
-      *brace_arg C2
+      *brace_arg C1
+       {ignorable_delimiter:,}
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:ls}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}

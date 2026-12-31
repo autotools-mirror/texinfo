@@ -28,7 +28,8 @@ $result_tree_text{'closing_brace_in_value_in_ignored_inline'} = '*document_root 
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
      {normal_text:truc }
      >SOURCEMARKS

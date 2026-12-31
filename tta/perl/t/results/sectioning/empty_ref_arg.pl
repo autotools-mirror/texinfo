@@ -27,7 +27,8 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
     |normalized_target:{first}
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@ 
      {ignorable_delimiter:}}
@@ -38,9 +39,11 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
     |normalized_target:{first}
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@ 
      {ignorable_delimiter:}}
@@ -51,10 +54,12 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
     |normalized_target:{first}
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@ 
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@:
      {ignorable_delimiter:}}
@@ -65,7 +70,8 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
     |normalized_target:{first}
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C6
+    *brace_arg C7
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@c C1
       *line_following_arg C3
@@ -80,7 +86,8 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
        {ignorable_leading_space: }
        {raw:ggg}
        {ignorable_space_after:\\n}
-    *brace_arg C4
+    *brace_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@c C1
       *line_following_arg C3

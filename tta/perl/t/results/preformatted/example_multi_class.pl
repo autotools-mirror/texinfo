@@ -17,13 +17,16 @@ $result_tree_text{'example_multi_class'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:C++}
      {ignorable_space_after: }
-    *line_arg C2
+    *line_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:gothic}
-    *line_arg C2
+    *line_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:purple}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:embed}
      {ignorable_space_after:\\n}

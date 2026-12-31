@@ -24,10 +24,13 @@ NodeForward: [U1]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg
-   *line_arg
-   *line_arg C4
-   |manual_content:A{1|1}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C5
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -71,14 +74,17 @@ NodeBack: [U0]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:second node}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{first}
-    {normal_text:first}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
    |normalized_target:{first}
+    {ignorable_delimiter:,}
+    {normal_text:first}
+   *line_arg C3
+   |node_content:A{1|1}
+   |normalized_target:{first}
+    {ignorable_delimiter:,}
     {normal_text:first}
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -115,7 +121,6 @@ $result_nodes_list{'nodes_no_node_top_explicit_directions'} = '1|first
   second node
  node_directions:
   up->(dir)
-
 2|second node
  node_directions:
   prev->first

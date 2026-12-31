@@ -42,7 +42,8 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:truc}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:floa}
      {ignorable_space_after:\\n}

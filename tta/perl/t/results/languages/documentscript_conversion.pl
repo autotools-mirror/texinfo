@@ -112,7 +112,8 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
     |normalized_target:{Top}
      {ignorable_delimiter:{}
      {normal_text:Top}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:f}
      {ignorable_delimiter:}}
@@ -121,7 +122,8 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:A}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Akl}
      {ignorable_delimiter:}}
@@ -212,7 +214,8 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
     |normalized_target:{Top}
      {ignorable_delimiter:{}
      {normal_text:Top}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:s}
      {ignorable_delimiter:}}
@@ -221,7 +224,8 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:B}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Bkl}
      {ignorable_delimiter:}}
@@ -249,7 +253,8 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
     |normalized_target:{Top}
      {ignorable_delimiter:{}
      {normal_text:Top}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:t}
      {ignorable_delimiter:}}
@@ -258,7 +263,8 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:C}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Ckl}
      {ignorable_delimiter:}}

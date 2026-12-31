@@ -22,9 +22,10 @@ $result_tree_text{'equivalent_nodes_novalidate'} = '*document_root C3
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{node}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     *normal_command@emph C1 l3
      *brace_arg C3

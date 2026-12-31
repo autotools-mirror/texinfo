@@ -266,7 +266,8 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
          *brace_arg C2
           {ignorable_delimiter:{}
           {normal_text:jjj}
-         *brace_arg C2
+         *brace_arg C3
+          {ignorable_delimiter:,}
           {normal_text:mymail}
           {ignorable_delimiter:}}
         {ignorable_space_after:\\n}

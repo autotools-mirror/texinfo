@@ -58,7 +58,8 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:node1}
      {ignorable_space_after:\\n}
@@ -76,7 +77,8 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:anchor1}
      {ignorable_space_after:\\n}
@@ -96,7 +98,8 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:float1}
      {ignorable_space_after:\\n}

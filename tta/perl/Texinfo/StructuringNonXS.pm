@@ -1907,7 +1907,9 @@ sub _print_menu_node($) {
                                             $element->{'contents'}->[0]);
     return $result;
   } else {
-    return Texinfo::Convert::Texinfo::convert_to_texinfo($element);
+    my $result
+      = Texinfo::Convert::Texinfo::convert_contents_to_texinfo($element);
+    return $result;
   }
 }
 

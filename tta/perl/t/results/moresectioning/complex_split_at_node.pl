@@ -26,12 +26,14 @@ NodeForward: [U1]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C1
-   |node_content:A{0|0}
+   *line_arg C2
+   |node_content:A{1|1}
    |normalized_target:{First-node}
+    {ignorable_delimiter:,}
     {normal_text:First node}
-   *line_arg C4
-   |manual_content:A{1|1}
+   *line_arg C5
+   |manual_content:A{2|2}
+    {ignorable_delimiter:,}
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
@@ -134,14 +136,17 @@ NodeBack: [U0]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:First node}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{Top}
-    {normal_text:Top}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
+    {normal_text:Top}
+   *line_arg C3
+   |node_content:A{1|1}
+   |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 complex_sectioning_case.texi:l13 {first node chapter}
@@ -541,11 +546,14 @@ NodeUp: [U0]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:between node}
-   *line_arg
-   *line_arg
-   *line_arg C2
-   |node_content:A{0|0}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -573,14 +581,17 @@ NodeForward: [U12]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Second node}
-   *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{Third-node-unnumbered}
-    {normal_text:Third node unnumbered}
-   *line_arg
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
+   |normalized_target:{Third-node-unnumbered}
+    {ignorable_delimiter:,}
+    {normal_text:Third node unnumbered}
+   *line_arg C1
+    {ignorable_delimiter:,}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -657,19 +668,22 @@ NodeBack: [U12]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:continuity}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Third-node-unnumbered}
+    {ignorable_delimiter:,}
     {ignorable_leading_space:  }
     {normal_text:Third node unnumbered}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{Last-node-no-description}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Last node no description}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -701,14 +715,17 @@ NodeUp: [U0]
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:Last node no description}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{continuity}
-    {normal_text:continuity}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
+   |normalized_target:{continuity}
+    {ignorable_delimiter:,}
+    {normal_text:continuity}
+   *line_arg C3
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -910,7 +927,6 @@ $result_nodes_list{'complex_split_at_node'} = '1|Top
  node_directions:
   next->First node
   prev->(dir)
-
 2|First node
  associated_section: 1 first node chapter
  associated_title_command: 1 first node chapter

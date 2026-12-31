@@ -258,7 +258,8 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {normal_text:first}
        {ignorable_delimiter:}}
      {normal_text: arg}
-    *line_arg C4
+    *line_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:second arg}
      {ignorable_space_after: }
@@ -281,10 +282,12 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:first}
-    *line_arg C2
+    *line_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:second}
-    *line_arg C4
+    *line_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:third}
      {ignorable_space_after: }
@@ -307,12 +310,15 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:first}
-    *line_arg C1
-     {normal_text:second}
     *line_arg C2
+     {ignorable_delimiter:,}
+     {normal_text:second}
+    *line_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:third}
-    *line_arg C4
+    *line_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:fourth}
      {ignorable_space_after: }
@@ -429,7 +435,8 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:f}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {normal_text:g}
      {ignorable_space_after: }
      *normal_command@c C1

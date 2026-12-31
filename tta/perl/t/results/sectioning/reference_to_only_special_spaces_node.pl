@@ -56,7 +56,8 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:   }
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:   }
      {ignorable_delimiter:}}
@@ -98,7 +99,8 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
        {ignorable_delimiter:{}
        {normal_text:   }
        {ignorable_delimiter:}}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@code C1 reference_to_only_special_spaces_node.texi:l13
       *brace_arg C3

@@ -800,6 +800,10 @@ handle_comma (ELEMENT *current, const char **line_inout)
     }
 
   new_current = new_element (type);
+  ELEMENT *comma_e = new_text_element (ET_ignorable_delimiter);
+  text_append_n (comma_e->e.text, ",", 1);
+  add_to_contents_as_array (new_current, comma_e);
+
   add_to_element_contents (argument, new_current);
 
 funexit:

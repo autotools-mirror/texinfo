@@ -24,7 +24,8 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *line_arg C2
       {ignorable_leading_space: }
       {normal_text:Text}
-     *line_arg C3
+     *line_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:in example}
       {ignorable_space_after:\\n}
@@ -63,7 +64,8 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *line_arg C2
       {ignorable_leading_space: }
       {normal_text:Text}
-     *line_arg C3
+     *line_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:in quotation}
       {ignorable_space_after:\\n}
@@ -100,7 +102,8 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *line_arg C2
       {ignorable_leading_space: }
       {normal_text:Text}
-     *line_arg C3
+     *line_arg C4
+      {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:in cartouche}
       {ignorable_space_after:\\n}

@@ -18,9 +18,10 @@ $result_tree_text{'double_top'} = '*document_root C3
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:ToP}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -31,14 +32,17 @@ $result_tree_text{'double_top'} = '*document_root C3
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:top}
-   *line_arg
    *line_arg C1
-   |node_content:A{0|0}
-   |normalized_target:{Top}
-    {normal_text:ToP}
+    {ignorable_delimiter:,}
    *line_arg C2
-   |node_content:A{0|0}
+   |node_content:A{1|1}
    |normalized_target:{Top}
+    {ignorable_delimiter:,}
+    {normal_text:ToP}
+   *line_arg C3
+   |node_content:A{1|1}
+   |normalized_target:{Top}
+    {ignorable_delimiter:,}
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}

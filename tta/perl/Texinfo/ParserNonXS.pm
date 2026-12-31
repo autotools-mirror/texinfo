@@ -7276,6 +7276,9 @@ sub _handle_comma($$$$) {
   my $new_arg
     = Texinfo::TreeElement::new({'type' => $current->{'type'},
                                  'parent' => $argument,});
+  push @{$new_arg->{'contents'}},
+    Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                               'text' => ','});
   push @{$argument->{'contents'}}, $new_arg;
 
   return ($new_arg, $line, $source_info);

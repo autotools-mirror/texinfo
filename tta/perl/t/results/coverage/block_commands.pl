@@ -50,7 +50,8 @@ $result_tree_text{'block_commands'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:a float}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b float}
      {ignorable_space_after:\\n}

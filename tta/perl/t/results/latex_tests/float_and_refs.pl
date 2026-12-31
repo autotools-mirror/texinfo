@@ -54,7 +54,8 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *arguments_line C2
     *line_arg C1
      {ignorable_leading_space: }
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:no type}
      {ignorable_space_after:\\n}
@@ -90,7 +91,8 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Thing}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:with type}
      {ignorable_space_after:\\n}
@@ -126,7 +128,8 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *line_arg C2
      {ignorable_leading_space: }
      {normal_text:Figure}
-    *line_arg C3
+    *line_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:my figure}
      {ignorable_space_after:\\n}
@@ -179,7 +182,8 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{no-type}
      {ignorable_delimiter:{}
      {normal_text:no type}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
      {ignorable_delimiter:}}
@@ -190,10 +194,12 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{no-type}
      {ignorable_delimiter:{}
      {normal_text:no type}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
      {ignorable_delimiter:}}
@@ -203,13 +209,16 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no type}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
      {ignorable_delimiter:}}
@@ -219,16 +228,20 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no type}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:five}
      {ignorable_delimiter:}}
@@ -249,7 +262,8 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{with-type}
      {ignorable_delimiter:{}
      {normal_text:with type}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
      {ignorable_delimiter:}}
@@ -260,10 +274,12 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{with-type}
      {ignorable_delimiter:{}
      {normal_text:with type}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
      {ignorable_delimiter:}}
@@ -273,13 +289,16 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:with type}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
      {ignorable_delimiter:}}
@@ -289,16 +308,20 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:with type}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:five}
      {ignorable_delimiter:}}
@@ -319,7 +342,8 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{my-figure}
      {ignorable_delimiter:{}
      {normal_text:my figure}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
      {ignorable_delimiter:}}
@@ -330,10 +354,12 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |normalized_target:{my-figure}
      {ignorable_delimiter:{}
      {normal_text:my figure}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
      {ignorable_delimiter:}}
@@ -343,13 +369,16 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:my figure}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
      {ignorable_delimiter:}}
@@ -359,16 +388,20 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:my figure}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:five}
      {ignorable_delimiter:}}

@@ -94,7 +94,8 @@ $result_tree_text{'languages_scripts_variants'} = '*document_root C4
   |global_command_number:{3}
    *line_arg C1
     {ignorable_leading_space: }
-   *line_arg C1
+   *line_arg C2
+    {ignorable_delimiter:,}
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentscript C1 l20

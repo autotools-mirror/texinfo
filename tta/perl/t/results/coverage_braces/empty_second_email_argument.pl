@@ -19,7 +19,8 @@ $result_tree_text{'empty_second_email_argument'} = '*document_root C1
      {normal_text:a}
      *normal_command@@
      {normal_text:b.c}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {ignorable_delimiter:}}
 ';

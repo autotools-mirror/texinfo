@@ -22,7 +22,8 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
        {normal_text:someone}
        *normal_command@@
        {normal_text:example.com}
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:me}
        {ignorable_delimiter:}}
@@ -132,7 +133,8 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
      {normal_text:a}
      *normal_command@@
      {normal_text:b.c}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:someone}
      {ignorable_delimiter:}}

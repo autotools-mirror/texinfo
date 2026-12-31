@@ -17,44 +17,52 @@ $result_tree_text{'uref_in_ref'} = '*document_root C1
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:(file)node}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:cross ref with uref }
      *normal_command@uref C2 l1
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:href://http/myhost.com/index.html}
-      *brace_arg C2
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:uref1}
        {ignorable_delimiter:}}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:title with uref2 }
      *normal_command@uref C2 l1
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:href://http/myhost.com/index2.html}
-      *brace_arg C2
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:uref2}
        {ignorable_delimiter:}}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:info file with uref3 }
      *normal_command@uref C2 l1
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:href://http/myhost.com/index3.html}
-      *brace_arg C2
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:uref3}
        {ignorable_delimiter:}}
-    *brace_arg C4
+    *brace_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:printed manual with uref4 }
      *normal_command@uref C2 l1
       *brace_arg C2
        {ignorable_delimiter:{}
        {normal_text:href://http/myhost.com/index4.html}
-      *brace_arg C2
+      *brace_arg C3
+       {ignorable_delimiter:,}
        {normal_text:uref4}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}

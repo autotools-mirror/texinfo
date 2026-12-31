@@ -25,7 +25,8 @@ $result_tree_text{'footnote_in_ref'} = '*document_root C2
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C4
+    *brace_arg C5
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Text}
      *normal_command@footnote C1 l3

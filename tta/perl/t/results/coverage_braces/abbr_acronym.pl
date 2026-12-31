@@ -16,7 +16,8 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:--a}
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:,}
      {normal_text:an accronym}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -30,7 +31,8 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
     *brace_arg C2
      {ignorable_delimiter:{}
      {normal_text:--a}
-    *brace_arg C5
+    *brace_arg C6
+     {ignorable_delimiter:,}
      {normal_text:an accronym }
      *normal_command@comma C1 l3
       *brace_arg C2
@@ -57,7 +59,8 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:A.}
-    *brace_arg C8
+    *brace_arg C9
+     {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@\' C1 l5
       *following_arg C1

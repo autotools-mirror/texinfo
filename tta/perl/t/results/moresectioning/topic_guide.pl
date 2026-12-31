@@ -135,9 +135,10 @@ $result_tree_text{'topic_guide'} = '*document_root C13
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:topic1}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{topic2}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:topic2}
     {ignorable_space_after:\\n}
@@ -184,14 +185,16 @@ $result_tree_text{'topic_guide'} = '*document_root C13
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:topic2}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{topic3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:topic3}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{topic1}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:topic1}
     {ignorable_space_after:\\n}
@@ -238,14 +241,16 @@ $result_tree_text{'topic_guide'} = '*document_root C13
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:topic3}
-   *line_arg C2
-   |node_content:A{1|1}
+   *line_arg C3
+   |node_content:A{2|2}
    |normalized_target:{topic5}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:topic5}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{topic2}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:topic2}
     {ignorable_space_after:\\n}
@@ -326,11 +331,13 @@ $result_tree_text{'topic_guide'} = '*document_root C13
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:topic5}
-   *line_arg C1
+   *line_arg C2
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{topic3}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:topic3}
     {ignorable_space_after:\\n}

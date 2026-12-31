@@ -43,7 +43,8 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
    *brace_arg C2
     {ignorable_delimiter:{}
     {normal_text:!Named!}
-   *brace_arg C3
+   *brace_arg C4
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:named title}
     {ignorable_delimiter:}}

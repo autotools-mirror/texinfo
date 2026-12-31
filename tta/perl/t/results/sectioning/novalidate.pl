@@ -24,9 +24,10 @@ $result_tree_text{'novalidate'} = '*document_root C2
    *line_arg C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C3
-   |node_content:A{1|1}
+   *line_arg C4
+   |node_content:A{2|2}
    |normalized_target:{unknown-node}
+    {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:unknown node}
     {ignorable_space_after:\\n}
