@@ -295,7 +295,7 @@ parse_rawline_command (const char *line, enum command_id cmd,
           insert_into_contents_as_array (argument, space_e, 0);
 
           store_parser_value_parsed_document (name_e->e.text->text,
-                     argument->e.c->contents.list[0]->e.text->text);
+                     argument->e.c->contents.list[1]->e.text->text);
 
           for (idx = 0; idx < argument->e.c->contents.number; idx++)
             {
