@@ -4002,13 +4002,13 @@ sub _convert($$) {
       } elsif ($Texinfo::Commands::brace_commands{$cmdname} eq 'inline') {
         my $arg_index = 0;
         if (exists($inline_format_commands{$cmdname})) {
-          # FIXME use a function
           my $format;
           if (defined($args) and defined($args->[0])) {
-            foreach my $content (@{$args->[0]->{'contents'}}) {
-              if ($content->{'type'} ne 'ignorable_leading_space'
-                  and $content->{'type'} ne 'ignorable_delimiter'
-                  and exists($content->{'text'})) {
+            my ($first_idx, $end_idx)
+              = Texinfo::Common::non_leading_trailing_indices($args->[0]);
+            for (my $i = $first_idx; $i < $end_idx +1; $i++) {
+              my $content = $args->[0]->{'contents'}->[$i];
+              if (exists($content->{'text'})) {
                 $format = $content->{'text'};
                 last;
               }

@@ -3387,11 +3387,11 @@ sub _convert($$) {
         if (exists($inline_format_commands{$cmdname})) {
           my $format;
           if (defined($args) and defined($args->[0])) {
-            # FIXME use a function
-            foreach my $content (@{$args->[0]->{'contents'}}) {
-              if ($content->{'type'} ne 'ignorable_leading_space'
-                  and $content->{'type'} ne 'ignorable_delimiter'
-                  and exists($content->{'text'})) {
+            my ($first_idx, $end_idx)
+              = Texinfo::Common::non_leading_trailing_indices($args->[0]);
+            for (my $i = $first_idx; $i < $end_idx +1; $i++) {
+              my $content = $args->[0]->{'contents'}->[$i];
+              if (exists($content->{'text'})) {
                 $format = $content->{'text'};
                 last;
               }

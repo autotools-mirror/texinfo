@@ -601,23 +601,21 @@ handle_comma (ELEMENT *current, const char **line_inout)
       /* this means that the comma is right after the first argument */
       if (counter_value (&count_remaining_args, command_element) + 1
            == parsed_command_data(command_element->e.c->cmd).args_number - 1)
-        {/* get the first argument, which is also current that was before the comma
-            and put it in extra format */
+        {/* get the first argument, which is current and is before the comma. */
           const char *inline_type = 0;
-          if (current->e.c->contents.number > 0)
+          ARG_INDICES arg_indices;
+          int non_empty = non_leading_trailing_indices (current,
+                                                        &arg_indices);
+          if (non_empty)
             {
               size_t i;
-              for (i = 0; i < current->e.c->contents.number; i++)
+              for (i = arg_indices.start; i < arg_indices.end +1; i++)
                 {
                   const ELEMENT *content = current->e.c->contents.list[i];
-                  if (content->type != ET_ignorable_leading_space
-                      && content->type != ET_ignorable_delimiter)
+                  if (type_data[content->type].flags & TF_text)
                     {
-                      if (type_data[content->type].flags & TF_text)
-                        {
-                          inline_type = content->e.text->text;
-                          break;
-                        }
+                      inline_type = content->e.text->text;
+                      break;
                     }
                 }
             }

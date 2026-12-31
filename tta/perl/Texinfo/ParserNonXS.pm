@@ -7144,18 +7144,16 @@ sub _handle_comma($$$$) {
     if ($command_element->{'remaining_args'} + 1
           == $commands_args_number{$command_element->{'cmdname'}} - 1) {
       my $inline_type;
-      # get the first argument, which is also $current, which was before the comma
-      # and put it in extra format
-      # FIXME use a function
-      if (exists($current->{'contents'})) {
-        foreach my $content (@{$current->{'contents'}}) {
-          if ($content->{'type'} ne 'ignorable_leading_space'
-              and $content->{'type'} ne 'ignorable_delimiter') {
-            if (exists($content->{'text'})) {
-              $inline_type = $content->{'text'};
-              last;
-            }
-          }
+      # get the first argument, which is $current and is before the comma.
+      my ($first_idx, $end_idx)
+        = Texinfo::Common::non_leading_trailing_indices($current);
+      if (defined($first_idx)) {
+        for (my $i = $first_idx; $i < $end_idx +1; $i++) {
+          my $content = $current->{'contents'}->[$i];
+          if (exists($content->{'text'})) {
+            $inline_type = $content->{'text'};
+            last;
+          } 
         }
       }
 

@@ -4928,13 +4928,15 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                   if (args->number > 0 && args->list[0])
                     {
                       size_t j;
-                      for (j = 0; j < args->list[0]->e.c->contents.number; j++)
+                      ARG_INDICES arg_indices;
+                      /* int non_empty = */
+                      non_leading_trailing_indices (args->list[0],
+                                                    &arg_indices);
+                      for (j = arg_indices.start; j < arg_indices.end +1; j++)
                         {
                           const ELEMENT *content
                             = args->list[0]->e.c->contents.list[j];
-                          if (content->type != ET_ignorable_leading_space
-                              && content->type != ET_ignorable_delimiter
-                              && type_data[content->type].flags & TF_text)
+                          if (type_data[content->type].flags & TF_text)
                             {
                               format = content->e.text->text;
                               break;

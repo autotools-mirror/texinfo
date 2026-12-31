@@ -667,12 +667,12 @@ sub _convert($$) {
         my $arg_index = 0;
         if (exists($Texinfo::Commands::inline_format_commands{$data_cmdname})) {
           my $format;
-          # FIXME use a function
           if (defined($args->[0])) {
-            foreach my $content (@{$args->[0]->{'contents'}}) {
-              if ($content->{'type'} ne 'ignorable_leading_space'
-                  and $content->{'type'} ne 'ignorable_delimiter'
-                  and exists($content->{'text'})) {
+            my ($first_idx, $end_idx)
+              = Texinfo::Common::non_leading_trailing_indices($args->[0]);
+            for (my $i = $first_idx; $i < $end_idx +1; $i++) {
+              my $content = $args->[0]->{'contents'}->[$i];
+              if (exists($content->{'text'})) {
                 $format = $content->{'text'};
                 last;
               }
