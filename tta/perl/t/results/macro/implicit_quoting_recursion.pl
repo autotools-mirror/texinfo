@@ -39,43 +39,43 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*rmacro_call@cat C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:@cat{@cat{@cat{@cat{@cat{na, to}, po}, co}, tu}, oto}}
-     >*brace_arg C1
+     >*argument C1
       >{raw:tam}
    >macro_expansion<start;2>
     >*rmacro_call@cat C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:@cat{@cat{@cat{@cat{na, to}, po}, co}, tu}}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:oto}
    >macro_expansion<start;3>
     >*rmacro_call@cat C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:@cat{@cat{@cat{na, to}, po}, co}}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:tu}
    >macro_expansion<start;4>
     >*rmacro_call@cat C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:@cat{@cat{na, to}, po}}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:co}
    >macro_expansion<start;5>
     >*rmacro_call@cat C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:@cat{na, to}}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:po}
    >macro_expansion<start;6>
     >*rmacro_call@cat C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:na}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:to}
    >macro_expansion<end;6><p:4>

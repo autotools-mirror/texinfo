@@ -41,11 +41,11 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@macrotwo C2
      >{space_after_cmd_before_arg: }
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:a simple @code{\\narg}\\n}
    *normal_command@code C1 l8:@macrotwo
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:\\n}
      {normal_text:arg}
@@ -53,7 +53,7 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
    {normal_text:\\n}
    {normal_text: and re a simple }
    *normal_command@code C1 l8:@macrotwo
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:\\n}
      {normal_text:arg}
@@ -70,7 +70,7 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
    >macro_expansion<start;2>
     >*macro_call@macrotwo C2
      >{space_after_cmd_before_arg: }
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:arg with comma , here }
    >macro_expansion<end;2><p:72>

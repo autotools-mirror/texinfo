@@ -15,14 +15,14 @@ $result_tree_text{'transparent_text'} = '*document_root C1
    {normal_text:AA}
    *normal_command@footnote C1 l1
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:in footnote}
      {ignorable_delimiter:}}
    {normal_text:). B (}
    *normal_command@emph C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:C}
      {ignorable_delimiter:}}

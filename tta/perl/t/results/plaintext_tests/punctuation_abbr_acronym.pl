@@ -13,64 +13,64 @@ $result_tree_text{'punctuation_abbr_acronym'} = '*document_root C1
   *preamble
   *paragraph C16
    *normal_command@abbr C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:AAA}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@acronym C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:BBB}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@abbr C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:aaa}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@acronym C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:bbb}
      {ignorable_delimiter:}}
    {normal_text:. Next.\\n}
    *normal_command@abbr C2 l2
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:AAA}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:expL}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@acronym C2 l2
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:BBB}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:explA}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@abbr C2 l2
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:aaa}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:expl}
      {ignorable_delimiter:}}
    {normal_text:. \\n}
    *normal_command@acronym C2 l3
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:bbb}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:expla}

@@ -30,7 +30,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     {normal_text:* }
     *menu_entry_name C1
      *normal_command@asis C1 l5
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:truc:}
        {ignorable_delimiter:}}
@@ -39,7 +39,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{nodename_002e-a}
      *normal_command@asis C1 l5
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:nodename. a}
        {ignorable_delimiter:}}
@@ -54,7 +54,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     |normalized_target:{node_002ccomma}
      {normal_text:node}
      *normal_command@comma C1 l6
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:comma}
@@ -68,7 +68,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     |node_content:A{0|0}
     |normalized_target:{bidule_003a}
      *normal_command@asis C1 l7
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:bidule:}
        {ignorable_delimiter:}}
@@ -90,7 +90,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l10
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:nodename. a}
       {ignorable_delimiter:}}
@@ -104,7 +104,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:node}
     *normal_command@comma C1 l12
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text:comma}
@@ -117,7 +117,7 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l14
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:bidule:}
       {ignorable_delimiter:}}
@@ -125,49 +125,49 @@ $result_tree_text{'invalid_node_name_no_warning'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C6
    *normal_command@ref C2 l16
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{nodename_002e-a}
      {ignorable_delimiter:{}
      *normal_command@asis C1 l16
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:nodename. a}
        {ignorable_delimiter:}}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@asis C1 l16
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:truc:}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@ref C2 l16
-    *brace_arg C4
+    *argument C4
     |node_content:A{1|3}
     |normalized_target:{node_002ccomma}
      {ignorable_delimiter:{}
      {normal_text:node}
      *normal_command@comma C1 l16
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:comma}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:machin}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@ref C1 l17
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{bidule_003a}
      {ignorable_delimiter:{}
      *normal_command@asis C1 l17
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:bidule:}
        {ignorable_delimiter:}}

@@ -14,7 +14,7 @@ $result_tree_text{'paragraph_in_style_command'} = '*document_root C1
   *paragraph C2
    {normal_text:a 2 paragraphs sample }
    *normal_command@samp C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in first paragraph\\n}
      {empty_line:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'paragraph_in_style_command'} = '*document_root C1
   *paragraph C2
    {normal_text:a 3 paragraphs sample }
    *normal_command@samp C1 l5
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in first paragraph\\n}
      {empty_line:\\n}

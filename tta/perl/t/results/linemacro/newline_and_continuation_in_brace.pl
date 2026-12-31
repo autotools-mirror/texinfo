@@ -73,7 +73,7 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
       *def_line_arg C3
        {normal_text:a}
        *normal_command@code C1 l9:@mylinecommand
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:b c}
          {ignorable_delimiter:}}

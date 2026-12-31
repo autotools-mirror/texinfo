@@ -1,5 +1,17 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	rename brace_arg type to argument
+
+	* tta/C/main/element_types.txt, tta/C/parsetexi/parser.c
+	(in_begin_paragraph), tta/C/parsetexi/separator.c
+	(handle_close_brace), tta/perl/Texinfo/ParserNonXS.pm
+	(_in_begin_paragraph, _handle_close_brace): replace brace_arg by
+	argument everywhere.  Prepare for argument not to be specific of brace
+	commands by checking that the parent is a brace command before getting
+	command data.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	put comma in tree
 
 	* tta/C/main/structure_list.c (print_menu_node),

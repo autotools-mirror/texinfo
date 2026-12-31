@@ -24,48 +24,48 @@ $result_tree_text{'ref_tests'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C6
    *normal_command@ref C4 l4
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:in ref followed by comma}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
    *normal_command@ref C4 l5
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:in ref not followed by comma}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text: after ref.\\n}
    *normal_command@code C1 l6
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@ref C4 l6
-      *brace_arg C2
+      *argument C2
       |node_content:A{1|1}
        {ignorable_delimiter:{}
        {normal_text:in ref followed by end command}
-      *brace_arg C1
+      *argument C1
        {ignorable_delimiter:,}
-      *brace_arg C1
+      *argument C1
        {ignorable_delimiter:,}
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:m}
@@ -76,54 +76,54 @@ $result_tree_text{'ref_tests'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C8
    *normal_command@ref C4 l9
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:in ref followed by comma}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:name}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:,\\n}
    *normal_command@ref C4 l10
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:in ref not followed by comma}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:name}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text: after ref.\\n}
    *normal_command@code C1 l11
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@ref C4 l11
-      *brace_arg C2
+      *argument C2
       |node_content:A{1|1}
        {ignorable_delimiter:{}
        {normal_text:in ref followed by end command}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:name}
-      *brace_arg C1
+      *argument C1
        {ignorable_delimiter:,}
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:m}
@@ -131,17 +131,17 @@ $result_tree_text{'ref_tests'} = '*document_root C2
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@ref C4 l12
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:in ref ending with a dot.}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:name}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}

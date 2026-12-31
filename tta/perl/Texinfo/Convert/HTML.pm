@@ -4132,7 +4132,7 @@ sub _convert_float_command($$$$$) {
      Texinfo::TreeElement::new({'cmdname' => 'strong',
                                 'type' => 'normal_command',
                                 'contents' => [
-                   Texinfo::TreeElement::new({'type' => 'brace_arg',
+                   Texinfo::TreeElement::new({'type' => 'argument',
                                               'contents' => [$prepended]})]}),
                                'float number type');
     if (defined($caption_element) and exists($caption_element->{'contents'})) {

@@ -55,7 +55,7 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
      {normal_text:Some text}
      *normal_command@footnote C1 l8
      |global_command_number:{1}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *paragraph C1
         {normal_text:In footnote}

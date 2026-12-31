@@ -13,7 +13,7 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@code C1 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:\\n}
   *normal_command@float C5 l2
@@ -33,7 +33,7 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
    *paragraph C1
     {normal_text:in float\\n}
    *normal_command@caption C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Caption}

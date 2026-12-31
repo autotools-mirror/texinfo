@@ -13,7 +13,7 @@ $result_tree_text{'verbatim_in_brace_command'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@samp C1 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:\\n}
   *normal_command@verbatim C3 l2

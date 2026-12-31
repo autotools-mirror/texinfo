@@ -30,14 +30,14 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
    {normal_text:Toto }
    *normal_command@inlineifclear C2 l4
    |inline_index:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:flag}
      >SOURCEMARKS
      >macro_expansion<start;1><p:2>
       >*macro_call@clearargendignored C1
-       >*brace_arg
-    *brace_arg C2
+       >*argument
+    *argument C2
      {ignorable_delimiter:,}
      >SOURCEMARKS
      >macro_expansion<end;1><p:1>
@@ -48,14 +48,14 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_set'} = '*document_root C1
    {normal_text:Again with space }
    *normal_command@inlineifclear C2 l6
    |inline_index:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:flag}
      >SOURCEMARKS
      >macro_expansion<start;2><p:2>
       >*macro_call@clearargendignored C1
-       >*brace_arg
-    *brace_arg C3
+       >*argument
+    *argument C3
      {ignorable_delimiter:,}
      >SOURCEMARKS
      >macro_expansion<end;2><p:1>

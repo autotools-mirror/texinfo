@@ -45,10 +45,10 @@ $result_tree_text{'inlineraw_in_menu_description'} = '*document_root C3
       {normal_text:\\n}
       *normal_command@inlineraw C2 l6
       |inline_index:{1}
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {normal_text:html}
-       *brace_arg C6
+       *argument C6
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
         {normal_text:in inline raw\\n}

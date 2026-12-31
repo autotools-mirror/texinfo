@@ -30,14 +30,14 @@ $result_tree_text{'simple'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1>{the value @b{b}}
     >*normal_command@value C1
-     >*brace_arg C3
+     >*argument C3
       >{ignorable_delimiter:{}
       >{normal_text:a-_5b}
       >{ignorable_delimiter:}}
    *normal_command@b C1 l3
    >SOURCEMARKS
    >value_expansion<end;1>
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:b}
      {ignorable_delimiter:}}

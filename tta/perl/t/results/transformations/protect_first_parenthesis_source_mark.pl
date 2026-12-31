@@ -33,14 +33,14 @@ $result_tree_text{'protect_first_parenthesis_source_mark'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@anchor C1 l5
   |target_identifier:{_0028some-text_0029-aa_002c_002c}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:{}
     >SOURCEMARKS
     >macro_expansion<start;1><p:1>
      >*macro_call@vvv C1
-      >*brace_arg
+      >*argument
     *normal_command@asis C1
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:(}
       {ignorable_delimiter:}}

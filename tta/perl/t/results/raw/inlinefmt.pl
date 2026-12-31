@@ -15,15 +15,15 @@ $result_tree_text{'inlinefmt'} = '*document_root C1
    {normal_text:A }
    *normal_command@inlinefmt C2 l1
    |inline_index:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:plaintext}
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:plaintext `` }
      *normal_command@lbracechar C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -31,15 +31,15 @@ $result_tree_text{'inlinefmt'} = '*document_root C1
    {normal_text: a.  Now html\\n}
    *normal_command@inlinefmt C2 l2
    |inline_index:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:in <i>}
      *normal_command@acronym C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:HTML}
        {ignorable_delimiter:}}

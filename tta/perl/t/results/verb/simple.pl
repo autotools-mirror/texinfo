@@ -13,7 +13,7 @@ $result_tree_text{'simple'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@verb C1 l1
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_delimiter:.}
      {raw:  }   .  }

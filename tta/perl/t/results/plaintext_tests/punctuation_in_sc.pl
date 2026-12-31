@@ -14,13 +14,13 @@ $result_tree_text{'punctuation_in_sc'} = '*document_root C1
   *paragraph C5
    {normal_text:one }
    *normal_command@sc C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:two.}
      {ignorable_delimiter:}}
    {normal_text: three }
    *normal_command@sc C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:FOUR.}
      {ignorable_delimiter:}}

@@ -22,55 +22,55 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C8
    *normal_command@ref C2 l3
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{first}
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@ 
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C3 l4
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{first}
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@ 
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C3 l5
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{first}
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@ 
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@:
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C3 l6
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{first}
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C7
+    *argument C7
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@c C1
@@ -86,7 +86,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
        {ignorable_leading_space: }
        {raw:ggg}
        {ignorable_space_after:\\n}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@c C1

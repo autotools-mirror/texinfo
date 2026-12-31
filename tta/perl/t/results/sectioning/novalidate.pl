@@ -55,7 +55,7 @@ $result_tree_text{'novalidate'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l10
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{unknown-ref}
      {ignorable_delimiter:{}

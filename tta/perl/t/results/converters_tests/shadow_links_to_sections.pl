@@ -48,7 +48,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l7
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{two}
      {ignorable_delimiter:{}
@@ -69,7 +69,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
   *paragraph C3
    {normal_text:Aaaaaaaaaa.  }
    *normal_command@xref C1 l11
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{bar}
      {ignorable_delimiter:{}
@@ -91,7 +91,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
   *paragraph C3
    {normal_text:Bbbbbbbbbbb.  }
    *normal_command@xref C1 l15
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{foo}
      {ignorable_delimiter:{}
@@ -115,7 +115,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l21
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{baz}
      {ignorable_delimiter:{}
@@ -167,12 +167,12 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
     {ignorable_leading_space: }
     {normal_text:with }
     *normal_command@ref C2 l32
-     *brace_arg C2
+     *argument C2
      |node_content:A{1|1}
      |normalized_target:{foo}
       {ignorable_delimiter:{}
       {normal_text:foo}
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:b}
@@ -182,7 +182,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C1 l34
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{with-foo-after}
      {ignorable_delimiter:{}
@@ -194,7 +194,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l36
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{two}
      {ignorable_delimiter:{}

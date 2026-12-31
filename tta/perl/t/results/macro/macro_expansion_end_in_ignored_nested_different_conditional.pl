@@ -32,7 +32,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_nested_different_conditional'}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@beginnestedcond C1
-     >*brace_arg
+     >*argument
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifset C5 l7:@beginnestedcond
      >*arguments_line C1

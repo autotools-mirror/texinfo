@@ -65,12 +65,12 @@ $result_tree_text{'conversion_with_undef_customization'} = '*document_root C7
    {normal_text:Text}
    *normal_command@footnote C1 l10
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C2
       {normal_text:Go }
       *normal_command@samp C1 l10
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:s}
         {ignorable_delimiter:}}

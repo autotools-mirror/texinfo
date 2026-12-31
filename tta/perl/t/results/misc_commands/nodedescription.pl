@@ -56,7 +56,7 @@ $result_tree_text{'nodedescription'} = '*document_root C5
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@emph C1 l9
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:first description}
       {ignorable_delimiter:}}

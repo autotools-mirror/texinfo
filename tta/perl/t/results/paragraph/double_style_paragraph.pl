@@ -13,10 +13,10 @@ $result_tree_text{'double_style_paragraph'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@emph C1 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      *normal_command@strong C1 l1
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:{}
        {normal_text:\\n}
        {normal_text:First para.\\n}

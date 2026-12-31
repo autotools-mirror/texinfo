@@ -28,7 +28,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
       {ignorable_space_after:\\n}
     *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l6
     |target_identifier:{Copying-information}
-     *brace_arg C3
+     *argument C3
      |element_region:{copying}
       {ignorable_delimiter:{}
       {normal_text:Copying information}
@@ -40,11 +40,11 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      {normal_text:domain}
      *normal_command@footnote C1 index_special_region_no_insertcopying.texi:l9
      |global_command_number:{1}
-      *brace_arg C7
+      *argument C7
        {ignorable_delimiter:{}
        *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l9
        |target_identifier:{Public-domain-reference}
-        *brace_arg C3
+        *argument C3
         |element_region:{copying}
          {ignorable_delimiter:{}
          {normal_text:Public domain reference}
@@ -108,7 +108,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
       {ignorable_space_after:\\n}
     *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l25
     |target_identifier:{Titlepage-anchor}
-     *brace_arg C3
+     *argument C3
      |element_region:{titlepage}
       {ignorable_delimiter:{}
       {normal_text:Titlepage anchor}
@@ -119,11 +119,11 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      {normal_text:This is the titlepage}
      *normal_command@footnote C1 index_special_region_no_insertcopying.texi:l27
      |global_command_number:{2}
-      *brace_arg C7
+      *argument C7
        {ignorable_delimiter:{}
        *normal_command@anchor C1 index_special_region_no_insertcopying.texi:l27
        |target_identifier:{Titlepage-footnote-anchor}
-        *brace_arg C3
+        *argument C3
         |element_region:{titlepage}
          {ignorable_delimiter:{}
          {normal_text:Titlepage footnote anchor}
@@ -333,7 +333,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C1 index_special_region_no_insertcopying.texi:l71
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Copying-information}
      {ignorable_delimiter:{}
@@ -341,7 +341,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      {ignorable_delimiter:}}
    {normal_text: for the copying information.\\n}
    *normal_command@ref C1 index_special_region_no_insertcopying.texi:l72
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Public-domain-reference}
      {ignorable_delimiter:{}
@@ -351,7 +351,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C1 index_special_region_no_insertcopying.texi:l74
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Titlepage-anchor}
      {ignorable_delimiter:{}
@@ -359,7 +359,7 @@ $result_tree_text{'index_special_region_no_insertcopying_no_titlepage_no_nodes'}
      {ignorable_delimiter:}}
    {normal_text: for the titlepage.\\n}
    *normal_command@ref C1 index_special_region_no_insertcopying.texi:l75
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Titlepage-footnote-anchor}
      {ignorable_delimiter:{}

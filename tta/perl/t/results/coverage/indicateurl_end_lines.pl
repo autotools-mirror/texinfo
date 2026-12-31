@@ -13,7 +13,7 @@ $result_tree_text{'indicateurl_end_lines'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@indicateurl C1 l1
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:http://begin\\n}
      {normal_text:continue on other line}
@@ -22,7 +22,7 @@ $result_tree_text{'indicateurl_end_lines'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C1
    *normal_command@indicateurl C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:http://begin2\\n}
      {empty_line:\\n}

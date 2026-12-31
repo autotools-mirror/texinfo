@@ -13,7 +13,7 @@ $result_tree_text{'ref_to_unknown_node'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@xref C1 l1
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{unknown-node}
      {ignorable_delimiter:{}

@@ -18,7 +18,7 @@ $result_tree_text{'prototype_no_brace'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:aa}
      *normal_command@var C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:FF}
        {ignorable_delimiter:}}

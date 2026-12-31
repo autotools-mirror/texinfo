@@ -85,7 +85,7 @@ generic_container                    container
 
 # @-commands arguments containers
 arguments_line                       container
-brace_arg                            container
+argument                             container
 line_arg                             container
 following_arg                        container
 # @set line arguments and user-defined linemacro call; not separated by commas

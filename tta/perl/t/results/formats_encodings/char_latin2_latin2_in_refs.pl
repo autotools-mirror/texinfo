@@ -43,7 +43,7 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 char_latin2_latin2_in_refs.texi:l8
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{_0104-_0105-_0118-_0119}
      {ignorable_delimiter:{}

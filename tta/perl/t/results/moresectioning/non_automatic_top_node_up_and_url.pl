@@ -36,14 +36,14 @@ NodeForward: [U1]
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     *normal_command@acronym C2 l1
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:GNU}
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       *normal_command@acronym C1 l1
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:GNU}
         {ignorable_delimiter:}}
@@ -56,14 +56,14 @@ NodeForward: [U1]
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     *normal_command@acronym C2 l1
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:GNU}
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       *normal_command@acronym C1 l1
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:GNU}
         {ignorable_delimiter:}}
@@ -131,14 +131,14 @@ NodeBack: [U0]
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     *normal_command@acronym C2 l8
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:GNU}
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       *normal_command@acronym C1 l8
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:GNU}
         {ignorable_delimiter:}}

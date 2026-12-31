@@ -15,13 +15,13 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
   *preamble
   *paragraph C18
    *normal_command@var C1 l2
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:aaa}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@var C1 l2
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@~ C1 l2
       *following_arg C1
@@ -29,22 +29,22 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@var C1 l2
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@aa C1 l2
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@var C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:AAA}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@var C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@~ C1 l3
       *following_arg C1
@@ -52,22 +52,22 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@var C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@AA C1 l3
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@var C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:double AAA}
      {ignorable_delimiter:}}
    {normal_text:.  }
    *normal_command@var C1 l4
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:double }
      *normal_command@~ C1 l4
@@ -76,11 +76,11 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@var C1 l4
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:double }
      *normal_command@AA C1 l4
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
@@ -88,13 +88,13 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C18
    *normal_command@sc C1 l6
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:aaa}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@sc C1 l6
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@~ C1 l6
       *following_arg C1
@@ -102,22 +102,22 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@sc C1 l6
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@aa C1 l6
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@sc C1 l7
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:AAA}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@sc C1 l7
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@~ C1 l7
       *following_arg C1
@@ -125,22 +125,22 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@sc C1 l7
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@AA C1 l7
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@sc C1 l8
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:double AAA}
      {ignorable_delimiter:}}
    {normal_text:.  }
    *normal_command@sc C1 l8
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:double }
      *normal_command@~ C1 l8
@@ -149,11 +149,11 @@ $result_tree_text{'punctuation_and_upper_case_commands'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@sc C1 l8
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:double }
      *normal_command@AA C1 l8
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}

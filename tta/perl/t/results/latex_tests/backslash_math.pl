@@ -13,13 +13,13 @@ $result_tree_text{'backslash_math'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@math C1 l1
-    *brace_arg C7
+    *argument C7
      {ignorable_delimiter:{}
      {normal_text:a }
      *normal_command@\\
      {normal_text: b }
      *normal_command@backslashchar C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: c}

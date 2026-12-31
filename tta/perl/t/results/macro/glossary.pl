@@ -143,12 +143,12 @@ $result_tree_text{'glossary'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;1><p:4>
     >*macro_call@gentry C3
-     >*brace_arg C1
+     >*argument C1
       >{raw:id1}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:name1}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:text1, arg1 }
       >>SOURCEMARKS
@@ -159,12 +159,12 @@ $result_tree_text{'glossary'} = '*document_root C5
       >*line_arg C1
        >{ignorable_leading_space:\\n}
    *normal_command@ref C2 glossary.texi:l42:@gentry
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{id1}
      {ignorable_delimiter:{}
      {normal_text:id1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:name1}
      {ignorable_delimiter:}}
@@ -201,7 +201,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >macro_expansion<start;2>
     >*macro_call@expandglossary C2
      >{space_after_cmd_before_arg: }
-     >*brace_arg C1
+     >*argument C1
       >{raw:@glossarytext{}}
     *arguments_line C2
      *line_following_arg C2
@@ -254,12 +254,12 @@ $result_tree_text{'glossary'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;3><p:29>
     >*macro_call@gentry C3
-     >*brace_arg C1
+     >*argument C1
       >{raw:id2}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:name2}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:text2}
    >expanded_conditional_command<start;2><p:29>
@@ -268,12 +268,12 @@ $result_tree_text{'glossary'} = '*document_root C5
       >*line_arg C1
        >{ignorable_leading_space:\\n}
    *normal_command@ref C2 glossary.texi:l43:@gentry
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{id2}
      {ignorable_delimiter:{}
      {normal_text:id2}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:name2}
      {ignorable_delimiter:}}
@@ -310,7 +310,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >macro_expansion<start;4>
     >*macro_call@expandglossary C2
      >{space_after_cmd_before_arg: }
-     >*brace_arg C1
+     >*argument C1
       >{raw:@glossarytext{}}
     *arguments_line C2
      *line_following_arg C2
@@ -382,12 +382,12 @@ $result_tree_text{'glossary'} = '*document_root C5
   >SOURCEMARKS
   >macro_expansion<start;5>
    >*macro_call@glossary C1
-    >*brace_arg
+    >*argument
   >macro_expansion<start;6>
    >*macro_call@glossarytext
   >macro_expansion<7>
    >*macro_call@glossarytext C1
-    >*brace_arg
+    >*argument
   {ignorable_leading_space: }
   *paragraph C4
   >SOURCEMARKS
@@ -395,7 +395,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    {normal_text:name2 }
    *normal_command@anchor C1 glossary.texi:l47:@glossarytext
    |target_identifier:{id2}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:id2}
      {ignorable_delimiter:}}

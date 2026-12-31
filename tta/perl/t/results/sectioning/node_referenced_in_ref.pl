@@ -43,7 +43,7 @@ $result_tree_text{'node_referenced_in_ref'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l7
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{second-level-node}
      {ignorable_delimiter:{}

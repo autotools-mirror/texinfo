@@ -13,22 +13,22 @@ $result_tree_text{'command_brace_no_arg_punctuation'} = '*document_root C1
   *preamble
   *paragraph C8
    *normal_command@TeX C1 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:. And }
    *normal_command@LaTeX C1 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@copyright C1 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@registeredsymbol C1 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:. End.\\n}

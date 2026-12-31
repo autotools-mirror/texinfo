@@ -32,7 +32,7 @@ $result_tree_text{'two_footnotes_in_nodes'} = '*document_root C5
    {normal_text:A}
    *normal_command@footnote C1 l4
    |global_command_number:{1}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote Top/1\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'two_footnotes_in_nodes'} = '*document_root C5
    {normal_text:B}
    *normal_command@footnote C1 l8
    |global_command_number:{2}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote Top/2\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'two_footnotes_in_nodes'} = '*document_root C5
    {normal_text:C}
    *normal_command@footnote C1 l19
    |global_command_number:{3}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote chapter/1\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'two_footnotes_in_nodes'} = '*document_root C5
    {normal_text:D}
    *normal_command@footnote C1 l23
    |global_command_number:{4}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote chapter/2\\n}

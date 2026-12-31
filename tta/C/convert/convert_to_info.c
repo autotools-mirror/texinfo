@@ -1041,7 +1041,7 @@ info_format_footnotes (CONVERTER *self, const OUTPUT_UNIT *output_unit)
             {
               char *footnote_anchor_id;
 
-              ELEMENT *footnote_anchor_arg = new_element (ET_brace_arg);
+              ELEMENT *footnote_anchor_arg = new_element (ET_argument);
               ELEMENT *footnote_anchor = new_command_element (CM_anchor);
               ELEMENT *label_element_copy = copy_contents (label_element,
                                                        ET_generic_container);
@@ -1098,7 +1098,7 @@ info_format_reference_to_footnote (CONVERTER *self)
       ELEMENT *close_parenthese = new_text_element (ET_normal_text);
       text_append_n (close_parenthese->e.text, ")", 1);
       ELEMENT *footnote_pxref = new_command_element (CM_pxref);
-      ELEMENT *footnote_brace_arg = new_element (ET_brace_arg);
+      ELEMENT *footnote_brace_arg = new_element (ET_argument);
       ELEMENT *footnote_name = new_text_element (ET_normal_text);
       text_printf (footnote_name->e.text, "-Footnote-%d",
                    self_plaintext->footnote_index);

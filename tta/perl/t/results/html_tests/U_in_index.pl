@@ -53,7 +53,7 @@ $result_tree_text{'U_in_index'} = '*document_root C5
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@U C1 l7
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:0131}
       {ignorable_delimiter:}}
@@ -66,7 +66,7 @@ $result_tree_text{'U_in_index'} = '*document_root C5
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@U C1 l9
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:0074}
       {ignorable_delimiter:}}
@@ -79,7 +79,7 @@ $result_tree_text{'U_in_index'} = '*document_root C5
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@U C1 l11
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:00B5}
       {ignorable_delimiter:}}

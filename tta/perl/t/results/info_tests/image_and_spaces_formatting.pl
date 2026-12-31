@@ -22,49 +22,49 @@ $result_tree_text{'image_and_spaces_formatting'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@image C1 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:words}
     {ignorable_delimiter:}}
   {normal_text: }
   *normal_command@image C1 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:words}
     {ignorable_delimiter:}}
   {normal_text: }
   *normal_command@image C1 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:words}
     {ignorable_delimiter:}}
   {normal_text: }
   *normal_command@image C1 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:words}
     {ignorable_delimiter:}}
   {normal_text: }
   *normal_command@image C1 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:words}
     {ignorable_delimiter:}}
   {normal_text: }
   *normal_command@image C1 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:words}
     {ignorable_delimiter:}}
   {normal_text: }
   *normal_command@image C1 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:words}
     {ignorable_delimiter:}}
@@ -74,49 +74,49 @@ $result_tree_text{'image_and_spaces_formatting'} = '*document_root C2
    {normal_text:Some text }
    *normal_command@image C1 l5
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C1 l5
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C1 l5
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C1 l5
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C1 l5
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C1 l5
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C1 l5
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
@@ -126,49 +126,49 @@ $result_tree_text{'image_and_spaces_formatting'} = '*document_root C2
    {normal_text:Some text }
    *normal_command@image C1 l7
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: text aaaaaaaaa }
    *normal_command@image C1 l7
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: text bbbbbbbbbbb }
    *normal_command@image C1 l7
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: text ccccccccccccc }
    *normal_command@image C1 l7
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: text ddddddddddddd }
    *normal_command@image C1 l7
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: text eeeeeeeeeeeeeee }
    *normal_command@image C1 l7
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text: text fffffffffff }
    *normal_command@image C1 l7
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
@@ -178,7 +178,7 @@ $result_tree_text{'image_and_spaces_formatting'} = '*document_root C2
    {normal_text:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA }
    *normal_command@image C1 l9
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
@@ -188,7 +188,7 @@ $result_tree_text{'image_and_spaces_formatting'} = '*document_root C2
    {normal_text:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBB }
    *normal_command@image C1 l11
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
@@ -198,14 +198,14 @@ $result_tree_text{'image_and_spaces_formatting'} = '*document_root C2
    {normal_text:Text. }
    *normal_command@image C1 l13
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}
    {normal_text:       }
    *normal_command@image C1 l13
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:words}
      {ignorable_delimiter:}}

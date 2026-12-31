@@ -245,10 +245,10 @@ sub _convert_to_texinfo($) {
           if ($arg->{'type'} ne 'space_after_cmd_before_arg') {
             if ($arg->{'type'} ne 'following_arg') {
               if ($arg_nr) {
-                if ($arg->{'type'} ne 'brace_arg') {
+                if ($arg->{'type'} ne 'argument') {
                   $result .= ',';
                 }
-              } elsif ($arg->{'type'} ne 'brace_arg') {
+              } elsif ($arg->{'type'} ne 'argument') {
                 $result .= '{';
                 $braces = 1;
               }

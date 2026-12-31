@@ -15,7 +15,7 @@ $result_tree_text{'ifset_in_command'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@file C1 l2
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:\\n}
      >SOURCEMARKS

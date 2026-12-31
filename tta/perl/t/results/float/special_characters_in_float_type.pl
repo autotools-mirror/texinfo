@@ -58,7 +58,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
      *normal_command@.
      {normal_text: --- }
      *normal_command@var C1 l7
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in var}
        {ignorable_delimiter:}}
@@ -69,7 +69,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
      *normal_command@.
      {normal_text: --- }
      *normal_command@var C1 l7
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in var}
        {ignorable_delimiter:}}
@@ -77,14 +77,14 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
    *paragraph C1
     {normal_text:F\\n}
    *normal_command@caption C1 l9
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C4
       {normal_text:float A < " `` ` \' \' \\aaa }
       *normal_command@.
       {normal_text: --- }
       *normal_command@var C1 l9
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:in var}
         {ignorable_delimiter:}}
@@ -106,7 +106,7 @@ $result_tree_text{'special_characters_in_float_type'} = '*document_root C5
     *normal_command@.
     {normal_text: --- }
     *normal_command@var C1 l12
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in var}
       {ignorable_delimiter:}}

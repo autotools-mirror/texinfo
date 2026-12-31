@@ -71,7 +71,7 @@ NodeBack: [U0]
   *paragraph C2
    *normal_command@footnote C1 l7
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:in fchap 1}
@@ -110,7 +110,7 @@ NodeBack: [U1]
   *paragraph C2
    *normal_command@footnote C1 l12
    |global_command_number:{2}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:in fchap 2}

@@ -20,7 +20,7 @@ $result_tree_text{'wrong_command'} = '*document_root C1
       *line_arg C3
        {ignorable_leading_space: }
        *normal_command@b C1 l1
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:3.4}
          {ignorable_delimiter:}}

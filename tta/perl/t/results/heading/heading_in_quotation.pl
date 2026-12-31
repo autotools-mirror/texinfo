@@ -25,7 +25,7 @@ $result_tree_text{'heading_in_quotation'} = '*document_root C1
      *normal_command@@
      {normal_text: }
      *normal_command@emph C1 l3
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:heading}
        {ignorable_delimiter:}}

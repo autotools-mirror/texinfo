@@ -86,7 +86,7 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:a }
     *normal_command@var C1 l17
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:index entry}
       {ignorable_delimiter:}}
@@ -96,10 +96,10 @@ $result_tree_text{'def_syn_indices'} = '*document_root C5
       {normal_text:e}
     {normal_text: }
     *normal_command@^ C1 l17
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       *normal_command@dotless C1 l17
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:i}
         {ignorable_delimiter:}}

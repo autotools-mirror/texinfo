@@ -13,14 +13,14 @@ $result_tree_text{'recursive_acronym'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@acronym C2 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:GNU}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@acronym C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:GNU}
        {ignorable_delimiter:}}

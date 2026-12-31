@@ -21,12 +21,12 @@ $result_tree_text{'ref_in_ref'} = '*document_root C2
     {ignorable_space_after:\\n}
   *paragraph C1
    *normal_command@ref C1 l2
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{first}
      {ignorable_delimiter:{}
      *normal_command@ref C1 l2
-      *brace_arg C3
+      *argument C3
       |node_content:A{1|1}
       |normalized_target:{first}
        {ignorable_delimiter:{}

@@ -22,12 +22,12 @@ $result_tree_text{'ignore_in_xref'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C2 l3
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{first}
      {ignorable_delimiter:{}
      {normal_text:first}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
      *normal_command@ignore C3 l4

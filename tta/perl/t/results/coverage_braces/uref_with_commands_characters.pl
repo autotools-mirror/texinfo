@@ -13,11 +13,11 @@ $result_tree_text{'uref_with_commands_characters'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@uref C2 l1
-    *brace_arg C10
+    *argument C10
      {ignorable_delimiter:{}
      {normal_text:http://my-host.com/~}
      *normal_command@strong C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:toto}
        {ignorable_delimiter:}}
@@ -28,15 +28,15 @@ $result_tree_text{'uref_with_commands_characters'} = '*document_root C1
      {normal_text:ba}
      *normal_command@@
      {normal_text:s\\s p+h#aaa}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:see that }
      *normal_command@strong C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@LaTeX C1 l1
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}

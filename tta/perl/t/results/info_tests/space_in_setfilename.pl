@@ -16,7 +16,7 @@ $result_tree_text{'space_in_setfilename'} = '*document_root C2
      {ignorable_leading_space: }
      *normal_command@ 
      *normal_command@verb C1 l1
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw: name }

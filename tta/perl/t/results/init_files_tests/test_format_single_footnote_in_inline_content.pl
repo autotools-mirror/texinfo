@@ -50,7 +50,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
    {normal_text:a}
    *normal_command@footnote C1 l7
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:In the footnote}
@@ -61,7 +61,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
    {normal_text:b}
    *normal_command@footnote C1 l9
    |global_command_number:{2}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      *normal_command@c C1
       *line_following_arg C3
@@ -88,7 +88,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
    {normal_text:c}
    *normal_command@footnote C1 l16
    |global_command_number:{3}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      *normal_command@*
@@ -100,7 +100,7 @@ $result_tree_text{'test_format_single_footnote_in_inline_content'} = '*document_
    {normal_text:d}
    *normal_command@footnote C1 l20
    |global_command_number:{4}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      *normal_command@quotation C4 l21

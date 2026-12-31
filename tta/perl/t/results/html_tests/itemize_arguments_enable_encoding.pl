@@ -54,7 +54,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@code C1 l10
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:a\'\'b\'c}
        {ignorable_delimiter:}}
@@ -65,7 +65,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item code }
      *normal_command@code C1 l11
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:a\'\'b\'c}
        {ignorable_delimiter:}}
@@ -143,7 +143,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item today }
      *normal_command@today C1 l27
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -159,15 +159,15 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C5
      {ignorable_leading_space: }
      *normal_command@aa C1 l30
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@sc C1 l30
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@aa C1 l30
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
@@ -178,15 +178,15 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C5
      {normal_text:item aa }
      *normal_command@aa C1 l31
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@sc C1 l31
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@aa C1 l31
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
@@ -203,7 +203,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@tie C1 l34
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -213,7 +213,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item tie }
      *normal_command@tie C1 l35
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -229,7 +229,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@tie C1 l38
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a}
@@ -240,7 +240,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item tie }
      *normal_command@tie C1 l39
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a\\n}
@@ -274,7 +274,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@atchar C1 l46
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a}
@@ -285,7 +285,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item atchar }
      *normal_command@atchar C1 l47
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a\\n}
@@ -368,7 +368,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item }
      *normal_command@ampchar C1 l63
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -405,7 +405,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@ampchar C1 l70
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a}
@@ -416,7 +416,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item }
      *normal_command@ampchar C1 l71
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a\\n}
@@ -432,7 +432,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@registeredsymbol C1 l74
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -442,7 +442,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item registeredsymbol }
      *normal_command@registeredsymbol C1 l75
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -458,7 +458,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@registeredsymbol C1 l78
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a}
@@ -469,7 +469,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item registeredsymbol }
      *normal_command@registeredsymbol C1 l79
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a\\n}
@@ -485,7 +485,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@enddots C1 l82
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -495,7 +495,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item dots }
      *normal_command@enddots C1 l83
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -511,7 +511,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@enddots C1 l86
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a}
@@ -522,7 +522,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item dots }
      *normal_command@enddots C1 l87
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a\\n}
@@ -542,7 +542,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
        {normal_text:e}
      {normal_text: }
      *normal_command@sc C1 l90
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l90
         *following_arg C1
@@ -559,7 +559,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
        {normal_text:e}
      {normal_text: }
      *normal_command@sc C1 l91
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l91
         *following_arg C1
@@ -582,7 +582,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
        {normal_text:E}
      {normal_text: }
      *normal_command@sc C1 l94
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l94
         *following_arg C1
@@ -599,7 +599,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
        {normal_text:E}
      {normal_text: }
      *normal_command@sc C1 l95
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@^ C1 l95
         *following_arg C1
@@ -618,36 +618,36 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C7
      {ignorable_leading_space: }
      *normal_command@~ C1 l98
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@dotless C1 l98
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:i}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@dotless C1 l98
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:i}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@sc C1 l98
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        *normal_command@~ C1 l98
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *normal_command@dotless C1 l98
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            {normal_text:i}
            {ignorable_delimiter:}}
          {ignorable_delimiter:}}
        {normal_text: }
        *normal_command@dotless C1 l98
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:i}
          {ignorable_delimiter:}}
@@ -659,36 +659,36 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C7
      {normal_text:item dotless }
      *normal_command@~ C1 l99
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@dotless C1 l99
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:i}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@dotless C1 l99
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:i}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@sc C1 l99
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        *normal_command@~ C1 l99
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *normal_command@dotless C1 l99
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            {normal_text:i}
            {ignorable_delimiter:}}
          {ignorable_delimiter:}}
        {normal_text: }
        *normal_command@dotless C1 l99
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:i}
          {ignorable_delimiter:}}
@@ -706,35 +706,35 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C7
      {ignorable_leading_space: }
      *normal_command@udotaccent C1 l102
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:r}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@v C1 l102
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@\' C1 l102
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:r}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@sc C1 l102
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        *normal_command@udotaccent C1 l102
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:r}
          {ignorable_delimiter:}}
        {normal_text: }
        *normal_command@v C1 l102
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *normal_command@\' C1 l102
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            {normal_text:r}
            {ignorable_delimiter:}}
@@ -747,35 +747,35 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C7
      {normal_text:item complex a }
      *normal_command@udotaccent C1 l103
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:r}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@v C1 l103
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@\' C1 l103
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:r}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@sc C1 l103
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        *normal_command@udotaccent C1 l103
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:r}
          {ignorable_delimiter:}}
        {normal_text: }
        *normal_command@v C1 l103
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *normal_command@\' C1 l103
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            {normal_text:r}
            {ignorable_delimiter:}}
@@ -794,13 +794,13 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C5
      {ignorable_leading_space: }
      *normal_command@= C1 l106
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@, C1 l106
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *normal_command@~ C1 l106
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            {normal_text:n}
            {ignorable_delimiter:}}
@@ -808,17 +808,17 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@sc C1 l106
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:{}
        {normal_text: }
        *normal_command@= C1 l106
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *normal_command@, C1 l106
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            *normal_command@~ C1 l106
-            *brace_arg C3
+            *argument C3
              {ignorable_delimiter:{}
              {normal_text:n}
              {ignorable_delimiter:}}
@@ -832,13 +832,13 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C5
      {normal_text:item complex n }
      *normal_command@= C1 l107
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@, C1 l107
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *normal_command@~ C1 l107
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            {normal_text:n}
            {ignorable_delimiter:}}
@@ -846,17 +846,17 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@sc C1 l107
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:{}
        {normal_text: }
        *normal_command@= C1 l107
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *normal_command@, C1 l107
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            *normal_command@~ C1 l107
-            *brace_arg C3
+            *argument C3
              {ignorable_delimiter:{}
              {normal_text:n}
              {ignorable_delimiter:}}
@@ -883,7 +883,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item asis }
      *normal_command@asis C1 l111
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -899,7 +899,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@click C1 l114
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -909,7 +909,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item click }
      *normal_command@click C1 l115
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -925,7 +925,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@click C1 l118
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a}
@@ -936,7 +936,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item click }
      *normal_command@click C1 l119
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a\\n}
@@ -952,7 +952,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@error C1 l122
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -962,7 +962,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item error }
      *normal_command@error C1 l123
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -978,7 +978,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@error C1 l126
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a}
@@ -989,7 +989,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item error }
      *normal_command@error C1 l127
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a\\n}
@@ -1012,7 +1012,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@error C1 l131
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -1022,7 +1022,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item fr error }
      *normal_command@error C1 l132
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
@@ -1038,7 +1038,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@error C1 l135
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a}
@@ -1049,7 +1049,7 @@ $result_tree_text{'itemize_arguments_enable_encoding'} = '*document_root C1
     *paragraph C3
      {normal_text:item fr error }
      *normal_command@error C1 l136
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: a\\n}

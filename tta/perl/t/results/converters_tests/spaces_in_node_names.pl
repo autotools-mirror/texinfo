@@ -43,7 +43,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     |normalized_target:{b-}
      {normal_text:b}
      *normal_command@verb C1 l5
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:  }
@@ -90,7 +90,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:b}
     *normal_command@verb C1 l11
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:{}
       {ignorable_delimiter::}
       {raw:  }
@@ -106,7 +106,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:c}
     *normal_command@w C1 l13
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:  }
       {ignorable_delimiter:}}
@@ -114,7 +114,7 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l15
-    *brace_arg C5
+    *argument C5
     |node_content:A{1|3}
     |normalized_target:{chap-}
      {ignorable_delimiter:{}
@@ -126,13 +126,13 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l17
-    *brace_arg C4
+    *argument C4
     |node_content:A{1|2}
     |normalized_target:{b-}
      {ignorable_delimiter:{}
      {normal_text:b}
      *normal_command@verb C1 l17
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:  }
@@ -143,13 +143,13 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l19
-    *brace_arg C4
+    *argument C4
     |node_content:A{1|2}
     |normalized_target:{c-}
      {ignorable_delimiter:{}
      {normal_text:c}
      *normal_command@w C1 l19
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:  }
        {ignorable_delimiter:}}

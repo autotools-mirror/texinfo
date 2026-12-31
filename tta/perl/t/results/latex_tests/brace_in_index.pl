@@ -17,7 +17,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@math C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@{
      {ignorable_delimiter:}}
@@ -48,7 +48,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@math C1 l11
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       *normal_command@{
       {ignorable_delimiter:}}
@@ -59,7 +59,7 @@ $result_tree_text{'brace_in_index'} = '*document_root C1
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@samp C1 l13
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       *normal_command@{
       {ignorable_delimiter:}}

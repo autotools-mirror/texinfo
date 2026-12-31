@@ -22,7 +22,7 @@ $result_tree_text{'ignored_value_definition'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmt C2 l3
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
     *elided_brace_command_arg C2
@@ -35,7 +35,7 @@ $result_tree_text{'ignored_value_definition'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1>{outside}
     >*normal_command@value C1
-     >*brace_arg C3
+     >*argument C3
       >{ignorable_delimiter:{}
       >{normal_text:aa}
       >{ignorable_delimiter:}}

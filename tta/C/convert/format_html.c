@@ -9105,7 +9105,7 @@ html_convert_float_command (CONVERTER *self, const enum command_id cmd,
 
   if (prepended)
     {
-      ELEMENT *brace_container = new_element (ET_brace_arg);
+      ELEMENT *brace_container = new_element (ET_argument);
       ELEMENT *strong_element = new_command_element (CM_strong);
 
       add_to_element_contents (strong_element, brace_container);

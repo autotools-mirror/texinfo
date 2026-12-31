@@ -16,7 +16,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
   *paragraph C2
    {normal_text:Some }
    *normal_command@math C1 l2
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:aa }
      *balanced_braces C3 l2
@@ -37,7 +37,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
   *paragraph C2
    {normal_text:More }
    *normal_command@math C1 l6
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:in math}

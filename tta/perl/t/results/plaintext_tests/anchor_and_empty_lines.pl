@@ -16,7 +16,7 @@ $result_tree_text{'anchor_and_empty_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{in-anchor}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:in anchor}
     {ignorable_delimiter:}}

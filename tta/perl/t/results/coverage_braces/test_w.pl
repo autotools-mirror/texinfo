@@ -13,7 +13,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@w C1 l1
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbb bbbbb bbb b b b b b b b b b bb .\\n}
      {normal_text:ccc dddd}
@@ -23,7 +23,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:a a a a a a a a a a a a a a a a a a a a a a a a a a a a  }
    *normal_command@w C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:b a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a}
      {ignorable_delimiter:}}
@@ -32,14 +32,14 @@ $result_tree_text{'test_w'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@w C1 l7
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@w C1 l9
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text: a rr   \\n}
      {normal_text:  ggg.}
@@ -49,7 +49,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:AA}
    *normal_command@w C1 l12
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:bbb.\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:FF}
    *normal_command@w C1 l14
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:d}
      {ignorable_delimiter:}}
@@ -66,7 +66,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aa}
    *normal_command@w C1 l16
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:  f  f}
      {ignorable_delimiter:}}
@@ -75,7 +75,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aa2}
    *normal_command@w C1 l18
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:  f  f }
      {ignorable_delimiter:}}
@@ -85,7 +85,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aa3 }
    *normal_command@w C1 l21
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:  f  f }
      {ignorable_delimiter:}}
@@ -95,7 +95,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aa4 }
    *normal_command@w C1 l24
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:  f  f }
      {ignorable_delimiter:}}
@@ -104,7 +104,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aa5 }
    *normal_command@w C1 l26
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: ggg5.\\n}
@@ -112,7 +112,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aa6 }
    *normal_command@w C1 l28
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:ggg6.\\n}
@@ -120,7 +120,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aa6}
    *normal_command@w C1 l30
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: ggg6.\\n}
@@ -128,7 +128,7 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C3
    {normal_text:aaf }
    *normal_command@w C1 l32
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: }
      {ignorable_delimiter:}}
@@ -137,24 +137,24 @@ $result_tree_text{'test_w'} = '*document_root C1
   *paragraph C5
    {normal_text:begin and end quotations: }
    *normal_command@w C1 l34
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@t C1 l34
-      *brace_arg C9
+      *argument C9
        {ignorable_delimiter:{}
        {normal_text:`}
        *normal_command@w C1 l34
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        {normal_text:`}
        *normal_command@dots C1 l34
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        {normal_text:\'}
        *normal_command@w C1 l34
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        {normal_text:\'}

@@ -48,7 +48,7 @@ $result_tree_text{'namedanchor_in_redirection_file'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{notitle}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:notitle}
     {ignorable_delimiter:}}
@@ -56,10 +56,10 @@ $result_tree_text{'namedanchor_in_redirection_file'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@namedanchor C2 l9
   |target_identifier:{the-spot}
-   *brace_arg C2
+   *argument C2
     {ignorable_delimiter:{}
     {normal_text:the spot}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:named in a way}

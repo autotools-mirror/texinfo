@@ -21,7 +21,7 @@ $result_tree_text{'sc_with_utf8_enable_encoding'} = '*document_root C1
      {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@sc C1 l2
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in sc}
      {ignorable_delimiter:}}

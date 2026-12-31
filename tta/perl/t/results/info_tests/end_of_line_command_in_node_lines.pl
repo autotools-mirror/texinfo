@@ -88,7 +88,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@anchor C1 l12
   |target_identifier:{ankh-p}
-   *brace_arg C5
+   *argument C5
     {ignorable_delimiter:{}
     {normal_text:ankh }
     *normal_command@*
@@ -141,7 +141,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l23
-    *brace_arg C7
+    *argument C7
     |node_content:A{1|5}
     |normalized_target:{chap-f-nl-Something_003f-After-punct}
      {ignorable_delimiter:{}
@@ -155,7 +155,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l25
-    *brace_arg C5
+    *argument C5
     |node_content:A{1|3}
     |normalized_target:{ankh-p}
      {ignorable_delimiter:{}
@@ -167,14 +167,14 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C2 l27
-    *brace_arg C4
+    *argument C4
     |node_content:A{1|3}
     |normalized_target:{ankh-p}
      {ignorable_delimiter:{}
      {normal_text:ankh }
      *normal_command@*
      {normal_text: p}
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:addll}

@@ -36,13 +36,13 @@ $result_tree_text{'implicit_quoting_one_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@FIXAME C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:Many arguments, separated by commas, are processed here}
   *paragraph C2
    *normal_command@strong C1 l6:@FIXAME
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:FIXAME: Many arguments, separated by commas, are processed here}
      {ignorable_delimiter:}}

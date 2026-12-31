@@ -58,7 +58,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;1><p:2>
        >*macro_call@simple C1
-        >*brace_arg
+        >*argument
       >macro_expansion<end;1><p:4>
      {normal_text: }
      *bracketed_arg C1 l9
@@ -66,13 +66,13 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;2><p:2>
        >*macro_call@simple C1
-        >*brace_arg
+        >*argument
       >macro_expansion<end;2><p:4>
      {normal_text: }
      *bracketed_arg C3 l9
       {normal_text:k }
       *normal_command@emph C1 l9
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:s}
         {ignorable_delimiter:}}
@@ -80,7 +80,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;3><p:1>
        >*macro_call@simple C1
-        >*brace_arg
+        >*argument
       >macro_expansion<end;3><p:3>
      {normal_text: }
      *bracketed_arg C3 l9
@@ -90,10 +90,10 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;4><p:2>
        >*macro_call@endbrace C1
-        >*brace_arg C1
+        >*argument C1
          >{raw:@code{l}}
       *normal_command@code C1 l9:@endbrace
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:l}
         {ignorable_delimiter:}}
@@ -106,7 +106,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
       >SOURCEMARKS
       >macro_expansion<start;5><p:2>
        >*macro_call@endbrace C1
-        >*brace_arg C1
+        >*argument C1
          >{raw:T}
      {ignorable_space_after:\\n}
    *multitable_body C1

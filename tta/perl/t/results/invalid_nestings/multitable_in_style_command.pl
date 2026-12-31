@@ -13,7 +13,7 @@ $result_tree_text{'multitable_in_style_command'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@code C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:\\n}
      {normal_text:Multitable\\n}

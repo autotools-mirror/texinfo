@@ -14,62 +14,62 @@ $result_tree_text{'punctuation_in_command_end_line'} = '*document_root C1
   *paragraph C27
    {normal_text:Text. Email }
    *normal_command@email C2 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:.}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:.}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:dmn }
    *normal_command@dmn C1 l2
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:1.}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:and text. indicateurl }
    *normal_command@indicateurl C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:.}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:and then kbd }
    *normal_command@kbd C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:.}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:and math }
    *normal_command@math C1 l5
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:.}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:and cite }
    *normal_command@cite C1 l6
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:.}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:and emph }
    *normal_command@emph C1 l7
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:.}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:text. asis in code }
    *normal_command@code C1 l8
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@asis C1 l8
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:.}
        {ignorable_delimiter:}}
@@ -77,7 +77,7 @@ $result_tree_text{'punctuation_in_command_end_line'} = '*document_root C1
    {normal_text:\\n}
    {normal_text:text. a dot before a emph open .}
    *normal_command@emph C1 l9
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:\\n}
      {normal_text:and in emph.}

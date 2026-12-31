@@ -15,7 +15,7 @@ $result_tree_text{'close_paragraph_command'} = '*document_root C1
    {normal_text:para }
   *normal_command@titlefont C1 l1
   |global_command_number:{1}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:in titlefont}
     {ignorable_delimiter:}}

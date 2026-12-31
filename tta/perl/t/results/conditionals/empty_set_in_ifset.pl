@@ -30,7 +30,7 @@ $result_tree_text{'empty_set_in_ifset'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1><p:13>{}
     >*normal_command@value C1
-     >*brace_arg C3
+     >*argument C3
       >{ignorable_delimiter:{}
       >{normal_text:a}
       >{ignorable_delimiter:}}

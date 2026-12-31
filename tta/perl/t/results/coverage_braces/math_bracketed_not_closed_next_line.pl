@@ -13,7 +13,7 @@ $result_tree_text{'math_bracketed_not_closed_next_line'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@math C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:aa }
      *balanced_braces C3 l1

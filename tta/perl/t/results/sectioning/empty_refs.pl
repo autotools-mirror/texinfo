@@ -13,19 +13,19 @@ $result_tree_text{'empty_refs'} = '*document_root C1
   *preamble
   *paragraph C4
    *normal_command@xref C1 l1
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      *normal_command@:
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l2
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{-}
      {ignorable_delimiter:{}
      *normal_command@asis C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text: }
        {ignorable_delimiter:}}

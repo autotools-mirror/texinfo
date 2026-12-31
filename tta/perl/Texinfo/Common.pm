@@ -1143,7 +1143,7 @@ sub get_verb_delimiter($) {
 
   if (exists($element->{'contents'})) {
     foreach my $content (@{$element->{'contents'}}) {
-      if ($content->{'type'} eq 'brace_arg'
+      if ($content->{'type'} eq 'argument'
           and exists($content->{'contents'})
           and scalar(@{$content->{'contents'}} > 1)
           and $content->{'contents'}->[1]->{'type'} eq 'ignorable_delimiter') {

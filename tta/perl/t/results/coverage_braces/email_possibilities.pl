@@ -13,24 +13,24 @@ $result_tree_text{'email_possibilities'} = '*document_root C1
   *preamble
   *paragraph C6
    *normal_command@email C2 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:--a}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:--b}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@email C2 l2
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:{}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:--b}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@email C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:--a}
      {ignorable_delimiter:}}

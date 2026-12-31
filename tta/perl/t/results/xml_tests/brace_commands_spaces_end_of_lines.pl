@@ -13,7 +13,7 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
   *preamble
   *normal_command@image C1 l1
   |input_encoding_name:{utf-8}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:{}
     {ignorable_leading_space:\\n}
     {normal_text:a}
@@ -22,7 +22,7 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@image C1 l4
   |input_encoding_name:{utf-8}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:{}
     {ignorable_leading_space: \\n}
     {normal_text:a}
@@ -31,10 +31,10 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@image C2 l7
   |input_encoding_name:{utf-8}
-   *brace_arg C2
+   *argument C2
     {ignorable_delimiter:{}
     {normal_text:a}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:,}
     {ignorable_leading_space:\\n}
     {normal_text:b}
@@ -43,10 +43,10 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@image C2 l10
   |input_encoding_name:{utf-8}
-   *brace_arg C2
+   *argument C2
     {ignorable_delimiter:{}
     {normal_text:a}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:,}
     {ignorable_leading_space: \\n}
     {normal_text:b}
@@ -55,10 +55,10 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@image C2 l13
   |input_encoding_name:{utf-8}
-   *brace_arg C2
+   *argument C2
     {ignorable_delimiter:{}
     {normal_text:a}
-   *brace_arg C5
+   *argument C5
     {ignorable_delimiter:,}
     {ignorable_leading_space:\\n}
     {ignorable_leading_space: }
@@ -68,10 +68,10 @@ $result_tree_text{'brace_commands_spaces_end_of_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@image C2 l16
   |input_encoding_name:{utf-8}
-   *brace_arg C2
+   *argument C2
     {ignorable_delimiter:{}
     {normal_text:a}
-   *brace_arg C5
+   *argument C5
     {ignorable_delimiter:,}
     {ignorable_leading_space: \\n}
     {ignorable_leading_space: }

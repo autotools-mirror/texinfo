@@ -45,7 +45,7 @@ $result_tree_text{'no_macrobody'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@nomacrobody C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:arg brace}
    >macro_expansion<end;2>
 ';

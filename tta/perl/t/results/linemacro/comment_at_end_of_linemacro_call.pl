@@ -39,7 +39,7 @@ $result_tree_text{'comment_at_end_of_linemacro_call'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C3
    *normal_command@math C1 l6
-    *brace_arg C7
+    *argument C7
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      {normal_text:c something protected d\\n}

@@ -87,7 +87,7 @@ $result_tree_text{'end_ifset_in_format'} = '*document_root C1
       >{ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@verb C1 l18
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:{}
      {ignorable_delimiter:%}
      {raw:\\n}

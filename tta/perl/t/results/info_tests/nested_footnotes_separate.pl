@@ -30,7 +30,7 @@ $result_tree_text{'nested_footnotes_separate'} = '*document_root C2
    {normal_text:F}
    *normal_command@footnote C1 l4
    |global_command_number:{2}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:F1\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'nested_footnotes_separate'} = '*document_root C2
       {normal_text:V}
       *normal_command@footnote C1 l6
       |global_command_number:{1}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         *paragraph C1
          {normal_text:F2}

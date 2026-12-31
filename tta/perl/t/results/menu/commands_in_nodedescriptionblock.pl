@@ -61,7 +61,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C1 l9
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{in-nodescription}
      {ignorable_delimiter:{}
@@ -69,7 +69,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:, }
    *normal_command@ref C1 l9
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{f1}
      {ignorable_delimiter:{}
@@ -101,7 +101,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
      {ignorable_leading_space:\\n}
    *normal_command@anchor C1 l15
    |target_identifier:{in-nodescription}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in nodescription}
      {ignorable_delimiter:}}
@@ -109,7 +109,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    {empty_line:\\n}
    *paragraph C8
     *normal_command@ref C1 l17
-     *brace_arg C3
+     *argument C3
      |node_content:A{1|1}
      |normalized_target:{node2}
       {ignorable_delimiter:{}
@@ -118,7 +118,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     {normal_text:. Footnote}
     *normal_command@footnote C1 l17
     |global_command_number:{1}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:in footnote}
@@ -126,7 +126,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     {normal_text:. Some text to see\\n}
     {normal_text:where the max column could be. }
     *normal_command@w C1 l18
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in w}
       {ignorable_delimiter:}}
@@ -155,13 +155,13 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
       {ignorable_space_after:\\n}
     *normal_command@image C1 l22
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:float_image}
       {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@caption C1 l23
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:Cap1}
@@ -203,7 +203,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C1 l32
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{in-nodescription}
      {ignorable_delimiter:{}
@@ -211,7 +211,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:, }
    *normal_command@ref C1 l32
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{f1}
      {ignorable_delimiter:{}

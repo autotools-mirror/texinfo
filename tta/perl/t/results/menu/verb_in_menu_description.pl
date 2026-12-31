@@ -44,7 +44,7 @@ $result_tree_text{'verb_in_menu_description'} = '*document_root C3
      *preformatted C3
       {normal_text:\\n}
       *normal_command@verb C1 l6
-       *brace_arg C6
+       *argument C6
         {ignorable_delimiter:{}
         {ignorable_delimiter::}
         {raw: in verb\\n}

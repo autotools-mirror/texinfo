@@ -74,7 +74,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
     {normal_text:<b>in b}
     *normal_command@footnote C1 l12
     |global_command_number:{1}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:in footnote}
@@ -82,7 +82,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
     {normal_text:.</b>\\n}
     *normal_command@anchor C1 l13
     |target_identifier:{anchor-in-html}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:anchor in html}
       {ignorable_delimiter:}}
@@ -95,13 +95,13 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
      {ignorable_space_after:\\n}
   *paragraph C3
    *normal_command@kbd C1 l15
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in kbd before tex}
      {ignorable_delimiter:}}
    *normal_command@footnote C1 l15
    |global_command_number:{2}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:second footnote}
@@ -166,7 +166,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   {empty_line:\\n}
   {empty_line:\\n}
   *normal_command@value C1
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:flag}
     {ignorable_delimiter:}}
@@ -175,7 +175,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@kbd C1 l67
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in kbd after tex}
      {ignorable_delimiter:}}
@@ -183,7 +183,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l69
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anchor-in-html}
      {ignorable_delimiter:{}
@@ -193,7 +193,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C3
    *normal_command@ref C1 l71
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anchor-in-tex}
      {ignorable_delimiter:{}
@@ -237,7 +237,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@acronym C1 l81
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:FF}
      {ignorable_delimiter:}}
@@ -254,7 +254,7 @@ $result_tree_text{'at_commands_in_raw'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;1><p:20>
     >*macro_call@othermacro C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;1><p:31>
   {empty_line:\\n}
   *paragraph C1

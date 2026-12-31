@@ -66,10 +66,10 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C2
    *normal_command@acronym C2 l10
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:GHJ}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Good Hypo Jolly}
@@ -84,7 +84,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
     {ignorable_leading_space: }
     {normal_text:sec here is }
     *normal_command@acronym C1 l12
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:GHJ}
       {ignorable_delimiter:}}
@@ -98,7 +98,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
     {ignorable_leading_space: }
     {normal_text:here is }
     *normal_command@acronym C1 l13
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:GHJ}
       {ignorable_delimiter:}}
@@ -107,7 +107,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
   *paragraph C3
    {normal_text:In text }
    *normal_command@acronym C1 l15
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:GHJ}
      {ignorable_delimiter:}}

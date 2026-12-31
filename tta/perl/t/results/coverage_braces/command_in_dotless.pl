@@ -13,10 +13,10 @@ $result_tree_text{'command_in_dotless'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@dotless C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@code C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:i}
        {ignorable_delimiter:}}

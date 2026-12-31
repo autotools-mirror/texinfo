@@ -57,7 +57,7 @@ $result_tree_text{'node_nested_parentheses'} = '*document_root C2
     |normalized_target:{close_0029}
      {normal_text:(}
      *normal_command@code C1 l6
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:open(}
        {ignorable_delimiter:}}
@@ -75,7 +75,7 @@ $result_tree_text{'node_nested_parentheses'} = '*document_root C2
     |normalized_target:{_0028_0029_0029_0029-error}
      {normal_text:(}
      *normal_command@code C1 l7
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:)))}
        {ignorable_delimiter:}}

@@ -44,7 +44,7 @@ $result_tree_text{'macro_definition_in_include'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@themacro C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;1><p:11>
 ';
 

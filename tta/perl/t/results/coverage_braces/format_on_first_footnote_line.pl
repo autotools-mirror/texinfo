@@ -15,7 +15,7 @@ $result_tree_text{'format_on_first_footnote_line'} = '*document_root C1
    {normal_text:Texte}
    *normal_command@footnote C1 l1
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@quotation C3 l1
       *arguments_line C1
@@ -36,7 +36,7 @@ $result_tree_text{'format_on_first_footnote_line'} = '*document_root C1
    {normal_text:Last text }
    *normal_command@footnote C1 l6
    |global_command_number:{2}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      *normal_command@example C3 l6
       *arguments_line C1

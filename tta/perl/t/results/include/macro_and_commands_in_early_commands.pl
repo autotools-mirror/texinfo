@@ -35,7 +35,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@begin-file C1
-       >*brace_arg
+       >*argument
      {normal_text:macro_i--n_pass}
      *normal_command@@
      >SOURCEMARKS
@@ -68,7 +68,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      >SOURCEMARKS
      >macro_expansion<start;2><p:1>
       >*macro_call@latin1 C1
-       >*brace_arg
+       >*argument
      {normal_text:ISO-8859-1}
      *normal_command@@
      >SOURCEMARKS
@@ -167,7 +167,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    >SOURCEMARKS
    >macro_expansion<start;4>
     >*macro_call@themacro C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;4><p:11>
   {empty_line:\\n}
   *normal_command@verbatiminclude C1 l27

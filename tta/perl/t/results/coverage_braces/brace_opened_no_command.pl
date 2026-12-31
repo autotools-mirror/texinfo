@@ -17,7 +17,7 @@ $result_tree_text{'brace_opened_no_command'} = '*document_root C2
    {normal_text: }
    *normal_command@anchor C1 l1
    |target_identifier:{truc}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:truc}
      {ignorable_delimiter:}}

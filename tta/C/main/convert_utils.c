@@ -1145,7 +1145,7 @@ table_item_content_tree (CONVERTER *self, const ELEMENT *element)
           if (end)
             add_extra_string_dup (command, AI_key_infoenclose_end, end);
         }
-      arg = new_element_added (tree, ET_brace_arg);
+      arg = new_element_added (tree, ET_argument);
       if (command_data[data_cmd].data == BRACE_context)
         {
     /* This corresponds to a bogus @*table line with command like @footnote.

@@ -195,9 +195,9 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;1>
       >*macro_call@mymac C2
-       >*brace_arg C1
+       >*argument C1
         >{raw:arg1}
-       >*brace_arg C2
+       >*argument C2
         >{ignorable_leading_space: }
         >{raw:arg2}
    *normal_command@defline C1 l38:@mymac

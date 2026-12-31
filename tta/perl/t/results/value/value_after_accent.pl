@@ -27,7 +27,7 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;1><p:1>{a}
      >*normal_command@value C1
-      >*brace_arg C3
+      >*argument C3
        >{ignorable_delimiter:{}
        >{normal_text:a_letter}
        >{ignorable_delimiter:}}
@@ -41,7 +41,7 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;2>{a}
      >*normal_command@value C1
-      >*brace_arg C3
+      >*argument C3
        >{ignorable_delimiter:{}
        >{normal_text:a_letter}
        >{ignorable_delimiter:}}

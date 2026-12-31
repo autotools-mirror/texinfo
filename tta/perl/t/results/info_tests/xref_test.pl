@@ -24,48 +24,48 @@ $result_tree_text{'xref_test'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C10
    *normal_command@xref C4 l4
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:in xref}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@xref C4 l4
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:bad xref}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text: after xref.\\n}
    *normal_command@code C1 l5
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@xref C4 l5
-      *brace_arg C2
+      *argument C2
       |node_content:A{1|1}
        {ignorable_delimiter:{}
        {normal_text:bad nested xref}
-      *brace_arg C1
+      *argument C1
        {ignorable_delimiter:,}
-      *brace_arg C1
+      *argument C1
        {ignorable_delimiter:,}
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:m}
@@ -73,31 +73,31 @@ $result_tree_text{'xref_test'} = '*document_root C2
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C4 l6
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:in ref ending with a dot.}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:name}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}
      {ignorable_delimiter:}}
    {normal_text: ! after xref and dot inside.\\n}
    *normal_command@xref C3 l7
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{in-ref-followed-by-symbol}
      {ignorable_delimiter:{}
      {normal_text:in ref followed by symbol}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:m}

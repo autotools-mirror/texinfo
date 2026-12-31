@@ -13,7 +13,7 @@ $result_tree_text{'empty_line_in_braces_in_math_at_begin_line'} = '*document_roo
   *preamble
   *paragraph C1
    *normal_command@math C1 l1
-    *brace_arg C7
+    *argument C7
      {ignorable_delimiter:{}
      {normal_text:a\\n}
      {empty_line:\\n}

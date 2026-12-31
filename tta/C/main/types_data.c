@@ -31,7 +31,7 @@ const TYPE_DATA type_data[] = {
 {"rawpreformatted", TF_container, CM_NONE},
 {"generic_container", TF_container, CM_NONE},
 {"arguments_line", TF_container, CM_NONE},
-{"brace_arg", TF_container, CM_NONE},
+{"argument", TF_container, CM_NONE},
 {"line_arg", TF_container, CM_NONE},
 {"following_arg", TF_container, CM_NONE},
 {"line_following_arg", TF_container, CM_NONE},

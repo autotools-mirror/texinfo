@@ -65,7 +65,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
    >macro_expansion<start;1>
     >*macro_call@mymacro C2
      >{space_after_cmd_before_arg: }
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space:\\n}
       >{raw:@lm {a} @c in comment}
    >linemacro_expansion<start;1><p:6>

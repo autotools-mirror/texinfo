@@ -41,7 +41,7 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
     {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@xref C1 l6
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Node-1}
      {ignorable_delimiter:{}

@@ -84,7 +84,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@truc C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;1><p:8>
 ';
 

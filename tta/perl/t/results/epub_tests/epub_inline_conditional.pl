@@ -52,10 +52,10 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
    {normal_text:Text }
    *normal_command@inlinefmt C2 l8
    |inline_index:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:epub}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:here if EPUB}
@@ -64,10 +64,10 @@ $result_tree_text{'epub_inline_conditional'} = '*document_root C5
    {normal_text:Format }
    *normal_command@inlineraw C2 l9
    |inline_index:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:epub}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:<section>raw EPUB</section>}

@@ -60,7 +60,7 @@ $result_tree_text{'bad_syntax'} = '*document_root C1
    {normal_text:gurgl\\n}
   {empty_line:\\n}
   *normal_command@value C1
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:unknown}
     {ignorable_delimiter:}}

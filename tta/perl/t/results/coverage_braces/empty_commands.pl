@@ -13,49 +13,49 @@ $result_tree_text{'empty_commands'} = '*document_root C1
   *preamble
   *normal_command@titlefont C1 l1
   |global_command_number:{1}
-   *brace_arg C2
+   *argument C2
     {ignorable_delimiter:{}
     {ignorable_delimiter:}}
   {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C15
    *normal_command@uref C1 l3
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@abbr C1 l3
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@email C1 l3
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l3
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    *normal_command@footnote C1 l3
    |global_command_number:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@~ C1 l3
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@dotless C1 l3
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@verb C1 l3
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_delimiter:;}
      {ignorable_delimiter:;}

@@ -13,7 +13,7 @@ $result_tree_text{'verb'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@verb C1 l1
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_delimiter:!}
      {raw:a}
@@ -23,7 +23,7 @@ $result_tree_text{'verb'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l3
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_delimiter:!}
      {raw:a!a}
@@ -33,7 +33,7 @@ $result_tree_text{'verb'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l5
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:{}
      {ignorable_delimiter:!}
      {raw:a\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'verb'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l8
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_delimiter:%}
      {raw:a%|!:@b}

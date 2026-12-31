@@ -23,7 +23,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      *normal_command@thischapter
      {normal_text: }
      *normal_command@emph C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@thisfile
        {ignorable_delimiter:}}

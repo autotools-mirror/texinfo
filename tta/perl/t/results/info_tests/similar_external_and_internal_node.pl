@@ -32,62 +32,62 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C8
    *normal_command@xref C4 l3
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      *normal_command@emph C1 l3
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:aa}
        {ignorable_delimiter:}}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:ext}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C5 l4
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      *normal_command@var C1 l4
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:aa}
        {ignorable_delimiter:}}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Book}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l5
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{aa}
      {ignorable_delimiter:{}
      *normal_command@emph C1 l5
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:aa}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l6
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{aa}
      {ignorable_delimiter:{}
      *normal_command@var C1 l6
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:aa}
        {ignorable_delimiter:}}

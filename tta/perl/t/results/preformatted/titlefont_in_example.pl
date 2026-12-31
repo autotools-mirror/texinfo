@@ -17,7 +17,7 @@ $result_tree_text{'titlefont_in_example'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *normal_command@titlefont C1 l2
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:Title}
      {ignorable_delimiter:}}

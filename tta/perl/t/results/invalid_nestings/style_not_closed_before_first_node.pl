@@ -13,7 +13,7 @@ $result_tree_text{'style_not_closed_before_first_node'} = '*document_root C2
   *preamble
   *paragraph C1
    *normal_command@code C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in code\\n}
      {empty_line:\\n}

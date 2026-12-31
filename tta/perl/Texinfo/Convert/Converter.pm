@@ -1755,13 +1755,13 @@ sub table_item_content_tree($$) {
       # or @math.  We do not really care about the formatting of the result
       # but we want to avoid debug messages, so we setup expected trees
       # for those @-commands.
-      $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',});
+      $arg = Texinfo::TreeElement::new({'type' => 'argument',});
       my $paragraph
         = Texinfo::TreeElement::new({'type' => 'paragraph',
                             'contents' => [$element_tree],});
       $arg->{'contents'} = [$paragraph];
     } else {
-      $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
+      $arg = Texinfo::TreeElement::new({'type' => 'argument',
                          'contents' => [$element_tree],});
     }
     $command->{'contents'} = [$arg];

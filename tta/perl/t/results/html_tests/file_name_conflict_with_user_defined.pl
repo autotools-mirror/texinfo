@@ -48,7 +48,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{myanchor}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:myanchor}
     {ignorable_delimiter:}}

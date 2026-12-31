@@ -33,7 +33,7 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@code C1 l3
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:this}
        {ignorable_delimiter:}}

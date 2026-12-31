@@ -413,7 +413,7 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
   size_t args_total;
   size_t args_nr = 1;
   int whitespaces_len;
-  ELEMENT *argument = new_element (ET_brace_arg);
+  ELEMENT *argument = new_element (ET_argument);
   ELEMENT *argument_content = new_text_element (ET_raw);
   const STRING_LIST *formal_args_list = lookup_extra_string_list (macro,
                                                        AI_key_formal_args);
@@ -512,7 +512,7 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
                   remove_empty_content (argument);
 
                   /* new argument */
-                  argument = new_element (ET_brace_arg);
+                  argument = new_element (ET_argument);
                   argument_content = new_text_element (ET_raw);
                   add_to_element_contents (current, argument);
                   args_nr++;

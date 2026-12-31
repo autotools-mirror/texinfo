@@ -25,7 +25,7 @@ $result_tree_text{'not_only_characters'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1><p:4>{hh}
     >*normal_command@value C1
-     >*brace_arg C3
+     >*argument C3
       >{ignorable_delimiter:{}
       >{normal_text:-e_\'::;}
       >{ignorable_delimiter:}}

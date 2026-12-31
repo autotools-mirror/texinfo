@@ -34,13 +34,13 @@ $result_tree_text{'redefine_texinfo_macro'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@code C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:code}
   *paragraph C2
    *normal_command@emph C1 l5:@code
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:code}
      {ignorable_delimiter:}}

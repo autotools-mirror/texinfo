@@ -22,7 +22,7 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C1 l3
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}
@@ -30,7 +30,7 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@xref C1 l3
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}

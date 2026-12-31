@@ -17,7 +17,7 @@ $result_tree_text{'titlepage_no_title'} = '*document_root C5
       {ignorable_leading_space:\\n}
     *normal_command@titlefont C1 l2
     |global_command_number:{1}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:Some manual tested}
       {ignorable_delimiter:}}

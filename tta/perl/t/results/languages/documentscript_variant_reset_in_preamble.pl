@@ -116,22 +116,22 @@ $result_tree_text{'documentscript_variant_reset_in_preamble'} = '*document_root 
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 l16
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}
      {normal_text:Top}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:t}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@abbr C2 l17
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:C}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Ckl}

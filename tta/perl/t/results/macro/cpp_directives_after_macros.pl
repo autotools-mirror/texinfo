@@ -52,7 +52,7 @@ $result_tree_text{'cpp_directives_after_macros'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@noargsspaces C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;1><p:2>
   *paragraph C1
    {normal_text:#line 46 "a_file_after_macro_call"\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'cpp_directives_after_macros'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@emptyexpansion C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;2>
   {empty_line:\\n}
   {empty_line:\\n}

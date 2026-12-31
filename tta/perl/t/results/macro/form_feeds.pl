@@ -61,10 +61,10 @@ $result_tree_text{'form_feeds'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@mymacro C3
      >{space_after_cmd_before_arg:  \\f}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: \\f }
       >{raw:arg1\\f}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space:\\f }
       >{raw:arg2}
   {empty_line:\\f}

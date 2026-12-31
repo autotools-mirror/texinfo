@@ -57,7 +57,7 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@redefineothermacro C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:@othermacro{}}
    *normal_command@unmacro C1
     *line_following_arg C3
@@ -84,7 +84,7 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@othermacro C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;2><p:9>
    >macro_expansion<end;1><p:9>
 ';

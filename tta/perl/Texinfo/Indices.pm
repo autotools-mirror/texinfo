@@ -142,10 +142,9 @@ sub _remove_def_types($) {
   $element->{'type'} = 'generic_container';
   if (exists($element->{'contents'})
       and $element->{'contents'}->[0]->{'type'} eq 'bracketed_arg') {
-        # use brace_arg instead of bracketed_arg to avoid specific def
-        # type for the conversion of the index entry, but still have
-        # a type that have the same memory layout as bracketed_arg for C
-    $element->{'contents'}->[0]->{'type'} = 'brace_arg';
+        # use argument instead of bracketed_arg to avoid specific def
+        # type for the conversion of the index entry.
+    $element->{'contents'}->[0]->{'type'} = 'argument';
   }
 }
 

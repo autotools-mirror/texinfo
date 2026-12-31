@@ -30,7 +30,7 @@ $result_tree_text{'text_css_info_in_init'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C2
    *normal_command@sansserif C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:SSSSSSSSSSs ssss}
      {ignorable_delimiter:}}
@@ -38,10 +38,10 @@ $result_tree_text{'text_css_info_in_init'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l6
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@r C1 l6
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in r in code}
        {ignorable_delimiter:}}
@@ -50,7 +50,7 @@ $result_tree_text{'text_css_info_in_init'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@titlefont C1 l8
   |global_command_number:{1}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:in a new heading}
     {ignorable_delimiter:}}

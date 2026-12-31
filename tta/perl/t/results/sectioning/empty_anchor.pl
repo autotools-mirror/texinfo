@@ -12,13 +12,13 @@ $result_tree_text{'empty_anchor'} = '*document_root C1
  *before_node_section C3
   *preamble
   *normal_command@anchor C1 l1
-   *brace_arg C2
+   *argument C2
     {ignorable_delimiter:{}
     {ignorable_delimiter:}}
   *paragraph C3
    {normal_text:. \\n}
    *normal_command@anchor C1 l2
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {ignorable_leading_space:   }
      {ignorable_delimiter:}}

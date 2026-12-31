@@ -34,7 +34,7 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@expand C1
-     >*brace_arg
+     >*argument
   *normal_command@center C1 l5:@expand
    *line_arg C4
     {ignorable_leading_space: }
@@ -71,7 +71,7 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
    >*macro_call@nospace C1
-    >*brace_arg
+    >*argument
   *normal_command@center C1 l12:@nospace
    *line_arg C4
     {ignorable_leading_space: }

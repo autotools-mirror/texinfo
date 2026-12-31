@@ -35,7 +35,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
    {normal_text:Not monolitic manual}
    *normal_command@footnote C1 no_monolithic.texi:l6
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:my footnote}

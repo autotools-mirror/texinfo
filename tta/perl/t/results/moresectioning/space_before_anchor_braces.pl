@@ -14,7 +14,7 @@ $result_tree_text{'space_before_anchor_braces'} = '*document_root C1
   *normal_command@anchor C2 l1
   |target_identifier:{point}
    {space_after_cmd_before_arg: }
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:point}
     {ignorable_delimiter:}}
@@ -22,7 +22,7 @@ $result_tree_text{'space_before_anchor_braces'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l3
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{point}
      {ignorable_delimiter:{}

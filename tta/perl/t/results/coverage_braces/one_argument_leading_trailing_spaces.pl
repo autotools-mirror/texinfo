@@ -13,32 +13,32 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
   *preamble
   *paragraph C30
    *normal_command@code C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: in code }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@slanted C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: in slanted }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@var C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: var }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@sub C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: sub }
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@hyphenation C1 l2
    |global_command_number:{1}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:a-b c-d}
@@ -46,13 +46,13 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
      {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@indicateurl C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: http://example.com }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@U C1 l3
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:1234}
@@ -60,13 +60,13 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@w C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: w }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@verb C1 l3
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw: verb }
@@ -74,37 +74,37 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@^ C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: e }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ringaccent C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: a }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@dotless C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: i }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@tieaccent C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: bb }
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@aa C1 l5
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: i }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@enddots C1 l5
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: ei }
      {ignorable_delimiter:}}

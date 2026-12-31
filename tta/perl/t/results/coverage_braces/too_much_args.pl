@@ -13,10 +13,10 @@ $result_tree_text{'too_much_args'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@abbr C2 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:AZE}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:A truc Z b, E eep}

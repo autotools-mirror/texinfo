@@ -18,23 +18,23 @@ $result_tree_text{'documentdescription'} = '*document_root C2
     *paragraph C15
      {normal_text:in }
      *normal_command@code C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:documentdescri---ption}
        {ignorable_delimiter:}}
      {normal_text: --- }
      *normal_command@bullet C1 l2
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@enddots C1 l2
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@verb C1 l2
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:"verb}
@@ -42,25 +42,25 @@ $result_tree_text{'documentdescription'} = '*document_root C2
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@aa C1 l2
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@^ C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@dotless C1 l2
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:i}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@email C1 l2
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:{}
        *normal_command@code C1 l2
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:some}
          {ignorable_delimiter:}}

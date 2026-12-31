@@ -40,7 +40,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
     |node_content:A{0|1}
     |normalized_target:{_0028manual_0029-name}
      *normal_command@asis C1 l6
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:(}
        {ignorable_delimiter:}}
@@ -63,7 +63,7 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@asis C1 l9
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:(}
       {ignorable_delimiter:}}
@@ -72,10 +72,10 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
   {empty_line:\\n}
   *normal_command@anchor C1 l11
   |target_identifier:{_0028manual2_0029-name2}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:{}
     *normal_command@asis C1 l11
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:(}
       {ignorable_delimiter:}}
@@ -85,12 +85,12 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l13
-    *brace_arg C4
+    *argument C4
     |node_content:A{1|2}
     |normalized_target:{_0028manual2_0029-name2}
      {ignorable_delimiter:{}
      *normal_command@asis C1 l13
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:(}
        {ignorable_delimiter:}}
@@ -100,12 +100,12 @@ $result_tree_text{'protected_node_parentheses'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l15
-    *brace_arg C4
+    *argument C4
     |node_content:A{1|2}
     |normalized_target:{_0028manual_0029-name}
      {ignorable_delimiter:{}
      *normal_command@asis C1 l15
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:(}
        {ignorable_delimiter:}}

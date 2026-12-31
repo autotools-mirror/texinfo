@@ -79,7 +79,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l14
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{chap}
      {ignorable_delimiter:{}
@@ -97,7 +97,7 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l18
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{chap}
      {ignorable_delimiter:{}

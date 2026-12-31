@@ -33,17 +33,17 @@ $result_tree_text{'menu_pointing_to_anchor_nodes'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@anchor C1 l6
   |target_identifier:{An-anchor}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:An anchor}
     {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   *normal_command@namedanchor C2 l7
   |target_identifier:{_0021Named_0021}
-   *brace_arg C2
+   *argument C2
     {ignorable_delimiter:{}
     {normal_text:!Named!}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:named title}

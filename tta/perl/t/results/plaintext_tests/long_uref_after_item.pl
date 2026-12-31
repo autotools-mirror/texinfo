@@ -20,7 +20,7 @@ $result_tree_text{'long_uref_after_item'} = '*document_root C1
     {ignorable_leading_space:\\n}
     *paragraph C2
      *normal_command@uref C1 l3
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:http://foo.org/some/long/url/which/goes/past/eighty/columns/and/has/no/alternative/text.html}
        {ignorable_delimiter:}}

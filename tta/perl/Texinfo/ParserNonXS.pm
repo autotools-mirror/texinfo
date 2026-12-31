@@ -1577,7 +1577,9 @@ sub _in_begin_paragraph($$) {
   # preformatted (ct_preformatted).
   my ($self, $current) = @_;
   return ($begin_paragraph_contexts{_top_context($self)}
-          and not ($current->{'type'} eq 'brace_arg'
+          and not ($current->{'type'} eq 'argument'
+                   and exists($self->{'brace_commands'}->{
+                                $current->{'parent'}->{'cmdname'}})
                    and $self->{'brace_commands'}->{
                     $current->{'parent'}->{'cmdname'}} ne 'context'));
 }
@@ -1709,7 +1711,7 @@ sub _close_brace_command($$$;$$$) {
   if (defined($verb_delimiter)) {
     if ($missing_brace) {
       foreach my $content (@{$current->{'contents'}}) {
-        if ($content->{'type'} eq 'brace_arg') {
+        if ($content->{'type'} eq 'argument') {
           push @{$content->{'contents'}},
             Texinfo::TreeElement::new({'text' => $verb_delimiter,
                                     'type' => 'ignorable_delimiter'});
@@ -1806,12 +1808,13 @@ sub _close_all_style_commands($$$;$$) {
     print STDERR "CLOSING(all_style_commands) "
       ."\@$current->{'parent'}->{'cmdname'}\n"
          if ($self->{'conf'}->{'DEBUG'});
-    # $current->{'type'} can be 'brace_arg' or 'elided_brace_command_arg'
-    if ($current->{'type'} eq 'brace_arg') {
+    # $current->{'type'} can be 'argument' or 'elided_brace_command_arg'
+    if ($current->{'type'} eq 'argument') {
       my $brace_command = $current->{'parent'};
       my $closed_cmdname = $brace_command->{'cmdname'};
       my $brace_command_type = $self->{'brace_commands'}->{$closed_cmdname};
 
+      # spaces not in the argument for these brace commands categories
       if ($brace_command_type eq 'arguments') {
         _isolate_leading_trailing($self, $current);
       } elsif ($brace_command_type eq 'inline') {
@@ -2896,7 +2899,7 @@ sub _expand_macro_arguments($$$$$) {
   my $braces_level = 1;
 
   my $argument
-    = Texinfo::TreeElement::new({'type' => 'brace_arg',
+    = Texinfo::TreeElement::new({'type' => 'argument',
                                  'contents' => [],
                                  'parent' => $current});
   push @{$current->{'contents'}}, $argument;
@@ -2949,7 +2952,7 @@ sub _expand_macro_arguments($$$$$) {
             _remove_empty_content($self, $argument);
 
             $argument
-              = Texinfo::TreeElement::new({'type' => 'brace_arg',
+              = Texinfo::TreeElement::new({'type' => 'argument',
                                            'contents' => [],
                                            'parent' => $current});
             push @{$current->{'contents'}}, $argument;
@@ -5500,7 +5503,7 @@ sub _new_value_element($$;$$) {
                                              'contents' => [] });
   $value_elt->{'parent'} = $current if (defined($current));
   my $argument
-    = Texinfo::TreeElement::new({'type' => 'brace_arg',
+    = Texinfo::TreeElement::new({'type' => 'argument',
                                  'contents' => [], 'parent' => $value_elt});
   push @{$argument->{'contents'}},
     Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
@@ -6710,7 +6713,9 @@ sub _handle_open_brace($$$$) {
       if (defined($self->{'basic_inline_commands'})
           and $self->{'basic_inline_commands'}->{$command});
     if ($command eq 'verb') {
-      my $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
+      # FIXME arg creation is the same for the different case, rewrite to
+      # avoid redundant code
+      my $arg = Texinfo::TreeElement::new({'type' => 'argument',
                                            'parent' => $current});
       push @{$current->{'contents'}}, $arg;
       $current = $arg;
@@ -6736,7 +6741,7 @@ sub _handle_open_brace($$$$) {
         push @{$current->{'contents'}}, $delimiter_element;
       }
     } elsif ($self->{'brace_commands'}->{$command} eq 'context') {
-      my $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
+      my $arg = Texinfo::TreeElement::new({'type' => 'argument',
                                            'parent' => $current});
       push @{$current->{'contents'}}, $arg;
       $current = $arg;
@@ -6788,7 +6793,7 @@ sub _handle_open_brace($$$$) {
       } elsif ($math_commands{$command}) {
         _push_context($self, 'ct_math', $command);
       }
-      $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
+      $arg = Texinfo::TreeElement::new({'type' => 'argument',
                                         'parent' => $current});
       push @{$current->{'contents'}}, $arg;
       $current = $arg;
@@ -6860,7 +6865,9 @@ sub _handle_close_brace($$$) {
   # For footnote and caption closing, when there is a paragraph inside.
   # This makes the brace command the parent element.
   if (exists($current->{'parent'})
-      and $current->{'parent'}->{'type'} eq 'brace_arg'
+      and $current->{'parent'}->{'type'} eq 'argument'
+      and exists($self->{'brace_commands'}->{
+         $current->{'parent'}->{'parent'}->{'cmdname'}})
       and $self->{'brace_commands'}->{
          $current->{'parent'}->{'parent'}->{'cmdname'}} eq 'context'
       and $current->{'type'} eq 'paragraph') {
@@ -7107,7 +7114,7 @@ sub _handle_comma($$$$) {
   # type corresponds to three possible containers: in brace commands,
   # line of block command (float or example) or line (node).
   #my $type = $current->{'type'};
-  #die ("type: $type\n") if ($type ne 'brace_arg'
+  #die ("type: $type\n") if ($type ne 'argument'
   #                          and $type ne 'line_arg');
   my $command_element;
   my $argument = $current->{'parent'};

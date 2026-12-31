@@ -25,7 +25,7 @@ $result_tree_text{'footnote_no_node'} = '*document_root C2
    {normal_text:F}
    *normal_command@footnote C1 l3
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:In footnote}

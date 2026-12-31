@@ -29,7 +29,7 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l5
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:node1}
     {ignorable_delimiter:}}
@@ -37,7 +37,7 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{anchor1}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:anchor1}
     {ignorable_delimiter:}}

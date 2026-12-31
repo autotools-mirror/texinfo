@@ -207,7 +207,7 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
               else
                 {
                   ELEMENT *asis_command = new_command_element (CM_asis);
-                  ELEMENT *brace_arg = new_element (ET_brace_arg);
+                  ELEMENT *brace_arg = new_element (ET_argument);
                   ELEMENT *open_brace
                     = new_text_element (ET_ignorable_delimiter);
                   ELEMENT *close_brace
@@ -1040,7 +1040,7 @@ protect_hashchar_at_line_beginning_internal (const char *type,
                       ELEMENT *leading_spaces
                            = new_text_element (ET_normal_text);
                       ELEMENT *hashchar = new_command_element (CM_hashchar);
-                      ELEMENT *arg = new_element (ET_brace_arg);
+                      ELEMENT *arg = new_element (ET_argument);
                       ELEMENT *open_brace
                         = new_text_element (ET_ignorable_delimiter);
                       ELEMENT *close_brace

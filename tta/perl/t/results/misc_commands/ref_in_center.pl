@@ -50,7 +50,7 @@ $result_tree_text{'ref_in_center'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@ref C1 l7
-     *brace_arg C3
+     *argument C3
      |node_content:A{1|1}
      |normalized_target:{Top}
       {ignorable_delimiter:{}
@@ -62,13 +62,13 @@ $result_tree_text{'ref_in_center'} = '*document_root C5
    *line_arg C2
     {ignorable_leading_space: }
     *normal_command@ref C3 l9
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:Top}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {normal_text:title\\n}
   *paragraph C1

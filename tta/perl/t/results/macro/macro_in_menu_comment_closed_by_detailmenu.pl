@@ -35,7 +35,7 @@ $result_tree_text{'macro_in_menu_comment_closed_by_detailmenu'} = '*document_roo
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@emptystring C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;1>
    *normal_command@detailmenu C3 l6
    |global_command_number:{1}

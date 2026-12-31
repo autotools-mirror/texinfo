@@ -14,7 +14,7 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
   *paragraph C2
    *normal_command@code C2 l1
     {space_after_cmd_before_arg: }
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:b}
      {ignorable_delimiter:}}
@@ -23,7 +23,7 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
   *paragraph C2
    *normal_command@samp C2 l3
     {space_after_cmd_before_arg:\\n}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:v}
      {ignorable_delimiter:}}
@@ -32,7 +32,7 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
   *paragraph C2
    *normal_command@AA C2 l6
     {space_after_cmd_before_arg:\\n }
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -40,10 +40,10 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
   *paragraph C2
    *normal_command@email C3 l9
     {space_after_cmd_before_arg:\\n}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:a}
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}

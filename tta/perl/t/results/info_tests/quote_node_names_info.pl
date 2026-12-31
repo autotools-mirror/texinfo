@@ -28,24 +28,24 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 nodequote.texi:l4
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{normal-node}
      {ignorable_delimiter:{}
      {normal_text:normal node}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption and a word}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@xref C2 nodequote.texi:l5
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{normal-node}
      {ignorable_delimiter:{}
      {normal_text:normal node}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption}
@@ -54,24 +54,24 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 nodequote.texi:l7
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{blah_003ablah}
      {ignorable_delimiter:{}
      {normal_text:blah:blah}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption and a word}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@xref C2 nodequote.texi:l8
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{blah_003ablah}
      {ignorable_delimiter:{}
      {normal_text:blah:blah}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption}
@@ -80,24 +80,24 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 nodequote.texi:l10
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{blumpty_002efump}
      {ignorable_delimiter:{}
      {normal_text:blumpty.fump}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption and a word}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@xref C2 nodequote.texi:l11
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{blumpty_002efump}
      {ignorable_delimiter:{}
      {normal_text:blumpty.fump}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:the::caption}
@@ -106,7 +106,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 nodequote.texi:l13
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{blah_003ablah}
      {ignorable_delimiter:{}
@@ -116,12 +116,12 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 nodequote.texi:l15
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{secret_002cnode}
      {ignorable_delimiter:{}
      *normal_command@asis C1 nodequote.texi:l15
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:secret,node}
        {ignorable_delimiter:}}
@@ -131,7 +131,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   *paragraph C3
    {normal_text:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA }
    *normal_command@xref C1 nodequote.texi:l17
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{blah_003ablah}
      {ignorable_delimiter:{}
@@ -141,18 +141,18 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C5 nodequote.texi:l19
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:x:y::z}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:,}
      {normal_text:man_ual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Book Title}
      {ignorable_delimiter:}}
@@ -160,18 +160,18 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C5 nodequote.texi:l21
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:x.y.z}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:,}
      {normal_text:man_ual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Book Title}
      {ignorable_delimiter:}}
@@ -179,21 +179,21 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C5 nodequote.texi:l23
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:pp:qq::rr}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man_ual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Book Title}
      {ignorable_delimiter:}}
@@ -201,21 +201,21 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C5 nodequote.texi:l25
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:pp:qq.rr}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man_ual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Book Title}
      {ignorable_delimiter:}}
@@ -223,21 +223,21 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C5 nodequote.texi:l27
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:ext}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man:u.al}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Book Title}
@@ -246,21 +246,21 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C5 nodequote.texi:l29
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:e:x.t}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man:u.al}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Book Title}
@@ -269,21 +269,21 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C5 nodequote.texi:l31
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:ext}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:la:bel}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:man:u.al}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Book Title}
@@ -301,7 +301,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blah_003ablah}
      {normal_text:blah}
      *normal_command@asis C1 nodequote.texi:l34
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text::}
        {ignorable_delimiter:}}
@@ -320,7 +320,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |normalized_target:{blumpty_002efump}
      {normal_text:blumpty}
      *normal_command@asis C1 nodequote.texi:l35
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:.}
        {ignorable_delimiter:}}
@@ -344,7 +344,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     *menu_entry_name C3
      {normal_text:funny}
      *normal_command@asis C1 nodequote.texi:l37
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text::}
        {ignorable_delimiter:}}
@@ -354,7 +354,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     |node_content:A{0|0}
     |normalized_target:{secret_002cnode}
      *normal_command@asis C1 nodequote.texi:l37
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:secret,node}
        {ignorable_delimiter:}}
@@ -438,7 +438,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     {normal_text:(}
     {normal_text:man}
     *normal_command@comma C1 nodequote.texi:l50
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text:u:a.l}
@@ -455,7 +455,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     {normal_text:)}
     {normal_text:direct}
     *normal_command@comma C1 nodequote.texi:l50
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text:ion}
@@ -487,7 +487,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 nodequote.texi:l53
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:secret,node}
       {ignorable_delimiter:}}
@@ -500,7 +500,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 nodequote.texi:l54
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:secret,node}
       {ignorable_delimiter:}}

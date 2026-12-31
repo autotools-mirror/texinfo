@@ -85,9 +85,9 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:2>
     >*macro_call@mymacro C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:@emph }
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space:\\n}
       >{raw:   ggg}
    *normal_command@table C3 l14:@mymacro
@@ -116,7 +116,7 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
     *normal_command@var C1 l14:@lm
     >SOURCEMARKS
     >linemacro_expansion<end;1>
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:T}
       {ignorable_delimiter:}}

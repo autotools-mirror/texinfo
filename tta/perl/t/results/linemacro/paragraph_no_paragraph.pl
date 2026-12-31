@@ -56,7 +56,7 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
       >{raw:and @code{more}}
   *normal_command@anchor C1 l5:@mycommand
   |target_identifier:{aa}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:aa}
     {ignorable_delimiter:}}
@@ -65,7 +65,7 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    *normal_command@code C1 l5:@mycommand
    >SOURCEMARKS
    >linemacro_expansion<end;1>
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:more}
      {ignorable_delimiter:}}
@@ -91,7 +91,7 @@ $result_tree_text{'paragraph_no_paragraph'} = '*document_root C1
    *normal_command@var C1 l9:@mycommand
    >SOURCEMARKS
    >linemacro_expansion<end;2>
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:the\\n}
      {normal_text: call}

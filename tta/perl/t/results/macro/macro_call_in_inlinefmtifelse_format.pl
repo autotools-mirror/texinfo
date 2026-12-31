@@ -31,16 +31,16 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
    {normal_text:Toto }
    *normal_command@inlinefmtifelse C3 l5
    |inline_index:{2}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
       >*macro_call@inlinefirstarg C1
-       >*brace_arg
+       >*argument
     *elided_brace_command_arg C1
      {raw: before}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:after}

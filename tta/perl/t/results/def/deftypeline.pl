@@ -40,7 +40,7 @@ $result_tree_text{'deftypeline'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l2
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:bar}
          {ignorable_delimiter:}}
@@ -53,7 +53,7 @@ $result_tree_text{'deftypeline'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l2
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:baz}
          {ignorable_delimiter:}}
@@ -62,7 +62,7 @@ $result_tree_text{'deftypeline'} = '*document_root C1
    *def_item C1
     *paragraph C2
      *normal_command@dots C1 l3
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}

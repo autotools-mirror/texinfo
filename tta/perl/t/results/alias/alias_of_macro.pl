@@ -45,7 +45,7 @@ $result_tree_text{'alias_of_macro'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@mymacro C1
     >|alias_of:{new}
-     >*brace_arg C1
+     >*argument C1
       >{raw:tt}
    >macro_expansion<end;1><p:10>
 ';

@@ -66,7 +66,7 @@ $result_tree_text{'indices'} = '*document_root C5
       {normal_text:a}
     {normal_text: }
     *normal_command@" C1 l10
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:o}
       {ignorable_delimiter:}}
@@ -121,7 +121,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *line_arg C10
     {ignorable_leading_space: }
     *normal_command@math C1 l17
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:{}
       {normal_text:a!"}
       *normal_command@@
@@ -135,7 +135,7 @@ $result_tree_text{'indices'} = '*document_root C5
       {normal_text:a}
     {normal_text: }
     *normal_command@" C1 l17
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:o}
       {ignorable_delimiter:}}
@@ -145,7 +145,7 @@ $result_tree_text{'indices'} = '*document_root C5
      *line_arg C14
       {ignorable_leading_space: }
       *normal_command@sortas C1 l17
-       *brace_arg C5
+       *argument C5
         {ignorable_delimiter:{}
         {normal_text:a!"}
         *normal_command@@
@@ -154,7 +154,7 @@ $result_tree_text{'indices'} = '*document_root C5
       {ignorable_leading_space: }
       {normal_text:sub}
       *normal_command@math C1 l17
-       *brace_arg C5
+       *argument C5
         {ignorable_delimiter:{}
         {normal_text:a!"}
         *normal_command@@
@@ -168,16 +168,16 @@ $result_tree_text{'indices'} = '*document_root C5
         {normal_text:a}
       {normal_text: }
       *normal_command@" C1 l17
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:o}
         {ignorable_delimiter:}}
       {ignorable_space_after: }
       *normal_command@seealso C1 l17
-       *brace_arg C9
+       *argument C9
         {ignorable_delimiter:{}
         *normal_command@math C1 l17
-         *brace_arg C5
+         *argument C5
           {ignorable_delimiter:{}
           {normal_text:a!"}
           *normal_command@@
@@ -191,7 +191,7 @@ $result_tree_text{'indices'} = '*document_root C5
           {normal_text:a}
         {normal_text: }
         *normal_command@" C1 l17
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:o}
           {ignorable_delimiter:}}
@@ -215,7 +215,7 @@ $result_tree_text{'indices'} = '*document_root C5
     {normal_text:totocmd}
     {ignorable_space_after: }
     *normal_command@sortas C1 l19
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:\\cmd}
       {ignorable_delimiter:}}
@@ -234,7 +234,7 @@ $result_tree_text{'indices'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:\\some\\command for }
     *normal_command@file C1 l23
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:file}
       {ignorable_delimiter:}}
@@ -252,13 +252,13 @@ $result_tree_text{'indices'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:the }
     *normal_command@r C1 l25
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:person}
       {ignorable_delimiter:}}
     {normal_text: index }
     *normal_command@file C1 l25
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:aa}
       {ignorable_delimiter:}}

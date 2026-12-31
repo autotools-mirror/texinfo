@@ -17,7 +17,7 @@ $result_tree_text{'katex_with_texinfo'} = '*document_root C1
      {ignorable_leading_space:\\n}
    {normal_text:a}
    *normal_command@sup C1 l2
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {normal_text:b - \\frac}
      *balanced_braces C1 l2
@@ -25,14 +25,14 @@ $result_tree_text{'katex_with_texinfo'} = '*document_root C1
      *balanced_braces C3 l2
       {normal_text:{phi }
       *normal_command@copyright C1 l2
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text:}}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@dotless C1 l2
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:i}
      {ignorable_delimiter:}}
@@ -47,21 +47,21 @@ $result_tree_text{'katex_with_texinfo'} = '*document_root C1
   *paragraph C3
    {normal_text:Some }
    *normal_command@math C1 l5
-    *brace_arg C10
+    *argument C10
      {ignorable_delimiter:{}
      {normal_text:a }
      *normal_command@minus C1 l5
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: b }
      *normal_command@geq C1 l5
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@AA C1 l5
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }

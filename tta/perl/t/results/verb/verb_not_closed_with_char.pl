@@ -13,7 +13,7 @@ $result_tree_text{'verb_not_closed_with_char'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@verb C1 l1
-    *brace_arg C8
+    *argument C8
      {ignorable_delimiter:{}
      {ignorable_delimiter:*}
      {raw:\\n}

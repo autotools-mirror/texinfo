@@ -67,58 +67,58 @@ $result_tree_text{'test_accents_sc_default_usascii'} = '*document_root C5
      {normal_text:e}
    {normal_text:, --- }
    *normal_command@dfn C1 punctuation_small_case_accents_us_ascii.texi:l13
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:def}
      {ignorable_delimiter:}}
    {normal_text: -- }
    *normal_command@code C1 punctuation_small_case_accents_us_ascii.texi:l13
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in code}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@samp C1 punctuation_small_case_accents_us_ascii.texi:l13
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in samp}
      {ignorable_delimiter:}}
    {normal_text: a}
    *normal_command@\' C1 punctuation_small_case_accents_us_ascii.texi:l13
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@comma C1 punctuation_small_case_accents_us_ascii.texi:l13
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@exclamdown C1 punctuation_small_case_accents_us_ascii.texi:l13
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@dots C1 punctuation_small_case_accents_us_ascii.texi:l13
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C26
    *normal_command@geq C1 punctuation_small_case_accents_us_ascii.texi:l15
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@enddots C1 punctuation_small_case_accents_us_ascii.texi:l15
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@AA C1 punctuation_small_case_accents_us_ascii.texi:l15
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
@@ -127,48 +127,48 @@ $result_tree_text{'test_accents_sc_default_usascii'} = '*document_root C5
      {normal_text:e}
    {normal_text: }
    *normal_command@dotaccent C1 punctuation_small_case_accents_us_ascii.texi:l15
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:A}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@l C1 punctuation_small_case_accents_us_ascii.texi:l15
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@copyright C1 punctuation_small_case_accents_us_ascii.texi:l15
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@error C1 punctuation_small_case_accents_us_ascii.texi:l15
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@quotedblleft C1 punctuation_small_case_accents_us_ascii.texi:l16
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: in quotes }
    *normal_command@quotedblright C1 punctuation_small_case_accents_us_ascii.texi:l16
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@expansion C1 punctuation_small_case_accents_us_ascii.texi:l16
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@minus C1 punctuation_small_case_accents_us_ascii.texi:l17
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@registeredsymbol C1 punctuation_small_case_accents_us_ascii.texi:l17
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -176,24 +176,24 @@ $result_tree_text{'test_accents_sc_default_usascii'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C26
    *normal_command@u C1 punctuation_small_case_accents_us_ascii.texi:l20
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:--a}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@^ C1 punctuation_small_case_accents_us_ascii.texi:l21
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:--a}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@aa C1 punctuation_small_case_accents_us_ascii.texi:l22
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@AA C1 punctuation_small_case_accents_us_ascii.texi:l22
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
@@ -206,45 +206,45 @@ $result_tree_text{'test_accents_sc_default_usascii'} = '*document_root C5
      {normal_text:E}
    {normal_text: }
    *normal_command@~ C1 punctuation_small_case_accents_us_ascii.texi:l22
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@dotless C1 punctuation_small_case_accents_us_ascii.texi:l22
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:i}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@dotless C1 punctuation_small_case_accents_us_ascii.texi:l22
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:i}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@udotaccent C1 punctuation_small_case_accents_us_ascii.texi:l22
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:r}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@v C1 punctuation_small_case_accents_us_ascii.texi:l22
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@\' C1 punctuation_small_case_accents_us_ascii.texi:l22
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:r}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@= C1 punctuation_small_case_accents_us_ascii.texi:l22
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@, C1 punctuation_small_case_accents_us_ascii.texi:l22
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@~ C1 punctuation_small_case_accents_us_ascii.texi:l22
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:n}
          {ignorable_delimiter:}}
@@ -252,20 +252,20 @@ $result_tree_text{'test_accents_sc_default_usascii'} = '*document_root C5
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@equiv C1 punctuation_small_case_accents_us_ascii.texi:l23
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@sc C1 punctuation_small_case_accents_us_ascii.texi:l24
-    *brace_arg C19
+    *argument C19
      {ignorable_delimiter:{}
      *normal_command@aa C1 punctuation_small_case_accents_us_ascii.texi:l24
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@AA C1 punctuation_small_case_accents_us_ascii.texi:l24
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -278,45 +278,45 @@ $result_tree_text{'test_accents_sc_default_usascii'} = '*document_root C5
        {normal_text:E}
      {normal_text: }
      *normal_command@~ C1 punctuation_small_case_accents_us_ascii.texi:l24
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@dotless C1 punctuation_small_case_accents_us_ascii.texi:l24
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:i}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@dotless C1 punctuation_small_case_accents_us_ascii.texi:l24
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:i}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@udotaccent C1 punctuation_small_case_accents_us_ascii.texi:l24
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:r}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@v C1 punctuation_small_case_accents_us_ascii.texi:l24
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@\' C1 punctuation_small_case_accents_us_ascii.texi:l24
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:r}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@= C1 punctuation_small_case_accents_us_ascii.texi:l24
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@, C1 punctuation_small_case_accents_us_ascii.texi:l24
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *normal_command@~ C1 punctuation_small_case_accents_us_ascii.texi:l24
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            {normal_text:n}
            {ignorable_delimiter:}}

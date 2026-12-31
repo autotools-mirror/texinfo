@@ -21,7 +21,7 @@ $result_tree_text{'image_not_found'} = '*document_root C2
     {ignorable_space_after:\\n}
   *normal_command@image C1 l2
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:n_f_image}
     {ignorable_delimiter:}}

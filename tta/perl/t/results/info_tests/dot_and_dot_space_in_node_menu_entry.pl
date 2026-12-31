@@ -34,7 +34,7 @@ $result_tree_text{'dot_and_dot_space_in_node_menu_entry'} = '*document_root C3
     |normalized_target:{aa_002ebb_002e-c}
      {normal_text:aa.bb}
      *normal_command@asis C1 l4
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:. }
        {ignorable_delimiter:}}
@@ -55,7 +55,7 @@ $result_tree_text{'dot_and_dot_space_in_node_menu_entry'} = '*document_root C3
     {ignorable_leading_space: }
     {normal_text:aa.bb}
     *normal_command@asis C1 l7
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:. }
       {ignorable_delimiter:}}

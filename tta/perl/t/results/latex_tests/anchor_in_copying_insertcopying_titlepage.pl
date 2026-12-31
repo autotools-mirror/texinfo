@@ -19,7 +19,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
      {normal_text:Cop. }
      *normal_command@anchor C1 l2
      |target_identifier:{a-in-copying}
-      *brace_arg C3
+      *argument C3
       |element_region:{copying}
        {ignorable_delimiter:{}
        {normal_text:a in copying}
@@ -47,7 +47,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
       {ignorable_leading_space:\\n}
     *normal_command@anchor C1 l9
     |target_identifier:{a-in-titlepage}
-     *brace_arg C3
+     *argument C3
      |element_region:{titlepage}
       {ignorable_delimiter:{}
       {normal_text:a in titlepage}
@@ -101,7 +101,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
   {empty_line:\\n}
   *paragraph C4
    *normal_command@pxref C1 l19
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{a-in-copying}
      {ignorable_delimiter:{}
@@ -109,7 +109,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@pxref C1 l20
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{a-in-titlepage}
      {ignorable_delimiter:{}

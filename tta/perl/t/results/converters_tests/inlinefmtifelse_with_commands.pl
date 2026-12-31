@@ -14,16 +14,16 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l1
    |inline_index:{2}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
     *elided_brace_command_arg C1
      {raw:if @code{html}}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {normal_text:else }
      *normal_command@code C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:html}
        {ignorable_delimiter:}}
@@ -33,16 +33,16 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l3
    |inline_index:{2}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:plaintext}
     *elided_brace_command_arg C1
      {raw:if @emph{plaintext}}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {normal_text:else }
      *normal_command@emph C1 l3
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:plaintext}
        {ignorable_delimiter:}}
@@ -52,17 +52,17 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l5
    |inline_index:{2}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:xml}
     *elided_brace_command_arg C1
      {raw:if xml @env{second} arg}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:xml }
      *normal_command@env C1 l5
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:else}
        {ignorable_delimiter:}}
@@ -72,19 +72,19 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l7
    |inline_index:{2}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:docbook}
      {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if docbook @string{spaces} }
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:else }
      *normal_command@strong C1 l7
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:docbook spaces}
        {ignorable_delimiter:}}
@@ -95,15 +95,15 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l9
    |inline_index:{2}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
     *elided_brace_command_arg C1
      {raw:if @var{tex}}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      *normal_command@var C1 l9
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:else}
        {ignorable_delimiter:}}
@@ -114,15 +114,15 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l11
    |inline_index:{2}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:latex}
     *elided_brace_command_arg C1
      {raw:if @sc{latex}}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      *normal_command@sc C1 l11
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:else}
        {ignorable_delimiter:}}

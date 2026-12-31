@@ -32,7 +32,7 @@ $result_tree_text{'ref_to_top'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l5
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}

@@ -36,14 +36,14 @@ $result_tree_text{'macro_expands_to_empty'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@foo C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;1>
   *paragraph C1
    {normal_text:aa\\n}
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@foo C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:aa}
    >macro_expansion<end;2><p:2>
 ';

@@ -48,7 +48,7 @@ $result_tree_text{'ref_in_preformatted'} = '*document_root C3
    *preformatted C3
     {normal_text:Now }
     *normal_command@ref C1 l8
-     *brace_arg C4
+     *argument C4
      |node_content:A{1|2}
      |normalized_target:{chap-nnn-the-node-name}
       {ignorable_delimiter:{}

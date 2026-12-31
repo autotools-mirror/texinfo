@@ -33,7 +33,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_category C1
       *def_line_arg C1
        *normal_command@ref C1 l4
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -43,7 +43,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_name C1
       *def_line_arg C1
        *normal_command@ref C1 l4
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -53,7 +53,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_arg C1
       *bracketed_arg C1 l4
        *normal_command@pxref C1 l4
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -63,7 +63,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_arg C1
       *def_line_arg C1
        *normal_command@pxref C1 l4
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -73,7 +73,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_arg C1
       *def_line_arg C1
        *normal_command@pxref C1 l4
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -90,7 +90,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_category C1
       *def_line_arg C1
        *normal_command@ref C1 l5
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -100,7 +100,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_name C1
       *def_line_arg C1
        *normal_command@ref C1 l5
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -110,7 +110,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_arg C1
       *bracketed_arg C1 l5
        *normal_command@pxref C1 l5
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -120,7 +120,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_arg C1
       *def_line_arg C1
        *normal_command@pxref C1 l5
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -130,7 +130,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_arg C1
       *def_line_arg C1
        *normal_command@pxref C1 l5
-        *brace_arg C3
+        *argument C3
         |node_content:A{1|1}
         |normalized_target:{myanchor}
          {ignorable_delimiter:{}
@@ -149,7 +149,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@anchor C1 l9
   |target_identifier:{myanchor}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:myanchor}
     {ignorable_delimiter:}}

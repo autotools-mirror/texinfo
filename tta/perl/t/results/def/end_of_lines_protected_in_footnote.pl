@@ -14,7 +14,7 @@ $result_tree_text{'end_of_lines_protected_in_footnote'} = '*document_root C1
   *paragraph C2
    *normal_command@footnote C1 l1
    |global_command_number:{1}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      *normal_command@deffn C3 l2

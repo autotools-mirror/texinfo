@@ -18,7 +18,7 @@ $result_tree_text{'exdent_and_formats'} = '*document_root C1
    *preformatted C8
     {normal_text: Example   Hoho. }
     *normal_command@TeX C1 l2
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: . }

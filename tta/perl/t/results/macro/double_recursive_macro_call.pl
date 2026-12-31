@@ -58,13 +58,13 @@ $result_tree_text{'double_recursive_macro_call'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@mactwo C1
-     >*brace_arg
+     >*argument
    >macro_expansion<start;2>
     >*macro_call@macone C1
-     >*brace_arg
+     >*argument
    >macro_expansion<3>
     >*macro_call@mactwo C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;2>
    >macro_expansion<end;1>
 ';

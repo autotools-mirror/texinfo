@@ -23,7 +23,7 @@ $result_tree_text{'note_in_strong_end_of_line'} = '*document_root C2
   *paragraph C3
    {normal_text:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb vvvvvvvvvvvvvvvv }
    *normal_command@strong C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:note a}
      {ignorable_delimiter:}}
@@ -32,7 +32,7 @@ $result_tree_text{'note_in_strong_end_of_line'} = '*document_root C2
   *paragraph C3
    {normal_text:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb vvvvvvvvvvvvvvvv }
    *normal_command@strong C1 l5
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:note\\n}
      {normal_text:a}

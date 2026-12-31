@@ -41,7 +41,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
    >SOURCEMARKS
    >value_expansion<start;3>{@syncodeindex}
     >*normal_command@value C1
-     >*brace_arg C3
+     >*argument C3
       >{ignorable_delimiter:{}
       >{normal_text:syncodeindex_command}
       >{ignorable_delimiter:}}
@@ -50,7 +50,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
      >SOURCEMARKS
      >value_expansion<start;1><p:1>{cp}
       >*normal_command@value C1
-       >*brace_arg C3
+       >*argument C3
         >{ignorable_delimiter:{}
         >{normal_text:cp}
         >{ignorable_delimiter:}}
@@ -59,7 +59,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
      >value_expansion<end;1><p:2>
      >value_expansion<start;2><p:3>{fn}
       >*normal_command@value C1
-       >*brace_arg C3
+       >*argument C3
         >{ignorable_delimiter:{}
         >{normal_text:fn}
         >{ignorable_delimiter:}}
@@ -92,7 +92,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
      >SOURCEMARKS
      >value_expansion<start;4><p:1>{truc}
       >*normal_command@value C1
-       >*brace_arg C3
+       >*argument C3
         >{ignorable_delimiter:{}
         >{normal_text:truc}
         >{ignorable_delimiter:}}
@@ -127,7 +127,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;5><p:1>{codeidx}
      >*normal_command@value C1
-      >*brace_arg C3
+      >*argument C3
        >{ignorable_delimiter:{}
        >{normal_text:codeidx}
        >{ignorable_delimiter:}}
@@ -166,7 +166,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
   >SOURCEMARKS
   >value_expansion<start;6><p:1>{@trucindex}
    >*normal_command@value C1
-    >*brace_arg C3
+    >*argument C3
      >{ignorable_delimiter:{}
      >{normal_text:trucindex_command}
      >{ignorable_delimiter:}}
@@ -188,13 +188,13 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;7><p:1>{a @var{index entry} t@\'e @^{@dotless{i}}}
      >*normal_command@value C1
-      >*brace_arg C3
+      >*argument C3
        >{ignorable_delimiter:{}
        >{normal_text:defcodeindex_entry}
        >{ignorable_delimiter:}}
     {normal_text:a }
     *normal_command@var C1 l27
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:index entry}
       {ignorable_delimiter:}}
@@ -206,10 +206,10 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     *normal_command@^ C1 l27
     >SOURCEMARKS
     >value_expansion<end;7>
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       *normal_command@dotless C1 l27
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:i}
         {ignorable_delimiter:}}
@@ -224,7 +224,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;8><p:1>{truc}
      >*normal_command@value C1
-      >*brace_arg C3
+      >*argument C3
        >{ignorable_delimiter:{}
        >{normal_text:truc}
        >{ignorable_delimiter:}}
@@ -241,7 +241,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;9><p:7>{codeidx}
      >*normal_command@value C1
-      >*brace_arg C3
+      >*argument C3
        >{ignorable_delimiter:{}
        >{normal_text:codeidx}
        >{ignorable_delimiter:}}
@@ -258,7 +258,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;10><p:1>{truc}
      >*normal_command@value C1
-      >*brace_arg C3
+      >*argument C3
        >{ignorable_delimiter:{}
        >{normal_text:truc}
        >{ignorable_delimiter:}}
@@ -277,7 +277,7 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;11><p:1>{cp}
      >*normal_command@value C1
-      >*brace_arg C3
+      >*argument C3
        >{ignorable_delimiter:{}
        >{normal_text:cp}
        >{ignorable_delimiter:}}

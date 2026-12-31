@@ -72,7 +72,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@phooindex C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:maa}
    >macro_expansion<end;1><p:7>
   {empty_line:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *definfoenclose_command@phooindex C1 l13
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:dbb}
      {ignorable_delimiter:}}
@@ -101,7 +101,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *paragraph C2
    *normal_command@strong C1 l16
    |alias_of:{phooindex}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:acc}
      {ignorable_delimiter:}}
@@ -131,7 +131,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *definfoenclose_command@phooindex C1 l22
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:dee}
      {ignorable_delimiter:}}
@@ -220,7 +220,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *paragraph C2
    *normal_command@strong C1 l38
    |alias_of:{phooindex}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:aii}
      {ignorable_delimiter:}}
@@ -236,7 +236,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *definfoenclose_command@phoo C1 l41
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:djj}
      {ignorable_delimiter:}}
@@ -265,7 +265,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *paragraph C2
    *normal_command@strong C1 l47
    |alias_of:{phooindex}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:all}
      {ignorable_delimiter:}}
@@ -296,7 +296,7 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    >SOURCEMARKS
    >macro_expansion<start;4>
     >*macro_call@phooindex C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:mmm}
    >macro_expansion<end;4><p:7>
   {empty_line:\\n}

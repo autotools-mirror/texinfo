@@ -59,7 +59,7 @@ $result_tree_text{'between_node_and_section'} = '*document_root C7
     {ignorable_space_after:\\n}
   *normal_command@anchor C1 l9
   |target_identifier:{Old-name}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:Old name}
     {ignorable_delimiter:}}

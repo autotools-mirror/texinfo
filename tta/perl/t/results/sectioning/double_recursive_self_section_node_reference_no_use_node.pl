@@ -44,7 +44,7 @@ $result_tree_text{'double_recursive_self_section_node_reference_no_use_node'} = 
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@ref C1 l5
-     *brace_arg C3
+     *argument C3
      |node_content:A{1|1}
      |normalized_target:{to-node1}
       {ignorable_delimiter:{}
@@ -60,7 +60,7 @@ $result_tree_text{'double_recursive_self_section_node_reference_no_use_node'} = 
     {ignorable_leading_space: }
     {normal_text:to }
     *normal_command@ref C1 l7
-     *brace_arg C3
+     *argument C3
      |node_content:A{1|1}
      |normalized_target:{node1}
       {ignorable_delimiter:{}

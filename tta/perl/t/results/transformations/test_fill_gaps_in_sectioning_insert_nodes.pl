@@ -75,7 +75,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@asis C1
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: [+1+]}
@@ -87,7 +87,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning_insert_nodes'} = '*document_root
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}

@@ -92,7 +92,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
     {ignorable_space_after:\\n}
   *paragraph C4
    *normal_command@xref C1 l22
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{node-before}
      {ignorable_delimiter:{}
@@ -100,7 +100,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l23
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{after}
      {ignorable_delimiter:{}
@@ -117,7 +117,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
     {ignorable_space_after:\\n}
   *paragraph C4
    *normal_command@xref C1 l26
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{node-before}
      {ignorable_delimiter:{}
@@ -125,7 +125,7 @@ $result_tree_text{'nodes_before_after_top_xref'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l27
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{after}
      {ignorable_delimiter:{}

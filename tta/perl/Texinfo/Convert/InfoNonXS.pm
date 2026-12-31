@@ -716,7 +716,7 @@ sub format_footnotes($;$) {
         my $footnote_anchor_postfix = "-Footnote-$footnote_number";
         my $footnote_anchor_arg
           = Texinfo::Common::non_leading_trailing_tree($label_element);
-        $footnote_anchor_arg->{'type'} = 'brace_arg';
+        $footnote_anchor_arg->{'type'} = 'argument';
         push @{$footnote_anchor_arg->{'contents'}},
                Texinfo::TreeElement::new({'text' => $footnote_anchor_postfix,
                                           'type' => 'normal_text'});
@@ -763,7 +763,7 @@ sub format_reference_to_footnote($) {
             Texinfo::TreeElement::new({'cmdname' => 'pxref',
                                        'type' => 'normal_command',
              'contents' => [
-               Texinfo::TreeElement::new({'type' => 'brace_arg',
+               Texinfo::TreeElement::new({'type' => 'argument',
                 'contents' => [
                    $line_arg,
                    Texinfo::TreeElement::new(

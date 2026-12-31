@@ -82,58 +82,58 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@testallowcodebreakspara C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:0}
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:1aaa}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:2aaa-}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:-3bbb}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:4aaa-bbb}
      {ignorable_delimiter:}}
    {normal_text: \\n}
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: 5aaa-bb}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:6aaa-bb }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:ccc 7aaa-bbb}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:ccc 8aaa-bbb ddd}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l21:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:9aaa-bbb rrr_vv}
      {ignorable_delimiter:}}
@@ -141,11 +141,11 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    *normal_command@samp C1 l21:@testallowcodebreakspara
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_arg C11
+    *argument C11
      {ignorable_delimiter:{}
      {normal_text:fff-- --- minus}
      *normal_command@minus C1 l21:@testallowcodebreakspara
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:b aa-tt}
@@ -154,7 +154,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
        {normal_text:e}
      {normal_text:ff_gg aa}
      *normal_command@r C1 l21:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:r-oman}
        {ignorable_delimiter:}}
@@ -162,7 +162,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {normal_text:anc-hor}
      *normal_command@anchor C1 l21:@testallowcodebreakspara
      |target_identifier:{A-node0}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:A node0}
        {ignorable_delimiter:}}
@@ -172,14 +172,14 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;2>
    >*macro_call@testallowcodebreaksexample C1
-    >*brace_arg
+    >*argument
   *normal_command@example C3 l22:@testallowcodebreaksexample
    *arguments_line C1
     *line_arg C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@code C1 l22:@testallowcodebreaksexample
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in-example}
       {ignorable_delimiter:}}
@@ -206,58 +206,58 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    >SOURCEMARKS
    >macro_expansion<start;3>
     >*macro_call@testallowcodebreakspara C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:1}
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:1aaa}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:2aaa-}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:-3bbb}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:4aaa-bbb}
      {ignorable_delimiter:}}
    {normal_text: \\n}
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: 5aaa-bb}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:6aaa-bb }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:ccc 7aaa-bbb}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:ccc 8aaa-bbb ddd}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l26:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:9aaa-bbb rrr_vv}
      {ignorable_delimiter:}}
@@ -265,11 +265,11 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    *normal_command@samp C1 l26:@testallowcodebreakspara
    >SOURCEMARKS
    >macro_expansion<end;3>
-    *brace_arg C11
+    *argument C11
      {ignorable_delimiter:{}
      {normal_text:fff-- --- minus}
      *normal_command@minus C1 l26:@testallowcodebreakspara
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:b aa-tt}
@@ -278,7 +278,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
        {normal_text:e}
      {normal_text:ff_gg aa}
      *normal_command@r C1 l26:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:r-oman}
        {ignorable_delimiter:}}
@@ -286,7 +286,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {normal_text:anc-hor}
      *normal_command@anchor C1 l26:@testallowcodebreakspara
      |target_identifier:{A-node1}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:A node1}
        {ignorable_delimiter:}}
@@ -296,14 +296,14 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;4>
    >*macro_call@testallowcodebreaksexample C1
-    >*brace_arg
+    >*argument
   *normal_command@example C3 l27:@testallowcodebreaksexample
    *arguments_line C1
     *line_arg C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@code C1 l27:@testallowcodebreaksexample
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in-example}
       {ignorable_delimiter:}}
@@ -320,64 +320,64 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   *paragraph C3
    {normal_text:In w:\\n}
    *normal_command@w C1 l30
-    *brace_arg C23
+    *argument C23
      {ignorable_delimiter:{}
      >SOURCEMARKS
      >macro_expansion<start;5><p:1>
       >*macro_call@testallowcodebreakspara C1
-       >*brace_arg C1
+       >*argument C1
         >{raw:w}
      {normal_text:Out of code --- out-of-code.\\n}
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:1aaa}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:2aaa-}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:-3bbb}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:4aaa-bbb}
        {ignorable_delimiter:}}
      {normal_text: \\n}
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text: 5aaa-bb}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:6aaa-bb }
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:ccc 7aaa-bbb}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:ccc 8aaa-bbb ddd}
        {ignorable_delimiter:}}
      {normal_text:\\n}
      *normal_command@code C1 l30:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:9aaa-bbb rrr_vv}
        {ignorable_delimiter:}}
@@ -385,11 +385,11 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      *normal_command@samp C1 l30:@testallowcodebreakspara
      >SOURCEMARKS
      >macro_expansion<end;5>
-      *brace_arg C11
+      *argument C11
        {ignorable_delimiter:{}
        {normal_text:fff-- --- minus}
        *normal_command@minus C1 l30:@testallowcodebreakspara
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        {normal_text:b aa-tt}
@@ -398,7 +398,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
          {normal_text:e}
        {normal_text:ff_gg aa}
        *normal_command@r C1 l30:@testallowcodebreakspara
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:r-oman}
          {ignorable_delimiter:}}
@@ -406,7 +406,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
        {normal_text:anc-hor}
        *normal_command@anchor C1 l30:@testallowcodebreakspara
        |target_identifier:{A-nodew}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:A nodew}
          {ignorable_delimiter:}}
@@ -421,10 +421,10 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@w C1 l34
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       *normal_command@code C1 l34
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:in-example}
         {ignorable_delimiter:}}
@@ -450,58 +450,58 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    >SOURCEMARKS
    >macro_expansion<start;6>
     >*macro_call@testallowcodebreakspara C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:2}
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:1aaa}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:2aaa-}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:-3bbb}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:4aaa-bbb}
      {ignorable_delimiter:}}
    {normal_text: \\n}
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: 5aaa-bb}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:6aaa-bb }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:ccc 7aaa-bbb}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:ccc 8aaa-bbb ddd}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l39:@testallowcodebreakspara
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:9aaa-bbb rrr_vv}
      {ignorable_delimiter:}}
@@ -509,11 +509,11 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
    *normal_command@samp C1 l39:@testallowcodebreakspara
    >SOURCEMARKS
    >macro_expansion<end;6>
-    *brace_arg C11
+    *argument C11
      {ignorable_delimiter:{}
      {normal_text:fff-- --- minus}
      *normal_command@minus C1 l39:@testallowcodebreakspara
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:b aa-tt}
@@ -522,7 +522,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
        {normal_text:e}
      {normal_text:ff_gg aa}
      *normal_command@r C1 l39:@testallowcodebreakspara
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:r-oman}
        {ignorable_delimiter:}}
@@ -530,7 +530,7 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
      {normal_text:anc-hor}
      *normal_command@anchor C1 l39:@testallowcodebreakspara
      |target_identifier:{A-node2}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:A node2}
        {ignorable_delimiter:}}
@@ -540,14 +540,14 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   >SOURCEMARKS
   >macro_expansion<start;7>
    >*macro_call@testallowcodebreaksexample C1
-    >*brace_arg
+    >*argument
   *normal_command@example C3 l40:@testallowcodebreaksexample
    *arguments_line C1
     *line_arg C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@code C1 l40:@testallowcodebreaksexample
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in-example}
       {ignorable_delimiter:}}

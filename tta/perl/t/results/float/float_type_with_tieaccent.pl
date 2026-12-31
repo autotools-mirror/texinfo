@@ -21,19 +21,19 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:A }
      *normal_command@tieaccent C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:1a}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@tieaccent C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:第H}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@tieaccent C1 l1
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:{}
        *normal_command@^ C1 l1
         *following_arg C1
@@ -61,19 +61,19 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
     {ignorable_leading_space: }
     {normal_text:A }
     *normal_command@tieaccent C1 l5
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:1a}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@tieaccent C1 l5
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:第H}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@tieaccent C1 l5
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       *normal_command@^ C1 l5
        *following_arg C1

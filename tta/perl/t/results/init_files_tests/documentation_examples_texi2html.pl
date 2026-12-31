@@ -17,30 +17,30 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
     *line_arg C9
      {ignorable_leading_space: }
      *normal_command@email C2 l2
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:{}
        {normal_text:someone}
        *normal_command@@
        {normal_text:example.com}
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:me}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@sansserif C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in--title}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@error C1 l2
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@equiv C1 l2
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   {empty_line:\\n}
   *paragraph C11
    *normal_command@sansserif C1 l12
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in--text}
      {ignorable_delimiter:}}
@@ -95,17 +95,17 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *normal_command@-
    {normal_text: p--n. }
    *normal_command@error C1 l12
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@equiv C1 l12
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@xref C1 l13
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{my-node}
      {ignorable_delimiter:{}
@@ -113,7 +113,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
      {ignorable_delimiter:}}
    *normal_command@footnote C1 l13
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:in footnote}
@@ -121,42 +121,42 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    {normal_text:.\\n}
   *normal_command@titlefont C1 l14
   |global_command_number:{1}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:in titlefont}
     {ignorable_delimiter:}}
   {normal_text:\\n}
   *paragraph C8
    *normal_command@email C2 l15
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:a}
      *normal_command@@
      {normal_text:b.c}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:someone}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@sc C1 l16
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in Sc}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@var C1 l17
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in var}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@slanted C1 l18
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:``slant--}
      *normal_command@code C1 l18
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:this}
        {ignorable_delimiter:}}
@@ -165,10 +165,10 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   {empty_line:\\n}
   *paragraph C2
    *normal_command@math C1 l20
-    *brace_arg C9
+    *argument C9
      {ignorable_delimiter:{}
      *normal_command@sansserif C1 l20
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in--math}
        {ignorable_delimiter:}}
@@ -176,12 +176,12 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
      *normal_command@-
      {normal_text: a=b }
      *normal_command@error C1 l20
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@equiv C1 l20
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
@@ -197,7 +197,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
       {ignorable_leading_space:\\n}
     *preformatted C10
      *normal_command@sansserif C1 l24
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in--example}
        {ignorable_delimiter:}}
@@ -205,17 +205,17 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
      *normal_command@-
      {normal_text: c. }
      *normal_command@error C1 l24
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@equiv C1 l24
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text:\\n}
      *normal_command@email C1 l25
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        {normal_text:a}
        *normal_command@@
@@ -241,7 +241,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@email C1 l30
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:{}
       {normal_text:a}
       *normal_command@@
@@ -265,7 +265,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *balanced_braces C3 l34
     {normal_text:{j}
     *normal_command@sup C1 l34
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:2}
       {ignorable_delimiter:}}
@@ -289,7 +289,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@file C1 l37
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:e1}
       {ignorable_delimiter:}}
@@ -316,14 +316,14 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l44
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@equiv C1 l46
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -361,14 +361,14 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l55
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@equiv C1 l57
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}

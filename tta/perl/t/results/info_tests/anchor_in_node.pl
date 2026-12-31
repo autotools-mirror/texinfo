@@ -29,7 +29,7 @@ $result_tree_text{'anchor_in_node'} = '*document_root C3
     {normal_text:first }
     *normal_command@anchor C1 l3
     |target_identifier:{point}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:point}
       {ignorable_delimiter:}}

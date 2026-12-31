@@ -13,7 +13,7 @@ $result_tree_text{'sole_image'} = '*document_root C1
   *preamble
   *normal_command@image C1 l1
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:aa}
     {ignorable_delimiter:}}

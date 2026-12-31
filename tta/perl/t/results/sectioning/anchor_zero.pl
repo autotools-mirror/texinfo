@@ -22,7 +22,7 @@ $result_tree_text{'anchor_zero'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{0}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:0}
     {ignorable_delimiter:}}
@@ -31,7 +31,7 @@ $result_tree_text{'anchor_zero'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l5
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{0}
      {ignorable_delimiter:{}

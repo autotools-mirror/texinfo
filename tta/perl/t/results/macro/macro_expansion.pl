@@ -48,9 +48,9 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >macro_expansion<start;1><p:15>
     >*macro_call@macroone C3
      >{space_after_cmd_before_arg: }
-     >*brace_arg C1
+     >*argument C1
       >{raw:first arg}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:second arg}
   *normal_command@verbatim C3 l9:@macroone
@@ -72,10 +72,10 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2><p:18>
     >*macro_call@macroone C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:aaa @samp{a macro , } bbb}
    *normal_command@samp C1 l11:@macroone
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:a macro , }
      {ignorable_delimiter:}}
@@ -118,9 +118,9 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;4><p:16>
     >*macro_call@macroone C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:first arg}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:@macroone{nested second arg}}
   *normal_command@verbatim C3 l15:@macroone
@@ -142,11 +142,11 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;5><p:15>
     >*macro_call@macroone C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:first , arg}
       >>SOURCEMARKS
       >>macro_arg_escape_backslash<1><p:6>
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:{} \\ }
       >>SOURCEMARKS
@@ -172,9 +172,9 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;6><p:16>
     >*macro_call@macroone C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:arg 1\\n\\nnow}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:arg3\\n\\n}
   {empty_line:\\n}

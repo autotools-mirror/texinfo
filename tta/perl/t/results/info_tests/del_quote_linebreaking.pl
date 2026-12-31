@@ -17,19 +17,19 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
   *paragraph C3
    {normal_text:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx }
    *normal_command@xref C5 l3
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:noxde}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
@@ -38,19 +38,19 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
   *paragraph C3
    {normal_text:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx }
    *normal_command@xref C5 l5
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:noxde}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
@@ -59,19 +59,19 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
   *paragraph C3
    {normal_text:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx }
    *normal_command@xref C5 l7
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:noxde}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
@@ -83,19 +83,19 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
   *paragraph C3
    {normal_text:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx }
    *normal_command@xref C5 l11
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no:de}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
@@ -104,19 +104,19 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
   *paragraph C3
    {normal_text:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx }
    *normal_command@xref C5 l13
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no:de}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}
@@ -125,19 +125,19 @@ $result_tree_text{'del_quote_linebreaking'} = '*document_root C1
   *paragraph C3
    {normal_text:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx }
    *normal_command@xref C5 l15
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no:de}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:manual}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:Manual}
      {ignorable_delimiter:}}

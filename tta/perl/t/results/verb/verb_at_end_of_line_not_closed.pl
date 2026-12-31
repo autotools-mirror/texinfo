@@ -14,7 +14,7 @@ $result_tree_text{'verb_at_end_of_line_not_closed'} = '*document_root C1
   *paragraph C2
    {normal_text:verb at end of line }
    *normal_command@verb C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {raw:\\n}
      {raw:\\n}

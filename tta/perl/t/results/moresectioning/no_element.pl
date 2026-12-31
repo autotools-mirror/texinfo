@@ -28,7 +28,7 @@ $result_tree_text{'no_element'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@anchor C1 l5
   |target_identifier:{An-anchor}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:An anchor}
     {ignorable_delimiter:}}
@@ -37,7 +37,7 @@ $result_tree_text{'no_element'} = '*document_root C1
   *paragraph C3
    {normal_text:Ref to the anchor:\\n}
    *normal_command@ref C1 l8
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{An-anchor}
      {ignorable_delimiter:{}
@@ -48,7 +48,7 @@ $result_tree_text{'no_element'} = '*document_root C1
   *paragraph C3
    {normal_text:Ref to the anchor in footnote:\\n}
    *normal_command@ref C1 l11
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Anchor-in-footnote}
      {ignorable_delimiter:{}
@@ -59,14 +59,14 @@ $result_tree_text{'no_element'} = '*document_root C1
   *paragraph C2
    *normal_command@footnote C1 l13
    |global_command_number:{1}
-    *brace_arg C8
+    *argument C8
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:In footnote.\\n}
      {empty_line:\\n}
      *normal_command@anchor C1 l15
      |target_identifier:{Anchor-in-footnote}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:Anchor in footnote}
        {ignorable_delimiter:}}
@@ -75,7 +75,7 @@ $result_tree_text{'no_element'} = '*document_root C1
      *paragraph C3
       {normal_text:Ref to main text anchor\\n}
       *normal_command@ref C1 l18
-       *brace_arg C3
+       *argument C3
        |node_content:A{1|1}
        |normalized_target:{An-anchor}
         {ignorable_delimiter:{}
@@ -110,7 +110,7 @@ $result_tree_text{'no_element'} = '*document_root C1
   *paragraph C3
    {normal_text:Ref to float\\n}
    *normal_command@ref C1 l26
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{float-anchor}
      {ignorable_delimiter:{}

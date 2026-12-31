@@ -159,7 +159,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
   *paragraph C3
    {normal_text:In japanese. }
    *normal_command@xref C1 l27
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{chapter-ja}
      {ignorable_delimiter:{}
@@ -229,7 +229,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
   *paragraph C3
    {normal_text:In english. }
    *normal_command@xref C1 l35
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{chapter-ja}
      {ignorable_delimiter:{}
@@ -384,7 +384,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
   *paragraph C3
    {normal_text:In brazilian. }
    *normal_command@xref C1 l54
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{chapter-ja}
      {ignorable_delimiter:{}

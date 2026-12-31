@@ -58,7 +58,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     {ignorable_leading_space: }
     {normal_text:a node }
     *normal_command@code C1
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in code}
       {ignorable_delimiter:}}
@@ -72,7 +72,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     {ignorable_leading_space: }
     {normal_text:a node }
     *normal_command@code C1 l5
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in code}
       {ignorable_delimiter:}}
@@ -92,25 +92,25 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     {ignorable_leading_space: }
     {normal_text:a }
     *normal_command@comma C1
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     *normal_command@comma C1
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: node }
     *normal_command@code C1
-     *brace_arg C6
+     *argument C6
       {ignorable_delimiter:{}
       {normal_text:a}
       *normal_command@comma C1
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text:b}
       *normal_command@comma C1
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
@@ -124,7 +124,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     {ignorable_leading_space: }
     {normal_text:a ,, node }
     *normal_command@code C1 l7
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:a,b,}
       {ignorable_delimiter:}}
@@ -138,7 +138,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@asis C1
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:(}
       {ignorable_delimiter:}}
@@ -164,14 +164,14 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     {normal_text:changed }
     *generic_container C1
      *normal_command@code C1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:node}
        {ignorable_delimiter:}}
     {normal_text: and (}
     *generic_container C1
      *normal_command@samp C1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:file}
        {ignorable_delimiter:}}
@@ -186,32 +186,32 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     {ignorable_leading_space: }
     {normal_text:changed }
     *normal_command@ref C1 l11
-     *brace_arg C4
+     *argument C4
      |node_content:A{2|2}
      |normalized_target:{node}
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       *normal_command@code C1 l11
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:node}
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
     {normal_text: and (}
     *normal_command@pxref C4 l11
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       *normal_command@samp C1 l11
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:file}
         {ignorable_delimiter:}}
@@ -227,7 +227,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@asis C1
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: [+1+]}
@@ -240,7 +240,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l13
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
@@ -254,13 +254,13 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     {ignorable_leading_space: }
     {normal_text:a}
     *normal_command@asis C1
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:::}
       {ignorable_delimiter:}}
     {normal_text:b}
     *normal_command@asis C1
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:\\t}
       {ignorable_delimiter:}}
@@ -299,7 +299,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
   {empty_line:\\n}
   *paragraph C14
    *normal_command@ref C1 l20
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{a-node}
      {ignorable_delimiter:{}
@@ -307,13 +307,13 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C1 l21
-    *brace_arg C6
+    *argument C6
     |node_content:A{1|2}
     |normalized_target:{a-node-in-code}
      {ignorable_delimiter:{}
      {normal_text:a node }
      *normal_command@code C1 l21
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in code}
        {ignorable_delimiter:}}
@@ -326,27 +326,27 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C3 l23
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{a}
      {ignorable_delimiter:{}
      {normal_text:a}
      {ignorable_space_after: }
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:node }
      *normal_command@code C1 l23
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:a,b,}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C1 l24
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{_0028in-paren_0028too-aaa}
      {ignorable_delimiter:{}
@@ -354,38 +354,38 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C1 l25
-    *brace_arg C7
+    *argument C7
     |node_content:A{1|5}
     |normalized_target:{changed-node-and-_0028file_0029}
      {ignorable_delimiter:{}
      {normal_text:changed }
      *normal_command@ref C1 l25
-      *brace_arg C4
+      *argument C4
       |node_content:A{2|2}
       |normalized_target:{node}
        {ignorable_delimiter:{}
        {ignorable_leading_space: }
        *normal_command@code C1 l25
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:node}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
      {normal_text: and (}
      *normal_command@pxref C4 l25
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_leading_space: }
-      *brace_arg C1
+      *argument C1
        {ignorable_delimiter:,}
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:,}
        {ignorable_leading_space: }
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:,}
        {ignorable_leading_space: }
        *normal_command@samp C1 l25
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:file}
          {ignorable_delimiter:}}
@@ -394,17 +394,17 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C1 l26
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      *normal_command@asis C1 l26
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C1 l27
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{a_003a_003ab-c}
      {ignorable_delimiter:{}

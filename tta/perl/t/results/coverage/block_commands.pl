@@ -60,7 +60,7 @@ $result_tree_text{'block_commands'} = '*document_root C1
    {empty_line:\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l14
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:in caption\\n}

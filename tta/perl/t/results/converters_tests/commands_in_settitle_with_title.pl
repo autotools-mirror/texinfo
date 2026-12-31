@@ -15,7 +15,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
     *line_arg C15
      {ignorable_leading_space: }
      *normal_command@sc C1 l1
-      *brace_arg C8
+      *argument C8
        {ignorable_delimiter:{}
        {normal_text:sc }
        *normal_command@~ C1 l1
@@ -23,12 +23,12 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l1
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        {normal_text: }
        *normal_command@TeX C1 l1
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
@@ -38,17 +38,17 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
        {normal_text:i}
      {normal_text: }
      *normal_command@" C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@dotless C1 l1
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:i}
          {ignorable_delimiter:}}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@` C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@= C1 l1
         *following_arg C1
@@ -56,12 +56,12 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@l C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@, C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *normal_command@\' C1 l1
         *following_arg C1
@@ -69,7 +69,7 @@ $result_tree_text{'commands_in_settitle_with_title'} = '*document_root C5
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@exclamdown C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}

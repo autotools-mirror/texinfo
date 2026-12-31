@@ -57,11 +57,11 @@ $result_tree_text{'macro_in_macro_arg_simpler'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@macrothree C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:@macrooneone{}text for macro2}
    >macro_expansion<start;2>
     >*macro_call@macrooneone C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;2><p:9>
    {normal_text:&&&& \\n}
    >SOURCEMARKS

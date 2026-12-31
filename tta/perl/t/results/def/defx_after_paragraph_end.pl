@@ -25,7 +25,7 @@ $result_tree_text{'defx_after_paragraph_end'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l1
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:i}
          {ignorable_delimiter:}}

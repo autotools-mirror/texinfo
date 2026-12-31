@@ -16,7 +16,7 @@ $result_tree_text{'footnote_space_before_brace'} = '*document_root C1
    *normal_command@footnote C2 l1
    |global_command_number:{1}
     {space_after_cmd_before_arg:  }
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Within}

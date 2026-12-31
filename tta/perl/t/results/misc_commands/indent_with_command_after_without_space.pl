@@ -15,7 +15,7 @@ $result_tree_text{'indent_with_command_after_without_space'} = '*document_root C
   *paragraph C2
   |paragraph_indent:{1}
    *normal_command@AA C1 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text: b\\n}

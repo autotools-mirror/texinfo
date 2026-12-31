@@ -59,20 +59,20 @@ $result_tree_text{'in_table'} = '*document_root C3
        {ignorable_leading_space: }
        *normal_command@titlefont C1 l9
        |global_command_number:{1}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:in titlefont}
          {ignorable_delimiter:}}
        {normal_text: }
        *normal_command@anchor C1 l9
        |target_identifier:{in-anchor}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:in anchor}
          {ignorable_delimiter:}}
        *normal_command@footnote C1 l9
        |global_command_number:{1}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          *paragraph C1
           {normal_text:footnote}
@@ -88,7 +88,7 @@ $result_tree_text{'in_table'} = '*document_root C3
       {normal_text:in item}
       *normal_command@footnote C1 l10
       |global_command_number:{2}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         *paragraph C1
          {normal_text:footnote in item}
@@ -100,12 +100,12 @@ $result_tree_text{'in_table'} = '*document_root C3
       *line_arg C2
        {ignorable_leading_space: }
        *normal_command@ref C3 l11
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {normal_text:Top}
-        *brace_arg C1
+        *argument C1
          {ignorable_delimiter:,}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {normal_text: title\\n}
     *table_definition C1
@@ -163,7 +163,7 @@ $result_tree_text{'in_table'} = '*document_root C3
     *table_definition C1
      *paragraph C3
       *normal_command@option C1 l19
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:opt}
         {ignorable_delimiter:}}
@@ -186,7 +186,7 @@ $result_tree_text{'in_table'} = '*document_root C3
     *table_definition C1
      *paragraph C3
       *normal_command@option C1 l22
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:nopt}
         {ignorable_delimiter:}}

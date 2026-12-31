@@ -22,16 +22,16 @@ $result_tree_text{'anchor_in_command'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C2
    *normal_command@strong C1 l3
-    *brace_arg C10
+    *argument C10
      {ignorable_delimiter:{}
      {normal_text:aaa }
      *normal_command@TeX C1 l3
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@emph C1 l3
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in emph}
        {ignorable_delimiter:}}
@@ -43,12 +43,12 @@ $result_tree_text{'anchor_in_command'} = '*document_root C2
        {ignorable_space_after:\\n}
      {normal_text:emph }
      *normal_command@emph C1 l5
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:{}
        {normal_text:emph2 }
        *normal_command@anchor C1 l5
        |target_identifier:{anchor-in-emph}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:anchor in emph}
          {ignorable_delimiter:}}

@@ -56,11 +56,11 @@ $result_tree_text{'double_macro_expansion_in_set_comment'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@callmymac C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:vv}
    >macro_expansion<start;2><p:1>
     >*macro_call@mymac C1
-     >*brace_arg C1
+     >*argument C1
       >{raw:vv}
    *normal_command@set C2
     *line_following_arg C2

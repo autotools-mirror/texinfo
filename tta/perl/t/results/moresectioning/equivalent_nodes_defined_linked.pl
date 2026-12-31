@@ -24,7 +24,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     *normal_command@asis C1 l1
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:chap}
       {ignorable_delimiter:}}
@@ -40,7 +40,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     |node_content:A{0|0}
     |normalized_target:{chap}
      *normal_command@strong C1 l4
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:chap}
        {ignorable_delimiter:}}
@@ -75,7 +75,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@samp C1 l9
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:chap}
        {ignorable_delimiter:}}
@@ -100,7 +100,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
   *paragraph C3
    {normal_text:Ref to node }
    *normal_command@ref C1 l15
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{chap}
      {ignorable_delimiter:{}
@@ -117,12 +117,12 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
    *normal_command@}
    {normal_text: }
    *normal_command@ref C1 l17
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{chap}
      {ignorable_delimiter:{}
      *normal_command@samp C1 l17
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:chap}
        {ignorable_delimiter:}}

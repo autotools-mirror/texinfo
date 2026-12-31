@@ -13,7 +13,7 @@ $result_tree_text{'titlefont_for_docbook'} = '*document_root C1
   *preamble
   *normal_command@titlefont C1 l1
   |global_command_number:{1}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:Reference Manual}
     {ignorable_delimiter:}}

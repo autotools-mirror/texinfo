@@ -14,7 +14,7 @@ $result_tree_text{'test_errormsg'} = '*document_root C1
   *paragraph C5
    {normal_text:Some text\\n}
    *normal_command@errormsg C1 l2
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:{}
      {normal_text:Text }
      *normal_command@~ C1 l2
@@ -22,14 +22,14 @@ $result_tree_text{'test_errormsg'} = '*document_root C1
        {normal_text:e}
      {normal_text: }
      *normal_command@code C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:code}
        {ignorable_delimiter:}}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@errormsg C1 l3
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_leading_space:  }
      {normal_text:with surrounding spaces}

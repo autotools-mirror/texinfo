@@ -126,7 +126,7 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
        *normal_command@samp C1 l15:@mymac
        >SOURCEMARKS
        >macro_expansion<end;1>
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:arg1}
          {ignorable_delimiter:}}

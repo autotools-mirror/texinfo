@@ -61,7 +61,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l12
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:a: b! gg; h}
      {ignorable_delimiter:}}
@@ -119,7 +119,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l18
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:v: g. h}
          {ignorable_delimiter:}}
@@ -127,7 +127,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l18
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:code? is: k}
          {ignorable_delimiter:}}
@@ -177,7 +177,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l22
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:vv: g? b}
          {ignorable_delimiter:}}
@@ -185,7 +185,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l22
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:vcode? is: a}
          {ignorable_delimiter:}}
@@ -230,7 +230,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l32
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:a: b! gg; hn}
      {ignorable_delimiter:}}
@@ -288,7 +288,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l38
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:v: g. h}
          {ignorable_delimiter:}}
@@ -296,7 +296,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l38
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:code? is: k}
          {ignorable_delimiter:}}
@@ -346,7 +346,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l42
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:vv: g? b}
          {ignorable_delimiter:}}
@@ -354,7 +354,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l42
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:vcode? is: a}
          {ignorable_delimiter:}}

@@ -38,7 +38,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
          {normal_text:CCCC }
          *normal_command@image C1 l4
          |input_encoding_name:{utf-8}
-          *brace_arg C3
+          *argument C3
            {ignorable_delimiter:{}
            {normal_text:figure}
            {ignorable_delimiter:}}
@@ -48,19 +48,19 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         {normal_text:AAA\\n}
         *normal_command@image C5 l7
         |input_encoding_name:{utf-8}
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:{}
           {normal_text:figure}
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:,}
           {ignorable_leading_space: }
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:,}
           {ignorable_leading_space: }
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:,}
           {ignorable_leading_space: }
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:,}
           {normal_text:txt}
           {ignorable_delimiter:}}
@@ -68,19 +68,19 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         {normal_text:BBB }
         *normal_command@image C5 l8
         |input_encoding_name:{utf-8}
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:{}
           {normal_text:figure}
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:,}
           {ignorable_leading_space: }
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:,}
           {ignorable_leading_space: }
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:,}
           {ignorable_leading_space: }
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:,}
           {normal_text:txt}
           {ignorable_delimiter:}}
@@ -88,19 +88,19 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
        {empty_line:\\n}
        *normal_command@image C5 l10
        |input_encoding_name:{utf-8}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}
@@ -121,7 +121,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         {normal_text:CCCC }
         *normal_command@image C1 l14
         |input_encoding_name:{utf-8}
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:figure}
           {ignorable_delimiter:}}
@@ -131,19 +131,19 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
        {normal_text:AAA\\n}
        *normal_command@image C5 l17
        |input_encoding_name:{utf-8}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}
@@ -151,19 +151,19 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
        {normal_text:BBB }
        *normal_command@image C5 l18
        |input_encoding_name:{utf-8}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}
@@ -171,19 +171,19 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
       {empty_line:\\n}
       *normal_command@image C5 l20
       |input_encoding_name:{utf-8}
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {normal_text:figure}
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:,}
         {normal_text:txt}
         {ignorable_delimiter:}}
@@ -202,7 +202,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         {normal_text:FFFR }
         *normal_command@image C1 l24
         |input_encoding_name:{utf-8}
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:figure}
           {ignorable_delimiter:}}
@@ -210,7 +210,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
        {empty_line:\\n}
        *normal_command@image C1 l26
        |input_encoding_name:{utf-8}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:figure}
          {ignorable_delimiter:}}
@@ -220,14 +220,14 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         {normal_text:AA }
         *normal_command@image C1 l28
         |input_encoding_name:{utf-8}
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:figure}
           {ignorable_delimiter:}}
         {normal_text: BB }
         *normal_command@image C1 l28
         |input_encoding_name:{utf-8}
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:figure}
           {ignorable_delimiter:}}
@@ -249,7 +249,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         {normal_text:FFFL }
         *normal_command@image C1 l32
         |input_encoding_name:{utf-8}
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:figure}
           {ignorable_delimiter:}}
@@ -257,7 +257,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
        {empty_line:\\n}
        *normal_command@image C1 l34
        |input_encoding_name:{utf-8}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:figure}
          {ignorable_delimiter:}}
@@ -267,14 +267,14 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         {normal_text:AA }
         *normal_command@image C1 l36
         |input_encoding_name:{utf-8}
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:figure}
           {ignorable_delimiter:}}
         {normal_text: BB }
         *normal_command@image C1 l36
         |input_encoding_name:{utf-8}
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:figure}
           {ignorable_delimiter:}}

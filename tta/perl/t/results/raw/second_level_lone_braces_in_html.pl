@@ -18,7 +18,7 @@ $result_tree_text{'second_level_lone_braces_in_html'} = '*document_root C1
     *rawpreformatted C3
      {normal_text:{a}
      *normal_command@code C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        *balanced_braces C2 l2
         {normal_text:{\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'second_level_lone_braces_in_html'} = '*document_root C1
     *rawpreformatted C3
      {normal_text:{b}
      *normal_command@code C1 l7
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        {normal_text:\\n}
        *balanced_braces C1 l8

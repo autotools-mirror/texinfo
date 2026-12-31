@@ -48,7 +48,7 @@ $result_tree_text{'verb_with_arobase_in_linemacro_call'} = '*document_root C1
       >{raw:@verb{@ in verb @} and next\\n}
   *paragraph C3
    *normal_command@verb C1 l5:@mycommand
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_delimiter:@}
      {raw: in verb }

@@ -47,7 +47,7 @@ $result_tree_text{'double_top'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l5
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:TOP}
     {ignorable_delimiter:}}

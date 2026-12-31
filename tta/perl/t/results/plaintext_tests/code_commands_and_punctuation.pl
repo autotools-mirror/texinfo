@@ -13,13 +13,13 @@ $result_tree_text{'code_commands_and_punctuation'} = '*document_root C1
   *preamble
   *paragraph C4
    *normal_command@code C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:AA}
      {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@samp C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:aa}
      {ignorable_delimiter:}}

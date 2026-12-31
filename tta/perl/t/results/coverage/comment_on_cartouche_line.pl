@@ -34,7 +34,7 @@ $result_tree_text{'comment_on_cartouche_line'} = '*document_root C1
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@emph C1 l5
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:Title of box}
        {ignorable_delimiter:}}

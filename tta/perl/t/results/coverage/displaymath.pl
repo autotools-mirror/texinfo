@@ -40,19 +40,19 @@ $result_tree_text{'displaymath'} = '*document_root C1
     *line_arg C1
      {ignorable_leading_space:\\n}
    *normal_command@code C1 l8
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:math code}
      {ignorable_delimiter:}}
    {normal_text: a < b \\sum}
    *normal_command@sub C1 l8
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:i}
      {ignorable_delimiter:}}
    {normal_text: q}
    *normal_command@sup C1 l8
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:2}
      {ignorable_delimiter:}}
@@ -74,7 +74,7 @@ $result_tree_text{'displaymath'} = '*document_root C1
    *balanced_braces C3 l13
     {normal_text:{}
     *normal_command@code C1 l13
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {normal_text:math \\hbox}
       *balanced_braces C1 l13

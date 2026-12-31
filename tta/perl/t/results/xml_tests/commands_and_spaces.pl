@@ -90,23 +90,23 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@image C5 l19
   |input_encoding_name:{utf-8}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:{}
     {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after: }
-   *brace_arg C2
+   *argument C2
     {ignorable_delimiter:,}
     {normal_text:b}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:,}
     {normal_text:c}
     {ignorable_space_after: }
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:d}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:,}
     {normal_text:e}
     {ignorable_space_after: }
@@ -115,24 +115,24 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@image C5 l21
   |input_encoding_name:{utf-8}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:{}
     {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after: }
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:,}
     {normal_text:b}
     {ignorable_space_after: \\n}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:,}
     {normal_text:c}
     {ignorable_space_after: }
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:d}
-   *brace_arg C4
+   *argument C4
     {ignorable_delimiter:,}
     {normal_text:e}
     {ignorable_space_after: }
@@ -172,7 +172,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    *paragraph C1
     {normal_text:f\\n}
    *normal_command@caption C1 l30
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      *paragraph C1
@@ -181,7 +181,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    *paragraph C1
     {normal_text:j.\\n}
    *normal_command@shortcaption C1 l31
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Short}
@@ -226,7 +226,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
       {normal_text: r }
      {normal_text:  }
      *normal_command@var C1 l37
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:cmd}
        {ignorable_delimiter:}}
@@ -301,7 +301,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    {normal_text:T}
    *normal_command@footnote C1 l56
    |global_command_number:{1}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space:  }
      *paragraph C1
@@ -312,7 +312,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   *paragraph C3
    {normal_text:Math }
    *normal_command@math C1 l58
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:\\underline}
@@ -324,7 +324,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C2
    *normal_command@indicateurl C1 l60
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text: http://ggg }
      {ignorable_delimiter:}}

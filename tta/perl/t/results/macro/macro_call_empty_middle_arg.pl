@@ -47,12 +47,12 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@threea C3
-     >*brace_arg C1
+     >*argument C1
       >{raw:j}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:k}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:l}
    {normal_text:second k,\\n}
@@ -65,11 +65,11 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@threea C3
-     >*brace_arg C1
+     >*argument C1
       >{raw:m}
-     >*brace_arg C1
+     >*argument C1
       >{ignorable_leading_space: }
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:n}
    {normal_text:second ,\\n}
@@ -82,10 +82,10 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;3>
     >*macro_call@threea C3
-     >*brace_arg C1
+     >*argument C1
       >{raw:o}
-     >*brace_arg
-     >*brace_arg C1
+     >*argument
+     >*argument C1
       >{raw:p}
    {normal_text:second ,\\n}
    {normal_text:third p,\\n}

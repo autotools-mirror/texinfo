@@ -34,7 +34,7 @@ $result_tree_text{'no_argument_and_contents'} = '*document_root C3
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l5
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}

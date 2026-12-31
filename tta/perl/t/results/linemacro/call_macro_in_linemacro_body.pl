@@ -80,9 +80,9 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
       >{ignorable_delimiter:}}
    >macro_expansion<start;1><p:1>
     >*macro_call@mymacro C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:@code{}\\n@var{something}\\nnow second arg: gg }
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:yy \\n  zz}
   *normal_command@table C4 l14:@mymacro
@@ -90,14 +90,14 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@code C1 l14:@mymacro
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *before_item C1
     *paragraph C3
      *normal_command@var C1 l14:@mymacro
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:something}
        {ignorable_delimiter:}}

@@ -57,7 +57,7 @@ $result_tree_text{'node_before_top'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C2
    *normal_command@pxref C1 l9
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{before-Top}
      {ignorable_delimiter:{}

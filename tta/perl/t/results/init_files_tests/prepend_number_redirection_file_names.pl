@@ -48,7 +48,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{Up-and-Down}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:Up and Down}
     {ignorable_delimiter:}}
@@ -74,7 +74,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@anchor C1 l12
   |target_identifier:{12-lowerc}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:12 lowerc}
     {ignorable_delimiter:}}
@@ -82,7 +82,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C8
    *normal_command@xref C1 l14
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Up-and-Down}
      {ignorable_delimiter:{}
@@ -90,7 +90,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l15
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Chap}
      {ignorable_delimiter:{}
@@ -98,7 +98,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l16
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{4-section}
      {ignorable_delimiter:{}
@@ -106,7 +106,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l17
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{12-lowerc}
      {ignorable_delimiter:{}

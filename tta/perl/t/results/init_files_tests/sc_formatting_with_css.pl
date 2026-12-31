@@ -16,7 +16,7 @@ $result_tree_text{'sc_formatting_with_css'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:In title }
      *normal_command@sc C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:my string}
        {ignorable_delimiter:}}
@@ -25,7 +25,7 @@ $result_tree_text{'sc_formatting_with_css'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@sc C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in sc}
      {ignorable_delimiter:}}
@@ -37,7 +37,7 @@ $result_tree_text{'sc_formatting_with_css'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@sc C1 l6
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:small case in example}
       {ignorable_delimiter:}}

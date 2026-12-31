@@ -51,7 +51,7 @@ $result_tree_text{'style_not_closed_root_commands'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l8
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:not closed\\n}
      {empty_line:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'style_not_closed_root_commands'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l13
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:still not closed\\n}
      {empty_line:\\n}

@@ -71,7 +71,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
      >SOURCEMARKS
      >value_expansion<start;1>{Node 1}
       >*normal_command@value C1
-       >*brace_arg C3
+       >*argument C3
         >{ignorable_delimiter:{}
         >{normal_text:node1}
         >{ignorable_delimiter:}}
@@ -96,7 +96,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{Node 1}
      >*normal_command@value C1
-      >*brace_arg C3
+      >*argument C3
        >{ignorable_delimiter:{}
        >{normal_text:node1}
        >{ignorable_delimiter:}}
@@ -150,7 +150,7 @@ $result_tree_text{'value_in_node'} = '*document_root C6
      >SOURCEMARKS
      >value_expansion<start;3>{Section 1.1}
       >*normal_command@value C1
-       >*brace_arg C3
+       >*argument C3
         >{ignorable_delimiter:{}
         >{normal_text:sec1}
         >{ignorable_delimiter:}}
@@ -192,14 +192,14 @@ $result_tree_text{'value_in_node'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l21
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Node-1}
      {ignorable_delimiter:{}
      >SOURCEMARKS
      >value_expansion<start;4><p:1>{Node 1}
       >*normal_command@value C1
-       >*brace_arg C3
+       >*argument C3
         >{ignorable_delimiter:{}
         >{normal_text:node1}
         >{ignorable_delimiter:}}

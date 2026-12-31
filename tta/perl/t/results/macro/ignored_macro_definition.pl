@@ -33,7 +33,7 @@ $result_tree_text{'ignored_macro_definition'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmt C2 l6
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
     *elided_brace_command_arg C2
@@ -46,7 +46,7 @@ $result_tree_text{'ignored_macro_definition'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@mymacro C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;1><p:7>
 ';
 

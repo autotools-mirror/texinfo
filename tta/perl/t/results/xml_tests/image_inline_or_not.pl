@@ -13,7 +13,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   *preamble
   *normal_command@image C1 l1
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:A}
     {ignorable_delimiter:}}
@@ -23,7 +23,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    {normal_text:Para }
    *normal_command@image C1 l3
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:hh}
      {ignorable_delimiter:}}
@@ -48,7 +48,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@image C1 l8
   |input_encoding_name:{utf-8}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:B}
     {ignorable_delimiter:}}
@@ -58,7 +58,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    {normal_text:Para }
    *normal_command@image C1 l10
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:jj}
      {ignorable_delimiter:}}
@@ -72,7 +72,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     {empty_line:\\n}
     *normal_command@image C1 l14
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in_example}
       {ignorable_delimiter:}}
@@ -81,7 +81,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     {normal_text:T\\n}
     *normal_command@image C1 l17
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in example after text}
       {ignorable_delimiter:}}
@@ -99,14 +99,14 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      {ignorable_leading_space: }
      *normal_command@image C1 l20
      |input_encoding_name:{utf-8}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in_quotation_arg}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@image C1 l21
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in_quotation_content}
      {ignorable_delimiter:}}
@@ -131,7 +131,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
        {ignorable_leading_space: }
        *normal_command@image C1 l25
        |input_encoding_name:{utf-8}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:in_table_item}
          {ignorable_delimiter:}}
@@ -140,7 +140,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      {empty_line:\\n}
      *normal_command@image C1 l27
      |input_encoding_name:{utf-8}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in_table_def}
        {ignorable_delimiter:}}
@@ -150,7 +150,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
       {normal_text:AA }
       *normal_command@image C1 l29
       |input_encoding_name:{utf-8}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:in_table_def_para}
         {ignorable_delimiter:}}
@@ -158,7 +158,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      {empty_line:\\n}
      *normal_command@image C1 l31
      |input_encoding_name:{utf-8}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in_table_def_after}
        {ignorable_delimiter:}}
@@ -181,7 +181,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     |normalized_target:{node_005fimage}
      *normal_command@image C1 l35
      |input_encoding_name:{utf-8}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:node_image}
        {ignorable_delimiter:}}
@@ -190,7 +190,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      *preformatted C2
       *normal_command@image C1 l35
       |input_encoding_name:{utf-8}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:image_in_description}
         {ignorable_delimiter:}}
@@ -200,7 +200,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     *menu_entry_name C1
      *normal_command@image C1 l36
      |input_encoding_name:{utf-8}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in_menu_entry_name}
        {ignorable_delimiter:}}
@@ -214,7 +214,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      {normal_text:)}
      *normal_command@image C1 l36
      |input_encoding_name:{utf-8}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:extnode}
        {ignorable_delimiter:}}
@@ -227,7 +227,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
      {empty_line:\\n}
      *normal_command@image C1 l38
      |input_encoding_name:{utf-8}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in_menu_comment}
        {ignorable_delimiter:}}
@@ -247,7 +247,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     {ignorable_leading_space: }
     *normal_command@image C1 l41
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:node_image}
       {ignorable_delimiter:}}
@@ -261,7 +261,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
     {ignorable_leading_space: }
     *normal_command@image C1 l42
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in_chapter_arg}
       {ignorable_delimiter:}}
@@ -272,12 +272,12 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    {normal_text:T}
    *normal_command@footnote C1 l45
    |global_command_number:{1}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      *normal_command@image C1 l46
      |input_encoding_name:{utf-8}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in_footnote}
        {ignorable_delimiter:}}
@@ -289,14 +289,14 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    {normal_text:U}
    *normal_command@footnote C1 l49
    |global_command_number:{2}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      *paragraph C3
       {normal_text:Some t\\n}
       *normal_command@image C1 l51
       |input_encoding_name:{utf-8}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:in text in_footnote}
         {ignorable_delimiter:}}
@@ -321,18 +321,18 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
    {empty_line:\\n}
    *normal_command@image C1 l57
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in_float}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l59
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      *normal_command@image C1 l59
      |input_encoding_name:{utf-8}
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in_caption}
        {ignorable_delimiter:}}
@@ -340,7 +340,7 @@ $result_tree_text{'image_inline_or_not'} = '*document_root C5
       {normal_text: PAra }
       *normal_command@image C1 l59
       |input_encoding_name:{utf-8}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:in_caption_para}
         {ignorable_delimiter:}}

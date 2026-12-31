@@ -57,10 +57,10 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text:* and here ?\\n}
       {normal_text:With command }
       *normal_command@^ C1 sectioning.texi:l9
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         *normal_command@dotless C1 sectioning.texi:l9
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:i}
           {ignorable_delimiter:}}
@@ -68,7 +68,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text: and\\n}
       {normal_text:a }
       *normal_command@cite C1 sectioning.texi:l10
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:me}
         {ignorable_delimiter:}}

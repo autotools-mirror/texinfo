@@ -13,7 +13,7 @@ $result_tree_text{'accent_command_punctuation'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@dotaccent C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:e}
      {ignorable_delimiter:}}

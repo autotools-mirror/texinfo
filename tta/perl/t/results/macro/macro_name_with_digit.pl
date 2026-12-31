@@ -58,7 +58,7 @@ $result_tree_text{'macro_name_with_digit'} = '*document_root C1
       >{normal_text:some thing @macro1{}}
    >macro_expansion<start;2><p:18>
     >*macro_call@macro1 C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;2><p:24>
    >macro_expansion<end;1><p:24>
 ';

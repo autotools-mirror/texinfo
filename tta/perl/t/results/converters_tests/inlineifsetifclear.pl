@@ -14,10 +14,10 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   *paragraph C2
    *normal_command@inlineifclear C2 l1
    |inline_index:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:aaa}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:iclear first }
@@ -26,7 +26,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifset C2 l3
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:aaa}
     *elided_brace_command_arg C2
@@ -42,7 +42,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifclear C2 l7
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:aaa}
     *elided_brace_command_arg C2
@@ -53,10 +53,10 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   *paragraph C2
    *normal_command@inlineifset C2 l9
    |inline_index:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:aaa}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:ifset second }

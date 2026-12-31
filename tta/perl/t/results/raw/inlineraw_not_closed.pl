@@ -14,10 +14,10 @@ $result_tree_text{'inlineraw_not_closed'} = '*document_root C2
   *paragraph C1
    *normal_command@inlineraw C2 l1
    |inline_index:{1}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:aa\\n}

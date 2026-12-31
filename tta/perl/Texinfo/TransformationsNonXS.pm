@@ -166,7 +166,7 @@ sub fill_gaps_in_sectioning_in_document($;$) {
                                          'type' => 'normal_command',
                                          'parent' => $line_arg,
                                          'contents' => []});
-          my $brace_arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
+          my $brace_arg = Texinfo::TreeElement::new({'type' => 'argument',
                                         'parent' => $asis_command,
                                         'contents' => []});
           push @{$brace_arg->{'contents'}},

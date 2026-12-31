@@ -38,13 +38,13 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
    {normal_text:In top node}
    *normal_command@footnote C1 l5
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C3
       {normal_text:in footnote\\n}
       *normal_command@anchor C1 l6
       |target_identifier:{Anchor-in-footnote}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:Anchor in footnote}
         {ignorable_delimiter:}}
@@ -93,7 +93,7 @@ $result_tree_text{'anchor_in_footnote_separate_split_node'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l16
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Anchor-in-footnote}
      {ignorable_delimiter:{}

@@ -57,7 +57,7 @@ $result_tree_text{'unknown_language'} = '*document_root C5
   *paragraph C3
    {normal_text:Unknown language. }
    *normal_command@xref C1 l9
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}
@@ -76,7 +76,7 @@ $result_tree_text{'unknown_language'} = '*document_root C5
   *paragraph C3
    {normal_text:Another unknown language. }
    *normal_command@xref C1 l13
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}

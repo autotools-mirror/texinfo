@@ -21,29 +21,29 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
        {normal_text:e}
      {normal_text: }
      *normal_command@TeX C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@exclamdown C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@code C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:---}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@enddots C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: !_- _---_ < " & }
      *normal_command@ 
      *normal_command@comma C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
     *line_arg C2

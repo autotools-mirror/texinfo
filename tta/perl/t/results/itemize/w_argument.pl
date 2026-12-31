@@ -16,7 +16,7 @@ $result_tree_text{'w_argument'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@w C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'w_argument'} = '*document_root C1
     {ignorable_leading_space: }
     *paragraph C2
      *normal_command@option C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:--build=}
        {ignorable_delimiter:}}
@@ -35,7 +35,7 @@ $result_tree_text{'w_argument'} = '*document_root C1
     {ignorable_leading_space: }
     *paragraph C2
      *normal_command@option C1 l3
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:--target=}
        {ignorable_delimiter:}}

@@ -27,7 +27,7 @@ $result_tree_text{'documentscript_documentlanguagevariant'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l4
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

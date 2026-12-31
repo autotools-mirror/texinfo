@@ -13,7 +13,7 @@ $result_tree_text{'arg_in_brace_no_arg_command'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@TeX C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in tex}
      {ignorable_delimiter:}}

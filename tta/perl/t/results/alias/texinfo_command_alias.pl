@@ -45,7 +45,7 @@ $result_tree_text{'texinfo_command_alias'} = '*document_root C1
    >macro_expansion<start;1>
     >*macro_call@mystrong C1
     >|alias_of:{strong}
-     >*brace_arg C1
+     >*argument C1
       >{raw:aa}
    >macro_expansion<end;1><p:6>
   {empty_line:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'texinfo_command_alias'} = '*document_root C1
    |alias_of:{strong}
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:bb}
      {ignorable_delimiter:}}

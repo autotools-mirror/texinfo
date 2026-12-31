@@ -118,7 +118,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     >SOURCEMARKS
     >macro_expansion<start;1>
      >*macro_call@starspaces C1
-      >*brace_arg
+      >*argument
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{menu-entry}
@@ -127,7 +127,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      >macro_expansion<end;1>
      >macro_expansion<start;2><p:10>
       >*macro_call@twocolon C1
-       >*brace_arg
+       >*argument
     {normal_text::: }
     >SOURCEMARKS
     >macro_expansion<end;2><p:2>
@@ -140,7 +140,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;3>
       >*macro_call@spaces C1
-       >*brace_arg
+       >*argument
      >macro_expansion<end;3><p:2>
      {normal_text:menu comment\\n}
    *menu_entry C4 l30
@@ -148,7 +148,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     >SOURCEMARKS
     >macro_expansion<start;4>
      >*macro_call@astar C1
-      >*brace_arg
+      >*argument
     >macro_expansion<end;4><p:1>
     *menu_entry_node C1
     |node_content:A{0|0}
@@ -163,11 +163,11 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     >SOURCEMARKS
     >macro_expansion<start;5>
      >*macro_call@astar C1
-      >*brace_arg
+      >*argument
     >macro_expansion<end;5><p:1>
     >macro_expansion<start;6><p:1>
      >*macro_call@aspace C1
-      >*brace_arg
+      >*argument
     *menu_entry_node C1
     |node_content:A{0|0}
     |normalized_target:{other-node}
@@ -187,17 +187,17 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<start;7><p:16>
       >*macro_call@acolon C1
-       >*brace_arg
+       >*argument
     {normal_text::: }
     >SOURCEMARKS
     >macro_expansion<end;7><p:1>
     >macro_expansion<start;8><p:1>
      >*macro_call@acolon C1
-      >*brace_arg
+      >*argument
     >macro_expansion<end;8><p:2>
     >macro_expansion<start;9><p:2>
      >*macro_call@aspace C1
-      >*brace_arg
+      >*argument
     >macro_expansion<end;9><p:3>
     *menu_entry_description C1
      *preformatted C1
@@ -215,7 +215,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
     >SOURCEMARKS
     >macro_expansion<start;10><p:1>
      >*macro_call@aspace C1
-      >*brace_arg
+      >*argument
     >macro_expansion<end;10><p:2>
     *menu_entry_description C1
      *preformatted C1

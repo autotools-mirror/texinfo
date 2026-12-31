@@ -13,7 +13,7 @@ $result_tree_text{'comments'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@verb C1 l1
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:{}
      {ignorable_delimiter:a}
      {raw: comment @c comment\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'comments'} = '*document_root C1
   *paragraph C4
    {normal_text:something }
    *normal_command@verb C1 l4
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_delimiter:,}
      {raw: in verb}

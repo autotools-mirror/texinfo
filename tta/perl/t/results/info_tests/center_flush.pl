@@ -37,7 +37,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
     {normal_text:Now anchor\\n}
     *normal_command@anchor C1 l14
     |target_identifier:{anchor-in-flushleft}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:anchor in flushleft}
       {ignorable_delimiter:}}
@@ -70,7 +70,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
     {normal_text:Now anchor\\n}
     *normal_command@anchor C1 l29
     |target_identifier:{anchor-in-flushright}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:anchor in flushright}
       {ignorable_delimiter:}}
@@ -79,7 +79,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
     {normal_text:Second anchor in text }
     *normal_command@anchor C1 l31
     |target_identifier:{second-anchor-in-flushright}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:second anchor in flushright}
       {ignorable_delimiter:}}

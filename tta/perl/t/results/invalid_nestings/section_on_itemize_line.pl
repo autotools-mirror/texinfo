@@ -16,7 +16,7 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@minus C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after: }
@@ -36,7 +36,7 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@minus C1 l3
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: aa}

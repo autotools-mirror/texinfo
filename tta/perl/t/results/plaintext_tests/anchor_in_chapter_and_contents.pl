@@ -51,7 +51,7 @@ $result_tree_text{'anchor_in_chapter_and_contents'} = '*document_root C5
     {normal_text:Chapter }
     *normal_command@anchor C1 l7
     |target_identifier:{point}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:point}
       {ignorable_delimiter:}}

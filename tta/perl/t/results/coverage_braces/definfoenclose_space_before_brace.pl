@@ -23,7 +23,7 @@ $result_tree_text{'definfoenclose_space_before_brace'} = '*document_root C1
    |infoenclose_begin:{;}
    |infoenclose_end:{!}
     {space_after_cmd_before_arg: }
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:h}
      {ignorable_delimiter:}}

@@ -88,7 +88,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
    *paragraph C1
     {normal_text:In float\\n}
    *normal_command@shortcaption C1 l16
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:shortcaption! After punc}
@@ -118,7 +118,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
    *paragraph C1
     {normal_text:In float with caption.\\n}
    *normal_command@caption C1 l21
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:caption! After punc}
@@ -157,7 +157,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@titlefont C1 l30
   |global_command_number:{1}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:titlefont! After punc}
     {ignorable_delimiter:}}

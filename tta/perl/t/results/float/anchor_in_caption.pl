@@ -53,13 +53,13 @@ $result_tree_text{'anchor_in_caption'} = '*document_root C3
    *paragraph C1
     {normal_text:In float.\\n}
    *normal_command@caption C1 l8
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C2
       {normal_text:in caption}
       *normal_command@anchor C1 l8
       |target_identifier:{in-anchor}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:in anchor}
         {ignorable_delimiter:}}

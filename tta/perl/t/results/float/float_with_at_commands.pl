@@ -49,7 +49,7 @@ $result_tree_text{'float_with_at_commands'} = '*document_root C1
       {normal_text:e}
     {normal_text:e.\\n}
    *normal_command@caption C1 l4
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C5
       {normal_text:La premi}

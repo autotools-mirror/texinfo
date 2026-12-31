@@ -13,7 +13,7 @@ $result_tree_text{'empty_accent'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@` C1 l1
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}

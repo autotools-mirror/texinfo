@@ -22,7 +22,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
      {normal_text:Copying.\\n}
      *normal_command@anchor C1 l5
      |target_identifier:{Copying-information}
-      *brace_arg C3
+      *argument C3
       |element_region:{copying}
        {ignorable_delimiter:{}
        {normal_text:Copying information}
@@ -66,7 +66,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l17
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Copying-information}
      {ignorable_delimiter:{}

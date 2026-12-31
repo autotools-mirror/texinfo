@@ -38,7 +38,7 @@ $result_tree_text{'footnotestyle_separate_html_text_no_monolithic'} = '*document
    {normal_text:In top}
    *normal_command@footnote C1 l5
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Additional text}

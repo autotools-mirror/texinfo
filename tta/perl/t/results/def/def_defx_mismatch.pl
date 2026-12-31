@@ -34,7 +34,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l1
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:arg}
          {ignorable_delimiter:}}
@@ -42,7 +42,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@dots C1 l1
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
      {ignorable_space_after:\\n}

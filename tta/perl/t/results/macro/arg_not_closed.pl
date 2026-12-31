@@ -37,7 +37,7 @@ $result_tree_text{'arg_not_closed'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1><p:5>
     >*macro_call@foo C1
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:something\\n}
    >macro_expansion<end;1><p:8>

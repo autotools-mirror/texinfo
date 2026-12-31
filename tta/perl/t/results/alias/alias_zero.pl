@@ -20,7 +20,7 @@ $result_tree_text{'alias_zero'} = '*document_root C1
   *paragraph C2
    *normal_command@strong C1 l2
    |alias_of:{0}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:g}
      {ignorable_delimiter:}}

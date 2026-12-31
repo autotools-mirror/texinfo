@@ -16,7 +16,7 @@ $result_tree_text{'command_not_closed_in_documentencoding'} = '*document_root C1
     *line_arg C2
      {ignorable_leading_space: }
      *normal_command@strong C1 l1
-      *brace_arg C1
+      *argument C1
        {ignorable_delimiter:{}
 ';
 

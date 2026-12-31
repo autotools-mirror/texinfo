@@ -15,7 +15,7 @@ $result_tree_text{'empty_center_with_arg'} = '*document_root C1
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@w C1 l1
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {ignorable_space_after:\\n}

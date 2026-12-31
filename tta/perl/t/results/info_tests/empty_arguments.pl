@@ -15,22 +15,22 @@ $result_tree_text{'empty_arguments'} = '*document_root C1
   *preamble
   *paragraph C6
    *normal_command@strong C1 l2
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@uref C2 l3
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:{}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:,}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@abbr C2 l4
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:a}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:,}
      {ignorable_delimiter:}}
    {normal_text:\\n}

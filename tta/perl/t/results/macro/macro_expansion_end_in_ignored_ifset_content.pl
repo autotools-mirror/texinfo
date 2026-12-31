@@ -31,7 +31,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@beginifsetcontent C1
-     >*brace_arg
+     >*argument
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifset C4 l6:@beginifsetcontent
      >*arguments_line C1

@@ -53,7 +53,7 @@ $result_tree_text{'link'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C1 l11
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{One}
      {ignorable_delimiter:{}
@@ -63,12 +63,12 @@ $result_tree_text{'link'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C2 l13
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{One}
      {ignorable_delimiter:{}
      {normal_text:One}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
@@ -87,7 +87,7 @@ $result_tree_text{'link'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C1 l18
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{One}
      {ignorable_delimiter:{}
@@ -97,12 +97,12 @@ $result_tree_text{'link'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C2 l20
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{One}
      {ignorable_delimiter:{}
      {normal_text:One}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
@@ -114,13 +114,13 @@ $result_tree_text{'link'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C3 l24
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:Introduction}
-    *brace_arg C1
+    *argument C1
      {ignorable_delimiter:,}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:bash}
      {ignorable_delimiter:}}
@@ -128,14 +128,14 @@ $result_tree_text{'link'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C3 l26
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:Introduction}
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:,}
      {normal_text:Bash}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:bash}
      {ignorable_delimiter:}}

@@ -36,7 +36,7 @@ This: [U0]
   {empty_line:\\n}
   *normal_command@titlefont C1 l6
   |global_command_number:{1}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:Title titlefont}
     {ignorable_delimiter:}}

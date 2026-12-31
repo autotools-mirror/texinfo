@@ -58,7 +58,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;1><p:1>
    >*macro_call@codekbdmacro C1
-    >*brace_arg
+    >*argument
   *normal_command@table C3 l25:@codekbdmacro
   |command_as_argument_kbd_code:{1}
    *arguments_line C1
@@ -88,7 +88,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      {ignorable_leading_space: }
      *normal_command@kbd C1 l25:@codekbdmacro
      |kbd_code:{1}
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -140,7 +140,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
       {ignorable_leading_space: }
       *normal_command@kbd C1 l25:@codekbdmacro
       |kbd_code:{1}
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
@@ -181,7 +181,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
    >*macro_call@codekbdmacro C1
-    >*brace_arg
+    >*argument
   *normal_command@table C3 l31:@codekbdmacro
   |command_as_argument_kbd_code:{1}
    *arguments_line C1
@@ -211,7 +211,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      {ignorable_leading_space: }
      *normal_command@kbd C1 l31:@codekbdmacro
      |kbd_code:{1}
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -259,7 +259,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *line_arg C3
       {ignorable_leading_space: }
       *normal_command@kbd C1 l31:@codekbdmacro
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
@@ -300,7 +300,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;3><p:1>
    >*macro_call@codekbdmacro C1
-    >*brace_arg
+    >*argument
   *normal_command@table C3 l37:@codekbdmacro
    *arguments_line C1
     *line_arg C3
@@ -326,7 +326,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@kbd C1 l37:@codekbdmacro
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -374,7 +374,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *line_arg C3
       {ignorable_leading_space: }
       *normal_command@kbd C1 l37:@codekbdmacro
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {ignorable_space_after:\\n}

@@ -40,7 +40,7 @@ $result_tree_text{'parenthesis_in_node_name_explicit_refs'} = '*document_root C7
     |normalized_target:{One_003a}
      {normal_text:One}
      *normal_command@asis C1 l7
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text::}
        {ignorable_delimiter:}}
@@ -114,7 +114,7 @@ $result_tree_text{'parenthesis_in_node_name_explicit_refs'} = '*document_root C7
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@asis C1
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:(}
       {ignorable_delimiter:}}
@@ -135,7 +135,7 @@ $result_tree_text{'parenthesis_in_node_name_explicit_refs'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l20
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{_0028Two_0029}
      {ignorable_delimiter:{}

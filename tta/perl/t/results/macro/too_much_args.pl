@@ -42,9 +42,9 @@ $result_tree_text{'too_much_args'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@twoargs C2
-     >*brace_arg C1
+     >*argument C1
       >{raw:one}
-     >*brace_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:two, three}
    {normal_text:second arg: two, three.\\n}

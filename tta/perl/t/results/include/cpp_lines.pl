@@ -26,7 +26,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    {empty_line:\\n}
   *paragraph C2
    *normal_command@email C1 g_f:l68
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:before top}
      {ignorable_delimiter:}}
@@ -86,7 +86,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C1 g_f:l57
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:after lacro def}
      {ignorable_delimiter:}}
@@ -97,12 +97,12 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@macr C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;1><p:12>
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C1 g_f:l61
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:after macro call}
      {ignorable_delimiter:}}
@@ -127,7 +127,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C1 g_f:l68
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:after macrotwo def}
      {ignorable_delimiter:}}
@@ -138,14 +138,14 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call@macrtwo C1
-     >*brace_arg
+     >*argument
    {normal_text:# line 666 "x"\\n}
    >SOURCEMARKS
    >macro_expansion<end;2><p:14>
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C1 g_f:l72
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:after macrotwo call}
      {ignorable_delimiter:}}
@@ -165,7 +165,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C1 inc:l10
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in}
      {ignorable_delimiter:}}
@@ -176,7 +176,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   >include<end;1><p:1>
   *paragraph C2
    *normal_command@email C1 g_f:l75
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:after inc}
      {ignorable_delimiter:}}
@@ -184,7 +184,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 g_f:l77
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw:\\n}
@@ -195,7 +195,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C1 g_f:l81
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:after verb}
      {ignorable_delimiter:}}
@@ -205,7 +205,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    {normal_text:a}
    *normal_command@footnote C1 g_f:l83
    |global_command_number:{1}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      >SOURCEMARKS
@@ -219,7 +219,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    {normal_text:a}
    *normal_command@footnote C1 footnote:l28
    |global_command_number:{2}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      >SOURCEMARKS
@@ -233,13 +233,13 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C2 footnote2:l40
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {ignorable_leading_space: \\n}
      >SOURCEMARKS
      >line_directive<8><p:2>{#line 50 "email1"\\n}
      {normal_text:etext1}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
      >SOURCEMARKS
@@ -251,12 +251,12 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C2 email2:l64
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      {ignorable_leading_space: }
      {normal_text:no line directive mail space}
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
      {ignorable_leading_space: }
@@ -267,14 +267,14 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C2 email2:l69
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space: \\n}
      >SOURCEMARKS
      >line_directive<10><p:2>{#line 50 "email11"\\n}
      {ignorable_leading_space: }
      {normal_text:mail space}
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space:\\n}
      >SOURCEMARKS
@@ -287,7 +287,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C1
    *normal_command@email C1 email12:l64
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {ignorable_leading_space: \\n}
      >SOURCEMARKS

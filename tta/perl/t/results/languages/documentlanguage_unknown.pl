@@ -151,7 +151,7 @@ $result_tree_text{'documentlanguage_unknown'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 documentlanguage.texi:l30
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{chapter}
      {ignorable_delimiter:{}

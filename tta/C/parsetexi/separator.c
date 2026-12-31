@@ -71,7 +71,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
       if (cmd == CM_verb)
         {
           static char *alloc_line;
-          arg = new_element (ET_brace_arg);
+          arg = new_element (ET_argument);
           add_to_element_contents (current, arg);
           current = arg;
           ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
@@ -109,7 +109,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
           ELEMENT *space_e;
           int n;
 
-          arg = new_element (ET_brace_arg);
+          arg = new_element (ET_argument);
           add_to_element_contents (current, arg);
           current = arg;
           ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
@@ -161,7 +161,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
           else if (parsed_command_data(cmd).flags & CF_math)
             push_context (ct_math, cmd);
 
-          arg = new_element (ET_brace_arg);
+          arg = new_element (ET_argument);
           add_to_element_contents (current, arg);
           current = arg;
           ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
@@ -255,7 +255,9 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
   /* For footnote and caption closing, when there is a paragraph inside.
      This makes the brace command the parent element. */
   if (current->e.c->parent
-      && current->e.c->parent->type == ET_brace_arg
+      && current->e.c->parent->type == ET_argument
+      && parsed_command_data(current->e.c->parent->e.c->parent->e.c->cmd).flags
+                                                    & CF_brace
       && parsed_command_data(current->e.c->parent->e.c->parent->e.c->cmd).data
                                                     == BRACE_context
       && current->type == ET_paragraph)

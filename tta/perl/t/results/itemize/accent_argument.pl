@@ -36,7 +36,7 @@ $result_tree_text{'accent_argument'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@~ C1 l5
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:e}
        {ignorable_delimiter:}}

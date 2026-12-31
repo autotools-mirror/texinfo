@@ -15,7 +15,7 @@ $result_tree_text{'footnote_ending_on_empty_line_spaces'} = '*document_root C1
    {normal_text:text}
    *normal_command@footnote C1 l1
    |global_command_number:{1}
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      *paragraph C1

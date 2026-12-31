@@ -13,16 +13,16 @@ $result_tree_text{'commands_in_email'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@email C1 l1
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:{}
      {normal_text:endots }
      *normal_command@enddots C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@code C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in code}
        {ignorable_delimiter:}}

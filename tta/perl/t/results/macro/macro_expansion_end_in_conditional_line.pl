@@ -39,7 +39,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_line'} = '*document_root C
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
     >*macro_call@begincond C1
-     >*brace_arg
+     >*argument
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l7:@begincond
      >*arguments_line C1

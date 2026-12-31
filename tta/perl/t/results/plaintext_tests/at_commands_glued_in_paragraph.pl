@@ -17,23 +17,23 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    {normal_text:.\\n}
    {normal_text:TeX}
    *normal_command@TeX C1 l2
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:TeX.\\n}
    {normal_text:code}
    *normal_command@code C1 l3
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in code}
      {ignorable_delimiter:}}
    {normal_text:code.\\n}
    {normal_text:acronym}
    *normal_command@acronym C2 l4
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:ABC}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:aaa bb cc}
@@ -41,17 +41,17 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    {normal_text:acronym.\\n}
    {normal_text:acronym2}
    *normal_command@acronym C1 l5
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:ABC}
      {ignorable_delimiter:}}
    {normal_text:acronym.\\n}
    {normal_text:email}
    *normal_command@email C2 l6
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:somebody}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:mali}
@@ -59,7 +59,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    {normal_text:email.\\n}
    {normal_text:ref}
    *normal_command@ref C1 l7
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}
@@ -69,7 +69,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    {normal_text:Foornote}
    *normal_command@footnote C1 l8
    |global_command_number:{1}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:in footnote}
@@ -77,10 +77,10 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    {normal_text:after footnote.\\n}
    {normal_text:accent}
    *normal_command@^ C1 l9
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@dotless C1 l9
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:i}
        {ignorable_delimiter:}}
@@ -104,7 +104,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    {normal_text:anchor}
    *normal_command@anchor C1 l13
    |target_identifier:{anchor}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:anchor}
      {ignorable_delimiter:}}

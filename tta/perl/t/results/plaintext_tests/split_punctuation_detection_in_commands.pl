@@ -14,28 +14,28 @@ $result_tree_text{'split_punctuation_detection_in_commands'} = '*document_root C
   *paragraph C8
    {normal_text:Before }
    *normal_command@asis C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:B}
      {ignorable_delimiter:}}
    *normal_command@asis C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:)}
      {ignorable_delimiter:}}
    *normal_command@asis C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:.}
      {ignorable_delimiter:}}
    {normal_text:]]? Afte}
    *normal_command@strong C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:R}
      {ignorable_delimiter:}}
    *normal_command@emph C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:"!}
      {ignorable_delimiter:}}

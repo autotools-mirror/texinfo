@@ -186,7 +186,7 @@ remove_def_types (ELEMENT *element)
 
   if (element->e.c->contents.number
       && element->e.c->contents.list[0]->type == ET_bracketed_arg)
-    element->e.c->contents.list[0]->type = ET_brace_arg;
+    element->e.c->contents.list[0]->type = ET_argument;
 }
 
 static void

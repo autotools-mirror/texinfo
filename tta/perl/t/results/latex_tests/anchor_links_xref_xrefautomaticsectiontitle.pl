@@ -24,7 +24,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    {normal_text:In node before\\n}
    *normal_command@anchor C1 l4
    |target_identifier:{anch_003a-in-node-before}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:anch: in node before}
      {ignorable_delimiter:}}
@@ -51,7 +51,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    {normal_text:in node Top\\n}
    *normal_command@anchor C1 l10
    |target_identifier:{anch_003a-in-node-top}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:anch: in node top}
      {ignorable_delimiter:}}
@@ -70,7 +70,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    {normal_text:in node after\\n}
    *normal_command@anchor C1 l15
    |target_identifier:{anch_003a-in-node-after}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:anch: in node after}
      {ignorable_delimiter:}}
@@ -98,7 +98,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    {normal_text:in chap\\n}
    *normal_command@anchor C1 l21
    |target_identifier:{anch_003a-in-chap}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:anch: in chap}
      {ignorable_delimiter:}}
@@ -113,7 +113,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
     {ignorable_space_after:\\n}
   *paragraph C8
    *normal_command@xref C1 l24
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anch_003a-in-node-before}
      {ignorable_delimiter:{}
@@ -121,7 +121,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l25
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anch_003a-in-node-top}
      {ignorable_delimiter:{}
@@ -129,7 +129,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l26
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anch_003a-in-node-after}
      {ignorable_delimiter:{}
@@ -137,7 +137,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l27
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anch_003a-in-chap}
      {ignorable_delimiter:{}
@@ -154,7 +154,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
     {ignorable_space_after:\\n}
   *paragraph C8
    *normal_command@xref C1 l30
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anch_003a-in-node-before}
      {ignorable_delimiter:{}
@@ -162,7 +162,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l31
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anch_003a-in-node-top}
      {ignorable_delimiter:{}
@@ -170,7 +170,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l32
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anch_003a-in-node-after}
      {ignorable_delimiter:{}
@@ -178,7 +178,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l33
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{anch_003a-in-chap}
      {ignorable_delimiter:{}

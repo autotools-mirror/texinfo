@@ -13,7 +13,7 @@ $result_tree_text{'raw_expanded_in_style'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@code C1 l1
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {normal_text:\\n}
      *normal_command@html C3 l2

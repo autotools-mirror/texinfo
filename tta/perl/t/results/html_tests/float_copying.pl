@@ -46,20 +46,20 @@ $result_tree_text{'float_copying'} = '*document_root C6
       {normal_text:the author abandon his copyright.\\n}
      {empty_line:\\n}
      *normal_command@caption C1 float_copying.texi:l12
-      *brace_arg C8
+      *argument C8
        {ignorable_delimiter:{}
        *paragraph C3
         {normal_text:The Public Domain notice}
         *normal_command@footnote C1 float_copying.texi:l12
         |global_command_number:{1}
-         *brace_arg C10
+         *argument C10
           {ignorable_delimiter:{}
           {ignorable_leading_space:\\n}
           *paragraph C3
            {normal_text:The caption copying footnote\\n}
            *normal_command@anchor C1 float_copying.texi:l14
            |target_identifier:{caption-copying-footnote-anchor}
-            *brace_arg C3
+            *argument C3
             |element_region:{copying}
              {ignorable_delimiter:{}
              {normal_text:caption copying footnote anchor}
@@ -84,7 +84,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
           *paragraph C3
            {normal_text:see }
            *normal_command@ref C1 float_copying.texi:l19
-            *brace_arg C3
+            *argument C3
             |node_content:A{1|1}
             |normalized_target:{Copying-and-floats}
              {ignorable_delimiter:{}
@@ -97,7 +97,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
        {empty_line:\\n}
        *normal_command@anchor C1 float_copying.texi:l23
        |target_identifier:{public-domain-anchor}
-        *brace_arg C3
+        *argument C3
         |element_region:{copying}
          {ignorable_delimiter:{}
          {normal_text:public domain anchor}
@@ -160,7 +160,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
   *paragraph C3
    {normal_text:See the caption }
    *normal_command@ref C1 float_copying.texi:l35
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{public-domain-anchor}
      {ignorable_delimiter:{}
@@ -171,7 +171,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
   *paragraph C3
    {normal_text:See the float }
    *normal_command@ref C1 float_copying.texi:l37
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{public-domain}
      {ignorable_delimiter:{}
@@ -231,7 +231,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
   *paragraph C3
    {normal_text:See the caption }
    *normal_command@ref C1 float_copying.texi:l51
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{public-domain-anchor}
      {ignorable_delimiter:{}
@@ -242,7 +242,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
   *paragraph C3
    {normal_text:See the float }
    *normal_command@ref C1 float_copying.texi:l53
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{public-domain}
      {ignorable_delimiter:{}

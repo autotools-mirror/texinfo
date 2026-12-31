@@ -21,7 +21,7 @@ $result_tree_text{'empty_deftypeop_name'} = '*document_root C1
       *def_line_arg C2
        {normal_text:Command}
        *normal_command@code C1 l1
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:com}
          {ignorable_delimiter:}}
@@ -30,7 +30,7 @@ $result_tree_text{'empty_deftypeop_name'} = '*document_root C1
       *bracketed_arg C2 l1
        {normal_text:Window}
        *normal_command@code C1 l1
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:int}
          {ignorable_delimiter:}}
@@ -39,7 +39,7 @@ $result_tree_text{'empty_deftypeop_name'} = '*document_root C1
       *def_line_arg C2
        {normal_text:expose}
        *normal_command@var C1 l1
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:exp}
          {ignorable_delimiter:}}

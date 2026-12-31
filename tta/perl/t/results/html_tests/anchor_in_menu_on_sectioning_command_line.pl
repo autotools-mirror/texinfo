@@ -29,7 +29,7 @@ $result_tree_text{'anchor_in_menu_on_sectioning_command_line'} = '*document_root
     {normal_text:chapter }
     *normal_command@anchor C1 l2
     |target_identifier:{ggg}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:ggg}
       {ignorable_delimiter:}}

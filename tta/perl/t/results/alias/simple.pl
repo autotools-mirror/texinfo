@@ -34,7 +34,7 @@ $result_tree_text{'simple'} = '*document_root C1
    {normal_text:Should be code: }
    *normal_command@code C1 l5
    |alias_of:{myalias}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:code}
      {ignorable_delimiter:}}
@@ -44,7 +44,7 @@ $result_tree_text{'simple'} = '*document_root C1
    {normal_text:Should be verb: }
    *normal_command@verb C1 l7
    |alias_of:{o-theralias}
-    *brace_arg C5
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_delimiter:!}
      {raw:verb}

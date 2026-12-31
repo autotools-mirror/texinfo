@@ -27,7 +27,7 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:1901}
      *normal_command@code C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:something}
        {ignorable_delimiter:}}
@@ -47,7 +47,7 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:unknown}
      *normal_command@TeX C1 l4
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -77,7 +77,7 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@TeX C1 l7
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {ignorable_space_after:\\n}

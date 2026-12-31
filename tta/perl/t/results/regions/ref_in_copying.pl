@@ -17,7 +17,7 @@ $result_tree_text{'ref_in_copying'} = '*document_root C5
       {ignorable_leading_space:\\n}
     *paragraph C2
      *normal_command@ref C1 l2
-      *brace_arg C3
+      *argument C3
       |node_content:A{1|1}
       |normalized_target:{GFDL}
        {ignorable_delimiter:{}

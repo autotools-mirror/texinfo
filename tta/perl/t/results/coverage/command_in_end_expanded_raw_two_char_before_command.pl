@@ -23,7 +23,7 @@ $result_tree_text{'command_in_end_expanded_raw_two_char_before_command'} = '*doc
       {ignorable_leading_space: }
       {normal_text:te}
       *normal_command@asis C1 l3
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text:x}

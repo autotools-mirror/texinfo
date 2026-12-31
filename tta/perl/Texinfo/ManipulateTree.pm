@@ -728,7 +728,7 @@ sub _new_asis_command_with_text($$$) {
     $new_command->{'parent'} = $parent;
   }
 
-  my $brace_arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
+  my $brace_arg = Texinfo::TreeElement::new({'type' => 'argument',
                                        'parent' => $new_command,
                                        'contents' => []});
 
@@ -773,7 +773,7 @@ sub _protect_text($$) {
             my $e = Texinfo::TreeElement::new({'cmdname' => 'comma',
                                             'type' => 'normal_command'});
             my $brace_arg
-              = Texinfo::TreeElement::new({'type' => 'brace_arg',
+              = Texinfo::TreeElement::new({'type' => 'argument',
                                            'parent' => $e});
             $e->{'contents'} = [$brace_arg];
             push @{$brace_arg->{'contents'}},

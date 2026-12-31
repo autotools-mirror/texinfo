@@ -58,7 +58,7 @@ $result_tree_text{'parenthesis_in_node_name_implicit_refs'} = '*document_root C7
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@asis C1
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:(}
       {ignorable_delimiter:}}

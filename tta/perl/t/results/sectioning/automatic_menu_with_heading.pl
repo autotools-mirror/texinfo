@@ -38,7 +38,7 @@ $result_tree_text{'automatic_menu_with_heading'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l6
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{heading-or-chapter}
      {ignorable_delimiter:{}

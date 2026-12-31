@@ -660,7 +660,7 @@ sub _convert($$;$) {
           $arg = '';
         } else {
           $arg = $self->_convert($element->{'contents'}->[0]);
-          if ($element->{'contents'}->[0]->{'type'} ne 'brace_arg') {
+          if ($element->{'contents'}->[0]->{'type'} ne 'argument') {
             push @$attributes, ['bracketed', 'off'];
           }
         }

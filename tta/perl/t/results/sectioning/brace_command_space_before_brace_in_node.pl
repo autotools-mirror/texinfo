@@ -36,37 +36,37 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {ignorable_leading_space: }
     *normal_command@atchar C2 l4
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@TeX C2 l4
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@exclamdown C2 l4
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@today C2 l4
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@AE C2 l4
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@~ C2 l4
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:e}
       {ignorable_delimiter:}}
@@ -85,37 +85,37 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {ignorable_leading_space: }
     *normal_command@atchar C2 l5
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@TeX C2 l5
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@exclamdown C2 l5
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@today C2 l5
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@AE C2 l5
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@~ C2 l5
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:e}
       {ignorable_delimiter:}}
@@ -136,37 +136,37 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text:s }
     *normal_command@atchar C2
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@TeX C2
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@exclamdown C2
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@today C2
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@AE C2
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@~ C2
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:e}
       {ignorable_delimiter:}}
@@ -186,37 +186,37 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text:s }
     *normal_command@atchar C2 l7
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@TeX C2 l7
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@exclamdown C2 l7
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@today C2 l7
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@AE C2 l7
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@~ C2 l7
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:e}
       {ignorable_delimiter:}}
@@ -235,10 +235,10 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {ignorable_leading_space: }
     *normal_command@acronym C3 l9
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:AAA}
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:fff}
@@ -246,7 +246,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@verb C2 l9
      {space_after_cmd_before_arg: }
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:{}
       {ignorable_delimiter:.}
       {raw: @ {} . }
@@ -255,21 +255,21 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@code C2 l9
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:code}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@r C2 l9
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:r}
       {ignorable_delimiter:}}
     {normal_text: 8.27}
     *normal_command@dmn C2 l9
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
@@ -283,10 +283,10 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {ignorable_leading_space: }
     *normal_command@acronym C3 l10
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:AAA}
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:fff}
@@ -294,7 +294,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@verb C2 l10
      {space_after_cmd_before_arg: }
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:{}
       {ignorable_delimiter:.}
       {raw: @ {} . }
@@ -303,21 +303,21 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@code C2 l10
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:code}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@r C2 l10
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:r}
       {ignorable_delimiter:}}
     {normal_text: 8.27}
     *normal_command@dmn C2 l10
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
@@ -333,10 +333,10 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text:s }
     *normal_command@acronym C3
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:AAA}
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:fff}
@@ -344,7 +344,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@verb C2
      {space_after_cmd_before_arg: }
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:{}
       {ignorable_delimiter:.}
       {raw: @ {} . }
@@ -353,27 +353,27 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@code C2
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:code}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@r C2
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:r}
       {ignorable_delimiter:}}
     {normal_text: 8}
     *normal_command@asis C1
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:.}
       {ignorable_delimiter:}}
     {normal_text:27}
     *normal_command@dmn C2
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
@@ -388,10 +388,10 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text:s }
     *normal_command@acronym C3 l12
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:AAA}
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:fff}
@@ -399,7 +399,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@verb C2 l12
      {space_after_cmd_before_arg: }
-     *brace_arg C5
+     *argument C5
       {ignorable_delimiter:{}
       {ignorable_delimiter:.}
       {raw: @ {} . }
@@ -408,21 +408,21 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@code C2 l12
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:code}
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@r C2 l12
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:r}
       {ignorable_delimiter:}}
     {normal_text: 8.27}
     *normal_command@dmn C2 l12
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
@@ -436,43 +436,43 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {ignorable_leading_space: }
     *normal_command@link C2 l14
      {space_after_cmd_before_arg: }
-     *brace_arg C15
+     *argument C15
      |node_content:A{1|13}
      |normalized_target:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
       {ignorable_delimiter:{}
       *normal_command@atchar C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@TeX C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@exclamdown C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@today C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@AE C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@~ C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:e}
         {ignorable_delimiter:}}
@@ -485,16 +485,16 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ref C2 l14
      {space_after_cmd_before_arg: }
-     *brace_arg C11
+     *argument C11
      |node_content:A{1|9}
      |normalized_target:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
       {ignorable_delimiter:{}
       *normal_command@acronym C3 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {normal_text:AAA}
-       *brace_arg C4
+       *argument C4
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
         {normal_text:fff}
@@ -502,7 +502,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {normal_text: }
       *normal_command@verb C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C5
+       *argument C5
         {ignorable_delimiter:{}
         {ignorable_delimiter:.}
         {raw: @ {} . }
@@ -511,21 +511,21 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {normal_text: }
       *normal_command@code C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:code}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@r C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:r}
         {ignorable_delimiter:}}
       {normal_text: 8.27}
       *normal_command@dmn C2 l14
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:in}
         {ignorable_delimiter:}}
@@ -540,43 +540,43 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {ignorable_leading_space: }
     *normal_command@link C2 l15
      {space_after_cmd_before_arg: }
-     *brace_arg C15
+     *argument C15
      |node_content:A{1|13}
      |normalized_target:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
       {ignorable_delimiter:{}
       *normal_command@atchar C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@TeX C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@exclamdown C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@today C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@AE C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@~ C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:e}
         {ignorable_delimiter:}}
@@ -589,16 +589,16 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ref C2 l15
      {space_after_cmd_before_arg: }
-     *brace_arg C11
+     *argument C11
      |node_content:A{1|9}
      |normalized_target:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
       {ignorable_delimiter:{}
       *normal_command@acronym C3 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {normal_text:AAA}
-       *brace_arg C4
+       *argument C4
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
         {normal_text:fff}
@@ -606,7 +606,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {normal_text: }
       *normal_command@verb C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C5
+       *argument C5
         {ignorable_delimiter:{}
         {ignorable_delimiter:.}
         {raw: @ {} . }
@@ -615,21 +615,21 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {normal_text: }
       *normal_command@code C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:code}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@r C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:r}
         {ignorable_delimiter:}}
       {normal_text: 8.27}
       *normal_command@dmn C2 l15
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:in}
         {ignorable_delimiter:}}
@@ -647,37 +647,37 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     *generic_container C13
      *normal_command@atchar C2
       {space_after_cmd_before_arg: }
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@TeX C2
       {space_after_cmd_before_arg: }
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@exclamdown C2
       {space_after_cmd_before_arg: }
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@today C2
       {space_after_cmd_before_arg: }
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@AE C2
       {space_after_cmd_before_arg: }
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@~ C2
       {space_after_cmd_before_arg: }
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:e}
        {ignorable_delimiter:}}
@@ -690,10 +690,10 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     *generic_container C11
      *normal_command@acronym C3
       {space_after_cmd_before_arg: }
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {normal_text:AAA}
-      *brace_arg C4
+      *argument C4
        {ignorable_delimiter:,}
        {ignorable_leading_space: }
        {normal_text:fff}
@@ -701,7 +701,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {normal_text: }
      *normal_command@verb C2
       {space_after_cmd_before_arg: }
-      *brace_arg C5
+      *argument C5
        {ignorable_delimiter:{}
        {ignorable_delimiter:.}
        {raw: @ {} . }
@@ -710,27 +710,27 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {normal_text: }
      *normal_command@code C2
       {space_after_cmd_before_arg: }
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:code}
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@r C2
       {space_after_cmd_before_arg: }
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:r}
        {ignorable_delimiter:}}
      {normal_text: 8}
      *normal_command@asis C1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:.}
        {ignorable_delimiter:}}
      {normal_text:27}
      *normal_command@dmn C2
       {space_after_cmd_before_arg: }
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:in}
        {ignorable_delimiter:}}
@@ -745,43 +745,43 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text:s }
     *normal_command@link C2 l17
      {space_after_cmd_before_arg: }
-     *brace_arg C15
+     *argument C15
      |node_content:A{1|13}
      |normalized_target:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
       {ignorable_delimiter:{}
       *normal_command@atchar C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@TeX C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@exclamdown C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@today C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@AE C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@~ C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:e}
         {ignorable_delimiter:}}
@@ -794,16 +794,16 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ref C2 l17
      {space_after_cmd_before_arg: }
-     *brace_arg C11
+     *argument C11
      |node_content:A{1|9}
      |normalized_target:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
       {ignorable_delimiter:{}
       *normal_command@acronym C3 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {normal_text:AAA}
-       *brace_arg C4
+       *argument C4
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
         {normal_text:fff}
@@ -811,7 +811,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {normal_text: }
       *normal_command@verb C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C5
+       *argument C5
         {ignorable_delimiter:{}
         {ignorable_delimiter:.}
         {raw: @ {} . }
@@ -820,21 +820,21 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {normal_text: }
       *normal_command@code C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:code}
         {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@r C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:r}
         {ignorable_delimiter:}}
       {normal_text: 8.27}
       *normal_command@dmn C2 l17
        {space_after_cmd_before_arg: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:in}
         {ignorable_delimiter:}}
@@ -849,14 +849,14 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {ignorable_leading_space: }
     *normal_command@link C4 l19
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:external}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:manuuuu}
@@ -864,15 +864,15 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ref C6 l19
      {space_after_cmd_before_arg: }
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:{}
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:This}
@@ -880,12 +880,12 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@link C4 l19
      {space_after_cmd_before_arg: }
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:{}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:lman}
@@ -900,14 +900,14 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {ignorable_leading_space: }
     *normal_command@link C4 l20
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:external}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:manuuuu}
@@ -915,15 +915,15 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ref C6 l20
      {space_after_cmd_before_arg: }
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:{}
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:This}
@@ -931,12 +931,12 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@link C4 l20
      {space_after_cmd_before_arg: }
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:{}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:lman}
@@ -970,14 +970,14 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text:s }
     *normal_command@link C4 l22
      {space_after_cmd_before_arg: }
-     *brace_arg C2
+     *argument C2
      |node_content:A{1|1}
       {ignorable_delimiter:{}
       {normal_text:external}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:manuuuu}
@@ -985,15 +985,15 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@ref C6 l22
      {space_after_cmd_before_arg: }
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:{}
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:,}
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:This}
@@ -1001,12 +1001,12 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *normal_command@link C4 l22
      {space_after_cmd_before_arg: }
-     *brace_arg C1
+     *argument C1
       {ignorable_delimiter:{}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C4
+     *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:lman}
@@ -1029,7 +1029,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     |infoenclose_begin:{;}
     |infoenclose_end:{:}
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:aphb}
       {ignorable_delimiter:}}
@@ -1045,7 +1045,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     |infoenclose_begin:{;}
     |infoenclose_end:{:}
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:aphb}
       {ignorable_delimiter:}}
@@ -1063,7 +1063,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     |infoenclose_begin:{;}
     |infoenclose_end:{:}
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:aphb}
       {ignorable_delimiter:}}
@@ -1080,7 +1080,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     |infoenclose_begin:{;}
     |infoenclose_end:{:}
      {space_after_cmd_before_arg: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:aphb}
       {ignorable_delimiter:}}

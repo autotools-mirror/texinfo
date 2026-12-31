@@ -62,14 +62,14 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *paragraph C1
     {normal_text:no type\\n}
    *normal_command@caption C1 l9
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:no type float}
      {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l10
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:short no type float}
@@ -99,14 +99,14 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *paragraph C1
     {normal_text:Something with\\n}
    *normal_command@caption C1 l15
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:with type float}
      {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l16
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:short with type float}
@@ -136,14 +136,14 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *paragraph C1
     {normal_text:In figure\\n}
    *normal_command@caption C1 l21
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:caption for figure}
      {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l22
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:short caption for figure}
@@ -169,7 +169,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C10
    *normal_command@xref C1 l27
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{no-type}
      {ignorable_delimiter:{}
@@ -177,70 +177,70 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C2 l28
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{no-type}
      {ignorable_delimiter:{}
      {normal_text:no type}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C3 l29
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{no-type}
      {ignorable_delimiter:{}
      {normal_text:no type}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C4 l30
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no type}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C5 l31
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:no type}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:five}
@@ -249,7 +249,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C10
    *normal_command@xref C1 l33
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{with-type}
      {ignorable_delimiter:{}
@@ -257,70 +257,70 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C2 l34
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{with-type}
      {ignorable_delimiter:{}
      {normal_text:with type}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C3 l35
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{with-type}
      {ignorable_delimiter:{}
      {normal_text:with type}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C4 l36
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:with type}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C5 l37
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:with type}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:five}
@@ -329,7 +329,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C10
    *normal_command@xref C1 l39
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{my-figure}
      {ignorable_delimiter:{}
@@ -337,70 +337,70 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C2 l40
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{my-figure}
      {ignorable_delimiter:{}
      {normal_text:my figure}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C3 l41
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{my-figure}
      {ignorable_delimiter:{}
      {normal_text:my figure}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C4 l42
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:my figure}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C5 l43
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
      {ignorable_delimiter:{}
      {normal_text:my figure}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:two}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:three}
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:four}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:five}

@@ -76,7 +76,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
       *def_arg C1
        *def_line_arg C1
         *normal_command@var C1 l9
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:arg}
           {ignorable_delimiter:}}
@@ -84,7 +84,7 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
       *def_arg C1
        *def_line_arg C1
         *normal_command@dots C1 l9
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:{}
           {ignorable_delimiter:}}
       {ignorable_space_after:\\n}

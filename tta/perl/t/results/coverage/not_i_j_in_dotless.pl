@@ -18,10 +18,10 @@ $result_tree_text{'not_i_j_in_dotless'} = '*document_root C1
      {normal_text:a}
    {normal_text: bc, }
    *normal_command@^ C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *normal_command@dotless C1 l1
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:q}
        {ignorable_delimiter:}}

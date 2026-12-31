@@ -27,7 +27,7 @@ $result_tree_text{'command_in_node_redirection_other_command'} = '*document_root
     {ignorable_leading_space: }
     {normal_text:t }
     *normal_command@r C1 l2
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:in r}
       {ignorable_delimiter:}}
@@ -35,10 +35,10 @@ $result_tree_text{'command_in_node_redirection_other_command'} = '*document_root
   {empty_line:\\n}
   *normal_command@anchor C1 l4
   |target_identifier:{gg}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     *normal_command@sansserif C1 l4
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:gg}
       {ignorable_delimiter:}}

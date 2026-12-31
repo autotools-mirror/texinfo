@@ -16,7 +16,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {ignorable_leading_space: }
     *normal_command@image C1 l1
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
@@ -28,7 +28,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:CCCC }
     *normal_command@image C1 l3
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
@@ -40,7 +40,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:fffffffffffffffffffffffffffffffffffffff }
     *normal_command@image C1 l5
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
@@ -52,7 +52,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:dddd }
     *normal_command@image C1 l7
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
@@ -67,7 +67,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:AAA\\n}
     *normal_command@image C1 l11
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
@@ -77,14 +77,14 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:BBB }
     *normal_command@image C1 l13
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
     {normal_text: gggg }
     *normal_command@image C1 l13
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
@@ -94,7 +94,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:HHH\\n}
     *normal_command@image C1 l16
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:figure}
       {ignorable_delimiter:}}
@@ -111,19 +111,19 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {ignorable_leading_space: }
     *normal_command@image C5 l19
     |input_encoding_name:{utf-8}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:figure}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
@@ -135,19 +135,19 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:CCCC }
     *normal_command@image C5 l21
     |input_encoding_name:{utf-8}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:figure}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
@@ -159,19 +159,19 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:fffffffffffffffffffffffffffffffffffffff }
     *normal_command@image C5 l23
     |input_encoding_name:{utf-8}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:figure}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
@@ -183,19 +183,19 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:dddd }
     *normal_command@image C5 l25
     |input_encoding_name:{utf-8}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:figure}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
@@ -210,19 +210,19 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:AAA\\n}
     *normal_command@image C5 l29
     |input_encoding_name:{utf-8}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:figure}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
@@ -232,38 +232,38 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:BBB }
     *normal_command@image C5 l31
     |input_encoding_name:{utf-8}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:figure}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
     {normal_text: gggg }
     *normal_command@image C5 l31
     |input_encoding_name:{utf-8}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:figure}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}
@@ -273,19 +273,19 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text:HHH\\n}
     *normal_command@image C5 l34
     |input_encoding_name:{utf-8}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {normal_text:figure}
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {normal_text:txt}
       {ignorable_delimiter:}}

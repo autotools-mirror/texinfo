@@ -53,13 +53,13 @@ $result_tree_text{'footnote_in_caption_and_error'} = '*document_root C3
    *paragraph C1
     {normal_text:In float.\\n}
    *normal_command@caption C1 l8
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      *paragraph C2
       {normal_text:in caption}
       *normal_command@footnote C1 l8
       |global_command_number:{1}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         *paragraph C2
          {normal_text:in footnote }

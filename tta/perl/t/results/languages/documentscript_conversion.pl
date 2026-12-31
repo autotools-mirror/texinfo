@@ -107,22 +107,22 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 l16
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}
      {normal_text:Top}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:f}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@abbr C2 l17
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:A}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Akl}
@@ -209,22 +209,22 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 l27
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}
      {normal_text:Top}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:s}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@abbr C2 l28
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:B}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Bkl}
@@ -248,22 +248,22 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 l33
-    *brace_arg C2
+    *argument C2
     |node_content:A{1|1}
     |normalized_target:{Top}
      {ignorable_delimiter:{}
      {normal_text:Top}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:t}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@abbr C2 l34
-    *brace_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {normal_text:C}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Ckl}

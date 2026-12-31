@@ -62,21 +62,21 @@ $result_tree_text{'paragraph_and_macro'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call@aempty C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;1>
    {empty_line:\\n}
    {empty_line:    \\n}
    >SOURCEMARKS
    >macro_expansion<start;2><p:2>
     >*macro_call@aempty C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;2><p:2>
    {empty_line:\\n}
    {spaces_before_paragraph: }
    >SOURCEMARKS
    >macro_expansion<start;3>
     >*macro_call@aempty C1
-     >*brace_arg
+     >*argument
    >macro_expansion<end;3>
   *paragraph C1
    {normal_text:text after empty.\\n}
@@ -85,21 +85,21 @@ $result_tree_text{'paragraph_and_macro'} = '*document_root C1
   >SOURCEMARKS
   >macro_expansion<start;4>
    >*macro_call@aspace C1
-    >*brace_arg
+    >*argument
   >macro_expansion<end;4><p:3>
   {empty_line:\\n}
   {empty_line:       \\n}
   >SOURCEMARKS
   >macro_expansion<start;5><p:2>
    >*macro_call@aspace C1
-    >*brace_arg
+    >*argument
   >macro_expansion<end;5><p:5>
   {empty_line:\\n}
   {spaces_before_paragraph:    }
   >SOURCEMARKS
   >macro_expansion<start;6>
    >*macro_call@aspace C1
-    >*brace_arg
+    >*argument
   >macro_expansion<end;6><p:3>
   *paragraph C1
    {normal_text:text after space.\\n}

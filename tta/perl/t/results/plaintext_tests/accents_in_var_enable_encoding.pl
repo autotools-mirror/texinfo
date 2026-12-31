@@ -22,7 +22,7 @@ $result_tree_text{'accents_in_var_enable_encoding'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@var C1 l3
-    *brace_arg C8
+    *argument C8
      {ignorable_delimiter:{}
      {normal_text:AA}
      *normal_command@, C1 l3
@@ -30,7 +30,7 @@ $result_tree_text{'accents_in_var_enable_encoding'} = '*document_root C1
        {normal_text:c}
      {normal_text: }
      *normal_command@u C1 l3
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:r}
        {ignorable_delimiter:}}

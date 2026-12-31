@@ -15,17 +15,17 @@ $result_tree_text{'inlinerawspaces'} = '*document_root C1
    {normal_text:A }
    *normal_command@inlineraw C2 l1
    |inline_index:{1}
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:plaintext}
      {ignorable_space_after: }
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:plaintext `` }
      *normal_command@lbracechar C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
      {normal_text: }
@@ -34,17 +34,17 @@ $result_tree_text{'inlinerawspaces'} = '*document_root C1
    *normal_command@inlineraw C3 l2
    |inline_index:{1}
     {space_after_cmd_before_arg: }
-    *brace_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:html}
      {ignorable_space_after: }
-    *brace_arg C6
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:in <i>}
      *normal_command@acronym C1 l2
-      *brace_arg C3
+      *argument C3
        {ignorable_delimiter:{}
        {normal_text:HTML}
        {ignorable_delimiter:}}

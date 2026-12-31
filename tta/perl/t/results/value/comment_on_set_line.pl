@@ -54,28 +54,28 @@ $result_tree_text{'comment_on_set_line'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1><p:1>{}
     >*normal_command@value C1
-     >*brace_arg C3
+     >*argument C3
       >{ignorable_delimiter:{}
       >{normal_text:x}
       >{ignorable_delimiter:}}
    >value_expansion<end;1><p:1>
    >value_expansion<start;2><p:5>{}
     >*normal_command@value C1
-     >*brace_arg C3
+     >*argument C3
       >{ignorable_delimiter:{}
       >{normal_text:y}
       >{ignorable_delimiter:}}
    >value_expansion<end;2><p:5>
    >value_expansion<start;3><p:9>{g}
     >*normal_command@value C1
-     >*brace_arg C3
+     >*argument C3
       >{ignorable_delimiter:{}
       >{normal_text:z}
       >{ignorable_delimiter:}}
    >value_expansion<end;3><p:10>
    >value_expansion<start;4><p:14>{a vv}
     >*normal_command@value C1
-     >*brace_arg C3
+     >*argument C3
       >{ignorable_delimiter:{}
       >{normal_text:t}
       >{ignorable_delimiter:}}

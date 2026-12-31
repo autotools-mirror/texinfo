@@ -229,7 +229,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@samp C1 l24
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:hhh}
       {ignorable_delimiter:}}
@@ -245,7 +245,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@kbd C1 l25
-     *brace_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {normal_text:hhh}
       {ignorable_delimiter:}}
@@ -254,7 +254,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
      *line_arg C4
       {ignorable_leading_space: }
       *normal_command@sc C1 l25
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:jjj}
         {ignorable_delimiter:}}
@@ -263,10 +263,10 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
        *line_arg C3
         {ignorable_leading_space: }
         *normal_command@email C2 l25
-         *brace_arg C2
+         *argument C2
           {ignorable_delimiter:{}
           {normal_text:jjj}
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:,}
           {normal_text:mymail}
           {ignorable_delimiter:}}
@@ -300,7 +300,7 @@ $result_tree_text{'sorted_subentries'} = '*document_root C7
         {normal_text:lll}
         {ignorable_space_after: }
         *normal_command@sortas C1 l27
-         *brace_arg C3
+         *argument C3
           {ignorable_delimiter:{}
           {normal_text:A}
           {ignorable_delimiter:}}

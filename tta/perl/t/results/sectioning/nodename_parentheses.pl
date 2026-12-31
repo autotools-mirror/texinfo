@@ -115,7 +115,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
   *paragraph C3
    {normal_text:Dummy link to }
    *normal_command@ref C1 l18
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{Node-_0028with-parentheses_0029}
      {ignorable_delimiter:{}
@@ -126,7 +126,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
   *paragraph C3
    {normal_text:Dummy link to }
    *normal_command@ref C1 l20
-    *brace_arg C3
+    *argument C3
     |node_content:A{1|1}
     |normalized_target:{_0028manual_0029node}
      {ignorable_delimiter:{}
@@ -157,7 +157,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@anchor C1 l27
   |target_identifier:{_0028manual_0029anchor}
-   *brace_arg C3
+   *argument C3
     {ignorable_delimiter:{}
     {normal_text:(manual)anchor}
     {ignorable_delimiter:}}

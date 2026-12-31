@@ -14,11 +14,11 @@ $result_tree_text{'footnote_in_command_not_closed'} = '*document_root C1
   *paragraph C2
    {normal_text:aaa}
    *normal_command@code C1 l1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:in code}
      *normal_command@footnote C1 l1
-      *brace_arg C2
+      *argument C2
        {ignorable_delimiter:{}
        *paragraph C1
         {normal_text:in footnote}

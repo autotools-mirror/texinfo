@@ -45,15 +45,15 @@ $result_tree_text{'protect_node_after_label_source_mark_in_protected'} = '*docum
    >SOURCEMARKS
    >macro_expansion<start;1><p:9>
     >*macro_call@vvv C1
-     >*brace_arg
+     >*argument
    *normal_command@asis C1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      >SOURCEMARKS
      >macro_expansion<end;1><p:2>
      >value_expansion<start;1><p:3>{,.}
       >*normal_command@value C1
-       >*brace_arg C3
+       >*argument C3
         >{ignorable_delimiter:{}
         >{normal_text:punct}
         >{ignorable_delimiter:}}
@@ -62,7 +62,7 @@ $result_tree_text{'protect_node_after_label_source_mark_in_protected'} = '*docum
      {ignorable_delimiter:}}
    {normal_text: and after}
    *normal_command@asis C1
-    *brace_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {normal_text:.}
      {ignorable_delimiter:}}

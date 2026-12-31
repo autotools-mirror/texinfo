@@ -30,7 +30,7 @@ $result_tree_text{'multitable_images'} = '*document_root C1
       {ignorable_leading_space:\\n}
       *normal_command@image C1 l3
       |input_encoding_name:{utf-8}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:figure}
         {ignorable_delimiter:}}
@@ -40,14 +40,14 @@ $result_tree_text{'multitable_images'} = '*document_root C1
        {normal_text:AA }
        *normal_command@image C1 l5
        |input_encoding_name:{utf-8}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:figure}
          {ignorable_delimiter:}}
        {normal_text: BB }
        *normal_command@image C1 l5
        |input_encoding_name:{utf-8}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:figure}
          {ignorable_delimiter:}}
@@ -61,7 +61,7 @@ $result_tree_text{'multitable_images'} = '*document_root C1
       {empty_line:\\n}
       *normal_command@image C1 l10
       |input_encoding_name:{utf-8}
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:{}
         {normal_text:figure}
         {ignorable_delimiter:}}
@@ -71,14 +71,14 @@ $result_tree_text{'multitable_images'} = '*document_root C1
        {normal_text:2A }
        *normal_command@image C1 l12
        |input_encoding_name:{utf-8}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:figure}
          {ignorable_delimiter:}}
        {normal_text: 2B }
        *normal_command@image C1 l12
        |input_encoding_name:{utf-8}
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:{}
          {normal_text:figure}
          {ignorable_delimiter:}}
@@ -94,19 +94,19 @@ $result_tree_text{'multitable_images'} = '*document_root C1
       {empty_line:\\n}
       *normal_command@image C5 l17
       |input_encoding_name:{utf-8}
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {normal_text:figure}
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:,}
         {normal_text:txt}
         {ignorable_delimiter:}}
@@ -116,38 +116,38 @@ $result_tree_text{'multitable_images'} = '*document_root C1
        {normal_text:ZZ }
        *normal_command@image C5 l19
        |input_encoding_name:{utf-8}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}
        {normal_text: YY }
        *normal_command@image C5 l19
        |input_encoding_name:{utf-8}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}
@@ -161,19 +161,19 @@ $result_tree_text{'multitable_images'} = '*document_root C1
       {empty_line:\\n}
       *normal_command@image C5 l24
       |input_encoding_name:{utf-8}
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:{}
         {normal_text:figure}
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
-       *brace_arg C2
+       *argument C2
         {ignorable_delimiter:,}
         {ignorable_leading_space: }
-       *brace_arg C3
+       *argument C3
         {ignorable_delimiter:,}
         {normal_text:txt}
         {ignorable_delimiter:}}
@@ -183,38 +183,38 @@ $result_tree_text{'multitable_images'} = '*document_root C1
        {normal_text:2Z }
        *normal_command@image C5 l26
        |input_encoding_name:{utf-8}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}
        {normal_text: 2Y }
        *normal_command@image C5 l26
        |input_encoding_name:{utf-8}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:{}
          {normal_text:figure}
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C2
+        *argument C2
          {ignorable_delimiter:,}
          {ignorable_leading_space: }
-        *brace_arg C3
+        *argument C3
          {ignorable_delimiter:,}
          {normal_text:txt}
          {ignorable_delimiter:}}

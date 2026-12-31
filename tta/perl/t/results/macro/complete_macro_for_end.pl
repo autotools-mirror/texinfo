@@ -33,7 +33,7 @@ $result_tree_text{'complete_macro_for_end'} = '*document_root C1
     >SOURCEMARKS
     >macro_expansion<start;1>
      >*macro_call@theend C1
-      >*brace_arg
+      >*argument
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l6:@theend
    |text_arg:{cartouche}
