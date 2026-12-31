@@ -20,8 +20,10 @@ $result_tree_text{'top_is_an_anchor_and_node'} = '*document_root C2
    {empty_line:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{Top}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:Top}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {some node}

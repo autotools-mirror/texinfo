@@ -1731,8 +1731,10 @@ sub _convert($$;$) {
         if (exists($Texinfo::Commands::inline_format_commands{$cmdname})) {
           my $format;
           if (defined($args->[0])) {
+            # FIXME use a function
             foreach my $content (@{$args->[0]->{'contents'}}) {
               if ($content->{'type'} ne 'ignorable_leading_space'
+                  and $content->{'type'} ne 'ignorable_delimiter'
                   and exists($content->{'text'})) {
                 $format = $content->{'text'};
                 last;

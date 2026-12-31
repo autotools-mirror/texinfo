@@ -25,10 +25,12 @@ $result_tree_text{'xml_protected_in_verb'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l5
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter:.}
      {raw: <i> }
      {ignorable_delimiter:.}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@verbatiminclude C1 l7

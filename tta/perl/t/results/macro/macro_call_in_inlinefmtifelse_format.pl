@@ -31,7 +31,8 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
    {normal_text:Toto }
    *normal_command@inlinefmtifelse C3 l5
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:tex}
      >SOURCEMARKS
      >macro_expansion<start;1><p:1>
@@ -39,11 +40,12 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
        >*brace_arg
     *elided_brace_command_arg C1
      {raw: before}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:after}
      >SOURCEMARKS
      >macro_expansion<end;1><p:5>
+     {ignorable_delimiter:}}
    {normal_text: done.\\n}
 ';
 

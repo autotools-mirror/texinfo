@@ -40,10 +40,12 @@ $result_tree_text{'top_no_sectioning_command'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@pxref C1 l6
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Top}
+     {ignorable_delimiter:{}
      {normal_text:Top}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

@@ -57,14 +57,18 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
     *table_definition C4
      *normal_command@anchor C1 l9
      |target_identifier:{foo}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:foo}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
      *paragraph C3
       {normal_text:Some text about }
       *normal_command@samp C1 l10
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:foo}
+        {ignorable_delimiter:}}
       {normal_text:\\n}
      {empty_line:\\n}
    *table_entry C2
@@ -77,14 +81,18 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
     *table_definition C4
      *normal_command@anchor C1 l13
      |target_identifier:{Foo}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:Foo}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
      *paragraph C3
       {normal_text:Some text about }
       *normal_command@samp C1 l14
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:Foo}
+        {ignorable_delimiter:}}
       {normal_text:\\n}
      {empty_line:\\n}
    *normal_command@end C1 l16
@@ -96,18 +104,22 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l18
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{foo}
+     {ignorable_delimiter:{}
      {normal_text:foo}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l20
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Foo}
+     {ignorable_delimiter:{}
      {normal_text:Foo}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

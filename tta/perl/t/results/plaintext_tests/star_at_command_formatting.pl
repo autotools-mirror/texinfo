@@ -75,19 +75,25 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
    {normal_text:text\\n}
    {normal_text:Followed by empty asis and a space }
    *normal_command@asis C1 l16:@mymacro
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: \\n}
    {normal_text:Followed by asis with space and a space }
    *normal_command@asis C1 l16:@mymacro
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text: }
+     {ignorable_delimiter:}}
    {normal_text: \\n}
    {normal_text:And now with * empty }
    *normal_command@@
    {normal_text:asis: }
    *normal_command@*
    *normal_command@asis C1 l16:@mymacro
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: \\n}
    {normal_text:And now with * asis with space }
    *normal_command@@
@@ -95,8 +101,10 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
    *normal_command@*
    {normal_text: }
    *normal_command@asis C1 l16:@mymacro
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text: }
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:And end para.\\n}
    >SOURCEMARKS
@@ -143,19 +151,25 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     {normal_text:text\\n}
     {normal_text:Followed by empty asis and a space }
     *normal_command@asis C1 l20:@mymacro
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text: \\n}
     {normal_text:Followed by asis with space and a space }
     *normal_command@asis C1 l20:@mymacro
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text: }
+      {ignorable_delimiter:}}
     {normal_text: \\n}
     {normal_text:And now with * empty }
     *normal_command@@
     {normal_text:asis: }
     *normal_command@*
     *normal_command@asis C1 l20:@mymacro
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text: \\n}
     {normal_text:And now with * asis with space }
     *normal_command@@
@@ -163,8 +177,10 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     *normal_command@*
     {normal_text: }
     *normal_command@asis C1 l20:@mymacro
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text: }
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     {normal_text:And end para.\\n}
     >SOURCEMARKS
@@ -218,19 +234,25 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     {normal_text:text\\n}
     {normal_text:Followed by empty asis and a space }
     *normal_command@asis C1 l25:@mymacro
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text: \\n}
     {normal_text:Followed by asis with space and a space }
     *normal_command@asis C1 l25:@mymacro
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text: }
+      {ignorable_delimiter:}}
     {normal_text: \\n}
     {normal_text:And now with * empty }
     *normal_command@@
     {normal_text:asis: }
     *normal_command@*
     *normal_command@asis C1 l25:@mymacro
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text: \\n}
     {normal_text:And now with * asis with space }
     *normal_command@@
@@ -238,8 +260,10 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     *normal_command@*
     {normal_text: }
     *normal_command@asis C1 l25:@mymacro
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text: }
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     {normal_text:And end para.\\n}
     >SOURCEMARKS

@@ -204,7 +204,8 @@ text_contents_to_plain_text (ELEMENT *e, int *superfluous_arg)
       if (type_data[e1->type].flags & TF_text)
         {
           if (e1->type == ET_ignorable_leading_space
-              || e1->type == ET_ignorable_space_after)
+              || e1->type == ET_ignorable_space_after
+              || e1->type == ET_ignorable_delimiter)
             continue;
           if (e1->e.text->end > 0)
             ADD(e1->e.text->text, e1->e.text->end);
@@ -807,6 +808,11 @@ merge_text (ELEMENT *current, const char *text, size_t len_text,
 
   enum element_type last_elt_type = last_element->type;
 
+  /* after a delimiter we are on a line or directly in a brace command
+     so no paragraph started */
+  if (last_elt_type == ET_ignorable_delimiter)
+    goto new_text;
+
   /* determine the number of leading characters in whitespace_chars */
   for (; leading_spaces < len_text
          && strchr (whitespace_chars, text[leading_spaces]);
@@ -1087,7 +1093,9 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
     {
       ELEMENT *content = current->e.c->contents.list[i];
 
-      if (type_data[content->type].flags & TF_text)
+      if (content->type == ET_ignorable_delimiter)
+        {}
+      else if (type_data[content->type].flags & TF_text)
         {
           ELEMENT *spaces_element
             = isolate_leading_spaces_element (ET_ignorable_leading_space,
@@ -1213,15 +1221,21 @@ new_value_element (enum command_id cmd, const char *flag,
                    int flag_len, ELEMENT *spaces_element)
 {
   ELEMENT *value_elt = new_command_element (cmd);
-  ELEMENT *brace_container = new_element (ET_brace_arg);
+  ELEMENT *argument = new_element (ET_brace_arg);
   /* occasionnally considered as text in conversion, so make it normal text */
   ELEMENT *value_text = new_text_element (ET_normal_text);
+  ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
+  ELEMENT *close_brace = new_text_element (ET_ignorable_delimiter);
+  text_append_n (open_brace->e.text, "{", 1);
+  text_append_n (close_brace->e.text, "}", 1);
 
+  add_to_contents_as_array (argument, open_brace);
   if (spaces_element)
     add_to_contents_as_array (value_elt, spaces_element);
   text_append_n (value_text->e.text, flag, flag_len);
-  add_to_element_contents (value_elt, brace_container);
-  add_to_contents_as_array (brace_container, value_text);
+  add_to_element_contents (value_elt, argument);
+  add_to_contents_as_array (argument, value_text);
+  add_to_contents_as_array (argument, close_brace);
   return value_elt;
 }
 
@@ -1813,12 +1827,8 @@ void
 process_verb_contents (ELEMENT *current, const char **line_inout)
 {
   const char *q;
-  const TEXT *delimiter = 0;
+  const TEXT *delimiter = get_verb_delimiter (current->e.c->parent);
   const char *line = *line_inout;
-
-  if (current->e.c->contents.number > 0
-      && current->e.c->contents.list[0]->type == ET_ignorable_delimiter)
-    delimiter = current->e.c->contents.list[0]->e.text;
 
   while (1)
     {

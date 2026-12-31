@@ -86,9 +86,11 @@ $result_tree_text{'customize_special_element'} = '*document_root C7
    {normal_text:Text}
    *normal_command@footnote C1 l15
    |global_command_number:{1}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:In footnote}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

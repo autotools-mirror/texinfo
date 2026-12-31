@@ -13,7 +13,8 @@ $result_tree_text{'empty_line_in_email'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@email C1 l1
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {ignorable_leading_space: \\n}
      {ignorable_leading_space:\\n}
   *paragraph C1
@@ -26,7 +27,7 @@ $result_tree_text{'empty_line_in_email'} = '*document_root C1
 
 $result_texis{'empty_line_in_email'} = '@email{ 
 
-}mail,
+mail,
 
 text
 ';

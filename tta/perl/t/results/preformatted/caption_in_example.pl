@@ -28,9 +28,11 @@ $result_tree_text{'caption_in_example'} = '*document_root C1
      {normal_text:in example \\n}
      {empty_line:\\n}
     *normal_command@caption C1 l6
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:caption}
+      {ignorable_delimiter:}}
     {ignorable_leading_space:}
     *preformatted C3
      {normal_text:\\n}

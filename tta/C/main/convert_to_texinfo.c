@@ -117,8 +117,11 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
                         {
                           if (arg_nr == 0)
                             {
-                              ADD("{");
-                              braces = 1;
+                              if (arg->type != ET_brace_arg)
+                                {
+                                  ADD("{");
+                                  braces = 1;
+                                }
                             }
                           else
                             ADD(",");

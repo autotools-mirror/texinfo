@@ -49,7 +49,8 @@ $result_tree_text{'comment_in_linemacro_call'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:out}
    *normal_command@code C1 l7:@lm
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {normal_text:\\n}
      {normal_text:something }
      *normal_command@comment C1
@@ -60,6 +61,7 @@ $result_tree_text{'comment_in_linemacro_call'} = '*document_root C1
      {normal_text:out\\n}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:3>
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:next\\n}
 ';

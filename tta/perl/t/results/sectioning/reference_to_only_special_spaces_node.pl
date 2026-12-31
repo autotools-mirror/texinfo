@@ -50,14 +50,16 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C2 reference_to_only_special_spaces_node.texi:l8
-    *brace_arg C2
-    |node_content:A{1|1}
+    *brace_arg C3
+    |node_content:A{2|2}
     |normalized_target:{_2002_2003_2002}
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:   }
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:   }
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 reference_to_only_special_spaces_node.texi:l10 {@code{   }}
@@ -66,8 +68,10 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@code C1 reference_to_only_special_spaces_node.texi:l10
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:   }
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
  *normal_command@chapter C5 reference_to_only_special_spaces_node.texi:l11 {@code{EN QUAD| | EM QUAD| | EN SPACE| |}}
  |section_heading_number:{2}
@@ -77,23 +81,31 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@code C1 reference_to_only_special_spaces_node.texi:l11
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:EN QUAD| | EM QUAD| | EN SPACE| |}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C2 reference_to_only_special_spaces_node.texi:l13
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{_2002_2003_2002}
-     *normal_command@code C1 reference_to_only_special_spaces_node.texi:l13
-      *brace_arg C1
-       {normal_text:   }
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{_2002_2003_2002}
+     {ignorable_delimiter:{}
+     *normal_command@code C1 reference_to_only_special_spaces_node.texi:l13
+      *brace_arg C3
+       {ignorable_delimiter:{}
+       {normal_text:   }
+       {ignorable_delimiter:}}
+    *brace_arg C3
      {ignorable_leading_space: }
      *normal_command@code C1 reference_to_only_special_spaces_node.texi:l13
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:   }
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   {empty_line:\\n}

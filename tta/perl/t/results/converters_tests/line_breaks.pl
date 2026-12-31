@@ -116,17 +116,19 @@ $result_tree_text{'line_breaks'} = '*document_root C5
      *paragraph C3
       {normal_text:Text, }
       *normal_command@ref C2 l19
-       *brace_arg C3
-       |node_content:A{0|2}
+       *brace_arg C4
+       |node_content:A{1|3}
        |normalized_target:{a-new-node}
+        {ignorable_delimiter:{}
         {normal_text:a }
         *normal_command@*
         {normal_text: new node}
-       *brace_arg C4
+       *brace_arg C5
         {ignorable_leading_space: }
         {normal_text:a }
         *normal_command@*
         {normal_text: something}
+        {ignorable_delimiter:}}
       {normal_text:.\\n}
    *normal_command@end C1 l20
    |text_arg:{table}
@@ -178,12 +180,14 @@ $result_tree_text{'line_breaks'} = '*document_root C5
    {empty_line:\\n}
    *paragraph C2
     *normal_command@xref C1 l33
-     *brace_arg C3
-     |node_content:A{0|2}
+     *brace_arg C5
+     |node_content:A{1|3}
      |normalized_target:{a-new-node}
+      {ignorable_delimiter:{}
       {normal_text:a }
       *normal_command@*
       {normal_text: new node}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
    *normal_command@end C1 l34
    |text_arg:{flushright}

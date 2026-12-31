@@ -38,13 +38,17 @@ $result_tree_text{'css_in_node_redirection_page'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C4
    *normal_command@sansserif C1 l6
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:SANS}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@anchor C1 l7
    |target_identifier:{spot}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:spot}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
 ';
 

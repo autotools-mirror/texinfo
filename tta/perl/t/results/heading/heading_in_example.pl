@@ -24,8 +24,10 @@ $result_tree_text{'heading_in_example'} = '*document_root C1
      *normal_command@@
      {normal_text: }
      *normal_command@emph C1 l2
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:heading}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l3
    |text_arg:{example}

@@ -13,60 +13,92 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
   *preamble
   *paragraph C16
    *normal_command@code C1 l1
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:aA }
      *normal_command@kbd C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:fg}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@code C1 l2
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:cc }
      *normal_command@code C1 l2
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:gg}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@command C1 l3
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:in command }
      *normal_command@kbd C1 l3
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:fg}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l4
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:in code }
      *normal_command@command C1 l4
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in command}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@samp C1 l5
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:in samp }
      *normal_command@code C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in code}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l6
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:in code }
      *normal_command@samp C1 l6
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in samp}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@var C1 l7
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:in var }
      *normal_command@code C1 l7
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in code}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l8
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:in code }
      *normal_command@var C1 l8
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in var}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l10
@@ -75,61 +107,93 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *preformatted C18
     *normal_command@code C1 l11
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in code}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l12
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:aA }
       *normal_command@kbd C1 l12
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:fg}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@kbd C1 l13
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:hh}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@command C1 l14
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in command }
       *normal_command@kbd C1 l14
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:fg}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l15
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in code }
       *normal_command@command C1 l15
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in command}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@samp C1 l16
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in samp }
       *normal_command@code C1 l16
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in code}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l17
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in code }
       *normal_command@samp C1 l17
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in samp}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@var C1 l18
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in var }
       *normal_command@code C1 l18
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in code}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l19
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in code }
       *normal_command@var C1 l19
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in var}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    *normal_command@end C1 l20
    |text_arg:{example}
@@ -144,57 +208,87 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *preformatted C16
     *normal_command@kbd C1 l23
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in disp}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l24
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:aA }
       *normal_command@kbd C1 l24
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:fg}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@command C1 l25
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in command }
       *normal_command@kbd C1 l25
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:fg}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l26
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in code }
       *normal_command@command C1 l26
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in command}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@samp C1 l27
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in samp }
       *normal_command@code C1 l27
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in code}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l28
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in code }
       *normal_command@samp C1 l28
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in samp}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@var C1 l29
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in var }
       *normal_command@code C1 l29
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in code}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l30
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in code }
       *normal_command@var C1 l30
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in var}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    *normal_command@end C1 l31
    |text_arg:{display}

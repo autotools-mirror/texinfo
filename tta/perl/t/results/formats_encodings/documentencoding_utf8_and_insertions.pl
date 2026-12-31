@@ -23,8 +23,10 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
   *paragraph C5
    {normal_text:-- --- \'\' `` ` \' }
    *normal_command@code C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:in code}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@~ C1 l3
     *following_arg C1
@@ -38,8 +40,10 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
    *preformatted C5
     {normal_text:-- --- \'\' `` ` \' }
     *normal_command@code C1 l6
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in code}
+      {ignorable_delimiter:}}
     {normal_text:. }
     *normal_command@~ C1 l6
      *following_arg C1

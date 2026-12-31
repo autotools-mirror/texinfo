@@ -46,62 +46,78 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l11
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:end in code\\f}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l13
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:\\fbegin in code}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l15
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:middle\\f in code}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l17
   |target_identifier:{aa}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:aa}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\f}
   *paragraph C6
    {normal_text:something }
    *normal_command@email C2 l17
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {ignorable_leading_space:\\f}
      {normal_text:aaa}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: \\f }
      {normal_text:fff}
+     {ignorable_delimiter:}}
    *normal_command@footnote C1 l17
    |global_command_number:{1}
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      {spaces_before_paragraph:\\f }
      *paragraph C1
       {normal_text:f1 }
      {empty_line:\\f}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@footnote C1 l18
    |global_command_number:{2}
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {ignorable_leading_space: \\f }
      *paragraph C1
       {normal_text:gg}
      {empty_line:\\f}
      *paragraph C1
       {normal_text:jj}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l20
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{chap-node}
+     {ignorable_delimiter:{}
      {normal_text:chap\\fnode}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l22
@@ -130,8 +146,10 @@ $result_tree_text{'form_feeds'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C2
    *normal_command@indicateurl C1 l29
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text: \\f in indicateurl}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@deffn C4 l31
@@ -228,7 +246,8 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *paragraph C1
     {normal_text:a float\\n}
    *normal_command@caption C1 l38
-    *brace_arg C6
+    *brace_arg C8
+     {ignorable_delimiter:{}
      {ignorable_leading_space:\\f }
      *paragraph C1
       {normal_text:within }
@@ -237,11 +256,13 @@ $result_tree_text{'form_feeds'} = '*document_root C3
      *paragraph C1
       {normal_text:cation }
      {empty_line:\\f}
+     {ignorable_delimiter:}}
    {ignorable_leading_space: \\f }
    *paragraph C1
     {normal_text:Toto\\n}
    *normal_command@shortcaption C1 l39
-    *brace_arg C6
+    *brace_arg C8
+     {ignorable_delimiter:{}
      {ignorable_leading_space:\\f }
      *paragraph C1
       {normal_text:shc within }
@@ -250,6 +271,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
      *paragraph C1
       {normal_text:shortcaption }
      {empty_line:\\f}
+     {ignorable_delimiter:}}
    {ignorable_leading_space: \\f }
    *paragraph C1
     {normal_text:After shc\\n}

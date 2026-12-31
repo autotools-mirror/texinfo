@@ -48,95 +48,118 @@ $result_tree_text{'image_formatting'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C40
    *normal_command@code C1 l7
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:image}
      *normal_command@{
      {normal_text:f--ile}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C1 l7
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:f--ile}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l8
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:image}
      *normal_command@{
      {normal_text:f--ile,l--i}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C2 l8
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:f--ile}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:l--i}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l9
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:image}
      *normal_command@{
      {normal_text:f--ile,,l--e}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C3 l9
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:f--ile}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:l--e}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l10
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:image}
      *normal_command@{
      {normal_text:f--ile,,,alt}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C4 l10
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:f--ile}
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:alt}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l11
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:image}
      *normal_command@{
      {normal_text:f--ile,,,,e-d-xt}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C5 l11
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:f--ile}
     *brace_arg
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:e--xt}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l12
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:image}
      *normal_command@{
      {normal_text:f--ile,aze,az,alt,e--xt}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C5 l12
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:f--ile}
     *brace_arg C1
      {normal_text:aze}
@@ -144,19 +167,23 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:az}
     *brace_arg C1
      {normal_text:alt}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:e--xt}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l13
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:image}
      *normal_command@{
      {normal_text:f--ile,aze,az,alt,}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C5 l13
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:f--ile}
     *brace_arg C1
      {normal_text:aze}
@@ -164,28 +191,34 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:az}
     *brace_arg C1
      {normal_text:alt}
-    *brace_arg
+    *brace_arg C1
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l14
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:image}
      *normal_command@{
      {normal_text:f-ile,aze,,a--lt}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C4 l14
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:f-ile}
     *brace_arg C1
      {normal_text:aze}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:a--lt}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l15
-    *brace_arg C20
+    *brace_arg C22
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:image}
      *normal_command@{
@@ -206,13 +239,17 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text: e--xt}
      *normal_command@@
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C5 l15
    |input_encoding_name:{utf-8}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:{}
      *normal_command@file C1 l15
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:f--ile}
+       {ignorable_delimiter:}}
      *normal_command@@
      *normal_command@.
     *brace_arg C1
@@ -221,22 +258,29 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {normal_text:az}
     *brace_arg C1
      {normal_text:alt}
-    *brace_arg C3
+    *brace_arg C4
      *normal_command@file C1 l15
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:file ext}
+       {ignorable_delimiter:}}
      {normal_text: e--xt}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@image C1 l16
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:image}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@image C1 l16
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:image}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l18
@@ -245,95 +289,118 @@ $result_tree_text{'image_formatting'} = '*document_root C5
      {ignorable_leading_space:\\n}
    *preformatted C36
     *normal_command@code C1 l19
-     *brace_arg C5
+     *brace_arg C7
+      {ignorable_delimiter:{}
       *normal_command@@
       {normal_text:image}
       *normal_command@{
       {normal_text:f--ile}
       *normal_command@}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@image C1 l19
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:f--ile}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l20
-     *brace_arg C5
+     *brace_arg C7
+      {ignorable_delimiter:{}
       *normal_command@@
       {normal_text:image}
       *normal_command@{
       {normal_text:f--ile,l--i}
       *normal_command@}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@image C2 l20
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:f--ile}
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:l--i}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l21
-     *brace_arg C5
+     *brace_arg C7
+      {ignorable_delimiter:{}
       *normal_command@@
       {normal_text:image}
       *normal_command@{
       {normal_text:f--ile,,l--e}
       *normal_command@}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@image C3 l21
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:f--ile}
      *brace_arg
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:l--e}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l22
-     *brace_arg C5
+     *brace_arg C7
+      {ignorable_delimiter:{}
       *normal_command@@
       {normal_text:image}
       *normal_command@{
       {normal_text:f--ile,,,alt}
       *normal_command@}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@image C4 l22
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:f--ile}
      *brace_arg
      *brace_arg
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:alt}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l23
-     *brace_arg C5
+     *brace_arg C7
+      {ignorable_delimiter:{}
       *normal_command@@
       {normal_text:image}
       *normal_command@{
       {normal_text:f--ile,,,,e-d-xt}
       *normal_command@}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@image C5 l23
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:f--ile}
      *brace_arg
      *brace_arg
      *brace_arg
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:e--xt}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l24
-     *brace_arg C5
+     *brace_arg C7
+      {ignorable_delimiter:{}
       *normal_command@@
       {normal_text:image}
       *normal_command@{
       {normal_text:f--ile,aze,az,alt,e--xt}
       *normal_command@}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@image C5 l24
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:f--ile}
      *brace_arg C1
       {normal_text:aze}
@@ -341,29 +408,35 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:az}
      *brace_arg C1
       {normal_text:alt}
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:e--xt}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l25
-     *brace_arg C5
+     *brace_arg C7
+      {ignorable_delimiter:{}
       *normal_command@@
       {normal_text:image}
       *normal_command@{
       {normal_text:f-ile,aze,,a--lt}
       *normal_command@}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@image C4 l25
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:f-ile}
      *brace_arg C1
       {normal_text:aze}
      *brace_arg
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:a--lt}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@code C1 l26
-     *brace_arg C20
+     *brace_arg C22
+      {ignorable_delimiter:{}
       *normal_command@@
       {normal_text:image}
       *normal_command@{
@@ -384,13 +457,17 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text: e--xt}
       *normal_command@@
       *normal_command@}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@image C5 l26
     |input_encoding_name:{utf-8}
-     *brace_arg C3
+     *brace_arg C4
+      {ignorable_delimiter:{}
       *normal_command@file C1 l26
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:f--ile}
+        {ignorable_delimiter:}}
       *normal_command@@
       *normal_command@.
      *brace_arg C1
@@ -399,22 +476,29 @@ $result_tree_text{'image_formatting'} = '*document_root C5
       {normal_text:az}
      *brace_arg C1
       {normal_text:alt}
-     *brace_arg C3
+     *brace_arg C4
       *normal_command@file C1 l26
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:file ext}
+        {ignorable_delimiter:}}
       {normal_text: e--xt}
       *normal_command@}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@image C1 l27
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:image}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@image C1 l27
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:image}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    *normal_command@end C1 l28
    |text_arg:{example}
@@ -425,24 +509,28 @@ $result_tree_text{'image_formatting'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@image C4 l30
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C2
+    {ignorable_delimiter:{}
     {normal_text:f--ile}
    *brace_arg
    *brace_arg
-   *brace_arg C1
+   *brace_arg C2
     {normal_text:a very long alt argument that could span more than one line who knows}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:in para\\n}
    *normal_command@image C4 l33
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:f--ile}
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:a very long alt argument that could span more than one line who knows}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

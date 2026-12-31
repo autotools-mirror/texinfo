@@ -14,7 +14,8 @@ $result_tree_text{'inlineraw_not_closed'} = '*document_root C2
   *paragraph C1
    *normal_command@inlineraw C2 l1
    |inline_index:{1}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:html}
     *brace_arg C2
      {ignorable_leading_space: }
@@ -33,7 +34,7 @@ $result_tree_text{'inlineraw_not_closed'} = '*document_root C2
 
 
 $result_texis{'inlineraw_not_closed'} = '@inlineraw{html, aa
-}@section sec
+@section sec
 ';
 
 

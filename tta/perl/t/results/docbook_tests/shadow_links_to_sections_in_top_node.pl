@@ -30,10 +30,12 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l4
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{two}
+     {ignorable_delimiter:{}
      {normal_text:two}
+     {ignorable_delimiter:}}
    {normal_text:. --- goes to one of the section named two\\n}
   {empty_line:\\n}
  *normal_command@chapter C4 l6 {foo}
@@ -49,10 +51,12 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
   *paragraph C3
    {normal_text:Aaaaaaaaaa.  }
    *normal_command@xref C1 l8
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{bar}
+     {ignorable_delimiter:{}
      {normal_text:bar}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@chapter C4 l10 {bar}
@@ -69,10 +73,12 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
   *paragraph C3
    {normal_text:Bbbbbbbbbbb.  }
    *normal_command@xref C1 l12
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{foo}
+     {ignorable_delimiter:{}
      {normal_text:foo}
+     {ignorable_delimiter:}}
    {normal_text:. -- goes to baz chapter.\\n}
   {empty_line:\\n}
  *normal_command@section C6 l14 {two}
@@ -91,10 +97,12 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l18
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{baz}
+     {ignorable_delimiter:{}
      {normal_text:baz}
+     {ignorable_delimiter:}}
    {normal_text:. --- fails\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {foo}
@@ -141,32 +149,38 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
     {ignorable_leading_space: }
     {normal_text:with }
     *normal_command@ref C2 l29
-     *brace_arg C1
-     |node_content:A{0|0}
-     |normalized_target:{foo}
-      {normal_text:foo}
      *brace_arg C2
+     |node_content:A{1|1}
+     |normalized_target:{foo}
+      {ignorable_delimiter:{}
+      {normal_text:foo}
+     *brace_arg C3
       {ignorable_leading_space: }
       {normal_text:b}
+      {ignorable_delimiter:}}
     {normal_text: after}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C1 l31
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{with-foo-after}
+     {ignorable_delimiter:{}
      {normal_text:with foo after}
+     {ignorable_delimiter:}}
    {normal_text:. --- link to section with }
    *normal_command@@
    {normal_text:ref in name\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l33
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{two}
+     {ignorable_delimiter:{}
      {normal_text:two}
+     {ignorable_delimiter:}}
    {normal_text:. --- another link to a section named two.\\n}
 ';
 

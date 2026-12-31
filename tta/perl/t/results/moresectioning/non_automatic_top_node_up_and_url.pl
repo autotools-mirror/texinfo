@@ -34,28 +34,36 @@ NodeForward: [U1]
    |normalized_target:{GNU-manuals}
     {ignorable_leading_space: }
     *normal_command@acronym C2 l1
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:GNU}
-     *brace_arg C3
+     *brace_arg C4
       {ignorable_leading_space: }
       *normal_command@acronym C1 l1
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:GNU}
+        {ignorable_delimiter:}}
       {normal_text:\'s Not Unix}
+      {ignorable_delimiter:}}
     {normal_text: manuals}
    *line_arg C4
    |node_content:A{1|2}
    |normalized_target:{GNU-manuals}
     {ignorable_leading_space: }
     *normal_command@acronym C2 l1
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:GNU}
-     *brace_arg C3
+     *brace_arg C4
       {ignorable_leading_space: }
       *normal_command@acronym C1 l1
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:GNU}
+        {ignorable_delimiter:}}
       {normal_text:\'s Not Unix}
+      {ignorable_delimiter:}}
     {normal_text: manuals}
     {ignorable_space_after:\\n}
  *normal_command@top C4 l2 {internal top node up}
@@ -115,14 +123,18 @@ NodeBack: [U0]
    |normalized_target:{GNU-manuals}
     {ignorable_leading_space: }
     *normal_command@acronym C2 l8
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:GNU}
-     *brace_arg C3
+     *brace_arg C4
       {ignorable_leading_space: }
       *normal_command@acronym C1 l8
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:GNU}
+        {ignorable_delimiter:}}
       {normal_text:\'s Not Unix}
+      {ignorable_delimiter:}}
     {normal_text: manuals}
     {ignorable_space_after:\\n}
 ';

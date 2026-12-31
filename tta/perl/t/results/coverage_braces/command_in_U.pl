@@ -13,10 +13,14 @@ $result_tree_text{'command_in_U'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@U C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@code C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:09AF}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
 ';
 
 

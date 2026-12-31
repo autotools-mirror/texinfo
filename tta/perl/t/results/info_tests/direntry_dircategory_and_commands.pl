@@ -16,8 +16,10 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
      {ignorable_leading_space: }
      {normal_text:``category---}
      *normal_command@var C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:th  ere}
+       {ignorable_delimiter:}}
      {normal_text:?\'\'}
      {ignorable_space_after:\\n}
    *normal_command@direntry C3 l2
@@ -39,8 +41,10 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
       *preformatted C3
        {normal_text:``hello---}
        *normal_command@var C1 l3
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:there}
+         {ignorable_delimiter:}}
        {normal_text:?\'\'\\n}
     *normal_command@end C1 l4
     |text_arg:{direntry}

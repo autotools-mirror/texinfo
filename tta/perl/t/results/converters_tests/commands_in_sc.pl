@@ -48,119 +48,159 @@ $result_tree_text{'commands_in_sc'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C1
    *normal_command@sc C1 l7
-    *brace_arg C38
+    *brace_arg C40
+     {ignorable_delimiter:{}
      {normal_text:a }
      *normal_command@~ C1 l7
       *following_arg C1
        {normal_text:n}
      {normal_text: }
      *normal_command@aa C1 l7
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@TeX C1 l7
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@image C1 l7
      |input_encoding_name:{utf-8}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:myimage}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@ref C1 l7
-      *brace_arg C1
-      |node_content:A{0|0}
+      *brace_arg C3
+      |node_content:A{1|1}
       |normalized_target:{chap}
+       {ignorable_delimiter:{}
        {normal_text:chap}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@xref C1 l7
-      *brace_arg C1
-      |node_content:A{0|0}
+      *brace_arg C3
+      |node_content:A{1|1}
       |normalized_target:{_0028f_0029node}
+       {ignorable_delimiter:{}
        {normal_text:(f)node}
+       {ignorable_delimiter:}}
      {normal_text:\\n}
      *normal_command@ref C4 l8
-      *brace_arg C1
-      |node_content:A{0|0}
+      *brace_arg C2
+      |node_content:A{1|1}
+       {ignorable_delimiter:{}
        {normal_text:ext}
       *brace_arg
       *brace_arg C1
        {normal_text:name}
-      *brace_arg C1
+      *brace_arg C2
        {normal_text:argf}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@inlinefmtifelse C3 l8
      |inline_index:{2}
-      *brace_arg C1
+      *brace_arg C2
+       {ignorable_delimiter:{}
        {normal_text:latex}
       *elided_brace_command_arg C1
        {raw:}
-      *brace_arg C1
+      *brace_arg C2
        *normal_command@verb C1 l8
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {ignorable_delimiter:!}
          {raw:inverb}
          {ignorable_delimiter:!}
+         {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@anchor C1 l8
      |target_identifier:{inanchor}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:inanchor}
+       {ignorable_delimiter:}}
      {ignorable_leading_space: }
      *normal_command@hyphenation C1 l8
      |global_command_number:{1}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:hyphena-te}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
      *normal_command@U C1 l9
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:00ff}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@math C1 l9
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:ma+th}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@footnote C1 l9
      |global_command_number:{1}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        *paragraph C1
         {normal_text:infootnote}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@url C1 l9
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:la}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@url C2 l9
-      *brace_arg C1
+      *brace_arg C2
+       {ignorable_delimiter:{}
        {normal_text:a}
-      *brace_arg C1
+      *brace_arg C2
        {normal_text:b}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@url C2 l9
-      *brace_arg C1
+      *brace_arg C2
+       {ignorable_delimiter:{}
        {ignorable_leading_space: }
-      *brace_arg C1
+      *brace_arg C2
        {normal_text:lb}
+       {ignorable_delimiter:}}
      {normal_text:\\n}
      *normal_command@url C3 l10
-      *brace_arg
-      *brace_arg
       *brace_arg C1
+       {ignorable_delimiter:{}
+      *brace_arg
+      *brace_arg C2
        {normal_text:c}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@email C2 l10
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:{}
        {normal_text:a}
        *normal_command@@
        {normal_text:c}
-      *brace_arg C2
+      *brace_arg C3
        {ignorable_leading_space: }
        {normal_text:e}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@abbr C2 l10
-      *brace_arg C1
-       {normal_text:ab}
       *brace_arg C2
+       {ignorable_delimiter:{}
+       {normal_text:ab}
+      *brace_arg C3
        {ignorable_leading_space: }
        {normal_text:d}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
 ';
 
 

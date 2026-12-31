@@ -36,10 +36,14 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;1><p:1>{{a}}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:bracedletter}
-    *brace_arg C1
+       >{ignorable_delimiter:}}
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:a}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ringaccent C1 l5
    >SOURCEMARKS
@@ -48,8 +52,10 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{@unknown}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:unknowncmd}
+       >{ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@^ C2 l6
    >SOURCEMARKS
@@ -58,10 +64,14 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;3><p:1>{{a}}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:bracedletter}
-    *brace_arg C1
+       >{ignorable_delimiter:}}
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:a}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@^ C1 l7
    >SOURCEMARKS
@@ -70,8 +80,10 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{@unknown}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:unknowncmd}
+       >{ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C2 l8
    >SOURCEMARKS
@@ -80,10 +92,14 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;5><p:1>{{a}}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:bracedletter}
-    *brace_arg C1
+       >{ignorable_delimiter:}}
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:a}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l9
    >SOURCEMARKS
@@ -92,8 +108,10 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     >SOURCEMARKS
     >value_expansion<start;6><p:1>{@unknown}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:unknowncmd}
+       >{ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

@@ -797,6 +797,7 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
                           const ELEMENT *content
                             = args->list[0]->e.c->contents.list[j];
                           if (content->type != ET_ignorable_leading_space
+                              && content->type != ET_ignorable_delimiter
                               && type_data[content->type].flags & TF_text)
                             {
                               format = content->e.text->text;

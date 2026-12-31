@@ -31,7 +31,8 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse_else'} = '*document
    {normal_text:Toto }
    *normal_command@inlinefmtifelse C3 l5
    |inline_index:{1}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:html}
     *brace_arg C2
      {ignorable_leading_space: }
@@ -40,10 +41,11 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse_else'} = '*document
      >macro_expansion<start;1><p:9>
       >*macro_call@endcallinignoredinlineelse C1
        >*brace_arg
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: ignored after}
      >SOURCEMARKS
      >macro_expansion<end;1><p:8>
+     {ignorable_delimiter:}}
    {normal_text: done.\\n}
 ';
 

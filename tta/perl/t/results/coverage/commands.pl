@@ -15,7 +15,9 @@ $result_tree_text{'commands'} = '*document_root C1
    *normal_command@@
    {normal_text: }
    *normal_command@TeX C1 l1
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@\\n
    *normal_command@" C1 l2
@@ -23,14 +25,20 @@ $result_tree_text{'commands'} = '*document_root C1
      {normal_text:e}
    {normal_text: }
    *normal_command@^ C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@dotless C1 l2
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:i}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@~ C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:a}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ringaccent C2 l2
     {space_after_cmd_before_arg: }
@@ -40,28 +48,38 @@ $result_tree_text{'commands'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C10
    *normal_command@clicksequence C1 l4
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {normal_text:File }
      *normal_command@click C1 l4
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text: Open}
+     {ignorable_delimiter:}}
    *normal_command@.
    {normal_text:\\n}
    *normal_command@email C2 l5
-    *brace_arg C1
-     {normal_text:a}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:a}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:b}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l5
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:code --- -- \'\' ``}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:--- -- \'\' ``. }
    *normal_command@sc C1 l6
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:small caps}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l8
@@ -70,7 +88,9 @@ $result_tree_text{'commands'} = '*document_root C1
     {ignorable_leading_space: }
     {normal_text:index entry ``in text\'\' }
     *normal_command@LaTeX C1 l8
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@majorheading C1 l10
@@ -80,8 +100,10 @@ $result_tree_text{'commands'} = '*document_root C1
     {ignorable_leading_space: }
     {normal_text:majorheading }
     *normal_command@b C1 l10
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in b}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
 ';
 

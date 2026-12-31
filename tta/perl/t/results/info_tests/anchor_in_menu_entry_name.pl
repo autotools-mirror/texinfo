@@ -30,8 +30,10 @@ $result_tree_text{'anchor_in_menu_entry_name'} = '*document_root C3
      {normal_text:name }
      *normal_command@anchor C1 l4
      |target_identifier:{point}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:point}
+       {ignorable_delimiter:}}
      {ignorable_leading_space: }
      {normal_text:after anchor}
     {normal_text:: }

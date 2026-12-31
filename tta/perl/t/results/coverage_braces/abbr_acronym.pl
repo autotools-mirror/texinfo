@@ -13,60 +13,82 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
   *preamble
   *paragraph C6
    *normal_command@acronym C2 l1
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:--a}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:an accronym}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@acronym C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:--a}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@acronym C2 l3
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:--a}
-    *brace_arg C4
+    *brace_arg C5
      {normal_text:an accronym }
      *normal_command@comma C1 l3
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@enddots C1 l3
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@abbr C2 l5
-    *brace_arg C4
+    *brace_arg C5
+     {ignorable_delimiter:{}
      *normal_command@\' C1 l5
       *following_arg C1
        {normal_text:E}
      {normal_text:--a. }
      *normal_command@comma C1 l5
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text:A.}
-    *brace_arg C7
+    *brace_arg C8
      {ignorable_leading_space: }
      *normal_command@\' C1 l5
       *following_arg C1
        {normal_text:E}
      {normal_text:tude--}
      *normal_command@comma C1 l5
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@b C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:Autonome}
+       {ignorable_delimiter:}}
      {ignorable_space_after: }
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@abbr C1 l6
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      *normal_command@\' C1 l6
       *following_arg C1
        {normal_text:E}
      {normal_text:--a. }
      *normal_command@comma C1 l6
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text:A.}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

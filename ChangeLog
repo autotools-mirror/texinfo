@@ -1,3 +1,61 @@
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
+	put brace commands braces in tree
+
+	* tta/perl/Texinfo/Convert/InfoNonXS.pm (format_ref): avoid
+	autovivification for $arg_node.
+
+	* tta/C/convert/convert_to_plaintext.c
+	(convert_to_plaintext_internal): use non_leading_trailing_indices to
+	determine the first test element of strong.
+
+	* tta/C/convert/format_html.c (html_convert_explained_command),
+	tta/perl/Texinfo/Convert/HTML.pm (_convert_explained_command):
+	normalize directly arg_tree.
+
+	* tta/perl/Texinfo/Convert/LaTeX.pm (_convert): use
+	get_non_empty_brace_args to determine shortcaption argument.
+
+	* tta/C/main/utils.c (get_non_empty_brace_args),
+	tta/perl/Texinfo/Common.pm (get_non_empty_brace_args): remove useless
+	check of ignorable_delimiter where it cannot happen.
+
+	* tta/C/parsetexi/parser.c (process_verb_contents),
+	tta/perl/Texinfo/ParserNonXS.pm (_process_remaining_on_line): call
+	get_verb_delimiter.
+
+	* tta/C/main/utils.c (empty_spaces_argument),
+	tta/C/convert/convert_to_plaintext.c (convert_to_plaintext_internal),
+	tta/C/main/convert_to_texinfo.c (convert_to_texinfo_internal),
+	tta/C/main/convert_to_text.c (convert_to_text_internal),
+	tta/C/main/manipulate_tree.c (protect_first_parenthesis),
+	tta/C/main/translations.c (substitute_element_array),
+	tta/C/main/utils.c (get_verb_delimiter, block_line_argument_command)
+	(non_leading_trailing_indices), tta/C/parsetexi/parser.c
+	(text_contents_to_plain_text, merge_text), tta/C/parsetexi/separator.c
+	(handle_open_brace, check_empty_expansion, handle_close_brace)
+	(handle_comma), tta/C/structuring_transfo/transformations.c
+	(protect_hashchar_at_line_beginning_internal),
+	tta/perl/Texinfo/Common.pm (non_leading_trailing_indices)
+	(empty_spaces_argument, get_verb_delimiter)
+	(block_line_argument_command), tta/perl/Texinfo/Convert/DocBook.pm
+	(_convert), tta/perl/Texinfo/Convert/PlaintextNonXS.pm (_convert),
+	tta/perl/Texinfo/Convert/Texinfo.pm (_convert_to_texinfo),
+	tta/perl/Texinfo/Convert/Text.pm (_convert),
+	tta/perl/Texinfo/ManipulateTree.pm (protect_first_parenthesis)
+	(_reference_to_arg), tta/perl/Texinfo/ParserNonXS.pm (_merge_text)
+	(_isolate_leading_trailing, _text_contents_to_plain_text)
+	(_check_empty_expansion, _handle_open_brace, _handle_close_brace)
+	(_handle_comma), tta/perl/Texinfo/Transformations.pm
+	(_protect_hashchar_at_line_beginning),
+	tta/perl/Texinfo/Translations.pm (_substitute_element_array): add
+	ignorable_delimiter open and close brace to brace commands brace_arg.
+	update merge_text for last_element being ignorable_delimiter. check
+	ignorable_delimiter along with ignorable_leading_space.  Update
+	conversion to Texinfo.  Update getting verb delimiter,
+	txiinternalvalue value, argument command.  Add braces to constructed
+	trees.
+
 2026-12-30  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/perl/Texinfo/ParserNonXS.pm (_abort_empty_line): call

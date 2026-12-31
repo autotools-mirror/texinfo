@@ -15,25 +15,33 @@ $result_tree_text{'empty_ref'} = '*document_root C1
   *preamble
   *paragraph C9
    *normal_command@ref C1 l2
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@xref C3 l2
-    *brace_arg
-    *brace_arg
     *brace_arg C1
+     {ignorable_delimiter:{}
+    *brace_arg
+    *brace_arg C2
      {normal_text:something}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@inforef C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text: }
    *normal_command@inforef C2 l3
-    *brace_arg C1
-     {ignorable_leading_space: }
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_leading_space: }
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:arg}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

@@ -39,17 +39,21 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
     *rawpreformatted C5
      *normal_command@anchor C1 l13
      |target_identifier:{ha-hb}
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {normal_text:ha\\n}
        {empty_line:\\n}
        {normal_text:hb}
+       {ignorable_delimiter:}}
      {normal_text:.\\n}
      {empty_line:\\n}
      *normal_command@code C1 l17
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {normal_text:hv\\n}
        {empty_line:\\n}
        {normal_text:hn}
+       {ignorable_delimiter:}}
      {normal_text:\\n}
     *normal_command@end C1 l20
     |text_arg:{html}

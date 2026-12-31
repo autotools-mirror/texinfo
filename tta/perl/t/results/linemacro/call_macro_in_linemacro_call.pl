@@ -116,8 +116,10 @@ $result_tree_text{'call_macro_in_linemacro_call'} = '*document_root C1
     *normal_command@var C1 l14:@lm
     >SOURCEMARKS
     >linemacro_expansion<end;1>
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:T}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    {empty_line: \\n}
    {empty_line:\\n}

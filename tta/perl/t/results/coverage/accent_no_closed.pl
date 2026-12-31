@@ -13,12 +13,13 @@ $result_tree_text{'accent_no_closed'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@~ C1 l1
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:e}
 ';
 
 
-$result_texis{'accent_no_closed'} = '@~{e}';
+$result_texis{'accent_no_closed'} = '@~{e';
 
 
 $result_texts{'accent_no_closed'} = 'e~';

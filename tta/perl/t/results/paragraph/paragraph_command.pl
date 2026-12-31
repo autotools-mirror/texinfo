@@ -17,26 +17,34 @@ $result_tree_text{'paragraph_command'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@b C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:aaa}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@dotless C1 l5
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:i}
+     {ignorable_delimiter:}}
    {normal_text: also dotless i.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@U C1 l7
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:0075}
+     {ignorable_delimiter:}}
    {normal_text: also U+0075.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@email C1 l9
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:m1}
+     {ignorable_delimiter:}}
    {normal_text: email.\\n}
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l11
@@ -49,17 +57,21 @@ $result_tree_text{'paragraph_command'} = '*document_root C1
    *definfoenclose_command@foo C1 l12
    |infoenclose_begin:{\\}
    |infoenclose_end:{//}
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:definfoenclose}
+     {ignorable_delimiter:}}
    {normal_text: should work at the beginning of a new paragraph.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@footnote C1 l14
    |global_command_number:{1}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:lone footnote}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
 ';

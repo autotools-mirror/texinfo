@@ -236,10 +236,12 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 chapter_char_latin2_latin2_in_refs.texi:l6
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{_0104-_0105-_02db-_0118-_0119}
+     {ignorable_delimiter:{}
      {normal_text:Ą ą ˛ Ę ę}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 chapter_char_latin2_latin2_in_refs.texi:l8

@@ -16,118 +16,148 @@ $result_tree_text{'inline'} = '*document_root C1
   *paragraph C12
    *normal_command@inlinefmt C2 l2
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:html}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:html}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:<blink>html</blink> ``}
+     {ignorable_delimiter:}}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l3
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:plaintext}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:plaintext}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:plaintext ``}
+     {ignorable_delimiter:}}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l4
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:xml}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: <para>xml</para> ``}
+     {ignorable_delimiter:}}
    {normal_text:,\\n}
    *normal_command@inlinefmt C2 l5
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:docbook}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:docbook}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:<emphasis>docbook</emphasis> ``}
+     {ignorable_delimiter:}}
    {normal_text:, \\n}
    *normal_command@inlinefmt C2 l6
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: $\\underline{a < b @code{tex \\hbox{ code }}}$ ``}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@inlinefmt C2 l7
    |inline_index:{1}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:latex}
-    *brace_arg C3
+    *brace_arg C4
      {ignorable_leading_space: }
      *normal_command@math C1 l7
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {normal_text:\\frac}
        *balanced_braces C3 l7
         {normal_text:{a < b }
         *normal_command@code C1 l7
-         *brace_arg C2
+         *brace_arg C4
+          {ignorable_delimiter:{}
           {normal_text:tex \\hbox}
           *balanced_braces C1 l7
            {normal_text:{ code }}
+          {ignorable_delimiter:}}
         {normal_text:}}
        *balanced_braces C1 l7
         {normal_text:{b}}
+       {ignorable_delimiter:}}
      {normal_text: ``}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *paragraph C12
    *normal_command@inlineraw C2 l10
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:html}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:html}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:raw <blink>html</blink> ``}
+     {ignorable_delimiter:}}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l11
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:plaintext}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:plaintext}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:raw plaintext ``}
+     {ignorable_delimiter:}}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l12
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:xml}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: raw <para>xml</para> ``}
+     {ignorable_delimiter:}}
    {normal_text:,\\n}
    *normal_command@inlineraw C2 l13
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:docbook}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:docbook}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:raw <emphasis>docbook</emphasis> ``}
+     {ignorable_delimiter:}}
    {normal_text:, \\n}
    *normal_command@inlineraw C2 l14
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: raw $\\underline{a < b @code{tex \\hbox{ code }}}$ ``}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@inlineraw C2 l15
    |inline_index:{1}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:latex}
-    *brace_arg C5
+    *brace_arg C6
      {ignorable_leading_space: }
      {normal_text:raw $\\frac}
      *balanced_braces C3 l15
       {normal_text:{a < b }
       *normal_command@code C1 l15
-       *brace_arg C2
+       *brace_arg C4
+        {ignorable_delimiter:{}
         {normal_text:tex \\hbox}
         *balanced_braces C1 l15
          {normal_text:{ code }}
+        {ignorable_delimiter:}}
       {normal_text:}}
      *balanced_braces C1 l15
       {normal_text:{b}}
      {normal_text:$ ``}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

@@ -223,8 +223,10 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
      >macro_expansion<start;8>
       >*macro_call@manualnameendbrace C1
        >*brace_arg
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in code}
+       {ignorable_delimiter:}}
      {normal_text:last}
      {normal_text:)}
      >SOURCEMARKS

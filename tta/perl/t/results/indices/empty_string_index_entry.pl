@@ -35,7 +35,9 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@w C1 l4
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@ftable C3 l6
@@ -52,7 +54,9 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
       *line_arg C3
        {ignorable_leading_space: }
        *normal_command@w C1 l7
-        *brace_arg
+        *brace_arg C2
+         {ignorable_delimiter:{}
+         {ignorable_delimiter:}}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{ftable}
@@ -77,7 +81,9 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
      *def_name C1
       *bracketed_arg C1 l10
        *normal_command@w C1 l10
-        *brace_arg
+        *brace_arg C2
+         {ignorable_delimiter:{}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg l10
@@ -100,7 +106,9 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
      *def_name C1
       *bracketed_arg C1 l11
        *normal_command@w C1 l11
-        *brace_arg
+        *brace_arg C2
+         {ignorable_delimiter:{}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg l11

@@ -119,9 +119,11 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
     *menu_entry_description C1
      *preformatted C2
       *normal_command@acronym C1 l21
-       *brace_arg C2
+       *brace_arg C4
+        {ignorable_delimiter:{}
         {normal_text:description\\n}
         {normal_text:* acronym::}
+        {ignorable_delimiter:}}
       {normal_text:\\n}
    *menu_comment C3
     *preformatted C1

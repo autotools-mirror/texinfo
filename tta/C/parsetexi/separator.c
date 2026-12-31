@@ -74,6 +74,9 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
           arg = new_element (ET_brace_arg);
           add_to_element_contents (current, arg);
           current = arg;
+          ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
+          text_append_n (open_brace->e.text, "{", 1);
+          add_to_contents_as_array (current, open_brace);
 
           /* the delimiter may be in macro expansion */
           while (!*line)
@@ -98,14 +101,6 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
                 char_len++;
               text_append_n (verb_delimiter_e->e.text, line, char_len);
               line += char_len;
-              /* if there is already an element it can only be an element added
-                 by _next_text for source mark. */
-              while (current->e.c->contents.number > 0)
-                {
-                  ELEMENT *sm_element = remove_from_contents (current, 0);
-                  transfer_source_marks (sm_element, verb_delimiter_e, 0);
-                  destroy_element (sm_element);
-                }
               add_to_contents_as_array (current, verb_delimiter_e);
             }
         }
@@ -117,6 +112,9 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
           arg = new_element (ET_brace_arg);
           add_to_element_contents (current, arg);
           current = arg;
+          ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
+          text_append_n (open_brace->e.text, "{", 1);
+          add_to_contents_as_array (current, open_brace);
           if (cmd == CM_caption || cmd == CM_shortcaption)
             {
               const char *caption_cmdname = command_name(cmd);
@@ -166,6 +164,9 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
           arg = new_element (ET_brace_arg);
           add_to_element_contents (current, arg);
           current = arg;
+          ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
+          text_append_n (open_brace->e.text, "{", 1);
+          add_to_contents_as_array (current, open_brace);
         }
       debug_nonl ("C|OPENED @%s, remaining: %d ",
                   parser_element_command_name (current->e.c->parent),
@@ -235,7 +236,8 @@ check_empty_expansion (const ELEMENT *e)
   for (i = 0; i < e->e.c->contents.number; i++)
     {
       ELEMENT *f = e->e.c->contents.list[i];
-      if (!check_space_element (f))
+      if (!check_space_element (f)
+          && f->type != ET_ignorable_delimiter)
         {
           return 0;
         }
@@ -286,6 +288,10 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
       else if (parsed_command_data(closed_cmd).data == BRACE_inline
                && current->type != ET_elided_brace_command_arg)
         isolate_leading_trailing (current, 1);
+
+      ELEMENT *close_brace = new_text_element (ET_ignorable_delimiter);
+      text_append_n (close_brace->e.text, "}", 1);
+      add_to_contents_as_array (current, close_brace);
 
       debug ("C|CLOSING(brace) @%s",
              parser_element_command_name (brace_command));
@@ -410,16 +416,20 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
         {
           if (current->e.c->contents.number > 0)
             {
-              const char *text = 0;
-              if (type_data[current->e.c->contents.list[0]->type].flags
-                   & TF_text)
-                text = current->e.c->contents.list[0]->e.text->text;
-              if (!text || (strcmp (text, "i") && strcmp (text, "j")))
+              if (args->list[0])
                 {
-                  char *texi_arg = convert_to_texinfo (current);
-                  line_error ("@dotless expects `i' or `j' as argument, "
-                              "not `%s'", texi_arg);
-                  free (texi_arg);
+                  char *dotless_argument
+                    = convert_contents_to_texinfo (args->list[0]);
+                  if (!dotless_argument)
+                    dotless_argument = strdup ("");
+
+                  if (strcmp (dotless_argument, "i")
+                          && strcmp (dotless_argument, "j"))
+                    {
+                      line_error ("@dotless expects `i' or `j' as argument, "
+                                  "not `%s'", dotless_argument);
+                    }
+                  free (dotless_argument);
                 }
             }
         }
@@ -497,10 +507,20 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
         }
       else if (parsed_command_data(closed_cmd).data == BRACE_noarg)
         {
-          if (current->e.c->contents.number > 0
-              && parsed_command_data(closed_cmd).data == BRACE_noarg)
-            line_warn ("command @%s does not accept arguments",
-                       command_name(closed_cmd));
+          if (current->e.c->contents.number > 0)
+            {
+              size_t i;
+              for (i = 0; i < current->e.c->contents.number; i++)
+                {
+                  if (current->e.c->contents.list[i]->type
+                             != ET_ignorable_delimiter)
+                    {
+                      line_warn ("command @%s does not accept arguments",
+                                 command_name(closed_cmd));
+                      break;
+                    }
+                }
+            }
         }
       else if (closed_cmd == CM_sortas)
         {
@@ -599,7 +619,8 @@ handle_comma (ELEMENT *current, const char **line_inout)
               for (i = 0; i < current->e.c->contents.number; i++)
                 {
                   const ELEMENT *content = current->e.c->contents.list[i];
-                  if (content->type != ET_ignorable_leading_space)
+                  if (content->type != ET_ignorable_leading_space
+                      && content->type != ET_ignorable_delimiter)
                     {
                       if (type_data[content->type].flags & TF_text)
                         {

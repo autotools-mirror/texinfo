@@ -21,8 +21,10 @@ $result_tree_text{'U_with_utf8_enable_encoding'} = '*document_root C1
      {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@U C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:00FF}
+     {ignorable_delimiter:}}
    {normal_text: (should be a real y-dieresis in UTF-8).\\n}
 ';
 

@@ -40,7 +40,9 @@ $result_tree_text{'include_after_empty_line_arg'} = '*document_root C1
    *normal_command@code C1 l5:@mymacro
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    >SOURCEMARKS
    >include<start;1><p:1>

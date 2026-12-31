@@ -14,16 +14,18 @@ $result_tree_text{'footnote_in_command_not_closed'} = '*document_root C1
   *paragraph C2
    {normal_text:aaa}
    *normal_command@code C1 l1
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:in code}
      *normal_command@footnote C1 l1
-      *brace_arg C1
+      *brace_arg C2
+       {ignorable_delimiter:{}
        *paragraph C1
         {normal_text:in footnote}
 ';
 
 
-$result_texis{'footnote_in_command_not_closed'} = 'aaa@code{in code@footnote{in footnote}}';
+$result_texis{'footnote_in_command_not_closed'} = 'aaa@code{in code@footnote{in footnote';
 
 
 $result_texts{'footnote_in_command_not_closed'} = 'aaain code';

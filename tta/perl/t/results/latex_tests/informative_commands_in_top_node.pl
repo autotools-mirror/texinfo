@@ -50,8 +50,10 @@ $result_tree_text{'informative_commands_in_top_node'} = '*document_root C5
     *normal_command@|
     {normal_text: }
     *normal_command@code C1 l6
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *normal_command@thischaptername
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *normal_command@paragraphindent C1 l7
   |global_command_number:{2}

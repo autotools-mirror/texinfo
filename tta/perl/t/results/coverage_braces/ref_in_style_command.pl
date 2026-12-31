@@ -13,16 +13,20 @@ $result_tree_text{'ref_in_style_command'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@samp C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@ref C3 l1
-      *brace_arg C1
-      |node_content:A{0|0}
+      *brace_arg C2
+      |node_content:A{1|1}
       |normalized_target:{other-node}
+       {ignorable_delimiter:{}
        {normal_text:other node}
       *brace_arg
-      *brace_arg C2
+      *brace_arg C3
        {ignorable_leading_space: }
        {normal_text:manula}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.}
 ';
 

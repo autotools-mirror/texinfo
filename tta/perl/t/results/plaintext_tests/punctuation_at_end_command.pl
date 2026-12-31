@@ -16,46 +16,66 @@ $result_tree_text{'punctuation_at_end_command'} = '*document_root C1
   *paragraph C21
    {normal_text:Text. Email }
    *normal_command@email C2 l2
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:.}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:.}
+     {ignorable_delimiter:}}
    {normal_text: dmn }
    *normal_command@dmn C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:1.}
+     {ignorable_delimiter:}}
    {normal_text: and text. indicateurl }
    *normal_command@indicateurl C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:.}
+     {ignorable_delimiter:}}
    {normal_text: and \\n}
    {normal_text:then kbd }
    *normal_command@kbd C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:.}
+     {ignorable_delimiter:}}
    {normal_text: and math }
    *normal_command@math C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:.}
+     {ignorable_delimiter:}}
    {normal_text: and cite }
    *normal_command@cite C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:.}
+     {ignorable_delimiter:}}
    {normal_text: and emph }
    *normal_command@emph C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:.}
+     {ignorable_delimiter:}}
    {normal_text: text. \\n}
    {normal_text:asis in code }
    *normal_command@code C1 l4
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@asis C1 l4
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:.}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text: text. a dot before a emph open .}
    *normal_command@emph C1 l4
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text: and in emph.}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

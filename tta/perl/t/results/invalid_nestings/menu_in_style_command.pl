@@ -22,7 +22,8 @@ $result_tree_text{'menu_in_style_command'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l3
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -51,7 +52,7 @@ $result_tree_text{'menu_in_style_command'} = '*document_root C2
 $result_texis{'menu_in_style_command'} = '@node first
 
 @code{
-}@menu
+@menu
 * (truc)::
 @end menu
 ';

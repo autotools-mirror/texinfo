@@ -54,7 +54,9 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
      *def_item C1
       *paragraph C2
        *normal_command@error C1 l5
-        *brace_arg
+        *brace_arg C2
+         {ignorable_delimiter:{}
+         {ignorable_delimiter:}}
        {normal_text:\\n}
      *normal_command@end C1 l6
      |text_arg:{defivar}
@@ -136,7 +138,9 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
    *def_item C1
     *paragraph C2
      *normal_command@error C1 l16
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text:\\n}
    *normal_command@end C1 l17
    |text_arg:{defivar}
@@ -197,7 +201,9 @@ $result_tree_text{'multiple_documentlanguage'} = '*document_root C5
    *def_item C1
     *paragraph C2
      *normal_command@error C1 l26
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text:\\n}
    *normal_command@end C1 l27
    |text_arg:{defivar}

@@ -106,20 +106,24 @@ $result_tree_text{'documentlanguagevariant_conversion'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 l16
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{Top}
-     {normal_text:Top}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{Top}
+     {ignorable_delimiter:{}
+     {normal_text:Top}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:f}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@abbr C2 l17
-    *brace_arg C1
-     {normal_text:A}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:A}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:Akl}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l19
@@ -201,20 +205,24 @@ $result_tree_text{'documentlanguagevariant_conversion'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 l27
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{Top}
-     {normal_text:Top}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{Top}
+     {ignorable_delimiter:{}
+     {normal_text:Top}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:s}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@abbr C2 l28
-    *brace_arg C1
-     {normal_text:B}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:B}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:Bkl}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguagevariant C1 l30
@@ -233,20 +241,24 @@ $result_tree_text{'documentlanguagevariant_conversion'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C2 l33
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{Top}
-     {normal_text:Top}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{Top}
+     {ignorable_delimiter:{}
+     {normal_text:Top}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:t}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@abbr C2 l34
-    *brace_arg C1
-     {normal_text:C}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:C}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:Ckl}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   {empty_line:\\n}

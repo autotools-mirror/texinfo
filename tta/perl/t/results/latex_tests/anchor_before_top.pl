@@ -15,8 +15,10 @@ $result_tree_text{'anchor_before_top'} = '*document_root C5
   *preamble
   *normal_command@anchor C1 l2
   |target_identifier:{a-before-Top}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:a before Top}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
@@ -56,10 +58,12 @@ $result_tree_text{'anchor_before_top'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@pxref C1 l10
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{a-before-Top}
+     {ignorable_delimiter:{}
      {normal_text:a before Top}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

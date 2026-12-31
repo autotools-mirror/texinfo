@@ -79,10 +79,12 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l14
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{chap}
+     {ignorable_delimiter:{}
      {normal_text:chap}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@xrefautomaticsectiontitle C1 l16
@@ -95,10 +97,12 @@ $result_tree_text{'test_xrefautomaticsectiontitle_off_first'} = '*document_root 
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l18
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{chap}
+     {ignorable_delimiter:{}
      {normal_text:chap}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

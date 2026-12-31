@@ -13,7 +13,8 @@ $result_tree_text{'inlineifset_false_not_closed'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@inlineifset C2 l1
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:aaa}
     *elided_brace_command_arg C1
      {raw: bbb\\n}
@@ -21,7 +22,7 @@ $result_tree_text{'inlineifset_false_not_closed'} = '*document_root C1
 
 
 $result_texis{'inlineifset_false_not_closed'} = '@inlineifset{aaa, bbb
-}';
+';
 
 
 $result_texts{'inlineifset_false_not_closed'} = '';

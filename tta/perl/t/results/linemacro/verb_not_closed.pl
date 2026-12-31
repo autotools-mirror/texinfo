@@ -48,7 +48,8 @@ $result_tree_text{'verb_not_closed'} = '*document_root C1
       >{raw:@verb{: in verb\\n\\n}
   *paragraph C1
    *normal_command@verb C1 l6:@mycommand
-    *brace_arg C5
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw: in verb\\n}
      {raw:\\n}
@@ -65,7 +66,7 @@ $result_texis{'verb_not_closed'} = '@linemacro mycommand {a, b, c}
 
 @verb{: in verb
 
-,  :}';
+,  :';
 
 
 $result_texts{'verb_not_closed'} = '

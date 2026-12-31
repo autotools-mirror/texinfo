@@ -27,20 +27,28 @@ $result_tree_text{'command_in_node_redirection_two_commands'} = '*document_root 
     {ignorable_leading_space: }
     {normal_text:t }
     *normal_command@r C1 l2
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in r}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l4
   |target_identifier:{ll-jj}
-   *brace_arg C3
+   *brace_arg C5
+    {ignorable_delimiter:{}
     *normal_command@sansserif C1 l4
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:ll}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@r C1 l4
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:jj}
+      {ignorable_delimiter:}}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
 ';
 

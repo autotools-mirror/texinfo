@@ -22,19 +22,22 @@ $result_tree_text{'footnote_in_ref'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C1
    *normal_command@xref C2 l3
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:first}
     *brace_arg C4
      {ignorable_leading_space: }
      {normal_text:Text}
      *normal_command@footnote C1 l3
      |global_command_number:{1}
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        *paragraph C1
         {normal_text:First para\\n}
        {empty_line:\\n}
        *paragraph C1
         {normal_text:seond para}
+       {ignorable_delimiter:}}
      {normal_text:.}
 ';
 
@@ -43,7 +46,7 @@ $result_texis{'footnote_in_ref'} = '@node first
 
 @xref{first, Text@footnote{First para
 
-seond para}.}';
+seond para}.';
 
 
 $result_texts{'footnote_in_ref'} = '

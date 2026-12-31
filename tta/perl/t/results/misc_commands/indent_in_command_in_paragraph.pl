@@ -14,15 +14,21 @@ $result_tree_text{'indent_in_command_in_paragraph'} = '*document_root C1
   *paragraph C5
    {normal_text:In para }
    *normal_command@code C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@indent l1
+     {ignorable_delimiter:}}
    {normal_text:.  }
    *normal_command@asis C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@b C1 l1
-      *brace_arg C2
+      *brace_arg C4
+       {ignorable_delimiter:{}
        {normal_text:in double command}
        *normal_command@noindent l1
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

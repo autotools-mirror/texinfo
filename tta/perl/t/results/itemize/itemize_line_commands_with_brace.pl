@@ -16,7 +16,9 @@ $result_tree_text{'itemize_line_commands_with_brace'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@bullet C1 l1
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
@@ -35,7 +37,9 @@ $result_tree_text{'itemize_line_commands_with_brace'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@minus C1 l5
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l6
    |item_number:{1}

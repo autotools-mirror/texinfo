@@ -202,34 +202,44 @@ $result_tree_text{'char_us_ascii_latin1_in_refs'} = '*document_root C14
   {empty_line:\\n}
   *paragraph C10
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l33
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{_00e4-_00eb-_00ef-_00f6-_00fc-_00ff-_00c4-_00cb-_00cf-_00d6-_00dc}
+     {ignorable_delimiter:{}
      {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l34
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{_00e9}
+     {ignorable_delimiter:{}
      {normal_text:é}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l35
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{_00e0-_00e8-_00f9}
+     {ignorable_delimiter:{}
      {normal_text:à è ù}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l36
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{_00e2-_00ea-_00ee-_00f4-_00fb-_00c2-_00ca-_00ce-_00d4-_00db}
+     {ignorable_delimiter:{}
      {normal_text:â ê î ô û Â Ê Î Ô Û}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C1 char_us_ascii_latin1_in_refs.texi:l37
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{_00e7}
+     {ignorable_delimiter:{}
      {normal_text:ç}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 char_us_ascii_latin1_in_refs.texi:l39

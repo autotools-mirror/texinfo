@@ -13,49 +13,61 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
   *preamble
   *normal_command@anchor C1 l1
   |target_identifier:{An-anchor}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:An anchor}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to the anchor:\\n}
    *normal_command@ref C1 l4
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{An-anchor}
+     {ignorable_delimiter:{}
      {normal_text:An anchor}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to the anchor in footnote:\\n}
    *normal_command@ref C1 l7
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Anchor-in-footnote}
+     {ignorable_delimiter:{}
      {normal_text:Anchor in footnote}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@footnote C1 l9
    |global_command_number:{1}
-    *brace_arg C6
+    *brace_arg C8
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:In footnote.\\n}
      {empty_line:\\n}
      *normal_command@anchor C1 l11
      |target_identifier:{Anchor-in-footnote}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:Anchor in footnote}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
      {empty_line:\\n}
      *paragraph C3
       {normal_text:Ref to main text anchor\\n}
       *normal_command@ref C1 l14
-       *brace_arg C1
-       |node_content:A{0|0}
+       *brace_arg C3
+       |node_content:A{1|1}
        |normalized_target:{An-anchor}
+        {ignorable_delimiter:{}
         {normal_text:An anchor}
+        {ignorable_delimiter:}}
       {normal_text:\\n}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l17
@@ -82,10 +94,12 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
   *paragraph C3
    {normal_text:Ref to float\\n}
    *normal_command@ref C1 l22
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{float-anchor}
+     {ignorable_delimiter:{}
      {normal_text:float anchor}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l24
@@ -154,19 +168,23 @@ $result_tree_text{'placed_things_before_node'} = '*document_root C5
   *paragraph C3
    {normal_text:Ref to anchor\\n}
    *normal_command@ref C1 l37
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{An-anchor}
+     {ignorable_delimiter:{}
      {normal_text:An anchor}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to footnote anchor\\n}
    *normal_command@ref C1 l40
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Anchor-in-footnote}
+     {ignorable_delimiter:{}
      {normal_text:Anchor in footnote}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

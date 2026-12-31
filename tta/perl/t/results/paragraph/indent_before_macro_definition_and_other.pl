@@ -23,8 +23,10 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
     {ignorable_space_after:\\n}
   *normal_command@image C1 l4
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:my_image}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
   *normal_command@vskip C1
    *line_following_arg C3
@@ -64,8 +66,10 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
     {ignorable_space_after:\\n}
   *normal_command@anchor C1 l13
   |target_identifier:{spot}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:spot}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   *index_entry_command@cpindex C1 l14
   |index_entry:I{cp,1}

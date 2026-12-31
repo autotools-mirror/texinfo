@@ -35,20 +35,24 @@ $result_tree_text{'float_copying'} = '*document_root C5
       {normal_text:the author abandon his copyright.\\n}
      {empty_line:\\n}
      *normal_command@caption C1 l8
-      *brace_arg C6
+      *brace_arg C8
+       {ignorable_delimiter:{}
        *paragraph C3
         {normal_text:The Public Domain notice}
         *normal_command@footnote C1 l8
         |global_command_number:{1}
-         *brace_arg C8
+         *brace_arg C10
+          {ignorable_delimiter:{}
           {ignorable_leading_space:\\n}
           *paragraph C3
            {normal_text:The caption copying footnote\\n}
            *normal_command@anchor C1 l10
            |target_identifier:{caption-copying-footnote-anchor}
-            *brace_arg C1
+            *brace_arg C3
             |element_region:{copying}
+             {ignorable_delimiter:{}
              {normal_text:caption copying footnote anchor}
+             {ignorable_delimiter:}}
            {ignorable_leading_space:\\n}
           {empty_line:\\n}
           *index_entry_command@cindex C1 l12
@@ -69,19 +73,24 @@ $result_tree_text{'float_copying'} = '*document_root C5
           *paragraph C3
            {normal_text:see }
            *normal_command@ref C1 l15
-            *brace_arg C1
-            |node_content:A{0|0}
+            *brace_arg C3
+            |node_content:A{1|1}
             |normalized_target:{Copying-and-floats}
+             {ignorable_delimiter:{}
              {normal_text:Copying and floats}
+             {ignorable_delimiter:}}
            {normal_text:.\\n}
           {empty_line:\\n}
+          {ignorable_delimiter:}}
         {normal_text:\\n}
        {empty_line:\\n}
        *normal_command@anchor C1 l19
        |target_identifier:{public-domain-anchor}
-        *brace_arg C1
+        *brace_arg C3
         |element_region:{copying}
+         {ignorable_delimiter:{}
          {normal_text:public domain anchor}
+         {ignorable_delimiter:}}
        {ignorable_leading_space:\\n}
        *index_entry_command@cindex C1 l20
        |element_region:{copying}
@@ -97,6 +106,7 @@ $result_tree_text{'float_copying'} = '*document_root C5
          {ignorable_leading_space: }
          {normal_text:indexed caption function}
          {ignorable_space_after:\\n}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
      *normal_command@end C1 l23
      |text_arg:{float}

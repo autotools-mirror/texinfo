@@ -54,12 +54,14 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
     {ignorable_leading_space: }
     *paragraph C3
      *normal_command@email C1 l10
-      *brace_arg C3
-       {normal_text:foo-expansion}
+      *brace_arg C5
+       {ignorable_delimiter:{}
        >SOURCEMARKS
-       >macro_expansion<start;1>
+       >macro_expansion<start;1><p:1>
         >*macro_call@foo C1
          >*brace_arg
+       {normal_text:foo-expansion}
+       >SOURCEMARKS
        >macro_expansion<end;1><p:13>
        *normal_command@@
        >SOURCEMARKS
@@ -69,6 +71,7 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
        {normal_text:bar-expansion}
        >SOURCEMARKS
        >macro_expansion<end;2><p:13>
+       {ignorable_delimiter:}}
      {normal_text:,\\n}
      {normal_text:  also helped.\\n}
    *normal_command@end C1 l12

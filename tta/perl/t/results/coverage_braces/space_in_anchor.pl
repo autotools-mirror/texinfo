@@ -13,10 +13,12 @@ $result_tree_text{'space_in_anchor'} = '*document_root C1
   *preamble
   *normal_command@anchor C1 l1
   |target_identifier:{anchor-name}
-   *brace_arg C3
+   *brace_arg C5
+    {ignorable_delimiter:{}
     {ignorable_leading_space:   }
     {normal_text:anchor  name}
     {ignorable_space_after:   }
+    {ignorable_delimiter:}}
   *paragraph C1
    {normal_text:.\\n}
 ';

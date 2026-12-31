@@ -15,7 +15,8 @@ $result_tree_text{'image_in_paragraph'} = '*document_root C1
    {normal_text:Para. }
    *normal_command@image C5 l1
    |input_encoding_name:{utf-8}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:aa}
     *brace_arg C1
      {normal_text:bb}
@@ -23,8 +24,9 @@ $result_tree_text{'image_in_paragraph'} = '*document_root C1
      {normal_text:cc}
     *brace_arg C1
      {normal_text:dd}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:.ee}
+     {ignorable_delimiter:}}
    {normal_text:. After image.\\n}
 ';
 

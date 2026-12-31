@@ -14,28 +14,38 @@ $result_tree_text{'kbd'} = '*document_root C1
   *paragraph C3
    {normal_text:kbd: }
    *normal_command@code C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:in kbd}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:kbd in code: }
    *normal_command@code C1 l3
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:in first }
      *normal_command@kbd C1 l3
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in nested kbd}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:kbd in kbd: }
    *normal_command@kbd C1 l5
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:in top kbd }
      *normal_command@kbd C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in nested kbd}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
@@ -50,8 +60,10 @@ $result_tree_text{'kbd'} = '*document_root C1
    *preformatted C3
     {normal_text:in example\\n}
     *normal_command@code C1 l11
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in example in kbd}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
    *normal_command@end C1 l12
    |text_arg:{example}
@@ -72,8 +84,10 @@ $result_tree_text{'kbd'} = '*document_root C1
    *preformatted C3
     {normal_text:in format\\n}
     *normal_command@code C1 l18
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in format in kbd}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
    *normal_command@end C1 l19
    |text_arg:{format}

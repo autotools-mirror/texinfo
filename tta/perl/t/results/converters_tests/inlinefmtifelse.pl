@@ -14,110 +14,130 @@ $result_tree_text{'inlinefmtifelse'} = '*document_root C1
   *paragraph C4
    *normal_command@inlinefmtifelse C3 l1
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:html}
     *elided_brace_command_arg C1
      {raw:}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:else html no if}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@inlinefmtifelse C3 l2
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:html}
     *elided_brace_command_arg C1
      {raw:if html}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:else html}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@inlinefmtifelse C2 l4
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:plaintext}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw:if plaintext no second arg}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@inlinefmtifelse C3 l5
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:plaintext}
     *elided_brace_command_arg C1
      {raw:if plaintext}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:else plaintext}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l7
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:xml}
     *elided_brace_command_arg C1
      {raw:if xml empty second arg}
-    *brace_arg
+    *brace_arg C1
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l9
    |inline_index:{2}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:docbook}
      {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if docbook spaces }
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:else docbook spaces }
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l11
    |inline_index:{2}
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:tex}
      {ignorable_space_after: }
     *elided_brace_command_arg C1
      {raw: if tex spaces }
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:else tex spaces }
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l13
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:docbook}
     *elided_brace_command_arg C1
      {raw:if docbook}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:else docbook}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l15
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:tex}
     *elided_brace_command_arg C1
      {raw:if tex}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:else tex}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlinefmtifelse C3 l17
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:latex}
     *elided_brace_command_arg C1
      {raw:if latex}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:else latex}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

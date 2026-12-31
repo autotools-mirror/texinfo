@@ -25,22 +25,27 @@ $result_tree_text{'closing_brace_in_value_in_ignored_inline'} = '*document_root 
    |inline_index:{1}
    >SOURCEMARKS
    >value_expansion<end;1>
-    *brace_arg C1
-     {normal_text:html}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:html}
+    *brace_arg C3
      {ignorable_leading_space:\\n}
      {normal_text:truc }
      >SOURCEMARKS
      >value_expansion<start;1><p:5>{}}
       >*normal_command@value C1
-       >*brace_arg C1
+       >*brace_arg C3
+        >{ignorable_delimiter:{}
         >{normal_text:closebrace}
+        >{ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:machin\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@inlinefmt C2 l7
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:tex}
     *elided_brace_command_arg C1
      {raw:\\nbidule @value{closebrace}\\nafter\\n}
@@ -56,7 +61,7 @@ machin
 @inlinefmt{tex,
 bidule @value{closebrace}
 after
-}';
+';
 
 
 $result_texts{'closing_brace_in_value_in_ignored_inline'} = '

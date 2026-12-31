@@ -121,8 +121,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l15
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:None}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
@@ -131,8 +133,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l15
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:-1}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
@@ -141,8 +145,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l15
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:None}
+         {ignorable_delimiter:}}
      {delimiter:)}
      {ignorable_space_after:\\n}
    *def_item C4
@@ -175,16 +181,20 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        *def_name C1
         *def_line_arg C1
          *normal_command@var C1 l19:@param
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text:a}
+           {ignorable_delimiter:}}
        {spaces: }
        *def_arg C1
         *def_line_arg C1
          *normal_command@code C1 l19:@param
          >SOURCEMARKS
          >linemacro_expansion<end;1>
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text: : array_like}
+           {ignorable_delimiter:}}
        {ignorable_space_after:\\n}
      *def_item C2
       *paragraph C1
@@ -212,24 +222,30 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        *def_name C1
         *def_line_arg C1
          *normal_command@var C1 l22:@param
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text:n}
+           {ignorable_delimiter:}}
        {spaces: }
        *def_arg C1
         *def_line_arg C1
          *normal_command@code C1 l22:@param
          >SOURCEMARKS
          >linemacro_expansion<end;2>
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text: : int, optional}
+           {ignorable_delimiter:}}
        {ignorable_space_after:\\n}
      *def_item C2
       *paragraph C4
        {normal_text:Length of the transformed axis of the output.\\n}
        {normal_text:If }
        *normal_command@var C1 l24
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:n}
+         {ignorable_delimiter:}}
        {normal_text: is smaller than the length of the input, the input is cropped.\\n}
       {empty_line:\\n}
       >SOURCEMARKS
@@ -254,16 +270,20 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        *def_name C1
         *def_line_arg C1
          *normal_command@var C1 l26:@param
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text:axis}
+           {ignorable_delimiter:}}
        {spaces: }
        *def_arg C1
         *def_line_arg C1
          *normal_command@code C1 l26:@param
          >SOURCEMARKS
          >linemacro_expansion<end;3>
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text: : int, optional}
+           {ignorable_delimiter:}}
        {ignorable_space_after:\\n}
      *def_item C2
       *paragraph C1
@@ -291,16 +311,20 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
        *def_name C1
         *def_line_arg C1
          *normal_command@var C1 l29:@returns
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text:out}
+           {ignorable_delimiter:}}
        {spaces: }
        *def_arg C1
         *def_line_arg C1
          *normal_command@code C1 l29:@returns
          >SOURCEMARKS
          >linemacro_expansion<end;4>
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text: : complex ndarray}
+           {ignorable_delimiter:}}
        {ignorable_space_after:\\n}
      *def_item C2
       *paragraph C1
@@ -332,12 +356,16 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       *paragraph C5
        {normal_text:If }
        *normal_command@var C1 l33
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:axis}
+         {ignorable_delimiter:}}
        {normal_text: is not a valid axis of }
        *normal_command@var C1 l33
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:a}
+         {ignorable_delimiter:}}
        {normal_text:.\\n}
       {empty_line:\\n}
      *normal_command@end C1 l35

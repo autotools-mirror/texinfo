@@ -207,8 +207,16 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
               else
                 {
                   ELEMENT *asis_command = new_command_element (CM_asis);
-                  ELEMENT *brace_container = new_element (ET_brace_arg);
-                  add_to_element_contents (asis_command, brace_container);
+                  ELEMENT *brace_arg = new_element (ET_brace_arg);
+                  ELEMENT *open_brace
+                    = new_text_element (ET_ignorable_delimiter);
+                  ELEMENT *close_brace
+                    = new_text_element (ET_ignorable_delimiter);
+                  text_append_n (open_brace->e.text, "{", 1);
+                  text_append_n (close_brace->e.text, "}", 1);
+                  add_to_contents_as_array (brace_arg, open_brace);
+                  add_to_contents_as_array (brace_arg, close_brace);
+                  add_to_element_contents (asis_command, brace_arg);
                   line_content = asis_command;
                 }
               add_to_element_contents (line_arg, line_content);
@@ -984,7 +992,9 @@ protect_hashchar_at_line_beginning_internal (const char *type,
                       && (parent->e.c->contents.list[0]->type
                                                       == ET_arguments_line
                           || parent->e.c->contents.list[0]->type
-                                                == ET_ignorable_leading_space)))
+                                                == ET_ignorable_leading_space
+                          || parent->e.c->contents.list[0]->type
+                                                == ET_ignorable_delimiter)))
                 do_protect = 1;
               else
                 {
@@ -1031,6 +1041,14 @@ protect_hashchar_at_line_beginning_internal (const char *type,
                            = new_text_element (ET_normal_text);
                       ELEMENT *hashchar = new_command_element (CM_hashchar);
                       ELEMENT *arg = new_element (ET_brace_arg);
+                      ELEMENT *open_brace
+                        = new_text_element (ET_ignorable_delimiter);
+                      ELEMENT *close_brace
+                        = new_text_element (ET_ignorable_delimiter);
+                      text_append_n (open_brace->e.text, "{", 1);
+                      text_append_n (close_brace->e.text, "}", 1);
+                      add_to_contents_as_array (arg, open_brace);
+                      add_to_contents_as_array (arg, close_brace);
                       /* count UTF-8 encoded Unicode characters for
                          source marks locations */
                       uint8_t *u8_text = 0;

@@ -23,8 +23,10 @@ $result_tree_text{'empty_value_in_line'} = '*document_root C1
   >SOURCEMARKS
   >value_expansion<start;1>{}
    >*normal_command@value C1
-    >*brace_arg C1
+    >*brace_arg C3
+     >{ignorable_delimiter:{}
      >{normal_text:myspace}
+     >{ignorable_delimiter:}}
   >value_expansion<end;1>
   *paragraph C1
    {normal_text:1\\n}

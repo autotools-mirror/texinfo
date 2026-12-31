@@ -58,19 +58,25 @@ $result_tree_text{'comma_value_in_macro_arg'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:arg1 @value{comma} arg2 }
    *normal_command@emph C1 l7:@macro1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:arg1 , arg2 }
      >SOURCEMARKS
      >value_expansion<start;1><p:5>{,}
       >*normal_command@value C1
-       >*brace_arg C1
+       >*brace_arg C3
+        >{ignorable_delimiter:{}
         >{normal_text:comma}
+        >{ignorable_delimiter:}}
      >value_expansion<end;1><p:6>
+     {ignorable_delimiter:}}
    {normal_text: protected \\ -> \\arg1\\ }
    *normal_command@emph C1 l7:@macro1
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

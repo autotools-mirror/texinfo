@@ -14,7 +14,7 @@ $result_tree_text{'unclosed_verb_on_section_line'} = '*document_root C2
  *normal_command@section C1 l1 {in section @verb{Truc
 
 Now text.
-T}}
+T}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
@@ -24,7 +24,8 @@ T}}
     {ignorable_leading_space: }
     {normal_text:in section }
     *normal_command@verb C1 l1
-     *brace_arg C5
+     *brace_arg C6
+      {ignorable_delimiter:{}
       {ignorable_delimiter:T}
       {raw:ruc\\n}
       {raw:\\n}
@@ -36,7 +37,7 @@ T}}
 $result_texis{'unclosed_verb_on_section_line'} = '@section in section @verb{Truc
 
 Now text.
-T}';
+T';
 
 
 $result_texts{'unclosed_verb_on_section_line'} = '1 in section ruc
@@ -58,7 +59,7 @@ $result_nodes_list{'unclosed_verb_on_section_line'} = '';
 $result_sections_list{'unclosed_verb_on_section_line'} = '1|in section @verb{Truc
 
 Now text.
-T}
+T
 ';
 
 $result_sectioning_root{'unclosed_verb_on_section_line'} = 'level: 1
@@ -66,7 +67,7 @@ list:
  1|in section @verb{Truc
 
 Now text.
-T}
+T
 ';
 
 $result_headings_list{'unclosed_verb_on_section_line'} = '';

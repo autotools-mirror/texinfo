@@ -13,12 +13,15 @@ $result_tree_text{'empty_images'} = '*document_root C1
   *preamble
   *normal_command@image C1 l1
   |input_encoding_name:{utf-8}
-   *brace_arg
+   *brace_arg C2
+    {ignorable_delimiter:{}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@image C5 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C2
+    {ignorable_delimiter:{}
     {ignorable_leading_space: }
    *brace_arg C1
     {normal_text:aa}
@@ -27,25 +30,30 @@ $result_tree_text{'empty_images'} = '*document_root C1
    *brace_arg C2
     {normal_text:cc}
     {ignorable_space_after: }
-   *brace_arg C1
+   *brace_arg C2
     {normal_text:dd}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@image C4 l5
   |input_encoding_name:{utf-8}
-   *brace_arg
-   *brace_arg
-   *brace_arg
    *brace_arg C1
+    {ignorable_delimiter:{}
+   *brace_arg
+   *brace_arg
+   *brace_arg C2
     *normal_command@ 
+    {ignorable_delimiter:}}
   {normal_text:\\n}
   *normal_command@image C4 l6
   |input_encoding_name:{utf-8}
-   *brace_arg
-   *brace_arg
-   *brace_arg
    *brace_arg C1
+    {ignorable_delimiter:{}
+   *brace_arg
+   *brace_arg
+   *brace_arg C2
     *normal_command@:
+    {ignorable_delimiter:}}
   {normal_text:\\n}
 ';
 

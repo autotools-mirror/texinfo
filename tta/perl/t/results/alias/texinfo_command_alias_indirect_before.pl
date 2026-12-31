@@ -49,8 +49,10 @@ $result_tree_text{'texinfo_command_alias_indirect_before'} = '*document_root C1
   *paragraph C2
    *normal_command@strong C1 l9
    |alias_of:{new}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:aa}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

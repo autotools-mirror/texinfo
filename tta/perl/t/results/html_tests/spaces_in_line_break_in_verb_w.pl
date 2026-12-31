@@ -13,18 +13,22 @@ $result_tree_text{'spaces_in_line_break_in_verb_w'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@w C1 l1
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:aaa  bb\\n}
      {normal_text:ccc}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l4
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {ignorable_delimiter:|}
      {raw:aaa  bb\\n}
      {raw:ccc}
      {ignorable_delimiter:|}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

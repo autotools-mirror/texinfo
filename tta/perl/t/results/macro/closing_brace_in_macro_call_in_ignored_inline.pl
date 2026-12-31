@@ -32,21 +32,24 @@ $result_tree_text{'closing_brace_in_macro_call_in_ignored_inline'} = '*document_
    |inline_index:{1}
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_arg C1
-     {normal_text:html}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:html}
+    *brace_arg C3
      {ignorable_leading_space:\\n}
      {normal_text:truc }
      >SOURCEMARKS
      >macro_expansion<start;1><p:5>
       >*macro_call@closebrace C1
        >*brace_arg
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:machin\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@inlinefmt C2 l9
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:tex}
     *elided_brace_command_arg C1
      {raw:\\nbidule @closebrace\\nafter\\n}
@@ -64,7 +67,7 @@ machin
 @inlinefmt{tex,
 bidule @closebrace
 after
-}';
+';
 
 
 $result_texts{'closing_brace_in_macro_call_in_ignored_inline'} = '

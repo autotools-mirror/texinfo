@@ -23,48 +23,56 @@ $result_tree_text{'pxref_test'} = '*document_root C2
   *paragraph C9
    {normal_text:Hey (}
    *normal_command@pxref C4 l3
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:in pxref}
     *brace_arg
     *brace_arg
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:m}
+     {ignorable_delimiter:}}
    {normal_text:) and continue (}
    *normal_command@pxref C4 l3
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:in pxref}
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:name}
     *brace_arg
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:m}
+     {ignorable_delimiter:}}
    {normal_text:) and end.\\n}
    *normal_command@pxref C4 l4
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:n}
     *brace_arg
     *brace_arg
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:m}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@pxref C4 l4
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:n}
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:name}
     *brace_arg
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:m}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

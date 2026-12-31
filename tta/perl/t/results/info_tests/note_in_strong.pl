@@ -23,15 +23,19 @@ $result_tree_text{'note_in_strong'} = '*document_root C2
   *paragraph C3
    {normal_text:3 One }
    *normal_command@strong C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:Note}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:5 }
    *normal_command@strong C1 l5
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:Note a}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   {empty_line:\\n}
@@ -39,29 +43,37 @@ $result_tree_text{'note_in_strong'} = '*document_root C2
   *paragraph C3
    {normal_text:9 }
    *normal_command@strong C1 l9
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:note}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:11 }
    *normal_command@strong C1 l11
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:note b}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:13 }
    *normal_command@strong C1 l13
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text: note}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:15 }
    *normal_command@strong C1 l15
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:note-bbb}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

@@ -48,7 +48,8 @@ $result_tree_text{'float_with_at_commands'} = '*document_root C1
       {normal_text:e}
     {normal_text:e.\\n}
    *normal_command@caption C1 l4
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C5
       {normal_text:La premi}
       *normal_command@` C1 l4
@@ -59,6 +60,7 @@ $result_tree_text{'float_with_at_commands'} = '*document_root C1
        *following_arg C1
         {normal_text:e}
       {normal_text:e est importante}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l6

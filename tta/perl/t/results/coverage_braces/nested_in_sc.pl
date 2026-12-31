@@ -13,43 +13,61 @@ $result_tree_text{'nested_in_sc'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@sc C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@sc C1 l1
-      *brace_arg C14
+      *brace_arg C16
+       {ignorable_delimiter:{}
        {normal_text:aaa }
        *normal_command@~ C1 l1
         *following_arg C1
          {normal_text:n}
        {normal_text: }
        *normal_command@aa C1 l1
-        *brace_arg
+        *brace_arg C2
+         {ignorable_delimiter:{}
+         {ignorable_delimiter:}}
        {normal_text: }
        *normal_command@TeX C1 l1
-        *brace_arg
+        *brace_arg C2
+         {ignorable_delimiter:{}
+         {ignorable_delimiter:}}
        {normal_text: }
        *normal_command@~ C1 l1
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          *normal_command@aa C1 l1
-          *brace_arg
+          *brace_arg C2
+           {ignorable_delimiter:{}
+           {ignorable_delimiter:}}
+         {ignorable_delimiter:}}
        {normal_text: }
        *normal_command@footnote C1 l1
        |global_command_number:{1}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          *paragraph C1
           {normal_text:In footnote}
+         {ignorable_delimiter:}}
        {normal_text:, }
        *normal_command@abbr C2 l1
-        *brace_arg C1
-         {normal_text:ABr}
         *brace_arg C2
+         {ignorable_delimiter:{}
+         {normal_text:ABr}
+        *brace_arg C3
          {ignorable_leading_space: }
          {normal_text:expl}
+         {ignorable_delimiter:}}
        {normal_text:, \\n}
        *normal_command@verb C1 l2
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {ignorable_delimiter::}
          {raw:in verb}
          {ignorable_delimiter::}
+         {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

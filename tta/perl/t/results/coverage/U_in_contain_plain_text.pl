@@ -50,17 +50,25 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
   *paragraph C7
    {normal_text:TT }
    *normal_command@U C1 l7
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:2021}
+     {ignorable_delimiter:}}
    {normal_text: a}
    *normal_command@tie C1 l7
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:b }
    *normal_command@^ C1 l7
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@U C1 l7
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:1E2B}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *index_entry_command@findex C1 l9
@@ -72,19 +80,29 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
     {normal_text:aa}
     {ignorable_space_after: }
     *normal_command@sortas C1 l9
-     *brace_arg C5
+     *brace_arg C7
+      {ignorable_delimiter:{}
       *normal_command@U C1 l9
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:2021}
+        {ignorable_delimiter:}}
       {normal_text: a}
       *normal_command@tie C1 l9
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text:b }
       *normal_command@^ C1 l9
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         *normal_command@U C1 l9
-         *brace_arg C1
+         *brace_arg C3
+          {ignorable_delimiter:{}
           {normal_text:1E2B}
+          {ignorable_delimiter:}}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l11

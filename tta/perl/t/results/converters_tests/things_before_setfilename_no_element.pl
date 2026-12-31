@@ -15,49 +15,61 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@anchor C1 things_before_setfilename_no_element.texi:l3
    |target_identifier:{An-anchor}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:An anchor}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C3
     {normal_text:Ref to the anchor:\\n}
     *normal_command@ref C1 things_before_setfilename_no_element.texi:l6
-     *brace_arg C1
-     |node_content:A{0|0}
+     *brace_arg C3
+     |node_content:A{1|1}
      |normalized_target:{An-anchor}
+      {ignorable_delimiter:{}
       {normal_text:An anchor}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    {empty_line:\\n}
    *paragraph C3
     {normal_text:Ref to the anchor in footnote:\\n}
     *normal_command@ref C1 things_before_setfilename_no_element.texi:l9
-     *brace_arg C1
-     |node_content:A{0|0}
+     *brace_arg C3
+     |node_content:A{1|1}
      |normalized_target:{Anchor-in-footnote}
+      {ignorable_delimiter:{}
       {normal_text:Anchor in footnote}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
    {empty_line:\\n}
    *paragraph C2
     *normal_command@footnote C1 things_before_setfilename_no_element.texi:l11
     |global_command_number:{1}
-     *brace_arg C6
+     *brace_arg C8
+      {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:In footnote.\\n}
       {empty_line:\\n}
       *normal_command@anchor C1 things_before_setfilename_no_element.texi:l13
       |target_identifier:{Anchor-in-footnote}
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:Anchor in footnote}
+        {ignorable_delimiter:}}
       {ignorable_leading_space:\\n}
       {empty_line:\\n}
       *paragraph C3
        {normal_text:Ref to main text anchor\\n}
        *normal_command@ref C1 things_before_setfilename_no_element.texi:l16
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{An-anchor}
+         {ignorable_delimiter:{}
          {normal_text:An anchor}
+         {ignorable_delimiter:}}
        {normal_text:\\n}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    {empty_line:\\n}
    *normal_command@float C3 things_before_setfilename_no_element.texi:l19
@@ -84,10 +96,12 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
    *paragraph C3
     {normal_text:Ref to float\\n}
     *normal_command@ref C1 things_before_setfilename_no_element.texi:l24
-     *brace_arg C1
-     |node_content:A{0|0}
+     *brace_arg C3
+     |node_content:A{1|1}
      |normalized_target:{float-anchor}
+      {ignorable_delimiter:{}
       {normal_text:float anchor}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
    {empty_line:\\n}
    *normal_command@float C6 things_before_setfilename_no_element.texi:l26
@@ -107,9 +121,11 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
      {normal_text:In float\\n}
     {empty_line:\\n}
     *normal_command@caption C1 things_before_setfilename_no_element.texi:l29
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:ta caption}
+      {ignorable_delimiter:}}
     {ignorable_leading_space:\\n}
     *normal_command@end C1 things_before_setfilename_no_element.texi:l30
     |text_arg:{float}
@@ -178,19 +194,23 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
   *paragraph C3
    {normal_text:Ref to anchor\\n}
    *normal_command@ref C1 things_before_setfilename_no_element.texi:l47
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{An-anchor}
+     {ignorable_delimiter:{}
      {normal_text:An anchor}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to footnote anchor\\n}
    *normal_command@ref C1 things_before_setfilename_no_element.texi:l50
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Anchor-in-footnote}
+     {ignorable_delimiter:{}
      {normal_text:Anchor in footnote}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
 ';

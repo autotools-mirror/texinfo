@@ -30,10 +30,12 @@ $result_tree_text{'test_index'} = '*document_root C13
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l4
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{a-counting-anchor}
+     {ignorable_delimiter:{}
      {normal_text:a counting anchor}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C5
@@ -58,7 +60,9 @@ $result_tree_text{'test_index'} = '*document_root C13
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@exclamdown C1 l9
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *index_entry_command@cindex C1 l10
    |element_node:{Top}
@@ -83,8 +87,10 @@ $result_tree_text{'test_index'} = '*document_root C13
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l12
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:i}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -630,8 +636,10 @@ $result_tree_text{'test_index'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@anchor C1 l233
   |target_identifier:{a-counting-anchor}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:a counting anchor}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1

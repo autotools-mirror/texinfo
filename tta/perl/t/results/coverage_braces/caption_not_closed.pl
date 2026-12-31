@@ -21,7 +21,8 @@ $result_tree_text{'caption_not_closed'} = '*document_root C2
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l3
-    *brace_arg C4
+    *brace_arg C5
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Not closed caption\\n}
      {empty_line:\\n}
@@ -53,7 +54,7 @@ $result_texis{'caption_not_closed'} = '@float Text
 The caption is closed as soon as @@end float is encountered, since
 as much as possible is closed in order to find the @@float beginning.
 
-}@end float
+@end float
 
 @bye
 ';

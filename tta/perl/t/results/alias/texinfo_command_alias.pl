@@ -61,8 +61,10 @@ $result_tree_text{'texinfo_command_alias'} = '*document_root C1
    |alias_of:{strong}
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:bb}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
 ';

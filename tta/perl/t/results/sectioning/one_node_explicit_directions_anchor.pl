@@ -33,17 +33,21 @@ $result_tree_text{'one_node_explicit_directions_anchor'} = '*document_root C2
    {normal_text:anchor ref }
    *normal_command@anchor C1 l4
    |target_identifier:{ref}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:ref}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:ref to ref }
    *normal_command@ref C1 l6
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{ref}
+     {ignorable_delimiter:{}
      {normal_text:ref}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

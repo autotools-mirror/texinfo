@@ -1806,6 +1806,7 @@ sub _close_all_style_commands($$$;$$) {
     print STDERR "CLOSING(all_style_commands) "
       ."\@$current->{'parent'}->{'cmdname'}\n"
          if ($self->{'conf'}->{'DEBUG'});
+    # $current->{'type'} can be 'brace_arg' or 'elided_brace_command_arg'
     if ($current->{'type'} eq 'brace_arg') {
       my $brace_command = $current->{'parent'};
       my $closed_cmdname = $brace_command->{'cmdname'};
@@ -2527,16 +2528,17 @@ sub _merge_text($$$;$) {
   # paragraphs are only started in empty lines or in context brace
   # commands, if there is nothing in the current element, cannot
   # be in a case where a paragraph is started.
-  # TODO still true?
+  # TODO following still true?
   # Also, elements without anything in them are rare,
   # there is often some kind of element
   # leading added for leading spaces when the element is created
-  if (!exists($current->{'contents'})) {
+  if (!exists($current->{'contents'})
+      or $current->{'contents'}->[-1]->{'type'} eq 'ignorable_delimiter') {
     my $new_element = Texinfo::TreeElement::new({'text' => $text,
                                                  'type' => 'normal_text'});
     _transfer_source_marks($transfer_marks_element, $new_element)
       if ($transfer_marks_element);
-    $current->{'contents'} = [];
+    $current->{'contents'} = [] if (!exists($current->{'contents'}));
     push @{$current->{'contents'}}, $new_element;
     print STDERR "NEW TEXT (merge): $text|||\n"
                          if ($self->{'conf'}->{'DEBUG'});
@@ -3404,7 +3406,8 @@ sub _isolate_leading_trailing($$;$) {
   for (my $i = 0; $i < $content_len; $i++) {
     my $content = $current->{'contents'}->[$i];
     if (exists($content->{'text'})) {
-      if ($content->{'text'} !~ /\S/) {
+      if ($content->{'type'} eq 'ignorable_delimiter') {
+      } elsif ($content->{'text'} !~ /\S/) {
         $content->{'type'} = 'ignorable_leading_space';
       } else {
         my $new_space_element = _isolate_leading_spaces_element($content,
@@ -3895,7 +3898,8 @@ sub _text_contents_to_plain_text($) {
     # in filenames).
     if (exists($c->{'text'})) {
       if ($c->{'type'} eq 'ignorable_leading_space'
-          or $c->{'type'} eq 'ignorable_space_after') {
+          or $c->{'type'} eq 'ignorable_space_after'
+          or $c->{'type'} eq 'ignorable_delimiter') {
         next;
       }
       $text .= $c->{'text'};
@@ -5176,7 +5180,9 @@ sub _check_empty_expansion($) {
                 or $content->{'cmdname'} eq 'c'
                 or $content->{'cmdname'} eq 'comment'
                 or $content->{'cmdname'} eq ':'))
-           or (exists($content->{'text'}) and $content->{'text'} !~ /\S/))) {
+           or (exists($content->{'text'})
+               and ($content->{'text'} !~ /\S/
+                    or $content->{'type'} eq 'ignorable_delimiter')))) {
       return 0;
     }
   }
@@ -5496,12 +5502,18 @@ sub _new_value_element($$;$$) {
   my $argument
     = Texinfo::TreeElement::new({'type' => 'brace_arg',
                                  'contents' => [], 'parent' => $value_elt});
+  push @{$argument->{'contents'}},
+    Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                               'text' => '{'});
   push @{$value_elt->{'contents'}}, $spaces_element
     if (defined($spaces_element));
   push @{$value_elt->{'contents'}}, $argument;
   push @{$argument->{'contents'}},
             Texinfo::TreeElement::new({'text' => $flag,
                                        'type' => 'normal_text'});
+  push @{$argument->{'contents'}},
+    Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                               'text' => '}'});
   return $value_elt;
 }
 
@@ -6702,6 +6714,9 @@ sub _handle_open_brace($$$$) {
                                            'parent' => $current});
       push @{$current->{'contents'}}, $arg;
       $current = $arg;
+      push @{$current->{'contents'}},
+            Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                       'text' => '{',});
       while ($line eq '') {
         # the delimiter may be in macro expansion
         ($line, $source_info) = _next_text($self, $current);
@@ -6718,14 +6733,6 @@ sub _handle_open_brace($$$$) {
         $line =~ s/^(.)//;
         my $delimiter_element = Texinfo::TreeElement::new({'text' => $1,
                                        'type' => 'ignorable_delimiter'});
-        # if there is already an element it can only be an element added
-        # by _next_text for source mark.
-        if (exists($current->{'contents'})) {
-          foreach my $content (@{$current->{'contents'}}) {
-            _transfer_source_marks($content, $delimiter_element);
-          }
-          $current->{'contents'} = [];
-        }
         push @{$current->{'contents'}}, $delimiter_element;
       }
     } elsif ($self->{'brace_commands'}->{$command} eq 'context') {
@@ -6733,6 +6740,9 @@ sub _handle_open_brace($$$$) {
                                            'parent' => $current});
       push @{$current->{'contents'}}, $arg;
       $current = $arg;
+      push @{$current->{'contents'}},
+            Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                       'text' => '{',});
       if ($command eq 'caption' or $command eq 'shortcaption') {
         $self->{'nesting_context'}->{'caption'} += 1;
         if (!exists($current->{'parent'}->{'parent'})
@@ -6782,6 +6792,9 @@ sub _handle_open_brace($$$$) {
                                         'parent' => $current});
       push @{$current->{'contents'}}, $arg;
       $current = $arg;
+      push @{$current->{'contents'}},
+            Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                       'text' => '{',});
     }
     print STDERR "OPENED \@$current->{'parent'}->{'cmdname'}, remaining: "
       .(defined($current->{'parent'}->{'remaining_args'})
@@ -6883,6 +6896,9 @@ sub _handle_close_brace($$$) {
              #or $brace_command_type eq 'context') {
       _isolate_leading_trailing($self, $current, 1);
     }
+    push @{$current->{'contents'}},
+         Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                    'text' => '}',});
 
     print STDERR "CLOSING(brace) \@$closed_cmdname\n"
       if ($self->{'conf'}->{'DEBUG'});
@@ -6973,13 +6989,13 @@ sub _handle_close_brace($$$) {
       }
     } elsif ($closed_cmdname eq 'dotless') {
       my $dotless = $brace_command;
-      if (exists($current->{'contents'})) {
-        my $text = $current->{'contents'}->[0]->{'text'};
-        if (!defined($text)
-          or ($text ne 'i' and $text ne 'j')) {
+      if (defined($args->[0])) {
+        my $dotless_argument
+       = Texinfo::Convert::Texinfo::convert_contents_to_texinfo($args->[0]);
+        if ($dotless_argument ne 'i' and $dotless_argument ne 'j') {
           _line_error($self, sprintf(
                 __("\@dotless expects `i' or `j' as argument, not `%s'"),
-                Texinfo::Convert::Texinfo::convert_to_texinfo($current)),
+              $dotless_argument),
               $source_info);
         }
       }
@@ -7039,10 +7055,13 @@ sub _handle_close_brace($$$) {
              and Texinfo::Common::empty_spaces_argument($current)) {
       _register_command_as_argument($self, $brace_command);
     } elsif ($brace_command_type eq 'noarg') {
-      if (exists($current->{'contents'})) {
-        _line_warn($self, sprintf(__(
+      foreach my $arg (@{$current->{'contents'}}) {
+        if ($arg->{'type'} ne 'ignorable_delimiter') {
+          _line_warn($self, sprintf(__(
                           "command \@%s does not accept arguments"),
                                $closed_cmdname), $source_info);
+          last;
+        }
       }
     } elsif ($closed_cmdname eq 'sortas') {
       my $subindex_element = $brace_command->{'parent'}->{'parent'};
@@ -7110,9 +7129,11 @@ sub _handle_comma($$$$) {
       my $inline_type;
       # get the first argument, which is also $current, which was before the comma
       # and put it in extra format
+      # FIXME use a function
       if (exists($current->{'contents'})) {
         foreach my $content (@{$current->{'contents'}}) {
-          if ($content->{'type'} ne 'ignorable_leading_space') {
+          if ($content->{'type'} ne 'ignorable_leading_space'
+              and $content->{'type'} ne 'ignorable_delimiter') {
             if (exists($content->{'text'})) {
               $inline_type = $content->{'text'};
               last;
@@ -7955,15 +7976,14 @@ sub _process_remaining_on_line($$$$) {
     substr($line, 0, 1) = '';
     ($current, $line)
        = _handle_open_brace($self, $current, $line, $source_info);
-    # in @verb. type should be 'brace_arg'
+    # in @verb
     if (exists($current->{'parent'})
         and exists($current->{'parent'}->{'cmdname'})
         and $current->{'parent'}->{'cmdname'} eq 'verb') {
-      my $verb_delimiter;
+      my $verb_delimiter
+         = Texinfo::Common::get_verb_delimiter($current->{'parent'});
       my $char;
-      if (exists($current->{'contents'})
-          and $current->{'contents'}->[0]->{'type'} eq 'ignorable_delimiter') {
-        $verb_delimiter = $current->{'contents'}->[0]->{'text'};
+      if (defined($verb_delimiter)) {
         $char = quotemeta($verb_delimiter);
       } else {
         $char = '';

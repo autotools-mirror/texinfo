@@ -89,7 +89,9 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@strong C1 l9
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
  *normal_command@node C1 l10 {@strong{} [+3+]}
  |added_element:{1}
@@ -99,7 +101,9 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@strong C1
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text: [+3+]}
     {ignorable_space_after:\\n}
  *normal_command@section C1 l10 {@strong{}}
@@ -110,7 +114,9 @@ $result_tree_text{'test_insert_nodes_with_empty_headings'} = '*document_root C12
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@strong C1 l10
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
 ';
 

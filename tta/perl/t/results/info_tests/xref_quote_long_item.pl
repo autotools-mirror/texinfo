@@ -25,29 +25,37 @@ $result_tree_text{'xref_quote_long_item'} = '*document_root C1
       *line_arg C3
        {ignorable_leading_space: }
        *normal_command@code C1 l3
-        *brace_arg C2
+        *brace_arg C4
+         {ignorable_delimiter:{}
          *normal_command@@
          {normal_text:verbatiminclude}
+         {ignorable_delimiter:}}
        {ignorable_space_after:\\n}
     *table_definition C2
      *paragraph C2
       *normal_command@xref C4 l4
-       *brace_arg C5
-       |node_content:A{0|4}
+       *brace_arg C6
+       |node_content:A{1|5}
+        {ignorable_delimiter:{}
         {normal_text:Texinfo::Convert::Utils $tree = expand_verbatiminclude($registrar}
         *normal_command@comma C1 l4
-         *brace_arg
+         *brace_arg C2
+          {ignorable_delimiter:{}
+          {ignorable_delimiter:}}
         {normal_text: $configuration_information}
         *normal_command@comma C1 l4
-         *brace_arg
+         *brace_arg C2
+          {ignorable_delimiter:{}
+          {ignorable_delimiter:}}
         {normal_text: $verbatiminclude)}
        *brace_arg
        *brace_arg C2
         {ignorable_leading_space:\\n}
         {normal_text:Texinfo::Convert::Utils::expand_verbatiminclude}
-       *brace_arg C2
+       *brace_arg C3
         {ignorable_leading_space: }
         {normal_text:tp_api}
+        {ignorable_delimiter:}}
       {normal_text:.\\n}
      {empty_line:\\n}
    *normal_command@end C1 l7

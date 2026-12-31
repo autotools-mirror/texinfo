@@ -146,7 +146,9 @@ sub _protect_hashchar_at_line_beginning($$$) {
                   # for example @quotation # line 100 "toto"
                   # but it is not clear if it is correct
                    or $parent->{'contents'}->[0]->{'type'}
-                             eq 'ignorable_leading_space'))
+                             eq 'ignorable_leading_space'
+                   or $parent->{'contents'}->[0]->{'type'}
+                             eq 'ignorable_delimiter'))
           or (exists($parent->{'contents'}->[$i-1]->{'text'})
               and $parent->{'contents'}->[$i-1]->{'text'} =~ /\n$/)) {
         # do not actually protect in raw block command, but warn
@@ -192,6 +194,11 @@ sub _protect_hashchar_at_line_beginning($$$) {
           my $arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
                                                'parent' => $e});
           $e->{'contents'} = [$arg];
+          push @{$arg->{'contents'}},
+              Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                         'text' => '{'}),
+              Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                         'text' => '}'});
           $current_position = Texinfo::Common::relocate_source_marks(
                                         $remaining_source_marks, $e,
                                         $current_position, 1);

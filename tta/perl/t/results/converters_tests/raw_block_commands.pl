@@ -59,10 +59,12 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
     *rawpreformatted C3
      {normal_text:$\\underline{a < b }
      *normal_command@code C1 l15
-      *brace_arg C2
+      *brace_arg C4
+       {ignorable_delimiter:{}
        {normal_text:tex \\hbox}
        *balanced_braces C1 l15
         {normal_text:{ code }}
+       {ignorable_delimiter:}}
      {normal_text:}$ ``\\n}
     *normal_command@end C1 l16
     |text_arg:{tex}
@@ -78,10 +80,12 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
     *rawpreformatted C3
      {normal_text:$\\frac{a < b }
      *normal_command@code C1 l19
-      *brace_arg C2
+      *brace_arg C4
+       {ignorable_delimiter:{}
        {normal_text:tex \\hbox}
        *balanced_braces C1 l19
         {normal_text:{ code }}
+       {ignorable_delimiter:}}
      {normal_text:}{b}$ ``\\n}
     *normal_command@end C1 l20
     |text_arg:{latex}

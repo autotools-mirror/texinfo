@@ -15,43 +15,61 @@ $result_tree_text{'invalid_U'} = '*document_root C1
    *normal_command@U C1 l1
     {space_after_cmd_before_arg: }
    *normal_command@U C1 l1
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@U C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:z}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@U C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:abc}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@U C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:9999999999999}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@U C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:110000}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@U C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:10FFFF}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@U C1 l2
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:0023}
      {ignorable_space_after: }
-   {normal_text: }
-   *normal_command@U C1 l2
-    *brace_arg C1
-     {normal_text:FFFD}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@U C1 l2
     *brace_arg C3
+     {ignorable_delimiter:{}
+     {normal_text:FFFD}
+     {ignorable_delimiter:}}
+   {normal_text: }
+   *normal_command@U C1 l2
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:wxyz}
      {ignorable_space_after: }
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

@@ -17,7 +17,9 @@ $result_tree_text{'today_in_copying'} = '*document_root C4
       {ignorable_leading_space:\\n}
     *paragraph C2
      *normal_command@today C1 l2
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {normal_text:.\\n}
     *normal_command@end C1 l3
     |text_arg:{copying}

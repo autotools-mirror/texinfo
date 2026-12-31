@@ -63,8 +63,10 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
        {ignorable_leading_space: }
        *normal_command@anchor C1 l9
        |target_identifier:{label1}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:label1}
+         {ignorable_delimiter:}}
        {normal_text:label1}
        {ignorable_space_after:\\n}
     *table_definition C2
@@ -80,8 +82,10 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
        {ignorable_leading_space: }
        *normal_command@anchor C1 l12
        |target_identifier:{label2}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:label2}
+         {ignorable_delimiter:}}
        {ignorable_leading_space: }
        {normal_text:label2}
        {ignorable_space_after:\\n}
@@ -136,10 +140,12 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l24
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{label1}
+     {ignorable_delimiter:{}
      {normal_text:label1}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

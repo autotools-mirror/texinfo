@@ -728,11 +728,18 @@ sub _new_asis_command_with_text($$$) {
     $new_command->{'parent'} = $parent;
   }
 
-  push @{$new_command->{'contents'}},
-        Texinfo::TreeElement::new({'type' => 'brace_arg',
-                                   'parent' => $new_command});
-  push @{$new_command->{'contents'}->[0]->{'contents'}},
-    Texinfo::TreeElement::new({'text' => $text, 'type' => $text_type});
+  my $brace_arg = Texinfo::TreeElement::new({'type' => 'brace_arg',
+                                       'parent' => $new_command,
+                                       'contents' => []});
+
+  push @{$new_command->{'contents'}}, $brace_arg;
+  push @{$brace_arg->{'contents'}},
+              Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                         'text' => '{'}),
+              Texinfo::TreeElement::new({'text' => $text,
+                                         'type' => $text_type}),
+              Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                         'text' => '}'});
   return $new_command;
 }
 
@@ -765,10 +772,15 @@ sub _protect_text($$) {
           for (my $i = 0; $i < length($2); $i++) {
             my $e = Texinfo::TreeElement::new({'cmdname' => 'comma',
                                             'type' => 'normal_command'});
-            my $brace_container
+            my $brace_arg
               = Texinfo::TreeElement::new({'type' => 'brace_arg',
                                            'parent' => $e});
-            $e->{'contents'} = [$brace_container];
+            $e->{'contents'} = [$brace_arg];
+            push @{$brace_arg->{'contents'}},
+              Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                         'text' => '{'}),
+              Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                         'text' => '}'});
             $current_position = Texinfo::Common::relocate_source_marks(
                                           $current->{'source_marks'}, $e,
                                           $current_position, 1);
@@ -843,7 +855,8 @@ sub protect_first_parenthesis($) {
     my $content = $element->{'contents'}->[$i];
     return if (!exists($content->{'text'}));
     if ($content->{'text'} eq ''
-        or $content->{'type'} eq 'ignorable_leading_space') {
+        or $content->{'type'} eq 'ignorable_leading_space'
+        or $content->{'type'} eq 'ignorable_delimiter') {
       next;
     }
     if ($content->{'text'} =~ /^\(/) {
@@ -917,9 +930,11 @@ sub _reference_to_arg($$$) {
         if (!Texinfo::Common::is_content_empty($arg)) {
           my $new = Texinfo::TreeElement::new({'type' => 'generic_container',
                                           'parent' => $current->{'parent'}});
+          # FIXME use a function, in C non_leading_trailing_indices is used
           foreach my $content (@{$arg->{'contents'}}) {
             if ($content->{'type'} ne 'ignorable_leading_space'
-                and $content->{'type'} ne 'ignorable_space_after') {
+                and $content->{'type'} ne 'ignorable_space_after'
+                and $content->{'type'} ne 'ignorable_delimiter') {
               $content->{'parent'} = $new if (exists($content->{'parent'}));
               push @{$new->{'contents'}}, $content;
             }

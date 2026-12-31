@@ -37,8 +37,10 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
     {normal_text:lone node }
     *normal_command@anchor C1 l4
     |target_identifier:{iln}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:iln}
+      {ignorable_delimiter:}}
     {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after:\\n}
@@ -52,8 +54,10 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
     {normal_text:chapter node }
     *normal_command@anchor C1 l6
     |target_identifier:{cnl}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:cnl}
+      {ignorable_delimiter:}}
     {ignorable_leading_space: }
     {normal_text:b}
     {ignorable_space_after:\\n}
@@ -69,18 +73,22 @@ $result_tree_text{'anchor_on_node_line'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l9
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{iln}
+     {ignorable_delimiter:{}
      {normal_text:iln}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l11
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{cnl}
+     {ignorable_delimiter:{}
      {normal_text:cnl}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
 ';

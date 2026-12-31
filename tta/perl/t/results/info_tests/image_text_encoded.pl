@@ -22,8 +22,10 @@ $result_tree_text{'image_text_encoded'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@image C1 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:image_encoded}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
 ';
 

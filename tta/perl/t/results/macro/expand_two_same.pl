@@ -45,15 +45,19 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:a simple @code{\\narg}\\n}
    *normal_command@code C1 l8:@macrotwo
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:\\n}
      {normal_text:arg}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text: and re a simple }
    *normal_command@code C1 l8:@macrotwo
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:\\n}
      {normal_text:arg}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   >SOURCEMARKS

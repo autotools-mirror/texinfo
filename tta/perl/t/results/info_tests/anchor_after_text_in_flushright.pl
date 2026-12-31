@@ -28,8 +28,10 @@ $result_tree_text{'anchor_after_text_in_flushright'} = '*document_root C2
     {normal_text:something\\n}
     *normal_command@anchor C1 l5
     |target_identifier:{point}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:point}
+      {ignorable_delimiter:}}
     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l7

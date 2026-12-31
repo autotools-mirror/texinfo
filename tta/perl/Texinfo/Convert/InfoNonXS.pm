@@ -827,7 +827,8 @@ sub format_ref($$$$) {
     $identifiers_target = $self->{'document'}->labels_information();
   }
 
-  if (exists($arg_node->{'extra'})
+  if (defined($arg_node)
+      and exists($arg_node->{'extra'})
       # exclude external nodes, as only internal refs get an extra normalized
       and defined($arg_node->{'extra'}->{'normalized_target'})
       # exclude external nodes again, in case internal refs get normalized

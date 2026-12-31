@@ -14,61 +14,77 @@ $result_tree_text{'inline_commands'} = '*document_root C1
   *paragraph C4
    *normal_command@inlineraw C2 l1
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:xml}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:xml}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:<sc>xml inlineraw</sc>}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@inlineraw C2 l2
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:html}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: <code>html</code>}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@inlinefmt C2 l4
    |inline_index:{1}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:xml}
-    *brace_arg C3
+    *brace_arg C4
      {ignorable_leading_space: }
      *normal_command@env C1 l4
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:inlinefmt}
+       {ignorable_delimiter:}}
      {normal_text:, xml}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@inlinefmt C2 l5
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:html}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: @env{inlinefmt}, html}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@inlinefmtifelse C3 l7
    |inline_index:{1}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:xml}
     *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:xml }
      *normal_command@code C1 l7
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:inlinefmtifelse}
-    *elided_brace_command_arg C1
+       {ignorable_delimiter:}}
+    *elided_brace_command_arg C2
      {raw: else xml}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@inlinefmtifelse C3 l8
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:html}
     *elided_brace_command_arg C1
      {raw: html @var{inlinefmtifelse}}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:else html}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

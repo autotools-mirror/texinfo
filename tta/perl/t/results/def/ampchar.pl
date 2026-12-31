@@ -34,9 +34,11 @@ $result_tree_text{'ampchar'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l1
-        *brace_arg C2
+        *brace_arg C4
+         {ignorable_delimiter:{}
          {normal_text:const std::vector<int>}
          *normal_command@&
+         {ignorable_delimiter:}}
      {delimiter:)}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l2
@@ -50,7 +52,9 @@ $result_tree_text{'ampchar'} = '*document_root C1
    *normal_command@&
    {normal_text: }
    *normal_command@ampchar C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@{
    {normal_text: }

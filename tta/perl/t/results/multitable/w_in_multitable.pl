@@ -30,9 +30,11 @@ $result_tree_text{'w_in_multitable'} = '*document_root C1
       {ignorable_leading_space: }
       *paragraph C2
        *normal_command@w C1 l2
-        *brace_arg C2
+        *brace_arg C4
+         {ignorable_delimiter:{}
          {normal_text:aaaaaaaa\\n}
          {normal_text:bbbbbbbbbb}
+         {ignorable_delimiter:}}
        {normal_text:\\n}
      *normal_command@tab C2 l4
      |cell_number:{2}

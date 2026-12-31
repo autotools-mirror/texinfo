@@ -18,9 +18,11 @@ $result_tree_text{'anchor_in_titlepage_titlepage'} = '*document_root C5
     {empty_line:\\n}
     *normal_command@anchor C1 l3
     |target_identifier:{in-titlepage}
-     *brace_arg C1
+     *brace_arg C3
      |element_region:{titlepage}
+      {ignorable_delimiter:{}
       {normal_text:in titlepage}
+      {ignorable_delimiter:}}
     {ignorable_leading_space:\\n}
     *normal_command@end C1 l4
     |text_arg:{titlepage}
@@ -66,10 +68,12 @@ $result_tree_text{'anchor_in_titlepage_titlepage'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l12
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{in-titlepage}
+     {ignorable_delimiter:{}
      {normal_text:in titlepage}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

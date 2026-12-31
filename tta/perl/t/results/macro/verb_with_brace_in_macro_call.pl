@@ -53,7 +53,8 @@ $result_tree_text{'verb_with_brace_in_macro_call'} = '*document_root C1
       >{raw:verb :}
   *paragraph C1
    *normal_command@verb C1 l6:@mycommand
-    *brace_arg C5
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw: in }|verb :|}
      >SOURCEMARKS
@@ -71,7 +72,7 @@ $result_texis{'verb_with_brace_in_macro_call'} = '
 
 @verb{: in }|verb :|, other, last}
 
-:}';
+:';
 
 
 $result_texts{'verb_with_brace_in_macro_call'} = '

@@ -27,10 +27,12 @@ $result_tree_text{'recursive_self_section_reference'} = '*document_root C3
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@ref C1 l2
-     *brace_arg C1
-     |node_content:A{0|0}
+     *brace_arg C3
+     |node_content:A{1|1}
      |normalized_target:{sharp}
+      {ignorable_delimiter:{}
       {normal_text:sharp}
+      {ignorable_delimiter:}}
     {normal_text: tuple}
     {ignorable_space_after:\\n}
 ';

@@ -17,14 +17,15 @@ $result_tree_text{'unclosed_verb_on_misc_line'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:name }
      *normal_command@verb C1 l1
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:{}
        {ignorable_delimiter:f}
        {raw:ile.texi}
        {ignorable_delimiter:f}
 ';
 
 
-$result_texis{'unclosed_verb_on_misc_line'} = '@setfilename name @verb{file.texif}';
+$result_texis{'unclosed_verb_on_misc_line'} = '@setfilename name @verb{file.texif';
 
 
 $result_texts{'unclosed_verb_on_misc_line'} = '';
@@ -35,8 +36,8 @@ $result_errors{'unclosed_verb_on_misc_line'} = '* W l1|@verb should not appear i
 * E l1|@verb missing closing delimiter sequence: f}
  @verb missing closing delimiter sequence: f}
 
-* E l1|bad argument to @setfilename: name @verb{file.texif}
- bad argument to @setfilename: name @verb{file.texif}
+* E l1|bad argument to @setfilename: name @verb{file.texif
+ bad argument to @setfilename: name @verb{file.texif
 
 ';
 

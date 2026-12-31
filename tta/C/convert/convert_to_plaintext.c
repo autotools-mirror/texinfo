@@ -4460,22 +4460,28 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                   convert_to_plaintext_internal (self, brace_container);
 
                   if (cmd == CM_strong
-                      && brace_container->e.c->contents.number > 0
                       && self_plaintext->warn_strong_note
                       && !self_plaintext->silent)
                     {
-                      const ELEMENT *strong_arg
-                        = brace_container->e.c->contents.list[0];
-                      if (type_data[strong_arg->type].flags & TF_text
-                          && strong_arg->e.text->end >= 5
-                          && !strncasecmp (strong_arg->e.text->text, "Note", 4)
-                          && strchr (whitespace_chars,
-                                 *(strong_arg->e.text->text +4)))
+                      int non_empty;
+                      ARG_INDICES arg_indices;
+                      non_empty = non_leading_trailing_indices (brace_container,
+                                                                &arg_indices);
+                      if (non_empty)
                         {
-                          message_list_command_warn (&self->error_messages,
-                              (self->conf && self->conf->DEBUG.o.integer > 0),
-                               element, 0,
+                          const ELEMENT *strong_arg
+                        = brace_container->e.c->contents.list[arg_indices.start];
+                          if (type_data[strong_arg->type].flags & TF_text
+                              && strong_arg->e.text->end >= 5
+                              && !strncasecmp (strong_arg->e.text->text, "Note", 4)
+                              && strchr (whitespace_chars,
+                                 *(strong_arg->e.text->text +4)))
+                            {
+                              message_list_command_warn (&self->error_messages,
+                                (self->conf && self->conf->DEBUG.o.integer > 0),
+                                 element, 0,
     "@strong{Note...} produces a spurious cross-reference in Info; reword to avoid that");
+                            }
                         }
                     }
                 }
@@ -4927,6 +4933,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                           const ELEMENT *content
                             = args->list[0]->e.c->contents.list[j];
                           if (content->type != ET_ignorable_leading_space
+                              && content->type != ET_ignorable_delimiter
                               && type_data[content->type].flags & TF_text)
                             {
                               format = content->e.text->text;
@@ -5907,7 +5914,9 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                                       break;
                                     }
                                   else if (content->type
-                                           != ET_ignorable_leading_space)
+                                           != ET_ignorable_leading_space
+                                           && content->type
+                                           != ET_ignorable_delimiter)
                                     {
                                       convert_to_plaintext_internal (self,
                                                                  content);

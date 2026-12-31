@@ -47,26 +47,40 @@ $result_tree_text{'protect_comma_source_mark'} = '*document_root C1
     >*macro_call@vvv C1
      >*brace_arg
    *normal_command@comma C1
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    *normal_command@comma C1
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    *normal_command@comma C1
    >SOURCEMARKS
    >value_expansion<start;1>{,,}
     >*normal_command@value C1
-     >*brace_arg C1
+     >*brace_arg C3
+      >{ignorable_delimiter:{}
       >{normal_text:punct}
-    *brace_arg
+      >{ignorable_delimiter:}}
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    *normal_command@comma C1
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    *normal_command@comma C1
    >SOURCEMARKS
    >value_expansion<end;1>
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    *normal_command@comma C1
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: and after.\\n}
 ';
 

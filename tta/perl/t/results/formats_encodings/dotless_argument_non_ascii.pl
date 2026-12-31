@@ -47,8 +47,10 @@ $result_tree_text{'dotless_argument_non_ascii'} = '*document_root C5
     {ignorable_space_after:\\n}
   *paragraph C4
    *normal_command@dotless C1 l6
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:ê}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@dotless C2 l7
     {space_after_cmd_before_arg: }

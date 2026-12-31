@@ -57,12 +57,16 @@ $result_tree_text{'unknown_accents'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C4
    *normal_command@, C1 l6
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:H}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@, C1 l6
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:h}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C16

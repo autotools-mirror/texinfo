@@ -21,8 +21,10 @@ $result_tree_text{'lettered_accent_and_spaces'} = '*document_root C1
   *paragraph C2
    *normal_command@ringaccent C2 l3
     {space_after_cmd_before_arg:\\n}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:a}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -63,8 +65,10 @@ $result_tree_text{'lettered_accent_and_spaces'} = '*document_root C1
   *paragraph C2
    *normal_command@^ C2 l20
     {space_after_cmd_before_arg: }
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:a\\n}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
 ';

@@ -47,8 +47,10 @@ $result_tree_text{'macro_name_with_hyphen'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:@code{bli-bli}}
    *normal_command@code C1 l5:@macro-one
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:bli-bli}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    >SOURCEMARKS
    >macro_expansion<end;1><p:1>

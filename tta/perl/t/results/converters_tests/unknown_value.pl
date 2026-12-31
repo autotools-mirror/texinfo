@@ -12,8 +12,10 @@ $result_tree_text{'unknown_value'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@value C1
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:unknown}
+    {ignorable_delimiter:}}
 ';
 
 

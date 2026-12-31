@@ -15,7 +15,8 @@ $result_tree_text{'inlinefmt_with_empty_line'} = '*document_root C1
    {normal_text:A }
    *normal_command@inlinefmt C2 l1
    |inline_index:{1}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:plaintext}
     *brace_arg C3
      {ignorable_leading_space: }
@@ -23,11 +24,14 @@ $result_tree_text{'inlinefmt_with_empty_line'} = '*document_root C1
      {empty_line:\\n}
   *paragraph C3
    *normal_command@lbracechar C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:  a.  Now html\\n}
    *normal_command@inlinefmt C2 l4
    |inline_index:{1}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:html}
     *brace_arg C3
      {ignorable_leading_space: }
@@ -36,18 +40,20 @@ $result_tree_text{'inlinefmt_with_empty_line'} = '*document_root C1
   *paragraph C3
    {normal_text:<i>}
    *normal_command@acronym C1 l6
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:HTML}
+     {ignorable_delimiter:}}
    {normal_text:</i>.\\n}
 ';
 
 
 $result_texis{'inlinefmt_with_empty_line'} = 'A @inlinefmt{plaintext, plaintext `` 
 
-}@lbracechar{}  a.  Now html
+@lbracechar{}  a.  Now html
 @inlinefmt{html, in 
 
-}<i>@acronym{HTML}</i>.
+<i>@acronym{HTML}</i>.
 ';
 
 

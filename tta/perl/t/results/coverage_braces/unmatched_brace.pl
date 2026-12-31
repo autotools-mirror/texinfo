@@ -13,14 +13,18 @@ $result_tree_text{'unmatched_brace'} = '*document_root C1
   *preamble
   *paragraph C4
    *normal_command@samp C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:Closing}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@samp C1 l1
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {normal_text: }
      *normal_command@}
      {normal_text: without opening macro }
+     {ignorable_delimiter:}}
    {normal_text:.}
 ';
 

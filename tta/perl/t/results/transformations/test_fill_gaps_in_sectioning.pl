@@ -50,7 +50,9 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@subsubsection C1 l7 {There}

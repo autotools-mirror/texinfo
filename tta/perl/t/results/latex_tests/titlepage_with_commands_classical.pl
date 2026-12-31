@@ -68,7 +68,8 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
       {normal_text: author}
       *normal_command@footnote C1 l10
       |global_command_number:{1}
-       *brace_arg C4
+       *brace_arg C6
+        {ignorable_delimiter:{}
         *paragraph C2
          {normal_text:Something\\n}
          {normal_text:about the address of author.\\n}
@@ -91,6 +92,7 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
            {ignorable_leading_space: }
            {normal_text:displaymath}
            {ignorable_space_after:\\n}
+        {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
     *normal_command@page C1
      *line_following_arg C1

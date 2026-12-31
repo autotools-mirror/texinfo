@@ -1144,7 +1144,7 @@ substitute_element_array (ELEMENT_LIST *list,
         {
           if (e->e.c->cmd == CM_txiinternalvalue)
             {
-              const char *name = e->e.c->contents.list[0]->e.c->contents.list[0]
+              const char *name = e->e.c->contents.list[0]->e.c->contents.list[1]
                                                             ->e.text->text;
               size_t i;
               for (i = 0; i < replaced_substrings->number; i++)

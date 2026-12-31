@@ -75,17 +75,21 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
         >{raw:other {j}}
      {normal_text:second }
      *normal_command@verb C1 l9:@mycommand
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw: in verb }
        {ignorable_delimiter::}
+       {ignorable_delimiter:}}
      {normal_text:\\n}
      {normal_text:third A }
      *normal_command@verb C1 l9:@mycommand
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {ignorable_delimiter:|}
        {raw: in bracketed }
        {ignorable_delimiter:|}
+       {ignorable_delimiter:}}
      {normal_text: \\n}
    *normal_command@defline C1 l9:@mycommand
    |def_command:{defline}

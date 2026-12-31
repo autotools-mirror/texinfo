@@ -29,24 +29,30 @@ $result_tree_text{'anchor_and_spaces'} = '*document_root C3
     {ignorable_space_after:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{anchor-0}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:anchor 0}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Now }
    *normal_command@anchor C1 l5
    |target_identifier:{anchor1}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:anchor1}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:No space}
    *normal_command@anchor C1 l7
    |target_identifier:{anchor2}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:anchor2}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

@@ -35,15 +35,17 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse'} = '*document_root
      >*brace_arg
    *normal_command@inlinefmtifelse C3 l5:@inlinefirstfmt
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:tex}
     *elided_brace_command_arg C1
      {raw: before comma}
      >SOURCEMARKS
      >macro_expansion<end;1><p:7>
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:finish}
+     {ignorable_delimiter:}}
    {normal_text: done.\\n}
 ';
 

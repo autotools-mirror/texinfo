@@ -13,30 +13,44 @@ $result_tree_text{'accent_with_text'} = '*document_root C1
   *preamble
   *paragraph C10
    *normal_command@u C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:--a}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@dotless C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:--b}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@^ C1 l1
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:--}
      *normal_command@dotless C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:i}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@^ C1 l1
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:--}
      *normal_command@dotless C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:j}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@^ C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:--a}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

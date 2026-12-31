@@ -18,8 +18,9 @@ $result_tree_text{'on_node_line'} = '*document_root C2
    *line_arg C2
     {ignorable_leading_space: }
     *normal_command@ref C4 l1
-     *brace_arg C1
-     |node_content:A{0|0}
+     *brace_arg C2
+     |node_content:A{1|1}
+      {ignorable_delimiter:{}
       {normal_text:a}
      *brace_arg C2
       {ignorable_leading_space: }
@@ -27,9 +28,10 @@ $result_tree_text{'on_node_line'} = '*document_root C2
      *brace_arg C2
       {ignorable_leading_space: }
       {normal_text:c}
-     *brace_arg C2
+     *brace_arg C3
       {ignorable_leading_space: }
       {normal_text:filename}
+      {ignorable_delimiter:}}
    *line_arg C9
    |manual_content:A{2|2}
    |node_content:A{5|8}
@@ -37,25 +39,31 @@ $result_tree_text{'on_node_line'} = '*document_root C2
     {ignorable_leading_space: }
     {normal_text:(}
     *normal_command@pxref C4 l1
-     *brace_arg C1
-     |node_content:A{0|0}
+     *brace_arg C2
+     |node_content:A{1|1}
+      {ignorable_delimiter:{}
       {normal_text:Top}
      *brace_arg
      *brace_arg
-     *brace_arg C2
+     *brace_arg C3
       {ignorable_leading_space: }
       {normal_text:somemanual}
+      {ignorable_delimiter:}}
     {normal_text:)}
     {normal_text: }
     *normal_command@anchor C1 l1
     |target_identifier:{in-anchor}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in anchor}
+      {ignorable_delimiter:}}
     *normal_command@footnote C1 l1
     |global_command_number:{1}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:footnote}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@exdent C1 l1
      *line_arg C3

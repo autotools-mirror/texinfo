@@ -16,7 +16,8 @@ $result_tree_text{'section_in_footnote'} = '*document_root C2
   *paragraph C2
    {normal_text:Text}
    *normal_command@footnote C1 l2
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      {empty_line:\\n}
  *normal_command@section C1 l4 {a section}
@@ -35,7 +36,7 @@ $result_tree_text{'section_in_footnote'} = '*document_root C2
 $result_texis{'section_in_footnote'} = '
 Text@footnote{
 
-}@section a section
+@section a section
 ';
 
 

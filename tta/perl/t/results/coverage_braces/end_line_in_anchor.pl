@@ -13,9 +13,11 @@ $result_tree_text{'end_line_in_anchor'} = '*document_root C1
   *preamble
   *normal_command@anchor C1 l1
   |target_identifier:{an-anchor}
-   *brace_arg C2
+   *brace_arg C4
+    {ignorable_delimiter:{}
     {normal_text:an\\n}
     {normal_text:anchor}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
 ';
 

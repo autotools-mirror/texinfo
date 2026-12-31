@@ -13,9 +13,11 @@ $result_tree_text{'double_style_paragraph'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@emph C1 l1
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      *normal_command@strong C1 l1
-      *brace_arg C3
+      *brace_arg C4
+       {ignorable_delimiter:{}
        {normal_text:\\n}
        {normal_text:First para.\\n}
        {empty_line:\\n}
@@ -29,7 +31,7 @@ $result_tree_text{'double_style_paragraph'} = '*document_root C1
 $result_texis{'double_style_paragraph'} = '@emph{@strong{
 First para.
 
-}}Second para.
+Second para.
 
 
 ';

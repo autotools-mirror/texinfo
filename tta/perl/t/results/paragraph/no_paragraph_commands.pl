@@ -15,12 +15,15 @@ $result_tree_text{'no_paragraph_commands'} = '*document_root C1
    {normal_text:\\n}
   *normal_command@titlefont C1 l2
   |global_command_number:{1}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:title font}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
   *normal_command@image C5 l3
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C2
+    {ignorable_delimiter:{}
     {normal_text:aa}
    *brace_arg C1
     {normal_text:bb}
@@ -28,8 +31,9 @@ $result_tree_text{'no_paragraph_commands'} = '*document_root C1
     {normal_text:cc}
    *brace_arg C1
     {normal_text:dd}
-   *brace_arg C1
+   *brace_arg C2
     {normal_text:.ee}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
 ';
 

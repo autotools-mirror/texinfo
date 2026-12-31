@@ -32,9 +32,11 @@ $result_tree_text{'nodes_no_section_footnote_no_top_node_output'} = '*document_r
    {normal_text:a}
    *normal_command@footnote C1 l4
    |global_command_number:{1}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:my feet}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

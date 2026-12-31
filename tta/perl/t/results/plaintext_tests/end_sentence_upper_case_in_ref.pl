@@ -30,17 +30,21 @@ $result_tree_text{'end_sentence_upper_case_in_ref'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@anchor C1 l4
   |target_identifier:{LINKS}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:LINKS}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Some text known to work correctly, define function is available cut }
    *normal_command@ref C1 l6
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{LINKS}
+     {ignorable_delimiter:{}
      {normal_text:LINKS}
+     {ignorable_delimiter:}}
    {normal_text:.  Something more.\\n}
 ';
 

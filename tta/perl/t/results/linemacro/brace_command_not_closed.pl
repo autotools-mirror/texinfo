@@ -48,7 +48,8 @@ $result_tree_text{'brace_command_not_closed'} = '*document_root C1
       >{raw:@code{in code\\n\\n}
   *paragraph C1
    *normal_command@code C1 l6:@mycommand
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:in code\\n}
      {empty_line:\\n}
   *paragraph C1
@@ -64,7 +65,7 @@ $result_texis{'brace_command_not_closed'} = '@linemacro mycommand {a, b, c}
 
 @code{in code
 
-},  ';
+,  ';
 
 
 $result_texts{'brace_command_not_closed'} = '

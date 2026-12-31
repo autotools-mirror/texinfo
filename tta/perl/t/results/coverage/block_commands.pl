@@ -59,12 +59,14 @@ $result_tree_text{'block_commands'} = '*document_root C1
    {empty_line:\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l14
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:in caption\\n}
      {empty_line:\\n}
      *paragraph C1
       {normal_text:in caption}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{float}

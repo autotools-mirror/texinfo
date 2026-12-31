@@ -33,42 +33,52 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_category C1
       *def_line_arg C1
        *normal_command@ref C1 l4
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@ref C1 l4
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l4
        *normal_command@pxref C1 l4
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@pxref C1 l4
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@pxref C1 l4
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@deffnx C1 l5
    |def_command:{deffn}
@@ -80,42 +90,52 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
      *def_category C1
       *def_line_arg C1
        *normal_command@ref C1 l5
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@ref C1 l5
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l5
        *normal_command@pxref C1 l5
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@pxref C1 l5
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@pxref C1 l5
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{myanchor}
+         {ignorable_delimiter:{}
          {normal_text:myanchor}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *def_item C1
     *paragraph C1
@@ -129,8 +149,10 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@anchor C1 l9
   |target_identifier:{myanchor}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:myanchor}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
 ';
 

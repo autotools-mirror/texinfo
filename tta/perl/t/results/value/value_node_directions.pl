@@ -34,8 +34,10 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     >SOURCEMARKS
     >value_expansion<start;1><p:1>{bar}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:a--foo}
+       >{ignorable_delimiter:}}
     {normal_text:bar}
     >SOURCEMARKS
     >value_expansion<end;1><p:3>
@@ -62,8 +64,10 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     >SOURCEMARKS
     >value_expansion<start;2><p:4>{bar}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:a--foo}
+       >{ignorable_delimiter:}}
     >value_expansion<end;2><p:7>
     {ignorable_space_after:\\n}
   *paragraph C1
@@ -71,8 +75,10 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
    >SOURCEMARKS
    >value_expansion<start;3>{bar}
     >*normal_command@value C1
-     >*brace_arg C1
+     >*brace_arg C3
+      >{ignorable_delimiter:{}
       >{normal_text:a--foo}
+      >{ignorable_delimiter:}}
    >value_expansion<end;3><p:3>
   {empty_line:\\n}
  *normal_command@node C1 l7 {bar}
@@ -84,8 +90,10 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{bar}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:a--foo}
+       >{ignorable_delimiter:}}
     {normal_text:bar}
     >SOURCEMARKS
     >value_expansion<end;4><p:3>
@@ -132,8 +140,10 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
     >SOURCEMARKS
     >value_expansion<start;5><p:1>{bar}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:a--foo}
+       >{ignorable_delimiter:}}
     {normal_text:bar}
     >SOURCEMARKS
     >value_expansion<end;5><p:3>

@@ -23,12 +23,16 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
   *paragraph C3
    {normal_text:Some }
    *normal_command@math C1 l3
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:A + B }
      *normal_command@anchor C1 l3
      |target_identifier:{in-math}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in math}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text: and after.\\n}
   {empty_line:\\n}
   *normal_command@displaymath C11 l5
@@ -38,8 +42,10 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
    {normal_text:f(x) = }
    *normal_command@anchor C1 l6
    |target_identifier:{equal-point}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:equal point}
+     {ignorable_delimiter:}}
    {ignorable_leading_space: }
    {normal_text:\\frac}
    *balanced_braces C1 l6
@@ -49,8 +55,10 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
    {normal_text: }
    *normal_command@anchor C1 l6
    |target_identifier:{displm-point}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:displm point}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{displaymath}

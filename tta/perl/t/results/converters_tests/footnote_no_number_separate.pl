@@ -50,18 +50,22 @@ $result_tree_text{'footnote_no_number_separate'} = '*document_root C5
    {normal_text:Para}
    *normal_command@footnote C1 l7
    |global_command_number:{1}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote 1.}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Para2}
    *normal_command@footnote C1 l9
    |global_command_number:{2}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote 2.}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

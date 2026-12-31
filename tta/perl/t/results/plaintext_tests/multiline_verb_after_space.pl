@@ -14,11 +14,13 @@ $result_tree_text{'multiline_verb_after_space'} = '*document_root C1
   *paragraph C3
    {normal_text:AA }
    *normal_command@verb C1 l1
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {ignorable_delimiter:*}
      {raw:aa\\n}
      {raw:bb}
      {ignorable_delimiter:*}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

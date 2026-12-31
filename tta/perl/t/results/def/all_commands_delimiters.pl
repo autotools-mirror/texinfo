@@ -25,14 +25,18 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l1
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:forward--char}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l1
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:nchars}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l1
@@ -66,15 +70,19 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l2
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in v--ar}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@b C1 l2
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in, b}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l2
@@ -86,8 +94,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l2
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:pref}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -153,15 +163,19 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l6
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in v--ar}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@b C1 l6
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in, b}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l6
@@ -173,8 +187,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l6
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:pref}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -220,8 +236,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l9
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:foo}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_typearg C1
@@ -231,8 +249,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l9
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:bar}
+         {ignorable_delimiter:}}
      {delimiter:)}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l10
@@ -269,8 +289,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l12
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:foo}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_typearg C1
@@ -280,8 +302,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l12
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:bar}
+         {ignorable_delimiter:}}
      {delimiter:)}
      {spaces:         }
      >SOURCEMARKS
@@ -307,15 +331,19 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l13
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in v--ar}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@b C1 l13
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in, b}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *bracketed_arg C1 l13
@@ -327,8 +355,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l13
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:pref}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
@@ -410,8 +440,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l19
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:s}
+         {ignorable_delimiter:}}
      *def_typearg C1
       *def_line_arg C1
        {normal_text::in}
@@ -429,8 +461,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l20
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:n}
+         {ignorable_delimiter:}}
      *def_typearg C1
       *def_line_arg C1
        {normal_text::in}
@@ -510,15 +544,19 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l24
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in v--ar}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@b C1 l24
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in, b}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l24
@@ -530,8 +568,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l24
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:pref}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -597,15 +637,19 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l28
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in v--ar}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@b C1 l28
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in, b}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *bracketed_arg C1 l28
@@ -617,8 +661,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l28
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:pref}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
@@ -680,15 +726,19 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l32
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in v--ar}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@b C1 l32
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in, b}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l32
@@ -700,8 +750,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l32
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:pref}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -738,8 +790,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l35
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -769,15 +823,19 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l36
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in v--ar}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@b C1 l36
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in, b}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l36
@@ -789,8 +847,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l36
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:pref}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -852,15 +912,19 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l40
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in v--ar}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@b C1 l40
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in, b}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *bracketed_arg C1 l40
@@ -872,8 +936,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l40
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:pref}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -910,8 +976,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l43
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -941,15 +1009,19 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l44
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in v--ar}
+         {ignorable_delimiter:}}
      {delimiter:,}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@b C1 l44
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in, b}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *bracketed_arg C1 l44
@@ -961,8 +1033,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l44
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:pref}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
@@ -999,8 +1073,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l47
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -1039,8 +1115,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l50
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *bracketed_arg C1 l50
@@ -1079,8 +1157,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l53
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *bracketed_arg C1 l53
@@ -1119,8 +1199,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l56
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -1159,8 +1241,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l59
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -1199,8 +1283,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l62
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *bracketed_arg C1 l62
@@ -1239,8 +1325,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l65
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *bracketed_arg C1 l65
@@ -1279,8 +1367,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l68
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -1319,8 +1409,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l71
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -1359,8 +1451,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l74
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *bracketed_arg C1 l74
@@ -1399,8 +1493,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l77
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *bracketed_arg C1 l77
@@ -1439,8 +1535,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l80
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -1479,8 +1577,10 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l83
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -1512,22 +1612,28 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
       *def_line_arg C2
        {normal_text:Command}
        *normal_command@code C1 l86
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:com}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *bracketed_arg C2 l86
        {normal_text:Window}
        *normal_command@code C1 l86
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:int}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C2
        {normal_text:expose}
        *normal_command@var C1 l86
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:exp}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -1585,26 +1691,34 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l92
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l92
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l92
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l92
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l93
    |text_arg:{deffn}
@@ -1623,26 +1737,34 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l95
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@code C1 l95
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l95
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l95
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l96
    |text_arg:{deffn}
@@ -1661,26 +1783,34 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l98
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l98
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l98
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l98
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l99
    |text_arg:{defvr}
@@ -1699,26 +1829,34 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l101
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@code C1 l101
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l101
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l101
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l102
    |text_arg:{defvr}
@@ -1737,32 +1875,42 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l104
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
        *normal_command@var C1 l104
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l104
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l104
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l104
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l105
    |text_arg:{deftypefn}
@@ -1781,32 +1929,42 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l107
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l107
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@code C1 l107
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l107
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l107
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l108
    |text_arg:{deftypefn}
@@ -1825,32 +1983,42 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l110
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
        *normal_command@var C1 l110
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l110
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l110
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l110
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l111
    |text_arg:{deftypevr}
@@ -1869,32 +2037,42 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l113
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
        *normal_command@t C1 l113
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@code C1 l113
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l113
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l113
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l114
    |text_arg:{deftypevr}
@@ -1913,26 +2091,34 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l116
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l116
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l116
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l116
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l117
    |text_arg:{deftp}
@@ -1951,26 +2137,34 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l119
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@code C1 l119
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l119
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l119
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l120
    |text_arg:{deftp}
@@ -1989,32 +2183,42 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l122
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1
        *normal_command@var C1 l122
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l122
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l122
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l122
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l123
    |text_arg:{defcv}
@@ -2033,32 +2237,42 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l125
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@code C1 l125
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l125
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l125
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l125
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l126
    |text_arg:{deftp}
@@ -2077,38 +2291,50 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l128
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1
        *normal_command@var C1 l128
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
        *normal_command@var C1 l128
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l128
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l128
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l128
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A6}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l129
    |text_arg:{deftypecv}
@@ -2127,38 +2353,50 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l131
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1
        *normal_command@code C1 l131
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
        *normal_command@option C1 l131
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@code C1 l131
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l131
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l131
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A6}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l132
    |text_arg:{deftypecv}
@@ -2177,32 +2415,42 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l134
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1
        *normal_command@var C1 l134
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l134
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l134
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l134
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l135
    |text_arg:{defop}
@@ -2221,32 +2469,42 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l137
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1
        *normal_command@code C1 l137
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@code C1 l137
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l137
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l137
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l138
    |text_arg:{defop}
@@ -2265,38 +2523,50 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@var C1 l140
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1
        *normal_command@var C1 l140
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
        *normal_command@var C1 l140
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l140
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l140
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l140
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A6}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l141
    |text_arg:{deftypeop}
@@ -2315,38 +2585,50 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        *normal_command@code C1 l143
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1
        *normal_command@code C1 l143
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
        *normal_command@code C1 l143
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@code C1 l143
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l143
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A5}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@code C1 l143
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A6}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l144
    |text_arg:{deftypeop}
@@ -2377,26 +2659,34 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l146
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l146
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l146
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l146
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l147
    |text_arg:{deftypefn}
@@ -2427,26 +2717,34 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l149
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A1}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l149
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A2}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@var C1 l149
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A3}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
        *normal_command@code C1 l149
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:A4}
+         {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l150
    |text_arg:{deftypefn}

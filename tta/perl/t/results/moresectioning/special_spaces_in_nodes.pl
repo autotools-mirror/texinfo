@@ -219,10 +219,12 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 special_spaces_in_nodes.texi:l37
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{NEXT-LINE-_0028NEL_0029_007c_0085_007c-NO_002dBREAK-SPACE_007c_00a0_007c-OGHAM-SPACE-MARK_007c_1680_007c}
+     {ignorable_delimiter:{}
      {normal_text:NEXT LINE (NEL)|| NO-BREAK SPACE| | OGHAM SPACE MARK| |}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@bye C1

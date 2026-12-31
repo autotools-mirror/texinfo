@@ -55,154 +55,240 @@ $result_tree_text{'combined_fonts'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C12
    *normal_command@code C1 l9
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:c--ode}
+     {ignorable_delimiter:}}
    {normal_text:, }
    *normal_command@dfn C1 l9
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:d--fn}
+     {ignorable_delimiter:}}
    {normal_text:, }
    *normal_command@var C1 l9
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:v--ar}
+     {ignorable_delimiter:}}
    {normal_text:, }
    *normal_command@strong C1 l9
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:s--trong}
+     {ignorable_delimiter:}}
    {normal_text:, }
    *normal_command@kbd C1 l9
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:k--bd}
+     {ignorable_delimiter:}}
    {normal_text:, }
    *normal_command@samp C1 l9
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:s--amp}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C12
    *normal_command@code C1 l11
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@dfn C1 l11
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:d--fn in code}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@var C1 l12
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@code C1 l12
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:c--ode in var}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l13
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@var C1 l13
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:v--ar in code}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@strong C1 l14
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@kbd C1 l14
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:k--bd in strong}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@samp C1 l15
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@strong C1 l15
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:s--trong in samp}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@strong C1 l16
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@samp C1 l16
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:s--amp in strong}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@cite C1 l18
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:c--ite}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@code C1 l20
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@cite C1 l20
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:c--ite in code}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@cite C1 l21
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@code C1 l21
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:c--ode in cite}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@code C1 l23
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:c--ode}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@slanted C1 l23
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:s--lanted}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@b C1 l23
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:b--}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@t C1 l23
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:t--}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C16
    *normal_command@code C1 l25
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@slanted C1 l25
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:s--lanted in code}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@slanted C1 l26
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@code C1 l26
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:c--ode in slanted}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@b C1 l27
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@slanted C1 l27
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:s--lanted in b}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@slanted C1 l28
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@b C1 l28
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:b-- in slanted}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@t C1 l29
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@slanted C1 l29
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:s--lanted in t}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@slanted C1 l30
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@t C1 l30
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:t-- in slanted}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@t C1 l31
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@var C1 l31
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:v--ar in t}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@var C1 l32
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@t C1 l32
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:t-- in var}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l34
@@ -211,12 +297,16 @@ $result_tree_text{'combined_fonts'} = '*document_root C5
      {ignorable_leading_space:\\n}
    *preformatted C4
     *normal_command@var C1 l35
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:v--ar in example}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     *normal_command@cite C1 l36
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:c--ite in example}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    *normal_command@end C1 l37
    |text_arg:{example}

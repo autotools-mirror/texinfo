@@ -18,10 +18,12 @@ $result_tree_text{'empty_line_style_command'} = '*document_root C1
    *preformatted C3
     {normal_text:example }
     *normal_command@samp C1 l2
-     *brace_arg C3
+     *brace_arg C5
+      {ignorable_delimiter:{}
       {normal_text:in samp\\n}
       {empty_line:\\n}
       {normal_text:after empty}
+      {ignorable_delimiter:}}
     {normal_text: line\\n}
    *normal_command@end C1 l5
    |text_arg:{example}

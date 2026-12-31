@@ -77,16 +77,20 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >>SOURCEMARKS
       >>value_expansion<start;1><p:1>{incl-incl.txi}
        >>*normal_command@value C1
-        >>*brace_arg C1
+        >>*brace_arg C3
+         >>{ignorable_delimiter:{}
          >>{normal_text:testvar}
+         >>{ignorable_delimiter:}}
       >{normal_text:incl-incl.txi}
       >>SOURCEMARKS
       >>value_expansion<end;1><p:13>
       >{ignorable_space_after:\\n}
    {normal_text:This is the }
    *normal_command@emph C1 incl-incl.txi:l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:included}
+     {ignorable_delimiter:}}
    {normal_text: file (include-value2.txi) <> ---. \\n}
    >SOURCEMARKS
    >include<end;1><p:36>
@@ -101,8 +105,10 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{incl-incl.txi}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:testvar}
+       >{ignorable_delimiter:}}
     {normal_text:incl-incl.txi}
     >SOURCEMARKS
     >value_expansion<end;2><p:13>
@@ -120,16 +126,20 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >>SOURCEMARKS
       >>value_expansion<start;3><p:1>{incl-incl.tx}
        >>*normal_command@value C1
-        >>*brace_arg C1
+        >>*brace_arg C3
+         >>{ignorable_delimiter:{}
          >>{normal_text:test-var}
+         >>{ignorable_delimiter:}}
       >{normal_text:incl-incl.txi}
       >>SOURCEMARKS
       >>value_expansion<end;3><p:12>
       >{ignorable_space_after:\\n}
    {normal_text:This is the }
    *normal_command@emph C1 incl-incl.txi:l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:included}
+     {ignorable_delimiter:}}
    {normal_text: file (include-value2.txi) <> ---. \\n}
    >SOURCEMARKS
    >include<end;2><p:36>
@@ -144,8 +154,10 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{incl-incl.tx}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:test-var}
+       >{ignorable_delimiter:}}
     {normal_text:incl-incl.txi}
     >SOURCEMARKS
     >value_expansion<end;4><p:12>
@@ -164,14 +176,18 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
       >>SOURCEMARKS
       >>value_expansion<start;5><p:1>{ncl-incl.tx}
        >>*normal_command@value C1
-        >>*brace_arg C1
+        >>*brace_arg C3
+         >>{ignorable_delimiter:{}
          >>{normal_text:test_var}
+         >>{ignorable_delimiter:}}
       >>value_expansion<end;5><p:12>
       >{ignorable_space_after:\\n}
    {normal_text:This is the }
    *normal_command@emph C1 incl-incl.txi:l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:included}
+     {ignorable_delimiter:}}
    {normal_text: file (include-value2.txi) <> ---. \\n}
    >SOURCEMARKS
    >include<end;3><p:36>
@@ -187,8 +203,10 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
     >SOURCEMARKS
     >value_expansion<start;6><p:1>{ncl-incl.tx}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:test_var}
+       >{ignorable_delimiter:}}
     >value_expansion<end;6><p:12>
     {ignorable_space_after:\\n}
 ';

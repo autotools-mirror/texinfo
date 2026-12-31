@@ -30,7 +30,8 @@ $result_tree_text{'item_in_ref'} = '*document_root C1
      {empty_line:\\n}
      *paragraph C1
       *normal_command@ref C3 l5
-       *brace_arg C1
+       *brace_arg C2
+        {ignorable_delimiter:{}
         {normal_text:Top}
        *brace_arg
        *brace_arg C3
@@ -58,7 +59,7 @@ $result_texis{'item_in_ref'} = '@table @asis
 First item text
 
 @ref{Top,, title in first item
-}@item second item
+@item second item
 @end table
 ';
 

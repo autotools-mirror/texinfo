@@ -13,7 +13,8 @@ $result_tree_text{'accent_no_closed_paragraph'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@~ C1 l1
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:e\\n}
      {empty_line:\\n}
   *paragraph C1
@@ -23,7 +24,7 @@ $result_tree_text{'accent_no_closed_paragraph'} = '*document_root C1
 
 $result_texis{'accent_no_closed_paragraph'} = '@~{e
 
-}other para.
+other para.
 ';
 
 

@@ -13,14 +13,18 @@ $result_tree_text{'commands_in_abbr'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@abbr C2 l1
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:A}
-    *brace_arg C3
+    *brace_arg C4
      {ignorable_leading_space: }
      *normal_command@b C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:abbr}
+       {ignorable_delimiter:}}
      {normal_text: -- b}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@example C3 l3
@@ -29,14 +33,18 @@ $result_tree_text{'commands_in_abbr'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@abbr C2 l4
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:A}
-     *brace_arg C3
+     *brace_arg C4
       {ignorable_leading_space: }
       *normal_command@b C1 l4
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:abbr}
+        {ignorable_delimiter:}}
       {normal_text: -- b}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
    *normal_command@end C1 l5
    |text_arg:{example}

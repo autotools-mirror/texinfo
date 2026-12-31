@@ -13,7 +13,8 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@code C1 l1
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:\\n}
   *normal_command@float C5 l2
   |float_number:{1}
@@ -31,9 +32,11 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
    *paragraph C1
     {normal_text:in float\\n}
    *normal_command@caption C1 l4
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Caption}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{float}
@@ -45,7 +48,7 @@ $result_tree_text{'float_in_style_command'} = '*document_root C1
 
 
 $result_texis{'float_in_style_command'} = '@code{
-}@float A, B
+@float A, B
 in float
 @caption{Caption}
 @end float

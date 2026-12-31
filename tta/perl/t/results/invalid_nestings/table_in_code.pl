@@ -13,7 +13,8 @@ $result_tree_text{'table_in_code'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@code C1 l1
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:\\n}
      {normal_text:in code\\n}
   *normal_command@table C3 l3
@@ -44,7 +45,7 @@ $result_tree_text{'table_in_code'} = '*document_root C1
 
 $result_texis{'table_in_code'} = '@code{
 in code
-}@table @emph
+@table @emph
 @item line
 text
 @end table

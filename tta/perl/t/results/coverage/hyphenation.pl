@@ -15,9 +15,11 @@ $result_tree_text{'hyphenation'} = '*document_root C1
   *preamble C3
    *normal_command@hyphenation C1 l2
    |global_command_number:{1}
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:some-where}
      {ignorable_space_after: }
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}
 ';

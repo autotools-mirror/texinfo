@@ -33,16 +33,21 @@ $result_tree_text{'protect_first_parenthesis_after_parenthesis_source_mark'} = '
    {empty_line:\\n}
   *normal_command@anchor C1 l5
   |target_identifier:{_0028my_005ff_0029}
-   *brace_arg C2
+   *brace_arg C4
+    {ignorable_delimiter:{}
+    >SOURCEMARKS
+    >macro_expansion<start;1><p:1>
+     >*macro_call@vvv C1
+      >*brace_arg
     *normal_command@asis C1
-     *brace_arg C1
-      {normal_text:(}
+     *brace_arg C3
+      {ignorable_delimiter:{}
       >SOURCEMARKS
-      >macro_expansion<start;1>
-       >*macro_call@vvv C1
-        >*brace_arg
       >macro_expansion<end;1><p:1>
+      {normal_text:(}
+      {ignorable_delimiter:}}
     {normal_text:my_f)}
+    {ignorable_delimiter:}}
   *paragraph C1
    {normal_text:.\\n}
 ';

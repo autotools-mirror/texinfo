@@ -48,14 +48,16 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
     {ignorable_leading_space: }
     {normal_text:aa }
     *normal_command@ref C4 l3
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {ignorable_leading_space: }
      *brace_arg C1
       {ignorable_leading_space: }
      *brace_arg C1
       {ignorable_leading_space: }
-     *brace_arg C1
+     *brace_arg C2
       {ignorable_leading_space: }
+      {ignorable_delimiter:}}
     {normal_text: g}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -77,7 +79,9 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
     {ignorable_leading_space: }
     {normal_text:b }
     *normal_command@ref C1 l5
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 { [+1+]}

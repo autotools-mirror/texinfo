@@ -16,7 +16,8 @@ $result_tree_text{'command_not_closed_on_center_line'} = '*document_root C1
     {ignorable_leading_space: }
     {normal_text:c }
     *normal_command@strong C1 l1
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:\\n}
   *paragraph C1
    {normal_text:st\\n}
@@ -24,7 +25,7 @@ $result_tree_text{'command_not_closed_on_center_line'} = '*document_root C1
 
 
 $result_texis{'command_not_closed_on_center_line'} = '@center c @strong{
-}st
+st
 ';
 
 

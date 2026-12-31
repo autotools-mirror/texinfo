@@ -51,7 +51,8 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l8
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:not closed\\n}
  *normal_command@node C1 l9 {chapter}
  |node_number:{2}
@@ -73,7 +74,8 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l12
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:still not closed\\n}
  *normal_command@bye C1
   *line_following_arg C1
@@ -89,11 +91,11 @@ $result_texis{'style_not_closed_no_newline_root_commands'} = '@node Top
 @end menu
 
 @code{not closed
-}@node chapter
+@node chapter
 @chapter chapter
 
 @code{still not closed
-}@bye
+@bye
 ';
 
 

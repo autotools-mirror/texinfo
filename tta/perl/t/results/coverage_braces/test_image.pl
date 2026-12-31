@@ -41,7 +41,8 @@ $result_tree_text{'test_image'} = '*document_root C3
        >*brace_arg
      *normal_command@image C5 l9:@files-char
      |input_encoding_name:{utf-8}
-      *brace_arg C12
+      *brace_arg C13
+       {ignorable_delimiter:{}
        {normal_text:f}
        *normal_command@@
        {normal_text:i--le}
@@ -53,15 +54,17 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
+         {ignorable_delimiter:}}
        {ignorable_space_after: }
       *brace_arg
       *brace_arg
       *brace_arg
-      *brace_arg C11
+      *brace_arg C12
        {normal_text:.ext}
        *normal_command@@
        {normal_text:i--le}
@@ -73,17 +76,21 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
+         {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
      {normal_text:\\n}
     {empty_line:\\n}
     *paragraph C3
      {normal_text:In text }
      *normal_command@image C5 l9:@files-char
      |input_encoding_name:{utf-8}
-      *brace_arg C12
+      *brace_arg C13
+       {ignorable_delimiter:{}
        {normal_text:f}
        *normal_command@@
        {normal_text:i--le}
@@ -95,10 +102,12 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
+         {ignorable_delimiter:}}
        {ignorable_space_after: }
       *brace_arg C1
        {normal_text:1in}
@@ -109,27 +118,35 @@ $result_tree_text{'test_image'} = '*document_root C3
        {ignorable_leading_space: }
        {normal_text:alt }
        *normal_command@b C1 l9:@files-char
-        *brace_arg C5
+        *brace_arg C7
+         {ignorable_delimiter:{}
          *normal_command@^ C1 l9:@files-char
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            *normal_command@dotless C1 l9:@files-char
-            *brace_arg C1
+            *brace_arg C3
+             {ignorable_delimiter:{}
              {normal_text:i}
+             {ignorable_delimiter:}}
+           {ignorable_delimiter:}}
          {normal_text:--le}
          *normal_command@/
          {normal_text:.}
          *normal_command@.
+         {ignorable_delimiter:}}
        {normal_text:  a}
        *normal_command@*
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
+         {ignorable_delimiter:}}
        {ignorable_space_after:  }
-      *brace_arg C11
+      *brace_arg C12
        {normal_text:.ext}
        *normal_command@@
        {normal_text:i--le}
@@ -141,10 +158,13 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l9:@files-char
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
+         {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
      {normal_text:.\\n}
      >SOURCEMARKS
      >macro_expansion<end;1><p:1>
@@ -178,7 +198,8 @@ $result_tree_text{'test_image'} = '*document_root C3
     >*brace_arg
   *normal_command@image C5 l15:@files-char
   |input_encoding_name:{utf-8}
-   *brace_arg C12
+   *brace_arg C13
+    {ignorable_delimiter:{}
     {normal_text:f}
     *normal_command@@
     {normal_text:i--le}
@@ -190,15 +211,17 @@ $result_tree_text{'test_image'} = '*document_root C3
     {normal_text:<"%}
     *normal_command@@
     *normal_command@verb C1 l15:@files-char
-     *brace_arg C3
+     *brace_arg C5
+      {ignorable_delimiter:{}
       {ignorable_delimiter::}
       {raw:  < & @ % " }
       {ignorable_delimiter::}
+      {ignorable_delimiter:}}
     {ignorable_space_after: }
    *brace_arg
    *brace_arg
    *brace_arg
-   *brace_arg C11
+   *brace_arg C12
     {normal_text:.ext}
     *normal_command@@
     {normal_text:i--le}
@@ -210,17 +233,21 @@ $result_tree_text{'test_image'} = '*document_root C3
     {normal_text:<"%}
     *normal_command@@
     *normal_command@verb C1 l15:@files-char
-     *brace_arg C3
+     *brace_arg C5
+      {ignorable_delimiter:{}
       {ignorable_delimiter::}
       {raw:  < & @ % " }
       {ignorable_delimiter::}
+      {ignorable_delimiter:}}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:In text }
    *normal_command@image C5 l15:@files-char
    |input_encoding_name:{utf-8}
-    *brace_arg C12
+    *brace_arg C13
+     {ignorable_delimiter:{}
      {normal_text:f}
      *normal_command@@
      {normal_text:i--le}
@@ -232,10 +259,12 @@ $result_tree_text{'test_image'} = '*document_root C3
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l15:@files-char
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
+       {ignorable_delimiter:}}
      {ignorable_space_after: }
     *brace_arg C1
      {normal_text:1in}
@@ -246,27 +275,35 @@ $result_tree_text{'test_image'} = '*document_root C3
      {ignorable_leading_space: }
      {normal_text:alt }
      *normal_command@b C1 l15:@files-char
-      *brace_arg C5
+      *brace_arg C7
+       {ignorable_delimiter:{}
        *normal_command@^ C1 l15:@files-char
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          *normal_command@dotless C1 l15:@files-char
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text:i}
+           {ignorable_delimiter:}}
+         {ignorable_delimiter:}}
        {normal_text:--le}
        *normal_command@/
        {normal_text:.}
        *normal_command@.
+       {ignorable_delimiter:}}
      {normal_text:  a}
      *normal_command@*
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l15:@files-char
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
+       {ignorable_delimiter:}}
      {ignorable_space_after:  }
-    *brace_arg C11
+    *brace_arg C12
      {normal_text:.ext}
      *normal_command@@
      {normal_text:i--le}
@@ -278,10 +315,13 @@ $result_tree_text{'test_image'} = '*document_root C3
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l15:@files-char
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    >SOURCEMARKS
    >macro_expansion<end;2><p:1>
@@ -305,7 +345,8 @@ $result_tree_text{'test_image'} = '*document_root C3
       >*brace_arg
     *normal_command@image C5 l21:@files-char
     |input_encoding_name:{utf-8}
-     *brace_arg C12
+     *brace_arg C13
+      {ignorable_delimiter:{}
       {normal_text:f}
       *normal_command@@
       {normal_text:i--le}
@@ -317,15 +358,17 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
+        {ignorable_delimiter:}}
       {ignorable_space_after: }
      *brace_arg
      *brace_arg
      *brace_arg
-     *brace_arg C11
+     *brace_arg C12
       {normal_text:.ext}
       *normal_command@@
       {normal_text:i--le}
@@ -337,16 +380,20 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
     {empty_line:\\n}
     {normal_text:In text }
     *normal_command@image C5 l21:@files-char
     |input_encoding_name:{utf-8}
-     *brace_arg C12
+     *brace_arg C13
+      {ignorable_delimiter:{}
       {normal_text:f}
       *normal_command@@
       {normal_text:i--le}
@@ -358,10 +405,12 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
+        {ignorable_delimiter:}}
       {ignorable_space_after: }
      *brace_arg C1
       {normal_text:1in}
@@ -372,27 +421,35 @@ $result_tree_text{'test_image'} = '*document_root C3
       {ignorable_leading_space: }
       {normal_text:alt }
       *normal_command@b C1 l21:@files-char
-       *brace_arg C5
+       *brace_arg C7
+        {ignorable_delimiter:{}
         *normal_command@^ C1 l21:@files-char
-         *brace_arg C1
+         *brace_arg C3
+          {ignorable_delimiter:{}
           *normal_command@dotless C1 l21:@files-char
-           *brace_arg C1
+           *brace_arg C3
+            {ignorable_delimiter:{}
             {normal_text:i}
+            {ignorable_delimiter:}}
+          {ignorable_delimiter:}}
         {normal_text:--le}
         *normal_command@/
         {normal_text:.}
         *normal_command@.
+        {ignorable_delimiter:}}
       {normal_text:  a}
       *normal_command@*
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
+        {ignorable_delimiter:}}
       {ignorable_space_after:  }
-     *brace_arg C11
+     *brace_arg C12
       {normal_text:.ext}
       *normal_command@@
       {normal_text:i--le}
@@ -404,10 +461,13 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l21:@files-char
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
     >SOURCEMARKS
     >macro_expansion<end;3><p:1>
@@ -437,7 +497,8 @@ $result_tree_text{'test_image'} = '*document_root C3
      {ignorable_space_after:\\n}
    *normal_command@image C5 l25:@files-char
    |input_encoding_name:{utf-8}
-    *brace_arg C12
+    *brace_arg C13
+     {ignorable_delimiter:{}
      {normal_text:f}
      *normal_command@@
      {normal_text:i--le}
@@ -449,15 +510,17 @@ $result_tree_text{'test_image'} = '*document_root C3
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l25:@files-char
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
+       {ignorable_delimiter:}}
      {ignorable_space_after: }
     *brace_arg
     *brace_arg
     *brace_arg
-    *brace_arg C11
+    *brace_arg C12
      {normal_text:.ext}
      *normal_command@@
      {normal_text:i--le}
@@ -469,17 +532,21 @@ $result_tree_text{'test_image'} = '*document_root C3
      {normal_text:<"%}
      *normal_command@@
      *normal_command@verb C1 l25:@files-char
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:  < & @ % " }
        {ignorable_delimiter::}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    {empty_line:\\n}
    *paragraph C3
     {normal_text:In text }
     *normal_command@image C5 l25:@files-char
     |input_encoding_name:{utf-8}
-     *brace_arg C12
+     *brace_arg C13
+      {ignorable_delimiter:{}
       {normal_text:f}
       *normal_command@@
       {normal_text:i--le}
@@ -491,10 +558,12 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l25:@files-char
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
+        {ignorable_delimiter:}}
       {ignorable_space_after: }
      *brace_arg C1
       {normal_text:1in}
@@ -505,27 +574,35 @@ $result_tree_text{'test_image'} = '*document_root C3
       {ignorable_leading_space: }
       {normal_text:alt }
       *normal_command@b C1 l25:@files-char
-       *brace_arg C5
+       *brace_arg C7
+        {ignorable_delimiter:{}
         *normal_command@^ C1 l25:@files-char
-         *brace_arg C1
+         *brace_arg C3
+          {ignorable_delimiter:{}
           *normal_command@dotless C1 l25:@files-char
-           *brace_arg C1
+           *brace_arg C3
+            {ignorable_delimiter:{}
             {normal_text:i}
+            {ignorable_delimiter:}}
+          {ignorable_delimiter:}}
         {normal_text:--le}
         *normal_command@/
         {normal_text:.}
         *normal_command@.
+        {ignorable_delimiter:}}
       {normal_text:  a}
       *normal_command@*
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l25:@files-char
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
+        {ignorable_delimiter:}}
       {ignorable_space_after:  }
-     *brace_arg C11
+     *brace_arg C12
       {normal_text:.ext}
       *normal_command@@
       {normal_text:i--le}
@@ -537,24 +614,28 @@ $result_tree_text{'test_image'} = '*document_root C3
       {normal_text:<"%}
       *normal_command@@
       *normal_command@verb C1 l25:@files-char
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter::}
         {raw:  < & @ % " }
         {ignorable_delimiter::}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
     >SOURCEMARKS
     >macro_expansion<end;4><p:1>
    {empty_line:\\n}
    *normal_command@caption C1 l27
-    *brace_arg C5
-     {normal_text:}
+    *brace_arg C6
+     {ignorable_delimiter:{}
      >SOURCEMARKS
-     >macro_expansion<start;5>
+     >macro_expansion<start;5><p:1>
       >*macro_call@files-char C1
        >*brace_arg
      *normal_command@image C5 l27:@files-char
      |input_encoding_name:{utf-8}
-      *brace_arg C12
+      *brace_arg C13
+       {ignorable_delimiter:{}
        {normal_text:f}
        *normal_command@@
        {normal_text:i--le}
@@ -566,15 +647,17 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l27:@files-char
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
+         {ignorable_delimiter:}}
        {ignorable_space_after: }
       *brace_arg
       *brace_arg
       *brace_arg
-      *brace_arg C11
+      *brace_arg C12
        {normal_text:.ext}
        *normal_command@@
        {normal_text:i--le}
@@ -586,17 +669,21 @@ $result_tree_text{'test_image'} = '*document_root C3
        {normal_text:<"%}
        *normal_command@@
        *normal_command@verb C1 l27:@files-char
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {ignorable_delimiter::}
          {raw:  < & @ % " }
          {ignorable_delimiter::}
+         {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
      {normal_text:\\n}
      {empty_line:\\n}
      *paragraph C3
       {normal_text:In text }
       *normal_command@image C5 l27:@files-char
       |input_encoding_name:{utf-8}
-       *brace_arg C12
+       *brace_arg C13
+        {ignorable_delimiter:{}
         {normal_text:f}
         *normal_command@@
         {normal_text:i--le}
@@ -608,10 +695,12 @@ $result_tree_text{'test_image'} = '*document_root C3
         {normal_text:<"%}
         *normal_command@@
         *normal_command@verb C1 l27:@files-char
-         *brace_arg C3
+         *brace_arg C5
+          {ignorable_delimiter:{}
           {ignorable_delimiter::}
           {raw:  < & @ % " }
           {ignorable_delimiter::}
+          {ignorable_delimiter:}}
         {ignorable_space_after: }
        *brace_arg C1
         {normal_text:1in}
@@ -622,27 +711,35 @@ $result_tree_text{'test_image'} = '*document_root C3
         {ignorable_leading_space: }
         {normal_text:alt }
         *normal_command@b C1 l27:@files-char
-         *brace_arg C5
+         *brace_arg C7
+          {ignorable_delimiter:{}
           *normal_command@^ C1 l27:@files-char
-           *brace_arg C1
+           *brace_arg C3
+            {ignorable_delimiter:{}
             *normal_command@dotless C1 l27:@files-char
-             *brace_arg C1
+             *brace_arg C3
+              {ignorable_delimiter:{}
               {normal_text:i}
+              {ignorable_delimiter:}}
+            {ignorable_delimiter:}}
           {normal_text:--le}
           *normal_command@/
           {normal_text:.}
           *normal_command@.
+          {ignorable_delimiter:}}
         {normal_text:  a}
         *normal_command@*
         {normal_text:<"%}
         *normal_command@@
         *normal_command@verb C1 l27:@files-char
-         *brace_arg C3
+         *brace_arg C5
+          {ignorable_delimiter:{}
           {ignorable_delimiter::}
           {raw:  < & @ % " }
           {ignorable_delimiter::}
+          {ignorable_delimiter:}}
         {ignorable_space_after:  }
-       *brace_arg C11
+       *brace_arg C12
         {normal_text:.ext}
         *normal_command@@
         {normal_text:i--le}
@@ -654,13 +751,17 @@ $result_tree_text{'test_image'} = '*document_root C3
         {normal_text:<"%}
         *normal_command@@
         *normal_command@verb C1 l27:@files-char
-         *brace_arg C3
+         *brace_arg C5
+          {ignorable_delimiter:{}
           {ignorable_delimiter::}
           {raw:  < & @ % " }
           {ignorable_delimiter::}
+          {ignorable_delimiter:}}
+        {ignorable_delimiter:}}
       {normal_text:.}
       >SOURCEMARKS
       >macro_expansion<end;5><p:1>
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l28
    |text_arg:{float}
@@ -999,7 +1100,7 @@ In text [alt î-le..  a
 
 * Menu:
 
-* Image 1: Image with commands.          
+* Image 1: Image with commands.          [f@i--le..  a@<"%@  < & @ % " ]
 
 ';
 
@@ -1013,6 +1114,9 @@ $result_converted_errors{'plaintext'}->{'test_image'} = '* W l15:@files-char|cou
  warning: could not find @image file `f@i--le..  a@<"%@  < & @ % " .txt\' nor alternate text (possibly involving @files-char)
 
 * W l25:@files-char|could not find @image file `f@i--le..  a@<"%@  < & @ % " .txt\' nor alternate text
+ warning: could not find @image file `f@i--le..  a@<"%@  < & @ % " .txt\' nor alternate text (possibly involving @files-char)
+
+* W l27:@files-char|could not find @image file `f@i--le..  a@<"%@  < & @ % " .txt\' nor alternate text
  warning: could not find @image file `f@i--le..  a@<"%@  < & @ % " .txt\' nor alternate text (possibly involving @files-char)
 
 * W l27:@files-char|could not find @image file `f@i--le..  a@<"%@  < & @ % " .txt\' nor alternate text

@@ -21,8 +21,10 @@ $result_tree_text{'command_in_end'} = '*document_root C1
      *line_arg C3
       {ignorable_leading_space: }
       *normal_command@code C1 l3
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:quotation}
+        {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@quotation C4 l5
@@ -37,8 +39,10 @@ $result_tree_text{'command_in_end'} = '*document_root C1
        {ignorable_leading_space: }
        {normal_text:q}
        *normal_command@code C1 l7
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:uotation}
+         {ignorable_delimiter:}}
        {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@quotation C4 l9
@@ -53,8 +57,10 @@ $result_tree_text{'command_in_end'} = '*document_root C1
         {ignorable_leading_space: }
         {normal_text:qu}
         *normal_command@code C1 l11
-         *brace_arg C1
+         *brace_arg C3
+          {ignorable_delimiter:{}
           {normal_text:otation}
+          {ignorable_delimiter:}}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
      *normal_command@quotation C10 l13
@@ -69,8 +75,10 @@ $result_tree_text{'command_in_end'} = '*document_root C1
          {ignorable_leading_space: }
          {normal_text:quot}
          *normal_command@asis C1 l15
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text:atio}
+           {ignorable_delimiter:}}
          {normal_text:n}
          {ignorable_space_after:\\n}
       {empty_line:\\n}
@@ -86,7 +94,9 @@ $result_tree_text{'command_in_end'} = '*document_root C1
          {ignorable_leading_space: }
          {normal_text:q}
          *normal_command@asis C1 l19
-          *brace_arg
+          *brace_arg C2
+           {ignorable_delimiter:{}
+           {ignorable_delimiter:}}
          {normal_text:uotation}
          {ignorable_space_after:\\n}
       {empty_line:\\n}
@@ -102,7 +112,9 @@ $result_tree_text{'command_in_end'} = '*document_root C1
          {ignorable_leading_space: }
          {normal_text:qu}
          *normal_command@asis C1 l23
-          *brace_arg
+          *brace_arg C2
+           {ignorable_delimiter:{}
+           {ignorable_delimiter:}}
          {normal_text:otation}
          {ignorable_space_after:\\n}
       {empty_line:\\n}
@@ -118,7 +130,9 @@ $result_tree_text{'command_in_end'} = '*document_root C1
          {ignorable_leading_space: }
          {normal_text:quot}
          *normal_command@asis C1 l27
-          *brace_arg
+          *brace_arg C2
+           {ignorable_delimiter:{}
+           {ignorable_delimiter:}}
          {normal_text:ation}
          {ignorable_space_after:\\n}
       {empty_line:\\n}

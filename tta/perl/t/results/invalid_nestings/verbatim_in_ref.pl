@@ -22,7 +22,8 @@ $result_tree_text{'verbatim_in_ref'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C1
    *normal_command@xref C2 l3
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:first}
     *brace_arg C1
      {ignorable_leading_space: \\n}
@@ -46,7 +47,7 @@ $result_tree_text{'verbatim_in_ref'} = '*document_root C2
 $result_texis{'verbatim_in_ref'} = '@node first
 
 @xref{first, 
-}@verbatim
+@verbatim
 verbat text
 @end verbatim
 

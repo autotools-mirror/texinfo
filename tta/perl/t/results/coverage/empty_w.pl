@@ -13,17 +13,23 @@ $result_tree_text{'empty_w'} = '*document_root C1
   *preamble
   *paragraph C4
    *normal_command@w C1 l1
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@w C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:a b}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:para     }
    *normal_command@w C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
 ';
 
 

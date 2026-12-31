@@ -49,8 +49,9 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C4 l5
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:a}
     *brace_arg C2
      {ignorable_leading_space: }
@@ -58,13 +59,15 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:c}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:no_existing_no_manual.info}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C4 l6
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:a}
     *brace_arg C2
      {ignorable_leading_space: }
@@ -72,9 +75,10 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:c}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:no_existing_no_manual.info}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l8
@@ -169,14 +173,16 @@ $result_tree_text{'check_htmlxref_menu'} = '*document_root C6
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C4 l19
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:aa}
     *brace_arg
     *brace_arg
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:some_name_inf.inf}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

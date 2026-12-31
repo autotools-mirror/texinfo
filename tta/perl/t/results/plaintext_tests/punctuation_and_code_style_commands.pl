@@ -13,51 +13,75 @@ $result_tree_text{'punctuation_and_code_style_commands'} = '*document_root C1
   *preamble
   *paragraph C18
    *normal_command@command C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:aaa}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@code C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@~ C1 l1
       *following_arg C1
        {normal_text:e}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@samp C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@aa C1 l1
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@command C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:AAA}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@code C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@~ C1 l2
       *following_arg C1
        {normal_text:E}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@samp C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@AA C1 l2
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@command C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:double AAA}
+     {ignorable_delimiter:}}
    {normal_text:.  }
    *normal_command@code C1 l3
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:double }
      *normal_command@~ C1 l3
       *following_arg C1
        {normal_text:E}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@samp C1 l3
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:double }
      *normal_command@AA C1 l3
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.  End.\\n}
 ';
 

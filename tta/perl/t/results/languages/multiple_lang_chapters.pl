@@ -167,10 +167,12 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
   *paragraph C3
    {normal_text:In japanese. }
    *normal_command@xref C1 l27
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{chapter-ja}
+     {ignorable_delimiter:{}
      {normal_text:chapter ja}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   *normal_command@defivar C2 l28
    *arguments_line C1 l28
@@ -235,10 +237,12 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
   *paragraph C3
    {normal_text:In english. }
    *normal_command@xref C1 l35
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{chapter-ja}
+     {ignorable_delimiter:{}
      {normal_text:chapter ja}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   *normal_command@defivar C2 l36
    *arguments_line C1 l36
@@ -388,10 +392,12 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
   *paragraph C3
    {normal_text:In brazilian. }
    *normal_command@xref C1 l54
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{chapter-ja}
+     {ignorable_delimiter:{}
      {normal_text:chapter ja}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

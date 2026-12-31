@@ -13,31 +13,41 @@ $result_tree_text{'nested_args'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@xref C4 l1
-    *brace_arg C3
-    |node_content:A{0|2}
+    *brace_arg C4
+    |node_content:A{1|3}
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text: }
      *normal_command@samp C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in samp}
+       {ignorable_delimiter:}}
     *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:descr }
      *normal_command@b C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in b}
+       {ignorable_delimiter:}}
     *brace_arg C4
      {ignorable_leading_space: }
      {normal_text:S}
      *normal_command@~ C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:e}
+       {ignorable_delimiter:}}
      {normal_text:ction}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: \\n}
      *normal_command@cite C1 l2
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:manual}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.}
 ';
 

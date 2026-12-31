@@ -611,27 +611,21 @@ sub _convert($$;$) {
 
   if (0) {
   #if (1) { #}
-    print STDERR "element\n";
-    print STDERR "  Command: $element->{'cmdname'}\n" if ($element->{'cmdname'});
-    print STDERR "  Type: $element->{'type'}\n" if ($element->{'type'});
-    print STDERR "  Text: $element->{'text'}\n" if (exists($element->{'text'}));
-    #print STDERR "  Special def_command: $element->{'extra'}->{'def_command'}\n"
-    #  if (exists($element->{'extra'}) and $element->{'extra'}->{'def_command'});
+    print STDERR "element ".Texinfo::ManipulateTree::element_print_details($element);
   }
 
   if (exists($element->{'text'})) {
+    if ($element->{'type'} eq 'ignorable_delimiter') {
+      return '';
+    }
     if ($self->{'document_context'}->[-1]->{'raw'}) {
       return $element->{'text'};
     }
     my $result = '';
     my $text_element;
-    if (exists($element->{'type'})) {
-      if (defined($type_elements{$element->{'type'}})) {
-        $text_element = $type_elements{$element->{'type'}};
-        $result .= $self->txi_markup_open_element($text_element);
-      } elsif ($element->{'type'} eq 'ignorable_delimiter') {
-        return $result;
-      }
+    if (defined($type_elements{$element->{'type'}})) {
+      $text_element = $type_elements{$element->{'type'}};
+      $result .= $self->txi_markup_open_element($text_element);
     }
     $result .= $self->txi_markup_convert_text($element);
     if (defined($text_element)) {

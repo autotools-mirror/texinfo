@@ -49,9 +49,11 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
    *paragraph C1
     {normal_text:Label and caption.\\n}
    *normal_command@caption C1 l8
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:caption with label}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
@@ -84,9 +86,11 @@ $result_tree_text{'empty_listoffloats_with_floats'} = '*document_root C1
    *paragraph C1
     {normal_text:no label caption\\n}
    *normal_command@caption C1 l17
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:caption no label}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l18
    |text_arg:{float}

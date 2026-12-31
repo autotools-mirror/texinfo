@@ -20,8 +20,10 @@ $result_tree_text{'wrong_command'} = '*document_root C1
       *line_arg C3
        {ignorable_leading_space: }
        *normal_command@b C1 l1
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:3.4}
+         {ignorable_delimiter:}}
        {ignorable_space_after: \\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}

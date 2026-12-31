@@ -73,18 +73,26 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C7
     {ignorable_leading_space: }
     *normal_command@" C1 l10
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:i}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@" C1 l10
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:i}
+      {ignorable_delimiter:}}
     *normal_command@" C1 l10
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:i}
+      {ignorable_delimiter:}}
     *normal_command@" C1 l10
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:i}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l11
   |element_node:{chap}
@@ -310,7 +318,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@l C1 l40
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l41
   |element_node:{chap}
@@ -318,7 +328,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@L C1 l41
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l42
   |element_node:{chap}
@@ -326,12 +338,16 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C6
     {ignorable_leading_space: }
     *normal_command@dotless C1 l42
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:i}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@dotless C1 l42
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:i}
+      {ignorable_delimiter:}}
     {normal_text: (dotless)}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l43
@@ -340,16 +356,24 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C6
     {ignorable_leading_space: }
     *normal_command@^ C1 l43
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *normal_command@dotless C1 l43
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:i}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@^ C1 l43
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *normal_command@dotless C1 l43
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:i}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text: (dotless)}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l44
@@ -358,7 +382,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@ss C1 l44
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l45
   |element_node:{chap}
@@ -366,7 +392,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@euro C1 l45
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l46
   |element_node:{chap}
@@ -374,7 +402,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@AE C1 l46
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l47
   |element_node:{chap}
@@ -382,7 +412,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@exclamdown C1 l47
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l48
   |element_node:{chap}
@@ -390,7 +422,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@TH C1 l48
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l49
   |element_node:{chap}
@@ -398,7 +432,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@DH C1 l49
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l50
   |element_node:{chap}
@@ -406,7 +442,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@ordf C1 l50
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l51
   |element_node:{chap}
@@ -414,7 +452,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@ordm C1 l51
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l52
   |element_node:{chap}
@@ -422,7 +462,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@textdegree C1 l52
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l53
   |element_node:{chap}
@@ -444,7 +486,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@quotedblleft C1 l55
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l56
   |element_node:{chap}
@@ -452,7 +496,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@geq C1 l56
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l57
   |element_node:{chap}
@@ -460,7 +506,9 @@ $result_tree_text{'encoding_index_ascii'} = '*document_root C4
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@comma C1 l57
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l58
   |element_node:{chap}

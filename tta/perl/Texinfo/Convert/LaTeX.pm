@@ -4002,10 +4002,12 @@ sub _convert($$) {
       } elsif ($Texinfo::Commands::brace_commands{$cmdname} eq 'inline') {
         my $arg_index = 0;
         if (exists($inline_format_commands{$cmdname})) {
+          # FIXME use a function
           my $format;
           if (defined($args) and defined($args->[0])) {
             foreach my $content (@{$args->[0]->{'contents'}}) {
               if ($content->{'type'} ne 'ignorable_leading_space'
+                  and $content->{'type'} ne 'ignorable_delimiter'
                   and exists($content->{'text'})) {
                 $format = $content->{'text'};
                 last;
@@ -4100,14 +4102,17 @@ sub _convert($$) {
           $result .= '\caption';
         }
 
-        if (defined($shortcaption)
-            and exists($shortcaption->{'contents'})
-            and exists($shortcaption->{'contents'}->[0]->{'contents'})) {
-          _push_new_context($self, 'latex_shortcaption');
-          my $shortcaption_text
-            = _convert($self, $shortcaption->{'contents'}->[0]);
-          _pop_context($self);
-          $result .= '['.$shortcaption_text.']';
+        if (defined($shortcaption)) {
+          my $shortcaption_args
+            = Texinfo::Common::get_non_empty_brace_args($shortcaption);
+          if (defined($shortcaption_args)
+              and defined($shortcaption_args->[0])) {
+            _push_new_context($self, 'latex_shortcaption');
+            my $shortcaption_text
+              = _convert($self, $shortcaption_args->[0]);
+            _pop_context($self);
+            $result .= '['.$shortcaption_text.']';
+          }
         }
         $result .= "{$caption_text}\n";
       } elsif ($cmdname eq 'titlefont') {

@@ -22,10 +22,14 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{anch}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     *normal_command@samp C1 l3
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:anch}
+      {ignorable_delimiter:}}
+    {ignorable_delimiter:}}
   *paragraph C1
    {normal_text:.\\n}
   {empty_line:\\n}
@@ -71,8 +75,10 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
     |node_content:A{0|0}
     |normalized_target:{floa}
      *normal_command@code C1 l11
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:floa}
+       {ignorable_delimiter:}}
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1

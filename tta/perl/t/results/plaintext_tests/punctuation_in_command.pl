@@ -16,41 +16,59 @@ $result_tree_text{'punctuation_in_command'} = '*document_root C1
   *paragraph C18
    {normal_text:Text. Email }
    *normal_command@email C2 l2
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:a. b}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:a. b}
+     {ignorable_delimiter:}}
    {normal_text: dmn }
    *normal_command@dmn C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:1. 2}
+     {ignorable_delimiter:}}
    {normal_text: and text. indicateurl }
    *normal_command@indicateurl C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:i. u}
+     {ignorable_delimiter:}}
    {normal_text: and then kbd }
    *normal_command@kbd C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:k. d}
+     {ignorable_delimiter:}}
    {normal_text: and math }
    *normal_command@math C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:m. a}
+     {ignorable_delimiter:}}
    {normal_text: and cite }
    *normal_command@cite C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:c. e}
+     {ignorable_delimiter:}}
    {normal_text: and emph }
    *normal_command@emph C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:e. h}
+     {ignorable_delimiter:}}
    {normal_text: text. \\n}
    {normal_text:asis in code }
    *normal_command@code C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@asis C1 l3
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:a. c}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

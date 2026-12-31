@@ -48,20 +48,24 @@ $result_tree_text{'htmlxref_no_urlprefix_first'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C4 l7
-    *brace_arg
-    *brace_arg
-    *brace_arg
     *brace_arg C1
+     {ignorable_delimiter:{}
+    *brace_arg
+    *brace_arg
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C4 l9
-    *brace_arg
-    *brace_arg
-    *brace_arg
     *brace_arg C1
+     {ignorable_delimiter:{}
+    *brace_arg
+    *brace_arg
+    *brace_arg C2
      {normal_text:manual2}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
 ';

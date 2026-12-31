@@ -14,12 +14,14 @@ $result_tree_text{'lone_braces_in_inlineraw'} = '*document_root C1
   *paragraph C2
    *normal_command@inlineraw C2 l1
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:plaintext}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:plaintext}
+    *brace_arg C3
      {ignorable_leading_space: }
      *balanced_braces C1 l1
       {normal_text:{truc}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

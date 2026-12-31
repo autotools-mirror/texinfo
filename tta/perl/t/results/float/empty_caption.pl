@@ -27,7 +27,9 @@ $result_tree_text{'empty_caption'} = '*document_root C1
    *paragraph C1
     {normal_text:In float A, B\\n}
    *normal_command@caption C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l4
    |text_arg:{float}
@@ -51,7 +53,9 @@ $result_tree_text{'empty_caption'} = '*document_root C1
    *paragraph C1
     {normal_text:In float , C\\n}
    *normal_command@shortcaption C1 l8
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
@@ -69,10 +73,14 @@ $result_tree_text{'empty_caption'} = '*document_root C1
    *paragraph C1
     {normal_text:In float\\n}
    *normal_command@shortcaption C1 l13
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@caption C1 l14
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l15
    |text_arg:{float}

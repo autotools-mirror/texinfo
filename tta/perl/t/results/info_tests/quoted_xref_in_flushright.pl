@@ -36,7 +36,9 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:a:}
     *normal_command@comma C1 l4
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text:b}
     {ignorable_space_after:\\n}
  *normal_command@chapter C3 l5 {a:@comma{}b}
@@ -48,7 +50,9 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:a:}
     *normal_command@comma C1 l5
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text:b}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
@@ -60,13 +64,17 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
     {normal_text:before\\n}
     {normal_text:Some }
     *normal_command@ref C1 l9
-     *brace_arg C3
-     |node_content:A{0|2}
+     *brace_arg C5
+     |node_content:A{1|3}
      |normalized_target:{a_003a_002cb}
+      {ignorable_delimiter:{}
       {normal_text:a:}
       *normal_command@comma C1 l9
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text:b}
+      {ignorable_delimiter:}}
     {normal_text: after\\n}
     {normal_text:more text\\n}
    *normal_command@end C1 l11

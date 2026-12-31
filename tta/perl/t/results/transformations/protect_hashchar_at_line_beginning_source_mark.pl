@@ -40,7 +40,9 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
     >*macro_call@vvv C1
      >*brace_arg
    *normal_command@hashchar C1
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:line 30 "toto"\\n}
    >SOURCEMARKS
    >macro_expansion<end;1><p:14>
@@ -74,7 +76,9 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    *normal_command@hashchar C1
    >SOURCEMARKS
    >macro_expansion<end;2>
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: 130\\n}
   {empty_line:\\n}
   *normal_command@macro C3 cpp_directives_line_value_macro.texi:l14
@@ -100,7 +104,9 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
   {empty_line:\\n}
   *paragraph C2
    *normal_command@hashchar C1
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: 900 "titi" 3900\\n}
    >SOURCEMARKS
    >macro_expansion<start;3><p:1>
@@ -123,12 +129,16 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    >SOURCEMARKS
    >value_expansion<start;1>{#}
     >*normal_command@value C1
-     >*brace_arg C1
+     >*brace_arg C3
+      >{ignorable_delimiter:{}
       >{normal_text:hash}
+      >{ignorable_delimiter:}}
    *normal_command@hashchar C1
    >SOURCEMARKS
    >value_expansion<end;1>
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:line 71 "example.c"\\n}
   {empty_line:\\n}
   {empty_line:\\n}

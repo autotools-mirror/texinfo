@@ -40,28 +40,36 @@ $result_tree_text{'error_in_footnote'} = '*document_root C2
     {normal_text:Float text1\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l8
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C8
       {normal_text:Caption. }
       *normal_command@TeX l8
       {normal_text:. \\n}
       {normal_text:In caption }
       *normal_command@strong C1 l9
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:note caption}
+        {ignorable_delimiter:}}
       {normal_text:.  \\n}
       {normal_text:Now footnote}
       *normal_command@footnote C1 l10
       |global_command_number:{1}
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         *paragraph C5
          *normal_command@LaTeX l10
          {normal_text:. \\n}
          {normal_text:and strong }
          *normal_command@strong C1 l11
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text:Note footnote}
+           {ignorable_delimiter:}}
          {normal_text:.}
+        {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{float}

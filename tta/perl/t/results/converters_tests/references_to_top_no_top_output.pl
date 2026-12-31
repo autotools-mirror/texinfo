@@ -28,9 +28,11 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
      {normal_text:Copying\\n}
      *normal_command@anchor C1 l6
      |target_identifier:{a-in-copying}
-      *brace_arg C1
+      *brace_arg C3
       |element_region:{copying}
+       {ignorable_delimiter:{}
        {normal_text:a in copying}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
@@ -61,28 +63,36 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@anchor C1 l14
   |target_identifier:{a-in-top}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:a in top}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Paragraph }
    *normal_command@anchor C1 l16
    |target_identifier:{a-in-paragraph-in-top}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:a in paragraph in top}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@footnote C1 l18
    |global_command_number:{1}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C2
       {normal_text:in footnote }
       *normal_command@anchor C1 l18
       |target_identifier:{a-in-footnote}
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:a in footnote}
+        {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l20
@@ -107,17 +117,23 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
     {normal_text:In Flist\\n}
     *normal_command@anchor C1 l24
     |target_identifier:{a-in-float}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:a in float}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
    *normal_command@caption C1 l25
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C2
       {normal_text:Caption Flist. }
       *normal_command@anchor C1 l25
       |target_identifier:{a-in-caption}
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:a in caption}
+        {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l26
    |text_arg:{float}
@@ -158,40 +174,52 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C12
    *normal_command@pxref C1 l35
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{a-in-copying}
+     {ignorable_delimiter:{}
      {normal_text:a in copying}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@pxref C1 l36
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{a-in-top}
+     {ignorable_delimiter:{}
      {normal_text:a in top}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@pxref C1 l37
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{a-in-footnote}
+     {ignorable_delimiter:{}
      {normal_text:a in footnote}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@pxref C1 l38
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{a-in-float}
+     {ignorable_delimiter:{}
      {normal_text:a in float}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@pxref C1 l39
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{a-in-caption}
+     {ignorable_delimiter:{}
      {normal_text:a in caption}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@pxref C1 l40
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{a-in-paragraph-in-top}
+     {ignorable_delimiter:{}
      {normal_text:a in paragraph in top}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l42
@@ -226,9 +254,11 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
    *paragraph C1
     {normal_text:In Main\\n}
    *normal_command@caption C1 l48
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Caption Main}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l49
    |text_arg:{float}

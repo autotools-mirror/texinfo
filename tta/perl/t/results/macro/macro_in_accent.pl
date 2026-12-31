@@ -78,13 +78,16 @@ $result_tree_text{'macro_in_accent'} = '*document_root C1
      {normal_text:a}
    {normal_text:.\\n}
    *normal_command@~ C1 l12
-    *brace_arg C1
-     {normal_text:a}
+    *brace_arg C3
+     {ignorable_delimiter:{}
      >SOURCEMARKS
-     >macro_expansion<start;4>
+     >macro_expansion<start;4><p:1>
       >*macro_call@aletter C1
        >*brace_arg
+     {normal_text:a}
+     >SOURCEMARKS
      >macro_expansion<end;4><p:1>
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2

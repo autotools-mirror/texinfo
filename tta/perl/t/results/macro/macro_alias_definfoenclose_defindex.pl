@@ -86,8 +86,10 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *definfoenclose_command@phooindex C1 l13
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:dbb}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@alias C1 l15
@@ -99,8 +101,10 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *paragraph C2
    *normal_command@strong C1 l16
    |alias_of:{phooindex}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:acc}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@defindex C1 l18
@@ -127,8 +131,10 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *definfoenclose_command@phooindex C1 l22
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:dee}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l24
@@ -214,8 +220,10 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *paragraph C2
    *normal_command@strong C1 l38
    |alias_of:{phooindex}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:aii}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l40
@@ -228,8 +236,10 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
    *definfoenclose_command@phoo C1 l41
    |infoenclose_begin:{;}
    |infoenclose_end:{:}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:djj}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@defindex C1 l43
@@ -255,8 +265,10 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   *paragraph C2
    *normal_command@strong C1 l47
    |alias_of:{phooindex}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:all}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l49

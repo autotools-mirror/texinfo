@@ -50,17 +50,20 @@ $result_tree_text{'ref_in_center'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@ref C1 l7
-     *brace_arg C1
-     |node_content:A{0|0}
+     *brace_arg C3
+     |node_content:A{1|1}
      |normalized_target:{Top}
+      {ignorable_delimiter:{}
       {normal_text:Top}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l9
    *line_arg C2
     {ignorable_leading_space: }
     *normal_command@ref C3 l9
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:Top}
      *brace_arg C1
       {ignorable_leading_space: }
@@ -80,7 +83,7 @@ $result_texis{'ref_in_center'} = '@node Top
 @center @ref{Top}
 
 @center @ref{Top, ,title
-}very long
+very long
 ';
 
 

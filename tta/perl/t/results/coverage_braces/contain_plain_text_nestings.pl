@@ -50,26 +50,38 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
   *paragraph C8
    {normal_text:Text }
    *normal_command@w C1 l7
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      *normal_command@code C1 l7
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:code in w}
+       {ignorable_delimiter:}}
      {normal_text: text}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@hyphenation C1 l8
    |global_command_number:{1}
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      *normal_command@code C1 l8
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:code in hyphenation}
+       {ignorable_delimiter:}}
      {normal_text: text}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@key C1 l9
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      *normal_command@code C1 l9
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:code in key}
+       {ignorable_delimiter:}}
      {normal_text: text}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *index_entry_command@cindex C1 l10
    |element_node:{chap}
@@ -80,11 +92,15 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
      {normal_text:ii}
      {ignorable_space_after: }
      *normal_command@sortas C1 l10
-      *brace_arg C2
+      *brace_arg C4
+       {ignorable_delimiter:{}
        *normal_command@code C1 l10
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:code in sortas}
+         {ignorable_delimiter:}}
        {normal_text: text}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@c C1
@@ -95,41 +111,53 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
   *paragraph C8
    {normal_text:Text }
    *normal_command@w C1 l13
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      *normal_command@ref C2 l13
-      *brace_arg C1
-      |node_content:A{0|0}
-      |normalized_target:{Top}
-       {normal_text:Top}
       *brace_arg C2
+      |node_content:A{1|1}
+      |normalized_target:{Top}
+       {ignorable_delimiter:{}
+       {normal_text:Top}
+      *brace_arg C3
        {ignorable_leading_space: }
        {normal_text:cross in w}
+       {ignorable_delimiter:}}
      {normal_text: text}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@hyphenation C1 l14
    |global_command_number:{2}
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      *normal_command@ref C2 l14
-      *brace_arg C1
-      |node_content:A{0|0}
-      |normalized_target:{Top}
-       {normal_text:Top}
       *brace_arg C2
+      |node_content:A{1|1}
+      |normalized_target:{Top}
+       {ignorable_delimiter:{}
+       {normal_text:Top}
+      *brace_arg C3
        {ignorable_leading_space: }
        {normal_text:cross in hyphenation}
+       {ignorable_delimiter:}}
      {normal_text: text}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@key C1 l15
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      *normal_command@ref C2 l15
-      *brace_arg C1
-      |node_content:A{0|0}
-      |normalized_target:{Top}
-       {normal_text:Top}
       *brace_arg C2
+      |node_content:A{1|1}
+      |normalized_target:{Top}
+       {ignorable_delimiter:{}
+       {normal_text:Top}
+      *brace_arg C3
        {ignorable_leading_space: }
        {normal_text:cross in key}
+       {ignorable_delimiter:}}
      {normal_text: text}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *index_entry_command@cindex C1 l16
    |element_node:{chap}
@@ -140,16 +168,20 @@ $result_tree_text{'contain_plain_text_nestings'} = '*document_root C5
      {normal_text:ii}
      {ignorable_space_after: }
      *normal_command@sortas C1 l16
-      *brace_arg C2
+      *brace_arg C4
+       {ignorable_delimiter:{}
        *normal_command@ref C2 l16
-        *brace_arg C1
-        |node_content:A{0|0}
-        |normalized_target:{Top}
-         {normal_text:Top}
         *brace_arg C2
+        |node_content:A{1|1}
+        |normalized_target:{Top}
+         {ignorable_delimiter:{}
+         {normal_text:Top}
+        *brace_arg C3
          {ignorable_leading_space: }
          {normal_text:cross in sortas}
+         {ignorable_delimiter:}}
        {normal_text: text}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l18

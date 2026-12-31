@@ -779,7 +779,7 @@ sub _substitute_element_array($$) {
     if (!exists($element->{'text'})) {
       if (exists($element->{'cmdname'})
           and $element->{'cmdname'} eq 'txiinternalvalue') {
-        my $name = $element->{'contents'}->[0]->{'contents'}->[0]->{'text'};
+        my $name = $element->{'contents'}->[0]->{'contents'}->[1]->{'text'};
         if (exists($replaced_substrings->{$name})) {
           $array->[$idx] = $replaced_substrings->{$name};
         }

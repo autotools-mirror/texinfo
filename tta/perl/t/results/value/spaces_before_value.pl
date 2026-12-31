@@ -26,8 +26,10 @@ $result_tree_text{'spaces_before_value'} = '*document_root C1
    >value_expansion<start;1>{val}
     >*normal_command@value C2
      >{space_after_cmd_before_arg:  }
-     >*brace_arg C1
+     >*brace_arg C3
+      >{ignorable_delimiter:{}
       >{normal_text:var}
+      >{ignorable_delimiter:}}
    >value_expansion<end;1><p:3>
 ';
 

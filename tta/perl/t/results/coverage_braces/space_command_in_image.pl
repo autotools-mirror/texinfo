@@ -13,21 +13,25 @@ $result_tree_text{'space_command_in_image'} = '*document_root C1
   *preamble
   *normal_command@image C4 l1
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C2
+    {ignorable_delimiter:{}
     {normal_text:f--ile}
    *brace_arg
    *brace_arg
-   *brace_arg C1
+   *brace_arg C2
     *normal_command@ 
+    {ignorable_delimiter:}}
   {normal_text: }
   *normal_command@image C4 l1
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C2
+    {ignorable_delimiter:{}
     {normal_text:f--ile}
    *brace_arg
    *brace_arg
-   *brace_arg C1
+   *brace_arg C2
     *normal_command@:
+    {ignorable_delimiter:}}
 ';
 
 

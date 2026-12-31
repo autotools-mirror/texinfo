@@ -14,19 +14,23 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   *paragraph C2
    *normal_command@inlineifclear C2 l1
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:aaa}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:aaa}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:iclear first }
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifset C2 l3
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:aaa}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: ifset first }
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@set C1
@@ -37,20 +41,24 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifclear C2 l7
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:aaa}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: ifclear second }
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@inlineifset C2 l9
    |inline_index:{1}
-    *brace_arg C1
-     {normal_text:aaa}
     *brace_arg C2
+     {ignorable_delimiter:{}
+     {normal_text:aaa}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:ifset second }
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

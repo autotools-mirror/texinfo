@@ -29,7 +29,8 @@ $result_tree_text{'style_not_closed_in_table_line'} = '*document_root C1
       {normal_text:line\\n}
       {normal_text:line }
       *normal_command@code C1 l4
-       *brace_arg C1
+       *brace_arg C2
+        {ignorable_delimiter:{}
         {normal_text:in code }
    *table_entry C1
     *table_term C1
@@ -50,7 +51,7 @@ $result_tree_text{'style_not_closed_in_table_line'} = '*document_root C1
 $result_texis{'style_not_closed_in_table_line'} = '@table @asis
 @item first item
 line
-line @code{in code }@item in item
+line @code{in code @item in item
 @end table
 ';
 

@@ -18,25 +18,31 @@ $result_tree_text{'email_in_node'} = '*document_root C2
    *line_arg C7
     {ignorable_leading_space: }
     *normal_command@email C1 l1
-     *brace_arg C3
+     *brace_arg C5
+      {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {normal_text:a}
       {ignorable_space_after: }
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@email C2 l1
-     *brace_arg C2
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:c}
       {ignorable_space_after: }
-     *brace_arg C2
+     *brace_arg C3
       {ignorable_leading_space: }
       {normal_text:d}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@email C2 l1
-     *brace_arg C1
-      {ignorable_leading_space: }
      *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_leading_space: }
+     *brace_arg C3
       {ignorable_leading_space: }
       {normal_text:e}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
 ';
 

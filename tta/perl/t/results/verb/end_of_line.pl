@@ -14,11 +14,13 @@ $result_tree_text{'end_of_line'} = '*document_root C1
   *paragraph C3
    {normal_text:verb at end of line }
    *normal_command@verb C1 l1
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {raw:\\n}
      {raw:\\n}
      {raw:@{ in verb at end of line @c comment\\n}
      {raw:and now end}
+     {ignorable_delimiter:}}
    {normal_text:after end.}
 ';
 

@@ -197,8 +197,10 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
        {ignorable_leading_space: }
        {normal_text:a}
        *normal_command@sup C1 l30
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:c}
+         {ignorable_delimiter:}}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l31
    |text_arg:{vtable}

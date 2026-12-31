@@ -41,10 +41,12 @@ $result_tree_text{'heading_node_after_chap'} = '*document_root C6
     {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@xref C1 l6
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Node-1}
+     {ignorable_delimiter:{}
      {normal_text:Node 1}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {Cap 2}

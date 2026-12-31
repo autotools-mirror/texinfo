@@ -13,8 +13,10 @@ $result_tree_text{'image_link_prefix'} = '*document_root C1
   *preamble
   *normal_command@image C1 l1
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:image}
+    {ignorable_delimiter:}}
 ';
 
 

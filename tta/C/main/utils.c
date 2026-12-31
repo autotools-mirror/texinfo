@@ -1234,7 +1234,8 @@ empty_spaces_argument (const ELEMENT *element)
       const ELEMENT *content = element->e.c->contents.list[i];
       if (type_data[content->type].flags & TF_text)
         {
-          if (content->type != ET_ignorable_leading_space)
+          if (content->type != ET_ignorable_leading_space
+              && content->type != ET_ignorable_delimiter)
             return 0;
         }
       else if (content->e.c->cmd != CM_comment
@@ -1301,8 +1302,7 @@ get_non_empty_brace_args (const ELEMENT *element)
   for (i = 0; i < element->e.c->contents.number; i++)
     {
       const ELEMENT *arg = element->e.c->contents.list[i];
-      if (arg->type == ET_space_after_cmd_before_arg
-          || arg->type == ET_ignorable_delimiter)
+      if (arg->type == ET_space_after_cmd_before_arg)
         continue;
       if (empty_spaces_argument (arg))
         add_(const_element) (args, 0);
@@ -1324,9 +1324,9 @@ get_verb_delimiter (const ELEMENT *element)
     {
       const ELEMENT *content = element->e.c->contents.list[i];
       if (content->type == ET_brace_arg
-          && content->e.c->contents.number > 0
-          && content->e.c->contents.list[0]->type == ET_ignorable_delimiter)
-        return content->e.c->contents.list[0]->e.text;
+          && content->e.c->contents.number > 1
+          && content->e.c->contents.list[1]->type == ET_ignorable_delimiter)
+        return content->e.c->contents.list[1]->e.text;
     }
   return 0;
 }
@@ -2529,13 +2529,32 @@ block_line_argument_command (const ELEMENT *block_line_arg)
     {
       const ELEMENT *arg
         = block_line_arg->e.c->contents.list[arg_indices.start];
-      if (!(type_data[arg->type].flags & TF_text)
-          && (arg->e.c->contents.number == 0
-              || (arg->e.c->contents.number == 1
-                  && (arg->e.c->contents.list[0]->type
-                                           == ET_space_after_cmd_before_arg
-                      || arg->e.c->contents.list[0]->e.c->contents.number == 0))))
+      if (!(type_data[arg->type].flags & TF_text))
         {
+          if (arg->e.c->contents.number == 0)
+            return arg;
+          /* NOTE we accept an empty command like @mycom{,} */
+          size_t i;
+          for (i = 0; i < arg->e.c->contents.number; i++)
+            {
+              const ELEMENT *content = arg->e.c->contents.list[i];
+              if (content->type == ET_space_after_cmd_before_arg)
+                continue;
+              if (!(type_data[content->type].flags & TF_text))
+                {
+                  if (content->e.c->contents.number == 0)
+                    continue;
+                  size_t j;
+                  for (j = 0; j < content->e.c->contents.number; j++)
+                    {
+                      if (content->e.c->contents.list[j]->type
+                             != ET_ignorable_delimiter)
+                        return 0;
+                    }
+                  continue;
+                }
+              return 0;
+            }
           return arg;
         }
     }
@@ -2608,7 +2627,8 @@ non_leading_trailing_indices (const ELEMENT *tree, ARG_INDICES *out_indices)
   while (start_idx < tree->e.c->contents.number)
     {
       const ELEMENT *content = tree->e.c->contents.list[start_idx];
-      if (content->type == ET_ignorable_leading_space)
+      if (content->type == ET_ignorable_leading_space
+          || content->type == ET_ignorable_delimiter)
         start_idx++;
       else if (!(type_data[content->type].flags & TF_text)
                && (content->e.c->cmd == CM_c
@@ -2629,7 +2649,8 @@ non_leading_trailing_indices (const ELEMENT *tree, ARG_INDICES *out_indices)
     {
       const ELEMENT *content = tree->e.c->contents.list[end_idx];
       if (content->type == ET_ignorable_space_after
-          || content->type == ET_ignorable_leading_space)
+          || content->type == ET_ignorable_leading_space
+          || content->type == ET_ignorable_delimiter)
         end_idx--;
       else if (!(type_data[content->type].flags & TF_text)
                && (content->e.c->cmd == CM_c

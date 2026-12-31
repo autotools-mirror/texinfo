@@ -19,12 +19,16 @@ $result_tree_text{'shorttitlepage'} = '*document_root C3
      *normal_command@@
      {normal_text:title }
      *normal_command@sc C1 l2
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:html}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@code C1 l2
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:test}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
@@ -45,12 +49,16 @@ $result_tree_text{'shorttitlepage'} = '*document_root C3
     *normal_command@@
     {normal_text:title }
     *normal_command@sc C1 l5
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:html}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@code C1 l5
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:test}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C1

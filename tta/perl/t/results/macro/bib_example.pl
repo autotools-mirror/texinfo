@@ -1113,8 +1113,10 @@ $result_tree_text{'bib_example'} = '*document_root C9
        >*brace_arg
      >value_expansion<start;1>{References}
       >*normal_command@value C1
-       >*brace_arg C1
+       >*brace_arg C3
+        >{ignorable_delimiter:{}
         >{normal_text:mybibrefnode}
+        >{ignorable_delimiter:}}
      >value_expansion<end;1><p:10>
      >macro_expansion<end;3><p:10>
     {normal_text:::}
@@ -1194,23 +1196,28 @@ $result_tree_text{'bib_example'} = '*document_root C9
       >{ignorable_leading_space: }
       >{raw:LaTeX2e}
    *normal_command@ref C2 bib-example.texi:l43:@mybibmakeref
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
     |normalized_target:{References}
-     {normal_text:References}
+     {ignorable_delimiter:{}
      >SOURCEMARKS
-     >macro_expansion<start;6>
+     >macro_expansion<start;6><p:1>
       >*macro_call@mybibnode C1
        >*brace_arg
-     >value_expansion<start;2>{References}
+     >value_expansion<start;2><p:1>{References}
       >*normal_command@value C1
-       >*brace_arg C1
+       >*brace_arg C3
+        >{ignorable_delimiter:{}
         >{normal_text:mybibrefnode}
+        >{ignorable_delimiter:}}
+     {normal_text:References}
+     >SOURCEMARKS
      >value_expansion<end;2><p:10>
      >macro_expansion<end;6><p:10>
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:LaTeX2e}
+     {ignorable_delimiter:}}
    {normal_text:.)\\n}
    >SOURCEMARKS
    >macro_expansion<end;5><p:2>
@@ -1237,8 +1244,10 @@ $result_tree_text{'bib_example'} = '*document_root C9
       >*brace_arg
     >value_expansion<start;3><p:1>{References}
      >*normal_command@value C1
-      >*brace_arg C1
+      >*brace_arg C3
+       >{ignorable_delimiter:{}
        >{normal_text:mybibrefnode}
+       >{ignorable_delimiter:}}
     {normal_text:References}
     >SOURCEMARKS
     >value_expansion<end;3><p:10>
@@ -1259,7 +1268,9 @@ $result_tree_text{'bib_example'} = '*document_root C9
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@w C1 bib-example.texi:l49
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *before_item C1
     {empty_line:\\n}
@@ -1296,8 +1307,10 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {ignorable_leading_space:\\n}
     *normal_command@anchor C1 bib-example.texi:l51:@mybibitem
     |target_identifier:{LaTeX2e}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:LaTeX2e}
+      {ignorable_delimiter:}}
     *paragraph C5
      {normal_text:[LaTeX2e]\\n}
      >SOURCEMARKS

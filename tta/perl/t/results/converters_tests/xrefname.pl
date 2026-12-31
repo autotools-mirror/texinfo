@@ -83,10 +83,12 @@ $result_tree_text{'xrefname'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l15
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{ntiti}
+     {ignorable_delimiter:{}
      {normal_text:ntiti}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@xrefautomaticsectiontitle C1 l17
@@ -100,10 +102,12 @@ $result_tree_text{'xrefname'} = '*document_root C7
   *paragraph C3
    {normal_text:xrefautomaticsectiontitle on }
    *normal_command@ref C1 l19
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{ntiti}
+     {ignorable_delimiter:{}
      {normal_text:ntiti}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

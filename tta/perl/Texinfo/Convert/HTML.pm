@@ -2118,7 +2118,7 @@ sub _convert_explained_command($$$$) {
       and exists($args->[0]->{'arg_tree'}->{'contents'})) {
     $normalized_type
        = Texinfo::Convert::NodeNameNormalization::convert_to_identifier(
-                              $args->[0]->{'arg_tree'}->{'contents'}->[0]);
+                              $args->[0]->{'arg_tree'});
   }
 
   if (defined($args) and defined($args->[1])

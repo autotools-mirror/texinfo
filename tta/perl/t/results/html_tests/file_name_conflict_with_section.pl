@@ -29,8 +29,10 @@ $result_tree_text{'file_name_conflict_with_section'} = '*document_root C4
     {ignorable_space_after:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{Chap}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:Chap}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C1 l5 {Chap}

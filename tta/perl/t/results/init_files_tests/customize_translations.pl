@@ -55,7 +55,9 @@ $result_tree_text{'customize_translations'} = '*document_root C15
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l10
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l12
@@ -85,7 +87,9 @@ $result_tree_text{'customize_translations'} = '*document_root C15
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l16
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l18 {section fr}
@@ -133,7 +137,9 @@ $result_tree_text{'customize_translations'} = '*document_root C15
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l25
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l27
@@ -163,7 +169,9 @@ $result_tree_text{'customize_translations'} = '*document_root C15
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l31
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l33 {Last chapter}

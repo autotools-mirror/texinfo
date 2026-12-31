@@ -38,24 +38,28 @@ $result_tree_text{'two_footnotes_in_nodes_separate'} = '*document_root C5
    {normal_text:A}
    *normal_command@footnote C1 l5
    |global_command_number:{1}
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote Top/1\\n}
      {empty_line:\\n}
      *paragraph C1
       {normal_text:para2}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:B}
    *normal_command@footnote C1 l9
    |global_command_number:{2}
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote Top/2\\n}
      {empty_line:\\n}
      *paragraph C1
       {normal_text:para2}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l13
@@ -101,24 +105,28 @@ $result_tree_text{'two_footnotes_in_nodes_separate'} = '*document_root C5
    {normal_text:C}
    *normal_command@footnote C1 l20
    |global_command_number:{3}
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote chapter/1\\n}
      {empty_line:\\n}
      *paragraph C1
       {normal_text:para2}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:D}
    *normal_command@footnote C1 l24
    |global_command_number:{4}
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:Footnote chapter/2\\n}
      {empty_line:\\n}
      *paragraph C1
       {normal_text:para2}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
 ';

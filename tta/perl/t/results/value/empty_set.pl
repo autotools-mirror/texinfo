@@ -22,8 +22,10 @@ $result_tree_text{'empty_set'} = '*document_root C1
    >SOURCEMARKS
    >value_expansion<start;1><p:2>{}
     >*normal_command@value C1
-     >*brace_arg C1
+     >*brace_arg C3
+      >{ignorable_delimiter:{}
       >{normal_text:myspace}
+      >{ignorable_delimiter:}}
    >value_expansion<end;1><p:2>
 ';
 

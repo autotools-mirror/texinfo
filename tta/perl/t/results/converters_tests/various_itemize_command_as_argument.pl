@@ -150,8 +150,10 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
     *paragraph C3
      {normal_text:a}
      *normal_command@sup C1 l31
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:c}
+       {ignorable_delimiter:}}
      {normal_text:\\n}
     {empty_line:\\n}
     *paragraph C1

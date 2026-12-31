@@ -24,8 +24,10 @@ $result_tree_text{'east_asian_in_w'} = '*document_root C1
    {normal_text:This option overrides an include file name section and aaaaa aaaa\\n}
    {normal_text:(}
    *normal_command@w C1 east_asian_in_w.texi:l4
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:包含文字}
+     {ignorable_delimiter:}}
    {normal_text:).\\n}
   {empty_line:\\n}
   *normal_command@noindent east_asian_in_w.texi:l6

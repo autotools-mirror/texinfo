@@ -13,7 +13,8 @@ $result_tree_text{'bad_style_nesting'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@code C1 l1
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:\\n}
   *normal_command@quotation C3 l2
    *arguments_line C1
@@ -31,7 +32,7 @@ $result_tree_text{'bad_style_nesting'} = '*document_root C1
 
 
 $result_texis{'bad_style_nesting'} = '@code{
-}@quotation
+@quotation
 in quotation
 @end quotation
 ';

@@ -37,10 +37,12 @@ $result_tree_text{'comma_node_in_file_name'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l6
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{chap}
+     {ignorable_delimiter:{}
      {normal_text:chap}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chap}

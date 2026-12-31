@@ -14,8 +14,10 @@ $result_tree_text{'no_brace_space_end_line'} = '*document_root C1
   *paragraph C2
    *normal_command@code C2 l1
     {space_after_cmd_before_arg: }
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:c}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C4

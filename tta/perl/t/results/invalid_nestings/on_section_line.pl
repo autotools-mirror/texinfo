@@ -25,18 +25,24 @@ $result_tree_text{'on_section_line'} = '*document_root C2
     {normal_text:Text }
     *normal_command@titlefont C1 l1
     |global_command_number:{1}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in titlefont}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@anchor C1 l1
     |target_identifier:{in-anchor}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in anchor}
+      {ignorable_delimiter:}}
     *normal_command@footnote C1 l1
     |global_command_number:{1}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:footnote}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@exdent C1 l1
      *line_arg C3

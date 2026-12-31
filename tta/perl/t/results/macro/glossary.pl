@@ -159,12 +159,14 @@ $result_tree_text{'glossary'} = '*document_root C5
       >*line_arg C1
        >{ignorable_leading_space:\\n}
    *normal_command@ref C2 glossary.texi:l42:@gentry
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
     |normalized_target:{id1}
+     {ignorable_delimiter:{}
      {normal_text:id1}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:name1}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;1><p:1>
@@ -265,12 +267,14 @@ $result_tree_text{'glossary'} = '*document_root C5
       >*line_arg C1
        >{ignorable_leading_space:\\n}
    *normal_command@ref C2 glossary.texi:l43:@gentry
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
     |normalized_target:{id2}
+     {ignorable_delimiter:{}
      {normal_text:id2}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:name2}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<end;2><p:1>
@@ -389,8 +393,10 @@ $result_tree_text{'glossary'} = '*document_root C5
    {normal_text:name2 }
    *normal_command@anchor C1 glossary.texi:l47:@glossarytext
    |target_identifier:{id2}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:id2}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    {normal_text:text2\\n}
    >SOURCEMARKS

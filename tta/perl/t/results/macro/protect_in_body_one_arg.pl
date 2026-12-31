@@ -49,15 +49,21 @@ $result_tree_text{'protect_in_body_one_arg'} = '*document_root C1
       >{ignorable_leading_space: }
       >{raw:@samp{f\\irst arg}}
    *normal_command@emph C1 l5:@macroone
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@samp C1 l5:@macroone
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:f\\irst arg}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text: protected \\ -> \\arg1\\ }
    *normal_command@emph C1 l5:@macroone
    >SOURCEMARKS
    >macro_expansion<end;1>
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

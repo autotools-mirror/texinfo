@@ -18,8 +18,10 @@ $result_tree_text{'titlefont_in_center'} = '*document_root C1
     {ignorable_leading_space: }
     *normal_command@titlefont C1 l2
     |global_command_number:{1}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:A manual}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
 ';
 

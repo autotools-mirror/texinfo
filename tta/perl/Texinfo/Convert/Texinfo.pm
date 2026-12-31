@@ -245,7 +245,7 @@ sub _convert_to_texinfo($) {
             if ($arg->{'type'} ne 'following_arg') {
               if ($arg_nr) {
                 $result .= ',';
-              } else {
+              } elsif ($arg->{'type'} ne 'brace_arg') {
                 $result .= '{';
                 $braces = 1;
               }

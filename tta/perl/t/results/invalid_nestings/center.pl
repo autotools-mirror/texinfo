@@ -18,18 +18,24 @@ $result_tree_text{'center'} = '*document_root C1
     {ignorable_leading_space: }
     *normal_command@titlefont C1 l1
     |global_command_number:{1}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in titlefont}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@anchor C1 l1
     |target_identifier:{in-anchor}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in anchor}
+      {ignorable_delimiter:}}
     *normal_command@footnote C1 l1
     |global_command_number:{1}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:footnote}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
@@ -67,7 +73,8 @@ $result_tree_text{'center'} = '*document_root C1
    *line_arg C2
     {ignorable_leading_space: }
     *normal_command@code C1 l11
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:in code in center\\n}
   {empty_line:\\n}
   {empty_line:\\n}
@@ -76,7 +83,8 @@ $result_tree_text{'center'} = '*document_root C1
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@code C1 l15
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:in code in center }
     *normal_command@center C1 l15
      *line_arg C3
@@ -88,7 +96,8 @@ $result_tree_text{'center'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l19
-    *brace_arg
+    *brace_arg C1
+     {ignorable_delimiter:{}
   *normal_command@center C1 l19
    *line_arg C3
     {ignorable_leading_space: }
@@ -157,7 +166,8 @@ $result_tree_text{'center'} = '*document_root C1
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@samp C1 l33
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:something }
     *normal_command@center C1 l33
      *line_arg C3
@@ -170,7 +180,8 @@ $result_tree_text{'center'} = '*document_root C1
     {ignorable_leading_space: }
     {normal_text:after first center }
     *normal_command@samp C1 l35
-     *brace_arg
+     *brace_arg C1
+      {ignorable_delimiter:{}
     *normal_command@center C1 l35
      *line_arg C3
       {ignorable_leading_space: }
@@ -256,14 +267,14 @@ in quotation
 @center center @center second center
 
 @center @code{in code in center
-}
-
-
-@center @code{in code in center }@center center in code in center
 
 
 
-@code{}@center in center in code
+@center @code{in code in center @center center in code in center
+
+
+
+@code{@center in center in code
 
 @table @asis
 @center centered line with item  first item on center line
@@ -277,9 +288,9 @@ in quotation
 Empty double center:
 @center @center
 
-@center @samp{something }@center end of samp
+@center @samp{something @center end of samp
 
-@center after first center @samp{}@center after second center
+@center after first center @samp{@center after second center
 
 End of samp
 

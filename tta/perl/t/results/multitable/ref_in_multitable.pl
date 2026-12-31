@@ -17,11 +17,13 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l3
-    *brace_arg C2
-    |node_content:A{0|1}
+    *brace_arg C4
+    |node_content:A{1|2}
     |normalized_target:{XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX}
+     {ignorable_delimiter:{}
      {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XX XXX XXX XXX XXX \\n}
      {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XX}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l6
@@ -49,10 +51,12 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
       *paragraph C3
        {normal_text:See }
        *normal_command@ref C1 l8
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{RRR-RRR-RRR-RRR-RRR-RRR-RRR-RRR-RRR-RRRR}
+         {ignorable_delimiter:{}
          {normal_text:RRR RRR RRR RRR RRR RRR RRR RRR RRR RRRR}
+         {ignorable_delimiter:}}
        {normal_text:.\\n}
     *row C2
     |row_number:{2}
@@ -67,10 +71,12 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
       *paragraph C3
        {normal_text:See }
        *normal_command@ref C1 l10
-        *brace_arg C1
-        |node_content:A{0|0}
+        *brace_arg C3
+        |node_content:A{1|1}
         |normalized_target:{SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSS-SSSSS}
+         {ignorable_delimiter:{}
          {normal_text:SSS SSS SSS SSS SSS SSS SSS SSS SSS SSS SSS SSS SSSSS}
+         {ignorable_delimiter:}}
        {normal_text:.\\n}
     *row C2
     |row_number:{3}
@@ -81,14 +87,18 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
        {normal_text:adsf}
        *normal_command@footnote C1 l11
        |global_command_number:{1}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          *paragraph C1
           *normal_command@ref C1 l11
-           *brace_arg C2
-           |node_content:A{0|1}
+           *brace_arg C4
+           |node_content:A{1|2}
            |normalized_target:{XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX}
+            {ignorable_delimiter:{}
             {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XX \\n}
             {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XX}
+            {ignorable_delimiter:}}
+         {ignorable_delimiter:}}
        {normal_text: }
      *normal_command@tab C2 l12
      |cell_number:{2}
@@ -104,11 +114,13 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l16
-    *brace_arg C2
-    |node_content:A{0|1}
+    *brace_arg C4
+    |node_content:A{1|2}
     |normalized_target:{XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XXX-XX}
+     {ignorable_delimiter:{}
      {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XX XXX XXX XXX XXX \\n}
      {normal_text:XXX XXX XXX XXX XXX XXX XXX XXX XX}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

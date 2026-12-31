@@ -51,13 +51,15 @@ $result_tree_text{'macro_in_menu_comment_like_entry'} = '*document_root C1
       >*macro_call@emptystring C1
        >*brace_arg
      >macro_expansion<end;4>
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:b}
        >SOURCEMARKS
        >macro_expansion<start;3><p:1>
         >*macro_call@emptystring C1
          >*brace_arg
        >macro_expansion<end;3><p:1>
+       {ignorable_delimiter:}}
      {normal_text:: }
      *normal_command@c C1
       *line_following_arg C3

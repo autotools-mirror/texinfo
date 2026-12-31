@@ -16,17 +16,21 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
      {ignorable_leading_space: }
      *normal_command@inlineraw C2 l1
      |inline_index:{1}
-      *brace_arg C1
+      *brace_arg C2
+       {ignorable_delimiter:{}
        {normal_text:html}
-      *brace_arg C1
+      *brace_arg C2
        {normal_text:<strong class="ttitle">}
+       {ignorable_delimiter:}}
      {normal_text:Title}
      *normal_command@inlineraw C2 l1
      |inline_index:{1}
-      *brace_arg C1
+      *brace_arg C2
+       {ignorable_delimiter:{}
        {normal_text:html}
-      *brace_arg C1
+      *brace_arg C2
        {normal_text:</strong>}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
@@ -52,17 +56,21 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
     {ignorable_leading_space: }
     *normal_command@inlineraw C2 l6
     |inline_index:{1}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:html}
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:<code class="tnode">}
+      {ignorable_delimiter:}}
     {normal_text:One}
     *normal_command@inlineraw C2 l6
     |inline_index:{1}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:html}
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:</code>}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l7 {@inlineraw{html,<span class="test">}One@inlineraw{html,</span>}}
  |section_heading_number:{1}
@@ -73,17 +81,21 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
     {ignorable_leading_space: }
     *normal_command@inlineraw C2 l7
     |inline_index:{1}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:html}
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:<span class="test">}
+      {ignorable_delimiter:}}
     {normal_text:One}
     *normal_command@inlineraw C2 l7
     |inline_index:{1}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:html}
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:</span>}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
 ';

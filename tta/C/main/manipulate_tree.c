@@ -1111,14 +1111,20 @@ new_asis_command_with_text (const char *text, const ELEMENT *parent,
                             enum element_type type)
 {
   ELEMENT *new_command = new_command_element (CM_asis);
-  ELEMENT *brace_container = new_element (ET_brace_arg);
+  ELEMENT *brace_arg = new_element (ET_brace_arg);
   ELEMENT *text_elt = new_text_element (type);
+  ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
+  ELEMENT *close_brace = new_text_element (ET_ignorable_delimiter);
   /* cast to drop const; the parent is not actually modified */
   if (parent)
     new_command->e.c->parent = (ELEMENT *)parent;
-  add_to_element_contents (new_command, brace_container);
+  add_to_element_contents (new_command, brace_arg);
   text_append (text_elt->e.text, text);
-  add_to_contents_as_array (brace_container, text_elt);
+  text_append_n (open_brace->e.text, "{", 1);
+  text_append_n (close_brace->e.text, "}", 1);
+  add_to_contents_as_array (brace_arg, open_brace);
+  add_to_contents_as_array (brace_arg, text_elt);
+  add_to_contents_as_array (brace_arg, close_brace);
   return new_command;
 }
 
@@ -1187,9 +1193,17 @@ protect_text (ELEMENT *current, const char *to_protect)
                   for (i = 0; i < to_protect_nr; i++)
                     {
                       ELEMENT *comma = new_command_element (CM_comma);
-                      ELEMENT *brace_container
+                      ELEMENT *brace_arg
                          = new_element (ET_brace_arg);
-                      add_to_element_contents (comma, brace_container);
+                      ELEMENT *open_brace
+                         = new_text_element (ET_ignorable_delimiter);
+                      ELEMENT *close_brace
+                         = new_text_element (ET_ignorable_delimiter);
+                      text_append_n (open_brace->e.text, "{", 1);
+                      text_append_n (close_brace->e.text, "}", 1);
+                      add_to_contents_as_array (brace_arg, open_brace);
+                      add_to_contents_as_array (brace_arg, close_brace);
+                      add_to_element_contents (comma, brace_arg);
                       add_to_element_list (container, comma);
                       if (u8_text)
                         {
@@ -1308,6 +1322,7 @@ protect_first_parenthesis (ELEMENT *element)
         return;
 
       if (content->type == ET_ignorable_leading_space
+          || content->type == ET_ignorable_delimiter
           || content->e.text->end == 0)
         continue;
 

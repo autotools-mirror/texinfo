@@ -88,7 +88,9 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      {ignorable_leading_space: }
      *normal_command@kbd C1 l25:@codekbdmacro
      |kbd_code:{1}
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
@@ -138,7 +140,9 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
       {ignorable_leading_space: }
       *normal_command@kbd C1 l25:@codekbdmacro
       |kbd_code:{1}
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
     *table_entry C1
      *table_term C1
@@ -207,7 +211,9 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      {ignorable_leading_space: }
      *normal_command@kbd C1 l31:@codekbdmacro
      |kbd_code:{1}
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
@@ -253,7 +259,9 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *line_arg C3
       {ignorable_leading_space: }
       *normal_command@kbd C1 l31:@codekbdmacro
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
     *table_entry C1
      *table_term C1
@@ -318,7 +326,9 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@kbd C1 l37:@codekbdmacro
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
@@ -364,7 +374,9 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *line_arg C3
       {ignorable_leading_space: }
       *normal_command@kbd C1 l37:@codekbdmacro
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
     *table_entry C1
      *table_term C1

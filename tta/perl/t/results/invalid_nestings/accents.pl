@@ -14,29 +14,43 @@ $result_tree_text{'accents'} = '*document_root C1
   *paragraph C5
    {normal_text:Valid\\n}
    *normal_command@~ C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@TeX C1 l2
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@~ C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@@
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:Invalid\\n}
    *normal_command@~ C1 l5
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@code C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:a}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.  }
    *normal_command@^ C1 l5
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@anchor C1 l5
      |target_identifier:{truc}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

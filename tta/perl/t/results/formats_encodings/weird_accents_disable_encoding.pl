@@ -57,50 +57,76 @@ $result_tree_text{'weird_accents_disable_encoding'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@= C1 l9
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@~ C1 l9
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        *normal_command@dotless C1 l9
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:i}
+         {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@= C1 l11
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@, C1 l11
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        *normal_command@~ C1 l11
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:n}
+         {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@= C1 l13
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@ubaraccent C1 l13
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:a}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@^ C1 l15
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@udotaccent C1 l15
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        *normal_command@` C1 l15
         *following_arg C1
          {normal_text:r}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@= C1 l17
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@\' C1 l17
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        *normal_command@` C1 l17
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:r}
+         {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

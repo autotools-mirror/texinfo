@@ -13,7 +13,8 @@ $result_tree_text{'math_bracketed_not_closed_next_line'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@math C1 l1
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:aa }
      *balanced_braces C3 l1
       {normal_text:{\\n}
@@ -24,7 +25,7 @@ $result_tree_text{'math_bracketed_not_closed_next_line'} = '*document_root C1
 
 $result_texis{'math_bracketed_not_closed_next_line'} = '@math{aa {
 
-}}';
+}';
 
 
 $result_texts{'math_bracketed_not_closed_next_line'} = 'aa {

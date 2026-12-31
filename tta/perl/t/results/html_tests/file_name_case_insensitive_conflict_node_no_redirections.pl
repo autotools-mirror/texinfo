@@ -48,8 +48,10 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{fOO}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:fOO}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Foo}
@@ -108,18 +110,22 @@ $result_tree_text{'file_name_case_insensitive_conflict_node_no_redirections'} = 
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l18
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{foo}
+     {ignorable_delimiter:{}
      {normal_text:foo}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l20
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Foo}
+     {ignorable_delimiter:{}
      {normal_text:Foo}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

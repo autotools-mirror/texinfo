@@ -19,9 +19,11 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C5
      {normal_text:Cop. }
      *normal_command@anchor C1 l2
      |target_identifier:{a-in-copying}
-      *brace_arg C1
+      *brace_arg C3
       |element_region:{copying}
+       {ignorable_delimiter:{}
        {normal_text:a in copying}
+       {ignorable_delimiter:}}
      {normal_text:. Ying.\\n}
     *normal_command@end C1 l3
     |text_arg:{copying}
@@ -67,10 +69,12 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@pxref C1 l11
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{a-in-copying}
+     {ignorable_delimiter:{}
      {normal_text:a in copying}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

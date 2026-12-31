@@ -32,24 +32,33 @@ $result_tree_text{'set_form_feed'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l5
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
+     >SOURCEMARKS
+     >value_expansion<start;1><p:1>{a\\a\\f\\\\}
+      >*normal_command@value C1
+       >*brace_arg C3
+        >{ignorable_delimiter:{}
+        >{normal_text:gg}
+        >{ignorable_delimiter:}}
      {normal_text:a\\a\\f\\\\. . }
      >SOURCEMARKS
-     >value_expansion<start;1>{a\\a\\f\\\\}
-      >*normal_command@value C1
-       >*brace_arg C1
-        >{normal_text:gg}
      >value_expansion<end;1><p:7>
      >value_expansion<start;2><p:9>{}
       >*normal_command@value C1
-       >*brace_arg C1
+       >*brace_arg C3
+        >{ignorable_delimiter:{}
         >{normal_text:hh}
+        >{ignorable_delimiter:}}
      >value_expansion<end;2><p:9>
      >value_expansion<start;3><p:11>{}
       >*normal_command@value C1
-       >*brace_arg C1
+       >*brace_arg C3
+        >{ignorable_delimiter:{}
         >{normal_text:ll}
+        >{ignorable_delimiter:}}
      >value_expansion<end;3><p:11>
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

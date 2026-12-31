@@ -28,17 +28,23 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C1 l6
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      *normal_command@:
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
    *normal_command@xref C1 l7
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{-}
+     {ignorable_delimiter:{}
      *normal_command@asis C1 l7
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text: }
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {@
@@ -58,8 +64,10 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l11
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text: }
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
 ';
 

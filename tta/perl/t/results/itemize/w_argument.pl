@@ -16,23 +16,29 @@ $result_tree_text{'w_argument'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@w C1 l1
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
     {ignorable_leading_space: }
     *paragraph C2
      *normal_command@option C1 l2
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:--build=}
+       {ignorable_delimiter:}}
      {normal_text: platform on which the program is compiled,\\n}
    *normal_command@item C2 l3
    |item_number:{2}
     {ignorable_leading_space: }
     *paragraph C2
      *normal_command@option C1 l3
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:--target=}
+       {ignorable_delimiter:}}
      {normal_text: target platform on which the program is processed.\\n}
    *normal_command@end C1 l4
    |text_arg:{itemize}

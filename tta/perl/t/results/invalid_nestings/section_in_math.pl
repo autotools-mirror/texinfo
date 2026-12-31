@@ -16,7 +16,8 @@ $result_tree_text{'section_in_math'} = '*document_root C3
   *paragraph C2
    {normal_text:Some }
    *normal_command@math C1 l2
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:aa }
      *balanced_braces C3 l2
       {normal_text:{x^2\\n}
@@ -36,7 +37,8 @@ $result_tree_text{'section_in_math'} = '*document_root C3
   *paragraph C2
    {normal_text:More }
    *normal_command@math C1 l6
-    *brace_arg C4
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:in math}
      {ignorable_space_after:\\n}
@@ -57,11 +59,11 @@ $result_tree_text{'section_in_math'} = '*document_root C3
 $result_texis{'section_in_math'} = '
 Some @math{aa {x^2
 
-}}@section sec1
+}@section sec1
 
 More @math{ in math
 
-}@section sec2
+@section sec2
 ';
 
 

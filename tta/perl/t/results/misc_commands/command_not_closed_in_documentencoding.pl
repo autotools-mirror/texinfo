@@ -15,11 +15,13 @@ $result_tree_text{'command_not_closed_in_documentencoding'} = '*document_root C1
    |global_command_number:{1}
     *line_arg C2
      {ignorable_leading_space: }
-     *normal_command@strong l1
+     *normal_command@strong C1 l1
+      *brace_arg C1
+       {ignorable_delimiter:{}
 ';
 
 
-$result_texis{'command_not_closed_in_documentencoding'} = '@documentencoding @strong';
+$result_texis{'command_not_closed_in_documentencoding'} = '@documentencoding @strong{';
 
 
 $result_texts{'command_not_closed_in_documentencoding'} = '';
@@ -30,8 +32,8 @@ $result_errors{'command_not_closed_in_documentencoding'} = '* W l1|@strong shoul
 * E l1|@strong missing closing brace
  @strong missing closing brace
 
-* E l1|bad argument to @documentencoding: @strong
- bad argument to @documentencoding: @strong
+* E l1|bad argument to @documentencoding: @strong{
+ bad argument to @documentencoding: @strong{
 
 ';
 

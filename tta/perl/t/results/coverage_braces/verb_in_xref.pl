@@ -13,26 +13,32 @@ $result_tree_text{'verb_in_xref'} = '*document_root C1
   *preamble
   *normal_command@anchor C1 l1
   |target_identifier:{point}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:point}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C2 l3
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{point}
-     {normal_text:point}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{point}
+     {ignorable_delimiter:{}
+     {normal_text:point}
+    *brace_arg C3
      {ignorable_leading_space: }
      *normal_command@verb C1 l3
-      *brace_arg C6
+      *brace_arg C8
+       {ignorable_delimiter:{}
        {ignorable_delimiter:*}
        {raw:with\\n}
        {raw:verb\\n}
        {raw:\\n}
        {raw:ggg }
        {ignorable_delimiter:*}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

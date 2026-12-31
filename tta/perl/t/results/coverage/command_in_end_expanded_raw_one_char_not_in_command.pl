@@ -23,8 +23,10 @@ $result_tree_text{'command_in_end_expanded_raw_one_char_not_in_command'} = '*doc
        {ignorable_leading_space: }
        {normal_text:t}
        *normal_command@asis C1 l3
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:ex}
+         {ignorable_delimiter:}}
        {ignorable_space_after:\\n}
 ';
 

@@ -13,12 +13,13 @@ $result_tree_text{'math_not_closed'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@math C1 l1
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:\\delta + 2}
 ';
 
 
-$result_texis{'math_not_closed'} = '@math{\\delta + 2}';
+$result_texis{'math_not_closed'} = '@math{\\delta + 2';
 
 
 $result_texts{'math_not_closed'} = '\\delta + 2';

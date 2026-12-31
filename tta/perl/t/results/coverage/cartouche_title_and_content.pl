@@ -17,8 +17,10 @@ $result_tree_text{'cartouche_title_and_content'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:Box title on }
      *normal_command@emph C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:documentation}
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
    *paragraph C2
     {normal_text:Text on documentation explaining something important out of the main\\n}

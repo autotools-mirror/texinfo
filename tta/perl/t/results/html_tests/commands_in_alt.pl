@@ -13,15 +13,19 @@ $result_tree_text{'commands_in_alt'} = '*document_root C1
   *preamble
   *normal_command@image C4 l1
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C2
+    {ignorable_delimiter:{}
     {normal_text:f--ile}
    *brace_arg
    *brace_arg
-   *brace_arg C2
+   *brace_arg C3
     {normal_text:alt -- }
     *normal_command@b C1 l1
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:in b}
+      {ignorable_delimiter:}}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l3
@@ -31,15 +35,19 @@ $result_tree_text{'commands_in_alt'} = '*document_root C1
    *preformatted C2
     *normal_command@image C4 l4
     |input_encoding_name:{utf-8}
-     *brace_arg C1
+     *brace_arg C2
+      {ignorable_delimiter:{}
       {normal_text:f--ile}
      *brace_arg
      *brace_arg
-     *brace_arg C2
+     *brace_arg C3
       {normal_text:alt -- }
       *normal_command@b C1 l4
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in b}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}

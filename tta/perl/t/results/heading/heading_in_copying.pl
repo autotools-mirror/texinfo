@@ -25,8 +25,10 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
       *normal_command@@
       {normal_text: }
       *normal_command@emph C1 l3
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:heading}
+        {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
     *index_entry_command@cindex C1 l4
     |element_region:{copying}
@@ -45,8 +47,10 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
       *normal_command@@
       {normal_text: }
       *normal_command@emph C1 l6
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:subheading}
+        {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}

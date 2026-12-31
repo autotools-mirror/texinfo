@@ -13,7 +13,8 @@ $result_tree_text{'math_bracketed_not_closed'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@math C1 l1
-    *brace_arg C3
+    *brace_arg C4
+     {ignorable_delimiter:{}
      *balanced_braces C1 l1
       {normal_text:{x^i}}
      {normal_text:\\over}
@@ -23,7 +24,7 @@ $result_tree_text{'math_bracketed_not_closed'} = '*document_root C1
 ';
 
 
-$result_texis{'math_bracketed_not_closed'} = '@math{{x^i}\\over{\\tan }}';
+$result_texis{'math_bracketed_not_closed'} = '@math{{x^i}\\over{\\tan }';
 
 
 $result_texts{'math_bracketed_not_closed'} = '{x^i}\\over{\\tan }';

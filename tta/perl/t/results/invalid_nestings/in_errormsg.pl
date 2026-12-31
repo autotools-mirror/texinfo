@@ -15,27 +15,36 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
   *preamble
   *normal_command@anchor C1 l2
   |target_identifier:{in-ref}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:in ref}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   *paragraph C3
    {normal_text:Text. }
    *normal_command@errormsg C1 l3
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      *normal_command@anchor C1 l3
      |target_identifier:{in-anchor}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in anchor}
+       {ignorable_delimiter:}}
      {ignorable_leading_space: }
      *normal_command@ref C1 l3
-      *brace_arg C1
-      |node_content:A{0|0}
+      *brace_arg C3
+      |node_content:A{1|1}
       |normalized_target:{in-ref}
+       {ignorable_delimiter:{}
        {normal_text:in ref}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@errormsg C1 l5
-   *brace_arg C1
+   *brace_arg C2
+    {ignorable_delimiter:{}
     {ignorable_leading_space:\\n}
   *normal_command@table C3 l6
    *arguments_line C1
@@ -64,7 +73,7 @@ $result_texis{'in_errormsg'} = '
 Text. @errormsg{@anchor{in anchor} @ref{in ref}}
 
 @errormsg{
-}@table @asis
+@table @asis
 @item item
 @end table
 ';

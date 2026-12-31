@@ -35,12 +35,16 @@ $result_tree_text{'command_translated'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:top }
     *normal_command@error C1 l4
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l6
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {chapter @error{}}
@@ -51,7 +55,9 @@ $result_tree_text{'command_translated'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:chapter }
     *normal_command@error C1 l8
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
  *normal_command@chapter C1 l9 {Chapter}
  |section_heading_number:{1}

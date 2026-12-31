@@ -48,15 +48,21 @@ $result_tree_text{'reference_for_formatting_customizations'} = '*document_root C
   {empty_line:\\n}
   *paragraph C8
    *normal_command@AA C1 formatting_customizations_input.texi:l7
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@equiv C1 formatting_customizations_input.texi:l7
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@@
    {normal_text: }
    *normal_command@copyright C1 formatting_customizations_input.texi:l7
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
 ';

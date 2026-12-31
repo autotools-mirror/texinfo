@@ -48,8 +48,10 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{myanchor}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:myanchor}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {Chapter 2}

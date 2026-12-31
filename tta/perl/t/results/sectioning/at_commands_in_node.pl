@@ -19,36 +19,50 @@ $result_tree_text{'at_commands_in_node'} = '*document_root C2
     {ignorable_leading_space: }
     {normal_text:A }
     *normal_command@sc C1 l1
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:sc}
+      {ignorable_delimiter:}}
     {normal_text: node }
     *normal_command@" C1 l1
      *following_arg C1
       {normal_text:i}
     {normal_text: }
     *normal_command@" C1 l1
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *normal_command@dotless C1 l1
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:i}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@` C1 l1
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *normal_command@= C1 l1
        *following_arg C1
         {normal_text:E}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@l C1 l1
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@, C1 l1
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *normal_command@\' C1 l1
        *following_arg C1
         {normal_text:C}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@exclamdown C1 l1
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
 ';
 
 

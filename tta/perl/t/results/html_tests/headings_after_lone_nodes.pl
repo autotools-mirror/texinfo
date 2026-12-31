@@ -76,8 +76,10 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   {empty_line:\\n}
   *normal_command@anchor C1 l14
   |target_identifier:{toto}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:toto}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l16

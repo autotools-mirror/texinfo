@@ -25,13 +25,17 @@ $result_tree_text{'multitable_prototypes'} = '*document_root C1
      *bracketed_arg C3 l1
       {normal_text:j }
       *normal_command@code C1 l1
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:some code}
+        {ignorable_delimiter:}}
       {normal_text: }
      {normal_text: }
      *normal_command@var C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:cmd}
+       {ignorable_delimiter:}}
      {normal_text:gg hh j}
      {ignorable_space_after: \\n}
    *multitable_body C1
@@ -53,8 +57,10 @@ $result_tree_text{'multitable_prototypes'} = '*document_root C1
       *paragraph C3
        {normal_text:k }
        *normal_command@samp C1 l4
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:same samp}
+         {ignorable_delimiter:}}
        {normal_text:\\n}
       {ignorable_leading_space: }
       *paragraph C1

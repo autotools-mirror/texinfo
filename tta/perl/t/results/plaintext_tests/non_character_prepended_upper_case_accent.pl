@@ -13,14 +13,20 @@ $result_tree_text{'non_character_prepended_upper_case_accent'} = '*document_root
   *preamble
   *paragraph C4
    *normal_command@udotaccent C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:R}
+     {ignorable_delimiter:}}
    {normal_text:.  A\\n}
    *normal_command@sc C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@udotaccent C1 l2
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:R}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.  B}
 ';
 

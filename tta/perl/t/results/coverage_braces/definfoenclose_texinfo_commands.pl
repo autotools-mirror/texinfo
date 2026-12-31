@@ -38,21 +38,27 @@ $result_tree_text{'definfoenclose_texinfo_commands'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l6
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter:*}
      {raw:aaa}
      {ignorable_delimiter:*}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@TeX C1 l8
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *definfoenclose_command@strong C1 l8
    |infoenclose_begin:{(}
    |infoenclose_end:{)}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:in strong}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l10

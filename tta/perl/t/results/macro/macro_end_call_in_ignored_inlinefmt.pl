@@ -34,12 +34,14 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmt'} = '*document_root C1
     >*macro_call@startfmt C1
      >*brace_arg
    *normal_command@inlinefmt C2 l5:@startfmt
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
      {raw: inT\\nstill ignored}
      >SOURCEMARKS
      >macro_expansion<end;1><p:4>
+     {ignorable_delimiter:}}
    {normal_text:. After.\\n}
 ';
 

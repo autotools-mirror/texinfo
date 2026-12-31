@@ -31,179 +31,218 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
   {empty_line:\\n}
   *paragraph C56
    *normal_command@code C1 l5
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,cross ref name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C2 l5
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
     |normalized_target:{Top}
+     {ignorable_delimiter:{}
      {normal_text:Top}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:cross ref name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l6
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,,title}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C3 l6
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
     |normalized_target:{Top}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:title}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l7
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,,,file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l7
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l8
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,,,,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l8
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l9
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,cross ref name,title,}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l9
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
     |normalized_target:{Top}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg C1
      {normal_text:title}
-    *brace_arg
+    *brace_arg C1
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l10
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,cross ref name,,file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l10
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l11
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,cross ref name,,,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l11
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l12
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,cross ref name,title,file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l12
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg C1
      {normal_text:title}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l13
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,cross ref name,title,,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l13
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg C1
      {normal_text:title}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l14
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,cross ref name,title, file name, manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l14
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -212,58 +251,70 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:file name}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l15
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,,title,file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l15
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg
     *brace_arg C1
      {normal_text:title}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l16
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,,title,,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l16
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg
     *brace_arg C1
      {normal_text:title}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l17
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,,title, file name, manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l17
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg
     *brace_arg C1
@@ -271,205 +322,249 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:file name}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l18
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:Top,,,file name,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l18
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg
     *brace_arg
     *brace_arg C1
      {normal_text:file name}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C56
    *normal_command@code C1 l20
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,cross ref name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C2 l20
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
     |normalized_target:{_0028pman_0029Top}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:cross ref name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l21
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,,title}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C3 l21
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
     |normalized_target:{_0028pman_0029Top}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:title}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l22
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,,,file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l22
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l23
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,,,,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l23
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l24
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,cross ref name,title,}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l24
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
     |normalized_target:{_0028pman_0029Top}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg C1
      {normal_text:title}
-    *brace_arg
+    *brace_arg C1
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l25
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,cross ref name,,file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l25
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l26
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,cross ref name,,,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l26
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l27
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,cross ref name,title,file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l27
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg C1
      {normal_text:title}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l28
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,cross ref name,title,,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l28
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg C1
      {normal_text:cross ref name}
     *brace_arg C1
      {normal_text:title}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l29
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,cross ref name,title, file name, manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l29
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg C1
      {normal_text:cross ref name}
@@ -478,58 +573,70 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:file name}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l30
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,,title,file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 l30
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg
     *brace_arg C1
      {normal_text:title}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l31
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,,title,,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l31
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg
     *brace_arg C1
      {normal_text:title}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l32
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,,title, file name, manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l32
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg
     *brace_arg C1
@@ -537,96 +644,117 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:file name}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l33
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:ref}
      *normal_command@{
      {normal_text:(pman)Top,,,file name,manual}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l33
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:(pman)Top}
     *brace_arg
     *brace_arg
     *brace_arg C1
      {normal_text:file name}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C16
    *normal_command@code C1 l35
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
      {normal_text:Top, cross ref name, file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@inforef C3 l35
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:cross ref name}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l36
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
      {normal_text:Top}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@inforef C1 l36
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Top}
+     {ignorable_delimiter:{}
      {normal_text:Top}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l37
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
      {normal_text:Top, cross ref name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@inforef C2 l37
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{Top}
-     {normal_text:Top}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{Top}
+     {ignorable_delimiter:{}
+     {normal_text:Top}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:cross ref name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l38
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@@
      {normal_text:inforef}
      *normal_command@{
      {normal_text:Top,,file name}
      *normal_command@}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@inforef C3 l38
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Top}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:file name}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

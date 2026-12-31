@@ -48,8 +48,10 @@ $result_tree_text{'file_name_conflict_with_Top'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{index}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:index}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
 ';
 

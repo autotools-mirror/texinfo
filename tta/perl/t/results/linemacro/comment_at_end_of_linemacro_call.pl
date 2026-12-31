@@ -39,7 +39,8 @@ $result_tree_text{'comment_at_end_of_linemacro_call'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C3
    *normal_command@math C1 l6
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      {ignorable_leading_space:\\n}
      {normal_text:c something protected d\\n}
      >SOURCEMARKS
@@ -62,6 +63,7 @@ $result_tree_text{'comment_at_end_of_linemacro_call'} = '*document_root C1
        {ignorable_leading_space: }
        {raw:comment }}
        {ignorable_space_after:\\n}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    {normal_text:after\\n}
   {empty_line:\\n}

@@ -25,8 +25,10 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        *normal_command@var C1 l1
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:i}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -81,12 +83,16 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        *normal_command@b C1 l6
-        *brace_arg C3
+        *brace_arg C5
+         {ignorable_delimiter:{}
          {normal_text:id }
          *normal_command@samp C1 l6
-          *brace_arg C1
+          *brace_arg C3
+           {ignorable_delimiter:{}
            {normal_text:i}
+           {ignorable_delimiter:}}
          {normal_text: ule}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

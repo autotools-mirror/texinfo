@@ -22,23 +22,29 @@ $result_tree_text{'on_def_line'} = '*document_root C1
       *bracketed_arg C1 l1
        *normal_command@anchor C1 l1
        |target_identifier:{in-anchor}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in anchor}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@titlefont C1 l1
        |global_command_number:{1}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in titlefont}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@footnote C1 l1
        |global_command_number:{1}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          *paragraph C1
           {normal_text:footnote}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -57,23 +63,29 @@ $result_tree_text{'on_def_line'} = '*document_root C1
       *bracketed_arg C1 l2
        *normal_command@anchor C1 l2
        |target_identifier:{in-anchorx}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in anchorx}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        *normal_command@titlefont C1 l2
        |global_command_number:{2}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in titlefontx}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        *normal_command@footnote C1 l2
        |global_command_number:{2}
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          *paragraph C1
           {normal_text:footnotex}
+         {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

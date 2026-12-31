@@ -16,22 +16,26 @@ $result_tree_text{'example_invalid_at_commands_arguments'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@ref C4 l1
-      *brace_arg C1
-      |node_content:A{0|0}
+      *brace_arg C2
+      |node_content:A{1|1}
+       {ignorable_delimiter:{}
        {normal_text:a}
       *brace_arg C1
        {normal_text:b}
       *brace_arg C1
        {normal_text:c}
-      *brace_arg C1
+      *brace_arg C2
        {normal_text:d}
+       {ignorable_delimiter:}}
      {normal_text: fa}
     *line_arg C4
      {ignorable_leading_space: }
      *normal_command@anchor C1 l1
      |target_identifier:{an-anchor}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:an anchor}
+       {ignorable_delimiter:}}
      {ignorable_leading_space: }
      {normal_text:on example line}
     *line_arg C2

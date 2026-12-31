@@ -51,17 +51,23 @@ $result_tree_text{'nodedescription_description_no_use_nodes'} = '*document_root 
     {ignorable_leading_space: }
     {normal_text:toto is there:: and the }
     *normal_command@emph C1 l7
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:is a description}
+      {ignorable_delimiter:}}
     *normal_command@w C1 l7
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:slightly long}
+      {ignorable_delimiter:}}
     {normal_text: and }
     *normal_command@verb C1 l7
-     *brace_arg C3
+     *brace_arg C5
+      {ignorable_delimiter:{}
       {ignorable_delimiter::}
       {raw:vv somewhat}
       {ignorable_delimiter::}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@ringaccent C2 l7
      {space_after_cmd_before_arg: }

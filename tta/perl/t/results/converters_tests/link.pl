@@ -53,21 +53,25 @@ $result_tree_text{'link'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C1 l11
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{One}
+     {ignorable_delimiter:{}
      {normal_text:One}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C2 l13
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{One}
-     {normal_text:One}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{One}
+     {ignorable_delimiter:{}
+     {normal_text:One}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:label}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -82,21 +86,25 @@ $result_tree_text{'link'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C1 l18
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{One}
+     {ignorable_delimiter:{}
      {normal_text:One}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C2 l20
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{One}
-     {normal_text:One}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{One}
+     {ignorable_delimiter:{}
+     {normal_text:One}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:label}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C1
@@ -104,23 +112,27 @@ $result_tree_text{'link'} = '*document_root C4
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C3 l24
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Introduction}
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:bash}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C3 l26
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:Introduction}
     *brace_arg C1
      {normal_text:Bash}
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:bash}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

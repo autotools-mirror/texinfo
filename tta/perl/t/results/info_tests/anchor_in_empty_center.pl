@@ -24,11 +24,15 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@asis C1 l3
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     *normal_command@anchor C1 l3
     |target_identifier:{toto}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:toto}
+      {ignorable_delimiter:}}
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
@@ -38,13 +42,19 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
    *line_arg C5
     {ignorable_leading_space: }
     *normal_command@asis C1 l7
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     *normal_command@anchor C1 l7
     |target_identifier:{titi}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:titi}
+      {ignorable_delimiter:}}
     *normal_command@w C1 l7
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
 ';
 

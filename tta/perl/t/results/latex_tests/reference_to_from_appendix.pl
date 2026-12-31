@@ -48,10 +48,12 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l7
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{appendix}
+     {ignorable_delimiter:{}
      {normal_text:appendix}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {appendix}
@@ -74,10 +76,12 @@ $result_tree_text{'reference_to_from_appendix'} = '*document_root C7
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l12
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{chap}
+     {ignorable_delimiter:{}
      {normal_text:chap}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

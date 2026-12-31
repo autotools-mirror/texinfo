@@ -43,10 +43,12 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     |normalized_target:{b-}
      {normal_text:b}
      *normal_command@verb C1 l5
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:  }
        {ignorable_delimiter::}
+       {ignorable_delimiter:}}
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -88,10 +90,12 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:b}
     *normal_command@verb C1 l11
-     *brace_arg C3
+     *brace_arg C5
+      {ignorable_delimiter:{}
       {ignorable_delimiter::}
       {raw:  }
       {ignorable_delimiter::}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C7 l13 {c@w{  }}
@@ -102,42 +106,54 @@ $result_tree_text{'spaces_in_node_names'} = '*document_root C5
     {ignorable_leading_space: }
     {normal_text:c}
     *normal_command@w C1 l13
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:  }
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l15
-    *brace_arg C3
-    |node_content:A{0|2}
+    *brace_arg C5
+    |node_content:A{1|3}
     |normalized_target:{chap-}
+     {ignorable_delimiter:{}
      {normal_text:chap}
      *normal_command@ 
      *normal_command@ 
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l17
-    *brace_arg C2
-    |node_content:A{0|1}
+    *brace_arg C4
+    |node_content:A{1|2}
     |normalized_target:{b-}
+     {ignorable_delimiter:{}
      {normal_text:b}
      *normal_command@verb C1 l17
-      *brace_arg C3
+      *brace_arg C5
+       {ignorable_delimiter:{}
        {ignorable_delimiter::}
        {raw:  }
        {ignorable_delimiter::}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 l19
-    *brace_arg C2
-    |node_content:A{0|1}
+    *brace_arg C4
+    |node_content:A{1|2}
     |normalized_target:{c-}
+     {ignorable_delimiter:{}
      {normal_text:c}
      *normal_command@w C1 l19
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:  }
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

@@ -48,11 +48,15 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {ignorable_leading_space: }
     {normal_text:chap}
     *normal_command@comma C1
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@code C1
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:a chap}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
  *normal_command@chapter C2 l5 {chap, @code{a chap}}
  |section_heading_number:{1}
@@ -63,8 +67,10 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
     {ignorable_leading_space: }
     {normal_text:chap, }
     *normal_command@code C1 l5
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:a chap}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {a node}
@@ -214,7 +220,9 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
    *line_arg C4
     {ignorable_leading_space: }
     *normal_command@asis C1
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text: [+2+]}
     {ignorable_space_after:\\n}
  *normal_command@section C2 l23 {@asis{}}
@@ -224,7 +232,9 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l23
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1

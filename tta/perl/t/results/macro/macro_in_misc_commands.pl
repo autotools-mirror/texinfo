@@ -336,8 +336,10 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *definfoenclose_command@phoo C1 l60
    |infoenclose_begin:{//}
    |infoenclose_end:{\\\\}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:bar}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l62
@@ -372,8 +374,10 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *definfoenclose_command@phi C1 l67
    |infoenclose_begin:{:}
    |infoenclose_end:{:}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:bar}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l69
@@ -416,8 +420,10 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >macro_expansion<end;15>
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:very strong}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l78
@@ -448,14 +454,18 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {space_after_cmd_before_arg:}
     >SOURCEMARKS
     >macro_expansion<end;18>
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text: is it really strong? }
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@kbd C1 l82
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:something before kbdinputstyle}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l84
@@ -490,8 +500,10 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *paragraph C2
    *normal_command@kbd C1 l89
    |kbd_code:{1}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:truc}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l91
@@ -501,8 +513,10 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *preformatted C2
     *normal_command@kbd C1 l92
     |kbd_code:{1}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:example}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    *normal_command@end C1 l93
    |text_arg:{example}

@@ -26,8 +26,10 @@ $result_tree_text{'definfoenclose'} = '*document_root C1
    *definfoenclose_command@phoo C1 l4
    |infoenclose_begin:{//}
    |infoenclose_end:{\\}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:bar}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -43,14 +45,18 @@ $result_tree_text{'definfoenclose'} = '*document_root C1
    *definfoenclose_command@phi C1 l8
    |infoenclose_begin:{:}
    |infoenclose_end:{:}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:bar}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@strong C1 l10
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:very strong}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l12
@@ -64,8 +70,10 @@ $result_tree_text{'definfoenclose'} = '*document_root C1
    *definfoenclose_command@strong C1 l14
    |infoenclose_begin:{(strong:}
    |infoenclose_end:{:)}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text: is it really strong? }
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

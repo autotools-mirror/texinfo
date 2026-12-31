@@ -13,25 +13,34 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
   *preamble
   *paragraph C8
    *normal_command@var C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:aaa}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@var C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:dlksfjf ) }
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@var C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:(fdfdsfsd}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@var C1 l1
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:sqdq,qdsdsq}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@var C1 l3
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {normal_text:somethingf  }
      *normal_command@c C1
       *line_following_arg C3
@@ -39,42 +48,53 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
        {raw:]}
        {ignorable_space_after:\\n}
      {normal_text:vvar}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@var C1 l6
-    *brace_arg C8
+    *brace_arg C10
+     {ignorable_delimiter:{}
      {normal_text:AA}
      *normal_command@, C1 l6
       *following_arg C1
        {normal_text:c}
      {normal_text: }
      *normal_command@u C1 l6
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:r}
+       {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@` C1 l6
       *following_arg C1
        {normal_text:e}
      {normal_text: }
      *normal_command@aa C1 l6
-      *brace_arg
+      *brace_arg C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:AAA}
    *normal_command@footnote C1 l8
    |global_command_number:{1}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C6
       {normal_text:jdhfmqsdf\\n}
       {normal_text:dsf\\n}
       {normal_text:ds }
       *normal_command@var C1 l10
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:rrrr , azeeaz}
+        {ignorable_delimiter:}}
       {normal_text:\\n}
       {normal_text:end footnote}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

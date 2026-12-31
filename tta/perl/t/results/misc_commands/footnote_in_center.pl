@@ -17,7 +17,8 @@ $result_tree_text{'footnote_in_center'} = '*document_root C1
     {normal_text:Centered text with a footnote}
     *normal_command@footnote C1 l1
     |global_command_number:{1}
-     *brace_arg C3
+     *brace_arg C5
+      {ignorable_delimiter:{}
       *paragraph C2
        {normal_text:This footnote\\n}
        {normal_text:shows an important feature of the centered text.\\n}
@@ -54,6 +55,7 @@ $result_tree_text{'footnote_in_center'} = '*document_root C1
          {ignorable_leading_space: }
          {normal_text:example}
          {ignorable_space_after:\\n}
+      {ignorable_delimiter:}}
     {normal_text: and text after the footnote.}
     {ignorable_space_after:\\n}
 ';

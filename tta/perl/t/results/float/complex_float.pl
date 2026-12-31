@@ -77,7 +77,9 @@ $result_tree_text{'complex_float'} = '*document_root C5
    *paragraph C3
     {normal_text:An example of float }
     *normal_command@enddots C1 l13
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    {empty_line:\\n}
    *normal_command@c C1
@@ -169,51 +171,71 @@ $result_tree_text{'complex_float'} = '*document_root C5
    *paragraph C6
     {normal_text:A ref.\\n}
     *normal_command@xref C2 l45
-     *brace_arg C1
-     |node_content:A{0|0}
+     *brace_arg C2
+     |node_content:A{1|1}
      |normalized_target:{Top}
+      {ignorable_delimiter:{}
       {normal_text:Top}
-     *brace_arg C1
+     *brace_arg C2
       {normal_text:xref Text with features}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
     {normal_text:A footnote.\\n}
     *normal_command@footnote C1 l47
     |global_command_number:{1}
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       *paragraph C1
        {normal_text:footnote Text with features}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
    {empty_line:\\n}
    *paragraph C17
     *normal_command@TeX C1 l49
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text: and }
     *normal_command@emph C1 l49
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       *normal_command@b C1 l49
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {normal_text:t}
         *normal_command@\' C1 l49
          *following_arg C1
           {normal_text:e}
         *normal_command@^ C1 l49
-         *brace_arg C1
+         *brace_arg C3
+          {ignorable_delimiter:{}
           *normal_command@dotless C1 l49
-           *brace_arg C1
+           *brace_arg C3
+            {ignorable_delimiter:{}
             {normal_text:i}
+            {ignorable_delimiter:}}
+          {ignorable_delimiter:}}
+        {ignorable_delimiter:}}
       *normal_command@url C1 l49
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:an_url}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@sc C1 l49
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:and}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@verb C1 l49
-     *brace_arg C3
+     *brace_arg C5
+      {ignorable_delimiter:{}
       {ignorable_delimiter:!}
       {raw:it is @verb}
       {ignorable_delimiter:!}
+      {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@ 
     {normal_text:a wo}
@@ -223,16 +245,21 @@ $result_tree_text{'complex_float'} = '*document_root C5
     *normal_command@@
     {normal_text: }
     *normal_command@AE C1 l49
-     *brace_arg
+     *brace_arg C2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
     {normal_text:.\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l51
-    *brace_arg C20
+    *brace_arg C22
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      *paragraph C4
       {normal_text:An example of float caption}
       *normal_command@enddots C1 l51
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text:\\n}
       {normal_text:An example.\\n}
      *normal_command@example C3 l53
@@ -250,8 +277,10 @@ $result_tree_text{'complex_float'} = '*document_root C5
      {empty_line:\\n}
      *normal_command@anchor C1 l57
      |target_identifier:{Anchor-in-caption}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:Anchor in caption}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
      {empty_line:\\n}
      *paragraph C1
@@ -357,51 +386,71 @@ $result_tree_text{'complex_float'} = '*document_root C5
      *paragraph C6
       {normal_text:A ref.\\n}
       *normal_command@xref C2 l80
-       *brace_arg C1
-       |node_content:A{0|0}
+       *brace_arg C2
+       |node_content:A{1|1}
        |normalized_target:{Top}
+        {ignorable_delimiter:{}
         {normal_text:Top}
-       *brace_arg C1
+       *brace_arg C2
         {normal_text:xref Text with features caption}
+        {ignorable_delimiter:}}
       {normal_text:.\\n}
       {normal_text:A footnote.\\n}
       *normal_command@footnote C1 l82
       |global_command_number:{2}
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         *paragraph C1
          {normal_text:footnote Text with features caption}
+        {ignorable_delimiter:}}
       {normal_text:.\\n}
      {empty_line:\\n}
      *paragraph C17
       *normal_command@TeX C1 l84
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text: and }
       *normal_command@emph C1 l84
-       *brace_arg C2
+       *brace_arg C4
+        {ignorable_delimiter:{}
         *normal_command@b C1 l84
-         *brace_arg C3
+         *brace_arg C5
+          {ignorable_delimiter:{}
           {normal_text:t}
           *normal_command@\' C1 l84
            *following_arg C1
             {normal_text:e}
           *normal_command@^ C1 l84
-           *brace_arg C1
+           *brace_arg C3
+            {ignorable_delimiter:{}
             *normal_command@dotless C1 l84
-             *brace_arg C1
+             *brace_arg C3
+              {ignorable_delimiter:{}
               {normal_text:i}
+              {ignorable_delimiter:}}
+            {ignorable_delimiter:}}
+          {ignorable_delimiter:}}
         *normal_command@url C1 l84
-         *brace_arg C1
+         *brace_arg C3
+          {ignorable_delimiter:{}
           {normal_text:an_url}
+          {ignorable_delimiter:}}
+        {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@sc C1 l84
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:and}
+        {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@verb C1 l84
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter:!}
         {raw:it is @verb}
         {ignorable_delimiter:!}
+        {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@ 
       {normal_text:a wo}
@@ -411,42 +460,62 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@@
       {normal_text: }
       *normal_command@AE C1 l84
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text:.\\n}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@shortcaption C1 l87
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C17
       *normal_command@TeX C1 l87
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text: and }
       *normal_command@emph C1 l87
-       *brace_arg C2
+       *brace_arg C4
+        {ignorable_delimiter:{}
         *normal_command@b C1 l87
-         *brace_arg C3
+         *brace_arg C5
+          {ignorable_delimiter:{}
           {normal_text:t}
           *normal_command@\' C1 l87
            *following_arg C1
             {normal_text:e}
           *normal_command@^ C1 l87
-           *brace_arg C1
+           *brace_arg C3
+            {ignorable_delimiter:{}
             *normal_command@dotless C1 l87
-             *brace_arg C1
+             *brace_arg C3
+              {ignorable_delimiter:{}
               {normal_text:i}
+              {ignorable_delimiter:}}
+            {ignorable_delimiter:}}
+          {ignorable_delimiter:}}
         *normal_command@url C1 l87
-         *brace_arg C1
+         *brace_arg C3
+          {ignorable_delimiter:{}
           {normal_text:an_url}
+          {ignorable_delimiter:}}
+        {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@sc C1 l87
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:and}
+        {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@verb C1 l87
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter:!}
         {raw:it is @verb}
         {ignorable_delimiter:!}
+        {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@ 
       {normal_text:a wo}
@@ -456,8 +525,11 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@@
       {normal_text: }
       *normal_command@AE C1 l87
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text:.}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l89
@@ -503,12 +575,15 @@ $result_tree_text{'complex_float'} = '*document_root C5
     {normal_text:Float text of a float with a lot of features.\\n}
    {empty_line:\\n}
    *normal_command@caption C1 l98
-    *brace_arg C20
+    *brace_arg C22
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      *paragraph C4
       {normal_text:An example of float caption}
       *normal_command@enddots C1 l98
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text: 2\\n}
       {normal_text:An example 2.\\n}
      *normal_command@example C3 l100
@@ -626,58 +701,80 @@ $result_tree_text{'complex_float'} = '*document_root C5
      {empty_line:\\n}
      *normal_command@anchor C1 l124
      |target_identifier:{Anchor-in-caption-2}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:Anchor in caption 2}
+       {ignorable_delimiter:}}
      {ignorable_leading_space:\\n}
      {empty_line:\\n}
      *paragraph C6
       {normal_text:A ref 2.\\n}
       *normal_command@xref C2 l127
-       *brace_arg C1
-       |node_content:A{0|0}
+       *brace_arg C2
+       |node_content:A{1|1}
        |normalized_target:{Top}
+        {ignorable_delimiter:{}
         {normal_text:Top}
-       *brace_arg C1
+       *brace_arg C2
         {normal_text:xref Text with features caption}
+        {ignorable_delimiter:}}
       {normal_text:.\\n}
       {normal_text:A footnote 2.\\n}
       *normal_command@footnote C1 l129
       |global_command_number:{3}
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         *paragraph C1
          {normal_text:footnote Text with features caption 2}
+        {ignorable_delimiter:}}
       {normal_text:.\\n}
      {empty_line:\\n}
      *paragraph C17
       *normal_command@TeX C1 l131
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text: and }
       *normal_command@emph C1 l131
-       *brace_arg C2
+       *brace_arg C4
+        {ignorable_delimiter:{}
         *normal_command@b C1 l131
-         *brace_arg C3
+         *brace_arg C5
+          {ignorable_delimiter:{}
           {normal_text:t}
           *normal_command@\' C1 l131
            *following_arg C1
             {normal_text:e}
           *normal_command@^ C1 l131
-           *brace_arg C1
+           *brace_arg C3
+            {ignorable_delimiter:{}
             *normal_command@dotless C1 l131
-             *brace_arg C1
+             *brace_arg C3
+              {ignorable_delimiter:{}
               {normal_text:i}
+              {ignorable_delimiter:}}
+            {ignorable_delimiter:}}
+          {ignorable_delimiter:}}
         *normal_command@url C1 l131
-         *brace_arg C1
+         *brace_arg C3
+          {ignorable_delimiter:{}
           {normal_text:an_url}
+          {ignorable_delimiter:}}
+        {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@sc C1 l131
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:and}
+        {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@verb C1 l131
-       *brace_arg C3
+       *brace_arg C5
+        {ignorable_delimiter:{}
         {ignorable_delimiter:!}
         {raw:it is @verb}
         {ignorable_delimiter:!}
+        {ignorable_delimiter:}}
       {normal_text: }
       *normal_command@ 
       {normal_text:a wo}
@@ -687,8 +784,11 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *normal_command@@
       {normal_text: }
       *normal_command@AE C1 l131
-       *brace_arg
+       *brace_arg C2
+        {ignorable_delimiter:{}
+        {ignorable_delimiter:}}
       {normal_text:.\\n}
+     {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l134
@@ -700,10 +800,12 @@ $result_tree_text{'complex_float'} = '*document_root C5
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l136
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{text-with-a-lot-of-features}
+     {ignorable_delimiter:{}
      {normal_text:text with a lot of features}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
 ';

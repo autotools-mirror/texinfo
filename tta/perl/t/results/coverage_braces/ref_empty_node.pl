@@ -15,30 +15,37 @@ $result_tree_text{'ref_empty_node'} = '*document_root C1
   *preamble
   *paragraph C8
    *normal_command@ref C4 l2
-    *brace_arg
-    *brace_arg
-    *brace_arg
     *brace_arg C1
+     {ignorable_delimiter:{}
+    *brace_arg
+    *brace_arg
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C5 l2
-    *brace_arg
+    *brace_arg C1
+     {ignorable_delimiter:{}
     *brace_arg
     *brace_arg
     *brace_arg C1
      {ignorable_leading_space: }
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:Manual}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@inforef C3 l2
-    *brace_arg
-    *brace_arg
     *brace_arg C1
+     {ignorable_delimiter:{}
+    *brace_arg
+    *brace_arg C2
      {normal_text:imanual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@xref C5 l3
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
     *brace_arg C2
      {ignorable_leading_space: }
@@ -49,9 +56,10 @@ $result_tree_text{'ref_empty_node'} = '*document_root C1
     *brace_arg C2
      {ignorable_leading_space: }
      {normal_text:file}
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:Printed}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

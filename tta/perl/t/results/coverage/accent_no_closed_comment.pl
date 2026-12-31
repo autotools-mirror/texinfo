@@ -13,7 +13,8 @@ $result_tree_text{'accent_no_closed_comment'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@~ C1 l1
-    *brace_arg C2
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:e }
      *normal_command@c C1
       *line_following_arg C3
@@ -24,7 +25,7 @@ $result_tree_text{'accent_no_closed_comment'} = '*document_root C1
 
 
 $result_texis{'accent_no_closed_comment'} = '@~{e @c comment
-}';
+';
 
 
 $result_texts{'accent_no_closed_comment'} = 'e ~';

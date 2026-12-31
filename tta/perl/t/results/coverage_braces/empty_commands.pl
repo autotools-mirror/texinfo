@@ -13,35 +13,53 @@ $result_tree_text{'empty_commands'} = '*document_root C1
   *preamble
   *normal_command@titlefont C1 l1
   |global_command_number:{1}
-   *brace_arg
+   *brace_arg C2
+    {ignorable_delimiter:{}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C15
    *normal_command@uref C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@abbr C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@email C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@code C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    *normal_command@footnote C1 l3
    |global_command_number:{1}
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@~ C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@dotless C1 l3
-    *brace_arg
+    *brace_arg C2
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@verb C1 l3
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {ignorable_delimiter:;}
      {ignorable_delimiter:;}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 
@@ -82,7 +100,7 @@ $result_converted{'plaintext'}->{'empty_commands'} = '
 
 $result_converted{'html_text'}->{'empty_commands'} = '
 
-<p> <abbr class="abbr"></abbr>  <a class="footnote" id="DOCF1" href="#FOOT1"><sup>1</sup></a> &#771;  <code class="verb"></code>
+<p> <abbr class="abbr"></abbr>  <a class="footnote" id="DOCF1" href="#FOOT1"><sup>1</sup></a> &#771;  
 </p><div class="footnotes-segment">
 <hr>
 <h4 class="footnotes-heading">Footnotes</h4>
@@ -102,7 +120,7 @@ $result_converted{'latex_text'}->{'empty_commands'} = '\\begin{document}
 
 $result_converted{'docbook'}->{'empty_commands'} = '
 
-<para><ulink url=""></ulink>    &#771;  <literal></literal>
+<para><ulink url=""></ulink>    &#771;  
 </para>';
 
 1;

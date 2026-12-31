@@ -3111,15 +3111,18 @@ sub _convert($$) {
            if (defined($text_before));
         if (defined($args) and defined($args->[0])) {
           _convert($self, $args->[0]);
-          if ($cmdname eq 'strong'
-              and exists($args->[0]->{'contents'})
-              and exists($args->[0]->{'contents'}->[0]->{'text'})
-              and $args->[0]->{'contents'}->[0]->{'text'}
+          if ($cmdname eq 'strong') {
+            my ($start_idx, $end_idx)
+             = Texinfo::Common::non_leading_trailing_indices($args->[0]);
+            if (defined($start_idx)
+                and exists($args->[0]->{'contents'}->[$start_idx]->{'text'})
+                and $args->[0]->{'contents'}->[$start_idx]->{'text'}
                     =~ /^Note\s/i
-              and $self->{'warn_strong_note'}) {
-            $self->plaintext_line_warn($self, __(
+                and $self->{'warn_strong_note'}) {
+              $self->plaintext_line_warn($self, __(
       "\@strong{Note...} produces a spurious cross-reference in Info; reword to avoid that"),
                              $element->{'source_info'});
+            }
           }
         }
         _stream_output_add_next($self, $text_after, 1)
@@ -3384,8 +3387,10 @@ sub _convert($$) {
         if (exists($inline_format_commands{$cmdname})) {
           my $format;
           if (defined($args) and defined($args->[0])) {
+            # FIXME use a function
             foreach my $content (@{$args->[0]->{'contents'}}) {
               if ($content->{'type'} ne 'ignorable_leading_space'
+                  and $content->{'type'} ne 'ignorable_delimiter'
                   and exists($content->{'text'})) {
                 $format = $content->{'text'};
                 last;
@@ -3986,7 +3991,8 @@ sub _convert($$) {
                     _convert($self, $subelement);
                   }
                   last;
-                } elsif ($content->{'type'} ne 'ignorable_leading_space') {
+                } elsif ($content->{'type'} ne 'ignorable_leading_space'
+                         and $content->{'type'} ne 'ignorable_delimiter') {
                   _convert($self, $content);
                   last;
                 }

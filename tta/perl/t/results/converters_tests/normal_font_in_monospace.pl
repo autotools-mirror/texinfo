@@ -18,11 +18,15 @@ $result_tree_text{'normal_font_in_monospace'} = '*document_root C1
    *preformatted C3
     {normal_text:in example }
     *normal_command@r C1 l2
-     *brace_arg C2
+     *brace_arg C4
+      {ignorable_delimiter:{}
       {normal_text:in r---now }
       *normal_command@code C1 l2
-       *brace_arg C1
+       *brace_arg C3
+        {ignorable_delimiter:{}
         {normal_text:in co---de}
+        {ignorable_delimiter:}}
+      {ignorable_delimiter:}}
     {normal_text:\\n}
    *normal_command@end C1 l3
    |text_arg:{example}
@@ -33,14 +37,20 @@ $result_tree_text{'normal_font_in_monospace'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@command C1 l5
-    *brace_arg C2
+    *brace_arg C4
+     {ignorable_delimiter:{}
      {normal_text:in command---c }
      *normal_command@r C1 l5
-      *brace_arg C2
+      *brace_arg C4
+       {ignorable_delimiter:{}
        {normal_text:in r---r }
        *normal_command@file C1 l5
-        *brace_arg C1
+        *brace_arg C3
+         {ignorable_delimiter:{}
          {normal_text:in file---}
+         {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

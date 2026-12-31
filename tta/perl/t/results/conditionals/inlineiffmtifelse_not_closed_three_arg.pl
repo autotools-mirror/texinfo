@@ -14,7 +14,8 @@ $result_tree_text{'inlineiffmtifelse_not_closed_three_arg'} = '*document_root C1
   *paragraph C1
    *normal_command@inlinefmtifelse C3 l1
    |inline_index:{2}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:html}
     *elided_brace_command_arg C1
      {raw: hhhhh}
@@ -25,7 +26,7 @@ $result_tree_text{'inlineiffmtifelse_not_closed_three_arg'} = '*document_root C1
 
 
 $result_texis{'inlineiffmtifelse_not_closed_three_arg'} = '@inlinefmtifelse{html, hhhhh, ggggg
-}';
+';
 
 
 $result_texts{'inlineiffmtifelse_not_closed_three_arg'} = 'ggggg

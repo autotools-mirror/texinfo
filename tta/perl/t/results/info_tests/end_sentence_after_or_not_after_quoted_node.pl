@@ -30,63 +30,79 @@ $result_tree_text{'end_sentence_after_or_not_after_quoted_node'} = '*document_ro
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C2 l4
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{aaa}
-     {normal_text:aaa}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{aaa}
+     {ignorable_delimiter:{}
+     {normal_text:aaa}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:n}
+     {ignorable_delimiter:}}
    {normal_text:. b.\\n}
    *normal_command@ref C2 l5
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{aaB}
-     {normal_text:aaB}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{aaB}
+     {ignorable_delimiter:{}
+     {normal_text:aaB}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:n}
+     {ignorable_delimiter:}}
    {normal_text:. b.\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C2 l7
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{c_002edd}
-     {normal_text:c.dd}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{c_002edd}
+     {ignorable_delimiter:{}
+     {normal_text:c.dd}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:n}
+     {ignorable_delimiter:}}
    {normal_text:. v.\\n}
    *normal_command@ref C2 l8
-    *brace_arg C1
-    |node_content:A{0|0}
-    |normalized_target:{c_002edD}
-     {normal_text:c.dD}
     *brace_arg C2
+    |node_content:A{1|1}
+    |normalized_target:{c_002edD}
+     {ignorable_delimiter:{}
+     {normal_text:c.dD}
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:n}
+     {ignorable_delimiter:}}
    {normal_text:. v.\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l10
   |target_identifier:{aaa}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:aaa}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   *normal_command@anchor C1 l11
   |target_identifier:{aaB}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:aaB}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   *normal_command@anchor C1 l12
   |target_identifier:{c_002edd}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:c.dd}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   *normal_command@anchor C1 l13
   |target_identifier:{c_002edD}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:c.dD}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
 ';
 

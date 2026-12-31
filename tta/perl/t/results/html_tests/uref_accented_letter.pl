@@ -13,14 +13,18 @@ $result_tree_text{'uref_accented_letter'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@uref C1 l1
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {normal_text:http://example.com/acc_}
      *normal_command@" C1 l1
       *following_arg C1
        {normal_text:a}
      *normal_command@ogonek C1 l1
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:a}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

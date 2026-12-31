@@ -34,8 +34,10 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      {normal_text:f}
      {normal_text:)}
      *normal_command@asis C1 l4
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:a:}
+       {ignorable_delimiter:}}
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -44,8 +46,10 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
     {normal_text:* }
     *menu_entry_name C1
      *normal_command@asis C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:name:}
+       {ignorable_delimiter:}}
     {normal_text:: }
     *menu_entry_node C4
     |manual_content:A{1|1}
@@ -72,8 +76,10 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      {normal_text:f}
      {normal_text:)}
      *normal_command@asis C1 l6
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:node. }
+       {ignorable_delimiter:}}
     {normal_text:. }
     *menu_entry_description C1
      *preformatted C1
@@ -91,8 +97,10 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      {normal_text:f}
      {normal_text:)}
      *normal_command@asis C1 l7
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:node,n}
+       {ignorable_delimiter:}}
     {normal_text:. }
     *menu_entry_description C1
      *preformatted C1
@@ -110,8 +118,10 @@ $result_tree_text{'invalid_info_menu_entry'} = '*document_root C2
      {normal_text:f}
      {normal_text:)}
      *normal_command@asis C1 l8
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:node\\tn}
+       {ignorable_delimiter:}}
     {normal_text:. }
     *menu_entry_description C1
      *preformatted C1

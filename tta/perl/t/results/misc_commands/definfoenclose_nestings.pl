@@ -20,29 +20,38 @@ $result_tree_text{'definfoenclose_nestings'} = '*document_root C1
    {empty_line:\\n}
   *paragraph C2
    *normal_command@code C1 l3
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *definfoenclose_command@phoo C1 l3
      |infoenclose_begin:{//}
      |infoenclose_end:{\\}
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in phoo in code}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l5
    |infoenclose_begin:{//}
    |infoenclose_end:{\\}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@code C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in code in phoo}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C1
    *definfoenclose_command@phoo C1 l7
    |infoenclose_begin:{//}
    |infoenclose_end:{\\}
-    *brace_arg C1
+    *brace_arg C2
+     {ignorable_delimiter:{}
      {normal_text:\\n}
   *normal_command@center C1 l8
    *line_arg C3
@@ -60,7 +69,7 @@ $result_texis{'definfoenclose_nestings'} = '@definfoenclose phoo,//,\\
 @phoo{@code{in code in phoo}}.
 
 @phoo{
-}@center in center in phoo
+@center in center in phoo
 
 ';
 

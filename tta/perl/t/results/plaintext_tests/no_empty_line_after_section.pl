@@ -60,8 +60,10 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
     {ignorable_space_after:\\n}
   *paragraph C2
    *normal_command@uref C1 l11
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:url}
+     {ignorable_delimiter:}}
    {normal_text: A.\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l13

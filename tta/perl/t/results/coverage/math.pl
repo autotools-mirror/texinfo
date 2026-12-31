@@ -14,13 +14,15 @@ $result_tree_text{'math'} = '*document_root C1
   *paragraph C3
    {normal_text:Simple math\\n}
    *normal_command@math C1 l2
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {normal_text:--}
      *balanced_braces C1 l2
       {normal_text:{x^i}}
      {normal_text:\\over}
      *balanced_braces C1 l2
       {normal_text:{\\tan y}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C5
@@ -28,33 +30,44 @@ $result_tree_text{'math'} = '*document_root C1
    *normal_command@@
    {normal_text:-command\\n}
    *normal_command@math C1 l5
-    *brace_arg C5
+    *brace_arg C7
+     {ignorable_delimiter:{}
      *normal_command@code C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:math code}
+       {ignorable_delimiter:}}
      {normal_text: a < b \\sum}
      *normal_command@sub C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:i}
+       {ignorable_delimiter:}}
      {normal_text: q}
      *normal_command@sup C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:2}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Complex\\n}
    *normal_command@math C1 l8
-    *brace_arg C8
+    *brace_arg C10
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:\\underline}
      *balanced_braces C3 l8
       {normal_text:{}
       *normal_command@code C1 l8
-       *brace_arg C2
+       *brace_arg C4
+        {ignorable_delimiter:{}
         {normal_text:math \\hbox}
         *balanced_braces C1 l8
          {normal_text:{ code }}
+        {ignorable_delimiter:}}
       {normal_text:}}
      {normal_text: }
      *normal_command@\\
@@ -66,6 +79,7 @@ $result_tree_text{'math'} = '*document_root C1
       *balanced_braces C1 l8
        {normal_text:{f}}
       {normal_text:}}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C4
@@ -77,12 +91,16 @@ $result_tree_text{'math'} = '*document_root C1
   *paragraph C5
    {normal_text:The 3}
    *normal_command@sup C1 l13
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:rd}
+     {ignorable_delimiter:}}
    {normal_text:is the I}
    *normal_command@sub C1 l13
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:r}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
 ';

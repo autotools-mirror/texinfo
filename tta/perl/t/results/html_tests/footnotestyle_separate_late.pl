@@ -71,9 +71,11 @@ NodeBack: [U0]
   *paragraph C2
    *normal_command@footnote C1 l7
    |global_command_number:{1}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:in fchap 1}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
 U2 unit{C2}{N:chap s}{s:@chapter 2 Chapter s}
@@ -108,9 +110,11 @@ NodeBack: [U1]
   *paragraph C2
    *normal_command@footnote C1 l12
    |global_command_number:{2}
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:in fchap 2}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@footnotestyle C1 l14

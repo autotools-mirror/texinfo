@@ -62,22 +62,26 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l12
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw: a  node }
      {ignorable_delimiter::}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 test_refs.texi:l12
-    *brace_arg C3
-    |node_content:A{1|1}
+    *brace_arg C4
+    |node_content:A{2|2}
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:a  node}
      {ignorable_space_after: }
     *brace_arg
     *brace_arg
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:manual}
+     {ignorable_delimiter:}}
    *normal_command@*
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l13
@@ -96,19 +100,23 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l18
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter:;}
      {raw::}
      {ignorable_delimiter:;}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 test_refs.texi:l18
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text::}
     *brace_arg
     *brace_arg
-    *brace_arg C1
+    *brace_arg C2
      {normal_text:manual}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l19
    *arguments_line C1
@@ -126,22 +134,26 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l24
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw:Top}
      {ignorable_delimiter::}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 test_refs.texi:l24
-    *brace_arg C3
-    |node_content:A{1|1}
+    *brace_arg C4
+    |node_content:A{2|2}
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:top}
      {ignorable_space_after: }
     *brace_arg
     *brace_arg
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:manual}
+     {ignorable_delimiter:}}
    *normal_command@*
    {normal_text: \\n}
   *normal_command@example C3 test_refs.texi:l25
@@ -168,20 +180,24 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l32
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw:../manual/doc.texi}
      {ignorable_delimiter::}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C4 test_refs.texi:l32
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C2
+    |node_content:A{1|1}
+     {ignorable_delimiter:{}
      {normal_text:node}
     *brace_arg
     *brace_arg
-    *brace_arg C2
+    *brace_arg C3
      {ignorable_leading_space: }
      {normal_text:../manual/doc}
+     {ignorable_delimiter:}}
    *normal_command@*
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l33
@@ -208,16 +224,20 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l40
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw:!_"#$%&\'()*+-.}
      {ignorable_delimiter::}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l40
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
+     {ignorable_delimiter:{}
      {normal_text:!_"#$%&\'()*+-.}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l41
    *arguments_line C1
@@ -234,16 +254,20 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l45
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw:/;<=>?[\\]^_`|~}
      {ignorable_delimiter::}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l45
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
+     {ignorable_delimiter:{}
      {normal_text:/;<=>?[\\]^_`|~}
+     {ignorable_delimiter:}}
    *normal_command@*
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l46
@@ -261,17 +285,21 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l50
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw:Top}
      {ignorable_delimiter::}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l50
-    *brace_arg C2
-    |node_content:A{1|1}
+    *brace_arg C4
+    |node_content:A{2|2}
     |normalized_target:{Top}
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:Top}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l51
    *arguments_line C1
@@ -288,17 +316,21 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l55
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw: local   node}
      {ignorable_delimiter::}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l55
-    *brace_arg C2
-    |node_content:A{1|1}
+    *brace_arg C4
+    |node_content:A{2|2}
     |normalized_target:{local-node}
+     {ignorable_delimiter:{}
      {ignorable_leading_space:  }
      {normal_text:local   node}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l56
    *arguments_line C1
@@ -320,16 +352,20 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
     {ignorable_space_after:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l61
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw:(mtexinfo)Cross References}
      {ignorable_delimiter::}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l61
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{_0028mtexinfo_0029Cross-References}
+     {ignorable_delimiter:{}
      {normal_text:(mtexinfo)Cross References}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l62
    *arguments_line C1
@@ -346,8 +382,10 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@anchor C1 test_refs.texi:l66
   |target_identifier:{_0028mtexinfo_0029Cross-References}
-   *brace_arg C1
+   *brace_arg C3
+    {ignorable_delimiter:{}
     {normal_text:(mtexinfo)Cross References}
+    {ignorable_delimiter:}}
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 test_refs.texi:l68 {other nodes}
@@ -398,17 +436,21 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l75
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter::}
      {raw:Top}
      {ignorable_delimiter::}
+     {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@ref C1 test_refs.texi:l75
-    *brace_arg C2
-    |node_content:A{1|1}
+    *brace_arg C4
+    |node_content:A{2|2}
     |normalized_target:{Top}
+     {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:Top}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l76
    *arguments_line C1

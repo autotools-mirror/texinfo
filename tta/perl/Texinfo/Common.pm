@@ -769,7 +769,8 @@ sub non_leading_trailing_indices($) {
   if (exists($tree->{'contents'})) {
     my $start_idx = 0;
     foreach my $content (@{$tree->{'contents'}}) {
-      if ($content->{'type'} eq 'ignorable_leading_space') {
+      if ($content->{'type'} eq 'ignorable_leading_space'
+          or $content->{'type'} eq 'ignorable_delimiter') {
         $start_idx++;
       } elsif (exists($content->{'cmdname'})
                and ($content->{'cmdname'} eq 'comment'
@@ -786,7 +787,8 @@ sub non_leading_trailing_indices($) {
     while ($end_idx > 0) {
       my $content = $tree->{'contents'}->[$end_idx];
       if ($content->{'type'} eq 'ignorable_space_after'
-          or $content->{'type'} eq 'ignorable_leading_space') {
+          or $content->{'type'} eq 'ignorable_leading_space'
+          or $content->{'type'} eq 'ignorable_delimiter') {
         $end_idx--;
       } elsif (exists($content->{'cmdname'})
                and ($content->{'cmdname'} eq 'comment'
@@ -1031,7 +1033,8 @@ sub empty_spaces_argument($) {
   foreach my $content (@{$element->{'contents'}}) {
     if (exists($content->{'text'})) {
       $content = Texinfo::TreeElement::check_tree_element($content);
-      if ($content->{'type'} ne 'ignorable_leading_space') {
+      if ($content->{'type'} ne 'ignorable_leading_space'
+          and $content->{'type'} ne 'ignorable_delimiter') {
         return 0;
       }
     } elsif (exists($content->{'cmdname'})
@@ -1119,8 +1122,7 @@ sub get_non_empty_brace_args($) {
 
   my @args;
   foreach my $arg (@{$element->{'contents'}}) {
-    next if ($arg->{'type'} eq 'space_after_cmd_before_arg'
-             or $arg->{'type'} eq 'ignorable_delimiter');
+    next if ($arg->{'type'} eq 'space_after_cmd_before_arg');
     if (empty_spaces_argument($arg)) {
       push @args, undef;
     } else {
@@ -1143,8 +1145,9 @@ sub get_verb_delimiter($) {
     foreach my $content (@{$element->{'contents'}}) {
       if ($content->{'type'} eq 'brace_arg'
           and exists($content->{'contents'})
-          and $content->{'contents'}->[0]->{'type'} eq 'ignorable_delimiter') {
-        return $content->{'contents'}->[0]->{'text'};
+          and scalar(@{$content->{'contents'}} > 1)
+          and $content->{'contents'}->[1]->{'type'} eq 'ignorable_delimiter') {
+        return $content->{'contents'}->[1]->{'text'};
       }
     }
   }
@@ -1244,12 +1247,24 @@ sub block_line_argument_command($) {
     = non_leading_trailing_indices($block_line_arg);
   if (defined($first_idx) and $end_idx == $first_idx) {
     my $arg = $block_line_arg->{'contents'}->[$first_idx];
-    if (exists($arg->{'cmdname'})
-        and (!exists($arg->{'contents'})
-             or (scalar(@{$arg->{'contents'}}) == 1
-                 and ($arg->{'contents'}->[0]->{'type'}
-                                          eq 'space_after_cmd_before_arg'
-                      or !exists($arg->{'contents'}->[0]->{'contents'}))))) {
+    if (exists($arg->{'cmdname'})) {
+      if (!exists($arg->{'contents'})) {
+        return $arg;
+      }
+      # NOTE we accept an empty command like @mycom{,}
+      foreach my $content (@{$arg->{'contents'}}) {
+        next if ($content->{'type'} eq 'space_after_cmd_before_arg');
+        if (!defined($content->{'text'})) {
+          next if (!exists($content->{'contents'}));
+          foreach my $inside_brace (@{$content->{'contents'}}) {
+            if ($inside_brace->{'type'} ne 'ignorable_delimiter') {
+              return undef;
+            }
+          }
+          next;
+        }
+        return undef;
+      }
       return $arg;
     }
   }

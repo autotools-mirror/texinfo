@@ -6350,7 +6350,7 @@ html_convert_explained_command (CONVERTER *self, const enum command_id cmd,
       && args_formatted->args[0].arg_tree->e.c->contents.number > 0)
     {
       normalized_type = convert_to_identifier (
-             args_formatted->args[0].arg_tree->e.c->contents.list[0]);
+                               args_formatted->args[0].arg_tree);
     }
   else
     normalized_type = strdup ("");

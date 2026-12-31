@@ -23,8 +23,10 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
    |normalized_target:{node}
     {ignorable_leading_space: }
     *normal_command@emph C1 l1
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:node}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
@@ -37,8 +39,10 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
     |node_content:A{0|0}
     |normalized_target:{node}
      *normal_command@strong C1 l4
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:node}
+       {ignorable_delimiter:}}
     {normal_text:::}
     *menu_entry_description C1
      *preformatted C1
@@ -57,16 +61,20 @@ $result_tree_text{'equivalent_nodes'} = '*document_root C3
    *line_arg C3
     {ignorable_leading_space: }
     *normal_command@samp C1 l7
-     *brace_arg C1
+     *brace_arg C3
+      {ignorable_delimiter:{}
       {normal_text:node}
+      {ignorable_delimiter:}}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l9
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{node}
+     {ignorable_delimiter:{}
      {normal_text:node}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

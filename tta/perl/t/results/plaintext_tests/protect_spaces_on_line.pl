@@ -16,12 +16,16 @@ $result_tree_text{'protect_spaces_on_line'} = '*document_root C1
   *paragraph C5
    {normal_text:Before samp. }
    *normal_command@samp C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:a}
+     {ignorable_delimiter:}}
    {normal_text:. after samp, w }
    *normal_command@w C1 l2
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      {normal_text:in   w. after dot}
+     {ignorable_delimiter:}}
    {normal_text:  afterw\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l4
@@ -33,12 +37,16 @@ $result_tree_text{'protect_spaces_on_line'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:before samp. }
      *normal_command@samp C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:a}
+       {ignorable_delimiter:}}
      {normal_text:. after samp, w }
      *normal_command@w C1 l5
-      *brace_arg C1
+      *brace_arg C3
+       {ignorable_delimiter:{}
        {normal_text:in   w. after dot}
+       {ignorable_delimiter:}}
      {normal_text:  afterw}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l6

@@ -17,9 +17,11 @@ $result_tree_text{'thischapter_in_math_in_evenfooting'} = '*document_root C1
     *line_arg C3
      {ignorable_leading_space: }
      *normal_command@math C1 l2
-      *brace_arg C2
+      *brace_arg C4
+       {ignorable_delimiter:{}
        {normal_text:aa }
        *normal_command@thischapter
+       {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
 ';
 

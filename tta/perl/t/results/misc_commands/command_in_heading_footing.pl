@@ -30,8 +30,10 @@ $result_tree_text{'command_in_heading_footing'} = '*document_root C1
   *paragraph C3
    {normal_text:In code }
    *normal_command@code C1 l5
-    *brace_arg C1
+    *brace_arg C3
+     {ignorable_delimiter:{}
      *normal_command@thissection
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';
 

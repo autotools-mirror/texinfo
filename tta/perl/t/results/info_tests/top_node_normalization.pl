@@ -22,16 +22,20 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C1 l3
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Top}
+     {ignorable_delimiter:{}
      {normal_text:TOP}
+     {ignorable_delimiter:}}
    {normal_text:. }
    *normal_command@xref C1 l3
-    *brace_arg C1
-    |node_content:A{0|0}
+    *brace_arg C3
+    |node_content:A{1|1}
     |normalized_target:{Top}
+     {ignorable_delimiter:{}
      {normal_text:tOP}
+     {ignorable_delimiter:}}
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l5

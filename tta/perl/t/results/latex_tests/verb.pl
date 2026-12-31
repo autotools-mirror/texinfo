@@ -13,35 +13,43 @@ $result_tree_text{'verb'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@verb C1 l1
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter:!}
      {raw:a}
      {ignorable_delimiter:!}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l3
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter:!}
      {raw:a!a}
      {ignorable_delimiter:!}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l5
-    *brace_arg C4
+    *brace_arg C6
+     {ignorable_delimiter:{}
      {ignorable_delimiter:!}
      {raw:a\\n}
      {raw:b}
      {ignorable_delimiter:!}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@verb C1 l8
-    *brace_arg C3
+    *brace_arg C5
+     {ignorable_delimiter:{}
      {ignorable_delimiter:%}
      {raw:a%|!:@b}
      {ignorable_delimiter:%}
+     {ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

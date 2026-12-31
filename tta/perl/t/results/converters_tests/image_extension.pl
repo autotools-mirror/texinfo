@@ -13,13 +13,15 @@ $result_tree_text{'image_extension'} = '*document_root C1
   *preamble
   *normal_command@image C5 l1
   |input_encoding_name:{utf-8}
-   *brace_arg C1
+   *brace_arg C2
+    {ignorable_delimiter:{}
     {normal_text:f---ile}
    *brace_arg
    *brace_arg
    *brace_arg
-   *brace_arg C1
+   *brace_arg C2
     {normal_text:.gr--a}
+    {ignorable_delimiter:}}
   {normal_text:\\n}
 ';
 
