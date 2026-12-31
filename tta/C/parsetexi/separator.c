@@ -681,6 +681,11 @@ handle_comma (ELEMENT *current, const char **line_inout)
 
               elided_arg_elt = new_element (ET_elided_brace_command_arg);
               add_to_element_contents (command_element, elided_arg_elt);
+
+              ELEMENT *comma_e = new_text_element (ET_ignorable_delimiter);
+              text_append_n (comma_e->e.text, ",", 1);
+              add_to_contents_as_array (elided_arg_elt, comma_e);
+
               arg_text_e = new_text_element (ET_raw);
               add_to_contents_as_array (elided_arg_elt, arg_text_e);
 
@@ -763,6 +768,11 @@ handle_comma (ELEMENT *current, const char **line_inout)
 
           elided_arg_elt = new_element (ET_elided_brace_command_arg);
           add_to_element_contents (command_element, elided_arg_elt);
+
+          ELEMENT *comma_e = new_text_element (ET_ignorable_delimiter);
+          text_append_n (comma_e->e.text, ",", 1);
+          add_to_contents_as_array (elided_arg_elt, comma_e);
+
           arg_text_e = new_text_element (ET_raw);
           add_to_contents_as_array (elided_arg_elt, arg_text_e);
 

@@ -16,7 +16,8 @@ $result_tree_text{'inlineifset_false_not_closed'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:aaa}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw: bbb\\n}
 ';
 

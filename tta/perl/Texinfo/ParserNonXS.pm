@@ -6928,7 +6928,6 @@ sub _handle_close_brace($$$) {
     } elsif (($brace_command_type eq 'inline'
               and $current->{'type'} ne 'elided_brace_command_arg')
              ) {
-             #or $brace_command_type eq 'context') {
       _isolate_leading_trailing($self, $current, 1);
     }
     push @{$current->{'contents'}},
@@ -7209,6 +7208,9 @@ sub _handle_comma($$$$) {
                                        'contents' => [],
                                        'parent' => $command_element,});
         push @{$command_element->{'contents'}}, $elided_arg_elt;
+        push @{$elided_arg_elt->{'contents'}},
+          Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                     'text' => ','});
         my $arg_text_e
           = Texinfo::TreeElement::new({'type' => 'raw', 'text' => '',});
         push @{$elided_arg_elt->{'contents'}}, $arg_text_e;
@@ -7270,6 +7272,9 @@ sub _handle_comma($$$$) {
                                      'contents' => [],
                                      'parent' => $command_element,});
       push @{$command_element->{'contents'}}, $elided_arg_elt;
+      push @{$elided_arg_elt->{'contents'}},
+        Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                   'text' => ','});
       my $arg_text_e
         = Texinfo::TreeElement::new({'type' => 'raw', 'text' => '',});
       push @{$elided_arg_elt->{'contents'}}, $arg_text_e;

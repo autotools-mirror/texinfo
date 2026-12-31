@@ -17,7 +17,8 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw:if @code{html}}
     *argument C4
      {ignorable_delimiter:,}
@@ -36,7 +37,8 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:plaintext}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw:if @emph{plaintext}}
     *argument C4
      {ignorable_delimiter:,}
@@ -55,7 +57,8 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:xml}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw:if xml @env{second} arg}
     *argument C5
      {ignorable_delimiter:,}
@@ -77,7 +80,8 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:docbook}
      {ignorable_space_after: }
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw: if docbook @string{spaces} }
     *argument C6
      {ignorable_delimiter:,}
@@ -98,7 +102,8 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw:if @var{tex}}
     *argument C4
      {ignorable_delimiter:,}
@@ -117,7 +122,8 @@ $result_tree_text{'inlinefmtifelse_with_commands'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:latex}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw:if @sc{latex}}
     *argument C4
      {ignorable_delimiter:,}

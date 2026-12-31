@@ -512,15 +512,6 @@ sub _convert($$$;$) {
         }
         if ($type eq 'argument' or $type eq 'elided_brace_command_arg') {
           $args_stack->[-1]++;
-          if (!defined($current_smark)) {
-            if ($type ne 'argument') {
-              if ($args_stack->[-1] > 1) {
-                $$result .= ',';
-              } else {
-                $$result .= '{';
-              }
-            }
-          }
         }
       }
     }

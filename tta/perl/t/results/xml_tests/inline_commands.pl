@@ -27,7 +27,8 @@ $result_tree_text{'inline_commands'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: <code>html</code>}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -53,7 +54,8 @@ $result_tree_text{'inline_commands'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: @env{inlinefmt}, html}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -73,7 +75,8 @@ $result_tree_text{'inline_commands'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:inlinefmtifelse}
        {ignorable_delimiter:}}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: else xml}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -82,7 +85,8 @@ $result_tree_text{'inline_commands'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw: html @var{inlinefmtifelse}}
     *argument C4
      {ignorable_delimiter:,}

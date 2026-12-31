@@ -40,7 +40,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:xml}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: <para>xml</para> ``}
      {ignorable_delimiter:}}
    {normal_text:,\\n}
@@ -59,7 +60,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: $\\underline{a < b @code{tex \\hbox{ code }}}$ ``}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -120,7 +122,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:xml}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: raw <para>xml</para> ``}
      {ignorable_delimiter:}}
    {normal_text:,\\n}
@@ -139,7 +142,8 @@ $result_tree_text{'inline'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: raw $\\underline{a < b @code{tex \\hbox{ code }}}$ ``}
      {ignorable_delimiter:}}
    {normal_text:\\n}

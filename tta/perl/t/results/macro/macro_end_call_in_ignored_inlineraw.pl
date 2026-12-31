@@ -39,7 +39,8 @@ $result_tree_text{'macro_end_call_in_ignored_inlineraw'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: in@something\\nstill ignored}
      >SOURCEMARKS
      >macro_expansion<end;1><p:13>

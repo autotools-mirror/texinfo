@@ -106,6 +106,7 @@ t_test_files = \
    t/40convert_to_text.t
 
 scripts_test_files = \
+ test_scripts/test_inline_commands.sh \
  test_scripts/test_macro_expand.sh \
  test_scripts/test_non_ascii_in_macro.sh \
  test_scripts/test_includes.sh \
@@ -124,6 +125,7 @@ EXTRA_DIST = \
  test_refold.sh \
  parse_refold.pl \
  tests/test_expansion_lines_block/test_expansion_lines_block.texi \
+ tests/test_inline_commands/test_inline_commands.texi \
  tests/test_macro_expand/test_macro_expand.texi \
  tests/test_non_ascii_in_macro/test_non_ascii_in_macro.texi \
  tests/test_includes/test_includes.texi \

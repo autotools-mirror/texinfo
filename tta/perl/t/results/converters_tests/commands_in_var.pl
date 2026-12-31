@@ -108,7 +108,8 @@ $result_tree_text{'commands_in_var'} = '*document_root C5
       *argument C2
        {ignorable_delimiter:{}
        {normal_text:latex}
-      *elided_brace_command_arg C1
+      *elided_brace_command_arg C2
+       {ignorable_delimiter:,}
        {raw:}
       *argument C3
        {ignorable_delimiter:,}

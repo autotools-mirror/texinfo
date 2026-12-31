@@ -40,7 +40,8 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse'} = '*document_root
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw: before comma}
      >SOURCEMARKS
      >macro_expansion<end;1><p:7>

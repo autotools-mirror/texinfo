@@ -40,7 +40,8 @@ $result_tree_text{'macro_call_in_inlinefmtifelse_format'} = '*document_root C1
        >*argument C2
         >{ignorable_delimiter:{}
         >{ignorable_delimiter:}}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw: before}
     *argument C4
      {ignorable_delimiter:,}

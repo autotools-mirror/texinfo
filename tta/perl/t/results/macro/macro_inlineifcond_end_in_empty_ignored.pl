@@ -38,7 +38,8 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_ignored'} = '*document_root C
        >*argument C2
         >{ignorable_delimiter:{}
         >{ignorable_delimiter:}}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw:}
      >SOURCEMARKS
      >macro_expansion<end;1>
@@ -57,7 +58,8 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_ignored'} = '*document_root C
        >*argument C2
         >{ignorable_delimiter:{}
         >{ignorable_delimiter:}}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: }
      >SOURCEMARKS
      >macro_expansion<end;2>

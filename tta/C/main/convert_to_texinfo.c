@@ -103,33 +103,11 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
           else if (command_data[cmd].flags & CF_brace)
             {
               size_t i;
-              int braces = 0;
-
-              size_t arg_nr = 0;
-
               for (i = 0; i < e->e.c->contents.number; i++)
                 {
                   const ELEMENT *arg = e->e.c->contents.list[i];
-
-                  if (arg->type != ET_space_after_cmd_before_arg)
-                    {
-                      if (arg->type != ET_argument)
-                        {
-                          if (arg_nr == 0)
-                            {
-                              ADD("{");
-                              braces = 1;
-                            }
-                          else
-                            ADD(",");
-                        }
-                      arg_nr++;
-                    }
                   convert_to_texinfo_internal (arg, result);
                 }
-
-              if (braces)
-                ADD("}");
               return;
             }
           else if (command_data[cmd].flags & CF_def

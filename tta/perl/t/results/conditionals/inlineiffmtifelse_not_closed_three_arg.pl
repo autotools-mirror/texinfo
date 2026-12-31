@@ -17,7 +17,8 @@ $result_tree_text{'inlineiffmtifelse_not_closed_three_arg'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw: hhhhh}
     *argument C3
      {ignorable_delimiter:,}

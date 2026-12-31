@@ -1,0 +1,34 @@
+
+@inlinefmt{html, <blink>html</blink> ``}, 
+@inlinefmt{plaintext, plaintext ``}, 
+@inlinefmt{xml, <para>xml</para> ``},
+@inlinefmt{docbook, <emphasis>docbook</emphasis> ``}, 
+@inlinefmt{tex, $\underline{a < b @code{tex \hbox{ code }}}$ ``}
+@inlinefmt{latex, @math{\frac{a < b @code{tex \hbox{ code }}}{b}} ``}
+
+
+@inlineraw{html, raw <blink>html</blink> ``}, 
+@inlineraw{plaintext, raw plaintext ``}, 
+@inlineraw{xml, raw <para>xml</para> ``},
+@inlineraw{docbook, raw <emphasis>docbook</emphasis> ``}, 
+@inlineraw{tex, raw $\underline{a < b @code{tex \hbox{ code }}}$ ``}
+@inlineraw{latex, raw $\frac{a < b @code{tex \hbox{ code }}}{b}$ ``}
+
+@inlinefmtifelse{html,,else html no if}.
+@inlinefmtifelse{html,if html,else html}.
+
+@inlinefmtifelse{plaintext,if plaintext no second arg}.
+@inlinefmtifelse{plaintext,if plaintext,else plaintext}.
+
+@inlinefmtifelse{xml,if xml empty second arg,}.
+
+@inlinefmtifelse{ docbook , if docbook spaces , else docbook spaces }.
+
+@inlinefmtifelse{ tex , if tex spaces , else tex spaces }.
+
+@inlinefmtifelse{docbook,if docbook,else docbook}.
+
+@inlinefmtifelse{tex,if tex,else tex}.
+
+@inlinefmtifelse{latex,if latex,else latex}.
+

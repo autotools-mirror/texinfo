@@ -139,7 +139,8 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:epub}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: here if EPUB}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
@@ -148,7 +149,8 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:epub}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: <section>raw EPUB</section>}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

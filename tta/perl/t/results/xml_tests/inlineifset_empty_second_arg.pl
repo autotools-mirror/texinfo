@@ -17,7 +17,8 @@ $result_tree_text{'inlineifset_empty_second_arg'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:flag}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw:}
      {ignorable_delimiter:}}
    {normal_text:. After.\\n}
@@ -28,7 +29,8 @@ $result_tree_text{'inlineifset_empty_second_arg'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:flag}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: }
      {ignorable_delimiter:}}
    {normal_text:. After.\\n}

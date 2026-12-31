@@ -48,7 +48,8 @@ $result_tree_text{'closing_brace_in_value_in_ignored_inline'} = '*document_root 
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C1
+    *elided_brace_command_arg C2
+     {ignorable_delimiter:,}
      {raw:\\nbidule @value{closebrace}\\nafter\\n}
 ';
 

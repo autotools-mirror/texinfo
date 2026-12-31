@@ -36,7 +36,8 @@ $result_tree_text{'ignored_macro_definition'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:tex}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw:\\n@unmacro mymacro\\n@macro mymacro{}\\nin inlinefmt tex\\n@end macro\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}

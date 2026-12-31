@@ -18,7 +18,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: <blink>html</blink> ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -26,7 +27,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:plaintext}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: plaintext ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -34,7 +36,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:xml}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: <para>xml</para> ``}
      {ignorable_delimiter:}}
    {normal_text:,\\n}
@@ -42,7 +45,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:docbook}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: <emphasis>docbook</emphasis> ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -66,7 +70,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:latex}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: @math{\\frac{a < b @code{tex \\hbox{ code }}}{b}} ``}
      {ignorable_delimiter:}}
    {normal_text:\\n}
@@ -77,7 +82,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:html}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: raw <blink>html</blink> ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -85,7 +91,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:plaintext}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: raw plaintext ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -93,7 +100,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:xml}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: raw <para>xml</para> ``}
      {ignorable_delimiter:}}
    {normal_text:,\\n}
@@ -101,7 +109,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:docbook}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: raw <emphasis>docbook</emphasis> ``}
      {ignorable_delimiter:}}
    {normal_text:, \\n}
@@ -131,7 +140,8 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:latex}
-    *elided_brace_command_arg C2
+    *elided_brace_command_arg C3
+     {ignorable_delimiter:,}
      {raw: raw $\\frac{a < b @code{tex \\hbox{ code }}}{b}$ ``}
      {ignorable_delimiter:}}
    {normal_text:\\n}

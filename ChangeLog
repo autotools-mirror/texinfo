@@ -1,5 +1,25 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	add elided_brace_command_arg comma to tree
+
+	* tta/C/main/convert_to_texinfo.c (convert_to_texinfo_internal),
+	tta/C/parsetexi/separator.c (handle_comma),
+	tta/perl/Texinfo/Convert/Texinfo.pm (_convert_to_texinfo),
+	tta/perl/Texinfo/ParserNonXS.pm (_handle_comma): add comma to
+	following elided_brace_command_arg.
+
+	* tta/swig/perl/parse_refold.pl (_convert): update for change in tree.
+
+	* tta/swig/perl/Makefile.am (scripts_test_files, EXTRA_DIST),
+	tta/swig/perl/test_scripts/test_inline_commands.sh,
+	tta/swig/perl/tests/test_inline_commands/test_inline_commands.texi:
+	add tests of @inline* commands refolding.
+
+	* tta/perl/Texinfo/Convert/LaTeX.pm (convert_math_to_images): remove
+	condition on removed type.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/swig/perl/parse_refold.pl (_convert): update for change in tree.
 
 2026-12-31  Patrice Dumas  <pertusus@free.fr>

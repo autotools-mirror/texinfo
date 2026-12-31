@@ -238,23 +238,9 @@ sub _convert_to_texinfo($) {
                or $element->{'type'} eq 'rmacro_call') {
         # contents may not be set for a command without braces.
         return $result if (!exists($element->{'contents'}));
-        my $arg_nr = 0;
-        my $braces = 0;
         foreach my $arg (@{$element->{'contents'}}) {
-          if ($arg->{'type'} ne 'space_after_cmd_before_arg') {
-            if ($arg->{'type'} ne 'argument') {
-              if ($arg_nr) {
-                $result .= ',';
-              } else {
-                $result .= '{';
-                $braces = 1;
-              }
-            }
-            $arg_nr++;
-          }
           $result .= _convert_to_texinfo($arg);
         }
-        $result .= '}' if ($braces);
         return $result;
       } elsif (exists($def_commands{$data_cmdname})
                or $element->{'type'} eq 'linemacro_call') {
