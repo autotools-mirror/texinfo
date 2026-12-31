@@ -492,18 +492,6 @@ sub _convert($$$;$) {
         if (!Texinfo::element_command_is_nobrace($element)) {
           push @$args_stack, 0;
         }
-      } elsif ($category == $Texinfo::TXI_READ_ELEMENT_END) {
-        if (Texinfo::element_command_is_brace($element)
-            or $type eq 'definfoenclose_command',
-            or $type eq 'macro_call' or $type eq 'rmacro_call') {
-          if (!defined($current_smark)) {
-            if (Texinfo::element_type(
-                  Texinfo::element_get_child($element, -1))
-                       ne 'following_arg') {
-              $$result .= '}';
-            }
-          }
-        }
       }
     } else {
       if ($category == $Texinfo::TXI_READ_ELEMENT_START) {
@@ -522,16 +510,13 @@ sub _convert($$$;$) {
             $$result .= '{';
           }
         }
-        if ($type eq 'brace_arg' or $type eq 'elided_brace_command_arg'
-            or $type eq 'brace_command_context'
-            or $type eq 'brace_container' or $type eq 'line_following_arg'
-            or $type eq 'line_arg') {
+        if ($type eq 'argument' or $type eq 'elided_brace_command_arg') {
           $args_stack->[-1]++;
           if (!defined($current_smark)) {
-            if ($type ne 'line_following_arg') {
+            if ($type ne 'argument') {
               if ($args_stack->[-1] > 1) {
                 $$result .= ',';
-              } elsif ($type ne 'line_arg') {
+              } else {
                 $$result .= '{';
               }
             }

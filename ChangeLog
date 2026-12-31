@@ -1,5 +1,9 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/swig/perl/parse_refold.pl (_convert): update for change in tree.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	put macro expansion separators in tree
 
 	* tta/C/parsetexi/macro.c (expand_macro_arguments),

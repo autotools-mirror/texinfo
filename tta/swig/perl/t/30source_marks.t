@@ -180,9 +180,10 @@ my $reference = 'normal_text[T: View toto.  And then mine and yours . .\\n]|4
  1: c:1; s:2; p:9|
  2: c:1; s:1; p:16|{@do {mine, yours }}
  3: c:1; s:2; p:37|
-normal_text[T: toto]|2
- 0: c:2; s:1; p:0|(toto){@value{myval}}
- 1: c:2; s:2; p:4|
+ignorable_delimiter[T: {]|1
+ 0: c:2; s:1; p:1|(toto){@value{myval}}
+normal_text[T: toto]|1
+ 0: c:2; s:2; p:4|
 normal_text[T: then feet  and foot.]|2
  0: c:2; s:1; p:0|{@do{ feet , foot}}
  1: c:2; s:2; p:20|
@@ -198,7 +199,7 @@ empty_line[T: \\n]|1
 }
 normal_text[T: bullet\\n]|1
  0: c:1; s:2; p:6|
-line_arg|1
+argument|1
  0: c:2; s:1; p:0|{@defbuiltin {my foo} a last {} arg{ument}}
 bracketed_arg|1
  0: c:2; s:2; p:0|
