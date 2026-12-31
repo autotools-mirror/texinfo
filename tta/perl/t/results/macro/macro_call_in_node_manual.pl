@@ -15,7 +15,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{openbrace}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:openbrace}
       {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{openbracetext}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:openbracetext}
       {ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{manualnameend}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:manualnameend}
       {ignorable_space_after:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{manualnameendbrace}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:manualnameendbrace}
       {ignorable_space_after:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{manualnameendbracespace}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:manualnameendbracespace}
       {ignorable_space_after:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'macro_call_in_node_manual'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{manualnameendbracespacetext}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:manualnameendbracespacetext}
       {ignorable_space_after:\\n}

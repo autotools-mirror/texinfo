@@ -15,7 +15,7 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{cp}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:cp}
       {ignorable_space_after:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{fn}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:fn}
       {ignorable_space_after: \\n}
@@ -45,7 +45,7 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{syncodeindexcommand}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:syncodeindexcommand}
       {ignorable_space_after: \\n}
@@ -90,7 +90,7 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{truc}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:truc}
       {ignorable_space_after: \\n}
@@ -122,7 +122,7 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
   |formal_args:A{}
   |macro_name:{trucindexcommand}
    *arguments_line C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:trucindexcommand}
      {ignorable_space_after: \\n}
@@ -138,7 +138,7 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
   |formal_args:A{}
   |macro_name:{codeidx}
    *arguments_line C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:codeidx}
      {ignorable_space_after: \\n}
@@ -167,7 +167,7 @@ $result_tree_text{'macro_in_index_commands'} = '*document_root C3
   |formal_args:A{}
   |macro_name:{defcodeindexentry}
    *arguments_line C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:defcodeindexentry}
      {ignorable_space_after: \\n}

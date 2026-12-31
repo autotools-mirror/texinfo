@@ -16,7 +16,7 @@ $result_tree_text{'comment_first_on_itemize_line'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comment on itemize line}
        {ignorable_space_after:\\n}

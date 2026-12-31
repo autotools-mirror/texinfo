@@ -17,10 +17,10 @@ $result_tree_text{'cpp_directives_in_macro'} = '*document_root C1
    |formal_args:A{out}
    |macro_name:{simplemacro}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:simplemacro}
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:out}
       {ignorable_delimiter:}}

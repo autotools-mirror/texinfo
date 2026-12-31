@@ -12,38 +12,38 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
  *before_node_section C1
   *preamble C9
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:testvar}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:incl-incl.txi}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:test - in the variable name, and concatenation of text after.}
      {ignorable_space_after:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:test-var}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:incl-incl.tx}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:test - in the variable name, and concatenation of text before and after.}
      {ignorable_space_after:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:test_var}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:ncl-incl.tx}
      {ignorable_space_after:\\n}

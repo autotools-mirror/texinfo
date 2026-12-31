@@ -17,10 +17,10 @@ $result_tree_text{'implicit_quoting_one_arg'} = '*document_root C1
    |formal_args:A{a}
    |macro_name:{FIXAME}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:FIXAME}
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}

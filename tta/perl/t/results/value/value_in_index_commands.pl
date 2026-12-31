@@ -12,26 +12,26 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
  *before_node_section C11
   *preamble C9
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:cp}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:cp}
      {ignorable_space_after:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:fn}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:fn}
      {ignorable_space_after:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:syncodeindex_command}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:@syncodeindex}
      {ignorable_space_after:\\n}
@@ -75,10 +75,10 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:truc}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:truc}
      {ignorable_space_after:\\n}
@@ -103,19 +103,19 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
    {normal_text:after\\n}
   {empty_line:\\n}
   *normal_command@set C2
-   *line_following_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {raw:trucindex_command}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:@trucindex}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C2
-   *line_following_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {raw:codeidx}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:codeidx}
     {ignorable_space_after:\\n}
@@ -137,10 +137,10 @@ $result_tree_text{'value_in_index_commands'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C2
-   *line_following_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {raw:defcodeindex_entry}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:a @var{index entry} t@\'e @^{@dotless{i}}}
     {ignorable_space_after:\\n}

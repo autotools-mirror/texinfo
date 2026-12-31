@@ -23,7 +23,7 @@ $result_tree_text{'good_space_comment'} = '*document_root C1
        {normal_text:0 1}
        {ignorable_space_after:  }
        *normal_command@c C1
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:space comment}
          {ignorable_space_after:\\n}

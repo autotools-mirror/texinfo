@@ -13,7 +13,7 @@ $result_tree_text{'macro_no_argument'} = '*document_root C1
   *preamble C1
    *normal_command@macro C1 l1
     *arguments_line C1
-     *line_following_arg C1
+     *argument C1
       {raw:}
 ';
 

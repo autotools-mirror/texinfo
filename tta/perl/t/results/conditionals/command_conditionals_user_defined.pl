@@ -15,7 +15,7 @@ $result_tree_text{'command_conditionals_user_defined'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{truc}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:truc}
       {ignorable_space_after:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
      *argument C2
       {ignorable_leading_space:  }
       *normal_command@c C1
-       *line_following_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {raw:comment}
         {ignorable_space_after:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
       {normal_text:tex}
       {ignorable_space_after:  }
       *normal_command@comment C1
-       *line_following_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {raw:other comment}
         {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
      *argument C2
       {ignorable_leading_space: }
       *normal_command@c C1
-       *line_following_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {raw:in xml comment}
         {ignorable_space_after:\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
       {normal_text:xml}
       {ignorable_space_after:  }
       *normal_command@comment C1
-       *line_following_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {raw:end xml comment}
         {ignorable_space_after:\\n}

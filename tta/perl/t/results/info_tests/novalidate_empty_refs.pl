@@ -14,7 +14,7 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
    {empty_line:\\n}
   *preamble C2
    *normal_command@novalidate C1 l2
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C4 l4 {Top}

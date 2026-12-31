@@ -15,7 +15,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{files-char}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:files-char}
       {ignorable_space_after:\\n}
@@ -346,7 +346,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    {normal_text:Insertcopying\\n}
   *normal_command@insertcopying C1 l18
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l20

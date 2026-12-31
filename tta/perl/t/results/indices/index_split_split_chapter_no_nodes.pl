@@ -613,7 +613,7 @@ $result_tree_text{'index_split_split_chapter_no_nodes'} = '*document_root C21
    {normal_text:Second chapter\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

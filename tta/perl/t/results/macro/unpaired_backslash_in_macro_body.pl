@@ -15,11 +15,11 @@ $result_tree_text{'unpaired_backslash_in_macro_body'} = '*document_root C1
    |formal_args:A{arg}
    |macro_name:{mymacro}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}

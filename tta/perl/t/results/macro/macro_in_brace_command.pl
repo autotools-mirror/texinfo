@@ -15,7 +15,7 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{foo}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:foo}
       {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{abar}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:abar}
       {ignorable_space_after:\\n}

@@ -15,11 +15,11 @@ $result_tree_text{'macro_in_ifset_end_in_arg'} = '*document_root C1
    |formal_args:A{arg}
    |macro_name:{macroone}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:macroone}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}

@@ -54,7 +54,7 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@contents C1 l7
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {in main}
@@ -84,14 +84,14 @@ $result_tree_text{'custom_heading_with_include_in_command'} = '*document_root C2
      >{ignorable_leading_space: }
      >{normal_text:section_file.texi}
      >{ignorable_space_after:\\n}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:do-top}
     {ignorable_space_after:\\n}
   *paragraph C2
    {normal_text:\\input texinfo }
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:-*-texinfo-*-}
      {ignorable_space_after:\\n}

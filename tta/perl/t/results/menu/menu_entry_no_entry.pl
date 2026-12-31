@@ -21,13 +21,13 @@ $result_tree_text{'menu_entry_no_entry'} = '*document_root C1
      {normal_text:* a2:  \\n}
      {normal_text:* a1c:}
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:c}
        {ignorable_space_after:\\n}
      {normal_text:* a2c:  }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:c}
        {ignorable_space_after:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'menu_entry_no_entry'} = '*document_root C1
        {ignorable_delimiter:}}
      {normal_text:: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:c}
        {ignorable_space_after:\\n}

@@ -22,61 +22,61 @@ $result_tree_text{'test_two_include'} = '*document_root C1
       >{normal_text:version.texi}
       >{ignorable_space_after:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:UPDATED}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:28 March 2002}
      {ignorable_space_after:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:UPDATED-MONTH}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:March 2002}
      {ignorable_space_after:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:EDITION}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:4.2}
      {ignorable_space_after:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:VERSION}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:4.2}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C2
-   *line_following_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {raw:VERSION_DATE}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:October 2002}
     {ignorable_space_after:\\n}
   *normal_command@set C2
-   *line_following_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {raw:SHORT_VERSION}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:2-0}
     {ignorable_space_after:\\n}
   *normal_command@set C2
   >SOURCEMARKS
   >include<end;1>
-   *line_following_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {raw:RPM_VERSION}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:2.0.4}
     {ignorable_space_after:\\n}

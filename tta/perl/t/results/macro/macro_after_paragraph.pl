@@ -15,7 +15,7 @@ $result_tree_text{'macro_after_paragraph'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{mymacro}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
       {ignorable_space_after:\\n}

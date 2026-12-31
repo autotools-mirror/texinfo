@@ -193,7 +193,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@lowersections C1
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
  *normal_command@node C1 l34 {Lowered subsec}
  |node_number:{6}
@@ -254,15 +254,15 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
     {normal_text:Lowered subsubsection}
     {ignorable_space_after:\\n}
   *normal_command@raisesections C1
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l45
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

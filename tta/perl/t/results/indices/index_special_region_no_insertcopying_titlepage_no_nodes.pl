@@ -144,7 +144,7 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
     {empty_line:\\n}
     *normal_command@insertcopying C1 index_special_region_no_insertcopying.texi:l33
     |global_command_number:{1}
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@end C1 index_special_region_no_insertcopying.texi:l34
     |text_arg:{titlepage}
@@ -180,13 +180,13 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
     {normal_text:Chapter}
     {ignorable_space_after:  }
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:note this chapter is not associated to a node}
       {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:@insertcopying}
     {ignorable_space_after:\\n}
@@ -368,17 +368,17 @@ $result_tree_text{'index_special_region_no_insertcopying_titlepage_no_nodes'} = 
    {normal_text: for reference on the titlepage.\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:@insertcopying}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 index_special_region_no_insertcopying.texi:l79
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

@@ -17,10 +17,10 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{conditionals}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:conditionals}
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:somevar}
      {ignorable_space_after:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
        >{ignorable_leading_space: }
        >{normal_text:anothervar}
        >{ignorable_space_after:\\n}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:anothervar}
      {ignorable_space_after:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:somevar}
     {ignorable_space_after:\\n}
@@ -139,7 +139,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{ignorable_leading_space: }
       >{normal_text:anothervar}
       >{ignorable_space_after:\\n}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:anothervar}
     {ignorable_space_after:\\n}
@@ -164,7 +164,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >{ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@clear C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:somevar}
     {ignorable_space_after:\\n}
@@ -194,13 +194,13 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >>SOURCEMARKS
       >>macro_expansion<end;3><p:5>
       >{ignorable_space_after:\\n}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:anothervar}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@clear C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:somevar}
     {ignorable_space_after:\\n}
@@ -230,7 +230,7 @@ $result_tree_text{'nested_ifset_ifclear'} = '*document_root C1
       >>SOURCEMARKS
       >>macro_expansion<end;4><p:5>
       >{ignorable_space_after:\\n}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:anothervar}
     {ignorable_space_after:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'macro_in_menu_comment_closed_by_detailmenu'} = '*document_roo
    |formal_args:A{}
    |macro_name:{emptystring}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:emptystring}
       {ignorable_space_after:\\n}

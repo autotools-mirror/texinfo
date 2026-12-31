@@ -36,7 +36,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
     {normal_text:chap}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:comment}
     {ignorable_space_after:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
   *paragraph C2
    {normal_text:Para\\n}
    *normal_command@comment C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:c}
      {ignorable_space_after:\\n}

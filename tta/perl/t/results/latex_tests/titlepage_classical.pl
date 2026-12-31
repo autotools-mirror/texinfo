@@ -59,24 +59,24 @@ $result_tree_text{'titlepage_classical'} = '*document_root C5
       {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@page C1
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:The following two commands start the copyright page.}
       {ignorable_space_after:\\n}
     *normal_command@page C1
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@vskip C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:0pt plus 1filll}
       {ignorable_space_after:\\n}
     *normal_command@insertcopying C1 l16
     |global_command_number:{1}
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@end C1 l17
     |text_arg:{titlepage}

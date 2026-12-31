@@ -15,10 +15,10 @@ $result_tree_text{'macro_one_arg_end_of_file'} = '*document_root C1
    |formal_args:A{arg}
    |macro_name:{onearg}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:onearg}
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}

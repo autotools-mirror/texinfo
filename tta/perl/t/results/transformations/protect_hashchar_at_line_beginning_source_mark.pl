@@ -17,11 +17,11 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    |formal_args:A{}
    |macro_name:{vvv}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:vvv}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
@@ -51,11 +51,11 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
   |formal_args:A{}
   |macro_name:{machash}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:machash}
      {ignorable_space_after: }
-    *line_following_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -85,11 +85,11 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
   |formal_args:A{arg}
   |macro_name:{numberfileflag}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:numberfileflag}
      {ignorable_space_after: }
-    *line_following_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}
@@ -116,10 +116,10 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    >macro_expansion<end;3><p:16>
   {empty_line:\\n}
   *normal_command@set C2
-   *line_following_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {raw:hash}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:#}
     {ignorable_space_after:\\n}

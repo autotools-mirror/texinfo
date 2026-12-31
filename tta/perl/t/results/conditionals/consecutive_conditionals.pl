@@ -39,7 +39,7 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
        >{ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:b}
      {ignorable_space_after:\\n}

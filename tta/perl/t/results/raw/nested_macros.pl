@@ -15,15 +15,15 @@ $result_tree_text{'nested_macros'} = '*document_root C1
    |formal_args:A{arg|ex}
    |macro_name:{truc}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:truc}
       {ignorable_space_after:   }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {raw:arg}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space:  }
       {raw:ex}

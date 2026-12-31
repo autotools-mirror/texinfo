@@ -15,7 +15,7 @@ $result_tree_text{'node_footnote_end'} = '*document_root C8
    {empty_line:\\n}
   *preamble C2
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:test footnotes with nodes only}
      {ignorable_space_after:\\n}
@@ -218,7 +218,7 @@ $result_tree_text{'node_footnote_end'} = '*document_root C8
    {normal_text:.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

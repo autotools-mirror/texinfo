@@ -77,7 +77,7 @@ $result_tree_text{'no_content_do_contents'} = '*document_root C6
    {normal_text:The chapter\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

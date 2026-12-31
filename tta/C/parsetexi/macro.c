@@ -149,7 +149,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
   arguments = new_element (ET_arguments_line);
   add_to_element_contents (macro, arguments);
 
-  macro_argument = new_element (ET_line_following_arg);
+  macro_argument = new_element (ET_argument);
   add_to_element_contents (arguments, macro_argument);
 
   size_t leading_spaces_len = strspn (pline, whitespace_chars);
@@ -180,7 +180,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
       line_error ("bad name for @%s", command_name (cmd));
       free (name);
 
-      macro_argument = new_element (ET_line_following_arg);
+      macro_argument = new_element (ET_argument);
       raw_text = new_text_element (ET_raw);
       text_append (raw_text->e.text, pline);
       add_to_contents_as_array (macro_argument, raw_text);
@@ -221,7 +221,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
     }
   args_ptr++;
 
-  line_arg = new_element (ET_line_following_arg);
+  line_arg = new_element (ET_argument);
   space_or_delimiter = new_text_element (ET_ignorable_delimiter);
   text_append_n (space_or_delimiter->e.text, "{", 1);
   add_to_contents_as_array (line_arg, space_or_delimiter);
@@ -236,7 +236,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
 
       if (arg_nr != 0)
         {
-          line_arg = new_element (ET_line_following_arg);
+          line_arg = new_element (ET_argument);
           space_or_delimiter = new_text_element (ET_ignorable_delimiter);
           text_append_n (space_or_delimiter->e.text, ",", 1);
           add_to_contents_as_array (line_arg, space_or_delimiter);
@@ -359,7 +359,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
     {
       if (!line_arg)
         {
-          line_arg = new_element (ET_line_following_arg);
+          line_arg = new_element (ET_argument);
           add_to_element_contents (arguments, line_arg);
         }
       raw_text = new_text_element (ET_ignorable_delimiter);
@@ -568,7 +568,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
   size_t args_total;
   int spaces_nr;
   size_t i;
-  ELEMENT *argument = new_element (ET_line_following_arg);
+  ELEMENT *argument = new_element (ET_argument);
   ELEMENT *argument_content = new_text_element (ET_raw);
   const STRING_LIST *formal_args_list = lookup_extra_string_list (macro,
                                                        AI_key_formal_args);
@@ -709,7 +709,7 @@ expand_linemacro_arguments (const ELEMENT *macro, const char **line_inout,
               ELEMENT *spaces_element
                 = new_text_element (ET_ignorable_leading_space);
 
-              argument = new_element (ET_line_following_arg);
+              argument = new_element (ET_argument);
               argument_content = new_text_element (ET_raw);
               counter_push (&argument_brace_groups, argument_content, 0);
 

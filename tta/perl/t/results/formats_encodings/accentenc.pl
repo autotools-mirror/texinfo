@@ -428,7 +428,7 @@ $result_tree_text{'accentenc'} = '*document_root C3
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:arg is command -- @dotless{i} is special-cased for HTML}
     {ignorable_space_after:\\n}
@@ -485,7 +485,7 @@ $result_tree_text{'accentenc'} = '*document_root C3
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:arg is command -- @dotless{j}}
     {ignorable_space_after:\\n}

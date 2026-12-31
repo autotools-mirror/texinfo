@@ -43,11 +43,11 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage_chap'} = '*document
       {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@page C1
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@insertcopying C1 l9
     |global_command_number:{1}
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@end C1 l10
     |text_arg:{titlepage}
@@ -103,7 +103,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage_chap'} = '*document
   {empty_line:\\n}
   *normal_command@insertcopying C1 l20
   |global_command_number:{2}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2

@@ -181,7 +181,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@insertcopying C1 float_copying.texi:l39
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 float_copying.texi:l41
@@ -260,11 +260,11 @@ $result_tree_text{'float_copying'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@insertcopying C1 float_copying.texi:l57
   |global_command_number:{2}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   *normal_command@insertcopying C1 float_copying.texi:l58
   |global_command_number:{3}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 float_copying.texi:l60
@@ -305,7 +305,7 @@ $result_tree_text{'float_copying'} = '*document_root C6
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

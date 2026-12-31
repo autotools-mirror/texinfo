@@ -253,7 +253,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:Aogonek(0xa1=0241) aogonek(0xb1=0261) standalone ogonek(0xca=0312) Eogonek(0xea=0352) eogonek}
     {ignorable_space_after:\\n}
@@ -381,12 +381,12 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   >include<end;5><p:1>
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:need to finish with an encoding that can accept all the}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:codepoints used in the other encodings}
     {ignorable_space_after:\\n}
@@ -464,7 +464,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
  *after_end C3
   {normal_text:}

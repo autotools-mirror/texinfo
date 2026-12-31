@@ -15,14 +15,14 @@ $result_tree_text{'too_much_args'} = '*document_root C1
    |formal_args:A{first|second}
    |macro_name:{twoargs}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:twoargs}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:first}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:second}

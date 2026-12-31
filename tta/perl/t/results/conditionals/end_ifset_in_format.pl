@@ -14,7 +14,7 @@ $result_tree_text{'end_ifset_in_format'} = '*document_root C1
    {empty_line:\\n}
   *preamble C3
    *normal_command@set C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:notset}
      {ignorable_space_after:\\n}

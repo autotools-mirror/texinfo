@@ -15,17 +15,17 @@ $result_tree_text{'text_arguments'} = '*document_root C1
    |formal_args:A{one|two|three}
    |macro_name:{nospace}
     *arguments_line C4
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:nospace}
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:one}
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:two}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:three}
@@ -44,13 +44,13 @@ $result_tree_text{'text_arguments'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@nospace C3
-     >*line_following_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:X}
-     >*line_following_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:Y}
-     >*line_following_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:Z}
    *normal_command@bullet C1 l5:@nospace

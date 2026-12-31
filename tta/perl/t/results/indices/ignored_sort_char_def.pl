@@ -12,7 +12,7 @@ $result_tree_text{'ignored_sort_char_def'} = '*document_root C4
  *before_node_section C1
   *preamble C2
    *normal_command@set C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:txiindexhyphenignore}
      {ignorable_space_after:\\n}

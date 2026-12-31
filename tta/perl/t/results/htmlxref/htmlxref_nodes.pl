@@ -358,7 +358,7 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:before 2026 was a reference to the mtexinfo external manual}
     {ignorable_space_after:\\n}
@@ -631,7 +631,7 @@ $result_tree_text{'htmlxref_nodes'} = '*document_root C9
      {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

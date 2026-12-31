@@ -17,7 +17,7 @@ $result_tree_text{'cpp_directives_after_macros'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{noargsspaces}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:noargsspaces}
       {ignorable_space_after:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'cpp_directives_after_macros'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{emptyexpansion}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:emptyexpansion}
       {ignorable_space_after:\\n}

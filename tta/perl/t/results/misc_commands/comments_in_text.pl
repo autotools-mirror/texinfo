@@ -14,7 +14,7 @@ $result_tree_text{'comments_in_text'} = '*document_root C1
    {empty_line:\\n}
   *preamble C2
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:lone comment}
      {ignorable_space_after:\\n}
@@ -22,18 +22,18 @@ $result_tree_text{'comments_in_text'} = '*document_root C1
   *paragraph C6
    {normal_text:Text line followed by a comment on the same line and another below }
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:comment}
      {ignorable_space_after:\\n}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:comment}
      {ignorable_space_after:\\n}
    {normal_text:Text line after the comment followed by a comment }
    *normal_command@comment C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:c}
      {ignorable_space_after:\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'comments_in_text'} = '*document_root C1
   *paragraph C2
    {normal_text:Comment at the end of the line }
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:comment}
      {ignorable_space_after:\\n}

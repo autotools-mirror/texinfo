@@ -32,11 +32,11 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   |formal_args:A{nr}
   |macro_name:{testallowcodebreakspara}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:testallowcodebreakspara}
      {ignorable_space_after: }
-    *line_following_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {raw:nr}
      {ignorable_delimiter:}}
@@ -58,10 +58,10 @@ $result_tree_text{'test_allowcodebreaks'} = '*document_root C3
   |formal_args:A{}
   |macro_name:{testallowcodebreaksexample}
    *arguments_line C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:testallowcodebreaksexample}
-    *line_following_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
      {ignorable_space_after:\\n}

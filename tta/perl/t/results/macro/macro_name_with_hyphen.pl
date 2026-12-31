@@ -15,14 +15,14 @@ $result_tree_text{'macro_name_with_hyphen'} = '*document_root C1
    |formal_args:A{arg-one|arg2}
    |macro_name:{macro-one}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:macro-one}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:arg-one}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:arg2}

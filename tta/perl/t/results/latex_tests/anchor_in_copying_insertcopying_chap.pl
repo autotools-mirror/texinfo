@@ -79,7 +79,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_chap'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@insertcopying C1 l13
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2

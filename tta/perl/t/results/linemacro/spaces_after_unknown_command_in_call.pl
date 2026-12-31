@@ -15,18 +15,18 @@ $result_tree_text{'spaces_after_unknown_command_in_call'} = '*document_root C1
    |formal_args:A{first|second|rest}
    |macro_name:{mylinecommand}
     *arguments_line C4
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:mylinecommand}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:first}
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:second}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:rest}
@@ -45,15 +45,15 @@ $result_tree_text{'spaces_after_unknown_command_in_call'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@mylinecommand C3
-     >*line_following_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:@abc}
-     >*line_following_arg C4
+     >*argument C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:d}
       >{ignorable_delimiter:}}
-     >*line_following_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:@ringaccent b rest}
   *normal_command@defblock C3 l7:@mylinecommand

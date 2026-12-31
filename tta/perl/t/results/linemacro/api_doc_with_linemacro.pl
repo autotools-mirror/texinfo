@@ -15,14 +15,14 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
    |formal_args:A{param|type}
    |macro_name:{param}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:param}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:param}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:type}
@@ -39,14 +39,14 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
    |formal_args:A{param|type}
    |macro_name:{returns}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:returns}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:param}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:type}
@@ -63,11 +63,11 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
    |formal_args:A{exception}
    |macro_name:{raises}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:raises}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:exception}
       {ignorable_delimiter:}}
@@ -81,12 +81,12 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:txidefnamenospace}
      {ignorable_space_after:\\n}
    *normal_command@clear C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:txicodevaristt}
      {ignorable_space_after:\\n}
@@ -161,10 +161,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;1>
        >*linemacro_call@param C2
-        >*line_following_arg C2
+        >*argument C2
          >{ignorable_leading_space: }
          >{raw:a}
-        >*line_following_arg C2
+        >*argument C2
          >{ignorable_leading_space: }
          >{raw:array_like}
        {ignorable_leading_space:\\n}
@@ -203,10 +203,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;2><p:1>
        >*linemacro_call@param C2
-        >*line_following_arg C2
+        >*argument C2
          >{ignorable_leading_space: }
          >{raw:n}
-        >*line_following_arg C2
+        >*argument C2
          >{ignorable_leading_space: }
          >{raw:int, optional}
      *normal_command@defline C1 l22:@param
@@ -251,10 +251,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;3><p:1>
        >*linemacro_call@param C2
-        >*line_following_arg C2
+        >*argument C2
          >{ignorable_leading_space: }
          >{raw:axis}
-        >*line_following_arg C2
+        >*argument C2
          >{ignorable_leading_space: }
          >{raw:int, optional}
      *normal_command@defline C1 l26:@param
@@ -292,10 +292,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;4><p:1>
        >*linemacro_call@returns C2
-        >*line_following_arg C2
+        >*argument C2
          >{ignorable_leading_space: }
          >{raw:out}
-        >*line_following_arg C2
+        >*argument C2
          >{ignorable_leading_space: }
          >{raw:complex ndarray}
      *normal_command@defline C1 l29:@returns
@@ -333,7 +333,7 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<start;5><p:1>
        >*linemacro_call@raises C1
-        >*line_following_arg C2
+        >*argument C2
          >{ignorable_leading_space: }
          >{raw:IndexError}
      *normal_command@defline C1 l32:@raises

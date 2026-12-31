@@ -20,7 +20,7 @@ $result_tree_text{'include_comment'} = '*document_root C1
       >{ignorable_leading_space: }
       >{normal_text:inc_file.texi}
       >*normal_command@c C1
-       >*line_following_arg C2
+       >*argument C2
         >{ignorable_leading_space: }
         >{raw:comment}
   *paragraph C1

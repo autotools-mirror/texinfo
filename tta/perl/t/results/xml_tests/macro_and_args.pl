@@ -15,15 +15,15 @@ $result_tree_text{'macro_and_args'} = '*document_root C1
    |formal_args:A{aaa|2b-bb}
    |macro_name:{good}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:good}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {raw:aaa}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:2b-bb}
@@ -39,19 +39,19 @@ $result_tree_text{'macro_and_args'} = '*document_root C1
    *normal_command@macro C2 l4
    |macro_name:{bad}
     *arguments_line C4
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:bad}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {raw:ggg"@@^_ ff}
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:nnn_b}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:ccc v}

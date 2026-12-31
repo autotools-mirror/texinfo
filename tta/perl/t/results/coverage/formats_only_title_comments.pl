@@ -17,7 +17,7 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *before_item C2
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:comment itemize}
       {ignorable_space_after:\\n}
@@ -35,13 +35,13 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comment on enumerate line}
        {ignorable_space_after:\\n}
    *before_item C2
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:comment enumerate}
       {ignorable_space_after:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
      {ignorable_space_after:\\n}
    *before_item C2
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:comment table}
       {ignorable_space_after:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
      *normal_command@asis l16
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comment on vtable line}
        {ignorable_space_after:\\n}
@@ -109,7 +109,7 @@ $result_tree_text{'formats_only_title_comments'} = '*document_root C1
        {ignorable_space_after:\\n}
    *before_item C2
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:comment multitable}
       {ignorable_space_after:\\n}

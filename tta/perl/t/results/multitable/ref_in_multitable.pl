@@ -12,7 +12,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
  *before_node_section C6
   *preamble C2
    *normal_command@novalidate C1 l1
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C2

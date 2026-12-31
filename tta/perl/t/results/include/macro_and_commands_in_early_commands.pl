@@ -15,7 +15,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    |formal_args:A{}
    |macro_name:{begin-file}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:begin-file}
       {ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    |formal_args:A{}
    |macro_name:{latin1}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:latin1}
       {ignorable_space_after: \\n}
@@ -79,7 +79,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    |formal_args:A{}
    |macro_name:{multiinclude}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:multiinclude}
       {ignorable_space_after:\\n}
@@ -146,7 +146,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      >>macro_expansion<end;3><p:11>
      >{ignorable_space_after:\\n}
    *arguments_line C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:themacro}
      {ignorable_space_after:\\n}

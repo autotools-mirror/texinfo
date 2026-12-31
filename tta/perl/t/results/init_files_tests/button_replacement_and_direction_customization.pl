@@ -13,7 +13,7 @@ $result_tree_text{'button_replacement_and_direction_customization'} = '*document
   *preamble C2
    *normal_command@contents C1 l1
    |global_command_number:{1}
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}

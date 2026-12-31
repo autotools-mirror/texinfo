@@ -12,10 +12,10 @@ $result_tree_text{'not_only_characters'} = '*document_root C1
  *before_node_section C2
   *preamble C2
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:-e_\'::;}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:hh}
      {ignorable_space_after:\\n}

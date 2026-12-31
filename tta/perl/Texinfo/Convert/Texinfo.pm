@@ -176,8 +176,7 @@ sub _convert_args($) {
   my $result = '';
   my $arg_nr = 0;
   foreach my $arg (@{$element->{'contents'}}) {
-    if ($arg_nr and $arg->{'type'} ne 'line_following_arg'
-        and $arg->{'type'} ne 'argument') {
+    if ($arg_nr and $arg->{'type'} ne 'argument') {
       $result .= ',';
     }
     $arg_nr++;

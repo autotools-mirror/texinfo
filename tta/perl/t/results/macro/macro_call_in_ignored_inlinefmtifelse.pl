@@ -15,7 +15,7 @@ $result_tree_text{'macro_call_in_ignored_inlinefmtifelse'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{commafmt}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:commafmt}
       {ignorable_space_after:\\n}

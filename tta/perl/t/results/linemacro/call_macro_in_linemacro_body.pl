@@ -15,14 +15,14 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
    |formal_args:A{a|b}
    |macro_name:{lm}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:lm}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:a}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:b}
@@ -42,14 +42,14 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
    |formal_args:A{c|d}
    |macro_name:{mymacro}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:c}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:d}
@@ -68,12 +68,12 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
     >*linemacro_call@lm C2
-     >*line_following_arg C4
+     >*argument C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:something}
       >{ignorable_delimiter:}}
-     >*line_following_arg C4
+     >*argument C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:gg , yy \\n  zz}

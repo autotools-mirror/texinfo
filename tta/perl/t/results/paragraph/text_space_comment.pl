@@ -15,7 +15,7 @@ $result_tree_text{'text_space_comment'} = '*document_root C1
   *paragraph C2
    {normal_text:text  }
    *normal_command@c C1
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:space comment}
 ';

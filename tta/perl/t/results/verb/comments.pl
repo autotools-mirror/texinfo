@@ -21,7 +21,7 @@ $result_tree_text{'comments'} = '*document_root C1
      {ignorable_delimiter:a}
      {ignorable_delimiter:}}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:comment}
      {ignorable_space_after:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'comments'} = '*document_root C1
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@c C1
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:other comment}
 ';

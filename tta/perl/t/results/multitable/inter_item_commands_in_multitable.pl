@@ -21,7 +21,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
      {ignorable_space_after:\\n}
    *before_item C2
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:comment before first item}
       {ignorable_space_after:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
       *paragraph C2
        {normal_text:trouc\\n}
        *normal_command@c C1
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:last comment}
          {ignorable_space_after:\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
       *paragraph C2
        {normal_text:multitable tab\\n}
        *normal_command@c C1
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:comment in multitable}
          {ignorable_space_after:\\n}

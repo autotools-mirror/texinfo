@@ -50,7 +50,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
        {ignorable_delimiter:}}
      {ignorable_space_after:  }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comment}
        {ignorable_space_after:\\n}
@@ -91,14 +91,14 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:after ch--ap first page\\n}
   {empty_line:\\n}
   *normal_command@page C1
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1

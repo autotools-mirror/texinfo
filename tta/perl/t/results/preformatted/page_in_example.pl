@@ -16,7 +16,7 @@ $result_tree_text{'page_in_example'} = '*document_root C1
     *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@page C1
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:text\\n}

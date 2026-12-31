@@ -12,7 +12,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
  *before_node_section C2
   *preamble C2
    *normal_command@set C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:x}
      {ignorable_space_after:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{ignorable_leading_space: }
        >{normal_text:x}
        >*normal_command@c C1
-        >*line_following_arg C1
+        >*argument C1
          >{ignorable_leading_space:\\n}
   *paragraph C6
    {normal_text:Y1\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{ignorable_leading_space: }
        >{normal_text:x}
        >*normal_command@c C1
-        >*line_following_arg C3
+        >*argument C3
          >{ignorable_leading_space: }
          >{raw:comm}
          >{ignorable_space_after:\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{ignorable_leading_space: }
        >{normal_text:x}
        >*normal_command@c C1
-        >*line_following_arg C2
+        >*argument C2
          >{raw:@ggg}
          >{ignorable_space_after:\\n}
    {normal_text:Y3\\n}
@@ -84,7 +84,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{normal_text:x}
        >{ignorable_space_after: }
        >*normal_command@c C1
-        >*line_following_arg C1
+        >*argument C1
          >{ignorable_leading_space:\\n}
    {normal_text:Y4\\n}
    >SOURCEMARKS
@@ -103,7 +103,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{normal_text:x}
        >{ignorable_space_after: }
        >*normal_command@c C1
-        >*line_following_arg C3
+        >*argument C3
          >{ignorable_leading_space: }
          >{raw:comm}
          >{ignorable_space_after:\\n}
@@ -124,7 +124,7 @@ $result_tree_text{'comment_on_ifset_line'} = '*document_root C1
        >{normal_text:x}
        >{ignorable_space_after: }
        >*normal_command@c C1
-        >*line_following_arg C2
+        >*argument C2
          >{raw:@ggg}
          >{ignorable_space_after:\\n}
    {normal_text:Y6\\n}

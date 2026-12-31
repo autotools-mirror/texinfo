@@ -440,7 +440,7 @@ $result_tree_text{'topic_guide'} = '*document_root C13
      {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

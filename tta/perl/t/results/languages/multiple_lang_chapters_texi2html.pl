@@ -48,7 +48,7 @@ $result_tree_text{'multiple_lang_chapters_texi2html'} = '*document_root C13
        >{ignorable_leading_space: }
        >{normal_text:iflatex}
        >{ignorable_space_after:\\n}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:@node Top is ignored in TeX and LaTeX, so switch here}
      {ignorable_space_after:\\n}

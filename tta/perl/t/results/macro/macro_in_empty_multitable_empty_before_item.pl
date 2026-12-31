@@ -15,7 +15,7 @@ $result_tree_text{'macro_in_empty_multitable_empty_before_item'} = '*document_ro
    |formal_args:A{}
    |macro_name:{emptymacro}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:emptymacro}
       {ignorable_space_after:\\n}

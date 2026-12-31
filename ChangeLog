@@ -1,5 +1,19 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	use argument for line_following_arg
+
+	* tta/C/main/element_types.txt, tta/C/parsetexi/handle_commands.c
+	(parse_rawline_command, add_comment_at_end, handle_line_command)
+	(parse_macro_command_line, expand_linemacro_arguments),
+	tta/C/main/convert_to_texinfo.c (convert_args),
+	tta/perl/Texinfo/Convert/Texinfo.pm (_convert_args),
+	tta/perl/Texinfo/ParserNonXS.pm (_parse_macro_command_line)
+	(_expand_linemacro_arguments, _add_comment_at_end)
+	(_handle_line_command, _parse_rawline_command): use argument instead
+	of line_following_arg.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	use argument for line_arg too
 
 	* tta/C/parsetexi/separator.c (handle_close_brace),

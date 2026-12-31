@@ -643,7 +643,7 @@ $result_tree_text{'test_index'} = '*document_root C13
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

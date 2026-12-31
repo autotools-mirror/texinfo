@@ -55,8 +55,7 @@ convert_args (const ELEMENT *element, TEXT *result)
     {
       const ELEMENT *arg = element->e.c->contents.list[i];
 
-      if (arg_nr && arg->type != ET_line_following_arg
-          && arg->type != ET_argument)
+      if (arg_nr && arg->type != ET_argument)
         ADD(",");
       arg_nr++;
       convert_to_texinfo_internal (arg, result);

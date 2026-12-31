@@ -40,7 +40,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
      {ignorable_space_after:\\n}
    *inter_def_item C2
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:comment before first deffnx}
       {ignorable_space_after:\\n}

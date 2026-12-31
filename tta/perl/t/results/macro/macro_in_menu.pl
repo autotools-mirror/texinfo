@@ -17,7 +17,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{astar}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:astar}
       {ignorable_space_after:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{starspaces}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:starspaces}
       {ignorable_space_after:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{spaces}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:spaces}
       {ignorable_space_after:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{aspace}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:aspace}
       {ignorable_space_after:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{twocolon}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:twocolon}
       {ignorable_space_after:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'macro_in_menu'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{acolon}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:acolon}
       {ignorable_space_after:\\n}

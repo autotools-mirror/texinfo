@@ -15,11 +15,11 @@ $result_tree_text{'macro_for_verb'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{verbopen}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:verbopen}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}

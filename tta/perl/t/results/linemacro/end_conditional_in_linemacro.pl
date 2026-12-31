@@ -15,11 +15,11 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
    |formal_args:A{a}
    |macro_name:{lm}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:lm}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
@@ -45,7 +45,7 @@ $result_tree_text{'end_conditional_in_linemacro'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
-     >*line_following_arg C4
+     >*argument C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:text\\n  @end ifclear}

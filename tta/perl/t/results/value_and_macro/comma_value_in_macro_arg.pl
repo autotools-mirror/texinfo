@@ -12,10 +12,10 @@ $result_tree_text{'comma_value_in_macro_arg'} = '*document_root C1
  *before_node_section C2
   *preamble C4
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:comma}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:,}
      {ignorable_space_after:\\n}
@@ -24,16 +24,16 @@ $result_tree_text{'comma_value_in_macro_arg'} = '*document_root C1
    |formal_args:A{arg1|arg2}
    |macro_name:{macro1}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:macro1}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {raw:arg1}
       {ignorable_space_after: }
-     *line_following_arg C6
+     *argument C6
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:arg2}

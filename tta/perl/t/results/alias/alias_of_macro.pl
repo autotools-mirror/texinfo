@@ -15,11 +15,11 @@ $result_tree_text{'alias_of_macro'} = '*document_root C1
    |formal_args:A{thearg}
    |macro_name:{mymacro}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:thearg}
       {ignorable_delimiter:}}

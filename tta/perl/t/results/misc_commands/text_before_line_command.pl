@@ -45,7 +45,7 @@ $result_tree_text{'text_before_line_command'} = '*document_root C3
    {normal_text:ddd }
   *normal_command@contents C1 l6
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l8

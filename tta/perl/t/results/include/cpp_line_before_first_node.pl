@@ -23,7 +23,7 @@ $result_tree_text{'cpp_line_before_first_node'} = '*document_root C2
    {normal_text:aaa\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

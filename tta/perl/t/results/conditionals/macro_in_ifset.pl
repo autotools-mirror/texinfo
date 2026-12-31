@@ -17,11 +17,11 @@ $result_tree_text{'macro_in_ifset'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{truc}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:truc}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}

@@ -41,7 +41,7 @@ $result_tree_text{'multiple_lang_chapters'} = '*document_root C13
      >*arguments_line C1
       >*argument C1
        >{ignorable_leading_space:\\n}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:@node Top is ignored in TeX and LaTeX, so switch here}
      {ignorable_space_after:\\n}

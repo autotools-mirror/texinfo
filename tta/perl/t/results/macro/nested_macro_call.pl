@@ -15,10 +15,10 @@ $result_tree_text{'nested_macro_call'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{machin}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:machin}
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
@@ -34,10 +34,10 @@ $result_tree_text{'nested_macro_call'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{truc}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:truc}
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}

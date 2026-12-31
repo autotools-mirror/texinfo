@@ -15,7 +15,7 @@ $result_tree_text{'bye_in_macro'} = '*document_root C3
    |formal_args:A{}
    |macro_name:{byeinmacro}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:byeinmacro}
       {ignorable_space_after:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'bye_in_macro'} = '*document_root C3
    >macro_expansion<start;1>
     >*macro_call@byeinmacro
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
  *after_end C5
   {raw:\\n}

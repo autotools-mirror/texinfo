@@ -398,7 +398,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
     {normal_text:fn}
     {ignorable_space_after:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

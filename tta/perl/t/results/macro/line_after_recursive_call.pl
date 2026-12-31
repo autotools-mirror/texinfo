@@ -15,7 +15,7 @@ $result_tree_text{'line_after_recursive_call'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{mac}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:mac}
       {ignorable_space_after:\\n}

@@ -15,10 +15,10 @@ $result_tree_text{'macro_with_error_at_end_line_after_macro'} = '*document_root 
    |formal_args:A{string}
    |macro_name:{witherror}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:witherror}
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:string}
       {ignorable_delimiter:}}

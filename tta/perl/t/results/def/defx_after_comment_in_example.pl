@@ -45,7 +45,7 @@ $result_tree_text{'defx_after_comment_in_example'} = '*document_root C1
     *inter_def_item C1
      *preformatted C1
       *normal_command@c C1
-       *line_following_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {raw:comment}
         {ignorable_space_after:\\n}

@@ -47,7 +47,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
    {empty_line:\\n}
    *normal_command@contents C1 l4
    |global_command_number:{1}
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l6 {Top}
@@ -330,7 +330,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@contents C1 l48
   |global_command_number:{2}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l50 {my node}

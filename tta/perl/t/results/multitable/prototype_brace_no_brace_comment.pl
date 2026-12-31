@@ -20,7 +20,7 @@ $result_tree_text{'prototype_brace_no_brace_comment'} = '*document_root C1
       {normal_text:aa}
      {normal_text: bb}
      *normal_command@comment C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:cc}
        {ignorable_space_after:\\n}

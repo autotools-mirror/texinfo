@@ -15,11 +15,11 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
    |formal_args:A{a}
    |macro_name:{lm}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:lm}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
@@ -37,7 +37,7 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@lm C1
-     >*line_following_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:@code{something @comment in} out}
    *normal_command@code C1 l5:@lm
@@ -45,7 +45,7 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
      {ignorable_delimiter:{}
      {normal_text:something }
      *normal_command@comment C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:in} out d}
        >SOURCEMARKS

@@ -12,10 +12,10 @@ $result_tree_text{'value_in_macro_formal_arg'} = '*document_root C1
  *before_node_section C2
   *preamble C4
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:argument}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:arg}
      {ignorable_space_after: \\n}
@@ -23,16 +23,16 @@ $result_tree_text{'value_in_macro_formal_arg'} = '*document_root C1
    *normal_command@macro C3 l3
    |macro_name:{testvalue}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:testvalue}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {raw:arg}
       {ignorable_space_after: }
-     *line_following_arg C6
+     *argument C6
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:the@value{argument}

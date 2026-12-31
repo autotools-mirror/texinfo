@@ -544,7 +544,7 @@ $result_tree_text{'encoding_index_latin1_enable_encoding'} = '*document_root C5
     {normal_text:cp}
     {ignorable_space_after:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

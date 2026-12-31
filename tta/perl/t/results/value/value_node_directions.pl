@@ -12,10 +12,10 @@ $result_tree_text{'value_node_directions'} = '*document_root C7
  *before_node_section C1
   *preamble C2
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:a--foo}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:bar}
      {ignorable_space_after:\\n}

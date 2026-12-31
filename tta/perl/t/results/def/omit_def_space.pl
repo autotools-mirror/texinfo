@@ -30,7 +30,7 @@ $result_tree_text{'omit_def_space'} = '*document_root C3
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@set C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:txidefnamenospace}
     {ignorable_space_after:\\n}

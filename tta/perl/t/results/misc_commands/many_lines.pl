@@ -22,13 +22,13 @@ $result_tree_text{'many_lines'} = '*document_root C1
      {ignorable_space_after:\\n}
    {normal_text:afourpaper }
    *normal_command@afourpaper C1 l2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:on line following afourpaper}
      {ignorable_space_after:\\n}
    {normal_text:smallbook }
    *normal_command@smallbook C1 l3
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:on line following smallbook}
      {ignorable_space_after:\\n}
@@ -98,13 +98,13 @@ $result_tree_text{'many_lines'} = '*document_root C1
      {ignorable_space_after:\\n}
    {normal_text:raisesections }
    *normal_command@raisesections C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:on line following raisesections}
      {ignorable_space_after:\\n}
    {normal_text:lowersections }
    *normal_command@lowersections C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:on line following lowersections}
      {ignorable_space_after:\\n}
@@ -117,19 +117,19 @@ $result_tree_text{'many_lines'} = '*document_root C1
      {ignorable_space_after:\\n}
    {normal_text:afourpaper }
    *normal_command@afourpaper C1 l17
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:on line following afourpaper}
      {ignorable_space_after:\\n}
    {normal_text:afourlatex }
    *normal_command@afourlatex C1 l18
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:on line following afourlatex}
      {ignorable_space_after:\\n}
    {normal_text:afourwide }
    *normal_command@afourwide C1 l19
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:on line following afourwide}
      {ignorable_space_after:\\n}
@@ -272,21 +272,21 @@ $result_tree_text{'many_lines'} = '*document_root C1
   *paragraph C6
    {normal_text:Text line followed by finalout on the same line and another below }
    *normal_command@finalout C1
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@finalout C1
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {normal_text:Text line after the finalout followed by a fianlout }
    *normal_command@finalout C1
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {normal_text:Text line after the text line followed by the finalout.\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Test text after finalout\\n}
    *normal_command@finalout C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:a word after finalout}
      {ignorable_space_after:\\n}

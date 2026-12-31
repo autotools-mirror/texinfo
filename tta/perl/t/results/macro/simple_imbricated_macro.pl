@@ -15,11 +15,11 @@ $result_tree_text{'simple_imbricated_macro'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{truc}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:truc}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
@@ -44,11 +44,11 @@ $result_tree_text{'simple_imbricated_macro'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{bidule}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:bidule}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}

@@ -15,14 +15,14 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
    |formal_args:A{symbol|rest}
    |macro_name:{defbuiltin}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:defbuiltin}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:symbol}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:rest}
@@ -43,12 +43,12 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@defbuiltin C2
-      >*line_following_arg C4
+      >*argument C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:my foo}
        >{ignorable_delimiter:}}
-      >*line_following_arg C2
+      >*argument C2
        >{ignorable_leading_space: }
        >{raw:a last {} arg{ument}}
      {ignorable_leading_space:\\n}
@@ -115,12 +115,12 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;2><p:1>
      >*linemacro_call@defbuiltin C2
-      >*line_following_arg C4
+      >*argument C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:my foo}
        >{ignorable_delimiter:}}
-      >*line_following_arg C2
+      >*argument C2
        >{ignorable_leading_space: }
        >{raw:{} {}}
    *normal_command@defline C1 l9:@defbuiltin
@@ -174,12 +174,12 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
     >SOURCEMARKS
     >linemacro_expansion<start;3><p:1>
      >*linemacro_call@defbuiltin C2
-      >*line_following_arg C4
+      >*argument C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:my foo}
        >{ignorable_delimiter:}}
-      >*line_following_arg C2
+      >*argument C2
        >{ignorable_leading_space: }
        >{raw:{second arg} remaining on {line}}
    *normal_command@defline C1 l11:@defbuiltin

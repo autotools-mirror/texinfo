@@ -12,10 +12,10 @@ $result_tree_text{'recursive_expansion_in_set'} = '*document_root C1
  *before_node_section C1
   *preamble C2
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:V}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:@value{V}}
      {ignorable_space_after:\\n}

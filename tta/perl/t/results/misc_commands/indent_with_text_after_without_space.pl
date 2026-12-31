@@ -12,10 +12,10 @@ $result_tree_text{'indent_with_text_after_without_space'} = '*document_root C1
  *before_node_section C2
   *preamble C3
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:myvalue}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:a}
      {ignorable_space_after:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{mymacro}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
       {ignorable_space_after:\\n}
@@ -31,10 +31,10 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
    |formal_args:A{arg}
    |macro_name:{mymacrowithargs}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:mymacrowithargs}
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}

@@ -17,7 +17,7 @@ $result_tree_text{'empty_accent_argument'} = '*document_root C1
      {ignorable_leading_space: }
      *normal_command@~ l1
      *normal_command@comment C1
-      *line_following_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}

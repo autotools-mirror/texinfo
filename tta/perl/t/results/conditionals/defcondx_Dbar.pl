@@ -15,18 +15,18 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
    {empty_line:\\n}
   *preamble C5
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:test def*x in a conditional}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:set this from the command line.}
      {ignorable_space_after:\\n}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:set bar}
      {ignorable_space_after:\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
      {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

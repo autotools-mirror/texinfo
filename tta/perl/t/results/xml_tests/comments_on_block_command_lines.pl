@@ -16,7 +16,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:x}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@bullet l9
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {ignorable_delimiter:}}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -109,7 +109,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -132,7 +132,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:a}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -155,7 +155,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      *normal_command@asis l25
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:table}
        {ignorable_space_after:\\n}
@@ -178,7 +178,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:quot no arg}
        {ignorable_space_after:\\n}
@@ -198,7 +198,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:quotarg}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:quot arg}
        {ignorable_space_after:\\n}
@@ -216,7 +216,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -234,7 +234,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -264,7 +264,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:second arg}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -292,7 +292,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:third}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -323,7 +323,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:fourth}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -341,7 +341,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -366,7 +366,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
        {normal_text:0.4 0.6}
        {ignorable_space_after: }
        *normal_command@c C1
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:comm}
          {ignorable_space_after:\\n}
@@ -402,7 +402,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
       {normal_text:bbb}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:c}
        {ignorable_space_after:\\n}
@@ -440,7 +440,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
      {normal_text:g}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -458,7 +458,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}
@@ -476,7 +476,7 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
     *argument C2
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:comm}
        {ignorable_space_after:\\n}

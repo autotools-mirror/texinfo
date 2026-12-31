@@ -12,7 +12,7 @@ $result_tree_text{'empty_set'} = '*document_root C1
  *before_node_section C2
   *preamble C2
    *normal_command@set C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:myspace}
      {ignorable_space_after:\\n}

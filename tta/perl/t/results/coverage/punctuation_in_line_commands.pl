@@ -179,7 +179,7 @@ $result_tree_text{'punctuation_in_line_commands'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@contents C1 l36
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';

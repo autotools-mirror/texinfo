@@ -23,14 +23,14 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
       *argument C2
        {ignorable_leading_space: }
        *normal_command@set C2
-        *line_following_arg C2
+        *argument C2
          {ignorable_leading_space: }
          {raw:ca}
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:b}
          *normal_command@c C1
-          *line_following_arg C1
+          *argument C1
            {ignorable_leading_space:\\n}
     *table_definition C1
      *paragraph C2
@@ -43,11 +43,11 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        {ignorable_leading_space: }
        {normal_text:cjj }
        *normal_command@set C1
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:cj}
          *normal_command@c C1
-          *line_following_arg C1
+          *argument C1
            {ignorable_leading_space:\\n}
     *table_definition C1
      *paragraph C1
@@ -59,11 +59,11 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        {ignorable_leading_space: }
        {normal_text:cvvv }
        *normal_command@set C1
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:cg}
          *normal_command@c C1
-          *line_following_arg C1
+          *argument C1
            {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{table}
@@ -84,10 +84,10 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
       *argument C2
        {ignorable_leading_space: }
        *normal_command@set C2
-        *line_following_arg C2
+        *argument C2
          {ignorable_leading_space: }
          {raw:a}
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:b}
          {ignorable_space_after:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        {ignorable_leading_space: }
        {normal_text:jj }
        *normal_command@set C1
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:j}
          {ignorable_space_after:\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'set_on_item_line'} = '*document_root C1
        {ignorable_leading_space: }
        {normal_text:vvv }
        *normal_command@set C1
-        *line_following_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {raw:g}
          {ignorable_space_after:\\n}

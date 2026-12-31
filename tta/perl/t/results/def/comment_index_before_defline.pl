@@ -17,7 +17,7 @@ $result_tree_text{'comment_index_before_defline'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *before_defline C4
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:a comment}
       {ignorable_space_after:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'comment_index_before_defline'} = '*document_root C1
       {normal_text:entry}
       {ignorable_space_after:\\n}
     *normal_command@comment C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:another}
       {ignorable_space_after:\\n}

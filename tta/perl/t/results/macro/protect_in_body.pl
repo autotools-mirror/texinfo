@@ -15,16 +15,16 @@ $result_tree_text{'protect_in_body'} = '*document_root C1
    |formal_args:A{arg1|arg2}
    |macro_name:{macroone}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:macroone}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {raw:arg1}
       {ignorable_space_after: }
-     *line_following_arg C6
+     *argument C6
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:arg2}

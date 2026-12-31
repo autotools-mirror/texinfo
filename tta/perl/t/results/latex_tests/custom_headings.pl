@@ -88,14 +88,14 @@ $result_tree_text{'custom_headings'} = '*document_root C8
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:after ch--ap first page\\n}
   {empty_line:\\n}
   *normal_command@page C1
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
@@ -132,14 +132,14 @@ $result_tree_text{'custom_headings'} = '*document_root C8
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:after everyheading before chap 3 first page\\n}
   {empty_line:\\n}
   *normal_command@page C1
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
@@ -157,7 +157,7 @@ $result_tree_text{'custom_headings'} = '*document_root C8
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@page C1
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@everyfooting C1 l37

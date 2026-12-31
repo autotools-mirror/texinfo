@@ -15,7 +15,7 @@ $result_tree_text{'macro_no_arg_bad_expansion'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{testone}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:testone}
       {ignorable_space_after:\\n}

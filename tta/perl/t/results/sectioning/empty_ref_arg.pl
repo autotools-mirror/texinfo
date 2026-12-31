@@ -74,7 +74,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:aaa}
        {ignorable_space_after:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
      *normal_command@ 
      {ignorable_space_after:\\n}
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:ggg}
        {ignorable_space_after:\\n}
@@ -90,12 +90,12 @@ $result_tree_text{'empty_ref_arg'} = '*document_root C2
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:fff}
        {ignorable_space_after:\\n}
      *normal_command@c C1
-      *line_following_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}

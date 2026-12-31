@@ -14,17 +14,17 @@ $result_tree_text{'missing_formal_arg'} = '*document_root C1
    *normal_command@linemacro C3 l1
    |macro_name:{mymacro}
     *arguments_line C4
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:a}
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:b}

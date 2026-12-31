@@ -75,7 +75,7 @@ $result_tree_text{'paragraphindent_in_preamble_and_in_document'} = '*document_ro
    {normal_text:Third para after second paragraphindent.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
  *after_end C1
   {raw:\\n}

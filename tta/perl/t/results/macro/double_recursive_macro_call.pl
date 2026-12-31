@@ -17,11 +17,11 @@ $result_tree_text{'double_recursive_macro_call'} = '*document_root C1
    |formal_args:A{arg}
    |macro_name:{macone}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:macone}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
@@ -38,10 +38,10 @@ $result_tree_text{'double_recursive_macro_call'} = '*document_root C1
    |formal_args:A{arg}
    |macro_name:{mactwo}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:mactwo}
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}

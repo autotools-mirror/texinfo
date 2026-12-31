@@ -281,7 +281,7 @@ $result_tree_text{'short_topic_guide_no_auto_detailmenu'} = '*document_root C11
      {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

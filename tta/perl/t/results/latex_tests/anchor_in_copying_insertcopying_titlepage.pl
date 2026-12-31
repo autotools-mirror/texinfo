@@ -43,7 +43,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
       {ignorable_space_after:\\n}
     {empty_line:\\n}
     *normal_command@page C1
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@anchor C1 l9
     |target_identifier:{a-in-titlepage}
@@ -55,7 +55,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
     {ignorable_leading_space:\\n}
     *normal_command@insertcopying C1 l10
     |global_command_number:{1}
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@end C1 l11
     |text_arg:{titlepage}

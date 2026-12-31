@@ -12,7 +12,7 @@ $result_tree_text{'set_no_end_of_line'} = '*document_root C1
  *before_node_section C1
   *preamble C1
    *normal_command@set C1
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:arg}
 ';

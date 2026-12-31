@@ -16,14 +16,14 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
    *normal_command@macro C3 l2
    |macro_name:{bad}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:bad}
       {ignorable_space_after:  }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:not_empty}
@@ -40,13 +40,13 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
    *normal_command@macro C3 l6
    |macro_name:{badspace}
     *arguments_line C3
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:badspace}
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:first}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:in 2arg}
@@ -63,11 +63,11 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
    *normal_command@macro C6 l10
    |macro_name:{abar}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:abar}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw::::}
       {ignorable_delimiter:}}

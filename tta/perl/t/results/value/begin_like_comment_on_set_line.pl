@@ -12,15 +12,15 @@ $result_tree_text{'begin_like_comment_on_set_line'} = '*document_root C1
  *before_node_section C2
   *preamble C3
    *normal_command@set C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:x@come with me}
      {ignorable_space_after:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:y}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:some thing @commentary is it}
      {ignorable_space_after:\\n}

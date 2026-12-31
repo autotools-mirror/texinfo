@@ -17,11 +17,11 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{vvv}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:vvv}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
@@ -45,11 +45,11 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
   |formal_args:A{}
   |macro_name:{machash}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:machash}
      {ignorable_space_after: }
-    *line_following_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
      {ignorable_space_after:\\n}
@@ -73,11 +73,11 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
   |formal_args:A{arg}
   |macro_name:{numberfileflag}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:numberfileflag}
      {ignorable_space_after: }
-    *line_following_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}
@@ -100,10 +100,10 @@ $result_tree_text{'cpp_directives_line_value_macro'} = '*document_root C1
    >macro_expansion<end;3><p:17>
   {empty_line:\\n}
   *normal_command@set C2
-   *line_following_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {raw:hash}
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:#}
     {ignorable_space_after:\\n}

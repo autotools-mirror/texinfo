@@ -35,7 +35,7 @@ $result_tree_text{'inlineifsetifclear'} = '*document_root C1
    {normal_text:.\\n}
   {empty_line:\\n}
   *normal_command@set C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:aaa}
     {ignorable_space_after:\\n}

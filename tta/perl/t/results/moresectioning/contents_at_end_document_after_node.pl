@@ -80,7 +80,7 @@ $result_tree_text{'contents_at_end_document_after_node'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@contents C1 l12
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
 ';
 

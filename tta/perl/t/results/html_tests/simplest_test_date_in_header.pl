@@ -29,7 +29,7 @@ $result_tree_text{'simplest_test_date_in_header'} = '*document_root C3
    {normal_text: <>.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

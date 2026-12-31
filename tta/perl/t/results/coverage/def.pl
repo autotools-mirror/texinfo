@@ -309,7 +309,7 @@ $result_tree_text{'def'} = '*document_root C1
      {ignorable_space_after:\\n}
    *inter_def_item C1
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:comment}
       {ignorable_space_after:\\n}
@@ -341,7 +341,7 @@ $result_tree_text{'def'} = '*document_root C1
      {ignorable_space_after:\\n}
    *inter_def_item C1
     *normal_command@c C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:comment}
       {ignorable_space_after:\\n}

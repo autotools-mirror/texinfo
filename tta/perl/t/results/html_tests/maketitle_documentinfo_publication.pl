@@ -83,11 +83,11 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    {empty_line:\\n}
    *normal_command@contents C1 maketitle_documentinfo_publication.texi:l19
    |global_command_number:{1}
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {empty_line: \\n}
   *normal_command@maketitle C1 maketitle_documentinfo_publication.texi:l21
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 maketitle_documentinfo_publication.texi:l23 {top}
@@ -147,7 +147,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

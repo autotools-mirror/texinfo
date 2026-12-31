@@ -274,7 +274,7 @@ parse_rawline_command (const char *line, enum command_id cmd,
               if (line_arg->e.c->contents.list[idx]->type == ET_raw)
                 break;
             }
-          ELEMENT *misc_line_args = new_element (ET_line_following_arg);
+          ELEMENT *misc_line_args = new_element (ET_argument);
           add_to_element_contents (element, misc_line_args);
 
           insert_slice_into_contents (misc_line_args, 0,
@@ -571,7 +571,7 @@ add_comment_at_end (ELEMENT *line_args, ELEMENT *text_element,
   int has_comment = 0;
   enum command_id cmd;
   ELEMENT *comment_e;
-  ELEMENT *comment_line_args = new_element (ET_line_following_arg);
+  ELEMENT *comment_line_args = new_element (ET_argument);
   ELEMENT *comment_text_element = new_text_element (ET_raw);
   const char *argument_text;
   char *comment_cmd_text = strndup (input_comment_cmd_text, comment_byte_len);
@@ -690,7 +690,7 @@ handle_line_command (ELEMENT *current, const char **line_inout,
    */
   if (arg_spec == LINE_lineraw)
     {
-      ELEMENT *line_args = new_element (ET_line_following_arg);
+      ELEMENT *line_args = new_element (ET_argument);
       ELEMENT *text_element = new_text_element (ET_raw);
       /* can be set if there is a @set equivalent to a command */
       enum command_id global_cmd = CM_NONE;

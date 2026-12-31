@@ -15,14 +15,14 @@ $result_tree_text{'recursive_linemacro_in_body'} = '*document_root C1
    |formal_args:A{arg|other}
    |macro_name:{anorecurse}
     *arguments_line C3
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:anorecurse}
       {ignorable_space_after: }
-     *line_following_arg C2
+     *argument C2
       {ignorable_delimiter:{}
       {raw:arg}
-     *line_following_arg C5
+     *argument C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:other}
@@ -40,22 +40,22 @@ $result_tree_text{'recursive_linemacro_in_body'} = '*document_root C1
    >SOURCEMARKS
    >linemacro_expansion<start;1>
     >*linemacro_call@anorecurse C2
-     >*line_following_arg C4
+     >*argument C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:aa}
       >{ignorable_delimiter:}}
-     >*line_following_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:b c}
    >linemacro_expansion<2>
     >*linemacro_call@anorecurse C2
-     >*line_following_arg C4
+     >*argument C4
       >{ignorable_leading_space: }
       >{ignorable_delimiter:{}
       >{raw:aa}
       >{ignorable_delimiter:}}
-     >*line_following_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{raw:d b c}
       >>SOURCEMARKS

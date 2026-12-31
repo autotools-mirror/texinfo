@@ -15,7 +15,7 @@ $result_tree_text{'macro_imbricated_with_beginning_command_name'} = '*document_r
    |formal_args:A{}
    |macro_name:{foo}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:foo}
       {ignorable_space_after:\\n}

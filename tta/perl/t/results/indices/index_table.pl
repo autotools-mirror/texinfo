@@ -1163,12 +1163,12 @@ $result_tree_text{'index_table'} = '*document_root C12
     {normal_text:concept}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:@printindex fn}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:@printindex vr}
     {ignorable_space_after:\\n}
@@ -1210,10 +1210,10 @@ $result_tree_text{'index_table'} = '*document_root C12
   {empty_line:\\n}
   *normal_command@contents C1 index_table.texi:l186
   |global_command_number:{1}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

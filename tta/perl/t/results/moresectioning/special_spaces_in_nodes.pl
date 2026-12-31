@@ -195,7 +195,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:Perl and C code give different width.}
     {ignorable_space_after:\\n}
@@ -228,7 +228,7 @@ $result_tree_text{'special_spaces_in_nodes'} = '*document_root C14
    {normal_text:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

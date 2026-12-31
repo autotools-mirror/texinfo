@@ -15,7 +15,7 @@ $result_tree_text{'macro_end_call_in_ignored_inlinefmtifelse_else'} = '*document
    |formal_args:A{}
    |macro_name:{endcallinignoredinlineelse}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:endcallinignoredinlineelse}
       {ignorable_space_after:\\n}

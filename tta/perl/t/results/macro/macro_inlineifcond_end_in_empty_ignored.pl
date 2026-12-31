@@ -15,7 +15,7 @@ $result_tree_text{'macro_inlineifcond_end_in_empty_ignored'} = '*document_root C
    |formal_args:A{}
    |macro_name:{setargendignored}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:setargendignored}
       {ignorable_space_after:\\n}

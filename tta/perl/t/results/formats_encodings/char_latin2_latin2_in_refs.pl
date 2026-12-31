@@ -60,7 +60,7 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:Aogonek(0xa1=0241) aogonek(0xb1=0261) Eogonek(0xea=0352) eogonek}
     {ignorable_space_after:\\n}
@@ -112,7 +112,7 @@ $result_tree_text{'char_latin2_latin2_in_refs'} = '*document_root C6
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

@@ -19,7 +19,7 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
    {empty_line:\\n}
    {empty_line:\\f\\n}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:comment}
      {ignorable_space_after:\\n}
@@ -28,10 +28,10 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
    |formal_args:A{field}
    |macro_name:{cdfRef}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:cdfRef}
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:field}
       {ignorable_delimiter:}}

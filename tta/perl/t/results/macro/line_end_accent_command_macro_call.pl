@@ -15,11 +15,11 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{expand}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:expand}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
@@ -52,11 +52,11 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
   |formal_args:A{}
   |macro_name:{nospace}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:nospace}
      {ignorable_space_after: }
-    *line_following_arg C3
+    *argument C3
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
      {ignorable_space_after:\\n}

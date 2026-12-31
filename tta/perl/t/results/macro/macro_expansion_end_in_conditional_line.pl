@@ -15,7 +15,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_line'} = '*document_root C
    |formal_args:A{}
    |macro_name:{begincond}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:begincond}
       {ignorable_space_after:\\n}
@@ -28,10 +28,10 @@ $result_tree_text{'macro_expansion_end_in_conditional_line'} = '*document_root C
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:flag}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:1}
      {ignorable_space_after:\\n}

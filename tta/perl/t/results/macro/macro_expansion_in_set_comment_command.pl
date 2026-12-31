@@ -15,11 +15,11 @@ $result_tree_text{'macro_expansion_in_set_comment_command'} = '*document_root C1
    |formal_args:A{a}
    |macro_name:{mymac}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:mymac}
       {ignorable_space_after: }
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
@@ -38,15 +38,15 @@ $result_tree_text{'macro_expansion_in_set_comment_command'} = '*document_root C1
      >*argument C1
       >{raw:v}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:flag}
-    *line_following_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {raw:v}
      {ignorable_space_after: }
      *normal_command@comment C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        >SOURCEMARKS
        >macro_expansion<end;1>

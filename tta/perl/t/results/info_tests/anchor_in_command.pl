@@ -37,7 +37,7 @@ $result_tree_text{'anchor_in_command'} = '*document_root C2
        {ignorable_delimiter:}}
      {normal_text: after \\n}
      *normal_command@c C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:emph @emph{emph2 @anchor{anchor in emph} }}.}
        {ignorable_space_after:\\n}

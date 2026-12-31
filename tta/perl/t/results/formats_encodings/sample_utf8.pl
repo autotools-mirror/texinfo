@@ -13,7 +13,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
   *before_beginning C2
    {raw:\\input texinfo   @c -*-texinfo-*-\\n}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:%**start of header}
      {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
      {normal_text:UTF-8}
      {ignorable_space_after:\\n}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:%**end of header}
      {ignorable_space_after:\\n}
@@ -70,18 +70,18 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
       {normal_text:标题示例 ĄĘ ae ąę Â ù}
       {ignorable_space_after:\\n}
     *normal_command@page C1
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *paragraph C2
      {normal_text:Texinfo中文示例\\n}
      *normal_command@vskip C1
-      *line_following_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {raw:0pt plus 1filll}
        {ignorable_space_after:\\n}
     *normal_command@insertcopying C1 sample_utf8.texi:l20
     |global_command_number:{1}
-     *line_following_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@end C1 sample_utf8.texi:l21
     |text_arg:{titlepage}
@@ -91,13 +91,13 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@c C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:Output the table of the contents at the beginning.}
      {ignorable_space_after:\\n}
    *normal_command@contents C1 sample_utf8.texi:l24
    |global_command_number:{1}
-    *line_following_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
@@ -133,7 +133,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
      >{ignorable_leading_space: }
      >{normal_text:ifnottex}
      >{ignorable_space_after:\\n}
-   *line_following_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 sample_utf8.texi:l33
@@ -304,7 +304,7 @@ $result_tree_text{'sample_utf8'} = '*document_root C10
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

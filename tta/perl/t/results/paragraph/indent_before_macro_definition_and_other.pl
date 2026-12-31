@@ -29,7 +29,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
     {ignorable_delimiter:}}
   {normal_text:\\n}
   *normal_command@vskip C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:0pt plus 1filll}
     {ignorable_space_after:\\n}
@@ -81,11 +81,11 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
   |formal_args:A{g}
   |macro_name:{aaa}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:aaa}
      {ignorable_space_after: }
-    *line_following_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {raw:g}
      {ignorable_delimiter:}}

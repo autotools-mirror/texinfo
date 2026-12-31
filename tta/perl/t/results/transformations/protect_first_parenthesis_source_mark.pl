@@ -15,11 +15,11 @@ $result_tree_text{'protect_first_parenthesis_source_mark'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{vvv}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:vvv}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}

@@ -1420,7 +1420,7 @@ sub _parse_macro_command_line($$$$$;$) {
 
   # either the macro name, or the full line in case of error
   my $macro_argument
-    = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+    = Texinfo::TreeElement::new({'type' => 'argument',
                                  'parent' => $arguments,
                                  'contents' => []});
   $arguments->{'contents'} = [$macro_argument];
@@ -1449,7 +1449,7 @@ sub _parse_macro_command_line($$$$$;$) {
     _line_error($self, sprintf(
                   __("bad name for \@%s"), $command), $source_info);
     my $remaining
-     = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+     = Texinfo::TreeElement::new({'type' => 'argument',
                                  'parent' => $arguments,
                                  'contents' => [
         Texinfo::TreeElement::new({'type' => 'raw', 'text' => $line})
@@ -1473,7 +1473,7 @@ sub _parse_macro_command_line($$$$$;$) {
   my $line_arg;
   if ($args_def =~ s/^{(\s*(.*?)\s*)}//) {
     @args = split(/,/, $1);
-    $line_arg = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+    $line_arg = Texinfo::TreeElement::new({'type' => 'argument',
                                            'parent' => $arguments,
                                            'contents' => [
            Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
@@ -1488,7 +1488,7 @@ sub _parse_macro_command_line($$$$$;$) {
     my $arg = $args[$i];
     my $formal_arg;
     if ($i != 0) {
-      $line_arg = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+      $line_arg = Texinfo::TreeElement::new({'type' => 'argument',
                                              'parent' => $arguments,
                                              'contents' => [
            Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
@@ -1551,7 +1551,7 @@ sub _parse_macro_command_line($$$$$;$) {
 
   if ($args_def ne '') {
     if (!defined($line_arg)) {
-      $line_arg = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+      $line_arg = Texinfo::TreeElement::new({'type' => 'argument',
                                              'parent' => $arguments,
                                              'contents' => []});
       push @{$arguments->{'contents'}}, $line_arg;
@@ -3022,7 +3022,7 @@ sub _expand_linemacro_arguments($$$$$) {
 
   my $braces_level = 0;
   my $argument
-    = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+    = Texinfo::TreeElement::new({'type' => 'argument',
                                  'contents' => [],
                                  'parent' => $current});
   push @{$current->{'contents'}}, $argument;
@@ -3085,7 +3085,7 @@ sub _expand_linemacro_arguments($$$$$) {
           $argument_content->{'text'} .= $separator;
         } else {
           $argument
-            = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+            = Texinfo::TreeElement::new({'type' => 'argument',
                                          'contents' => [],
                                          'parent' => $current});
           push @{$current->{'contents'}}, $argument;
@@ -6120,7 +6120,7 @@ sub _add_comment_at_end($$$$) {
   my $comment = Texinfo::TreeElement::new({'cmdname' => $cmdname,
                                       'type' => 'normal_command',});
   my $comment_line_args
-    = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+    = Texinfo::TreeElement::new({'type' => 'argument',
                             'parent' => $comment,});
   $comment->{'contents'} = [$comment_line_args];
 
@@ -6220,7 +6220,7 @@ sub _handle_line_command($$$$$$) {
 
     # prepare tree to gather source marks
     my $misc_line_args
-        = Texinfo::TreeElement::new({'type' => 'line_following_arg',});
+        = Texinfo::TreeElement::new({'type' => 'argument',});
     my $text_element = Texinfo::TreeElement::new({'text' => $line,
                                             'type' => 'raw',});
     $misc_line_args->{'contents'} = [$text_element];
@@ -8344,7 +8344,7 @@ sub _parse_rawline_command($$$$$) {
           }
         }
         my $misc_line_args
-          = Texinfo::TreeElement::new({'type' => 'line_following_arg',
+          = Texinfo::TreeElement::new({'type' => 'argument',
                                        'parent' => $element});
         $misc_line_args->{'contents'} = [splice(@{$line_arg->{'contents'}},
                                                 $idx, $content_nr - $idx)];

@@ -51,11 +51,11 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   |formal_args:A{arg}
   |macro_name:{phooindex}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:phooindex}
      {ignorable_space_after: }
-    *line_following_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}
@@ -141,11 +141,11 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   |formal_args:A{arg}
   |macro_name:{phooindex}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:phooindex}
      {ignorable_space_after: }
-    *line_following_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}
@@ -185,11 +185,11 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   |formal_args:A{arg}
   |macro_name:{phooindex}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:phooindex}
      {ignorable_space_after: }
-    *line_following_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}
@@ -275,11 +275,11 @@ $result_tree_text{'macro_alias_definfoenclose_defindex'} = '*document_root C5
   |formal_args:A{arg}
   |macro_name:{phooindex}
    *arguments_line C2
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:phooindex}
      {ignorable_space_after: }
-    *line_following_arg C4
+    *argument C4
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}

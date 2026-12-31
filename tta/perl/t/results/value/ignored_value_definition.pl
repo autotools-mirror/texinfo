@@ -12,10 +12,10 @@ $result_tree_text{'ignored_value_definition'} = '*document_root C1
  *before_node_section C4
   *preamble C2
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:aa}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:outside}
      {ignorable_space_after:\\n}

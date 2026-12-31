@@ -15,7 +15,7 @@ $result_tree_text{'macro_before_specific_line_command_args'} = '*document_root C
    |formal_args:A{}
    |macro_name:{cpfn}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:cpfn}
       {ignorable_space_after:\\n}

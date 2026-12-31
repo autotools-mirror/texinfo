@@ -12,40 +12,40 @@ $result_tree_text{'comment_on_set_line'} = '*document_root C1
  *before_node_section C2
   *preamble C5
    *normal_command@set C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:x}
      *normal_command@c C1
-      *line_following_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
    *normal_command@set C1
-    *line_following_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {raw:y}
      {ignorable_space_after: }
      *normal_command@c C1
-      *line_following_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:z}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:g}
      *normal_command@c C1
-      *line_following_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:t}
-    *line_following_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {raw:a vv}
      {ignorable_space_after: }
      *normal_command@comment C1
-      *line_following_arg C2
+      *argument C2
        {raw:@ggg}
        {ignorable_space_after:\\n}
    {empty_line:\\n}

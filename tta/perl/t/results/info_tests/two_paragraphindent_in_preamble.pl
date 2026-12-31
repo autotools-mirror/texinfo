@@ -72,7 +72,7 @@ $result_tree_text{'two_paragraphindent_in_preamble'} = '*document_root C5
    {normal_text:Second para.\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
  *after_end C1
   {raw:\\n}

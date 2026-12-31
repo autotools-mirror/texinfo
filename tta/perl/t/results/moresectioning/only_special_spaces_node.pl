@@ -96,12 +96,12 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
     {normal_text:NO-BREAK SPACE| |}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:different transliteration in Perl and C}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:NEXT LINE (NEL)|| OGHAM SPACE MARK| |}
     {ignorable_space_after:\\n}
@@ -124,12 +124,12 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
     {normal_text:EM SPACE| |}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:different transliteration in Perl and C}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:MONGOLIAN VOWEL SEPARATOR|᠎| }
     {ignorable_space_after:\\n}
@@ -152,34 +152,34 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
     {normal_text:THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:different transliteration in Perl and C}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:FIGURE SPACE| | MEDIUM MATHEMATICAL SPACE| |}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:Perl and C code give different width.}
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:@node   }
     {ignorable_space_after:\\n}
   *normal_command@c C1
-   *line_following_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {raw:@chapter LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
-  *line_following_arg C1
+  *argument C1
    {ignorable_leading_space:\\n}
 ';
 

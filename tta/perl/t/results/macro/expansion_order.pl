@@ -15,10 +15,10 @@ $result_tree_text{'expansion_order'} = '*document_root C1
    |formal_args:A{arg}
    |macro_name:{bidule}
     *arguments_line C2
-     *line_following_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {raw:bidule}
-     *line_following_arg C4
+     *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
@@ -35,7 +35,7 @@ $result_tree_text{'expansion_order'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{machin}
     *arguments_line C1
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:machin}
       {ignorable_space_after:\\n}

@@ -12,10 +12,10 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
  *before_node_section C2
   *before_beginning C2
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space:  }
      {raw:foo}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space:   }
      {raw:some @value}
      {ignorable_space_after:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
      {ignorable_space_after:  \\n}
    {empty_line:\\n}
    *normal_command@unmacro C1
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space:  }
      {raw:ggg}
      {ignorable_space_after:\\n}

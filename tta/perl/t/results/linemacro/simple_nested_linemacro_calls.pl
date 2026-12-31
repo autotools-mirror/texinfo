@@ -24,18 +24,18 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
   |formal_args:A{a|b|rest}
   |macro_name:{inside}
    *arguments_line C4
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:inside}
      {ignorable_space_after: }
-    *line_following_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {raw:a}
-    *line_following_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {raw:b}
-    *line_following_arg C5
+    *argument C5
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {raw:rest}
@@ -53,18 +53,18 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
   |formal_args:A{one|two|three}
   |macro_name:{outside}
    *arguments_line C4
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:outside}
      {ignorable_space_after: }
-    *line_following_arg C2
+    *argument C2
      {ignorable_delimiter:{}
      {raw:one}
-    *line_following_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {raw:two}
-    *line_following_arg C5
+    *argument C5
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {raw:three}
@@ -85,17 +85,17 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@outside C3
-      >*line_following_arg C4
+      >*argument C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:type}
        >{ignorable_delimiter:}}
-      >*line_following_arg C4
+      >*argument C4
        >{ignorable_leading_space: }
        >{ignorable_delimiter:{}
        >{raw:a function}
        >{ignorable_delimiter:}}
-      >*line_following_arg C2
+      >*argument C2
        >{ignorable_leading_space: }
        >{raw:@inside {X} {Y} ( remaining, type typed )}
      {ignorable_leading_space:\\n}
@@ -115,17 +115,17 @@ $result_tree_text{'simple_nested_linemacro_calls'} = '*document_root C2
      >SOURCEMARKS
      >linemacro_expansion<start;2><p:1>
       >*linemacro_call@inside C3
-       >*line_following_arg C4
+       >*argument C4
         >{ignorable_leading_space: }
         >{ignorable_delimiter:{}
         >{raw:X}
         >{ignorable_delimiter:}}
-       >*line_following_arg C4
+       >*argument C4
         >{ignorable_leading_space: }
         >{ignorable_delimiter:{}
         >{raw:Y}
         >{ignorable_delimiter:}}
-       >*line_following_arg C2
+       >*argument C2
         >{ignorable_leading_space: }
         >{raw:( remaining, type typed )}
      *def_arg C1

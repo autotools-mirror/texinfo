@@ -15,11 +15,11 @@ $result_tree_text{'protect_comma_source_mark'} = '*document_root C1
    |formal_args:A{}
    |macro_name:{vvv}
     *arguments_line C2
-     *line_following_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {raw:vvv}
       {ignorable_space_after: }
-     *line_following_arg C3
+     *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
       {ignorable_space_after:\\n}
@@ -32,10 +32,10 @@ $result_tree_text{'protect_comma_source_mark'} = '*document_root C1
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@set C2
-    *line_following_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {raw:punct}
-    *line_following_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {raw:,,}
      {ignorable_space_after:\\n}
